@@ -54,7 +54,7 @@ A removed card isn't used for future renewals or auto-reload unless you add it b
 
 If you want to use a name other than the one tied to your payment method, check the "Use a different name on invoices" box when adding or updating your payment method in **[Settings > Billing](https://claude.ai/settings/billing)**.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922141785/666191101c11030b05f03a668a74/image.png?expires=1795790700&amp;signature=9566ed6e29630c40672a2d956cec9524df2bd38bab158b985ac745f6849f652f&amp;req=dSklFMh6nIZXXPMW1HO4zVXW8WisYjPLQoNvNFTb5cclkuj5R%2Fb7B1ITb5gD%0ATlnTBUCw%2Fxpi0nY8%2F3A%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922141785/666191101c11030b05f03a668a74/image.png?expires=1795964400&amp;signature=19acfcbbc8d228ef7436e67477fd893b44622be74949a194decb278e104b6412&amp;req=dSklFMh6nIZXXPMW1HO4zVXW8WiibTfIQoNvNFTb5cdGIYv2ghyYjYED0YLT%0AI7MGmCG9rLnE%2Blpo3g0%3D%0A)
 
 ## How can I edit a paid invoice?
 

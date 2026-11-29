@@ -464,8 +464,6 @@ The following example shows each pattern shape against a project with a top-leve
 
 #### Special characters and `!` negation
 
-When you approve a file path with "Yes, and don't ask again", Claude Code escapes gitignore pattern characters in that path, such as `[`, `]`, and `*`, so the generated rule matches only the literal path you approved. Rules you write yourself aren't escaped.
-
 Claude Code reads the paths you write as gitignore patterns:
 
 * **Parentheses**: `Edit(./Finance (2024)/**)` matches the `Finance (2024)` folder as spelled.
@@ -791,7 +789,7 @@ One of those keys, [`allowManagedPermissionRulesOnly`](/docs/en/settings-referen
 
 ## Settings precedence
 
-Permission rules follow the same [settings precedence](/docs/en/settings#settings-precedence) as all other Claude Code settings, with managed settings highest: no other level, including command line arguments, can override a managed permission rule.
+By default, Claude Code [combines the permission rules](/docs/en/settings#lists-merge-instead-of-overriding) from every settings level and from command line arguments, apart from [allow rules that wait for workspace trust](#project-allow-rules-and-workspace-trust). To see which rule decides, check the [evaluation order](#manage-permissions).
 
 If a tool is denied at any level, no other level can allow it. For example, a managed settings deny can't be overridden by `--allowedTools`, and `--disallowedTools` can add restrictions beyond what managed settings define.
 

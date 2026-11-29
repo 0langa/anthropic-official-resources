@@ -52,7 +52,7 @@ Once the requirements are in place, you can set up 1Password from a few places i
 
 4. Toggle on **Password managers**:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2546126596/ba71ca47e2df21cec62c243831f8/5b1c67e1-607d-4c73-8f61-d1ceb081082a?expires=1795789800&amp;signature=dd846850c122d7050f9ed2cfaee04a48bbfdef81cc5f560cbb7785024df7fb8c&amp;req=diUjEMh8m4RWX%2FMW1HO4zU5ln25ppcxrGkiu4hEpcPUg%2FewsnxDbrk16j%2BIe%0ABaLoJhhLc%2FsgIREF1Fc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2546126596/ba71ca47e2df21cec62c243831f8/5b1c67e1-607d-4c73-8f61-d1ceb081082a?expires=1795963500&amp;signature=2b5b1694a86cfc0ae728908d54e0c5fc5f7b18cabf6679512ecf1e551d94a38d&amp;req=diUjEMh8m4RWX%2FMW1HO4zU5ln25nq8ZmGkiu4hEpcPUPvCOVDNKgYhR%2B6ZSz%0A4gksyt5QRJBLc6JU%2B%2FU%3D%0A)
 
 Once enabled, eligible users will see the discovery options above. Users still need to install and set up the required apps and extensions themselves.
 
