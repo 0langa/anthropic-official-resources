@@ -251,6 +251,6 @@ In the future, we expect the specific mechanisms through which agents interact w
 
 ### Acknowledgements
 
-Written by Ken Aizawa with valuable contributions from colleagues across Research (Barry Zhang, Zachary Witten, Daniel Jiang, Sami Al-Sheikh, Matt Bell, Maggie Vo), MCP (Theodora Chu, John Welsh, David Soria Parra, Adam Jones), Product Engineering (Santiago Seira), Marketing (Molly Vorwerck), Design (Drew Roper), and Applied AI (Christian Ryan, Alexander Bricken).
+Written by Ken A with valuable contributions from colleagues across Research (Barry Zhang, Zachary Witten, Daniel Jiang, Matt Bell, Maggie Vo), MCP (Theodora Chu, John Welsh, David Soria Parra, Adam Jones), Product Engineering (Santiago Seira), Marketing (Molly Vorwerck), Design (Drew Roper), and Applied AI (Christian Ryan, Alexander Bricken).
 
 1Beyond training the underlying LLMs themselves.

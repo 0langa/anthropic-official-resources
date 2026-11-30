@@ -52,11 +52,11 @@ Follow these steps to get started:
 
 5. You’ll land on a page describing the functionality. Click “Get started”:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2169954086/419674f781edb2977b93cce062b4/93b1893c-d79a-4eb6-b2f1-2fe3e043bd90?expires=1795873500&amp;signature=450929610f7e12641fecc902f00fd1fa7e7849a19927b84dd7161a6f2c47a81e&amp;req=diEhH8B7mYFXX%2FMW1HO4zSZP05eDEg36B32drIe5EDnbaofI5g5e29pGvvRW%0A3C2P%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2169954086/419674f781edb2977b93cce062b4/93b1893c-d79a-4eb6-b2f1-2fe3e043bd90?expires=1796058000&amp;signature=722c41c86ac7d36504e0d43ea24112c2d8564287e74323ec14047d3d98e5ae98&amp;req=diEhH8B7mYFXX%2FMW1HO4zSZP05SLEAb%2FB32drIe5EDl82Fi8Lidz2pHouLNw%0A72SR%0A)
 
 6. On the next screen, you can give Claude access to your files and keep your computer awake by toggling those on:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2169955082/de4053ee0eab8fcb9263584bb171/d39b77da-1a69-4682-9fdb-7ed488f236b0?expires=1795873500&amp;signature=b091d2bc778d4428ab848669d250917083b7736cb3493a468f866d0bf78a2546&amp;req=diEhH8B7mIFXW%2FMW1HO4zaZWst%2BQWgIbepuGRb1rD3L0o63Vw4rfINerYDfD%0A1xEo%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2169955082/de4053ee0eab8fcb9263584bb171/d39b77da-1a69-4682-9fdb-7ed488f236b0?expires=1796058000&amp;signature=6f063814e70d10f867dff4113203a7a7bc9c0f12cb883973d95869de47d10508&amp;req=diEhH8B7mIFXW%2FMW1HO4zaZWstyYWAkeepuGRb1rD3JI72yFs3US2nL2jzTW%0AOqXX%0A)
 
 7. Click “Finish setup.”
 

@@ -24,6 +24,16 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude CodeClaude Tag1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+
 [ArticleNov 23, 2026
 
 ### The enterprise guide to securing coding agents
@@ -40,14 +50,6 @@ When agents write the code, pull requests pile up faster than anyone can read th
 
 Claude Code](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)
 
-[WebinarNov 17, 2026
-
-### Build Agents with Claude Models on Google Cloud
-
-The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
-
-Claude PlatformClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)
-
 [ArticleJul 16, 2026
 
 ### Working with Claude Fable 5 in Claude Cowork
@@ -60,9 +62,17 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 11 of 236 resources
+Showing 11 of 237 resources
 
-[ArticleNov 23, 2026
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
 
 ### The enterprise guide to securing coding agents
 
@@ -124,12 +134,6 @@ Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here
 
 Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
 
-Claude PlatformClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[ArticleNov 9, 2026
-
-### Safely scaling multi-agent teams with Claude Fable 5.2
-
-How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.
-
-(opens in new tab)](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)
+Claude PlatformClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)
 
 View more

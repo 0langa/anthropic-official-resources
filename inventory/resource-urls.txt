@@ -675,6 +675,7 @@ https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-man
 https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed
 https://academy.claude.com/tutorials/sharing-skills
 https://academy.claude.com/tutorials/simplify-your-browsing-experience-with-claude-for-chrome
+https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives
 https://academy.claude.com/tutorials/tasks-to-try-with-claude-tag-in-your-workspace
 https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills
 https://academy.claude.com/tutorials/the-4-ds-of-ai-fluency-behavioral-indicators
@@ -1260,6 +1261,7 @@ https://claude.com/resources/articles/claude-meetings
 https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code
 https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case
 https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed
+https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
 https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot
 https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides
 https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high
@@ -4011,10 +4013,12 @@ https://platform.claude.com/docs/en/manage-claude/admin-api
 https://platform.claude.com/docs/en/manage-claude/admin-api-keys
 https://platform.claude.com/docs/en/manage-claude/admin-api-keys?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/admin-api?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/administering-claude
 https://platform.claude.com/docs/en/manage-claude/analytics-api
 https://platform.claude.com/docs/en/manage-claude/analytics-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
 https://platform.claude.com/docs/en/manage-claude/api-and-data-retention?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/api-keys
 https://platform.claude.com/docs/en/manage-claude/app-attest
 https://platform.claude.com/docs/en/manage-claude/app-attest?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/authentication
@@ -4067,6 +4071,7 @@ https://platform.claude.com/docs/en/manage-claude/compliance-sessions
 https://platform.claude.com/docs/en/manage-claude/compliance-sessions?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/data-residency
 https://platform.claude.com/docs/en/manage-claude/data-residency?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/enterprise-admin-api-key-scopes
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage?cloud=aws
@@ -4131,6 +4136,10 @@ https://platform.claude.com/docs/en/manage-claude/user-management
 https://platform.claude.com/docs/en/manage-claude/user-management?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles
 https://platform.claude.com/docs/en/manage-claude/user-profiles-verification-portal
+https://platform.claude.com/docs/en/manage-claude/user-profiles/attribute-requests
+https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work
+https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles
+https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api?sdk_languages=http

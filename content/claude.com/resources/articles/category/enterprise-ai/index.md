@@ -10,14 +10,6 @@ News, announcements, and stories from Anthropic about Claude and the people buil
 
 [ArticleNov 10, 2026
 
-### Your apps can now open in Claude, and Claude can work in them
-
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
-
-[ArticleNov 10, 2026
-
 ### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
 
 Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
@@ -40,23 +32,33 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
 
-### Turn artifacts into Mac and Windows apps
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
 
-Open the artifacts you use every day like any other app, and let them do more on your computer
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
 
-Claude apps](https://claude.com/resources/articles/install-as-app)
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 [ArticleNov 10, 2026
 
-### Your apps can now open in Claude, and Claude can work in them
+### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
 
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
+Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
 
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
+Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
 
-Featured resource 1 of 5: Your apps can now open in Claude, and Claude can work in them
+Featured resource 1 of 5: Introducing Claude Whiteboards, Claude Sheets, and Claude Data
 
 Advanced filters(1)
 

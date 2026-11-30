@@ -100,7 +100,21 @@ David Traina, Senior Software Engineer
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
+
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 24, 2026
 
 ### Turn artifacts into Mac and Windows apps
 
@@ -110,17 +124,7 @@ Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[ArticleNov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[ArticleNov 23, 2026
-
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
 
 ## Transform how your organization operates with Claude
 

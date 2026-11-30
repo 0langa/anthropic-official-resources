@@ -1,9 +1,14 @@
 # The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we learn about building, evaluating, and deploying AI agents at scale.
 
+- [![Migrating our Messages API to Rust](https://assets.claude.com/3005501db46139ddf6cbf5954744cb4c18cef482.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/migrating-api-to-rust)
 - [![Illustration of two offset half circles with a grid pattern, one green and one pink, facing each other across a gap on a light blue background.](https://assets.claude.com/8d3836735b8659a7c39c9c9b5b795d579195bde1.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/components-of-agent-memory)
 - [![Redesigning source control at Anthropic](https://assets.claude.com/cfb6c0671a1e04252d55fc3c6776daad399e8356.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/redesigning-source-control)
-- [![Harness design for long-running application development](https://assets.claude.com/06e96ccf5aecdd14d34f8c7c14d24c48147c20f4.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/harness-design-long-running-apps)
-- [![Designing AI-resistant technical evaluations](https://assets.claude.com/d89131632520ea85953121daa687b257a261208b.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/AI-resistant-technical-evaluations)
+
+[Engineering](https://www.anthropic.com/engineering)
+
+Nov 25, 2026[## Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+
+How we migrated our Messages API from Python to Rust.
 
 [Engineering](https://www.anthropic.com/engineering)
 
@@ -19,27 +24,11 @@ As our merges per day grew more than tenfold, source control became our biggest 
 
 [Read more](https://www.anthropic.com/research/redesigning-source-control)
 
-[Engineering](https://www.anthropic.com/engineering)
-
-Mar 24, 2026[## Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps)
-
-Harness design is key to performance at the frontier of agentic coding. Here's how we pushed Claude further in frontend design and long-running autonomous software engineering.
-
-[Read more](https://www.anthropic.com/research/harness-design-long-running-apps)
-
-[Engineering](https://www.anthropic.com/engineering)
-
-Jan 21, 2026[## Designing AI-resistant technical evaluations](https://www.anthropic.com/research/AI-resistant-technical-evaluations)
-
-What we learned from three iterations of a performance engineering take-home that Claude keeps beating.
-
-[Read more](https://www.anthropic.com/research/AI-resistant-technical-evaluations)
-
 01
 
 /
 
-04
+03
 
 30
 
@@ -161,7 +150,7 @@ Studies and monitors the impact of AI systems on individuals, firms, and economi
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-38 posts
+39 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -203,7 +192,7 @@ Studies and monitors the impact of AI systems on individuals, firms, and economi
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-38 posts
+39 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 

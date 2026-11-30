@@ -38,7 +38,7 @@ On the Claude Code team, no matter what that question is, our process is to also
 
 We use [Code Review](https://code.claude.com/docs/en/code-review) heavily. Claude handles all the style and linting, PR feedback requests, catching bugs and fixing them before a full commit, and adding tests. Where we still definitely want a human is expertise.
 
-The new norm is human review where it matters: for legal review, I always want my legal partner involved in risk tolerance. For trust boundaries and security-sensitive code, I want the domain experts. Product managers and designers also need to be involved with product sense and taste.
+The new norm is human review where it matters: for legal review, I always want my legal partner involved in risk tolerance. For [trust boundaries and security-sensitive code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents), I want the domain experts. Product managers and designers also need to be involved with product sense and taste.
 
 It’s important to continually evaluate, though, because the right balance of trust vs. verify will keep changing as the models improve. What you need humans for today might look different with the next model.
 
@@ -67,7 +67,7 @@ Within these few rules, though, each pod has a lot of agency. They have room to 
 Here are three numbers every engineering leader should start tracking now as they roll out changes.
 
 - **Onboarding ramp time goes down:** How soon can an engineer, a designer, or a PM start being effective? On our team this is much faster than a year ago, and engineers ship real code now within their first week.
-- **PR cycle time goes down:** This one's interesting to dig into because it might help you identify where your pipeline is struggling to scale. As we’re generating so much more code, sometimes build systems and continuous integration (CI) may struggle to keep up.
+- **PR cycle time goes down:** This one's interesting to dig into because it might help you identify where your pipeline is struggling to scale. As we’re generating so much more code, sometimes build systems and [continuous integration (CI) may struggle to keep up](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic).
 - **Claude-assisted commits going up**: For us, by default, every commit is Claude-assisted. I don't think I've seen a non-Claude-assisted commit in the last four months.
 
 On the third bullet, don't confuse throughput with success. Throughput is one metric, but the real metric is measuring the thing you're trying to solve. With the right alignment, throughput can help you solve problems faster.
@@ -86,7 +86,15 @@ So, ask yourself: what's one piece of your engineering workflow that you might c
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 23, 2026
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -106,15 +114,7 @@ How Claude spent two weeks load testing a staging cluster, breaking the Claude D
 
 Claude CodeClaude apps
 
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
 
 ## Transform how your organization operates with Claude
 

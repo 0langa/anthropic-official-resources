@@ -60,7 +60,13 @@ Update Claude for Mac or Windows, open an artifact you use every day, and choose
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
+
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 24, 2026
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
@@ -74,11 +80,7 @@ Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-
 
 Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
 
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)[ArticleNov 17, 2026
-
-### Linked billing on the Claude Platform
-
-Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-platform)
+Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
 
 ## Transform how your organization operates with Claude
 

@@ -537,7 +537,7 @@ config/dev-credentials.json
 Keep it to small files: it copies rather than links, so `node_modules` in there would mean a full copy per worktree. For large directories there’s the [`worktree.symlinkDirectories`](https://code.claude.com/docs/en/settings-reference) setting, or keep the install command in `CLAUDE.md` so Claude runs it whenever it starts in a new checkout.
 You rarely have to clean any of this up yourself:
 
-- When you exit an unnamed worktree session, Claude Code [removes a worktree it created with git](https://code.claude.com/docs/en/worktrees) if there’s nothing in it. For a named session, or one with changes, it asks what to do.
+- When you exit an unnamed worktree session, Claude Code [can remove a worktree it created with git](https://code.claude.com/docs/en/worktrees) if `git status` is clean and there are no new commits. Otherwise, or if you named the session with [`-n` or `/rename`](https://code.claude.com/docs/en/sessions), Claude Code asks first.
 - Subagent and background-session worktrees that get left behind [can be removed automatically](https://code.claude.com/docs/en/worktrees) once they’re older than `cleanupPeriodDays` and hold no work.
 
 A `claude -p --worktree` run is one you clean up yourself, since it exits without asking. Remove those with `git worktree remove <path>`, and if git refuses because the worktree is locked, `git worktree unlock <path>` first.

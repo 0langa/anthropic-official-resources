@@ -137,7 +137,7 @@ How we migrated our Messages API from Python to Rust.
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
-Nov 23, 2026![](https://assets.claude.com/18573939fbd864c74ee2d1de211c5fd2cea763fb.jpg?w=1920&q=75&fm=webp&fit=max)
+Nov 23, 2026![](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=3840&q=75&fm=webp&fit=max)
 
 ### [Working with AI](https://www.anthropic.com/research/working-with-ai)
 

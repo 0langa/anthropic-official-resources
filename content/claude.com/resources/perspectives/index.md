@@ -60,7 +60,7 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 11 of 67 resources
+Showing 11 of 68 resources
 
 [ArticleNov 23, 2026
 

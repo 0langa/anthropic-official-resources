@@ -8,6 +8,14 @@ Unsubscribe at any time.
 
 Research, trends, and analysis on how AI is reshaping the way organizations work, plan, and build.
 
+[ArticleNov 13, 2026
+
+### Building strong safety evaluations
+
+Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
+
+(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)
+
 [ArticleNov 9, 2026
 
 ### Claude can design electronic prototypes from start to finish
@@ -34,15 +42,15 @@ We need ways to prove that code is free of bugs. Formal software verification co
 
 (opens in new tab)](https://www.anthropic.com/research/formal-verification)
 
-[ArticleSep 25, 2026
+[ArticleNov 25, 2026
 
-### What a task costs on Opus 5.5
+### Migrating our Messages API to Rust
 
-The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
 
-Claude Code
+Claude Platform
 
-(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 [ArticleNov 13, 2026
 
@@ -52,21 +60,21 @@ Recommendations for designing, running, and reporting safety evaluations, based 
 
 (opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)
 
-[ArticleNov 9, 2026
-
-### Claude can design electronic prototypes from start to finish
-
-We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.
-
-(opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)
-
-Featured resource 1 of 5: Claude can design electronic prototypes from start to finish
+Featured resource 1 of 5: Building strong safety evaluations
 
 Advanced filters
 
-Showing 11 of 18 resources
+Showing 11 of 19 resources
 
-[ArticleNov 13, 2026
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 13, 2026
 
 ### Building strong safety evaluations
 
@@ -128,12 +136,6 @@ Claude Enterprise](https://claude.com/resources/guides/claude-for-the-legal-indu
 
 ### Claude for the legal industry
 
-Claude Cowork](https://claude.com/resources/articles/claude-for-the-legal-industry)[Guide24 min read
-
-### Claude for the financial industry
-
-A practical deployment guide: Claude products, real-world financial services examples, and a phased rollout roadmap.
-
-Claude Enterprise](https://claude.com/resources/guides/claude-for-the-financial-industry)
+Claude Cowork](https://claude.com/resources/articles/claude-for-the-legal-industry)
 
 View more

@@ -50,7 +50,7 @@ The organization default applies to every member. To set it:
 
 4. Click “Save changes.”
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514722139/d05c94072a41ea9090ecf386c53e/c32ee31d-954a-4551-a2da-91677fbd0b6f?expires=1795874400&amp;signature=935eb4722fa70a1ebbed79a5f5a37512826392cdceb87b1fa87e2e8a0ce89f83&amp;req=diUmEs58n4BcUPMW1HO4zelOdjdIKkxDfdGVZ664dGG6rd3NpPl6fXospGRM%0AnM2y53T5vGzixczbHmk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514722139/d05c94072a41ea9090ecf386c53e/c32ee31d-954a-4551-a2da-91677fbd0b6f?expires=1796058000&amp;signature=ffdd7bc1f0ea1738ce89e66706fb8967a6003d0474ed22a96684b1bbeebca65a&amp;req=diUmEs58n4BcUPMW1HO4zelOdjRAKEBHfdGVZ664dGEKNA7us50OMET9D0Ly%0AwKFbtfMspJ5wv7jy0bw%3D%0A)
 
 ---
 

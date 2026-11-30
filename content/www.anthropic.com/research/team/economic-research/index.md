@@ -19,11 +19,16 @@ We build the foundation for understanding AI’s economic impact. The Anthropic 
 
 The speed of AI development means the stakes are unusually high. We need reliable data to inform the decisions that workers, employers, and policymakers make about the future. Our research provides evidence to address uncertainty and help society navigate this transition.
 
+- [![Working with AI](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/working-with-ai)
 - [![AI for scientific discovery: How researchers use Claude](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/how-researchers-use-claude)
 - [![Working at the frontier shapes expectations for the future](https://assets.claude.com/73214b2cdec72a18b4015fceed9f66fc4703c2cd.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/expectations-for-the-future)
 - [![Scenarios for our economic future](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/institute/econ-scenarios)
-- [![What work can robots do?](https://assets.claude.com/cf4343e7048637bd6328dab91ad6a02afd51bbcf.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/what-work-can-robots-do)
-- [![Project Swap: What happens when agents trade for us?](https://assets.claude.com/278d0b68b4dc9a2ca5ef7268956f9504c72d2c0e.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/project-swap)
+
+[Economics](https://www.anthropic.com/research/team/economics)
+
+Nov 23, 2026[## Working with AI](https://www.anthropic.com/research/working-with-ai)
+
+We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
@@ -45,27 +50,11 @@ Anthropic’s Economics team is sharing a new model of how AI may affect economi
 
 [Read more](https://www.anthropic.com/institute/econ-scenarios)
 
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Sep 30, 2026[## What work can robots do?](https://www.anthropic.com/research/what-work-can-robots-do)
-
-We built an index of how well today’s robots can perform US job tasks. Robots can already do three-quarters of physical tasks, mostly in limited settings, but are cost-competitive for just 0.3% of them.
-
-[Read more](https://www.anthropic.com/research/what-work-can-robots-do)
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Sep 24, 2026[## Project Swap: What happens when agents trade for us?](https://www.anthropic.com/research/project-swap)
-
-To see what works and what breaks when agents are sent into a market, we made a miniature market of Claudes.
-
-[Read more](https://www.anthropic.com/research/project-swap)
-
 01
 
 /
 
-05
+04
 
 28
 
@@ -73,7 +62,7 @@ ARTICLES
 
 Most recentGrid view
 
-Nov 23, 2026![](https://assets.claude.com/105d9bbc7744153eb45473e80b4918a631c4111c.png?w=1920&q=75&fm=webp&fit=max)
+Nov 23, 2026![](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=1080&q=75&fm=webp&fit=max)
 
 ### [Working with AI](https://www.anthropic.com/research/working-with-ai)
 
@@ -187,7 +176,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-38 posts
+39 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -229,7 +218,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-38 posts
+39 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 

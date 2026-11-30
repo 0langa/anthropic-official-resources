@@ -1,23 +1,23 @@
 {
   "actionable_missing_pages": 0,
   "actionable_population_complete": true,
-  "archived_pages": 5808,
+  "archived_pages": 5817,
   "by_host": {
     "academy.claude.com": {
-      "archived_pages": 893,
-      "discovered_pages": 898
+      "archived_pages": 894,
+      "discovered_pages": 899
     },
     "claude.com": {
-      "archived_pages": 879,
-      "discovered_pages": 888
+      "archived_pages": 880,
+      "discovered_pages": 889
     },
     "code.claude.com": {
       "archived_pages": 272,
       "discovered_pages": 274
     },
     "platform.claude.com": {
-      "archived_pages": 2292,
-      "discovered_pages": 2322
+      "archived_pages": 2299,
+      "discovered_pages": 2329
     },
     "support.claude.com": {
       "archived_pages": 808,
@@ -28,7 +28,7 @@
       "discovered_pages": 676
     }
   },
-  "discovered_pages": 5900,
+  "discovered_pages": 5909,
   "exact_website_replica": false,
   "limitations": [
     "Discovery is the union of public indexes and hyperlinks, not proof that unlinked pages do not exist.",
@@ -679,7 +679,7 @@
   },
   "missing_pages": 92,
   "page_inventory_complete": false,
-  "pages_with_content_notes": 3936,
+  "pages_with_content_notes": 3943,
   "retained_partial_pages": 514,
   "terminal_pages": 92,
   "terminal_statuses": {

@@ -1,7 +1,7 @@
 # Coverage report
 
-Archived pages: **5808**
-Discovered resource pages: **5900**
+Archived pages: **5817**
+Discovered resource pages: **5909**
 Unarchived pages: **92**
 Actionable missing pages: **0**
 Terminal unarchived pages: **92** (blocked 27, gone 41, out of scope 24)
@@ -11,9 +11,9 @@ Archived pages retained with partial quality notes: **514**
 
 | Host | Archived | Discovered |
 | --- | ---: | ---: |
-| academy.claude.com | 893 | 898 |
-| claude.com | 879 | 888 |
+| academy.claude.com | 894 | 899 |
+| claude.com | 880 | 889 |
 | code.claude.com | 272 | 274 |
-| platform.claude.com | 2292 | 2322 |
+| platform.claude.com | 2299 | 2329 |
 | support.claude.com | 808 | 842 |
 | www.anthropic.com | 664 | 676 |
