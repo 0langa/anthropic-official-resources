@@ -1,6 +1,24 @@
 # Release notes
 
+## December 2026
+
+### December 1, 2026
+
+**Time spent in your monthly recap**
+
+The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see **[See your monthly recap](https://support.claude.com/en/articles/15672559-see-your-monthly-recap)**.
+
+**Claude for Apple Watch**
+
+You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by default on Enterprise plans and isn't available in Claude for Intune or to some organizations. For requirements and setup, see **[Use Claude for Apple Watch](https://support.claude.com/en/articles/18637277)**.
+
 ## November 2026
+
+### November 30, 2026
+
+**Projects (beta) for Team and Enterprise plans**
+
+The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects "Keep disabled." For more information, see **[Turn on the new version of projects for your Team or Enterprise organization](https://support.claude.com/en/articles/18672918)**.
 
 ### November 24, 2026
 

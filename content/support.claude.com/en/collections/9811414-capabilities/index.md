@@ -1,6 +1,6 @@
 # Capabilities
 
-10 articles
+11 articles
 
 [Manage project visibility and sharing](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
@@ -21,3 +21,5 @@
 [Use Claude Meetings](https://support.claude.com/en/articles/18325154-use-claude-meetings)
 
 [Set up computer use for Team and Enterprise plans](https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans)
+
+[Turn on the new version of projects for your Team or Enterprise organization](https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization)

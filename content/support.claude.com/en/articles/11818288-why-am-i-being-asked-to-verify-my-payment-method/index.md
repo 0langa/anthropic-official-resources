@@ -2,7 +2,7 @@
 
 If you see the following pop-up when you log in to your Claude account, you’ll need to click the “Verify now” button to verify your payment method:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1631413861/42c3b13d7fc44a11a88ec2b9cd03/AD_4nXeMx8QXpeZZCkfAnVSwx8KZ9n4Vr2rvPdQddyE6ZNxch__F6ZqFs1G4ZmU52Wvb7gRlwRqquTLdw8IQv-gICDyP-MXqiQK_Oe7gX3SKsCKKt2IEpMx4qDeMeeZufMaJfv16XgOH5g?expires=1795876200&amp;signature=39807058cb2b5d82db61c520a34d1b7b6cdb9b4918940bac01f4dd8769cdbce7&amp;req=dSYkF81%2FnolZWPMW1HO4zf7%2BjUHm74bwn6MrEicvimDGid0AvRZEXxERPKVG%0AC3yO1BjpSwd8I7R43Bc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1631413861/42c3b13d7fc44a11a88ec2b9cd03/AD_4nXeMx8QXpeZZCkfAnVSwx8KZ9n4Vr2rvPdQddyE6ZNxch__F6ZqFs1G4ZmU52Wvb7gRlwRqquTLdw8IQv-gICDyP-MXqiQK_Oe7gX3SKsCKKt2IEpMx4qDeMeeZufMaJfv16XgOH5g?expires=1796191200&amp;signature=16d476a680196f5c246e068f0539675e99734089581bcd8bbd0278b9e07b53e8&amp;req=dSYkF81%2FnolZWPMW3nq%2BgfwvR%2BnesGTavL5tU5tbWmBVin14Y%2Bv810WrH7bU%0APYkUQlcY9Nmez7%2BS%2FfoZA5z8u3Q%3D%0A)
 
 ## What happens if I click “Remind me later?”
 

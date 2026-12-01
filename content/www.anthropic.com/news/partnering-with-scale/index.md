@@ -23,7 +23,7 @@ Related articles
 
 [View more](https://www.anthropic.com/search?topic=partnerships)
 
-![](https://assets.claude.com/df9f22e51ec2857161c30f0aa5f7c04eef0a84e0.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/df9f22e51ec2857161c30f0aa5f7c04eef0a84e0.png?w=2560&q=70&fm=webp&fit=max)
 
 We are pleased to announce our partnership with [Scale](https://scale.com/), a leading platform for building, deploying and managing Generative AI applications. Scale customers will now be able to use Claude, our conversational AI assistant based on research into training helpful, honest, and harmless systems.
 

@@ -488,4 +488,4 @@ The handler passes every mod outside the `user` tier to `next(e)`, so a failed c
 * [Plugin security](/docs/en/plugins/security): what any plugin can do on a user's machine, and how to review one before it's installed
 * [Mods overview](/docs/en/plugins/mods/overview): what a mod is and how it compares to hooks, skills, and MCP servers
 * [The order mods run in](/docs/en/plugins/mods/events#the-order-mods-run-in): how `prependPlugins` and `appendPlugins` fit with users' mods
-* [Settings and environment variables](/docs/en/plugins/mods/reference#settings-and-environment-variables): every setting named on this page in one table
+* [Settings reference](/docs/en/settings-reference): scope, type, and default for each settings key

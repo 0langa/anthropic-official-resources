@@ -15,6 +15,7 @@ https://academy.claude.com/collections/k-12
 https://academy.claude.com/collections/new-to-claude
 https://academy.claude.com/collections/nonprofits
 https://academy.claude.com/collections/small-business
+https://academy.claude.com/collections/unified-claude
 https://academy.claude.com/courses
 https://academy.claude.com/courses/ai-capabilities-and-limitations
 https://academy.claude.com/courses/ai-capabilities-and-limitations/badge
@@ -1269,6 +1270,7 @@ https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-
 https://claude.com/resources/articles/claude-platform-compliance-api
 https://claude.com/resources/articles/claude-platform-on-aws
 https://claude.com/resources/articles/claude-powered-artifacts
+https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
 https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes
 https://claude.com/resources/articles/claude-security-public-beta
 https://claude.com/resources/articles/claude-tag-guide-for-startups
@@ -1338,6 +1340,7 @@ https://claude.com/resources/articles/how-anthropic-uses-claude-marketing
 https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale
 https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers
 https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds
+https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds
 https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents
 https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests
 https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code
@@ -1708,6 +1711,7 @@ https://claude.com/resources/webinars/claude-for-marketing-ops-and-analytics
 https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one
 https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy
 https://claude.com/resources/webinars/claude-for-nonprofits-moving-your-workflow-beyond-chat
+https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex
 https://claude.com/resources/webinars/claude-for-work-research-google-integration
 https://claude.com/resources/webinars/claude-in-excel-and-powerpoint
 https://claude.com/resources/webinars/claude-in-microsoft-foundry-building-agents-for-production
@@ -1738,6 +1742,7 @@ https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-a
 https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-emea-rebroadcast
 https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-three-paths-to-production
 https://claude.com/resources/webinars/evals-for-ai-agents-how-product-builders-get-the-most-out-of-every-new-model
+https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc
 https://claude.com/resources/webinars/future-of-ai-at-work-introducing-cowork
 https://claude.com/resources/webinars/future-of-ai-coding-mcp-vs-code
 https://claude.com/resources/webinars/getting-started-with-claude-design
@@ -2260,6 +2265,7 @@ https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=curl
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=curl
+https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=http
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=curl
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools
@@ -2282,6 +2288,7 @@ https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=curl
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=curl
+https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=http
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools?sdk_languages=curl
 https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools?sdk_languages=http
@@ -2460,6 +2467,16 @@ https://platform.claude.com/docs/en/api/beta/agents/retrieve
 https://platform.claude.com/docs/en/api/beta/agents/update
 https://platform.claude.com/docs/en/api/beta/agents/versions
 https://platform.claude.com/docs/en/api/beta/agents/versions/list
+https://platform.claude.com/docs/en/api/beta/compliance
+https://platform.claude.com/docs/en/api/beta/compliance/review
+https://platform.claude.com/docs/en/api/beta/compliance/review/cases
+https://platform.claude.com/docs/en/api/beta/compliance/review/cases/list
+https://platform.claude.com/docs/en/api/beta/compliance/review/cases/respond
+https://platform.claude.com/docs/en/api/beta/compliance/review/cases/retrieve
+https://platform.claude.com/docs/en/api/beta/compliance/review/items
+https://platform.claude.com/docs/en/api/beta/compliance/review/items/retrieve
+https://platform.claude.com/docs/en/api/beta/compliance/review/notices
+https://platform.claude.com/docs/en/api/beta/compliance/review/notices/list
 https://platform.claude.com/docs/en/api/beta/deployment_runs
 https://platform.claude.com/docs/en/api/beta/deployment_runs/list
 https://platform.claude.com/docs/en/api/beta/deployment_runs/list?sdk_languages=curl
@@ -2707,6 +2724,12 @@ https://platform.claude.com/docs/en/api/beta/organization/plugins/versions/creat
 https://platform.claude.com/docs/en/api/beta/organization/plugins/versions/download
 https://platform.claude.com/docs/en/api/beta/organization/plugins/versions/list
 https://platform.claude.com/docs/en/api/beta/organization/plugins/versions/retrieve
+https://platform.claude.com/docs/en/api/beta/organization/providers
+https://platform.claude.com/docs/en/api/beta/organization/providers/google
+https://platform.claude.com/docs/en/api/beta/organization/providers/google/projects
+https://platform.claude.com/docs/en/api/beta/organization/providers/google/projects/data_controls
+https://platform.claude.com/docs/en/api/beta/organization/providers/google/projects/data_controls/retrieve
+https://platform.claude.com/docs/en/api/beta/organization/providers/google/projects/data_controls/update
 https://platform.claude.com/docs/en/api/beta/organization/rate_limits
 https://platform.claude.com/docs/en/api/beta/organization/rate_limits/list
 https://platform.claude.com/docs/en/api/beta/organization/rbac_groups
@@ -2906,6 +2929,11 @@ https://platform.claude.com/docs/en/api/beta/user_profiles/create
 https://platform.claude.com/docs/en/api/beta/user_profiles/create_enrollment_url
 https://platform.claude.com/docs/en/api/beta/user_profiles/delete
 https://platform.claude.com/docs/en/api/beta/user_profiles/list
+https://platform.claude.com/docs/en/api/beta/user_profiles/providers
+https://platform.claude.com/docs/en/api/beta/user_profiles/providers/google
+https://platform.claude.com/docs/en/api/beta/user_profiles/providers/google/data_controls
+https://platform.claude.com/docs/en/api/beta/user_profiles/providers/google/data_controls/retrieve
+https://platform.claude.com/docs/en/api/beta/user_profiles/providers/google/data_controls/update
 https://platform.claude.com/docs/en/api/beta/user_profiles/retrieve
 https://platform.claude.com/docs/en/api/beta/user_profiles/update
 https://platform.claude.com/docs/en/api/beta/user_profiles?sdk_languages=curl
@@ -3825,6 +3853,7 @@ https://platform.claude.com/docs/en/build-with-claude/batch-processing?sdk_langu
 https://platform.claude.com/docs/en/build-with-claude/batch-processing?sdk_languages=http
 https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics
 https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics?sdk_languages=curl
+https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics?sdk_languages=http
 https://platform.claude.com/docs/en/build-with-claude/citations
 https://platform.claude.com/docs/en/build-with-claude/citations?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-code-analytics-api
@@ -5025,6 +5054,11 @@ https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and
 https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector
 https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label
 https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization
+https://support.claude.com/en/articles/18637277
+https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch
+https://support.claude.com/en/articles/18672918
+https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization
+https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer
@@ -5827,6 +5861,7 @@ https://www.anthropic.com/research/riemann-zeta
 https://www.anthropic.com/research/sabotage-evaluations
 https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data
 https://www.anthropic.com/research/self-replicating-ai
+https://www.anthropic.com/research/server-firmware-vulnerability
 https://www.anthropic.com/research/shade-arena-sabotage-monitoring
 https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training
 https://www.anthropic.com/research/small-samples-poison

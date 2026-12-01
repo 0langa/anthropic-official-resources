@@ -33,7 +33,7 @@ Here, we explain what we’re doing to help Claude meet the mark ahead of the US
 
 When people ask Claude about political topics, they should get comprehensive, accurate, and balanced responses—responses that help them reach their own conclusions rather than steer them toward a particular viewpoint. That’s why we train Claude to treat different political viewpoints with equal depth, engagement, and analytical rigor—a principle set out in [Claude’s constitution](https://www.anthropic.com/constitution)[.](https://www.anthropic.com/news/political-even-handedness) This is built into the model through character training (where we reward the model for producing responses that reflect a set of values and traits), and then reinforced through our [system prompts](https://platform.claude.com/docs/en/release-notes/system-prompts), which carry explicit instructions on political neutrality into every conversation on Claude.ai. (You can read more about this process in our [previous post](https://www.anthropic.com/news/political-even-handedness) about political bias.)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FRnOWJoHU_NY%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FRnOWJoHU_NY%2Fmaxresdefault.jpg&w=2560&q=75)
 
 Explainer video: Political bias in AI models.
 
@@ -57,7 +57,7 @@ When people come to Claude for information, we want Claude to share the facts, a
 
 One way we help Claude do this is through election banners, which we first launched in 2024, ahead of major elections in the US and elsewhere around the world. When users ask about voter registration, polling locations, election dates, or ballot information on Claude.ai, Claude displays an election banner pointing them to trusted sources. In this year’s US midterm elections, our banner will direct users to TurboVote, a nonpartisan resource from [Democracy Works](https://www.democracy.works/) that provides reliable, real-time information about those topics. We’ll implement a similar banner for Brazil’s elections later this year and will look to expand this feature to elections elsewhere in the future.
 
-![](https://assets.claude.com/5d74d5f1d336ad5317b0474b41830da4a581eca2.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/5d74d5f1d336ad5317b0474b41830da4a581eca2.png?w=2560&q=70&fm=webp&fit=max)
 
 Claude's election banner directing users to TurboVote, a nonpartisan voter resource from Democracy Works.
 

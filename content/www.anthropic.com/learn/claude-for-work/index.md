@@ -4,13 +4,13 @@ Resources for working with Claude in your organization. Learn the everyday tools
 
 ## Start here
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-it98jcz1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nkhyzydu.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-khg817wt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h1zlg9b3.png)
 
-### Get started in Claude Cowork in three steps
+### Getting started with Claude
 
-The three setup steps before your first task: open Claude, run the guided setup, and point Cowork at where the work lives.
+What Claude can do, how to write your first prompt, and how to set up a task with your own files and tools.
 
-·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)[![](https://academy.claude.com/assets/v1/thumbnail.light-bihkt81p.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iz3gsf7e.png)
+·Tutorial·5 min](https://academy.claude.com/tutorials/getting-started-with-claude)[![](https://academy.claude.com/assets/v1/thumbnail.light-bihkt81p.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iz3gsf7e.png)
 
 ### Navigating the Claude desktop app
 
@@ -30,15 +30,32 @@ What each Claude model is for, which one to start with, and how to tell when a d
 
 Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
 
-·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)[### Introduction to Claude Cowork
-
-Delegate multi-step work to Claude in Cowork: set up workspaces, give context, run task loops, and use plugins for research, documents, and browser tasks.
-
-·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-cowork)[### AI Fluency: Framework and foundations
+·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)[### AI Fluency: Framework and foundations
 
 Learn to collaborate with AI effectively, efficiently, ethically, and safely using the 4D framework: Delegation, Description, Discernment, and Diligence.
 
 ·Course·14 lessons · 1 quiz·4 hr](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+
+## Work smarter with Claude
+
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Intro to ProjectsTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/intro-to-projects)
+- [Making slides and presentations with ClaudeTutorial10 min
+
+  ·Tutorial·10 min](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
+
+## Claude Tag
+
+- [Best practices for using Claude TagTutorial10 min
+
+  ·Tutorial·10 min](https://academy.claude.com/tutorials/best-practices-using-claude-tag)
+- [Tasks to try with Claude Tag in your workspaceTutorial9 min
+
+  ·Tutorial·9 min](https://academy.claude.com/tutorials/tasks-to-try-with-claude-tag-in-your-workspace)
 
 ## Hand whole tasks to Claude
 
@@ -114,27 +131,6 @@ Plain-English answers over your wiki, code, and warehouse.
 
 ·Use case·Engineering·10 min](https://academy.claude.com/use-cases/ask-the-company)
 
-## Work smarter with Claude
-
-- [Customize ClaudeTutorial7 min
-
-  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
-- [Intro to ProjectsTutorial7 min
-
-  ·Tutorial·7 min](https://academy.claude.com/tutorials/intro-to-projects)
-- [Making slides and presentations with ClaudeTutorial10 min
-
-  ·Tutorial·10 min](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
-
-## Claude Tag
-
-- [Best practices for using Claude TagTutorial10 min
-
-  ·Tutorial·10 min](https://academy.claude.com/tutorials/best-practices-using-claude-tag)
-- [Tasks to try with Claude Tag in your workspaceTutorial9 min
-
-  ·Tutorial·9 min](https://academy.claude.com/tutorials/tasks-to-try-with-claude-tag-in-your-workspace)
-
 ## Get your team up and running
 
 - [Claude Enterprise Administrator GuideTutorial20 min
@@ -149,4 +145,4 @@ Plain-English answers over your wiki, code, and warehouse.
 
 ## More resources
 
-[Claude for teams claude.com (opens in new tab)](https://claude.com/team)[Claude for Enterprise claude.com (opens in new tab)](https://claude.com/enterprise)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Claude Cowork for EnterpriseFor organizations that still have separate Chat and Cowork.](https://academy.claude.com/products/cowork)[Claude for teams claude.com (opens in new tab)](https://claude.com/team)[Claude for Enterprise claude.com (opens in new tab)](https://claude.com/enterprise)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

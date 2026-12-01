@@ -1,6 +1,6 @@
 # Claude for iOS
 
-6 articles
+7 articles
 
 [Install Claude for iOS](https://support.claude.com/en/articles/9266462-install-claude-for-ios)
 
@@ -13,3 +13,5 @@
 [How to update Claude for iOS](https://support.claude.com/en/articles/11825384-how-to-update-claude-for-ios)
 
 [Use Claude with iOS apps](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps)
+
+[Use Claude for Apple Watch](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)

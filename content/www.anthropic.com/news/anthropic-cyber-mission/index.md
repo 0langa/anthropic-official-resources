@@ -2,7 +2,7 @@
 
 # Introducing the Anthropic Cyber Mission
 
-![Introducing the Anthropic Cyber Mission](https://assets.claude.com/dc62b3885d258ed430160bc86bec81649869701c.jpg?w=1920&q=75&fm=webp&fit=max)
+![Introducing the Anthropic Cyber Mission](https://assets.claude.com/dc62b3885d258ed430160bc86bec81649869701c.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 8, 2026
@@ -50,7 +50,7 @@ This work is underway. Several partners are currently working with Claude to fix
 
 If your company builds security products or services for critical infrastructure, you can [register your interest here](http://claude.com/form/critical-infrastructure-defense-program-interest).
 
-![Rockwell Automation logo](https://assets.claude.com/b5b302afe2b6445df7cfd07b59a520739faae688.png?w=3840&q=75&fm=webp&fit=max)
+![Rockwell Automation logo](https://assets.claude.com/b5b302afe2b6445df7cfd07b59a520739faae688.png?w=384&q=70&fm=webp&fit=max)
 
 > “As AI continues to advance, it presents an important opportunity to strengthen cybersecurity across critical infrastructure, provided it is applied responsibly, validated rigorously, and deployed with safety and reliability at the forefront. We are pleased to contribute our operational technology and industrial cybersecurity expertise to help develop practical approaches for applying AI in ways that strengthen the resilience of the infrastructure society depends on every day.”
 
@@ -66,7 +66,7 @@ Harshul Joshi
 
 Partner, US OT/ICS Security Lead, Cyber Data and Tech Risk, PwC
 
-![Palo Alto Networks logo](https://assets.claude.com/c052b975e699b0755c9f88db2252aa7db240b0d0.png?w=1920&q=75&fm=webp&fit=max)
+![Palo Alto Networks logo](https://assets.claude.com/c052b975e699b0755c9f88db2252aa7db240b0d0.png?w=256&q=70&fm=webp&fit=max)
 
 > “Threat actors are using AI to find and exploit exposures at machine speed. By combining Unit 42 threat intelligence and operational expertise with Anthropic’s frontier models, we’re helping operators defend against adversaries looking to attack and disrupt essential services. Together, we are giving defenders the speed and precision needed to close attack paths before exposure becomes impact.”
 
@@ -74,7 +74,7 @@ Sam Rubin
 
 Senior Vice President, Unit 42, Palo Alto Networks
 
-![Nozomi Networks logo](https://assets.claude.com/5b0d738fdb3c3f953d71ee17e6bbd0767e0df033.png?w=1200&q=75&fm=webp&fit=max)
+![Nozomi Networks logo](https://assets.claude.com/5b0d738fdb3c3f953d71ee17e6bbd0767e0df033.png?w=256&q=70&fm=webp&fit=max)
 
 > “Frontier AI is evolving faster than any single organization can track alone. That’s why the Critical Infrastructure Defense Program matters. It brings together the people who understand these environments with the frontier capabilities now available to defend them. We’re proud to contribute our experience and to learn alongside the other partners working to protect the systems the world depends on.”
 
@@ -82,7 +82,7 @@ Moreno Carullo
 
 Co-Founder and CTO, Nozomi Networks
 
-![Insane Cyber logo](https://assets.claude.com/08be730878b246c3b0a2c692c616628d9cee3bb4.png?w=384&q=75&fm=webp&fit=max)
+![Insane Cyber logo](https://assets.claude.com/08be730878b246c3b0a2c692c616628d9cee3bb4.png?w=256&q=70&fm=webp&fit=max)
 
 > “The sites that need protection most, like remote substations, offshore platforms, and air-gapped plants, are exactly where traditional tools can’t reach and specialists can’t be. What no one had solved was the hours: more data than any team can work through, at more sites than any team can staff. Claude closes that gap, so our analysts and our customers’ operators spend their time on the judgment calls that keep critical systems running safely.”
 
@@ -90,7 +90,7 @@ Dan Gunter
 
 CEO and Founder, Insane Cyber
 
-![Dragos logo](https://assets.claude.com/dd61d3e23965231388efb33f23a4d26c2b8f8e19.png?w=2048&q=75&fm=webp&fit=max)
+![Dragos logo](https://assets.claude.com/dd61d3e23965231388efb33f23a4d26c2b8f8e19.png?w=256&q=70&fm=webp&fit=max)
 
 > “Critical infrastructure and the people who depend on it benefit when the vendor community shares what they learn about the opportunities and challenges that AI presents to operational environments, rather than keeping that knowledge in silos. Joining Anthropic's Critical Infrastructure Defense Program is one of the ways we help align frontier AI to a collective defense strategy built around the realities of the operational technology (OT) that keeps the lights on, water safe, and transportation running.”
 
@@ -98,7 +98,7 @@ Jon Lavender
 
 Chief Technology Officer, Dragos
 
-![CrowdStrike logo](https://assets.claude.com/76c53a925387c279bbbe26e9deab307b85095b5c.png?w=1920&q=75&fm=webp&fit=max)
+![CrowdStrike logo](https://assets.claude.com/76c53a925387c279bbbe26e9deab307b85095b5c.png?w=384&q=70&fm=webp&fit=max)
 
 > “Critical infrastructure is where cyber risk becomes real-world risk. As adversaries use AI to move faster and operate at greater scale, critical infrastructure facing machine-speed threats requires machine-speed defense. By bringing CrowdStrike’s deep security context and expertise together with Anthropic’s frontier AI expertise, we can put a greater advantage in the hands of critical infrastructure defenders.”
 
@@ -106,7 +106,7 @@ Daniel Bernard
 
 Chief Business Officer, CrowdStrike
 
-![Hitachi, Ltd. logo](https://assets.claude.com/725713983720f6f6ef335910412d7b133a33632a.png?w=3840&q=75&fm=webp&fit=max)
+![Hitachi, Ltd. logo](https://assets.claude.com/725713983720f6f6ef335910412d7b133a33632a.png?w=256&q=70&fm=webp&fit=max)
 
 > “Amid the rapid evolution of AI and the increasing sophistication and speed of cyber threats, ensuring cybersecurity in OT environments that support social infrastructure has become one of the highest priorities facing society today. Through participation in this program, we look forward to collaborating with Anthropic and fellow partners to further enhance cyber resilience for critical infrastructure.”
 
@@ -114,7 +114,7 @@ Hiroaki Koiwa
 
 Head of Cyber CoE, AI & Software Services Business Unit, Hitachi, Ltd.
 
-![Deloitte & Touche LLP logo](https://assets.claude.com/22857317c8e8d0c1cd3f6d00b8c10a85796df710.png?w=1920&q=75&fm=webp&fit=max)
+![Deloitte & Touche LLP logo](https://assets.claude.com/22857317c8e8d0c1cd3f6d00b8c10a85796df710.png?w=256&q=70&fm=webp&fit=max)
 
 > “As AI accelerates, critical infrastructure operators need solutions that address security vulnerabilities at machine speed. Together with Anthropic, Deloitte is helping provide these enterprises with the enablement needed to close security gaps and strengthen resilience, moving at pace with the realities of frontier AI.”
 
@@ -130,7 +130,7 @@ Andrew Turner
 
 President of Commercial Cyber, Booz Allen
 
-![Accenture logo](https://assets.claude.com/8cf3e7a12583cce3f9afe1f1081619045776d449.png?w=3840&q=75&fm=webp&fit=max)
+![Accenture logo](https://assets.claude.com/8cf3e7a12583cce3f9afe1f1081619045776d449.png?w=256&q=70&fm=webp&fit=max)
 
 > “Organizations that keep our power on, medicine safe, food supply secure, and communications running face some of the most consequential cyber risks in the world. Accenture is committed to bringing our deep OT security expertise to the organizations that protect the critical infrastructure communities depend on every day. This partnership will help put AI-powered defense in the hands of those who need it most.”
 

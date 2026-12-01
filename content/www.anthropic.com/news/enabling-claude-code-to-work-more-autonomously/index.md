@@ -32,13 +32,13 @@ We’re introducing several upgrades to [Claude Code](https://claude.com/product
 
 We’re introducing a [native VS Code extension](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) in beta that brings Claude Code directly into your IDE. You can now see Claude’s changes in real-time through a dedicated sidebar panel with inline diffs. The extension provides a richer, graphical Claude Code experience for users who prefer to work in IDEs over terminals.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FIpFG_K-1xog%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FIpFG_K-1xog%2Fmaxresdefault.jpg&w=2560&q=75)
 
 #### Enhanced terminal experience
 
 We’ve also refreshed Claude Code’s terminal interface. The updated interface features improved status visibility and searchable prompt history (Ctrl+r), making it easier to reuse or edit previous prompts.
 
-![An image of the new Claude Code terminal UX](https://assets.claude.com/3613f360926fae004521197488623465eb0cd751.png?w=3840&q=75&fm=webp&fit=max)
+![An image of the new Claude Code terminal UX](https://assets.claude.com/3613f360926fae004521197488623465eb0cd751.png?w=2560&q=70&fm=webp&fit=max)
 
 #### Claude Agent SDK
 
@@ -46,7 +46,7 @@ For teams who want to create custom agentic experiences, the Claude Agent SDK (f
 
 Developers are [already building agents](https://anthropic.com/engineering/building-agents-with-the-claude-agent-sdk) for a broad range use cases with the SDK, including financial compliance agents, cybersecurity agents, and code debugging agents.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FOZ-aLrJ0oVg%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FOZ-aLrJ0oVg%2Fmaxresdefault.jpg&w=2560&q=75)
 
 ### Execute long-running tasks with confidence
 

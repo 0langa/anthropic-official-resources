@@ -52,7 +52,7 @@ These require signing in with a claude.ai account and are not reachable with an 
 * [Claude Approvals](/docs/en/approvals): Team and Enterprise plans
 * [Remote Control](/docs/en/remote-control)
 * [Chrome extension](/docs/en/chrome)
-* [Computer use](/docs/en/computer-use): Pro, Max, and Ultra plans
+* [Computer use](/docs/en/computer-use)
 * [Artifacts](/docs/en/artifacts): Pro, Max, Ultra, Team, and Enterprise plans
 * [Voice dictation](/docs/en/voice-dictation)
 
@@ -91,7 +91,7 @@ These features work in the local CLI but depend on a server-side capability that
     <tr>
       <td>[Fast mode](/docs/en/fast-mode)</td>
       <td>✓ ([Owner-enabled](/docs/en/fast-mode#enable-fast-mode-for-your-organization) on Team and Enterprise)</td>
-      <td>✓ (Opus 5 and 4.8 need provisioning)</td>
+      <td>✓ (Opus 5 needs provisioning)</td>
       <td>✗</td>
       <td>✗</td>
       <td>✗</td>
@@ -320,7 +320,7 @@ Each tab lists what is unavailable or partially supported on that provider, with
 >
 > **Not available:** all [features that require a Claude subscription](#features-that-require-a-claude-subscription).
 >
-> Everything in [CLI capabilities that vary by provider](#cli-capabilities-that-vary-by-provider) is available, except that [fast mode](/docs/en/fast-mode) with Claude Opus 5 or Claude Opus 4.8 requires [provisioned access](/docs/en/fast-mode#enable-fast-mode-for-your-organization). [Server-managed settings](/docs/en/server-managed-settings) that you configure in a claude.ai Team or Enterprise organization don't reach a session that authenticates with a Console API key. See [Platform availability](/docs/en/server-managed-settings#platform-availability) for how to cover those sessions.
+> Everything in [CLI capabilities that vary by provider](#cli-capabilities-that-vary-by-provider) is available, except that [fast mode](/docs/en/fast-mode) with Claude Opus 5 requires [provisioned access](/docs/en/fast-mode#enable-fast-mode-for-your-organization). [Server-managed settings](/docs/en/server-managed-settings) that you configure in a claude.ai Team or Enterprise organization don't reach a session that authenticates with a Console API key. See [Platform availability](/docs/en/server-managed-settings#platform-availability) for how to cover those sessions.
 >
 > **Partial support:**
 >
@@ -339,8 +339,8 @@ In Enterprise organizations with the [HIPAA configuration](/docs/en/hipaa-setup)
 | [Remote Control](/docs/en/remote-control) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Channels](/docs/en/channels) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Skills from MCP servers](/docs/en/mcp#requirements-for-skills-from-mcp-servers) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
-| [Computer use](/docs/en/computer-use) | ✓ | ✓ | ✓ | ✗ | ✗ |
-| Dispatch ([Desktop](/docs/en/desktop#sessions-from-dispatch)) | Not available to new users | Not available to new users | Not available to new users | ✗ | ✗ |
+| Computer use ([CLI](/docs/en/computer-use)) | ✓ | ✓ | ✓ | Owner-enabled, rolling out | Owner-enabled, rolling out |
+| Dispatch ([Desktop](/docs/en/desktop#sessions-from-dispatch)) | Not available to new users | Not available to new users | Not available to new users | Not available to new users | Not available to new users |
 | [Code Review](/docs/en/code-review) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [PR Steward](/docs/en/pr-steward) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [Claude Approvals](/docs/en/approvals) | ✗ | ✗ | ✗ | ✓ | ✓ |

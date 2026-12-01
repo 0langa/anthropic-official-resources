@@ -5,11 +5,11 @@ Call the mods API from a Claude Code mod to add commands and tools, call a model
 
 The mods API is the set of methods a mod calls to act: add commands and tools, call a model, run work between events, and reach the file system, processes, and the network. Every hook receives it as its first argument, `$`, with the methods grouped in namespaces such as `$.ui` and `$.fs`. [Events](/docs/en/plugins/mods/events) decide when a hook runs, and the mods API is what the hook calls once it does.
 
-Build your [first mod](/docs/en/plugins/mods/create) before you start here. For every method, see [mods API methods](/docs/en/plugins/mods/reference#mods-api-methods) or read [the types for your build](/docs/en/plugins/mods/create#get-the-types-for-your-build).
+Build your [first mod](/docs/en/plugins/mods/create) before you start here. For every method, see the [type declarations](/docs/en/plugins/mods/reference#look-up).
 
 ## Add a command or a tool
 
-A mod can add a command for the user to run and a tool for Claude to call. Register both in a [`session.start`](/docs/en/plugins/mods/reference#session) hook. Claude Code waits for that hook before the first prompt, so what you register is available from the first turn.
+A mod can add a command for the user to run and a tool for Claude to call. Register both in a `session.start` hook. Claude Code waits for that hook before the first prompt, so what you register is available from the first turn.
 
 ### Add a command
 
@@ -259,7 +259,7 @@ When a background job finds something that needs Claude's attention, it can star
 
 ### Stop background work
 
-Timers stop after the module reloads. For long-running work inside a hook, [`next.signal`](/docs/en/plugins/mods/reference#the-hook-function) is an `AbortSignal` that aborts when the event your hook is handling is abandoned, for example when the user interrupts. Pass it to anything long-running.
+Timers stop after the module reloads. For long-running work inside a hook, `next.signal` is an `AbortSignal` that aborts when the event your hook is handling is abandoned, for example when the user interrupts. Pass it to anything long-running.
 
 ### Calls and background work after the user interrupts a turn
 
@@ -462,4 +462,4 @@ For `key`, pass the exact name of one top-level key, not a dotted path into a ne
 * [React to events](/docs/en/plugins/mods/events): hook tool calls, prompts, and turns
 * [Draw in the interface](/docs/en/plugins/mods/interface): show what your mod collects in a pane or above the prompt
 * [Test a mod](/docs/en/plugins/mods/test): stub any of these calls in a test
-* [Mods reference](/docs/en/plugins/mods/reference): events, mods API methods, and limits
+* [Mods reference](/docs/en/plugins/mods/reference): where to look up a method, and the limits

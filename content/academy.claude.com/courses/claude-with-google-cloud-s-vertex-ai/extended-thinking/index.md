@@ -99,14 +99,21 @@ if thinking:
 
 ## Testing Redacted Responses[](https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai/extended-thinking)
 
-During development, you may want to test how your application handles redacted thinking blocks. You can force Claude to return a redacted response by including this special trigger string in your message:
+During development, you may want to test how your application handles redacted thinking blocks. To do that, add a sample redacted block to a real response, then check that your code still runs:
+
+python
 
 ```
-TRIGGER_REDACTED_THINKING_46C9A13E193C177646C7398A98432ECCCE4C1253D5E2D82641AC0E52CC2876CB
+from anthropic.types import RedactedThinkingBlock
+
+messages = []
+add_user_message(messages, "Write a one paragraph guide to recursion")
+
+response = chat(messages, thinking=True)
+response.content.insert(0, RedactedThinkingBlock(type="redacted_thinking", data="test"))
+print(text_from_message(response))
 ```
 
-
-
-This ensures your error handling works correctly when encountering redacted content in production.
+The block's `data` is made up, so don't send this response back to Claude.
 
 Was this helpful?

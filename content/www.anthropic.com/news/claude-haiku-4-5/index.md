@@ -30,13 +30,13 @@ Claude Haiku 4.5, our latest small model, is available today to all users.
 
 What was recently at the frontier is now cheaper and faster. Five months ago, Claude Sonnet 4 was a state-of-the-art model. Today, Claude Haiku 4.5 gives you similar levels of coding performance but at one-third the cost and more than twice the speed.
 
-![Chart comparing frontier models on SWE-bench Verified which measures performance on real-world coding tasks](https://assets.claude.com/1a27d7a85f953c5a0577dc19b507d6e1b93444d5.png?w=3840&q=75&fm=webp&fit=max)
+![Chart comparing frontier models on SWE-bench Verified which measures performance on real-world coding tasks](https://assets.claude.com/1a27d7a85f953c5a0577dc19b507d6e1b93444d5.png?w=2560&q=70&fm=webp&fit=max)
 
 Claude Haiku 4.5 even surpasses Claude Sonnet 4 at certain tasks, like using computers. These advances make applications like [Claude for Chrome](http://claude.ai/chrome) faster and more useful than ever before.
 
 Users who rely on AI for real-time, low-latency tasks like chat assistants, customer service agents, or pair programming will appreciate Haiku 4.5’s combination of high intelligence and remarkable speed. And users of Claude Code will find that Haiku 4.5 makes the coding experience—from multiple-agent projects to rapid prototyping—markedly more responsive.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FccQSHQ3VGIc%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FccQSHQ3VGIc%2Fmaxresdefault.jpg&w=2560&q=75)
 
 Claude Sonnet 4.5, released [two weeks ago](https://www.anthropic.com/news/claude-sonnet-4-5), remains our frontier model and the best coding model in the world. Claude Haiku 4.5 gives users a new option for when they want near-frontier performance with much greater cost-efficiency. It also opens up new ways of using our models together. For example, Sonnet 4.5 can break down a complex problem into multi-step plans, then orchestrate a team of multiple Haiku 4.5s to complete subtasks in parallel.
 
@@ -44,7 +44,7 @@ Claude Haiku 4.5 is available everywhere today. If you’re a developer, simply 
 
 ### Benchmarks
 
-![Comparison table of frontier models across popular benchmarks](https://assets.claude.com/029af67124b67bdf0b50691a8921b46252c023d2.png?w=3840&q=75&fm=webp&fit=max)
+![Comparison table of frontier models across popular benchmarks](https://assets.claude.com/029af67124b67bdf0b50691a8921b46252c023d2.png?w=2560&q=70&fm=webp&fit=max)
 
 Claude Haiku 4.5 is one of our most powerful models to date. See footnotes for methodology.
 

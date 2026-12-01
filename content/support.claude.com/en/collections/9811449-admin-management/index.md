@@ -1,6 +1,6 @@
 # Admin management
 
-36 articles
+37 articles
 
 [Set an internal help contact for your organization](https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization)
 
@@ -73,3 +73,5 @@
 [Compare cloud providers](https://support.claude.com/en/articles/18466110-compare-cloud-providers)
 
 [Manage Anthropic email updates for your organization members](https://support.claude.com/en/articles/18520573-manage-anthropic-email-updates-for-your-organization-members)
+
+[Manage Claude in Academy for your organization](https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization)

@@ -24,7 +24,7 @@ Claude Fable 5 has [a wide lead over our other models on long, complex tasks](ht
 
 ## Decide when to use Claude Fable 5
 
-Claude Fable 5 isn’t the default model in Claude Cowork; you need to select it. As of the time of publication, the default is Claude Sonnet 5, and it is the right choice for everyday tasks you yourself would handle in quick passes. Claude Opus is a dependable choice for deep work with a clear shape, where you know what the end result looks like. Claude Fable 5 is for the projects that feel the most complex or ambiguous, and may have been out of reach for prior models. It spends more time thinking and more of your usage limits, but that may be worth it on work that’s time-consuming or costly to get wrong. We recommend that you reserve Claude Fable 5 for your most important work, especially jobs that use multiple tools and require a series of judgment calls.
+Claude Fable 5 isn’t the default model in Claude Cowork; you need to select it. As of the time of publication, the default is Claude Sonnet 5, and it is the right choice for everyday tasks you yourself would handle in quick passes. Claude Opus is [a dependable choice for deep work with a clear shape](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work), where you know what the end result looks like. Claude Fable 5 is for the projects that feel the most complex or ambiguous, and may have been out of reach for prior models. It spends more time thinking and more of your usage limits, but that may be worth it on work that’s time-consuming or costly to get wrong. We recommend that you reserve Claude Fable 5 for your most important work, especially jobs that use multiple tools and require a series of judgment calls.
 
 You can further tune your choice with Claude’s effort setting. At higher effort, Claude Fable 5 plans more before it kicks off a job and checks in more throughout its run. Keep effort higher for complex or multi-step projects you expect Claude to complete from beginning to end. At lower effort, you’ll get a faster response, while still taking advantage of Claude Fable 5 intelligence. Consider using it for tasks that still need frontier judgement, but not deep explorations, such as agentic runs made of many easy steps or work where the result is easy for Claude to check. In our testing, Claude Fable 5 at lower effort often matched or exceeded the performance of earlier models at their highest effort levels. For a more detailed look under the hood, we explain how [model choice and effort interact in Claude Code](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code).
 
@@ -105,7 +105,15 @@ Get started with [Claude Cowork](https://support.claude.com/en/articles/13345190
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 23, 2026
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
 
 ### The enterprise guide to securing coding agents
 
@@ -127,13 +135,7 @@ How end-to-end, property and differential tests let coding agents verify their w
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)[ArticleNov 13, 2026
-
-### Building always-on agents
-
-Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
-
-Claude Platform](https://claude.com/resources/articles/building-always-on-agents)
+(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
 
 ## Transform how your organization operates with Claude
 

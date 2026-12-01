@@ -8,13 +8,11 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
-[ArticleNov 10, 2026
+[ArticleNov 23, 2026
 
-### Your apps can now open in Claude, and Claude can work in them
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
 
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
 [ArticleNov 10, 2026
 
@@ -40,23 +38,19 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
 
-### Turn artifacts into Mac and Windows apps
+### Claude projects are now in beta on Team and Enterprise plans
 
-Open the artifacts you use every day like any other app, and let them do more on your computer
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
-Claude apps](https://claude.com/resources/articles/install-as-app)
+[ArticleNov 23, 2026
 
-[ArticleNov 10, 2026
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
 
-### Your apps can now open in Claude, and Claude can work in them
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
-
-Featured resource 1 of 5: Your apps can now open in Claude, and Claude can work in them
+Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
 
 Advanced filters(1)
 

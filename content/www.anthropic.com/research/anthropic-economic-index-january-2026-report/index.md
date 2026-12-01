@@ -4,7 +4,7 @@
 
 [Download PDF](https://assets.claude.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf)
 
-![Anthropic Economic Index report: Economic primitives](https://assets.claude.com/7d225239559faef1a30da44dda6ff98e145001c0.jpg?w=1920&q=75&fm=webp&fit=max)
+![Anthropic Economic Index report: Economic primitives](https://assets.claude.com/7d225239559faef1a30da44dda6ff98e145001c0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jan 15, 2026
@@ -89,17 +89,17 @@ In this chapter we analyze how Claude usage and diffusion patterns changed from 
 
 ### Shifting patterns of usage across tasks and associated occupations
 
-Even though frontier LLMs have an impressive range of capabilities relevant to every facet of the modern economy, Claude usage remains very concentrated among a small number of tasks. As compared to nearly one year ago, consumer usage on [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce) is modestly more concentrated: The share of conversations assigned to the ten most prevalent O\*NET tasks was 24% in November 2025, 1pp higher than in August and up from 21% in January 2025. The most prevalent task in November 2025—modifying software to correct errors—alone represented 6% of usage.
+Even though frontier LLMs have an impressive range of capabilities relevant to every facet of the modern economy, Claude usage remains very concentrated among a small number of tasks. As compared to nearly one year ago, consumer usage on [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de) is modestly more concentrated: The share of conversations assigned to the ten most prevalent O\*NET tasks was 24% in November 2025, 1pp higher than in August and up from 21% in January 2025. The most prevalent task in November 2025—modifying software to correct errors—alone represented 6% of usage.
 
-In our last Anthropic Economic Index Report we began tracking business adoption patterns by studying Claude usage among 1P API customers. The ten most common tasks grew from 28% of API records in August to 32% in November. Rising concentration among a small set of tasks suggests the highest-value applications continue to generate outsized economic value even as models have become more capable at a wider range of tasks. As with [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce) the most common task among API customers was modifying software to correct errors, which accounted for one in ten records.
+In our last Anthropic Economic Index Report we began tracking business adoption patterns by studying Claude usage among 1P API customers. The ten most common tasks grew from 28% of API records in August to 32% in November. Rising concentration among a small set of tasks suggests the highest-value applications continue to generate outsized economic value even as models have become more capable at a wider range of tasks. As with [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de) the most common task among API customers was modifying software to correct errors, which accounted for one in ten records.
 
-![Figure 1.1: Usage shares among top 10 tasks over time by platform, Claude.ai and 1P API.](https://assets.claude.com/3ac68d3e69e15d38876c4ef0012b1d8c5befa921.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.1: Usage shares among top 10 tasks over time by platform, Claude.ai and 1P API.](https://assets.claude.com/3ac68d3e69e15d38876c4ef0012b1d8c5befa921.png?w=2560&q=70&fm=webp&fit=max)
 
 **Usage shares among top 10 tasks over time by platform, Claude.ai and 1P API.**Share of conversations assigned to the ten most prevalent O\*NET tasks, by platform and report version.
 
 Indeed, computer and mathematical tasks—like modifying software to correct errors—continue to dominate Claude usage overall, representing a third of conversations on Claude.ai and nearly half of 1P API traffic. Such dominance has subsided on Claude.ai: the share of conversations on Claude.ai assigned to such (mostly) coding-related tasks is down from a peak of 40% in March 2025 to 34% in November 2025. At the same time, the share of transcripts assigned to computer and mathematical tasks among 1P API traffic edged higher from 44% in August to 46% in November 2025 (Figure 1.2).
 
-![Figure 1.2: Claude.ai and API usage over time.](https://assets.claude.com/6f75a31ec946340a66cbeed874b08b760ff2203c.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.2: Claude.ai and API usage over time.](https://assets.claude.com/6f75a31ec946340a66cbeed874b08b760ff2203c.png?w=2560&q=70&fm=webp&fit=max)
 
 **[Claude.ai](http://claude.ai/) and API usage over time.**Each panel shows the share of sampled conversations on Claude.ai and 1P API records associated with tasks from each Standard Occupation Classification (SOC) major group.
 
@@ -121,15 +121,15 @@ Three months later, the share of directive conversations had fallen 7pp to 32% i
 
 While we see some evidence of a shift toward soft skill usage on Claude.ai with design, management, and education now higher, the shift back toward augmented use was broad-based in November (Figure 1.4). The rise in augmented use was driven mainly by users iterating with Claude to complete tasks (“task iteration”) rather than asking Claude to explain concepts (“learning”). See Figure 1.5 for common words associated with the three most common interaction modes across O\*NET tasks and bottom-up descriptions of requests made of Claude.
 
-![Figure 1.3: Collaboration mode share over time by platform, Claude.ai and 1P API.](https://assets.claude.com/689ddcfb83f17a3eea706e4e9490eedd45ab32ed.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.3: Collaboration mode share over time by platform, Claude.ai and 1P API.](https://assets.claude.com/689ddcfb83f17a3eea706e4e9490eedd45ab32ed.png?w=2560&q=70&fm=webp&fit=max)
 
 **Collaboration mode share over time by platform, Claude.ai and 1P API.**Collaboration mode frequencies across Anthropic Economic Index Reports.
 
-![Figure 1.4: Directive, Task Iteration, and Learning collaboration shares by Standard Occupation Classification (SOC) major group.](https://assets.claude.com/6de662b51d696c7cd287a814cc11e502e0dc7c9b.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.4: Directive, Task Iteration, and Learning collaboration shares by Standard Occupation Classification (SOC) major group.](https://assets.claude.com/6de662b51d696c7cd287a814cc11e502e0dc7c9b.png?w=2560&q=70&fm=webp&fit=max)
 
 **Directive, Task Iteration, and Learning collaboration shares by Standard Occupation Classification (SOC) major group.**For each SOC major group we calculate the share of conversations on Claude.ai associated with Directive, Task Iteration, and Learning from among O\*NET tasks that have at least 100 observations in our sample. We weight observations by number of records to construct a representative sample.
 
-![Figure 1.5: Prominent words from among O*NET task titles and bottom-up request groupings by key collaboration type.](https://assets.claude.com/f79012085e73a02c78fc3fcc1760725f0bb940b4.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.5: Prominent words from among O*NET task titles and bottom-up request groupings by key collaboration type.](https://assets.claude.com/f79012085e73a02c78fc3fcc1760725f0bb940b4.png?w=2560&q=70&fm=webp&fit=max)
 
 **Prominent words from among O\*NET task titles and bottom-up request groupings by key collaboration type.**Word clouds constructed from among the top quartile of O\*NET tasks and bottom-up request groups, ordered by the share of records classified as Directive, Task Iteration, and Learning from among tasks/requests with at least 1,000 observations. Directive interactions emphasize production ('create,' 'develop,' 'draft'); Task Iteration centers on refinement and iteration ('edit,' 'rewrite,' 'revise'); Learning focuses on explanation and knowledge transfer ('help,' 'explain,' 'provide'). Patterns are consistent across both classification methods. This analysis is not based on the words used in the underlying transcripts but rather groupings constructed using privacy-preserving methods.
 
@@ -145,7 +145,7 @@ A key fact about Claude usage globally is that it is geographically concentrated
 
 By contrast, usage became more evenly distributed across US states from August to November 2025: the Gini coefficient, a standard measure of equality, fell from 0.37 to 0.32. While it is important to exercise caution in interpreting short-run changes, this is a relatively large change toward perfect equality in which the AUI is equal to 1 for all states with a Gini coefficient of 0. If the Gini coefficient for the US again falls by 0.05 every three months, then parity of usage would be reached in roughly two years.
 
-![Figure 1.6: AUI concentration around the world and within the US in this and the prior report.](https://assets.claude.com/9d91174f4eed544fc34574023a5096be83125e7d.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.6: AUI concentration around the world and within the US in this and the prior report.](https://assets.claude.com/9d91174f4eed544fc34574023a5096be83125e7d.png?w=2560&q=70&fm=webp&fit=max)
 
 **AUI concentration around the world and within the US in this and the prior report.**Lorenz curves for the Anthropic AI Usage Index (AUI) around the world and within the US, August and November 2025. A curve that is closer to the 45-degree line indicates less concentration. The plot on the right shows, for example, that the top 20 percent of US states accounted for 40 percent of population-adjusted usage in the US.
 
@@ -153,7 +153,7 @@ What shapes patterns of usage within the US and around the world? In our previou
 
 Within the US, income is less clearly a predictor of usage. Instead, what appears to matter most is the composition of each state’s workforce and how well-matched the workforce is to Claude capabilities as reflected in task-level usage. States that have a higher share of workers in computer and mathematical occupations—like Washington D.C., Virginia, and Washington—tend to have higher usage per capita. Quantitatively, each 1% increase in the share of such tech workers in a state is associated with 0.36% higher usage per capita (Figure 1.7). This alone accounts for nearly two-thirds of the cross-state variation in AUI.
 
-![Figure 1.7: AUI and share of workers in Computer & Mathematical occupations in each US State.](https://assets.claude.com/960e5228ff845a6ed121867b412920cf0b10d0d0.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.7: AUI and share of workers in Computer & Mathematical occupations in each US State.](https://assets.claude.com/960e5228ff845a6ed121867b412920cf0b10d0d0.png?w=2560&q=70&fm=webp&fit=max)
 
 **AUI and share of workers in Computer & Mathematical occupations in each US State.**This figure shows that the share of workers in Computer & Mathematical occupations across US states is highly correlated with the Anthropic AI Usage Index (AUI). This is consistent with the view that overall Claude usage patterns—and associated capabilities—are shaping regional adoption patterns within the US. This pattern holds more generally when formally calculating the KL divergence between each state’s workforce distribution and global Claude.ai usage shares by SOC major group.
 
@@ -175,7 +175,7 @@ This model of convergence motivates the following regression specification8:
 
 Naively estimating this equation by ordinary least squares (OLS) yields an estimate of β̂ ≈ 0.77. Weighted least squares (WLS) where we weight by each state’s workforce yields an estimate of β̂ ≈ 0.76 (Figure 1.8). Both are statistically distinguishable from 1 at conventional levels. Taken at face value, these estimates imply that it would take little more than two years for each state's AUI to close most of the gap to 1.
 
-![Figure 1.8: Anthropic AI Usage Index (AUI) across the US, August 2025 (V3) and November 2025 (V4).](https://assets.claude.com/bbdc47bba081d03cad4322efa9dd0d320cac1aea.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 1.8: Anthropic AI Usage Index (AUI) across the US, August 2025 (V3) and November 2025 (V4).](https://assets.claude.com/bbdc47bba081d03cad4322efa9dd0d320cac1aea.png?w=2560&q=70&fm=webp&fit=max)
 
 **Anthropic AI Usage Index (AUI) across the US, August 2025 (V3) and November 2025 (V4).**By comparing the AUI in November 2025 with its value in August 2025 we can estimate the implied rate of diffusion of Claude usage within the US. Under a model of proportional convergence toward a steady state in which AUI = 1 for all US states, the estimated elasticity can be used to calculate the pace of diffusion (see text for more details). Our range of estimates implies a pace of regional convergence of AUI in 2-5 years.
 
@@ -305,7 +305,7 @@ In this chapter, we analyze geographic variation in Claude usage patterns using 
 
 Our data, relying on a [privacy-preserving](https://www.anthropic.com/research/clio)1 analysis of 1 million Claude.ai conversations2, reveals striking geographic differences in how Claude is adopted. Claude is predominantly used for work, across the globe and across the United States. However, there is geographic variation in use cases. At the global level, the Balkans and Brazil have the highest relative share of work use (see Figure 3.1), and Indonesia stands out with the highest share of coursework. At the US state level, New York stands out as the state using Claude relatively the most for work.
 
-![Figure 3.1: Share of work use of Claude.ai globally.](https://assets.claude.com/540e23e28fcef645e29223721423a8fa34638aab.png?w=3840&q=75&fm=webp&fit=max)
+![Figure 3.1: Share of work use of Claude.ai globally.](https://assets.claude.com/540e23e28fcef645e29223721423a8fa34638aab.png?w=2560&q=70&fm=webp&fit=max)
 
 **Share of work use of Claude.ai globally.**The share of conversations for a given country that are classified as work, as opposed to personal or coursework. The different tiers reflect a country’s position within the global distribution of the Anthropic AI Usage Index as defined in chapter 1345. We only include countries with at least 200 observations in our sample for this figure because of the uncertainty of the measure for low-usage countries in our random sample. The underlying data includes Claude.ai Free, Pro and Max usage.
 
@@ -419,7 +419,7 @@ Recent work on AI “task horizons” ([Kwa et al., 2025](https://metr.org/blog/
 
 Figure 4.3 shows a similar measure using our primitives. The plot shows task-level success rates against the human time required, all at the O\*NET task level. In the API data, success rates drop from around 60% for sub-hour tasks to roughly 45% for tasks estimated to take humans 5+ hours. The fitted line crosses the horizontal 50% success line at 3.5 hours, suggesting that API calls attain a 50% success rate for tasks that are 3.5 hours. The analogous time estimate in METR’s software engineering benchmark is 2 hours for Sonnet 4.5 and about 5 hours for Opus 4.5. (The data in this report predates the release of Opus 4.5.)
 
-Claude.ai data tells a different story. Success rates decline far slower as a function of task length. Extrapolating using the linear fit, [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce) would hit a 50% success rate at about 19 hours. This may reflect how multi-turn conversation effectively breaks complex tasks into smaller steps, with each turn providing a feedback loop that allows users to correct course.
+Claude.ai data tells a different story. Success rates decline far slower as a function of task length. Extrapolating using the linear fit, [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de) would hit a 50% success rate at about 19 hours. This may reflect how multi-turn conversation effectively breaks complex tasks into smaller steps, with each turn providing a feedback loop that allows users to correct course.
 
 It’s worth noting that a fundamental difference from the METR setting is selection. METR constructs a benchmark where a fixed set of tasks is assigned to models. In our data, users choose which tasks to bring to Claude. This means observed success rates reflect not just model capability but also user judgment about what will work, the cost of setting up the problem for Claude, and the expected time savings if the task succeeds.
 
@@ -473,7 +473,7 @@ However, our education-based measure differs from Autor and Thompson's expertise
 
 In earlier work, we [estimated that widespread adoption of AI could increase US labor productivity growth by 1.8 percentage points](https://www.anthropic.com/research/estimating-productivity-gains) annually over the next decade. Here we revisit that analysis, incorporating the task success primitive introduced in this report and a richer treatment of task complementarity.
 
-Based on the speedups associated with tasks with at least 200 observations in our sample of 1M [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce) conversations,6 we replicate our previous finding that current-generation AI models and current usage patterns imply a productivity effect of 1.8 percentage points per year over the next decade.7
+Based on the speedups associated with tasks with at least 200 observations in our sample of 1M [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de) conversations,6 we replicate our previous finding that current-generation AI models and current usage patterns imply a productivity effect of 1.8 percentage points per year over the next decade.7
 
 With the inclusion of 1P API data, we can assess whether implied labor productivity effects differ based on enterprise Claude deployment patterns. Two countervailing forces are at play: API usage is more concentrated in a narrower set of tasks and occupations (particularly coding-related work), which would tend to reduce implied effects; but task-level speedups are higher on average among API tasks, as implied by Figure 4.1. These forces largely offset: the API sample likewise implies a 1.8 percentage point increase in labor productivity over the next decade.
 
@@ -491,11 +491,11 @@ Figure 4.6 reports the results of this exercise for different values of task sub
 
 **Implied labor productivity effect from AI as a function of within-occupation task substitutability**This figure shows the implied aggregate labor productivity growth over the next decade based on efficiency gains estimated for tasks with at least 200 observations in our sample of 1M conversations on Claude.ai and 1M records from 1P API traffic. The elasticity of substitution governs how the degree to which non-AI enhanced tasks constrain the occupational productivity gains implied by Claude usage under a model in which occupational output is a CES index across tasks. An elasticity of =1 reproduces our unadjusted, baseline result of 1.8 percentage point increase in labor productivity growth over the next decade. Success-adjusted curves discount task-level speedups by task reliability. See text for more details.
 
-When tasks are complements, however, the implied aggregate labor productivity impact declines sharply as the economic effects are bottlenecked by tasks that AI speeds up the least. For example, at =0.5 the implied overall labor productivity effect is 0.7-0.9 percentage points per year—around half the size as implied by our baseline estimates. Additionally adjusting for task success further reduces the implied productivity effects to 0.8pp for [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce) and 0.6pp for API.
+When tasks are complements, however, the implied aggregate labor productivity impact declines sharply as the economic effects are bottlenecked by tasks that AI speeds up the least. For example, at =0.5 the implied overall labor productivity effect is 0.7-0.9 percentage points per year—around half the size as implied by our baseline estimates. Additionally adjusting for task success further reduces the implied productivity effects to 0.8pp for [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de) and 0.6pp for API.
 
 On the other hand, when the elasticity of substitution is greater than one, the implied labor productivity based on pre-Opus 4.5 usage patterns is materially higher. For example, at =1.5 the implied labor productivity effect rises to 2.2-2.6 percentage points per year, consistent with greater specialization in tasks where AI provides the largest speedups.
 
-In both cases the implied productivity impact based on API traffic is more responsive to the degree of task substitutability. This is consistent with the fact that there is a larger share of API traffic concentrated in fewer tasks and associated occupations as compared to [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce): When tasks are complements, this concentration amplifies the bottleneck problem; when they are substitutes, it amplifies productivity gains from task specialization.
+In both cases the implied productivity impact based on API traffic is more responsive to the degree of task substitutability. This is consistent with the fact that there is a larger share of API traffic concentrated in fewer tasks and associated occupations as compared to [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de): When tasks are complements, this concentration amplifies the bottleneck problem; when they are substitutes, it amplifies productivity gains from task specialization.
 
 What this analysis shows is that the productivity effects of automation may ultimately be constrained by bottleneck tasks that elude AI automation for the time being. And the labor market implications of increasingly capable AI could be similarly affected by such forces. For example, [Gans and Goldfarb (2026)](https://www.nber.org/papers/w34639) argue that the presence of bottleneck tasks within jobs means that partial AI automation can lead to an increase in labor income as such tasks increase in economic value (at least until a job is *entirely* automated).
 
@@ -519,7 +519,7 @@ The counterpart to these transformative labor market effects is the broader impa
 
 5 On the other hand, some historical evidence suggests that when technologies automating job tasks appear in patent data, employment and wages subsequently fall for exposed occupations ([Webb 2020](https://www.michaelwebb.co/webb_ai.pdf)).
 
-6 When we first assessed the aggregate productivity implications of Claude usage, we relied on a sample of 100k Claude.ai conversations from Fall 2025. Based on the set of tasks for which we observed speedups, we estimated that labor productivity could be 1.8 percentage points higher per year over the next decade. Expanding the sample to 1M observations means that we need to take a stand on how to handle very infrequently occurring tasks—which are very common given that usage follows a power law, as we documented in our past report. We choose a threshold of 0.02% because it replicates our previous results for our sample of [Claude.ai](http://claude.ai/redirect/website.v1.ed5fa14f-ec6e-4141-8d21-5a43c10e55ce) conversations. For privacy-preserving reasons, we only ever analyze tasks with at least 15 observations, or an implied threshold of 0.015% for a 100k sample. And so our results are internally consistent across samples. If we do not impose a restriction on our 1M sample and assume that efficiency gains for any task in our sample, even those with just 15 observations out of one million, the implied aggregate labor productivity growth over the next decade would be roughly 5% percentage points per year—a mechanical increase based on a the much larger set of tasks included.
+6 When we first assessed the aggregate productivity implications of Claude usage, we relied on a sample of 100k Claude.ai conversations from Fall 2025. Based on the set of tasks for which we observed speedups, we estimated that labor productivity could be 1.8 percentage points higher per year over the next decade. Expanding the sample to 1M observations means that we need to take a stand on how to handle very infrequently occurring tasks—which are very common given that usage follows a power law, as we documented in our past report. We choose a threshold of 0.02% because it replicates our previous results for our sample of [Claude.ai](http://claude.ai/redirect/website.v1.e48013d6-bb9e-4b20-ba51-9e394cd504de) conversations. For privacy-preserving reasons, we only ever analyze tasks with at least 15 observations, or an implied threshold of 0.015% for a 100k sample. And so our results are internally consistent across samples. If we do not impose a restriction on our 1M sample and assume that efficiency gains for any task in our sample, even those with just 15 observations out of one million, the implied aggregate labor productivity growth over the next decade would be roughly 5% percentage points per year—a mechanical increase based on a the much larger set of tasks included.
 
 7 As before, this result is based on applying [Hulten’s Theorem](https://doi.org/10.3982/ECTA15202) to task-level productivity shocks and assuming that the corresponding one-time increase in total factor productivity materializes over the course of a decade alongside capital deepening effects.  
 8 As a reminder, for aggregating to implied labor productivity we calculate task-level efficiency gains as the log difference between human time without AI and with AI. There are certainly other ways to adjust based on task reliability. If tasks in our sample are composed of sub-tasks with heterogeneous AI applicability, and workers optimally deploy AI only on sub-tasks where it is effective, then scaling the efficiency gain by the success rate captures the extensive margin of AI adoption within a task.
@@ -540,7 +540,7 @@ Building on prior releases, this edition significantly expands both the scope an
 
 How willing users are to experiment with AI, and whether policymakers create a regulatory context that advances both safety and innovation, will shape how AI transforms economies. For AI to benefit users globally, expanding access alone will not suffice—developing the human capital that enables effective use, particularly in lower-income economies, is essential.
 
-## Authors & acknowledgements
+## Acknowledgments
 
 ### Contributors
 
@@ -548,7 +548,7 @@ Ruth Appel\*, Maxim Massenkoff\*, Peter McCrory\*, Miles McCain, Ryan Heller, Ty
 
 *\*Lead authors of the report*
 
-### Acknowledgements
+### Acknowledgments
 
 Xabi Azagirre, Tim Belonax, Keir Bradwell, Andy Braden, Dexter Callender III, Sylvie Carr, Miriam Chaum, Ronan Davy, Evan Frondorf, Deep Ganguli, Kunal Handa, Andrew Ho, Rebecca Jacobs, Owen Kaye-Kauderer, Bianca Lindner, Kelly Loftus, James Ma, Jennifer Martinez, Jared Mueller, Kelsey Nanan, Kim O'Rourke, Dianne Penn, Sarah Pollack, Ankur Rathi, Zoe Richards, Alexandra Sanderford, David Saunders, Michael Sellitto, Thariq Shihipar, Michael Stern, Kim Withee, Mengyi Xu, Tony Zeng, Xiuruo Zhang, Shuyi Zheng, Emily Pastewka, Angeli Jain, Sarah Heck, Jared Kaplan, Jack Clark, Dario Amodei
 

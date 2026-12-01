@@ -29,7 +29,7 @@ AI models can now independently identify high-severity vulnerabilities in comple
 
 In this post, we share details of a collaboration with researchers at Mozilla in which Claude Opus 4.6 discovered 22 vulnerabilities over the course of two weeks. Of these, Mozilla assigned [14 as high-severity vulnerabilities](https://www.mozilla.org/en-US/security/advisories/mfsa2026-13/)—almost a fifthof allhigh-severity Firefox vulnerabilities that were remediated in 2025. In other words: AI is making it possible to detect severe security vulnerabilities at highly accelerated speeds.
 
-![A graph showing how Opus 4.6 was responsible for a substantial increase in the number of Firefox security vulnerabilities detected per month.](https://assets.claude.com/c3fe844b8a437af0e44027bad81523c88b89b1ab.png?w=3840&q=75&fm=webp&fit=max)
+![A graph showing how Opus 4.6 was responsible for a substantial increase in the number of Firefox security vulnerabilities detected per month.](https://assets.claude.com/c3fe844b8a437af0e44027bad81523c88b89b1ab.png?w=2560&q=70&fm=webp&fit=max)
 
 Firefox security vulnerabilities reported from all sources, by month. Claude Opus 4.6 found 22 vulnerabilities in February 2026, more than were reported in any single month in 2025.
 

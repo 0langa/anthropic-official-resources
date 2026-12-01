@@ -2,7 +2,7 @@
 
 [Read Paper](https://arxiv.org/abs/2306.16388)
 
-![Towards measuring the representation of subjective global opinions in language models](https://assets.claude.com/84e782d4000730bee8d0bf6c11428738f4eb2d01.jpg?w=1920&q=75&fm=webp&fit=max)
+![Towards measuring the representation of subjective global opinions in language models](https://assets.claude.com/84e782d4000730bee8d0bf6c11428738f4eb2d01.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jun 29, 2023

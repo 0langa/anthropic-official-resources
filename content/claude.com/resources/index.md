@@ -64,25 +64,23 @@ Open a pull request and get back to building. Claude can now review pull request
 
 [Learn more](https://claude.com/resources/articles/introducing-claude-ship)
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
+
+### Claude projects are now in beta on Team and Enterprise plans
+
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 24, 2026
 
 ### Turn artifacts into Mac and Windows apps
 
 Open the artifacts you use every day like any other app, and let them do more on your computer
 
-Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 10, 2026
-
-### Your apps can now open in Claude, and Claude can work in them
-
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)[ArticleNov 10, 2026
-
-### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
-
-Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
-
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)[ArticleNov 24, 2026
+Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24, 2026
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
@@ -115,13 +113,35 @@ How security and technical leaders can understand and bound risk as they scale C
 
 [Learn more](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 
-[WebinarOn demand
+[WebinarUpcoming | Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[WebinarOn demand
 
 ### How the Claude Code team does code review
 
 When agents write the code, pull requests pile up faster than anyone can read them.
 
-Claude Code](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)[WebinarNov 17, 2026
+Claude Code](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)
+
+Recurring webinars
+
+### Register any time
+
+- [Virtual Claude WorkshopWebinar](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)
+- [Building your first workflow with CoworkWebinar](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
+- [Claude Code: FoundationsWebinar](https://claude.com/resources/webinars/claude-code-foundations-series)
+
+[WebinarNov 17, 2026
 
 ### Build Agents with Claude Models on Google Cloud
 
@@ -137,43 +157,19 @@ Claude CodeClaude apps
 
 (opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
 
-Recurring webinars
-
-### Register any time
-
-- [Virtual Claude WorkshopWebinar](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)
-- [Building your first workflow with CoworkWebinar](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
-- [Claude Code: FoundationsWebinar](https://claude.com/resources/webinars/claude-code-foundations-series)
-
-[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)[ArticleNov 13, 2026
-
-### Building always-on agents
-
-Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
-
-Claude Platform](https://claude.com/resources/articles/building-always-on-agents)
-
 ## Perspectives
 
 Ideas and points of view on where AI is headed, from builders and leaders thinking through what comes next.
 
 [See more](https://claude.com/resources/perspectives)
 
-![A season on the farm with AI](https://assets.claude.com/4e4635972088eb639ddd42a17b2b7615cea643a8.jpg?w=2400&q=75&fm=webp&fit=max)
+![Patrick Collison on Claude Code at Stripe](https://i.ytimg.com/vi/S_lzYIvtEaQ/maxresdefault.jpg)
 
 Video
 
-### A season on the farm with AI
+### Patrick Collison on Claude Code at Stripe
 
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
+Stripe CEO Patrick Collison joined Boris to talk about how Stripe builds with Claude Code.
 
 [ArticleNov 23, 2026
 
@@ -181,7 +177,13 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
 
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[Video15 min watch
+Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[Video3 min watch
+
+### A season on the farm with AI
+
+Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
+
+(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -189,11 +191,7 @@ Engineering leaders from Salesforce explain how they measure AI coding ROI with 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)[WebinarOn demand
-
-### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
-
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
 ## Insights
 
@@ -201,15 +199,15 @@ Research, trends, and analysis on how AI is reshaping the way organizations work
 
 [See more](https://claude.com/resources/insights)
 
-![Diagram titled Recommendations for building AI safety evals, with steps for safety first, design, run and report](https://assets.claude.com/a57e0aca61ff16e439ddf6d81b9421f4effdfcdc.png?w=2400&q=75&fm=webp&fit=max)
+![Diagram of three nested loops. An inner loop checks in under a second whether an edit to the Rust fixes a difference, an outer loop watches live traffic for hours or days to see if it is gone in production, and a memory loop turns people's corrections into new rules.](https://assets.claude.com/646b10239f5531800d19fc555ce25dd091f823e2.png?w=2400&q=75&fm=webp&fit=max)
 
 Article
 
-### Building strong safety evaluations
+### Migrating our Messages API to Rust
 
-Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
 
-[Learn more (opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)
+[Learn more (opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 Claude Academy
 
@@ -219,21 +217,19 @@ Claude Academy
 - [Claude Code 101Course](https://academy.claude.com/courses/claude-code-101)
 - [Connect your tools to unlock a smarter, more capable AI companionTutorial](https://academy.claude.com/tutorials/connect-your-tools-to-unlock-a-smarter-more-capable-ai-companion)
 
-[ArticleNov 9, 2026
+[ArticleNov 13, 2026
+
+### Building strong safety evaluations
+
+Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
+
+(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)[ArticleNov 9, 2026
 
 ### Claude can design electronic prototypes from start to finish
 
 We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.
 
-(opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)[ArticleNov 6, 2026
-
-### The components of agent memory
-
-For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next. Here's how "dreaming" helps it organize memory and correct mistakes.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/components-of-agent-memory)
+(opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)
 
 ## Enterprise announcements
 
@@ -267,19 +263,11 @@ News, announcements, and stories from Anthropic about Claude and the people buil
 
 [See more](https://claude.com/resources/articles)
 
-[ArticleNov 24, 2026
+[ArticleNov 23, 2026
 
-### Turn artifacts into Mac and Windows apps
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
 
-Open the artifacts you use every day like any other app, and let them do more on your computer
-
-Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 10, 2026
-
-### Your apps can now open in Claude, and Claude can work in them
-
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)[ArticleNov 10, 2026
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[ArticleNov 10, 2026
 
 ### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
 
@@ -295,7 +283,11 @@ Claude Platform](https://claude.com/resources/articles/building-agents-when-to-f
 
 ### Introducing Claude Duet
 
-A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)
+A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)[ArticleNov 30, 2026
+
+### Claude projects are now in beta on Team and Enterprise plans
+
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
 ## Guides
 
@@ -339,7 +331,11 @@ Live and recorded sessions with Anthropic and customer teams — demos, deep div
 
 [See more](https://claude.com/resources/webinars)
 
-[WebinarOn demand
+[WebinarUpcoming | Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[WebinarOn demand
 
 ### Claude Rearview Roadmap Review: November 2026
 
@@ -347,19 +343,17 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)[WebinarUpcoming | Dec 9, 2026
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)[WebinarUpcoming | Dec 17, 2026
+
+### From Claude Code to an AI-native SDLC
+
+In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
+
+Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[WebinarUpcoming | Dec 9, 2026
 
 ### How Anthropic secures its agents
 
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[WebinarUpcoming | Dec 8, 2026
-
-### Best Practices for Government: IT Modernization with Claude
-
-Hear directly from a government technology leader on modernizing a legacy system with Claude, what they learned, and how peers can do it securely.](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[WebinarUpcoming | Dec 3, 2026
-
-### Engineers, agents, and Black Friday: what Shopify learned at peak
-
-As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)
+Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
 
 ## Videos
 

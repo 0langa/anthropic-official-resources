@@ -1,6 +1,6 @@
 # Expanding Project Glasswing
 
-![Expanding Project Glasswing](https://assets.claude.com/e554519a029c3a52db6ee3cda1aacfdabcd43e55.jpg?w=1920&q=75&fm=webp&fit=max)
+![Expanding Project Glasswing](https://assets.claude.com/e554519a029c3a52db6ee3cda1aacfdabcd43e55.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jun 2, 2026

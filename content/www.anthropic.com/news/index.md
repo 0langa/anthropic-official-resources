@@ -2,13 +2,13 @@
 
 Latest news
 
-November 28, 2026
+December 1, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
 Nov 9, 2026
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6a1QSJlsYpU%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6a1QSJlsYpU%2Fsddefault.jpg&w=2560&q=75)
 
 [## Introducing Claude Fable 5.2 and Claude Mythos 5.2
 
@@ -16,7 +16,7 @@ Our most capable models for daunting technical work, Claude Fable 5.2 and Claude
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
-Oct 18, 2026[![Investing in the public benefit](https://assets.claude.com/eed596be48a4b322690a6175794cdbd970ec4df4.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/news/public-benefit-fund)[### Investing in the public benefit
+Oct 18, 2026[![Investing in the public benefit](https://assets.claude.com/eed596be48a4b322690a6175794cdbd970ec4df4.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/news/public-benefit-fund)[### Investing in the public benefit
 
 We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.](https://www.anthropic.com/news/public-benefit-fund)
 
@@ -46,11 +46,11 @@ Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less t
 
 Features
 
-- [![The Situation Report](https://assets.claude.com/d00bd8591792508d1ba86e28cae2c007ad6cf233.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/features/ebola-response)
-- [![Scenarios for our economic future](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/institute/econ-scenarios)
+- [![The Situation Report](https://assets.claude.com/d00bd8591792508d1ba86e28cae2c007ad6cf233.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/features/ebola-response)
+- [![Scenarios for our economic future](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/institute/econ-scenarios)
 - [![The making of Claude Code](https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif)](https://www.anthropic.com/features/making-of-claude-code)
-- [![Project Deal: our Claude-run marketplace experiment](https://assets.claude.com/701946d96f607f199fd7d65c8f5e2f50bf9336e4.png?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/features/project-deal)
-- [![The first AI-planned drive on Mars](https://assets.claude.com/abd2e56dedd42b609ec27783edba421fa2bfee4e.png?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/features/claude-on-mars)
+- [![Project Deal: our Claude-run marketplace experiment](https://assets.claude.com/701946d96f607f199fd7d65c8f5e2f50bf9336e4.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/features/project-deal)
+- [![The first AI-planned drive on Mars](https://assets.claude.com/abd2e56dedd42b609ec27783edba421fa2bfee4e.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/features/claude-on-mars)
 
 [Features](https://www.anthropic.com/news/features)
 

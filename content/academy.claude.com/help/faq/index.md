@@ -28,7 +28,7 @@ That message means your Claude account isn’t attached to your organization’s
 
 ### What’s happening to anthropic.skilljar.com, and when?
 
-Our old course site, anthropic.skilljar.com, closes in early December. After that you won’t be able to sign in, see your history, or download certificates there. Before then, import your history into Claude Academy and save any certificate PDFs you want.
+Our old course site, anthropic.skilljar.com, moves to Claude Academy in early December. After that, you won’t be able to take courses on the old site, and links to it will bring you here. You can still import your history.
 
 ### How do I bring my Skilljar progress over to Claude Academy?
 
@@ -36,7 +36,7 @@ Sign in here with a Claude account that uses the same email you used on anthropi
 
 ### What carries over from Skilljar, and what doesn’t?
 
-Nearly all your courses and all your certificates carry over, and certificates appear here as completion badges with their original dates. Your place inside an unfinished course doesn’t carry over. Start it again here, or finish it on the old site at least two days before it closes, and it will show as completed here, even if you’ve already imported.
+Nearly all your courses and all your certificates carry over, and certificates appear here as completion badges with their original dates. Your place inside an unfinished course doesn’t carry over, so start it again here. Recent completions can take up to two days to show up, even if you’ve already imported.
 
 ### I used anthropic.skilljar.com, but I don’t see the import banner
 
@@ -56,11 +56,11 @@ No. If your company is in Anthropic’s partner program, keep using the partner 
 
 ### I have two accounts, one on anthropic.skilljar.com and one on anthropic-partners.skilljar.com. Which one migrated? Can you merge them?
 
-Neither moves over on its own, and we can’t merge them. Import your anthropic.skilljar.com history into a Claude account with the same email as that account before the site closes in early December. The closure doesn’t affect your anthropic-partners.skilljar.com account.
+Neither moves over on its own, and we can’t merge them. Import your anthropic.skilljar.com history into a Claude account with the same email as that account. Your anthropic-partners.skilljar.com account isn’t affected.
 
 ### I earned certificates on Skilljar. Where do I find them?
 
-Once you import, each one appears on Your journey as a completion badge with its original date, and you can download or share it. You won’t be able to download certificates from the old site after it closes in early December, so save any PDFs you want before then.
+Once you import, each one appears on Your journey as a completion badge with its original date, and you can download or share it. You may not be able to download PDFs from the old site once it moves here in early December, so save any you want while it still opens.
 
 ## Completion badges
 
@@ -150,7 +150,7 @@ Academy currently sends only one email: a completion notification when you earn 
 
 ### Will my employer see my progress?
 
-Your employer sees your Academy data only if you enrolled in a course or imported your Skilljar history while signed in with your company’s Claude organization, or later moved a course into it. If you did, your organization’s owners and admins, and members whose role includes the Analytics permission, can see those courses, your email address or Claude account ID, your status, and the dates you enrolled, finished, and earned a badge. They never see quiz scores, attempts, or time spent. Courses that count toward your personal account aren’t visible to any organization.
+Your employer sees your Academy data only if you enrolled in a course or imported your Skilljar history while signed in with your company’s Claude organization, or later moved a course into it. If you did, your organization’s owners and admins, and members whose role includes the Analytics permission, can see those courses, your email address or Claude account ID, your status, and the dates you enrolled, finished, and earned a badge. They can also copy this information to systems outside Academy. They never see quiz scores, attempts, or time spent. Courses that count toward your personal account aren’t visible to any organization.
 
 ### How do I delete my account? Does this delete my data in Skilljar also?
 
@@ -210,6 +210,6 @@ No, we don’t offer content licensing or provide courses to host internally. Yo
 
 ## Learning through your company or Anthropic’s partner program
 
-### I take courses through my company, or on anthropic-partners.skilljar.com. Does the anthropic.skilljar.com shutdown affect me?
+### I take courses through my company, or on anthropic-partners.skilljar.com. Does anthropic.skilljar.com’s move to Claude Academy affect me?
 
-If you learn on anthropic-partners.skilljar.com, the training site for companies in Anthropic’s partner program, this shutdown doesn’t affect that site. If your company set you up on anthropic.skilljar.com, import your own history before it closes in early December (see [how to import](https://academy.claude.com/help/faq) above). Check with whoever runs your training program about anything else your company arranged there.
+If you learn on anthropic-partners.skilljar.com, the training site for companies in Anthropic’s partner program, the move doesn’t affect that site. If your company set you up on anthropic.skilljar.com, import your own history into Claude Academy (see [how to import](https://academy.claude.com/help/faq) above). Check with whoever runs your training program about anything else your company arranged there.

@@ -392,7 +392,7 @@ Claude Code runs some commands as soon as you send them instead of queueing them
 
 * [`/model`](/docs/en/model-config#setting-your-model): once you confirm the [cache warning](/docs/en/prompt-caching#switching-models), if Claude Code shows one, Claude Code uses the new model from the next request it makes in that turn
 * `/effort`: the next message you send runs at the new level. To [start it in the turn Claude is already working on](/docs/en/model-config#when-a-new-effort-level-starts), queue a message while Claude is running tool calls
-* [`/fast`](/docs/en/fast-mode#toggle-fast-mode): Claude Code keeps the fast mode setting that was active when the turn started, so your speed change applies from your next turn. If your current model doesn't support fast mode, turning it on also [switches your model](/docs/en/prompt-caching#turning-on-fast-mode), and Claude Code uses the new model from its next request in that turn
+* [`/fast`](/docs/en/fast-mode#toggle-fast-mode): Claude Code keeps the fast mode setting that was active when the turn started, so your speed change applies from your next turn. If turning fast mode on also [switches your model](/docs/en/prompt-caching#turning-on-fast-mode), Claude Code uses the new model from its next request in that turn
 
 ### Background a session with messages queued
 

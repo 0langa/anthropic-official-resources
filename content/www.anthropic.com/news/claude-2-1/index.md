@@ -41,11 +41,11 @@ Claude 2.1 has also made significant gains in honesty, with a 2x decrease in fal
 
 We tested Claude 2.1’s honesty by curating a large set of complex, factual questions that probe known weaknesses in current models. Using a rubric that distinguishes incorrect claims (“The fifth most populous city in Bolivia is Montero”) from admissions of uncertainty (“I’m not sure what the fifth most populous city in Bolivia is”), Claude 2.1 was significantly more likely to demur rather than provide incorrect information.
 
-![](https://assets.claude.com/0fb7f10eb5e10278d38be91f84894425f864f869.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/0fb7f10eb5e10278d38be91f84894425f864f869.png?w=2560&q=70&fm=webp&fit=max)
 
 Claude 2.1 has also made meaningful improvements in comprehension and summarization, particularly for long, complex documents that demand a high degree of accuracy, such as legal documents, financial reports and technical specifications. In our evaluations, Claude 2.1 demonstrated a 30% reduction in incorrect answers and a 3-4x lower rate of mistakenly concluding a document supports a particular claim.
 
-![](https://assets.claude.com/9c0b9f8de8432b74bb0a9d4b3e2eac9764c619f3.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/9c0b9f8de8432b74bb0a9d4b3e2eac9764c619f3.png?w=2560&q=70&fm=webp&fit=max)
 
 While we are encouraged by these accuracy improvements, enhancing the precision and dependability of outputs for our users remains a top priority for our product and research teams.
 

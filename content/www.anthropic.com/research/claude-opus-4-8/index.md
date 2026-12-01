@@ -2,7 +2,7 @@
 
 # Introducing Claude Opus 4.8
 
-![Introducing Claude Opus 4.8](https://assets.claude.com/527d12e5c1188be37d1ec282c0ffba1a3619ee3c.jpg?w=1920&q=75&fm=webp&fit=max)
+![Introducing Claude Opus 4.8](https://assets.claude.com/527d12e5c1188be37d1ec282c0ffba1a3619ee3c.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   May 28, 2026
@@ -38,7 +38,7 @@ Opus 4.8 launches alongside several new features. Users on claude.ai now have co
 
 The table below shows how Opus 4.8 compares to its predecessor and to other models on tests of coding, agentic skills, reasoning, and practical knowledge work tasks. More details and a much wider range of capability evaluations are provided in the [Claude Opus 4.8 System Card](https://www.anthropic.com/claude-opus-4-8-system-card).
 
-![](https://assets.claude.com/8d30a21fc70d23cf151c2b84f20549f6d84a9178.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/8d30a21fc70d23cf151c2b84f20549f6d84a9178.png?w=2560&q=70&fm=webp&fit=max)
 
 ## Collaborating with Opus 4.8
 
@@ -143,17 +143,17 @@ One of the most prominent improvements in Opus 4.8 is its *honesty*. We train al
 
 As always, we ran a detailed alignment assessment on the model before release. In terms of positive traits, our Alignment team concluded that Opus 4.8 “reaches new highs on our measures of prosocial traits like supporting user autonomy and acting in the user’s best interest.” The assessment also showed Opus 4.8 to have rates of misaligned behavior (such as deception or cooperation with misuse) that are substantially lower than Opus 4.7, and similar to our best-aligned model, Claude Mythos Preview. The full alignment assessment, accompanied by a suite of pre-deployment safety tests, is reported in the Claude Opus 4.8 System Card.
 
-![](https://assets.claude.com/40343dc40c700814e02f0ed90a7b513eca85039c.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/40343dc40c700814e02f0ed90a7b513eca85039c.png?w=2560&q=70&fm=webp&fit=max)
 
 ## Also launching today
 
 In addition to Claude Opus 4.8, we’re making the following updates:
 
 - **Dynamic workflows**. This new feature, available in research preview, allows Claude to take on even bigger tasks in Claude Code. Claude can plan the work and then run hundreds of parallel subagents in a single session (and with Opus 4.8, the agents can run for even longer). It then verifies its outputs before reporting back to the user. For example, Claude Code with Opus 4.8 can now carry out codebase-scale migrations across hundreds of thousands of lines of code from kickoff to merge, with the existing test suite as its bar. You can read more about dynamic workflows—available in Claude Code for Enterprise, Team, and Max plans—in [**this post**](https://claude.com/blog/introducing-dynamic-workflows-in-claude-code).
-- **Effort control in [claude.ai](http://claude.ai/redirect/website.v1.2b7891cc-a096-467c-9378-49fda4e59f46) and Cowork**. A new control alongside the model selector lets users choose how much effort Claude puts into a response. On higher effort settings, Claude will think more frequently and more deeply to give better responses. On lower effort settings, Claude will respond faster and use up a user’s rate limits more slowly. Users now have this choice—the effort control is available on all plans.
+- **Effort control in [claude.ai](http://claude.ai/redirect/website.v1.52f74de4-ae9d-40ce-981b-fb9e4c32f30b) and Cowork**. A new control alongside the model selector lets users choose how much effort Claude puts into a response. On higher effort settings, Claude will think more frequently and more deeply to give better responses. On lower effort settings, Claude will respond faster and use up a user’s rate limits more slowly. Users now have this choice—the effort control is available on all plans.
 - **The Messages API now accepts system entries inside the messages array.** Developers can update Claude’s instructions mid-task without breaking the prompt cache or routing the update through a user turn. This can be used in a given harness to update permissions, token budgets, or environment context as an agent runs.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F5HVPeux24WU%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F5HVPeux24WU%2Fsddefault.jpg&w=2560&q=75)
 
 ## A note on effort
 

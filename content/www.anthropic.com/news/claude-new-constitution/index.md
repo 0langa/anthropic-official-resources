@@ -4,7 +4,7 @@
 
 [Read the constitution](http://anthropic.com/constitution)Listen to this article
 
-![Claude's new constitution](https://assets.claude.com/8089005b02e03a8f51c8360f94d341a85533b608.png?w=1920&q=75&fm=webp&fit=max)
+![Claude's new constitution](https://assets.claude.com/8089005b02e03a8f51c8360f94d341a85533b608.png?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jan 22, 2026

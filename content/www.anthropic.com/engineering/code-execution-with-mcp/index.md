@@ -2,7 +2,7 @@
 
 # **Code execution with MCP:**Building more efficient agents
 
-![Code execution with MCP: Building more efficient agents](https://assets.claude.com/08e48f43733d11682d390dd6f87dd17815c365c6.jpg?w=1920&q=75&fm=webp&fit=max)
+![Code execution with MCP: Building more efficient agents](https://assets.claude.com/08e48f43733d11682d390dd6f87dd17815c365c6.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Nov 4, 2025
@@ -98,7 +98,7 @@ Every intermediate result must pass through the model. In this example, the full
 
 With large documents or complex data structures, models may be more likely to make mistakes when copying data between tool calls.
 
-![Image of how the MCP client works with the MCP server and LLM.](https://assets.claude.com/9ecf165020005c09a22a9472cee6309555485619.png?w=3840&q=75&fm=webp&fit=max)
+![Image of how the MCP client works with the MCP server and LLM.](https://assets.claude.com/9ecf165020005c09a22a9472cee6309555485619.png?w=2560&q=70&fm=webp&fit=max)
 
 The MCP client loads tool definitions into the model's context window and orchestrates a message loop where each tool call and result passes through the model between operations.
 
@@ -303,8 +303,6 @@ MCP provides a foundational protocol for agents to connect to many tools and sys
 
 Although many of the problems here feel novel—context management, tool composition, state persistence—they have known solutions from software engineering. Code execution applies these established patterns to agents, letting them use familiar programming constructs to interact with MCP servers more efficiently. If you implement this approach, we encourage you to share your findings with the [MCP community](https://modelcontextprotocol.io/community/communication).
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 This article was written by Adam Jones and Conor Kelly. Thanks to Jeremy Fox, Jerome Swannack, Stuart Ritchie, Molly Vorwerck, Matt Samuels, and Maggie Vo for feedback on drafts of this post.

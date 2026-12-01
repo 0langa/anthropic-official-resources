@@ -39,7 +39,7 @@ Second, we’re **removing the peak hours limit reduction on Claude Code** for P
 
 Third, we’re **raising our [API rate limits](https://platform.claude.com/docs/en/api/rate-limits) considerably for Claude Opus models**, as shown in the table below:
 
-![](https://assets.claude.com/d8f4f661bde0f11088d087dcda98916becad077f.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/d8f4f661bde0f11088d087dcda98916becad077f.png?w=2560&q=70&fm=webp&fit=max)
 
 Our updated API rate limits for Claude Opus models.
 

@@ -53,7 +53,17 @@ To get started with building plugins, read our docs for [how to build a plugin](
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
+
+### Claude projects are now in beta on Team and Enterprise plans
+
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 24, 2026
 
 ### Turn artifacts into Mac and Windows apps
 
@@ -63,17 +73,7 @@ Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[ArticleNov 23, 2026
-
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[ArticleNov 23, 2026
-
-### Introducing Claude Ship
-
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
-
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
+Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
 
 ## Transform how your organization operates with Claude
 

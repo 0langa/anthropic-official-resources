@@ -2,7 +2,7 @@
 
 Voice mode allows you to have complete spoken conversations with Claude. Instead of typing a prompt and reading a written response, you can speak to Claude and listen to its responses, making it easier to use when your hands are busy but your mind isn't.
 
-Voice mode is a beta feature available to all plans (Free, Pro, Max, Ultra, Team, and Enterprise) on Claude Mobile (iOS and Android), Claude Desktop, and the web, but is built to work best from your phone.
+Voice mode is available to all plans (Free, Pro, Max, Ultra, Team, and Enterprise) on Claude Mobile (iOS and Android), Claude Desktop, and the web, but is built to work best from your phone. You can also talk with Claude from your Apple Watch. Learn more about **[Claude for Apple Watch](https://support.claude.com/en/articles/18637277)**.
 
 ## What is voice mode?
 
@@ -24,7 +24,7 @@ Voice mode transforms how you interact with Claude by:
 
 2. Tap the sound wave symbol in the lower right corner of the chat window to activate voice mode:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042358620/1bf2311353615c1c494da1312a17/124b93a8-0a9b-4c84-9d1f-ede6ca3498dd?expires=1795876200&amp;signature=3aed13bc4bd52f39d0f2609d4b22bfdace59b13e6f6212602cd6276977737a55&amp;req=diAjFMp7lYddWfMW1HO4zZyGr8t6vFESF6uXnTLMvvDnlq5O%2BvB7Eqas3Dy8%0Av%2FwY%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042358620/1bf2311353615c1c494da1312a17/124b93a8-0a9b-4c84-9d1f-ede6ca3498dd?expires=1796256000&amp;signature=34edcdbddf48251beb3ba4f4fdaf381703730f44ee9545b78fd5f0e022d50b9c&amp;req=diAjFMp7lYddWfMW3nq%2BgVqEjrDZ2%2FIqV5Dr7xpnfP0RxxlxLf9YegBxLj9k%0AGg4YnkbYxgj%2B79TUef3fbCtRqic%3D%0A)
 
 3. Start talking and see your prompt automatically populate in the chat input.
 
@@ -32,7 +32,7 @@ Voice mode transforms how you interact with Claude by:
 
 5. Claude will remain in voice mode until you click the “Stop” button in the lower right corner of the chat window:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352060/162f9e61f7fbeb689201dfc1cac1/6a7fafb2-31df-43be-a43f-0059d735e3c4?expires=1795876200&amp;signature=4517c919870ff23fc0ec9d69d48640231fe604f6b0174480ecdb6cc34ecad2cb&amp;req=diAjFMp7n4FZWfMW1HO4zU6VRPjCT7prxNdRzYWrfF5QffvRs1CfLi5jq1hL%0AsRmbDWWVGO9Vfk86HJ4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352060/162f9e61f7fbeb689201dfc1cac1/6a7fafb2-31df-43be-a43f-0059d735e3c4?expires=1796256000&amp;signature=a74d25d6781ace06ff82fd768e7141d0dc31ef78f5aa99f0904bb55df3b76c91&amp;req=diAjFMp7n4FZWfMW3nq%2BgcPTdC%2BRfpLChG5q1qMmRNsQMfzIJM%2B9kZbFxOGI%0AcsH871oedMZvS%2Bjxg5KU1nG0pm8%3D%0A)
 
 ### On mobile (iOS and Android)
 
@@ -40,7 +40,7 @@ Voice mode transforms how you interact with Claude by:
 
 2. Tap the voice mode icon (sound wave symbol next to the microphone icon) in the text input field:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042359690/68879db64559ecf87991f73ce058/671ff972-9e08-4686-bc04-955dab4b2de3?expires=1795876200&amp;signature=7fa89c47bea45b229b293eadd68e3c4b4f4b90ceacc9bb40246d51067341b646&amp;req=diAjFMp7lIdWWfMW1HO4zQTUIPFyl95MD%2FRXAPlQ7LbsKDFpMzINO1w3kuWm%0Adjv5%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042359690/68879db64559ecf87991f73ce058/671ff972-9e08-4686-bc04-955dab4b2de3?expires=1796256000&amp;signature=013b0b08d9ec76384f26d4b5e50d21757f02b7551ee694769165430242f56cc9&amp;req=diAjFMp7lIdWWfMW3nq%2BgbSmcSbR3GQilNkUGEAmwhJ2Za0QtJ3is0zO%2F466%0AfX57q0xCzrYDJU%2BXAB49rYW1jKs%3D%0A)
 
 3. Choose a voice to personalize your experience.
 
@@ -78,7 +78,7 @@ To change the voice later:
 
 - **On mobile:** Click the settings button in the bottom left corner while chatting with Claude in voice mode, then tap your preferred voice and pace:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352063/25eca25bcfd573ecab30dd53158c/074454a6-fa5a-4c49-8b19-02d434b4ca50?expires=1795876200&amp;signature=81588a09856f5004436c02f7327a6558bd1777940c5839fffe3e3cea502d7257&amp;req=diAjFMp7n4FZWvMW1HO4zZ3%2FGW%2BdZ1YIy8OQfYsvK3whjb4LIh4M0CgAsmU%2F%0Ax3bHACmO6NysPPG6Gn4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352063/25eca25bcfd573ecab30dd53158c/074454a6-fa5a-4c49-8b19-02d434b4ca50?expires=1796256000&amp;signature=88d42c30f9587729151557fe3d27da57f31c6d51658653579dd69a23ca378963&amp;req=diAjFMp7n4FZWvMW3nq%2Bgb4g782fZJTDM47wZcbnIM0cUsxHfSwubfW2SHyA%0Aed4RpmIvdQK5MzGLdMZ%2Fl9pK5lY%3D%0A)
 
 ## Choose a model
 
@@ -178,7 +178,7 @@ On Free, Pro, Max, and Ultra plans, you can choose to share your voice recording
 
 ### Will my voice conversations be saved?
 
-Yes, as text. The transcript is saved in your chat history just like a typed chat. The audio itself isn't kept unless you choose to share it. Learn more in **[Share your voice recordings with Anthropic](https://support.claude.com/en/articles/17644704)**.
+Yes, as text. The transcript is saved in your chat history just like a typed chat. The audio itself isn't kept unless you choose to share it. On Apple Watch, your iPhone sharing choice applies. With "Ask each time," the watch doesn't ask, so nothing is shared, and any recording is typically deleted within two days. Learn more in **[Share your voice recordings with Anthropic](https://support.claude.com/en/articles/17644704)**.
 
 ### What's the difference between dictation and voice mode?
 

@@ -1,0 +1,8 @@
+https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc
+https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=http
+https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=http
+https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics?sdk_languages=http
+https://support.claude.com/en/articles/18637277
+https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch
+https://support.claude.com/en/articles/18672918
+https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization

@@ -60,7 +60,7 @@ The full list of new agents is as follows:
 - **Statement auditor** reviews financial statements for consistency, completeness, and audit-readiness;
 - **KYC screener** assembles entity files, reviews source documents, and packages escalations for compliance review.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FfoxeK2AXfHQ%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FfoxeK2AXfHQ%2Fsddefault.jpg&w=2560&q=75)
 
 There are two ways to put these to work.
 
@@ -101,7 +101,7 @@ In addition, **Moody's** has launched an MCP app that brings proprietary credit 
 
 Many leading banks, asset managers, and insurers choose Claude. It supports the full range of these organizations' work: front office tasks like research and client experience, middle office work in underwriting, risk, and compliance, and back office work like code modernization and operations.
 
-![Citadel logo](https://assets.claude.com/a46aeeca5f6a18c7e83ff1235049e57d2efe5f47.png?w=3840&q=75&fm=webp&fit=max)
+![Citadel logo](https://assets.claude.com/a46aeeca5f6a18c7e83ff1235049e57d2efe5f47.png?w=256&q=70&fm=webp&fit=max)
 
 > “Our investment professionals live in data and analytical models, and Claude for Excel meets them there. Analysts are using it to build and update coverage models, separate signal from noise, and pressure-test their work — all with a step-change in efficiency.”
 
@@ -117,7 +117,7 @@ Stephanie Ferris
 
 CEO and President, FIS
 
-![BNY logo](https://assets.claude.com/f4da4be08db2bc43ee243e4545cf9b471d82a5d3.png?w=3840&q=75&fm=webp&fit=max)
+![BNY logo](https://assets.claude.com/f4da4be08db2bc43ee243e4545cf9b471d82a5d3.png?w=256&q=70&fm=webp&fit=max)
 
 > “With Eliza and Claude, we’re giving processes new digital employees who work the case end to end.”
 
@@ -125,7 +125,7 @@ Leigh-Ann Russell
 
 CIO & Global Head of Engineering, BNY
 
-![Carlyle logo](https://assets.claude.com/7b60c286a362ff94c2f09bd076a95d1172a81961.png?w=1920&q=75&fm=webp&fit=max)
+![Carlyle logo](https://assets.claude.com/7b60c286a362ff94c2f09bd076a95d1172a81961.png?w=256&q=70&fm=webp&fit=max)
 
 > “Carlyle has adopted Claude as a key part of our AI technology stack because of its strong coding capabilities, agentic reasoning, and continual advances in both the underlying models and key features. Claude is a core tool for delivering value across our firm from investing to operations to portfolio management.”
 
@@ -133,7 +133,7 @@ Matt Anderson
 
 Chief Digital Officer, Carlyle
 
-![Mizuho logo](https://assets.claude.com/ffef2930f53fcf8153e2e5428bb39b05150210b0.png?w=1920&q=75&fm=webp&fit=max)
+![Mizuho logo](https://assets.claude.com/ffef2930f53fcf8153e2e5428bb39b05150210b0.png?w=256&q=70&fm=webp&fit=max)
 
 > “Claude compresses and enhances the work before the meeting so each and every meeting is more impactful — prep time has been transformed into idea time, with faster workflows, richer client insights, and new use cases we didn’t anticipate.”
 
@@ -141,7 +141,7 @@ Patrick Suehnholz
 
 Managing Director & Banking COO, Mizuho
 
-![Travelers logo](https://assets.claude.com/b83d0c8ad42d0baf626410b00027ba497a36da5b.png?w=3840&q=75&fm=webp&fit=max)
+![Travelers logo](https://assets.claude.com/b83d0c8ad42d0baf626410b00027ba497a36da5b.png?w=256&q=70&fm=webp&fit=max)
 
 > “Since we started introducing personalized Claude and Claude Code assistants, we have seen significantly elevated levels of engineering excellence and meaningful improvements in productivity. We are pleased to be delivering value by putting AI to work in advancing the company’s strategic innovation priorities of extending our advantage in risk expertise; providing great experiences for our customers, distribution partners and employees; and optimizing our productivity and efficiency.”
 
@@ -157,7 +157,7 @@ Will England
 
 CEO & CIO, Walleye
 
-![Hg logo](https://assets.claude.com/20f869bfe7e273f892efd4cd615aafc2533389a9.png?w=640&q=75&fm=webp&fit=max)
+![Hg logo](https://assets.claude.com/20f869bfe7e273f892efd4cd615aafc2533389a9.png?w=128&q=70&fm=webp&fit=max)
 
 > “Claude for Excel powered by Claude Opus 4.6 represents a significant leap forward. From due diligence to financial modeling, it’s proving to be a remarkably powerful tool for our team - taking unstructured data and intelligently working with minimal prompting to meaningfully automate complex analysis. It’s an excellent example of AI augmenting investment professionals’ capabilities in tangible, time-saving ways.”
 
@@ -165,7 +165,7 @@ Lloyd Hilton
 
 Head of Hg Catalyst, Hg
 
-![Dun & Bradstreet logo](https://assets.claude.com/8c8d27fd3afe1482ebeaac35c109913a5e6fc17f.png?w=3840&q=75&fm=webp&fit=max)
+![Dun & Bradstreet logo](https://assets.claude.com/8c8d27fd3afe1482ebeaac35c109913a5e6fc17f.png?w=384&q=70&fm=webp&fit=max)
 
 > “Agents in risk workflows must understand who they’re dealing with. Bringing Dun & Bradstreet's Commercial Graph and D-U-N-S® Number, the global standard for business identity, into Claude ensures AI agents operate on verified data and deliver the deterministic, auditable outcomes financial workflows require.”
 
@@ -173,7 +173,7 @@ Gary Koveats
 
 Chief Data and Analytics Officer, Dun & Bradstreet
 
-![Morningstar logo](https://assets.claude.com/640abf19fdf2d81f67926e60f3dffa4f79fe6562.png?w=3840&q=75&fm=webp&fit=max)
+![Morningstar logo](https://assets.claude.com/640abf19fdf2d81f67926e60f3dffa4f79fe6562.png?w=256&q=70&fm=webp&fit=max)
 
 > “Investors need AI they can trust — and trust starts with the data behind it. Morningstar and PitchBook bring decades of independent, analyst-backed intelligence to Claude, so users aren't just getting faster answers. They're getting better ones. Together, we're building the intelligence layer that powers smarter decisions across public and private markets.”
 
@@ -181,7 +181,7 @@ Adam Wheat
 
 Chief Technology Officer and Head of Data & Research Solutions, Morningstar
 
-![FactSet logo](https://assets.claude.com/ee54230e131ad008f3897e85e91264478dfc2d25.png?w=1920&q=75&fm=webp&fit=max)
+![FactSet logo](https://assets.claude.com/ee54230e131ad008f3897e85e91264478dfc2d25.png?w=256&q=70&fm=webp&fit=max)
 
 > “Our clients — institutional investors, asset managers, hedge funds, and banks — increasingly want to run AI-assisted workflows directly against select sets of FactSet data. Partnering with Anthropic lets us bring Claude into a hosted programmatic environment where they can reason over our foundational market data, research, and analytics in the tools they already use. Internally, firm-wide Claude Code adoption across our engineering org is accelerating how quickly we can ship those capabilities.”
 

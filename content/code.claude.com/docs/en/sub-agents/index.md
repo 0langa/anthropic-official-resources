@@ -796,7 +796,7 @@ To let a project-level subagent's frontmatter hooks run, accept the [workspace t
 
 Until you trust the folder, the subagent still runs, but Claude Code skips its frontmatter hooks and logs an error to the debug log explaining how to trust the folder. This is a stricter rule than the one for hooks in settings files: trusting a parent folder isn't enough, and a `-p` session doesn't count as trusted. [What runs before you trust a folder](/docs/en/permissions#what-runs-before-you-trust-a-folder) compares the two.
 
-All [hook events](/docs/en/hooks#hook-events) are supported. The most common events for subagents are:
+The most common hook events for subagents are:
 
 | Event | Matcher input | When it fires |
 | :- | :- | :- |
@@ -1107,7 +1107,9 @@ In the terminal, Claude Code shows nested subagents as a tree in the subagent pa
 
 ### Concurrent subagent limit
 
-By default, when 20 subagents are running in a session, spawning another with the Agent tool fails with `Concurrent subagent limit reached`, and the error tells Claude not to retry. Spawning succeeds again when the running count drops below the limit. To change the limit, set [`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`](/docs/en/env-vars) to any positive whole number. Sessions with [ultracode](/docs/en/model-config#adjust-effort-level) active are exempt: the limit isn't enforced there. Requires Claude Code v2.1.217 or later.
+By default, at least 20 subagents can run at once in a session. At the limit, spawning another with the Agent tool fails with `Concurrent subagent limit reached`, and the error tells Claude not to retry. Spawning succeeds again when the running count drops below the limit.
+
+To change the limit, set [`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`](/docs/en/env-vars) to any positive whole number. Requires Claude Code v2.1.217 or later. Sessions with [ultracode](/docs/en/model-config#adjust-effort-level) active are exempt from the limit.
 
 The limit blocks only subagents Claude spawns with the Agent tool, but other runs occupy the same slots:
 
@@ -1203,7 +1205,7 @@ After one message by ID, the subagent's name works again, unless a newer agent h
 
 #### Auto-compaction
 
-Subagents support automatic compaction. Compaction triggers as the subagent's own context window fills, and `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` applies to subagents as well. See [environment variables](/docs/en/env-vars) for when the override takes effect.
+Subagents support automatic compaction. Compaction triggers as the subagent's own context approaches the [auto-compact window](/docs/en/model-config#context-window-and-auto-compaction), and `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` applies to subagents as well. See [environment variables](/docs/en/env-vars) for when the override takes effect.
 
 Compaction events are logged in subagent transcript files:
 

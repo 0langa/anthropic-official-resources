@@ -665,7 +665,7 @@ Give the value after the command, or type the command alone to choose one from a
 
 * **Model**: `/model <name>`, for example `/model opus`
 * **[Effort level](/docs/en/model-config#adjust-effort-level)**: `/effort` with `low`, `medium`, `high`, `xhigh`, or `max`, for example `/effort high`. To start sessions in [ultracode](/docs/en/workflows#let-claude-decide-with-ultracode), open agent view from your shell with [`claude agents --effort ultracode`](#dispatch-defaults) instead; the dispatch input doesn't accept `/effort ultracode`
-* **Fast mode**: `/fast on` or `/fast off`. The session starts in fast mode only if fast mode is [available to you](/docs/en/fast-mode#requirements) and its model supports fast mode. On a model that doesn't, the session starts with fast mode off, so first use `/model` to pick one of the [models that support fast mode](/docs/en/fast-mode). The hint under the input, not the header, confirms whether new sessions get fast mode.
+* **Fast mode**: `/fast on` or `/fast off`. First use `/model` to pick one of the [models that support fast mode](/docs/en/fast-mode). A session you dispatch starts in fast mode only if fast mode is [available to you](/docs/en/fast-mode#requirements). To check whether new sessions get fast mode, read the hint under the dispatch input, not the agent view header.
 
 To undo a choice, give `default` as the value, for example `/effort default`.
 

@@ -2,7 +2,7 @@
 
 # Launching an opt-in vulnerability-finding service for open-source software
 
-![Launching an opt-in vulnerability-finding service for open-source software](https://assets.claude.com/8f74a7a10dca58459cd908ae8ebf9d3d4a8c5eb6.jpg?w=1920&q=75&fm=webp&fit=max)
+![Launching an opt-in vulnerability-finding service for open-source software](https://assets.claude.com/8f74a7a10dca58459cd908ae8ebf9d3d4a8c5eb6.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 8, 2026

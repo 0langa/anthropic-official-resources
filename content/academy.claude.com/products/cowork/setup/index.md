@@ -36,6 +36,21 @@ Read the framework](https://academy.claude.com/tutorials/the-4-ds-of-ai-fluen
 
 ## Learn more
 
+- [Claude Cowork enterprise admin guideGuide
+
+  ·Guide](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Scaling workflows with Claude at your organizationGuide
+
+  ·Guide](https://academy.claude.com/tutorials/scaling-workflows-with-claude-cowork-at-your-organization)
+- [The unified Claude experience: what admins need to knowGuide
+
+  ·Guide](https://academy.claude.com/tutorials/unified-claude-experience-for-admins)
+- [Unified Claude: end-user rollout kitGuide
+
+  ·Guide](https://academy.claude.com/tutorials/claude-enterprise-end-user-rollout-kit)
+- [Plan your spend for unified ClaudeGuide
+
+  ·Guide](https://academy.claude.com/tutorials/claude-enterprise-spend-controls)
 - [How Anthropic uses Claude Cowork Guide
 
   ·Guide
@@ -94,11 +109,16 @@ Read the framework](https://academy.claude.com/tutorials/the-4-ds-of-ai-fluen
   ·Help Center
 
    (opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization)
-- [Claude Cowork and unified Claude security best practices Guide
+- [Set up and manage the new unified Claude experience for your Team organization Help Center
+
+  ·Help Center
+
+   (opens in new tab)](https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization)
+- [Unified Claude security best practices Guide
 
   ·Guide
 
-   (opens in new tab)](https://trust.anthropic.com/resources?s=uukz8hyx7jmdmo80lys36s&name=claude-cowork-and-unified-claude-security-best-practices)
+   (opens in new tab)](https://trust.anthropic.com/resources?s=3puokpm2aa1nn24nbcp0l&name=unified-claude-security-best-practices)
 - [Claude Cowork Desktop Security Architecture Guide
 
   ·Guide

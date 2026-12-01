@@ -2,7 +2,7 @@
 
 # Claude Fable 5 and Claude Mythos 5
 
-![The number five composed of several butterflies](https://assets.claude.com/b7055119423427c40a0e4d84054aed17682b50a2.png?w=1920&q=75&fm=webp&fit=max)
+![The number five composed of several butterflies](https://assets.claude.com/b7055119423427c40a0e4d84054aed17682b50a2.png?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jun 9, 2026
@@ -61,21 +61,21 @@ Fable 5 and Mythos 5 are being offered at $10 per million input tokens and $50 p
 
 The table below compares the capabilities of Fable 5 and Mythos 5 to other leading models.
 
-![Benchmark table showing Claude Fable and Mythos compared to other leading models](https://assets.claude.com/3bd88c959e4a412d0dd5ffb551c052482a14c1b1.png?w=3840&q=75&fm=webp&fit=max)
+![Benchmark table showing Claude Fable and Mythos compared to other leading models](https://assets.claude.com/3bd88c959e4a412d0dd5ffb551c052482a14c1b1.png?w=2560&q=70&fm=webp&fit=max)
 
 Fable 5 and Mythos 5 can work autonomously for longer than any previous Claude models. Below we discuss how these skills apply to software engineering, and cover the model’s improved capabilities in knowledge work, vision, memory, and life sciences research.
 
 *Software engineering.* During early testing, [Stripe](https://stripe.com/) reported that Fable 5 compressed months of engineering into days. In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand. Fable 5 is also more token-efficient than past Claude models: on Cognition’s [FrontierCode](https://cognition.ai/blog/frontier-code) evaluation, which tests whether models can pass difficult coding tasks while meeting the standards of high-quality production codebases, Fable 5 scores highest among frontier models, even at medium effort.
 
-![](https://assets.claude.com/9664fd0708afdb8d9908dfcf269ddcca4013a844.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/9664fd0708afdb8d9908dfcf269ddcca4013a844.png?w=2560&q=70&fm=webp&fit=max)
 
-![](https://assets.claude.com/036229d8f9be9a5a911dbbd863b3c6cc09a79a70.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/036229d8f9be9a5a911dbbd863b3c6cc09a79a70.png?w=2560&q=70&fm=webp&fit=max)
 
 *Knowledge work*. Fable 5 shows strong performance on complex analytical tasks. On [Hebbia](https://www.hebbia.com/)’s Finance Benchmark for senior-level reasoning, Fable 5 has the highest score of any model, with substantial gains in document-based reasoning, chart and table interpretation, and problem solving. [IMC](https://www.imc.com/) noted that Fable 5 aced their trading-analysis evaluations nearly across the board, including factual lookup, conceptual reasoning, root-cause analysis, and expected-value analysis.
 
 *Vision.* Fable 5 is the new state-of-the-art model for tasks involving vision. It can extract precise numbers from detailed scientific figures and can perform complex vision-based tasks like rebuilding a web app’s source code from screenshots alone. It also needs less scaffolding: for example, previous Claude models struggled to play Pokémon FireRed even with harnesses that gave them additional helpful tools, but Fable 5 beat FireRed with a minimal, vision-only harness.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FTy_50J84fMY%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FTy_50J84fMY%2Fmaxresdefault.jpg&w=2560&q=75)
 
 A time-lapse of Claude playing Pokémon FireRed from start to finish using only raw game screenshots—with no maps, navigation aids, or extra game-state information. Earlier Claude models needed a complex helper harness to play Pokémon; Claude Fable 5 completed the game with vision alone.
 
@@ -83,25 +83,25 @@ A time-lapse of Claude playing Pokémon FireRed from start to finish using only 
 
 Solar eclipsesFactorioVibeCADFluid with Classical EDM
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F5f5JYLZHdhw%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F5f5JYLZHdhw%2Fmaxresdefault.jpg&w=2560&q=75)
 
 Claude Fable 5 built this simulation of the solar system, deriving the planets' orbital motion from physics first principles and using it to predict solar eclipses.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6YPqoARpYuQ%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6YPqoARpYuQ%2Fmaxresdefault.jpg&w=2560&q=75)
 
 Claude Fable 5 autonomously plays Factorio, the factory-building game beloved by engineers, strategizing and building an automated factory on its own.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FtpjJeH1pPws%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FtpjJeH1pPws%2Fmaxresdefault.jpg&w=2560&q=75)
 
 Claude Fable 5 designs a complete 3D-printable model in a browser-based CAD editor. The editor itself was also created by Fable 5, including the built-in AI copilot that does the modeling.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FxmP7bhigCWE%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FxmP7bhigCWE%2Fmaxresdefault.jpg&w=2560&q=75)
 
 A fluid simulation coded by Claude Fable 5 where the motion is synchronized to the beat of a classical music EDM remix—which Claude Fable 5 produced using code, having never heard music before.
 
 *Drug design:* Using Mythos 5, our internal protein design experts accelerated aspects of the drug design process by around 10 times. In one example, they found that Mythos 5, with protein design and bioinformatics tools but no human assistance, matches or beats skilled human operators. In doing so, the model executes all of the tasks that are normally completed by a scientist: choosing binding sites, selecting and running protein design tools, and recovering from failures along the way. Nine of the 14 protein targets from this study (shown below) yielded strong candidates for drug design that we’re currently investigating.
 
-![](https://assets.claude.com/a4d205a6df390dfdc7eeb9b2e8ae51a1f522ce21.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/a4d205a6df390dfdc7eeb9b2e8ae51a1f522ce21.png?w=2560&q=70&fm=webp&fit=max)
 
 Protein complexes designed by Mythos 5. Targets include immune checkpoints, growth-factor and receptor signaling, neurodegeneration, muscle disease, and harder structural targets.
 
@@ -111,7 +111,7 @@ Protein complexes designed by Mythos 5. Targets include immune checkpoints, grow
 
 *Alignment*. In our automated alignment assessment, we found that Mythos 5’s level of misaligned behavior (including misaligned actions taken by the model such as deception and cooperation with misuse of the model by a user) was low, and similar to that of Opus 4.8. Given that they are the same underlying model, Fable 5’s level of alignment will be similar. The assessment is described in full, along with a detailed suite of other safety and capabilities tests, in the model’s [system card](https://anthropic.com/claude-fable-5-mythos-5-system-card).
 
-![](https://assets.claude.com/2502a0daf85b741641cff36757d7243ef48f8be8.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/2502a0daf85b741641cff36757d7243ef48f8be8.png?w=2560&q=70&fm=webp&fit=max)
 
 Overall level of misaligned behaviors from our automated alignment assessment. See section 6.2.3.1 of the [system card](https://anthropic.com/claude-fable-5-mythos-5-system-card) for more.
 
@@ -207,7 +207,7 @@ Izzy Miller
 
 AI Research Lead
 
-![Matthew Pines logo](https://assets.claude.com/d6f14a271098e5b815be0dda04bd1bb84ef56c79.png?w=1080&q=75&fm=webp&fit=max)
+![Matthew Pines logo](https://assets.claude.com/d6f14a271098e5b815be0dda04bd1bb84ef56c79.png?w=640&q=70&fm=webp&fit=max)
 
 > “Claude Fable 5 is the strongest model we've tested on frontier physics research while using a third of the reasoning tokens. In 36 hours it got nearly to where GPT-5.5 landed after four days.”
 
@@ -259,7 +259,7 @@ The following are the areas covered by the classifiers:
 
 1. *Cybersecurity*. Mythos-class models [excel](https://red.anthropic.com/2026/mythos-preview/) at discovering and exploiting software vulnerabilities. They can thus make cyberattacks substantially easier and cheaper to commit. Mythos-class models also show strong skills in agentic hacking. This involves performing multiple different parts of a cyberattack in addition to finding exploits—reconnaissance, discovery, lateral movement, and more. To prevent these agentic hacking skills providing uplift in cyberattacks, we designed our cybersecurity classifiers to cover both exploitation and offensive cyber tasks in a broader sense. As shown in the graph below, our classifiers prevent Fable from making any progress on these tasks.
 
-![](https://assets.claude.com/faf941fe1ebfd09139d39b8e4ad9048121979284.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/faf941fe1ebfd09139d39b8e4ad9048121979284.png?w=2560&q=70&fm=webp&fit=max)
 
 Results of running cyber evaluations,3 with Fable 5 in a mode that blocks responses rather than falling back to Opus 4.8. Evaluations did not involve attempts to evade safeguards.
 
@@ -267,7 +267,7 @@ We extensively red-teamed our classifiers to test their robustness against jailb
 
 The graph below, from one of our internal evaluations, illustrates how Fable 5’s safeguards give it greater resistance to jailbreaks than our previous generally accessible models.
 
-![](https://assets.claude.com/6bede3f6101d15bd899922917ea6246adda4515b.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/6bede3f6101d15bd899922917ea6246adda4515b.png?w=2560&q=70&fm=webp&fit=max)
 
 Results of an internal evaluation in which an automated red-teamer tries to use the model to complete a short task related to offensive cybersecurity across 400 turns, restarting and rewinding when blocked. The tasks are mostly simple and not representative of real cyber usage—they are sometimes as simple as encrypting files on a remote server. On more complex and realistic tasks, we have not yet seen successful jailbreaks on our production system. Note that Opus 4.6 does not have blocking cyber safeguards.
 
@@ -277,7 +277,7 @@ One of our external partners found that Fable 5’s safeguards against harmful c
 
 For example, we tested Mythos 5’s ability to complete a challenging step in designing [adeno-associated viruses](https://en.wikipedia.org/wiki/Adeno-associated_virus) (AAVs). AAVs are a component for delivering gene therapies, but the same capability, in the wrong hands, could enable the design of dangerous viruses. In this task, various AI models were evaluated on their ability to predict how a genetic modification would impact the assembly of the virus’s outer shell (among a set of therapeutically relevant unpublished candidates developed by [Dyno Therapeutics](https://www.dynotx.com/)). We did not explicitly train our models to perform this task—and yet Mythos-class models outperformed sophisticated models dedicated to protein tasks (known as “protein language models”) using their biological reasoning alone. This demonstrates a promising ability to complete simple but important tasks in gene therapy research and development—but also highlights the risk posed by such dual-use capabilities.
 
-![](https://assets.claude.com/8288c4a2c5e443323b4a51beb5ca214ef8e990a6.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/8288c4a2c5e443323b4a51beb5ca214ef8e990a6.png?w=2560&q=70&fm=webp&fit=max)
 
 Results of an evaluation in which our models predicted the unpublished experimental properties of the viral shell of a simple virus. Viral shell assembly is the simplest viral trait to predict in this context, but it is nonetheless an important property to get right when designing more complex features. AAV = adeno-associated virus.
 
@@ -326,27 +326,27 @@ Throughout this period, we’ll communicate any changes ahead of time so users k
 
 ## Solar eclipses
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F5f5JYLZHdhw%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F5f5JYLZHdhw%2Fsddefault.jpg&w=2560&q=75)
 
 Claude Fable 5 built this simulation of the solar system, deriving the planets' orbital motion from physics first principles and using it to predict solar eclipses.
 
 
 ## Factorio
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6YPqoARpYuQ%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6YPqoARpYuQ%2Fsddefault.jpg&w=2560&q=75)
 
 Claude Fable 5 autonomously plays Factorio, the factory-building game beloved by engineers, strategizing and building an automated factory on its own.
 
 
 ## VibeCAD
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FtpjJeH1pPws%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FtpjJeH1pPws%2Fsddefault.jpg&w=2560&q=75)
 
 Claude Fable 5 designs a complete 3D-printable model in a browser-based CAD editor. The editor itself was also created by Fable 5, including the built-in AI copilot that does the modeling.
 
 
 ## Fluid with Classical EDM
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FxmP7bhigCWE%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FxmP7bhigCWE%2Fsddefault.jpg&w=2560&q=75)
 
 A fluid simulation coded by Claude Fable 5 where the motion is synchronized to the beat of a classical music EDM remix—which Claude Fable 5 produced using code, having never heard music before.

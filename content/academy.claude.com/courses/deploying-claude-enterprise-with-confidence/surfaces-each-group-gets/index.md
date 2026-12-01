@@ -16,14 +16,15 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fdeployin
 
 This is the second of the five decisions, Access. You’ve created your groups. Now you grant them access to different Claude surfaces. A surface is a place your members use Claude, and your Claude Enterprise contract can include several (e.g., Claude chat, Claude Cowork, Claude Code, Claude for Microsoft 365).
 
-Under most Claude Enterprise contracts, every surface the contract covers is available for your organization to switch on. Who can then use it depends on their role: members on the built-in roles get every surface that is on; a Custom-role member gets a surface only when you grant it. The work is deciding who gets which, and when, so that a surface reaches a group when your rollout strategy calls for it, rather than switching everything on at once. Two mechanics come before that decision: how a grant reaches a group, and the models these surfaces run on.
+Under most Claude Enterprise contracts, every surface the contract covers is available for your organization to switch on. Who can then use it depends on their role: members on the built-in roles get every surface that is on; a Custom-role member gets a surface only when their role includes it. The work is deciding who gets which, and when, so that a surface reaches a group when your rollout strategy calls for it, rather than switching everything on at once. Two mechanics come before that decision: how a grant reaches a group, and the models these surfaces run on.
 
 ## How access is granted[](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/surfaces-each-group-gets)
 
-Two layers decide whether a group can use a surface, and both must allow it.
+Two layers decide whether a group can use a surface, and both must allow it. When you turn on unified Claude, you'll also need to check which roles are selected in the list that opens.
 
-- **The organization-wide toggle is the ceiling:** each surface has an on/off switch for the whole organization. Off means nobody has it, regardless of what their role allows.
+- **The organization-wide toggle is the ceiling:** each surface has an on/off switch for the whole organization. Off means nobody has it, regardless of what their role allows. The unified Claude experience has its own switch, `Chat and Cowork unified`, separate from Cowork.
 - **The role grant decides who has access under that ceiling:** once a surface is on organization-wide, you grant it to the roles attached to the groups that should have it. Attach the surface to a group’s role, and every Custom-role member of the group gets it (Lesson 5); leave it off the role, and that group doesn’t gain access to the surface.
+- **Turning on unified Claude reaches your custom roles:** a list opens with every eligible custom role selected, even roles where you had turned it off. Clear any role that shouldn't have it, then confirm. Built-in roles and roles on `All capabilities` or `All generally available` can't be cleared, so move anyone who shouldn't have it, except Owners and Admins, to a custom role with it off first.
 
 The interactive widget below shows the chain end to end: members land in a group, and the role applied to the group is what turns their access on.
 

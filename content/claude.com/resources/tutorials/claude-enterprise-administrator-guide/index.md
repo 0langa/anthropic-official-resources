@@ -69,6 +69,7 @@ Review security details at the [Anthropic Trust Center(opens in new tab)](https:
 - Compliance API and Audit log access configured — [Compliance API(opens in new tab)](https://support.claude.com/en/articles/13015708-access-the-compliance-api) and [Audit Logs(opens in new tab)](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs)
 - Set up Connectors — [Information on Connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-pre-built-web-connectors-using-remote-mcp)
 - Admin roles assigned — [Member Roles(opens in new tab)](https://support.claude.com/en/articles/9267276-roles-and-permissions)
+- The unified Claude experience reviewed — [The unified Claude experience: what admins need to know(opens in new tab)](https://academy.claude.com/tutorials/unified-claude-experience-for-admins)
 - Claude Code seat configuration completed (see next section)
 - Claude desktop app pre-installed on developer machines, with Claude Code turned on in it (see next section)
 
@@ -333,6 +334,7 @@ A comprehensive directory of support, training, and enablement resources for Cla
 - [Control project sharing for your organization(opens in new tab)](https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization) — Turn off project sharing or public projects, for the whole organization or by role
 - [Managing user feedback settings(opens in new tab)](https://support.claude.com/en/articles/10504844-managing-user-feedback-settings-on-team-and-enterprise-plans) — Configure whether user feedback is shared with Anthropic
 - [Cowork for Enterprise(opens in new tab)](https://support.claude.com/en/articles/13455879-cowork-for-team-and-enterprise-plans) — Enabling and configuring Cowork mode for your organization
+- [Set up and manage the new unified Claude experience for your Enterprise organization(opens in new tab)](https://support.claude.com/en/articles/17444462) — Turning it on, role access, and which settings apply
 - [Visual and interactive content controls(opens in new tab)](https://support.claude.com/en/articles/13663666-visual-and-interactive-content-for-team-and-enterprise-plans) — Admin controls for visual content generation features
 
 ### Projects & Knowledge Management[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
@@ -365,7 +367,7 @@ A comprehensive directory of support, training, and enablement resources for Cla
 
 ### Cowork & Desktop Agent[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Getting started with Cowork(opens in new tab)](https://support.claude.com/en/articles/13345190-getting-started-with-cowork) — Desktop agent mode where Claude creates files, runs code, and automates workflows
+- [Get started with Claude Cowork(opens in new tab)](https://support.claude.com/en/articles/13345190-getting-started-with-cowork) — How Claude creates files, runs code, and automates workflows in Cowork
 - [Using Cowork safely(opens in new tab)](https://support.claude.com/en/articles/13364135-using-cowork-safely) — Safety guidelines and sandboxing details
 
 ### Personalization[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)

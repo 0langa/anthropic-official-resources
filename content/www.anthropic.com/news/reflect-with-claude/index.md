@@ -36,15 +36,15 @@ We built this feature to help answer these types of questions. It lets you easil
 
 Your reflection starts with a summary of how you've been using Claude, covering key topics, your usage patterns, and the types of tasks you often work through.
 
-![](https://assets.claude.com/8f9c2edee0320af93374739e50b284fbd8277a4a.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/8f9c2edee0320af93374739e50b284fbd8277a4a.png?w=2560&q=70&fm=webp&fit=max)
 
 You can look back on your Claude chat activity over the past 1, 3, 6, or 12 months.
 
 The reflect feature provides a breakdown of when you use Claude most, and what you spent that time working on. Soon, we'll add a view of how much time you've spent using Claude.
 
-![](https://assets.claude.com/1792ae1d46980ce4be410547de419eef1a62fc1e.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/1792ae1d46980ce4be410547de419eef1a62fc1e.png?w=2560&q=70&fm=webp&fit=max)
 
-![](https://assets.claude.com/73ca599af34bd5e97f3c38ddef8ca1bcca99a3cd.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/73ca599af34bd5e97f3c38ddef8ca1bcca99a3cd.png?w=2560&q=70&fm=webp&fit=max)
 
 Your reflection also invites you to step back and examine the role Claude plays in your life. It will periodically surface questions like, "*What's one thing you want to keep doing yourself, even if Claude could do it faster?"* and give you the chance to talk it through with Claude.
 
@@ -61,7 +61,7 @@ You can use your reflection to build new skills and sharpen how you work with Cl
 
 Your report gives you a summary of your Claude activity across each dimension, with examples of how you tend to collaborate with Claude, like noting that you often rework email drafts in your own voice, or delegate tasks only after settling the strategy yourself. Your reflection will also offer practical suggestions, like starting a Project instead of needing to re-explain the context of ongoing work.
 
-![](https://assets.claude.com/343a9332ed0087e0fefd3327a2760fd639fa6a4e.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/343a9332ed0087e0fefd3327a2760fd639fa6a4e.png?w=2560&q=70&fm=webp&fit=max)
 
 ## Privacy and sensitive topics
 
@@ -71,4 +71,4 @@ We built this tool to be a reflection of how you use Claude. For some users, thi
 
 ## Getting started
 
-This tool is currently available in beta for Free, Pro, and Max users who have memory turned on. Open [Settings in Claude](https://claude.ai/redirect/website.v1.0c6a5034-ac0f-48c5-a155-fbe6e2516698/settings/reflect) on the web or the desktop app, and select the option to reflect on your usage to generate your report. If you can't generate a report, it may be because you don’t have [Memory](https://claude.ai/redirect/website.v1.0c6a5034-ac0f-48c5-a155-fbe6e2516698/settings/capabilities?modal=memory) turned on. Reflecting on your Cowork conversations will be available soon.
+This tool is currently available in beta for Free, Pro, and Max users who have memory turned on. Open [Settings in Claude](https://claude.ai/redirect/website.v1.cdebf629-077a-4ce1-8f7d-71cd09953df7/settings/reflect) on the web or the desktop app, and select the option to reflect on your usage to generate your report. If you can't generate a report, it may be because you don’t have [Memory](https://claude.ai/redirect/website.v1.cdebf629-077a-4ce1-8f7d-71cd09953df7/settings/capabilities?modal=memory) turned on. Reflecting on your Cowork conversations will be available soon.

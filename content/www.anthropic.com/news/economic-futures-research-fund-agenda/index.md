@@ -2,7 +2,7 @@
 
 # A research agenda for the Economic Futures Research Fund
 
-![A research agenda for the Economic Futures Research Fund](https://assets.claude.com/e2d63c42cc71a3658b0c0819cdfad4304778121b.jpg?w=1920&q=75&fm=webp&fit=max)
+![A research agenda for the Economic Futures Research Fund](https://assets.claude.com/e2d63c42cc71a3658b0c0819cdfad4304778121b.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jul 22, 2026

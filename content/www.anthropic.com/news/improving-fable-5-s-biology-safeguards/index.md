@@ -58,7 +58,7 @@ Over the past several weeks, we've carefully rewritten the classifier’s consti
 
 As is illustrated in the diagram below, these updates meant that—compared to at the time of Fable 5’s launch—the classifier will trigger for many fewer benign biology-related requests.
 
-![](https://assets.claude.com/e6d3c7b32cc8a0798c0ad58a2340f846b3c8af42.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/e6d3c7b32cc8a0798c0ad58a2340f846b3c8af42.png?w=2560&q=70&fm=webp&fit=max)
 
 Illustration of our biology classifiers. Content that falls on the left-hand side of the classifier boundary is allowed; content that falls on the right-hand side is safeguarded (and is therefore blocked and sent instead to a less capable model);. Clearly harmful content (red), and content that is dual-use (orange), triggers the classifier and is blocked. We include a safety margin that includes content that is very likely benign but which is still blocked out of an abundance of caution (light green). Clearly benign content is in darker green.Upon its launch, Fable 5 had very broad classifiers (A) that triggered on a wide range of requests—even ones that were almost certainly benign (those in the safety margin). The classifier boundary is thus very far to the left-hand side of the diagram. The update we are announcing today (B) means that many more benign requests are allowed by the classifier, which has become better at discerning subtle differences between benign and dual-use queries. The classifier boundary in the diagram has therefore moved further to the right-hand side.
 

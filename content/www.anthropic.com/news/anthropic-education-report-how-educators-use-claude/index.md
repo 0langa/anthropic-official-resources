@@ -2,13 +2,10 @@
 
 # **Anthropic Education Report:**How educators use Claude
 
-![Anthropic Education Report: How educators use Claude](https://assets.claude.com/5a18a37e9f323c818fbb17fabca7d1262aeca401.jpg?w=1920&q=75&fm=webp&fit=max)
+![Anthropic Education Report: How educators use Claude](https://assets.claude.com/5a18a37e9f323c818fbb17fabca7d1262aeca401.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Aug 27, 2025
-
-Team
-:   [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
 Topics
 :   - [Education](https://www.anthropic.com/search?topic=education)
@@ -63,7 +60,7 @@ We complemented our analysis with survey data and qualitative research from 22 N
 
 The most prominent use of AI, as revealed by both our Claude.ai analysis and our qualitative research with Northeastern, was for curriculum development. Our Claude.ai analysis also surfaced academic research and assessing student performance as the second and third most common uses.
 
-![Bar chart showing three educational AI use cases: "Develop curricula" (57%), "Conduct academic research" (13%), and "Assess student performance" (7%). Each category shows common requests and the split between augmentation and automation approaches, with augmentation generally preferred over automation across all categories.](https://assets.claude.com/4c5504abad57cc0bc8a086f524134254c51598b0.png?w=3840&q=75&fm=webp&fit=max)
+![Bar chart showing three educational AI use cases: "Develop curricula" (57%), "Conduct academic research" (13%), and "Assess student performance" (7%). Each category shows common requests and the split between augmentation and automation approaches, with augmentation generally preferred over automation across all categories.](https://assets.claude.com/4c5504abad57cc0bc8a086f524134254c51598b0.png?w=2560&q=70&fm=webp&fit=max)
 
 Top three AI uses among educators, as based on 74,000 conversations of Claude.ai data: Develop curricula (57% of the conversations in our analysis), Conduct academic research (13%), and Assess student performance (7%). The augmentation/automation spectrum of how faculty use AI for these tasks is also displayed.
 
@@ -121,7 +118,7 @@ These creations represent a shift from AI as conversational assistant to AI as c
 
 Our analysis reveals a nuanced picture of how educators balance AI augmentation (collaborative use) versus automation (delegating tasks entirely), building upon Anthropic’s prior work on the [Economic Index](https://www.anthropic.com/news/the-anthropic-economic-index).
 
-![Horizontal stacked bar chart titled "Augmentation vs. Automation for Educator Tasks" showing 12 different academic tasks (like university teaching, grant writing, academic advising, etc.) with percentage breakdowns between augmentation approaches (shown in blue) and automation approaches (shown in purple). Most tasks show higher preference for augmentation over automation, with percentages varying across different task categories.](https://assets.claude.com/42a1f4533a5fb5b2e7b160cb0bb8c761ed8c73c8.png?w=3840&q=75&fm=webp&fit=max)
+![Horizontal stacked bar chart titled "Augmentation vs. Automation for Educator Tasks" showing 12 different academic tasks (like university teaching, grant writing, academic advising, etc.) with percentage breakdowns between augmentation approaches (shown in blue) and automation approaches (shown in purple). Most tasks show higher preference for augmentation over automation, with percentages varying across different task categories.](https://assets.claude.com/42a1f4533a5fb5b2e7b160cb0bb8c761ed8c73c8.png?w=2560&q=70&fm=webp&fit=max)
 
 The percentage of educator conversations with Claude.ai that involved augmentation (where AI collaborates with a user to perform a task) versus automation (where AI directly performs tasks\*), for a given task category. We identified tasks associated with educator-related occupations in the O\*NET database of occupational information from the U.S. Department of Labor. We grouped similar tasks together to create high-level categories of tasks, which are reported above.
 
@@ -144,7 +141,7 @@ This variation demonstrates that educators’ likelihood to delegate entirely to
 
 Educators also seem more likely to use AI in an augmentative manner for work requiring creativity or complex decision-making, such as writing grant proposals. When brainstorming, one surveyed professor wrote,
 
-> ““It's the conversation with the LLM that's valuable, not the first response. This is also what I try to teach students. Use it as a thought partner, not a thought substitute.””
+> “It's the conversation with the LLM that's valuable, not the first response. This is also what I try to teach students. Use it as a thought partner, not a thought substitute.”
 
 That said, 48.9% of grading-related conversations being identified as automation-heavy remains concerning. Although surveyed professors thought this was the single task that AI was *least* effective at, it was seen in the Claude.ai data. And even if this represents only 7% of the Claude.ai conversations we studied, it emerged as the second most automation-heavy task. This includes sub-tasks like providing feedback on student assignments and grading their work using rubrics. While it’s not clear to what degree these AI-generated responses factor into the final grades and feedback, the interactions surfaced by our research do show some amount of delegation to Claude.
 
@@ -152,13 +149,13 @@ Using AI in grading remains a contentious issue among educators. One Northeaster
 
 While there are ways AI feedback can support a student’s development, such as through automatic systems providing formative feedback (e.g. those being built by educators in Claude Artifacts), most educators seem to agree that grading shouldn’t be anywhere close to fully automated.
 
-![Four simple line icons on a light gray background showing: a hand selecting documents, a laboratory flask, a presentation screen with pie chart and upward arrow, and a calendar grid.](https://assets.claude.com/25a30bf5521d4d6bb57818df97984e9f0eb47642.png?w=3840&q=75&fm=webp&fit=max)
+![Four simple line icons on a light gray background showing: a hand selecting documents, a laboratory flask, a presentation screen with pie chart and upward arrow, and a calendar grid.](https://assets.claude.com/25a30bf5521d4d6bb57818df97984e9f0eb47642.png?w=2560&q=70&fm=webp&fit=max)
 
 ## How educators are rethinking what to teach
 
 Many educators recognize that AI tools are changing the way students learn. That in turn puts pressure on educators to change the way they’re teaching. As one surveyed professor put it:
 
-> ““AI is forcing me to totally change how I teach. I am expending a lot of effort trying to figure out how to deal with the cognitive offloading issue.” ”
+> “AI is forcing me to totally change how I teach. I am expending a lot of effort trying to figure out how to deal with the cognitive offloading issue.”
 
 It’s also changing what professors are teaching. In coding, for example, according to one professor, “AI-based coding has completely revolutionized the analytics teaching/learning experience. Instead of debugging commas and semicolons, we can spend our time talking about the concepts around the application of analytics in business.”
 
@@ -166,8 +163,7 @@ More broadly, the ability to evaluate AI-generated content for accuracy is becom
 
 Assessments also are starting to look different. While student cheating and cognitive offloading remain a concern, some educators are rethinking their assessments.
 
-> ““If Claude or a similar AI tool can complete an assignment, I don’t worry about students cheating; I [am] concerned that we are not doing our job as educator[s].”
-> ”
+> “If Claude or a similar AI tool can complete an assignment, I don’t worry about students cheating; I [am] concerned that we are not doing our job as educator[s].”
 
 In one particular Northeastern professor’s case, they shared that they “will never again assign a traditional research paper” after struggling with too many students submitting AI-written assignments. Instead, they shared: “I will redesign the assignment so it can't be done with AI next time. I had one student complain that the weekly homework was hard to do and they were annoyed because Claude and ChatGPT was useless in completing the work. I told them that was a compliment, and I will endeavor to hear that more from students.”
 
@@ -204,13 +200,13 @@ Our research captures educators in a moment of active experimentation, building 
 
 \*In cases where the augmentation/automation category could not be identified, we excluded those from the chart. For more information on these categories, please see our Anthropic Economic Index [research](https://arxiv.org/pdf/2503.04761).
 
-## Authors & acknowledgements
+## Acknowledgments
 
 ### Contributors
 
 Drew Bent\* and Kunal Handa\* designed and executed the experiments and wrote the blog post.
 
-### Acknowledgements
+### Acknowledgments
 
 Esin Durmus, Alex Tamkin, Miles McCain, Stuart Ritchie, Jennifer Martinez, Ryan Donegan, and Jason Jones provided valuable feedback and discussion.
 

@@ -1,6 +1,6 @@
 # Expanding our partnership with GSA to bring Claude to all levels of government
 
-![Expanding our partnership with GSA to bring Claude to all levels of government](https://assets.claude.com/2f6117985bbab5d2b0459369f6b25d1942643066.jpg?w=1920&q=75&fm=webp&fit=max)
+![Expanding our partnership with GSA to bring Claude to all levels of government](https://assets.claude.com/2f6117985bbab5d2b0459369f6b25d1942643066.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 27, 2026

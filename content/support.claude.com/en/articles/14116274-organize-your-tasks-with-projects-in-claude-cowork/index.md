@@ -2,6 +2,8 @@
 
 Projects in Claude Cowork let you group related tasks into dedicated workspaces with their own files, context, instructions, and memory. Projects work the same way in Cowork and in Claude. New projects you create in Cowork are saved to your Claude account, so you can pick them up from your other devices. Claude Desktop also moves projects you created from a folder on your computer into your Claude account, and their folders and files stay on your computer. Learn more about **[local projects moved to your Claude account](#h_6a11f1ee1d)**.
 
+**Note:** This article describes classic projects. Learn more about **[the new version of projects](https://support.claude.com/en/articles/9517075-what-are-projects#h_e9fb2a161e)**.
+
 ## Availability
 
 Projects in Cowork require the latest version of Claude Desktop. Download or update at **claude.com/download**.
@@ -16,23 +18,23 @@ The new Claude experience, which combines chat and Cowork, is rolling out to Pro
 
 Find **Projects** in the left navigation panel and click the “+” button to see the three different ways to create a project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183720240/6f6ef438913391703598d86d606c/CleanShot+2026-03-20+at+09_11_43.png?expires=1795962600&amp;signature=d4cc80bcd3854568ded16c43fa261488e8035c1f2fe1366913dd5a4b2a2538c5&amp;req=diEvFc58nYNbWfMW1HO4zcOgigCz1ypzZwSvwegvtgwBhLpe1pSEi8CSQlxm%0Au7FqBRRD6ELLGs%2BfmTI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183720240/6f6ef438913391703598d86d606c/CleanShot+2026-03-20+at+09_11_43.png?expires=1796191200&amp;signature=c71f6412cfd532a814b4fa9977724251f9c766233428aa2550846b819c1fc4e0&amp;req=diEvFc58nYNbWfMW3nq%2BgS9JzlhU7fWFQL%2FmZ15UIz328rxdG8ak72phttPa%0ArTFw3bOu%2BWFUJTTcqPPN6XSt4Mo%3D%0A)
 
 ### Start from scratch
 
 Selecting “Start from scratch” allows you to set up a new folder with instructions and files:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177090014/07832b50003cf7fd3b4e9c7c448b/3385d9b8-c3e7-42b9-ae3f-4d213baa53a7?expires=1795962600&amp;signature=15792bff6dee3f67ef92738eb1df093f3091ce17c4b6944f3c5a3d4fea38ded9&amp;req=diEgEcl3nYFeXfMW1HO4zZCoQohMSHeQvb0suCMAnj1zk5cuBRWtzXN%2BB6pz%0AoBpygx%2Foo5H5T1%2By2nc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177090014/07832b50003cf7fd3b4e9c7c448b/3385d9b8-c3e7-42b9-ae3f-4d213baa53a7?expires=1796191200&amp;signature=9add06d81e90b97aa061720a08c38c20b69b8cc944064d8b182d2b2dd8fb6e2f&amp;req=diEgEcl3nYFeXfMW3nq%2BgQzh0zjogibBzHl%2FmMBCSA0n8JPQZY4HJ%2B0cqUz3%0AUbYO04qTHeVFXMfZNStWbjj8QOE%3D%0A)
 
 ### Import from a Claude project
 
 After selecting “Import from project,” you’ll see a “Search projects in Chat…” field:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1795962600&amp;signature=a20968eeb9944c5036b337b715e528a906174ffa0fe346580b6d067eea3658ac&amp;req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UWZUzJoZjggUT7FIJz%2FkD2Zp2%2B8NF4bi1cPB%0Ag86o9FTF4ZYYqthyylI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1796191200&amp;signature=c24834dcc49cbca85184d72fa7110a2e95af550af93504721782a6f95adb3cb4&amp;req=diEvFc5%2FmohZW%2FMW3nq%2BgTD%2BXnQPQQJuesKJnMKe4XtRi6D9wHSRukKSS%2Brb%0AAdVI4I0rpeZCtlfcPyzhijXOHw8%3D%0A)
 
 Clicking into the field will display a drop-down showing your recent projects, but you can also use it to search all your projects. After you select a chat project (bulk upload is not supported), you can name the new Cowork project and choose where to save it on your computer:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183727973/7a25430123d9e13e7c3cdd411f70/CleanShot+2026-03-20+at+09_13_41.png?expires=1795962600&amp;signature=eed9dcdd32d097a983e8365316e979a8a86d25bc7577e9cf892ea5bf50d07933&amp;req=diEvFc58mohYWvMW1HO4zU%2FKAyZP%2BiHKI7f%2FdY0VL6j1CZXupSg3VKD3W8y7%0AA1Hb6hogiS2NgBByNIc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183727973/7a25430123d9e13e7c3cdd411f70/CleanShot+2026-03-20+at+09_13_41.png?expires=1796191200&amp;signature=e5f6c8579ddd10e6e00949772948f64f20445c0c56c85809f26b12c1ec5d1c2e&amp;req=diEvFc58mohYWvMW3nq%2Bga1gukvj%2FMEPpgGHI3TxybOKhA1mliD1rjL%2FuttR%0AxbdbN4yJ%2BJdBl4GlTl1LNRSa10A%3D%0A)
 
 Clicking “Create” will transfer the files and instructions from your existing Claude project and create a new Cowork project.
 
@@ -40,11 +42,11 @@ Clicking “Create” will transfer the files and instructions from your existin
 
 If you select “Use an existing folder,” you’ll be prompted to pick a file to use as context for the new Cowork project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087935/2f0052dae601d0b7fecdc029e1c3/2e3ca9e7-23b1-436e-bbdb-edcd31c41f15?expires=1795962600&amp;signature=272a367b9db7ffd8e456b91cafdedbf1388e7f869c23ea7730bcf94251586c41&amp;req=diEgEcl2mohcXPMW1HO4zejrnjPfEyFZuv8e2Xj2xOVHH0L1RWK7firS0DmL%0AOFFJrADnZGUdTzS%2BDug%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087935/2f0052dae601d0b7fecdc029e1c3/2e3ca9e7-23b1-436e-bbdb-edcd31c41f15?expires=1796191200&amp;signature=af68d4142e0d415c839f05246a68b6180bd0fe4eeb71bb4cbec0606093dfe6a6&amp;req=diEgEcl2mohcXPMW3nq%2BgQekV9tTOMobEJoJNd33oKptxShmsRGnv1nHE3t2%0A%2B0adWmSRM9Z%2F9h7Wd5%2FglxRoh8Q%3D%0A)
 
 After selecting a folder, you can name the new Cowork project, choose where to save it on your computer, add instructions, and attach any additional files. Click “Create” to start using your new project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087937/f59dbe3fc28448a9597ea097cb4d/96a59acb-4054-4b4b-a208-751f9711f535?expires=1795962600&amp;signature=cda814d0d19be1097045cc71a26df60fd12a0444f1a560b442cdf7fa6f46ef12&amp;req=diEgEcl2mohcXvMW1HO4zUq4Vua9haA8MfnqHouW6MKmE0W8fsMecDnWmbQy%0AZlrD9W8b6nldIrkQ3%2B0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087937/f59dbe3fc28448a9597ea097cb4d/96a59acb-4054-4b4b-a208-751f9711f535?expires=1796191200&amp;signature=aad562c89d365c93ac24b863ce2d419dec19b1f9a55afc15b8c8671d0db0cefd&amp;req=diEgEcl2mohcXvMW3nq%2BgY9ePC74ro75r8OgV6Sj3BIiDyjH2Tp3rHh%2FzYfL%0AShLh8I2h2lZSKA7uSTIqScUbSUI%3D%0A)
 
 ---
 
@@ -74,7 +76,7 @@ For more information about how memory works, see **[Use Claude’s chat search a
 
 ## Share a project
 
-Project sharing is available on Team and Enterprise plans.
+Project sharing is available on Team and Enterprise plans. Projects on the new version (beta) can't be shared.
 
 Cowork projects share the same way as projects in Claude. You can give people in your organization “Can view” or “Can edit” access, and change or remove that access later. Learn more about **[sharing projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects#h_551239a4d4)**.
 
@@ -114,6 +116,6 @@ After the move, the original local project no longer appears in your projects li
 
 ## Current limitations
 
-- Projects are only available in Cowork, not in Claude Code. Support for Claude Code is planned for a future update.
+- Classic projects aren't available in Claude Code. The **[new version of projects (beta)](https://support.claude.com/en/articles/9517075-what-are-projects#h_e9fb2a161e)** works in Claude Code where it's turned on.
 
 - On Team and Enterprise plans without **Chat and Cowork unified**, projects you create from an existing folder on your computer stay on that computer and aren’t saved to your Claude account.

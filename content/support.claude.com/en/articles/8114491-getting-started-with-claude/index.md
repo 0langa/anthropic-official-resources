@@ -36,7 +36,7 @@ You use **prompts** to communicate with Claude. The best approach is to speak to
 
 Type your prompt into the chat interface and click the submit button to start a conversation with Claude. You can click the "+" button in the lower left or type "/" to view additional options and commands:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1795874400&amp;signature=91df0d6dd190ea64f2c635afb8c7318396ef5362a983a3394e15cdac180241d9&amp;req=dSkmEMt%2BlYRYUfMW1HO4zV2J7CrCs4OF9crMELaMZPx%2FgeNPwmKf2LSWVk4g%0AHGbHEbUhwlvcxEqij3Q%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1796256000&amp;signature=658f86603dbac11911baba5f09211ebdc461a02882dbc5af110d85022fa77759&amp;req=dSkmEMt%2BlYRYUfMW3nq%2Bgehpi5wgAV9J2Ldyx%2BM3b7e9yOMnv%2FvqWBgyZlpP%0AnQyaA1Xar6fE2Skf5OClK9xqKxE%3D%0A)
 
 ---
 
@@ -44,7 +44,7 @@ Type your prompt into the chat interface and click the submit button to start a 
 
 ### Which model am I talking to?
 
-The model you're currently chatting with is displayed either below your text input (on web and desktop) or at the top of your screen (on mobile). You can click on the model you're using to open the model selector and switch to another available model.
+The model you're currently chatting with is displayed either below your text input (on web and desktop) or in the message box (on mobile). If you don't see it, tap the message box. You can click on the model you're using to open the model selector and switch to another available model.
 
 You can also choose how much effort Claude puts into each response and whether it uses extended thinking. Learn more about **[changing the model, effort, and thinking settings](https://support.claude.com/en/articles/8664678)**.
 

@@ -77,6 +77,10 @@ What exit 2 does depends on when the event fires:
 - On PostToolUse, the tool already ran, so nothing stops. Claude still reads your standard error.
 - On SessionStart and Notification, nothing is blocked. SessionStart shows your standard error to you only, and Notification ignores it.
 
+Exit 2 has a gap on Stop and SubagentStop. Claude Code assumes your script is missing if standard output is empty and standard error says `No such file` or `can't open`. In that case it lets Claude stop, even when a failing test printed those words.
+
+So for a Stop hook that runs tests, [block with JSON(opens in new tab)](https://code.claude.com/docs/en/hooks) instead. When a test fails, print `{"decision": "block", "reason": "..."}` and exit 0. Print nothing else to standard output, because extra text or broken JSON lets Claude stop too. To quote test output in the reason, pipe its last lines through `jq`, which escapes them: `tail -n 50 test.log | jq -Rs '{decision: "block", reason: .}'`.
+
 ## Allow, deny, or ask with JSON[](https://academy.claude.com/courses/claude-code-in-action/hooks)
 
 An exit code can only block or not block. For a finer answer, have a PreToolUse hook print JSON and exit 0. The `permissionDecision` field carries your answer:
@@ -146,6 +150,8 @@ It returns `ask`, so you approve each rewritten command. Returning `allow` would
 
 You can make this hook [block when it fails(opens in new tab)](https://code.claude.com/docs/en/hooks). That blocks every Bash and Monitor call for anyone who can't run the script.
 
+On Windows outside WSL, this script can't start, so the key stays in the command. Blocking when it fails may not help either, because the `Bash|Monitor` matcher skips [PowerShell(opens in new tab)](https://code.claude.com/docs/en/hooks), Claude's usual shell on Windows.
+
 ## Keep context after a compact[](https://academy.claude.com/courses/claude-code-in-action/hooks)
 
 Hooks can also give Claude information. Compacting a long conversation drops a lot of detail, so Claude can lose track of your files. **To put that back, use SessionStart with the `compact` matcher.** The plain text it prints goes into Claude's context, while PostCompact's output doesn't. This hook lists your uncommitted changes:
@@ -171,6 +177,6 @@ UserPromptSubmit and UserPromptExpansion add plain text to context the same way.
 
 - Put a rule in a hook when it must hold on a run you aren't watching.
 - Guard tools with PreToolUse, gate the end of a turn with Stop, and restore context with SessionStart.
-- Exit 2 to block, because exit 1 lets the action through.
+- Exit 2 to block, because exit 1 lets the action through. For a Stop hook that runs tests, block with JSON.
 
 Was this helpful?

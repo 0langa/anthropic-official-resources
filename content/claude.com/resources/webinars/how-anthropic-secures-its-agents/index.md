@@ -4,11 +4,13 @@ Dec 9, 2026 — 10:00 – 11:00 AM PT
 
 Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.
 
-Join John Lopus and Liam Plambeck for a look at how we put that assumption into practice, in our products and in our own engineering, where AI authors 80% of merged code. We'll walk through the three layers we stack: the model and its safeguards, the controls you run, and monitoring. Then we'll turn it into concrete steps you can apply to your own agents.
+Join John Lopus and Liam Plambeck for a look at how we put that assumption into practice, in our products and in our own engineering, where Claude writes most of the code we merge. We'll walk through the three layers we stack: the model and its safeguards, the controls you run, and monitoring. Then we'll turn it into concrete steps you can apply to your own agents.
 
 Register for the webinar
 
 Fill out the form below to reserve your seat.
+
+By submitting, you acknowledge the Anthropic [Privacy Policy](https://www.anthropic.com/legal/privacy).
 
 ## What you’ll learn
 

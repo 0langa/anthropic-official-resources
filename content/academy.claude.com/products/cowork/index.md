@@ -1,6 +1,10 @@
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -18,19 +22,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a task
 
@@ -86,49 +142,6 @@ A formatted campaign brief from rough notes.
 
 ·Use case·Marketing·10 min](https://academy.claude.com/use-cases/campaign-brief)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -172,9 +185,13 @@ DFMMAP
 
 ## General
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -192,19 +209,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a task
 
@@ -260,49 +329,6 @@ A formatted campaign brief from rough notes.
 
 ·Use case·Marketing·10 min](https://academy.claude.com/use-cases/campaign-brief)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -346,9 +372,13 @@ DFMMAP
 
 ## Marketing
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -366,19 +396,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a marketing task
 
@@ -434,49 +516,6 @@ A blog post, a LinkedIn thread, and short social posts from one webinar, each in
 
 ·Use case·Marketing·10 min](https://academy.claude.com/use-cases/repurpose-content)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -520,9 +559,13 @@ DFMMAP
 
 ## Product
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -540,19 +583,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a product task
 
@@ -608,49 +703,6 @@ Synthesize feedback from call transcripts, Slack, CRM notes, and Linear issues t
 
 ·Use case·Research·15 min](https://academy.claude.com/use-cases/surface-themes-from-all-your-feedback-channels)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -694,9 +746,13 @@ DFMMAP
 
 ## Engineering
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -714,19 +770,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try an engineering task
 
@@ -782,49 +890,6 @@ A structured proposal with prior art and trade-offs filled in.
 
 ·Use case·Engineering·10 min](https://academy.claude.com/use-cases/design-doc)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -868,9 +933,13 @@ DFMMAP
 
 ## HR
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -888,19 +957,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try an HR task
 
@@ -948,49 +1069,6 @@ Your perf framework published as a skill every manager runs.
 
 ·Use case·HR·10 min](https://academy.claude.com/use-cases/performance-review-admin)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -1034,9 +1112,13 @@ DFMMAP
 
 ## Finance
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -1054,19 +1136,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a finance task
 
@@ -1122,49 +1256,6 @@ Intercompany breaks sorted, JEs drafted with memo and support.
 
 ·Use case·Finance·10 min](https://academy.claude.com/use-cases/recon-journal-entries)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -1208,9 +1299,13 @@ DFMMAP
 
 ## Operations
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -1228,19 +1323,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try an operations task
 
@@ -1288,49 +1435,6 @@ Go/no-go on the vendor with required mitigations.
 
 ·Use case·Operations·10 min](https://academy.claude.com/use-cases/vendor-risk-review)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -1374,9 +1478,13 @@ DFMMAP
 
 ## Data
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -1394,33 +1502,19 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
-
-## Try a data task
-
-[View all](https://academy.claude.com/all)
-
-GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-f72xos2e.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j0qghno4.png)
-
-## Answer the ad-hoc data question
-
-The query, the chart, and the plain-English answer.
-
-·Use case·Data·10 min](https://academy.claude.com/use-cases/answer-the-adhoc)
 
 ## Learn more
 
@@ -1429,6 +1523,12 @@ The query, the chart, and the plain-English answer.
 - [Delegating your first task in Claude CoworkTutorial4 min
 
   ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 - [Using Claude for sales: research any account before the first callTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
@@ -1444,6 +1544,9 @@ The query, the chart, and the plain-English answer.
 - [How to build a plugin from scratch in ClaudeTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
 - [Working with Claude Fable 5 in Claude Cowork claude.com—
 
   ·claude.com
@@ -1464,6 +1567,20 @@ The query, the chart, and the plain-English answer.
   ·support.claude.com
 
    (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+
+## Try a data task
+
+[View all](https://academy.claude.com/all)
+
+GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-f72xos2e.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j0qghno4.png)
+
+## Answer the ad-hoc data question
+
+The query, the chart, and the plain-English answer.
+
+·Use case·Data·10 min](https://academy.claude.com/use-cases/answer-the-adhoc)
 
 ## Webinars
 
@@ -1508,9 +1625,13 @@ DFMMAP
 
 ## Design
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -1528,19 +1649,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a design task
 
@@ -1596,49 +1769,6 @@ Every Claude output across the org stays on-brand.
 
 ·Use case·Design·15 min](https://academy.claude.com/use-cases/brand-guidelines-skill)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -1682,9 +1812,13 @@ DFMMAP
 
 ## Legal
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -1702,19 +1836,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a legal task
 
@@ -1770,49 +1956,6 @@ Turn a folder of scattered policy documents, contracts, and records into an orga
 
 ·Use case·Legal·15 min](https://academy.claude.com/use-cases/prep-scattered-documents-for-a-compliance-audit)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -1856,9 +1999,13 @@ DFMMAP
 
 ## Sales
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -1876,19 +2023,71 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
 
 ## Try a sales task
 
@@ -1944,49 +2143,6 @@ The themes across your calls, counted and quoted.
 
 ·Use case·Sales·10 min](https://academy.claude.com/use-cases/transcript-themes)
 
-## Learn more
-
-[View all](https://academy.claude.com/all)
-
-- [Delegating your first task in Claude CoworkTutorial4 min
-
-  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
-- [Using Claude for sales: research any account before the first callTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
-- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
-- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
-- [How to customize plugins in ClaudeTutorial6 min
-
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
-- [How to build a plugin from scratch in ClaudeTutorial15 min
-
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-- [Working with Claude Fable 5 in Claude Cowork claude.com—
-
-  ·claude.com
-
-   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
-- [Use Claude Cowork safely support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
-- [Schedule recurring tasks support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
-- [Use live artifacts support.claude.com—
-
-  ·support.claude.com
-
-   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-
 ## Webinars
 
 [View all webinars](https://academy.claude.com/all)
@@ -2030,9 +2186,13 @@ DFMMAP
 
 ## Research
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -2050,33 +2210,19 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
-
-## Try a research task
-
-[View all](https://academy.claude.com/all)
-
-GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-k5oxrrdq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-orgsju4c.png)
-
-## Surface themes from all your feedback channels
-
-Synthesize feedback from call transcripts, Slack, CRM notes, and Linear issues to identify cross-platform patterns and generate prioritized product ideas.
-
-·Use case·Research·15 min](https://academy.claude.com/use-cases/surface-themes-from-all-your-feedback-channels)
 
 ## Learn more
 
@@ -2085,6 +2231,12 @@ Synthesize feedback from call transcripts, Slack, CRM notes, and Linear issues t
 - [Delegating your first task in Claude CoworkTutorial4 min
 
   ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 - [Using Claude for sales: research any account before the first callTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
@@ -2100,6 +2252,9 @@ Synthesize feedback from call transcripts, Slack, CRM notes, and Linear issues t
 - [How to build a plugin from scratch in ClaudeTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
 - [Working with Claude Fable 5 in Claude Cowork claude.com—
 
   ·claude.com
@@ -2120,6 +2275,20 @@ Synthesize feedback from call transcripts, Slack, CRM notes, and Linear issues t
   ·support.claude.com
 
    (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+
+## Try a research task
+
+[View all](https://academy.claude.com/all)
+
+GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-k5oxrrdq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-orgsju4c.png)
+
+## Surface themes from all your feedback channels
+
+Synthesize feedback from call transcripts, Slack, CRM notes, and Linear issues to identify cross-platform patterns and generate prioritized product ideas.
+
+·Use case·Research·15 min](https://academy.claude.com/use-cases/surface-themes-from-all-your-feedback-channels)
 
 ## Webinars
 
@@ -2164,9 +2333,13 @@ DFMMAP
 
 ## Education
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -2184,33 +2357,19 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
-
-## Try an education task
-
-[View all](https://academy.claude.com/all)
-
-GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-nij2xg3n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ipcuvz2b.png)
-
-## Adapt a standard textbook page to every reading level
-
-Claude Opus 5.5 reads a single source page in detail and returns a finished file for each audience that needs it. Here, one textbook spread becomes a slide deck and reading handouts at three levels.
-
-·Use case·Education·15 min](https://academy.claude.com/use-cases/adapt-a-standard-textbook-page-to-every-reading-level)
 
 ## Learn more
 
@@ -2219,6 +2378,12 @@ Claude Opus 5.5 reads a single source page in detail and returns a finished file
 - [Delegating your first task in Claude CoworkTutorial4 min
 
   ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 - [Using Claude for sales: research any account before the first callTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
@@ -2234,6 +2399,9 @@ Claude Opus 5.5 reads a single source page in detail and returns a finished file
 - [How to build a plugin from scratch in ClaudeTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
 - [Working with Claude Fable 5 in Claude Cowork claude.com—
 
   ·claude.com
@@ -2254,6 +2422,20 @@ Claude Opus 5.5 reads a single source page in detail and returns a finished file
   ·support.claude.com
 
    (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+
+## Try an education task
+
+[View all](https://academy.claude.com/all)
+
+GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-nij2xg3n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ipcuvz2b.png)
+
+## Adapt a standard textbook page to every reading level
+
+Claude Opus 5.5 reads a single source page in detail and returns a finished file for each audience that needs it. Here, one textbook spread becomes a slide deck and reading handouts at three levels.
+
+·Use case·Education·15 min](https://academy.claude.com/use-cases/adapt-a-standard-textbook-page-to-every-reading-level)
 
 ## Webinars
 
@@ -2298,9 +2480,13 @@ DFMMAP
 
 ## Personal
 
-# Claude Cowork
+# Claude Cowork for Enterprise
 
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
 
 ## Start here
 
@@ -2318,33 +2504,19 @@ The three setup steps before your first task: open Claude, run the guided setup,
 
 ·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
 
-### Customize Claude
+### Choosing between Claude Cowork or Chat
 
-The set up that makes Claude specific to your work or team.
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
 
 [## For admins and IT
 
 Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
 
 Admin setup](https://academy.claude.com/products/cowork/setup)
-
-## Try a personal task
-
-[View all](https://academy.claude.com/all)
-
-GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-nqyf55m6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ju4mx93c.png)
-
-## Organize files across your desktop
-
-Grant Claude access to your cluttered desktop and walk away. It reads your files, figures out what they are, and sorts them into folders while you do something else.
-
-·Use case·Personal·15 min](https://academy.claude.com/use-cases/organize-files-by-whats-in-them)
 
 ## Learn more
 
@@ -2353,6 +2525,12 @@ Grant Claude access to your cluttered desktop and walk away. It reads your files
 - [Delegating your first task in Claude CoworkTutorial4 min
 
   ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 - [Using Claude for sales: research any account before the first callTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
@@ -2368,6 +2546,9 @@ Grant Claude access to your cluttered desktop and walk away. It reads your files
 - [How to build a plugin from scratch in ClaudeTutorial15 min
 
   ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
 - [Working with Claude Fable 5 in Claude Cowork claude.com—
 
   ·claude.com
@@ -2388,6 +2569,20 @@ Grant Claude access to your cluttered desktop and walk away. It reads your files
   ·support.claude.com
 
    (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+
+## Try a personal task
+
+[View all](https://academy.claude.com/all)
+
+GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-nqyf55m6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ju4mx93c.png)
+
+## Organize files across your desktop
+
+Grant Claude access to your cluttered desktop and walk away. It reads your files, figures out what they are, and sorts them into folders while you do something else.
+
+·Use case·Personal·15 min](https://academy.claude.com/use-cases/organize-files-by-whats-in-them)
 
 ## Webinars
 

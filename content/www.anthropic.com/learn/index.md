@@ -8,11 +8,7 @@ Free courses on Claude and AI, from Anthropic.
 
 ### Claude
 
-Your thinking partner for big ambitions: work through a problem, pressure-test a draft, or make sense of a dataset in conversation.](https://academy.claude.com/products/claude)[![](https://academy.claude.com/assets/v1/thumbnail.light-it98jcz1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nkhyzydu.png)
-
-### Claude Cowork
-
-Hand off work you can steer anywhere. Brief Claude on a task, step away, and come back to results ready for your review.](https://academy.claude.com/products/cowork)[![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)
+Your thinking partner for big ambitions: work through a problem, pressure-test a draft, or make sense of a dataset in conversation.](https://academy.claude.com/products/claude)[![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)
 
 ### Claude Code
 

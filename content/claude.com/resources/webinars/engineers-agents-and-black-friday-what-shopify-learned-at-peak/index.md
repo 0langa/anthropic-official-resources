@@ -1,4 +1,4 @@
-Dec 3, 2026 — 11:20 – 11:50 AM PT
+Dec 3, 2026 — 11:30 AM – 12:00 PM PT
 
 # Engineers, agents, and Black Friday: what Shopify learned at peak
 

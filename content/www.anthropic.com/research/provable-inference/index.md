@@ -4,7 +4,7 @@
 
 [Read the technical report](https://www.anthropic.com/document/flashprove-technical-report)
 
-![Progress on provable inference for large language models](https://assets.claude.com/66a72ed558145b284fcefd6c2e279eae2e134bc0.jpg?w=1920&q=75&fm=webp&fit=max)
+![Progress on provable inference for large language models](https://assets.claude.com/66a72ed558145b284fcefd6c2e279eae2e134bc0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Nov 2, 2026
@@ -25,9 +25,9 @@ Related articles
 
 - Frontier Red Team
 
-  Nov 16, 2026
+  Nov 30, 2026
 
-  [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
+  [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 
 [View more](https://www.anthropic.com/search?topic=transparency)
 

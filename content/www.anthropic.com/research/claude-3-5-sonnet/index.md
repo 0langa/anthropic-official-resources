@@ -2,7 +2,7 @@
 
 # Claude 3.5 Sonnet
 
-[Try on Claude.ai](https://claude.ai/redirect/website.v1.dce9baf6-f2f8-4f78-bc5d-3092c6f1ad3c)
+[Try on Claude.ai](https://claude.ai/redirect/website.v1.3340c433-51b0-4311-9b88-94a6e43b2715)
 
 Published
 :   Jun 21, 2024
@@ -37,7 +37,7 @@ Today, we’re launching Claude 3.5 Sonnet—our first release in the forthcomin
 
 Claude 3.5 Sonnet is now available for free on Claude.ai and the Claude iOS app, while Claude Pro and Team plan subscribers can access it with significantly higher rate limits. It is also available via the Anthropic [API](https://docs.anthropic.com/en/home), [Amazon Bedrock](https://aws.amazon.com/blogs/aws/anthropics-claude-3-5-sonnet-model-now-available-in-amazon-bedrock-the-most-intelligent-claude-model-yet/), and [Google Cloud’s Vertex AI](https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-5-sonnet-on-vertex-ai-providing-more-choice-for-enterprises). The model costs $3 per million input tokens and $15 per million output tokens, with a 200K token context window.
 
-![Claude model family](https://assets.claude.com/9ae45aa1268c9bae1b467524688b5f2e2174e1b6.png?w=3840&q=75&fm=webp&fit=max)
+![Claude model family](https://assets.claude.com/9ae45aa1268c9bae1b467524688b5f2e2174e1b6.png?w=2560&q=70&fm=webp&fit=max)
 
 ## Frontier intelligence at 2x the speed
 
@@ -47,15 +47,15 @@ Claude 3.5 Sonnet operates at twice the speed of Claude 3 Opus. This performance
 
 In an [internal agentic coding evaluation](https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf), Claude 3.5 Sonnet solved 64% of problems, outperforming Claude 3 Opus which solved 38%. Our evaluation tests the model’s ability to fix a bug or add functionality to an open source codebase, given a natural language description of the desired improvement. When instructed and [provided with the relevant tools](https://www.anthropic.com/news/tool-use-ga), Claude 3.5 Sonnet can independently write, edit, and execute code with sophisticated reasoning and troubleshooting capabilities. It handles code translations with ease, making it particularly effective for updating legacy applications and migrating codebases.
 
-![Claude 3.5 Sonnet benchmarks](https://assets.claude.com/45a6520508e0cf54eee442917bfd765be861d537.png?w=3840&q=75&fm=webp&fit=max)
+![Claude 3.5 Sonnet benchmarks](https://assets.claude.com/45a6520508e0cf54eee442917bfd765be861d537.png?w=2560&q=70&fm=webp&fit=max)
 
 ## State-of-the-art vision
 
 Claude 3.5 Sonnet is our strongest vision model yet, surpassing Claude 3 Opus on standard vision benchmarks. These step-change improvements are most noticeable for tasks that require visual reasoning, like interpreting charts and graphs. Claude 3.5 Sonnet can also accurately transcribe text from imperfect images—a core capability for retail, logistics, and financial services, where AI may glean more insights from an image, graphic or illustration than from text alone.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FdhxrHvgXpSM%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FdhxrHvgXpSM%2Fsddefault.jpg&w=2560&q=75)
 
-![Claude 3.5 Sonnet vision evals](https://assets.claude.com/71630691c4bff2e7206110c2a63cd750d93a5de0.png?w=3840&q=75&fm=webp&fit=max)
+![Claude 3.5 Sonnet vision evals](https://assets.claude.com/71630691c4bff2e7206110c2a63cd750d93a5de0.png?w=2560&q=70&fm=webp&fit=max)
 
 ## Artifacts—a new way to use Claude
 
@@ -63,7 +63,7 @@ Today, we’re also introducing Artifacts on Claude.ai, a new feature that expan
 
 This preview feature marks Claude’s evolution from a conversational AI to a collaborative work environment. It’s just the beginning of a broader vision for Claude.ai, which will soon expand to support team collaboration. In the near future, teams—and eventually entire organizations—will be able to securely centralize their knowledge, documents, and ongoing work in one shared space, with Claude serving as an on-demand teammate.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FrHqk0ZGb6qo%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FrHqk0ZGb6qo%2Fsddefault.jpg&w=2560&q=75)
 
 ## Commitment to safety and privacy
 

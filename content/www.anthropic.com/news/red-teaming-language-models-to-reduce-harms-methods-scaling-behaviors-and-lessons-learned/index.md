@@ -2,7 +2,7 @@
 
 [Read Paper](https://arxiv.org/abs/2209.07858)
 
-![Red teaming language models to reduce harms: methods, scaling behaviors, and lessons learned](https://assets.claude.com/351619ae31efe41a2476552b7577238c6f1ad54d.jpg?w=1920&q=75&fm=webp&fit=max)
+![Red teaming language models to reduce harms: methods, scaling behaviors, and lessons learned](https://assets.claude.com/351619ae31efe41a2476552b7577238c6f1ad54d.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Aug 22, 2022

@@ -1,6 +1,6 @@
 # Investing in the public benefit
 
-![Investing in the public benefit](https://assets.claude.com/eed596be48a4b322690a6175794cdbd970ec4df4.jpg?w=1920&q=75&fm=webp&fit=max)
+![Investing in the public benefit](https://assets.claude.com/eed596be48a4b322690a6175794cdbd970ec4df4.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 18, 2026

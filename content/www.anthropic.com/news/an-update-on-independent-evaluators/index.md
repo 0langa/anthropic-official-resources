@@ -2,7 +2,7 @@
 
 # An update on independent evaluators
 
-![An update on independent evaluators](https://assets.claude.com/04c758ca0ca35b9dbf70727cfb7f5f154f0750d4.jpg?w=1920&q=75&fm=webp&fit=max)
+![An update on independent evaluators](https://assets.claude.com/04c758ca0ca35b9dbf70727cfb7f5f154f0750d4.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 15, 2026

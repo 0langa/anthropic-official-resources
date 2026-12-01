@@ -38,7 +38,7 @@ Claude for Small Business is a toggle install that puts Claude to work inside th
 
 ### How it works
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FlserpKbUDjc%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FlserpKbUDjc%2Fmaxresdefault.jpg&w=2560&q=75)
 
 Toggle on Claude for Small Business inside Claude Cowork, connect the tools you already use, and pick the job. Claude does the work; you approve before anything sends, posts, or pays.
 
@@ -53,7 +53,7 @@ These include:
 
 There's also an invoice chaser, margin analyzer, month-end prepper, tax-season organizer, contract reviewer, lead triager, content strategist, and more.
 
-![Purity Coffee logo](https://assets.claude.com/6e652b4a53149faa6fbba9866584e3bca6c113ec.png?w=1080&q=75&fm=webp&fit=max)
+![Purity Coffee logo](https://assets.claude.com/6e652b4a53149faa6fbba9866584e3bca6c113ec.png?w=128&q=70&fm=webp&fit=max)
 
 > “Not only could it problem-solve for me, it also showed me problems I didn't know I had.”
 
@@ -69,7 +69,7 @@ Mike Beckham
 
 CEO, Simple Modern
 
-![MidCentral Energy logo](https://assets.claude.com/133bab63a8e5bc0cac6a166ea6992762c600d4ef.png?w=640&q=75&fm=webp&fit=max)
+![MidCentral Energy logo](https://assets.claude.com/133bab63a8e5bc0cac6a166ea6992762c600d4ef.png?w=384&q=70&fm=webp&fit=max)
 
 > “It's freeing up things that used to be a lot of very tedious clerical work for more value-add tasks.”
 
@@ -95,7 +95,7 @@ Running through Claude Cowork, each connected tool handles a specific job:
 
 The full list of skills, automations, and connectors is available on [the solutions page](http://claude.com/solutions/small-business).
 
-![Intuit QuickBooks logo](https://assets.claude.com/1fc6e5f859c52588ff2e60ea8f65868b5df89c83.png?w=1200&q=75&fm=webp&fit=max)
+![Intuit QuickBooks logo](https://assets.claude.com/1fc6e5f859c52588ff2e60ea8f65868b5df89c83.png?w=384&q=70&fm=webp&fit=max)
 
 > “Small and mid-market businesses fuel our economies, and for decades, QuickBooks has been proud to be their trusted financial partner. By integrating the agentic AI capabilities of our QuickBooks platform into Claude for Small Business, we're providing small businesses with AI-powered automations and experiences that allow them to remove the complexities of managing their finances, accelerate payroll workflows, and generate data-backed insights that help them grow and scale with speed and confidence.”
 
@@ -103,7 +103,7 @@ Joe Preston
 
 VP, Product Management, Intuit QuickBooks
 
-![HubSpot logo](https://assets.claude.com/9d3cc48409d490a361b2ca9b37f4c32d506165f4.png?w=3840&q=75&fm=webp&fit=max)
+![HubSpot logo](https://assets.claude.com/9d3cc48409d490a361b2ca9b37f4c32d506165f4.png?w=256&q=70&fm=webp&fit=max)
 
 > “At HubSpot, our mission is to help scaling companies grow with AI. We partnered with Anthropic to build the first CRM connector for Claude so go-to-market teams can access their HubSpot context wherever they work. For small businesses, that means getting tailored answers, summaries, and visualizations directly from their customer platform so they can segment smarter, run better campaigns, and drive more leads.”
 

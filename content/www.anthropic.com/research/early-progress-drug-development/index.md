@@ -2,7 +2,7 @@
 
 # Early progress on accelerating drug development with Claude
 
-![Early progress on accelerating drug development with Claude](https://assets.claude.com/e5bf870837273d5d1e0e5966af0cb1c7efbdeaae.jpg?w=1920&q=75&fm=webp&fit=max)
+![Early progress on accelerating drug development with Claude](https://assets.claude.com/e5bf870837273d5d1e0e5966af0cb1c7efbdeaae.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 27, 2026

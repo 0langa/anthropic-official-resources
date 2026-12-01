@@ -80,7 +80,7 @@ Build MCP servers and clients from scratch with the Python SDK, covering the thr
 
 ### How Anthropic secures its agents 
 
-How Anthropic stacks model safeguards, controls, and monitoring to contain overreach, hijacking, and misuse in your own agents.
+How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
 
 ·Upcoming·Dec 9·10:00 AM PT
 
@@ -94,18 +94,18 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Oct 22
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 12
 
-### Claude Rearview Roadmap Review: October 2026 
+### Claude in Microsoft Foundry: control the cost, prove the value 
 
-A live look back at what shipped across Claude chat, Cowork, Claude Code and the Platform, what it means for your admins and users, plus a demo and Q&A.
+Lower the cost of your Claude workloads in Microsoft Foundry, keep spend visible with gateways and controls, and prove ROI.
 
-SSIP
+AWASAV
 
-·Recording·Oct 22
+·Recording·Nov 12
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-october-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value)
 
 ## Browse it all
 
-[Tutorials6 tutorials](https://academy.claude.com/all)[Courses8 courses](https://academy.claude.com/all)[API reference docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/api/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Tutorials7 tutorials](https://academy.claude.com/all)[Courses8 courses](https://academy.claude.com/all)[API reference docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/api/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

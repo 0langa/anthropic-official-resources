@@ -1,6 +1,6 @@
 # Working at the frontier shapes expectations for the future
 
-![Working at the frontier shapes expectations for the future](https://assets.claude.com/90917c96aafe7e19409c3cbc1d2c29ad9f44047a.jpg?w=1920&q=75&fm=webp&fit=max)
+![Working at the frontier shapes expectations for the future](https://assets.claude.com/90917c96aafe7e19409c3cbc1d2c29ad9f44047a.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 16, 2026

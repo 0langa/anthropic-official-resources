@@ -2,7 +2,7 @@
 
 # Yes, Claude can do Nine Loops
 
-![Diagram of nine loops](https://assets.claude.com/27ed7db64d96de8e1a7d5ddb4bb323adc37495b2.jpg?w=1920&q=75&fm=webp&fit=max)
+![Diagram of nine loops](https://assets.claude.com/27ed7db64d96de8e1a7d5ddb4bb323adc37495b2.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Sep 25, 2026
@@ -30,7 +30,7 @@ Related articles
 
 [View more](https://www.anthropic.com/search?topic=discovery)
 
-![Illustration of nine-loops](https://assets.claude.com/a72b279d4d51202271b42f9d0da7d019d905d259.jpg?w=3840&q=75&fm=webp&fit=max)
+![Illustration of nine-loops](https://assets.claude.com/a72b279d4d51202271b42f9d0da7d019d905d259.jpg?w=2560&q=70&fm=webp&fit=max)
 
 It’s not often that you issue a challenge, only to see it beaten a month later. But we’re living in unusual times.
 

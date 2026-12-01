@@ -29,7 +29,7 @@ Today, we’re launching [Claude Design](https://claude.com/product/design), a n
 
 Claude Design is powered by our most capable vision model, [Claude Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7), and is available in research preview for Claude Pro, Max, Team, and Enterprise subscribers. We’re rolling out to users gradually throughout the day.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Ft_LBECIQQqs%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Ft_LBECIQQqs%2Fmaxresdefault.jpg&w=2560&q=75)
 
 ### Design with Claude
 
@@ -56,7 +56,7 @@ Claude Design follows a natural creative flow.
 
 **Refine with fine-grained controls.** Comment inline on specific elements, edit text directly, or use adjustment knobs to tweak spacing, color, and layout live. Then ask Claude to apply your changes across the full design.
 
-![](https://assets.claude.com/27d189475a69c8d847540d09821db517a2f7c66d.jpg?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/27d189475a69c8d847540d09821db517a2f7c66d.jpg?w=2560&q=70&fm=webp&fit=max)
 
 **Collaborate.** Designs have organization-scoped sharing. You can keep a document private, share it so anyone in your organization with the link can view it, or grant edit access so colleagues can modify the design and chat with Claude together in a group conversation.
 

@@ -1,6 +1,6 @@
 # Detecting and preventing distillation attacks
 
-![Detecting and preventing distillation attacks](https://assets.claude.com/3a3d60ace831c31ed4872bb057b7b5dba27d3f35.jpg?w=1920&q=75&fm=webp&fit=max)
+![Detecting and preventing distillation attacks](https://assets.claude.com/3a3d60ace831c31ed4872bb057b7b5dba27d3f35.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 23, 2026

@@ -2,7 +2,7 @@
 
 # **Core views on AI safety:**When, why, what, and how
 
-![Core views on AI safety: When, why, what, and how](https://assets.claude.com/dd1f0730fc369a574023c7ede81c7527ee73a386.png?w=1920&q=75&fm=webp&fit=max)
+![Core views on AI safety: When, why, what, and how](https://assets.claude.com/dd1f0730fc369a574023c7ede81c7527ee73a386.png?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Mar 8, 2023

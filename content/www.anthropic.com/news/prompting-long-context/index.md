@@ -78,9 +78,9 @@ We used Claude Instant 1.2 for the above test. We also show results for Claude 
 
 ## Results
 
-![](https://assets.claude.com/d8f6e82f34d694395cb24fee8265d5b4ac28759f.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/d8f6e82f34d694395cb24fee8265d5b4ac28759f.png?w=2560&q=70&fm=webp&fit=max)
 
-![](https://assets.claude.com/6a76b74a871eff3c91334df78f6f1b57d189e329.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/6a76b74a871eff3c91334df78f6f1b57d189e329.png?w=2560&q=70&fm=webp&fit=max)
 
 Some notes on the experiment:
 

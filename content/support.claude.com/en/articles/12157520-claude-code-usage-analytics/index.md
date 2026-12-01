@@ -46,7 +46,7 @@ The **Usage** tab displays the following metrics for your organization. Data on 
 
 - **Top commands**: The Claude Code commands used most often across your organization.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1717579277/46c512f4b3ed05c359cecd78ed5c/e0ce2c19-39e2-411f-9a1f-cb1d46439a42?expires=1795876200&amp;signature=eb6dc4bd8fe342324a11ecec8373522d4bafdd01a1fd233a26d0c05fb91a0fb8&amp;req=dScmEcx5lINYXvMW1HO4zfiEPqNYiH%2FMCX9h5MbdDjNKibkjF4wDVsFUPk1a%0Am%2FV1IsUsvfWsCL9luqc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1717579277/46c512f4b3ed05c359cecd78ed5c/e0ce2c19-39e2-411f-9a1f-cb1d46439a42?expires=1796168700&amp;signature=f2f9bf546536803e4bf30747bc33164d7f5c774b81a427f4d8d9f41dd10982be&amp;req=dScmEcx5lINYXvMW1HO4zfiEPqBRiXHJCX9h5MbdDjPC%2BNLwGoJahgCDg%2FJQ%0ACyEgAhQHHbAaN9XkkR4%3D%0A)
 
 ### User-level metrics
 

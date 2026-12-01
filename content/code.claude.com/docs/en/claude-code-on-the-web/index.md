@@ -96,13 +96,11 @@ This creates a new cloud session on claude.ai. The cloud VM clones your current 
 
 `--cloud` works with a single repository at a time. The task runs in the cloud while you continue working locally. The older `--remote` spelling still works as a deprecated alias for `--cloud`.
 
-While the cloud container starts, the CLI shows a live checklist of setup steps, such as cloning the repository and running your [setup script](/docs/en/cloud-environments#setup-scripts). It queues messages you type during provisioning and sends them once the session is ready.
-
 > [!NOTE]
 >
 > `--cloud` creates cloud sessions. `--remote-control` is unrelated: it lets you monitor and steer a local CLI session from claude.ai or the Claude app. See [Remote Control](/docs/en/remote-control).
 
-Open the session on claude.ai or the Claude mobile app to check progress or interact directly. From there you can steer Claude, provide feedback, or answer questions as in any other conversation.
+Open the session on claude.ai or the Claude mobile app to check progress or interact directly.
 
 If Claude asks a question and the session sits idle, you can still answer when you come back, up to [environment expiry](#environment-expired), and the session continues from your answer.
 
@@ -271,7 +269,7 @@ These steps are covered elsewhere:
 
 #### Troubleshoot a missing file in the diff view
 
-A file you expected can be missing from the diff view's file list when it compares against the base branch, whether or not the session has pushed changes:
+A file you expected can be missing from the diff view's file list when it compares against the base branch:
 
 * **No changes pushed yet**: the list has Claude's own edits, but not changes made by commands Claude ran, such as a formatter
 * **Changes pushed**: the list has pushed commits, but not changes made after the last push
@@ -294,9 +292,12 @@ For context management in a cloud session outside a [project's threads](/docs/en
 | `/context` | Yes | Shows what's currently in the context window |
 | `/clear` | Yes | Starts a fresh conversation with empty context in the same cloud session |
 
-Auto-compaction runs automatically when the context window approaches capacity. Cloud sessions set [`CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`](/docs/en/env-vars) themselves, so compaction triggers partway through the [auto-compact window](/docs/en/model-config#set-the-auto-compact-window) rather than when the window fills. That value overrides one you add in your [environment variables](/docs/en/cloud-environments#set-environment-variables), so adding the variable there doesn't change when compaction triggers.
+On these models, a cloud session can reach the context limit before it compacts:
 
-To change the auto-compact window instead, set [`CLAUDE_CODE_AUTO_COMPACT_WINDOW`](/docs/en/env-vars) in your environment variables, or run [`/autocompact`](/docs/en/commands#all-commands) with a token count in a session where the variable isn't set.
+* Claude Haiku 4.5, Claude Sonnet 4.5, Claude Opus 4.5, and earlier models
+* Sonnet 4.6 and Opus 4.6 with [extended context](/docs/en/model-config#extended-context)
+
+On other models, a cloud session compacts automatically before the conversation fills the [auto-compact window](/docs/en/model-config#set-the-auto-compact-window). To compact earlier on any model, set a smaller window, such as `150000`, with [`CLAUDE_CODE_AUTO_COMPACT_WINDOW`](/docs/en/env-vars) in your [environment variables](/docs/en/cloud-environments#set-environment-variables).
 
 #### Use subagents and agent teams
 
@@ -356,7 +357,7 @@ You will be asked to confirm before a session is deleted.
 
 ## Auto-fix pull requests
 
-Claude can watch a pull request and automatically respond to CI failures and review comments. Claude subscribes to GitHub activity on the PR, and when a check fails or a reviewer leaves a comment, Claude investigates and pushes a fix if one is clear.
+Claude can watch a pull request and automatically respond to CI failures and review comments.
 
 > [!NOTE]
 >
@@ -399,7 +400,7 @@ By default, a cloud session runs its shell commands and file edits in an isolate
 
 ## Troubleshooting
 
-For runtime API errors that appear in the conversation such as `API Error: 500`, `529 Overloaded`, `429`, or `Prompt is too long`, see the [Error reference](/docs/en/errors). Those errors and their fixes are shared with the CLI and Desktop app. The sections below cover issues specific to cloud sessions.
+For runtime API errors that appear in the conversation such as `API Error: 500`, `529 Overloaded`, `429`, or `Prompt is too long`, see the [Error reference](/docs/en/errors).
 
 ### Session creation failed
 
@@ -470,7 +471,7 @@ Reopen the session from [claude.ai/code](https://claude.ai/code) to provision a 
 * **Not restored**: other background work that was still running or pending when the VM was reclaimed, including:
   * **Shell commands**: Claude Code tells Claude which commands stopped. Ask Claude to rerun the ones you still need.
   * **Subagents**: Claude Code tells Claude which subagents stopped, and which of those can be [resumed](/docs/en/sub-agents#resume-subagents) instead of started over. Ask Claude to continue their work.
-  * **Session-scoped scheduled tasks**: tasks you [scheduled in the session](/docs/en/scheduled-tasks) and a `/loop` waiting for its next iteration don't carry over to the reopened session. Ask Claude to schedule the tasks again, or run `/loop` again to restart the loop.
+  * **Session-scoped scheduled tasks**: Ask Claude to [schedule the tasks](/docs/en/scheduled-tasks) again, or rerun your earlier `/loop` command.
 
 ## Limitations
 

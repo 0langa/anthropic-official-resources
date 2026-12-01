@@ -1,6 +1,6 @@
 # Claude is a space to think
 
-![Claude is a space to think](https://assets.claude.com/d6b268b276e9e4b9c024aeeed7690d5bf25cbc12.png?w=1920&q=75&fm=webp&fit=max)
+![Claude is a space to think](https://assets.claude.com/d6b268b276e9e4b9c024aeeed7690d5bf25cbc12.png?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 4, 2026

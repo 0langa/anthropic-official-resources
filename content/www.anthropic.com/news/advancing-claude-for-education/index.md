@@ -35,13 +35,13 @@ To make Claude a more powerful study companion, we’re building toward a future
 
 Students and educators will be able to connect [Wiley](https://www.wiley.com/en-us) and [Panopto](https://www.panopto.com/) to Claude using pre-built MCP servers. With these integrations, users can reference lecture transcripts from Panopto and dive deep into their universities’ collections of authoritative, peer-reviewed content on Wiley—all within their Claude conversations.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FOl3hJ-taicM%2Fmaxresdefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FOl3hJ-taicM%2Fmaxresdefault.jpg&w=2560&q=75)
 
 “The future of research depends on keeping high-quality, peer-reviewed content central to AI-powered discovery," says Josh Jarrett, Senior Vice President of AI Growth at Wiley. "This partnership sets the standard for integrating trusted scientific content with AI platforms while creating a scalable solution for other institutions. By adopting the Model Context Protocol, we're ensuring authoritative research remains discoverable in an AI-driven landscape.”
 
 Additionally, Claude now supports Canvas LTI (Learning Tools Interoperability), allowing students to use Claude directly within their Canvas courses without switching between platforms.
 
-![App screen of Claude in Canvas](https://assets.claude.com/c282cf5b1a857433c63730de370953934bdc12f2.png?w=3840&q=75&fm=webp&fit=max)
+![App screen of Claude in Canvas](https://assets.claude.com/c282cf5b1a857433c63730de370953934bdc12f2.png?w=2560&q=70&fm=webp&fit=max)
 
 As always, student privacy protections remain our highest priority. Conversations are [private by default](https://privacy.anthropic.com/en/articles/11732894-who-owns-and-manages-the-data-of-my-claude-for-education-account) and are excluded from AI training by default as well. In furtherance of academic freedom and intellectual exploration, we also require formal approval for institutional data requests and have limited self-serve data exports by default.
 

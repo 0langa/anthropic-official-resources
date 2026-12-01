@@ -109,9 +109,7 @@ We will also use the research preview to build additional safety evaluations wit
 
 We’re inviting stakeholders across industries to join the waitlist for our research preview of MHS. If you’d like to participate, [submit your interest here](https://www.modelhardwarestandard.com/).
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 MHS began as a collaboration between Alek Kemeny on Anthropic’s [Beneficial Deployments team](http://anthropic.com/beneficial-deployments) and Arco Bast, a postdoctoral scientist at HHMI Janelia Research Campus. Bast was running complex brain-imaging experiments on a rig that combined lasers, motorized focusers, and specialized cameras from different vendors with no common interface. To speed up his experiments, he developed a shared memory dictionary that enabled the instruments to communicate with one another at memory speed. Kemeny and Bast worked together to integrate AI models into that interface.
 

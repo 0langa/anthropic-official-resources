@@ -50,7 +50,7 @@ You can trigger a manual sync from two places in your admin settings.
 
 2. Click "Check for updates" under **SCIM sync**:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312613548/44cd5970ee3c3b2c7f8dcd592d71/image+%2824%29.png?expires=1795962600&amp;signature=ce2894cd1f66e51a0ae3f037021cb718903ea449d68327d3807fb08ebd94c12d&amp;req=diMmFM9%2FnoRbUfMW1HO4zW4gbTCkM8%2Byrgfl7PnOiumtD47n%2FH8sow3kp71K%0A0len%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312613548/44cd5970ee3c3b2c7f8dcd592d71/image+%2824%29.png?expires=1796170500&amp;signature=879ee11aec91af5fbbf3feeea69eda17ec88268c942a8f164c06e8f49a9b4ade&amp;req=diMmFM9%2FnoRbUfMW1HO4zW4gbTOsMs2xrgfl7PnOiukl2mVcP%2F7tFWfdwykU%0A%2FOFp%0A)
 
 3. Select whether to sync members, groups, or both.
 
@@ -62,7 +62,7 @@ You can trigger a manual sync from two places in your admin settings.
 
 3. Select whether to sync members, groups, or both:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312608119/e4b0ef4f309f3c4eac8311a6ef47/image.png?expires=1795962600&amp;signature=1430fcb426db5bdc1be8f72440cf2cd5ff08f46238edef5daa62d2fb2a3110a4&amp;req=diMmFM9%2BlYBeUPMW1HO4zX%2F4f7%2F5zTkZ43OpyTHzM9S0BdqAryqS9xaooySh%0A4Wo9%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312608119/e4b0ef4f309f3c4eac8311a6ef47/image.png?expires=1796170500&amp;signature=929e3d629b4dbf28e23e434e00fac0f71f78ddb8dc0d6620fda5424822c9280c&amp;req=diMmFM9%2BlYBeUPMW1HO4zX%2F4f7zxzDsa43OpyTHzM9TuqHfuXnSSKxgIYBl5%0AKxRE%0A)
 
 **Note:** If you trigger a manual sync while background changes are processing, your organization takes the most recent change for each member or group. If multiple changes are queued for the same member or group, you may need to resync again to make sure everything applies correctly.
 

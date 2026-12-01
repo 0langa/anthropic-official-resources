@@ -35,7 +35,7 @@ These updates build on Sonnet 4.5’s state of the art performance on financial 
 
 We’re releasing [Claude for Excel](https://claude.com/claude-for-excel) in beta as a research preview. This allows users to work directly with Claude in a sidebar in Microsoft Excel, where Claude can read, analyze, modify, and create new Excel workbooks. Claude provides full transparency about the actions it takes: it tracks and explains its changes and lets users navigate directly to the cells it references in its explanations.
 
-![This picture depicts Claude for Excel.](https://assets.claude.com/d7cb340f16dd982ca0484980d87945c9c5aa55b5.png?w=3840&q=75&fm=webp&fit=max)
+![This picture depicts Claude for Excel.](https://assets.claude.com/d7cb340f16dd982ca0484980d87945c9c5aa55b5.png?w=2560&q=70&fm=webp&fit=max)
 
 Claude analyzes a spreadsheet containing Acme Grille, Inc.'s consolidated income statement from 2020-2024, providing real-time guidance on financial modeling.
 
@@ -47,7 +47,7 @@ Claude for Excel is now in beta as a research preview for Max, Enterprise, and T
 
 ## Connecting Claude to live information
 
-[**Connectors**](https://claude.ai/redirect/website.v1.394624a6-6eba-4c8f-9429-02168b10d51d/settings/connectors) provide Claude with direct access to external tools and platforms. [In July](https://www.anthropic.com/news/claude-for-financial-services), we added connectors for S&P Capital IQ, Daloopa, Morningstar, and PitchBook. We’re adding new connectors that give Claude immediate access to more information in real time:
+[**Connectors**](https://claude.ai/redirect/website.v1.793e5d22-9f31-4505-bfb0-26a2ec0854cc/settings/connectors) provide Claude with direct access to external tools and platforms. [In July](https://www.anthropic.com/news/claude-for-financial-services), we added connectors for S&P Capital IQ, Daloopa, Morningstar, and PitchBook. We’re adding new connectors that give Claude immediate access to more information in real time:
 
 - **Aiera** provides Claude with real-time earnings call transcripts and summaries of investor events, like shareholder meetings, presentations, and conferences;
 - Aiera’s connector also enables a data feed from **Third Bridge**, which gives Claude access to a library of insights interviews, company intelligence, and industry analysis from experts and former executives;
@@ -61,7 +61,7 @@ For details on MCP connector setup and prompting guidance to maximize the benefi
 
 ## New Agent Skills for finance tasks
 
-Earlier this month, we introduced [Agent Skills](https://www.anthropic.com/news/skills). Skills are folders that include instructions, scripts, and resources that Claude can use to perform given tasks. Skills work across all Claude apps, including [Claude.ai](http://claude.ai/redirect/website.v1.394624a6-6eba-4c8f-9429-02168b10d51d), Claude Code, and our API. To make Claude better at financial services tasks, we’ve added 6 new skills:
+Earlier this month, we introduced [Agent Skills](https://www.anthropic.com/news/skills). Skills are folders that include instructions, scripts, and resources that Claude can use to perform given tasks. Skills work across all Claude apps, including [Claude.ai](http://claude.ai/redirect/website.v1.793e5d22-9f31-4505-bfb0-26a2ec0854cc), Claude Code, and our API. To make Claude better at financial services tasks, we’ve added 6 new skills:
 
 - **Comparable company analysis**, with valuation multiples and operating metrics, which can be easily refreshed with updated data;
 - **Discounted cash flow models**, including full free cash flow projections, WACC calculations, scenario toggles, and sensitivity tables;
@@ -70,7 +70,7 @@ Earlier this month, we introduced [Agent Skills](https://www.anthropic.com/news/
 - **Earnings analyses**, which research quarterly transcripts and financials to extract important metrics, guidance changes, and management commentary;
 - **Initiating coverage reports** with industry analysis, company deep-dives, and valuation frameworks.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FNcBnxbEC0Ng%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FNcBnxbEC0Ng%2Fsddefault.jpg&w=2560&q=75)
 
 As with Claude for Excel, these new skills are being rolled out in preview for Max, Enterprise, and Teams users. You can sign up on behalf of your team or organization [here](https://docs.google.com/forms/d/e/1FAIpQLSdXOB2bR7r_YhwENL1VplbgWvQ96YhInhHj5Fr9_V_MAOCiNQ/viewform).
 
@@ -78,7 +78,7 @@ As with Claude for Excel, these new skills are being rolled out in preview for M
 
 Claude is already widely used by leading banking, asset management, insurance, and financial technology companies. It supports front office tasks like client experience, middle office tasks in underwriting, risk and compliance, and back office tasks like code modernization and legacy processes. With ongoing updates to our models and products specific to financial services, we expect Claude to become even better in roles like these.
 
-![Citi logo](https://assets.claude.com/ad82dea8f0bf87d886195f602137139c72c3598c.png?w=384&q=75&fm=webp&fit=max)
+![Citi logo](https://assets.claude.com/ad82dea8f0bf87d886195f602137139c72c3598c.png?w=128&q=70&fm=webp&fit=max)
 
 > “Citi chose to leverage Claude as part of its AI powered Developer Platform because of its advanced planning and agentic coding capabilities, focus on safety and reliability, and compatibility with our workloads.”
 
@@ -86,7 +86,7 @@ David Griffiths
 
 CTO, Citi
 
-![RBC Capital Markets logo](https://assets.claude.com/547b842bf1173a41ffa2e0ae77422eb17ef1d1ea.png?w=3840&q=75&fm=webp&fit=max)
+![RBC Capital Markets logo](https://assets.claude.com/547b842bf1173a41ffa2e0ae77422eb17ef1d1ea.png?w=256&q=70&fm=webp&fit=max)
 
 > “Working with Anthropic goes beyond deploying another AI tool—it's about partnering with a company that understands the complexity that financial services requires. Claude excels by seamlessly integrating multiple data sources and automating workflows that previously consumed significant time. ”
 
@@ -94,7 +94,7 @@ Bobby Grubert
 
 Head of AI and Digital Innovation, RBC Capital Markets
 
-![Brex logo](https://assets.claude.com/9b387fa5e89cd8d5634180b9fa0322d6094fcbd7.png?w=3840&q=75&fm=webp&fit=max)
+![Brex logo](https://assets.claude.com/9b387fa5e89cd8d5634180b9fa0322d6094fcbd7.png?w=256&q=70&fm=webp&fit=max)
 
 > “What we've valued about Anthropic is not just their powerful models, but how they've positioned them for enterprise needs. When I talk with customers about AI, data privacy is always their first concern—it's the critical foundation we have to address before we can even begin discussing capabilities.”
 
@@ -110,7 +110,7 @@ Bradley Axen
 
 Principal Data and Machine Learning Engineer, Block
 
-![Coinbase logo](https://assets.claude.com/c4529fa0b7ca13f9216b9e9c64004cfe7f487caa.png?w=3840&q=75&fm=webp&fit=max)
+![Coinbase logo](https://assets.claude.com/c4529fa0b7ca13f9216b9e9c64004cfe7f487caa.png?w=256&q=70&fm=webp&fit=max)
 
 > “Anthropic's multi-cloud solution stands out for its scale, performance and security, aligning with our operational needs and customer expectations. It exceeded our performance benchmarks and met all our security requirements, making it the ideal solution. We think Claude will help Coinbase build solutions for different customer segments and bring a billion customers to the crypto economy.”
 
@@ -118,7 +118,7 @@ Varsha Mahadevan
 
 Senior Engineering Manager, Coinbase
 
-![British Columbia Investment Management Corporation logo](https://assets.claude.com/38aea6f7503e7ac5d630b71e75b1ecda6640afbf.png?w=1200&q=75&fm=webp&fit=max)
+![British Columbia Investment Management Corporation logo](https://assets.claude.com/38aea6f7503e7ac5d630b71e75b1ecda6640afbf.png?w=128&q=70&fm=webp&fit=max)
 
 > “As one of Canada’s largest institutional investors, BCI is driven to experiment, build, and innovate. Claude has accelerated our ability to get up-to-speed on investments and the underlying portfolio’s progress, making us more effective. As we push boundaries on what’s possible, we’re excited by the opportunities.”
 
@@ -126,7 +126,7 @@ Christian Grunt
 
 Senior Principal, Private Equity, British Columbia Investment Management Corporation
 
-![Visa logo](https://assets.claude.com/b601fa689b4c5d1d7c1307be158232ed7238956b.png?w=3840&q=75&fm=webp&fit=max)
+![Visa logo](https://assets.claude.com/b601fa689b4c5d1d7c1307be158232ed7238956b.png?w=256&q=70&fm=webp&fit=max)
 
 > “We see AI agents as the next evolution of commerce—autonomous systems that can predict, suggest, and find the products and services consumers need. This is only possible with a secure foundation at the base built on consent, privacy, transparency, and security. Anthropic is a key partner of Visa to make this dream a reality and shares our values and principles around responsible data usage.”
 
@@ -142,7 +142,7 @@ Lucas Baker
 
 Quantitative Research Lead, Jump Trading
 
-![Francisco Partners logo](https://assets.claude.com/238fd9411f8454573f57b4742b78677f43c94578.png?w=1200&q=75&fm=webp&fit=max)
+![Francisco Partners logo](https://assets.claude.com/238fd9411f8454573f57b4742b78677f43c94578.png?w=128&q=70&fm=webp&fit=max)
 
 > “Through our training program with Anthropic, we've seen portfolio companies adopt Claude Code with remarkable results. Development teams are completing complex tasks in hours instead of days, and we're hearing from previously skeptical engineers that they can't imagine working without it. ”
 
@@ -150,7 +150,7 @@ Mike Barry
 
 Managing Operating Partner, Product & Technology, Francisco Partners
 
-![Chronograph logo](https://assets.claude.com/3045932147eb3dc40823f1c76a37b4bbe908e9ad.png?w=3840&q=75&fm=webp&fit=max)
+![Chronograph logo](https://assets.claude.com/3045932147eb3dc40823f1c76a37b4bbe908e9ad.png?w=256&q=70&fm=webp&fit=max)
 
 > “Chronograph’s connection to Claude will fundamentally change what is possible for our clients – much like how Claude for Enterprise has transformed our internal operations. The partnership between Chronograph and Claude enables our clients to uncover new insights, save significant time, and achieve superior returns using their private capital portfolio data within Claude’s powerful toolset.”
 
@@ -158,7 +158,7 @@ Charlie Tafoya
 
 Co-Founder and CEO, Chronograph
 
-![Moody's logo](https://assets.claude.com/cbf4e08f582ff764f90d72512c4e74402d073f0a.png?w=3840&q=75&fm=webp&fit=max)
+![Moody's logo](https://assets.claude.com/cbf4e08f582ff764f90d72512c4e74402d073f0a.png?w=256&q=70&fm=webp&fit=max)
 
 > “With our GenAI-ready data offerings, we continue to support our customers in their AI evolution—enriching our data via a semantic layer and delivering it through Model Context Protocol (MCP) servers and Smart APIs. Our partnership with Anthropic makes Moody’s vast data estate accessible directly where our customers are innovating.”
 
@@ -166,7 +166,7 @@ Cristina Pieretti
 
 Head of Digital Content and Innovation, Moody's
 
-![London Stock Exchange Group (LSEG) logo](https://assets.claude.com/c44267e39c06075450ac20b9d44793277387c752.png?w=3840&q=75&fm=webp&fit=max)
+![London Stock Exchange Group (LSEG) logo](https://assets.claude.com/c44267e39c06075450ac20b9d44793277387c752.png?w=256&q=70&fm=webp&fit=max)
 
 > “LSEG has a long-established reputation for our open, partnership approach and meeting our customers wherever their workflows are taking place. Secure, enterprise grade AI applications, such as Claude, are expanding the opportunities for LSEG to build deep partnerships with customers.”
 
@@ -182,7 +182,7 @@ Co-head, Data & Analytics, London Stock Exchange Group (LSEG)
 
 Below, Alexander Bricken, Applied AI Lead for Financial Services, and Nicholas Lin, Head of Product for Financial Services, discuss Anthropic’s research and product strategy within financial services, as well as customer examples.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Fa8PmR-fNQ_0%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Fa8PmR-fNQ_0%2Fsddefault.jpg&w=2560&q=75)
 
 ## Getting started
 

@@ -2,7 +2,7 @@
 
 # **2028:**Two scenarios for global AI leadership
 
-![2028: Two scenarios for global AI leadership](https://assets.claude.com/f71c1092aa52cf67d62f41e6359351bf1433ee23.jpg?w=1920&q=75&fm=webp&fit=max)
+![2028: Two scenarios for global AI leadership](https://assets.claude.com/f71c1092aa52cf67d62f41e6359351bf1433ee23.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   May 14, 2026

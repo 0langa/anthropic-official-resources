@@ -8,13 +8,11 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
-[ArticleNov 10, 2026
+[ArticleNov 23, 2026
 
-### Your apps can now open in Claude, and Claude can work in them
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
 
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
 [ArticleNov 10, 2026
 
@@ -40,29 +38,43 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
 
-### Turn artifacts into Mac and Windows apps
+### Claude projects are now in beta on Team and Enterprise plans
 
-Open the artifacts you use every day like any other app, and let them do more on your computer
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
-Claude apps](https://claude.com/resources/articles/install-as-app)
+[ArticleNov 23, 2026
 
-[ArticleNov 10, 2026
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
 
-### Your apps can now open in Claude, and Claude can work in them
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude appsMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
-
-Featured resource 1 of 5: Your apps can now open in Claude, and Claude can work in them
+Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
 
 Advanced filters
 
-Showing 11 of 330 resources
+Showing 11 of 333 resources
 
-[ArticleNov 24, 2026
+[ArticleNov 30, 2026
+
+### Claude projects are now in beta on Team and Enterprise plans
+
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 24, 2026
 
 ### Turn artifacts into Mac and Windows apps
 
@@ -106,26 +118,6 @@ How Claude spent two weeks load testing a staging cluster, breaking the Claude D
 
 Claude CodeClaude apps
 
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)[ArticleNov 13, 2026
-
-### Building strong safety evaluations
-
-Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
-
-(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)[ArticleNov 13, 2026
-
-### Building always-on agents
-
-Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
-
-Claude Platform](https://claude.com/resources/articles/building-always-on-agents)
+(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
 
 View more

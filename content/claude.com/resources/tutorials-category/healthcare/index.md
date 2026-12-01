@@ -94,6 +94,8 @@ Build your skills with written guides and video lessons, from quick tasks to com
 
 ## Claude Platform
 
+[View all](https://academy.claude.com/all)
+
 [### One request, a workflow, or an agent
 
 ·10 min](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)[![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)
@@ -108,13 +110,13 @@ Build your skills with written guides and video lessons, from quick tasks to com
 
 ### Set up Claude on Google Cloud (Google managed)
 
-·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)[![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
+·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)[### Stream Claude's replies into your app
+
+·10 min](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)[![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
 
 ### What is Claude Managed Agents?
 
-·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)[### Write a prompt your app can ship
-
-·10 min](https://academy.claude.com/tutorials/write-a-prompt-your-app-can-ship)
+·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
 
 ## How AI works
 

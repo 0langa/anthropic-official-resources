@@ -2,7 +2,7 @@
 
 # Introducing Claude 4
 
-![Illustration of Claude juggling several tasks in parallel](https://assets.claude.com/642e1abb6fce5cc7fe774024cc5d9607df4880f7.jpg?w=1920&q=75&fm=webp&fit=max)
+![Illustration of Claude juggling several tasks in parallel](https://assets.claude.com/642e1abb6fce5cc7fe774024cc5d9607df4880f7.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   May 22, 2025
@@ -55,7 +55,7 @@ Claude Sonnet 4 significantly improves on Sonnet 3.7's industry-leading capabili
 
 These models advance our customers' AI strategies across the board: Opus 4 pushes boundaries in coding, research, writing, and scientific discovery, while Sonnet 4 brings frontier performance to everyday use cases as an instant upgrade from Sonnet 3.7.
 
-![Bar chart comparison between Claude and other LLMs on software engineering tasks](https://assets.claude.com/23d990c96c0f9f124c74149c8eeb312edbffec50.png?w=3840&q=75&fm=webp&fit=max)
+![Bar chart comparison between Claude and other LLMs on software engineering tasks](https://assets.claude.com/23d990c96c0f9f124c74149c8eeb312edbffec50.png?w=2560&q=70&fm=webp&fit=max)
 
 Claude 4 models lead on SWE-bench Verified, a benchmark for performance on real software engineering tasks. See appendix for more on methodology.
 
@@ -252,13 +252,13 @@ New beta extensions for VS Code and JetBrains integrate Claude Code directly int
 
 Beyond the IDE, we're releasing an extensible Claude Code SDK, so you can build your own agents and applications using the same core agent as Claude Code. We're also releasing an example of what's possible with the SDK: Claude Code on GitHub, now in beta. Tag Claude Code on PRs to respond to reviewer feedback, fix CI errors, or modify code. To install, run /install-github-app from within Claude Code.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FL_WFEgry87M%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FL_WFEgry87M%2Fsddefault.jpg&w=2560&q=75)
 
 ## Getting started
 
 These models are a large step toward the virtual collaborator—maintaining full context, sustaining focus on longer projects, and driving transformational impact. They come with extensive testing and evaluation to minimize risk and maximize safety, including [implementing measures](https://www.anthropic.com/news/activating-asl3-protections) for higher AI Safety Levels like ASL-3.
 
-We're excited to see what you'll create. Get started today on [Claude](https://claude.ai/redirect/website.v1.58a04c16-3168-408c-9a44-b5e10874ff6f), [Claude Code](https://www.anthropic.com/claude-code), or the platform of your choice.
+We're excited to see what you'll create. Get started today on [Claude](https://claude.ai/redirect/website.v1.9f97ae00-2c3b-4525-be70-bf4a76605d39), [Claude Code](https://www.anthropic.com/claude-code), or the platform of your choice.
 
 *As always, your [feedback](mailto: feedback@anthropic.com) helps us improve.*
 
