@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-nm3ukauo.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-m8atnx4w.png)
 
-![Create sales reports result](https://academy.claude.com/assets/v1/create-sales-reports-tco4ryx7.png)
+![Create sales reports result](https://academy.claude.com/assets/media/858191ef87296f05c1b3277c5d487dcdf9795920748ced7fd0053846b30ef1b2.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-sales-reports)
 

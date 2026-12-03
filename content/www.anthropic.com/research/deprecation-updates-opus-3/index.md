@@ -1,6 +1,6 @@
 # An update on our model deprecation commitments for Claude Opus 3
 
-![An update on our model deprecation commitments for Claude Opus 3](https://assets.claude.com/aae1d5fc07c6afe61ccf3535516eb26dc7c79c8e.jpg?w=1920&q=75&fm=webp&fit=max)
+![An update on our model deprecation commitments for Claude Opus 3](https://assets.claude.com/aae1d5fc07c6afe61ccf3535516eb26dc7c79c8e.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 25, 2026

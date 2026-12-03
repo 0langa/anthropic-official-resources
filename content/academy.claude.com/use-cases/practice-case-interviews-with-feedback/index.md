@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ctvicpxf.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-yob4z3wf.png)
 
-![Practice case interviews with feedback result](https://academy.claude.com/assets/v1/practice-case-interviews-with-feedback-jcm7a9ka.png)
+![Practice case interviews with feedback result](https://academy.claude.com/assets/media/f6b1895dc6a29aff6012154a374f19d89c27f119358c234ebb2451ac08885538.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/practice-case-interviews-with-feedback)
 

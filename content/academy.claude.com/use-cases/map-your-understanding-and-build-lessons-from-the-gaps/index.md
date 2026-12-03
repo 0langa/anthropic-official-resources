@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-j58ju10h.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jg0eznj5.png)
 
-![Map your understanding and build lessons from the gaps result](https://academy.claude.com/assets/v1/map-your-understanding-and-build-lessons-from-the-gaps-ercok7ub.png)[Open artifact](https://claude.ai/public/artifacts/1b11b592-ebc3-49c6-b1d3-5410b25d9666)
+![Map your understanding and build lessons from the gaps result](https://academy.claude.com/assets/media/dc23fe4d78aee9ba6624af51c908206bd52f20cff6b168fdc0047eea434fc6ba.png)[Open artifact](https://claude.ai/public/artifacts/1b11b592-ebc3-49c6-b1d3-5410b25d9666)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 

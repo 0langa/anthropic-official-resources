@@ -8,7 +8,7 @@ Get Claude in ChromeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ng2ge73r.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-d3fzwdg7.png)
 
-![Pull metrics from analytics dashboards result](https://academy.claude.com/assets/v1/pull-metrics-from-analytics-dashboards-ot36n6cn.png)
+![Pull metrics from analytics dashboards result](https://academy.claude.com/assets/media/05a67886b01a332766def88889c951c448d069bfa9a9a778a56cbb79f337677d.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/pull-metrics-from-analytics-dashboards)
 

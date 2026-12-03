@@ -2,7 +2,7 @@
 
 
 
-6 tutorials
+7 tutorials
 
 [## One request, a workflow, or an agent
 
@@ -33,6 +33,12 @@ Call the Claude API, run by Anthropic, through your own Google Cloud project, so
 Reach Claude through Google Cloud's Agent Platform from Claude Code, Claude Desktop, or your own apps, with no Anthropic API key.
 
 ·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)
+
+[## Stream Claude's replies into your app
+
+Stream Claude's replies from the Messages API so your users can start reading while Claude is still writing.
+
+·10 min](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
 

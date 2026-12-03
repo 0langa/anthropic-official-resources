@@ -1,6 +1,6 @@
 # Investigating unintended model actions in our evaluations and internal use
 
-![Investigating unintended model actions in our evaluations and internal use](https://assets.claude.com/2e582d4f7099801aaafa3098a8df6513f3c38338.jpg?w=1920&q=75&fm=webp&fit=max)
+![Investigating unintended model actions in our evaluations and internal use](https://assets.claude.com/2e582d4f7099801aaafa3098a8df6513f3c38338.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 9, 2026

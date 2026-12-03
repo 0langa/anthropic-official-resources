@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-lz7o5gud.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ithgdle4.png)
 
-![Create a volunteer management system result](https://academy.claude.com/assets/v1/create-a-volunteer-management-system-mny15n26.png)
+![Create a volunteer management system result](https://academy.claude.com/assets/media/caf4e712812a744e6010972e037e81bf6865ce60f934ec581039f7a1cbcd9947.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-a-volunteer-management-system)
 

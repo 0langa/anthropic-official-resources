@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ftwo7a1q.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gxwdx9w7.png)
 
-![Size a market using your research result](https://academy.claude.com/assets/v1/size-a-market-using-your-research-fs1r7icl.png)
+![Size a market using your research result](https://academy.claude.com/assets/media/1b7e5168459f68059e5c479b8862c2e6ff6f4c6b42850a3708a0dea8ae80051b.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/size-a-market-using-your-research)
 

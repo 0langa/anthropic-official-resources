@@ -1,5 +1,7 @@
 {
-  "actionable_unresolved_urls": [],
+  "actionable_unresolved_urls": [
+    "https://code.claude.com/docs/mcp"
+  ],
   "archived_without_pipeline_validation": 0,
   "complete_definition": "Fetched textual representation passed automated extraction checks; not a guarantee of media/interactive fidelity.",
   "language_policy": "English locale paths and declared English HTML; undeclared language is reported, not guessed.",
@@ -428,6 +430,7 @@
     "https://www.anthropic.com/research/evaluating-feature-steering",
     "https://www.anthropic.com/research/exploit",
     "https://www.anthropic.com/research/exploit-evals",
+    "https://www.anthropic.com/research/finding-logic-bugs",
     "https://www.anthropic.com/research/forecasting-rare-behaviors",
     "https://www.anthropic.com/research/formal-verification",
     "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
@@ -507,6 +510,7 @@
     "https://www.anthropic.com/research/values-wild",
     "https://www.anthropic.com/research/vibe-physics",
     "https://www.anthropic.com/research/visible-extended-thinking",
+    "https://www.anthropic.com/research/wellbeing-ai-use",
     "https://www.anthropic.com/research/what-work-can-robots-do",
     "https://www.anthropic.com/research/working-with-ai",
     "https://www.anthropic.com/research/writing-tools-for-agents",
@@ -522,10 +526,11 @@
   ],
   "statuses": {
     "blocked": 27,
-    "complete": 5301,
+    "complete": 5322,
+    "failed": 1,
     "gone": 50,
     "out_of_scope": 43,
-    "partial": 515
+    "partial": 517
   },
   "terminal_unarchived_urls": [
     "https://academy.claude.com/courses/tool-use-with-the-messages-api/**call.input",
@@ -867,6 +872,7 @@
     "https://claude.com/resources/webinars",
     "https://code.claude.com/docs/en/examples",
     "https://code.claude.com/docs/en/reference",
+    "https://code.claude.com/docs/mcp",
     "https://platform.claude.com/cookbook/URL",
     "https://platform.claude.com/cookbook/block",
     "https://platform.claude.com/cookbook/name",
@@ -1162,6 +1168,7 @@
     "https://www.anthropic.com/research/evaluating-feature-steering",
     "https://www.anthropic.com/research/exploit",
     "https://www.anthropic.com/research/exploit-evals",
+    "https://www.anthropic.com/research/finding-logic-bugs",
     "https://www.anthropic.com/research/forecasting-rare-behaviors",
     "https://www.anthropic.com/research/formal-verification",
     "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
@@ -1243,6 +1250,7 @@
     "https://www.anthropic.com/research/values-wild",
     "https://www.anthropic.com/research/vibe-physics",
     "https://www.anthropic.com/research/visible-extended-thinking",
+    "https://www.anthropic.com/research/wellbeing-ai-use",
     "https://www.anthropic.com/research/what-work-can-robots-do",
     "https://www.anthropic.com/research/working-with-ai",
     "https://www.anthropic.com/research/writing-tools-for-agents",

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ko8unt4x.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dfk17yqf.png)
 
-![Prepare for sales deals result](https://academy.claude.com/assets/v1/prepare-for-sales-deals-bttnu00w.png)[Open artifact](https://claude.ai/public/artifacts/0ba5807a-ca9f-483e-9981-618ce2be1caf)
+![Prepare for sales deals result](https://academy.claude.com/assets/media/36fcf72041e51ccd8112103aacd16250b33f289e32dd1229dc85d60389c1c2b1.png)[Open artifact](https://claude.ai/public/artifacts/0ba5807a-ca9f-483e-9981-618ce2be1caf)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/prepare-for-sales-deals)
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-b9xzy335.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-0v2kfxf1.png)
 
-![Source insights from your tools to build a deck result](https://academy.claude.com/assets/v1/source-insights-from-your-tools-to-build-a-deck-nmg2vyrt.png)
+![Source insights from your tools to build a deck result](https://academy.claude.com/assets/media/325f49362eded51f65cb1e1d1323d6811d2425c02023a554d8d664e61f40da9e.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/source-insights-from-your-tools-to-build-a-deck)
 

@@ -8,7 +8,7 @@ Get Claude in ChromeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-otq7e1m0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h3av1hun.png)
 
-![Organize files in Google Drive result](https://academy.claude.com/assets/v1/organize-files-in-google-drive-mhi29x6i.png)
+![Organize files in Google Drive result](https://academy.claude.com/assets/media/2799bbb320abf610a02db96095d361dfe223cfd4f665c0a3b0828a67c747a57a.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/organize-files-in-google-drive)
 

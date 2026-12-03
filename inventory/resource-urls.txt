@@ -1255,6 +1255,7 @@ https://claude.com/resources/articles/claude-for-the-legal-industry
 https://claude.com/resources/articles/claude-in-chrome-generally-available
 https://claude.com/resources/articles/claude-in-microsoft-foundry
 https://claude.com/resources/articles/claude-managed-agents
+https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
 https://claude.com/resources/articles/claude-managed-agents-memory
 https://claude.com/resources/articles/claude-managed-agents-updates
 https://claude.com/resources/articles/claude-marketplace
@@ -1402,6 +1403,7 @@ https://claude.com/resources/articles/multi-agent-coordination-patterns
 https://claude.com/resources/articles/new-agents-and-products-claude-marketplace
 https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork
 https://claude.com/resources/articles/new-in-claude-managed-agents
+https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
 https://claude.com/resources/articles/observability-for-developers-building-connectors
 https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development
 https://claude.com/resources/articles/ooxml.md
@@ -1420,6 +1422,7 @@ https://claude.com/resources/articles/prompt-improver
 https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform
 https://claude.com/resources/articles/research
 https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute
+https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
 https://claude.com/resources/articles/running-an-ai-native-engineering-org
 https://claude.com/resources/articles/salesforce-in-claude
 https://claude.com/resources/articles/scaling-agentic-coding
@@ -1480,6 +1483,14 @@ https://claude.com/resources/articles?products=claude-code
 https://claude.com/resources/articles?products=claude-enterprise
 https://claude.com/resources/articles?use-cases=agents
 https://claude.com/resources/best-practices
+https://claude.com/resources/collections/top-claude-agents-articles
+https://claude.com/resources/collections/top-claude-code-articles
+https://claude.com/resources/collections/top-claude-cost-and-performance-articles
+https://claude.com/resources/collections/top-claude-enterprise-ai-articles
+https://claude.com/resources/collections/top-claude-enterprise-articles
+https://claude.com/resources/collections/top-claude-finance-articles
+https://claude.com/resources/collections/top-claude-sales-articles
+https://claude.com/resources/collections/top-claude-startup-articles
 https://claude.com/resources/courses
 https://claude.com/resources/enterprise-announcements
 https://claude.com/resources/guides
@@ -1754,6 +1765,7 @@ https://claude.com/resources/webinars/how-anthropics-sales-leader-runs-his-week-
 https://claude.com/resources/webinars/how-coderabbit-orchestrates-agents-to-strengthen-ai-generated-code
 https://claude.com/resources/webinars/how-cursor-pioneering-coding-frontiers-claude-opus-4
 https://claude.com/resources/webinars/how-finance-teams-use-claude-cowork
+https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude
 https://claude.com/resources/webinars/how-legal-teams-put-claude-to-work
 https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review
 https://claude.com/resources/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud
@@ -3862,6 +3874,7 @@ https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock?s
 https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry
 https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed
+https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview
 https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy
@@ -4195,6 +4208,7 @@ https://platform.claude.com/docs/en/manage-claude/workspaces?sdk_languages=curl
 https://platform.claude.com/docs/en/managed-agents/2000
 https://platform.claude.com/docs/en/managed-agents/agent-setup
 https://platform.claude.com/docs/en/managed-agents/agent-setup?sdk_languages=curl
+https://platform.claude.com/docs/en/managed-agents/amazon-bedrock
 https://platform.claude.com/docs/en/managed-agents/budgets
 https://platform.claude.com/docs/en/managed-agents/budgets?sdk_languages=curl
 https://platform.claude.com/docs/en/managed-agents/choosing-an-environment
@@ -4294,6 +4308,7 @@ https://platform.claude.com/docs/en/models/fable-5-1/whats-new-fable-5-1
 https://platform.claude.com/docs/en/models/fable-5-1/whats-new-fable-5-1?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5-2/migration-guide
 https://platform.claude.com/docs/en/models/fable-5-2/overview
+https://platform.claude.com/docs/en/models/fable-5-2/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2
 https://platform.claude.com/docs/en/models/fable-5/introducing-claude-fable-5-and-claude-mythos-5
 https://platform.claude.com/docs/en/models/fable-5/migration-guide
@@ -4311,6 +4326,7 @@ https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5?sdk_lan
 https://platform.claude.com/docs/en/models/mythos-5-1/overview
 https://platform.claude.com/docs/en/models/mythos-5-1/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/mythos-5-2/overview
+https://platform.claude.com/docs/en/models/mythos-5-2/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/mythos-5/overview
 https://platform.claude.com/docs/en/models/mythos-5/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/opus-4-5/overview
@@ -4977,6 +4993,7 @@ https://support.claude.com/en/articles/17203415
 https://support.claude.com/en/articles/17203415-set-up-claude-for-intune
 https://support.claude.com/en/articles/17274727-artifact-usage-promotion
 https://support.claude.com/en/articles/17318731
+https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers
 https://support.claude.com/en/articles/17318731-use-claude-code-local-mode-and-claude-cowork-local-mode-on-a-hipaa-ready-enterprise-plan
 https://support.claude.com/en/articles/17440474
 https://support.claude.com/en/articles/17440474-migrate-from-standalone-claude-design-to-claude
@@ -5533,6 +5550,7 @@ https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
 https://www.anthropic.com/news/investing-in-energy-to-secure-america-s-ai-future
 https://www.anthropic.com/news/ipo-close
 https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea
 https://www.anthropic.com/news/krishna-rao-joins-anthropic
 https://www.anthropic.com/news/language-models-mostly-know-what-they-know
@@ -5785,6 +5803,7 @@ https://www.anthropic.com/research/exploit
 https://www.anthropic.com/research/exploit-evals
 https://www.anthropic.com/research/exploring-model-welfare
 https://www.anthropic.com/research/features-as-classifiers
+https://www.anthropic.com/research/finding-logic-bugs
 https://www.anthropic.com/research/forecasting-rare-behaviors
 https://www.anthropic.com/research/formal-verification
 https://www.anthropic.com/research/formalizing-fermats-last-theorem
@@ -5896,6 +5915,7 @@ https://www.anthropic.com/research/trustworthy-agents
 https://www.anthropic.com/research/values-wild
 https://www.anthropic.com/research/vibe-physics
 https://www.anthropic.com/research/visible-extended-thinking
+https://www.anthropic.com/research/wellbeing-ai-use
 https://www.anthropic.com/research/what-work-can-robots-do
 https://www.anthropic.com/research/working-with-ai
 https://www.anthropic.com/research/writing-tools-for-agents

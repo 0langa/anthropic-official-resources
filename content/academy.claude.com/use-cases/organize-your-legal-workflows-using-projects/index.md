@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-l0eu13eo.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bjr745ao.png)
 
-![Organize your legal workflows using Projects result](https://academy.claude.com/assets/v1/organize-your-legal-workflows-using-projects-hkym4oh1.png)[Open artifact](https://claude.ai/public/artifacts/b405e6c9-608b-448a-b2b8-8c8982e582ff)
+![Organize your legal workflows using Projects result](https://academy.claude.com/assets/media/4fbb0c9e5d9ccaf61d5042c593d8b5253191cb7f56fb308442fd9623641d6fec.png)[Open artifact](https://claude.ai/public/artifacts/b405e6c9-608b-448a-b2b8-8c8982e582ff)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/organize-your-legal-workflows-using-projects)
 

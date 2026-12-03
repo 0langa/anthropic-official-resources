@@ -2,7 +2,7 @@
 
 # Trustworthy agents in practice
 
-![Trustworthy agents in practice](https://assets.claude.com/e47796802ec0a921792172f51a9ed32ebdb01d57.jpg?w=1920&q=75&fm=webp&fit=max)
+![Trustworthy agents in practice](https://assets.claude.com/e47796802ec0a921792172f51a9ed32ebdb01d57.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Apr 9, 2026

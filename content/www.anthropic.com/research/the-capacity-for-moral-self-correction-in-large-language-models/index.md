@@ -2,7 +2,7 @@
 
 [Read Paper](https://arxiv.org/abs/2302.07459)
 
-![The capacity for moral self-correction in large language models](https://assets.claude.com/87ce5db1d3fd127d6a16eb51d931ec0dc82a6748.jpg?w=1920&q=75&fm=webp&fit=max)
+![The capacity for moral self-correction in large language models](https://assets.claude.com/87ce5db1d3fd127d6a16eb51d931ec0dc82a6748.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 15, 2023

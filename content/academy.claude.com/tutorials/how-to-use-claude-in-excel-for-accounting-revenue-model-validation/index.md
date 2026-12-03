@@ -72,7 +72,7 @@ Create a waterfall chart showing the Q3 deferred revenue rollforward—beginning
 
 #### 6:11 — Return to earlier issues
 
-Claude remembers everything from your conversation. Circle back to issues it flagged earlier without re-explaining.
+Claude remembers your conversation, though it summarizes earlier messages in a long one. Circle back to issues it flagged earlier without re-explaining.
 
 Let's go back to the issues you identified—a missing journal entry and one other I think?
 

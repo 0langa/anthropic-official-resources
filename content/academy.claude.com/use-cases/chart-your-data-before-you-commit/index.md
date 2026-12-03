@@ -40,7 +40,7 @@ Survey responsesCSV
 
 Claude builds the grid, then calls out what stands out. The clickable matrix shows every pair; below it Claude flags which cells cut against the expected story. The flags are worth checking — a striking cell can be real, or a confound, or a quirk of this sample, and the chart makes all three look the same. The follow-ups below are how you figure out which.
 
-![Claude's response with a clickable correlation matrix for the survey data: summary cards for students, average GPA, sleep, and attendance, a five-by-five grid of correlation cells with a legend, and two flagged findings — attendance outpredicts study hours on GPA, and screen time barely touches GPA directly](https://academy.claude.com/assets/v1/correlation-matrix-o97olz9z.png)
+![Claude's response with a clickable correlation matrix for the survey data: summary cards for students, average GPA, sleep, and attendance, a five-by-five grid of correlation cells with a legend, and two flagged findings — attendance outpredicts study hours on GPA, and screen time barely touches GPA directly](https://academy.claude.com/assets/media/390701e1470e2bb56ed8fc6d23ad76a0ac90745437cd466edf1d2d6f34e4deec.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/chart-your-data-before-you-commit)
 

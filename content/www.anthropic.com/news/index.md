@@ -2,7 +2,7 @@
 
 Latest news
 
-December 1, 2026
+December 3, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
@@ -102,7 +102,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-286
+287
 
 ARTICLES
 
@@ -118,6 +118,17 @@ Category
 
 Date
 
+- [### Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+
+  [Security](https://www.anthropic.com/news/security)
+
+  Dec 2, 2026
+
+  Dec 2, 2026
+
+  [Security](https://www.anthropic.com/news/security)
+
+  [### Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 - [### Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
 
   [Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.](https://www.anthropic.com/news/ipo-close)
@@ -417,19 +428,6 @@ Date
   [Announcements](https://www.anthropic.com/news/announcements)
 
   [### Introducing Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)[Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.](https://www.anthropic.com/claude-sonnet-5-5)
-- [### Introducing Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5)
-
-  [Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.](https://www.anthropic.com/claude-opus-5-5)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Sep 22, 2026
-
-  Sep 22, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Introducing Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5)[Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.](https://www.anthropic.com/claude-opus-5-5)
 
 See more
 

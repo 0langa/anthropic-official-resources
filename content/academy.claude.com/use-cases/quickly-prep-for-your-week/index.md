@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-1f9oo581.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ezfj6qxl.png)
 
-![Quickly prep for your week result](https://academy.claude.com/assets/v1/quickly-prep-for-your-week-holgruap.png)
+![Quickly prep for your week result](https://academy.claude.com/assets/media/2c6a0843f08afe99f12c0abb822086275d83c351519bf07ad25cac1c4342ab90.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/quickly-prep-for-your-week)
 

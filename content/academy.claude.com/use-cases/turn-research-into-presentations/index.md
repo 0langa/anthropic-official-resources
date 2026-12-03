@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-o7v3ovgz.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dqa49rlu.png)
 
-![Turn research into presentations result](https://academy.claude.com/assets/v1/turn-research-into-presentations-of5741pr.png)
+![Turn research into presentations result](https://academy.claude.com/assets/media/4c9cea9e0ca47bc4ea8f2b5fca50262927bf683905ddc44878cf0459e827b4ea.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/turn-research-into-presentations)
 

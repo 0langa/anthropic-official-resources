@@ -1979,7 +1979,7 @@
     "Contains upstream MDX/components; Markdown is not a visual website replica."
   ],
   "https://code.claude.com/docs/en/slack": [
-    "Contains upstream MDX/components; Markdown is not a visual website replica."
+    "Native source; upstream MDX components retained."
   ],
   "https://code.claude.com/docs/en/slash-commands": [
     "Native source; upstream MDX components retained."
@@ -2350,6 +2350,9 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=http": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool": [
     "Native source; upstream MDX components retained."
   ],
@@ -2414,6 +2417,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=http": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools": [
@@ -7102,6 +7108,9 @@
   "https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics?sdk_languages=http": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/build-with-claude/citations": [
     "Native source; upstream MDX components retained."
   ],
@@ -8105,6 +8114,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/managed-agents/agent-setup?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/managed-agents/amazon-bedrock": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/managed-agents/budgets": [
@@ -10522,7 +10534,19 @@
   "https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/18637277": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/18672918": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for": [
@@ -11630,6 +11654,9 @@
   "https://www.anthropic.com/research/exploit-evals": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
+  "https://www.anthropic.com/research/finding-logic-bugs": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
   "https://www.anthropic.com/research/forecasting-rare-behaviors": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
@@ -11881,6 +11908,9 @@
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
   "https://www.anthropic.com/research/visible-extended-thinking": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
+  "https://www.anthropic.com/research/wellbeing-ai-use": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
   "https://www.anthropic.com/research/what-work-can-robots-do": [

@@ -2,7 +2,7 @@
 
 # Evaluating and mitigating the growing risk of LLM-discovered 0-days
 
-![Evaluating and mitigating the growing risk of LLM-discovered 0-days](https://assets.claude.com/20fe001657324f2d75eccc9b8c1b9f43e5400d84.jpg?w=1920&q=75&fm=webp&fit=max)
+![Evaluating and mitigating the growing risk of LLM-discovered 0-days](https://assets.claude.com/20fe001657324f2d75eccc9b8c1b9f43e5400d84.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 5, 2026
@@ -152,7 +152,7 @@ This is ongoing work, and we'll have more to share soon—including what we're l
 
 - *Updated the author list*
 
-## Authors & acknowledgements
+## Acknowledgments
 
 ### Contributors
 

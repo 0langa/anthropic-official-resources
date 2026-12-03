@@ -2,10 +2,13 @@
 
 # How scientists are using Claude to accelerate research and discovery
 
-![How scientists are using Claude to accelerate research and discovery](https://assets.claude.com/8882ff5454e48ead1db210ab5d5b7a66549f8ce0.jpg?w=1920&q=75&fm=webp&fit=max)
+![How scientists are using Claude to accelerate research and discovery](https://assets.claude.com/8882ff5454e48ead1db210ab5d5b7a66549f8ce0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jan 15, 2026
+
+Team
+:   [Science](https://www.anthropic.com/science)
 
 Topics
 :   - [Life sciences](https://www.anthropic.com/search?topic=life-sciences)

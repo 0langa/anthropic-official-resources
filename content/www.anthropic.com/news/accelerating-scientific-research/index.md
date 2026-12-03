@@ -7,6 +7,9 @@
 Published
 :   Jan 15, 2026
 
+Team
+:   [Science](https://www.anthropic.com/science)
+
 Topics
 :   - [Life sciences](https://www.anthropic.com/search?topic=life-sciences)
     - [Discovery](https://www.anthropic.com/search?topic=discovery)

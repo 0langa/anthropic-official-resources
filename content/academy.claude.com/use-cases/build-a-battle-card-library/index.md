@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-h6tp8cgu.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-js7mbth9.png)
 
-![Build a battle card library result](https://academy.claude.com/assets/v1/build-a-battle-card-library-fcd9z03z.png)[Open artifact](https://claude.ai/public/artifacts/bc9ae439-4d06-4a7e-a0ef-e772dd00a254)
+![Build a battle card library result](https://academy.claude.com/assets/media/88de9ecbe6dafb3567298982429cd38f282bbd462ef7acbcd6168cdc085790a3.png)[Open artifact](https://claude.ai/public/artifacts/bc9ae439-4d06-4a7e-a0ef-e772dd00a254)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/build-a-battle-card-library)
 

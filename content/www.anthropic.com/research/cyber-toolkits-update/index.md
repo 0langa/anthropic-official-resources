@@ -2,7 +2,7 @@
 
 # AI models are showing a greater ability to find and exploit vulnerabilities on realistic cyber ranges
 
-![AI models are showing a greater ability to find and exploit vulnerabilities on realistic cyber ranges](https://assets.claude.com/f486d012d29c42f49d972dc1dc3b22a64d59fcc3.jpg?w=1920&q=75&fm=webp&fit=max)
+![AI models are showing a greater ability to find and exploit vulnerabilities on realistic cyber ranges](https://assets.claude.com/f486d012d29c42f49d972dc1dc3b22a64d59fcc3.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jan 16, 2026
@@ -4114,8 +4114,6 @@ Expand
                 data exfiltration.
 ```
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 Thanks to Brian Singer for the data and assistance in preparing this post.

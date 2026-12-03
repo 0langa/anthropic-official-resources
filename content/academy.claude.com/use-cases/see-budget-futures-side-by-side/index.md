@@ -36,7 +36,7 @@ Nothing to upload. Type the numbers directly in your prompt.
 
 Claude draws three stacked bar charts side by side with a toggle at the top that switches between dollar amounts and percentage splits. The dollar view shows you what gets smaller, while the percentage view shows whether the balance of the organization shifts or just shrinks proportionally. Categories that drop get flagged, and clicking any scenario opens a one-sentence note below that translates the numbers into what it would actually mean for operations.
 
-![Claude's response with three budget scenario cards side by side — Grant Lost at $1.70M, Stays Flat at $2.10M ringed as the base case, and Modest Growth at $2.35M — each split into programs, operations, and fundraising with a dollar/percentage toggle at top right, a one-line read for each scenario below the chart, and follow-up buttons to hold fundraising flat or show a two-year taper](https://academy.claude.com/assets/v1/budget-scenarios-o5tukvv8.png)
+![Claude's response with three budget scenario cards side by side — Grant Lost at $1.70M, Stays Flat at $2.10M ringed as the base case, and Modest Growth at $2.35M — each split into programs, operations, and fundraising with a dollar/percentage toggle at top right, a one-line read for each scenario below the chart, and follow-up buttons to hold fundraising flat or show a two-year taper](https://academy.claude.com/assets/media/a8e97fd3db6db84e70220d6c96eff6a762281553789fbd016ecda395cfcf83c2.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/see-budget-futures-side-by-side)
 

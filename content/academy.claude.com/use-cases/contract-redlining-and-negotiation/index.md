@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-kpyhwj19.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jva7o5v3.png)
 
-![Contract redlining and negotiation result](https://academy.claude.com/assets/v1/contract-redlining-and-negotiation-lcs75flx.png)
+![Contract redlining and negotiation result](https://academy.claude.com/assets/media/874fccf5379a9afd2a8ddfb5731a6ab38497196df084eebf321533d943b3ef7b.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/contract-redlining-and-negotiation)
 

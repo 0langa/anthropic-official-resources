@@ -2,7 +2,7 @@
 
 # Finding bugs across the Python ecosystem with Claude and property-based testing
 
-![Finding bugs across the Python ecosystem with Claude and property-based testing](https://assets.claude.com/552f768ecafa1dd99a40f2bc9caf71b7fd5dacda.jpg?w=1920&q=75&fm=webp&fit=max)
+![Finding bugs across the Python ecosystem with Claude and property-based testing](https://assets.claude.com/552f768ecafa1dd99a40f2bc9caf71b7fd5dacda.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jan 14, 2026
@@ -22,11 +22,11 @@ Topics
 
 Related articles
 
-- Partnerships
+- Frontier Red Team
 
-  Jul 6, 2026
+  Dec 2, 2026
 
-  [Government of Alberta uses Claude to find and fix cybersecurity vulnerabilities across government systems](https://www.anthropic.com/news/alberta-government-claude-cybersecurity)
+  [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
 
 [View more](https://www.anthropic.com/search?topic=coding)
 
@@ -83,7 +83,7 @@ Our property-based testing agent is built as a custom Claude Code command. The a
 4. Run the tests and reflect: if it failed, has the test truly discovered a bug, or does the test need to be adjusted? If it succeeded, is the test testing anything worthwhile, or is it simply trivial?
 5. If the agent is confident it has found a real bug, it writes out a formatted bug report.
 
-![](https://assets.claude.com/2cac5914e526becbfb506a035f11f758b9f10010.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/2cac5914e526becbfb506a035f11f758b9f10010.png?w=2560&q=70&fm=webp&fit=max)
 
 The workflow of the agent.
 

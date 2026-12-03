@@ -2,7 +2,7 @@
 
 # Introducing Claude Opus 4.6
 
-![Video: Introducing Claude Opus 4.6](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FdPn3GBI8lII%2Fsddefault.jpg&w=3840&q=75)
+![Video: Introducing Claude Opus 4.6](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FdPn3GBI8lII%2Fsddefault.jpg&w=2560&q=75)
 
 Published
 :   Feb 5, 2026
@@ -42,19 +42,19 @@ As we show in our extensive [system card](https://www.anthropic.com/claude-opus-
 
 Knowledge workAgentic searchCodingReasoning
 
-![Bar charts comparing Claude Opus 4.6 to other models on GDPval-AA](https://assets.claude.com/6e29759b50e8b3a8363b38b1f573d854df968671.png?w=3840&q=75&fm=webp&fit=max)
+![Bar charts comparing Claude Opus 4.6 to other models on GDPval-AA](https://assets.claude.com/6e29759b50e8b3a8363b38b1f573d854df968671.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 is state-of-the-art on real-world work tasks across several professional domains.
 
-![Bar chart comparing Opus 4.6 to other models on DeepSearchQA](https://assets.claude.com/018d6d882034d50727948b22e3ad3844a43ee09c.png?w=3840&q=75&fm=webp&fit=max)
+![Bar chart comparing Opus 4.6 to other models on DeepSearchQA](https://assets.claude.com/018d6d882034d50727948b22e3ad3844a43ee09c.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 gets the highest score in the industry for deep, multi-step agentic search.
 
-![Bar charts comparing Opus 4.6 to other models on Terminal-Bench 2](https://assets.claude.com/b8cfd7ebd6c82febce5f428f519d68a5dcf5d16f.png?w=3840&q=75&fm=webp&fit=max)
+![Bar charts comparing Opus 4.6 to other models on Terminal-Bench 2](https://assets.claude.com/b8cfd7ebd6c82febce5f428f519d68a5dcf5d16f.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 excels at real-world agentic coding and system tasks.
 
-![](https://assets.claude.com/b8d511155f209c57e4d6a92ab115ebfc7c8832ff.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/b8d511155f209c57e4d6a92ab115ebfc7c8832ff.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 extends the frontier of expert-level reasoning.
 
@@ -62,9 +62,9 @@ In [Claude Code](https://claude.com/product/claude-code), you can now assemble [
 
 We’ve made substantial upgrades to [Claude in Excel](https://claude.com/claude-in-excel), and we’re releasing [Claude in PowerPoint](https://claude.com/claude-in-powerpoint) in a research preview. This makes Claude much more capable for everyday work.
 
-![Video: Claude for everyday work](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2ForTd3grSYsQ%2Fsddefault.jpg&w=3840&q=75)
+![Video: Claude for everyday work](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2ForTd3grSYsQ%2Fsddefault.jpg&w=2560&q=75)
 
-Claude Opus 4.6 is available today on [claude.ai](https://claude.ai/redirect/website.v1.ce901979-bf28-488c-ac55-0e20e865c892), our API, and all major cloud platforms. If you’re a developer, use `claude-opus-4-6` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview). Pricing remains the same at $5/$25 per million tokens; for full details, see our [pricing page](https://claude.com/pricing).
+Claude Opus 4.6 is available today on [claude.ai](https://claude.ai/redirect/website.v1.d556d7d0-257a-45ec-8b4e-f33741ed106c), our API, and all major cloud platforms. If you’re a developer, use `claude-opus-4-6` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview). Pricing remains the same at $5/$25 per million tokens; for full details, see our [pricing page](https://claude.com/pricing).
 
 We cover the model, our new product updates, our evaluations, and our extensive safety testing in depth below.
 
@@ -100,7 +100,7 @@ Michele Catasta
 
 President, Replit
 
-![Asana logo](https://assets.claude.com/765f9753da8e6248668b819f769c1840d755fc02.svg)
+![Asana logo](https://assets.claude.com/7a7312842cf2ca53fb2b7346c08cca01df107834.svg)
 
 > “Claude Opus 4.6 is the best model we've tested yet. Its reasoning and planning capabilities have been exceptional at powering our AI Teammates. It's also a fantastic coding model – its ability to navigate a large codebase and identify the right changes to make is state of the art.”
 
@@ -124,7 +124,7 @@ Jeff Wang
 
 CEO, Windsurf
 
-![Thomson Reuters logo](https://assets.claude.com/84b75c61938c23b5272f6eefaf5db8cfa3817d95.svg)
+![Thomson Reuters Labs logo](https://assets.claude.com/84b75c61938c23b5272f6eefaf5db8cfa3817d95.svg)
 
 > “Claude Opus 4.6 represents a meaningful leap in long-context performance. In our testing, we saw it handle much larger bodies of information with a level of consistency that strengthens how we design and deploy complex research workflows. Progress in this area gives us more powerful building blocks to deliver truly expert-grade systems professionals can trust.”
 
@@ -196,7 +196,7 @@ Paulo Arruda
 
 Staff Engineer, Shopify
 
-![Bolt.new logo](https://assets.claude.com/6db3c2e91569a384a9539928848af07aee415762.svg)
+![Bolt logo](https://assets.claude.com/6db3c2e91569a384a9539928848af07aee415762.svg)
 
 > “Both hands-on testing and evals show Claude Opus 4.6 is a meaningful improvement for design systems and large codebases, use cases that drive enormous enterprise value. It also one-shotted a fully functional physics engine, handling a large multi-scope task in a single pass.”
 
@@ -228,7 +228,7 @@ Zeb Hermann
 
 General Manager, v0, Vercel
 
-![Shortcut.ai logo](https://assets.claude.com/d7be9db28564ebd6a8e5241d3d4e34a031775e96.svg)
+![Shortcut logo](https://assets.claude.com/d7be9db28564ebd6a8e5241d3d4e34a031775e96.svg)
 
 > “The performance jump with Claude Opus 4.6 feels almost unbelievable. Real-world tasks that were challenging for Opus [4.5] suddenly became easy. This feels like a watershed moment for spreadsheet agents on Shortcut.”
 
@@ -246,7 +246,7 @@ Co-founder & CTO, Shortcut.ai
 
 Across agentic coding, computer use, tool use, search, and [finance](https://claude.com/blog/opus-4-6-finance), Opus 4.6 is an industry-leading model, often by a wide margin. The table below shows how Claude Opus 4.6 compares to our previous models and to other industry models on a variety of benchmarks.
 
-![Benchmark table comparing Opus 4.6 to other models](https://assets.claude.com/b0669dda2da113a41a941f82170b0bce06eef755.png?w=3840&q=75&fm=webp&fit=max)
+![Benchmark table comparing Opus 4.6 to other models](https://assets.claude.com/b0669dda2da113a41a941f82170b0bce06eef755.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 is much better at retrieving relevant information from large sets of documents. This extends to long-context tasks, where it holds and tracks information over hundreds of thousands of tokens with less drift, and picks up buried details that even Opus 4.5 would miss.
 
@@ -256,11 +256,11 @@ All in all, Opus 4.6 is better at finding information across long contexts, bett
 
 Long-context retrievalLong-context reasoning
 
-![](https://assets.claude.com/ae7ae61aefff3c9b059975957335785f8ebd59d6.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/ae7ae61aefff3c9b059975957335785f8ebd59d6.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 shows significant improvement in long-context retrieval.
 
-![](https://assets.claude.com/9a32a76a983d4c8f709683b38ff3af6664b5128a.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/9a32a76a983d4c8f709683b38ff3af6664b5128a.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 excels at deep reasoning across long contexts.
 
@@ -268,23 +268,23 @@ Finally, the charts below show how Claude Opus 4.6 performs on a variety of benc
 
 Root cause analysisMultilingual codingLong-term coherenceCybersecurityLife sciences
 
-![](https://assets.claude.com/653e04afc43612d3a0f8427da86b6549800005f9.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/653e04afc43612d3a0f8427da86b6549800005f9.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 excels at diagnosing complex software failures.
 
-![](https://assets.claude.com/542044519014a793cf042a08a730ebd8977c57b0.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/542044519014a793cf042a08a730ebd8977c57b0.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 resolves software engineering issues across programming languages.
 
-![](https://assets.claude.com/6c1b33e985bcae9163b77bc25620e85abd5d9a7b.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/6c1b33e985bcae9163b77bc25620e85abd5d9a7b.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 maintains focus over time and earns $3,050.53 more than Opus 4.5 on Vending-Bench 2.
 
-![](https://assets.claude.com/8a421f45125743fd9e9078aae992c6e5f236a3da.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/8a421f45125743fd9e9078aae992c6e5f236a3da.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 finds real vulnerabilities in codebases better than any other model.
 
-![](https://assets.claude.com/f7dff66d47d54dfaabddc82bf9b96658df00634a.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/f7dff66d47d54dfaabddc82bf9b96658df00634a.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, structural biology, organic chemistry, and phylogenetics tests.
 
@@ -292,7 +292,7 @@ Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, stru
 
 These intelligence gains do not come at the cost of safety. On our automated behavioral audit, Opus 4.6 showed a low rate of misaligned behaviors such as deception, sycophancy, encouragement of user delusions, and cooperation with misuse. Overall, it is just as well-aligned as its predecessor, Claude Opus 4.5, which was our most-aligned frontier model to date. Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model.
 
-![Bar charts comparing Opus 4.6 to other Claude models on overall misaligned behavior](https://assets.claude.com/569d748607388e6ed42e3ff0ff245d9b0cde6878.png?w=3840&q=75&fm=webp&fit=max)
+![Bar charts comparing Opus 4.6 to other Claude models on overall misaligned behavior](https://assets.claude.com/569d748607388e6ed42e3ff0ff245d9b0cde6878.png?w=2560&q=70&fm=webp&fit=max)
 
 The overall misaligned behavior score for each recent Claude model on our automated behavioral audit (described in full in the [Claude Opus 4.6 system card](https://www.anthropic.com/claude-opus-4-6-system-card)).
 

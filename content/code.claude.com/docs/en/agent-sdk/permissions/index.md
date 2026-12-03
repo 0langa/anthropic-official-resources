@@ -96,7 +96,7 @@ Allow rules accept tool-name globs only after a literal `mcp__<server>__` prefix
 >
 > * Custom tools your application marks [`always_ask`](/docs/en/agent-sdk/custom-tools#require-approval-for-specific-tools): decide the call in the callback. To stop these calls arriving, [change the policy mid-session](/docs/en/agent-sdk/typescript#mcpsdkserverconfigwithinstance). In `auto`, `plan`, and `bypassPermissions` mode the call can instead be approved before the callback, in the cases listed under [Permission modes that can approve an `always_ask` call](/docs/en/agent-sdk/typescript#permission-modes-that-can-approve-an-always_ask-call)
 >
-> * Recognized `rm` and `rmdir` [critical-path removals](/docs/en/permission-modes#critical-paths): in `default`, `acceptEdits`, and `bypassPermissions` mode, allow or deny the removal in the callback, where [`decisionReason`](/docs/en/agent-sdk/typescript#canusetool) starts with `Dangerous rm`. For `auto` and `plan` mode, see [Critical-path removals in each permission mode](/docs/en/permission-modes#critical-path-removals-in-each-permission-mode)
+> * Recognized `rm` and `rmdir` [critical-path removals](/docs/en/permission-modes#critical-paths): allow or deny each removal that reaches the callback. For which permission modes ask and which deny, see [Critical-path removals in each permission mode](/docs/en/permission-modes#critical-path-removals-in-each-permission-mode)
 >
 > * **Bare name**: an entry like `Read` or `mcp__github__get_issue` auto-approves every call to that tool apart from the [actions no mode auto-approves](/docs/en/permission-modes#actions-no-mode-auto-approves) and [reads from network paths](/docs/en/permissions#network-paths).
 >

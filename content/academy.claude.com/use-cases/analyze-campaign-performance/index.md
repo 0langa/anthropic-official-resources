@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ejsdnt6i.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dpzhlt0i.png)
 
-![Analyze campaign performance result](https://academy.claude.com/assets/v1/analyze-campaign-performance-eucmwfo0.png)
+![Analyze campaign performance result](https://academy.claude.com/assets/media/22f766a95066d19b106464d03063cd2ec735808844b5a9de237068c757f8b6dc.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/analyze-campaign-performance)
 

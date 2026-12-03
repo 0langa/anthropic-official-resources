@@ -1,6 +1,6 @@
 # Golden Gate Claude
 
-![Golden Gate Claude](https://assets.claude.com/496bd271ecceafb722282f459636232ff54b778d.jpg?w=1920&q=75&fm=webp&fit=max)
+![Golden Gate Claude](https://assets.claude.com/496bd271ecceafb722282f459636232ff54b778d.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   May 23, 2024

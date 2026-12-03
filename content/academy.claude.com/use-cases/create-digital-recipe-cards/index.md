@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-guzc56y8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iqais9te.png)
 
-![Create digital recipe cards result](https://academy.claude.com/assets/v1/create-digital-recipe-cards-bz3utxkk.png)[Open artifact](https://claude.ai/public/artifacts/9be097fc-d42e-4bd5-92bc-2d20a56eb032)
+![Create digital recipe cards result](https://academy.claude.com/assets/media/9254ececd1683efbe67024bc22c664758264129e5a391c8287e6755053f2864a.png)[Open artifact](https://claude.ai/public/artifacts/9be097fc-d42e-4bd5-92bc-2d20a56eb032)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-digital-recipe-cards)
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-hlfboz7l.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-x6agz3n5.png)
 
-![Build a custom bucket list result](https://academy.claude.com/assets/v1/build-a-custom-bucket-list-app-dmmmw0gr.png)[Open artifact](https://claude.ai/public/artifacts/9bb7b6aa-88d1-4a1b-83f6-256750f8acd6)
+![Build a custom bucket list result](https://academy.claude.com/assets/media/47d6f8bb993b0e26a222bb1e793a776c7a978f25db092b27d213154139508d74.png)[Open artifact](https://claude.ai/public/artifacts/9bb7b6aa-88d1-4a1b-83f6-256750f8acd6)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/build-a-custom-bucket-list-app)
 

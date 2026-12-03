@@ -47,9 +47,9 @@ As of the publication date, a cached token on Opus 5.5 costs a fifth of what it 
 
 This is less specific to Opus 5.5, and more the result of many of the Claude Code features we’ve added in the last six months. Given the coding session trends we just discussed, you would expect a higher rate of cache misses, but the opposite is true. **Input that misses the cache decreased by more than 50%.**
 
-For example, we made it harder to unintentionally break your cache with smaller papercuts like refreshing a login. We also made it harder to break with larger actions, like adding instructions mid-conversation or loading tools on demand. For newer models like Opus 5.5 and Fable 5.1, you can now change effort levels during your sessions without resetting your cache.
+For example, we made it harder to unintentionally break your cache with smaller papercuts like refreshing a login. We also made it harder to break with larger actions, like adding instructions mid-conversation or loading tools on demand. For newer models like Opus 5.5 and Fable 5.1, you can now [change effort levels](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code) during your sessions without resetting your cache.
 
-We also made the cache more useful for longer-running and delegated sessions. Developers on API keys and cloud providers can now set a one-hour cache lifetime (which subscribers already had) and forked subagents start from the parent's cache instead of paying for the same context again.
+We also made the cache more useful for longer-running and delegated sessions. Developers on API keys and cloud providers can now set a one-hour cache lifetime (which subscribers already had) and [forked subagents](https://claude.com/resources/articles/subagents-in-claude-code) start from the parent's cache instead of paying for the same context again.
 
 ### **The same task, but with fewer turns**
 
@@ -75,7 +75,15 @@ Point Opus 5.5 at the open-ended, context-heavy work where those habits compound
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 23, 2026
+[ArticleNov 25, 2026
+
+### Migrating our Messages API to Rust
+
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -95,15 +103,7 @@ How Claude spent two weeks load testing a staging cluster, breaking the Claude D
 
 Claude CodeClaude apps
 
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
 
 ## Transform how your organization operates with Claude
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-nxdbt4kg.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-e8nmrmfd.png)
 
-![Generate an AI policy result](https://academy.claude.com/assets/v1/generate-an-ai-policy-b0u0aek1.png)
+![Generate an AI policy result](https://academy.claude.com/assets/media/7a0019ebac9ce43614d48d1495cc93db4bcc2bfa31ab73aa984e3a668dc26134.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/generate-an-ai-policy)
 

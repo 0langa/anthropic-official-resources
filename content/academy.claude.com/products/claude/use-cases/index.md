@@ -4,7 +4,7 @@
 
 RoleAll
 
-70 use cases
+68 use cases
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-jiiwmich.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kfwebxwg.png)
 
@@ -21,14 +21,6 @@ Transform one piece of content into multiple formats adapted for different platf
 Analyze campaign performance data to identify your best and worst performing channels, then get specific budget reallocation recommendations for next quarter.
 
 ·Marketing·10 min](https://academy.claude.com/use-cases/analyze-campaign-performance)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-hi5bnla4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ls60okh6.png)
-
-## Analyze fundraising performance
-
-Analyze performance across email, events, direct mail, social media, and other channels to identify highest-return investments and optimize resource allocation for maximum fundraising impact.
-
-·Marketing·15 min](https://academy.claude.com/use-cases/analyze-fundraising-performance)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-b9tjjlgm.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c5dd1y7u.png)
 
@@ -197,5 +189,13 @@ Turn handwritten family recipes into digitally formatted recipes to save and sha
 Research specific exercises and save organized notes directly to your Notes app.
 
 ·Personal·15 min](https://academy.claude.com/use-cases/create-health-and-exercise-notes)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-eijch8fq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j3tjml45.png)
+
+## Create interactive PDF forms
+
+Turn forms from static documents into professional, interactive forms that people fill out right in their PDF reader.
+
+·15 min](https://academy.claude.com/use-cases/create-interactive-pdf-forms)
 
 Load more

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-fl1f6avt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iwvq0idh.png)
 
-![Validate reserves and draft filing narrative with Claude for Excel result](https://academy.claude.com/assets/v1/validate-reserves-and-draft-filing-narrative-with-claude-for-excel-facgxrom.png)
+![Validate reserves and draft filing narrative with Claude for Excel result](https://academy.claude.com/assets/media/1141d6f468d438912dd76615efdb05b674332fb8970b910097670c5a8d06218e.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/validate-reserves-and-draft-filing-narrative-with-claude-for-excel)
 

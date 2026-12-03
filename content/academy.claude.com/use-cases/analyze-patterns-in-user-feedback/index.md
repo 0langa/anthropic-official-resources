@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-b9tjjlgm.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c5dd1y7u.png)
 
-![Analyze patterns in user feedback result](https://academy.claude.com/assets/v1/analyze-patterns-in-user-feedback-lqu4yzye.png)
+![Analyze patterns in user feedback result](https://academy.claude.com/assets/media/8ea4d0adaf7af1327bae7658a8d4076b72ef2861598f7ff22c28737884f0beac.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/analyze-patterns-in-user-feedback)
 

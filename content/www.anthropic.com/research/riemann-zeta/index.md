@@ -2,7 +2,7 @@
 
 # Learning more about Claude's mathematical capabilities
 
-![Illustration of a mathematical compass](https://assets.claude.com/bef57997da7ed04887fc161d08313e997c35b3a6.jpg?w=1920&q=75&fm=webp&fit=max)
+![Illustration of a mathematical compass](https://assets.claude.com/bef57997da7ed04887fc161d08313e997c35b3a6.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Aug 10, 2026

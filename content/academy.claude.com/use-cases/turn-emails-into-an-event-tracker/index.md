@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-loadx44t.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cue85zt8.png)
 
-![Turn emails into an event tracker result](https://academy.claude.com/assets/v1/turn-emails-into-an-event-tracker-js6qs8fq.png)
+![Turn emails into an event tracker result](https://academy.claude.com/assets/media/211f1cfc2f8bdb63796c38191e760dd31257b609fa98bcb99bcdd5da4e662bb3.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/turn-emails-into-an-event-tracker)
 

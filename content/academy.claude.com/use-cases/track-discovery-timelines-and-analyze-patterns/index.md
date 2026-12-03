@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-d5oeoy4n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ne602e9b.png)
 
-![Track discovery timelines and analyze patterns result](https://academy.claude.com/assets/v1/track-discovery-timelines-and-analyze-patterns-jkl17upg.png)
+![Track discovery timelines and analyze patterns result](https://academy.claude.com/assets/media/d851953be612f0460706f547bf6688f3e85f5051390c9c98456f32178e9a86ad.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/track-discovery-timelines-and-analyze-patterns)
 

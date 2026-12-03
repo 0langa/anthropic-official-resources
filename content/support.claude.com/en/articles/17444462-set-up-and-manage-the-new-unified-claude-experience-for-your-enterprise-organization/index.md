@@ -197,11 +197,11 @@ The new unified Claude experience gets its own line in your reports. When a memb
 
 **A page of its own.** Admins who can view analytics will find a Chat and Cowork unified page under Apps. It shows daily active users.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719814921/59cd7abb6c99192d741223dd2016/f2fadd45-8cb0-49db-a9a2-c8f367f29c91?expires=1795962600&amp;signature=98bbe6d8dbc9e1725583bcc4c4e536c8cbc4120fa8da9069c4241cdfce7bfd57&amp;req=dicmH8F%2FmYhdWPMW1HO4zdLa5QphZqyGf83E7E4Kt4VYm3n9qZI%2FuvQKGb7s%0AyfXhw5VzXKBtlzmgkdg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719814921/59cd7abb6c99192d741223dd2016/f2fadd45-8cb0-49db-a9a2-c8f367f29c91?expires=1796385600&amp;signature=713ed0db6f0bfe5a4cc8a8f47f13ef29c9be322f6a309a0ad8fd1a21768c01a5&amp;req=dicmH8F%2FmYhdWPMW3nq%2BgbJHOpVrm9TTHL6gL%2F%2BcHiOcBr7JCnYqjBPWsAXE%0AM4Z%2FqPtS%2BjPz2lBXaFFpfWdpnx8%3D%0A)
 
 **Across the dashboard.** You can pick "Chat and Cowork unified" in the Active users, Active members, Total spend, and Spend by model charts. The See all members table on the Overview page has a "Messages in Chat and Cowork unified" column. The Top connectors and Top skills cards don't include it yet.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719816289/17e3ba22d470c32e8df9b3c20251/385c6be9-7019-451d-85f8-025a6e12a34c?expires=1795962600&amp;signature=66901dafe85e12ae9e9e493bed2f39a8a22b9c95bec1b57c28c7d25d08284bbe&amp;req=dicmH8F%2Fm4NXUPMW1HO4zRXO8AoYRoe%2FJG9o4WcdeVCV%2BeWqP4sGv41Nxf7U%0A5ndFhtJAVq11FsIVD%2F0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719816289/17e3ba22d470c32e8df9b3c20251/385c6be9-7019-451d-85f8-025a6e12a34c?expires=1796385600&amp;signature=1e25da360891fa5ac2e9a9ca01e2c00883f331d2459578e180a1b2e7a1949548&amp;req=dicmH8F%2Fm4NXUPMW3nq%2BgTeAtlvnJqO%2Bb%2BTv3uEHtAUW51faNOsHmSjDFHmf%0AcsY8omwH2IJvL%2FRofjsR%2BV6CzLM%3D%0A)
 
 **Who sees it.** The page appears for every organization that can turn on the new unified Claude experience, whether or not it is on yet.
 

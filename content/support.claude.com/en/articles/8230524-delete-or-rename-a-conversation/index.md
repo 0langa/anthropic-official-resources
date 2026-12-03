@@ -10,7 +10,7 @@ You can delete or rename your conversations with Claude at any time. This articl
 
 1. Open the web version of Claude (**[claude.ai](https://claude.ai)**).
 
-2. Find the conversation in the left sidebar, or click "Chats and tasks" to see your full chat history.
+2. Find the conversation in the left sidebar, or go to your recent chats (**[claude.ai/recents](https://claude.ai/recents)**) to see your full chat history.
 
 3. Hover over the conversation and click the "⋮" button on the right side.
 
@@ -20,11 +20,11 @@ You can delete or rename your conversations with Claude at any time. This articl
 
 **To delete multiple conversations at once:**
 
-1. Click "Chats and tasks" in the left sidebar.
+1. Go to your recent chats (**[claude.ai/recents](https://claude.ai/recents)**).
 
 2. Hover over the conversation you want to delete and click the "⋮" button on the right side.
 
-3. Click "Select."
+3. Click "Select." If you don't see it, click the filter icon first.
 
 4. Click the checkbox on the left side of additional conversations you want to delete, or click "Select all" at the top.
 
@@ -36,7 +36,7 @@ These steps apply to Claude for iOS, listed on the App Store as Claude by Anthro
 
 **To delete or rename an individual conversation:**
 
-1. Open your chat list. If you don't see the conversation in the side menu, tap “View all.”
+1. Open your chat list. If you don't see the conversation in the side menu, tap “View all” or “Show more.”
 
 2. Touch and hold the conversation.
 
@@ -44,15 +44,15 @@ These steps apply to Claude for iOS, listed on the App Store as Claude by Anthro
 
 4. If deleting, tap "Delete" again in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599501318/75c28edc693efbe8befd21e4da64/d18a921a-df4b-4788-833c-12c966a32527?expires=1795964400&amp;signature=6e439b9525b5195d970084c3fe034b5f14723bcd602cdac2ff351681af1afdd2&amp;req=diUuH8x%2BnIJeUfMW1HO4zSc12KtTjmSv1DBI29QsIlGg%2Bcu5QmX%2FL2IkwBav%0AspCF2RDnqjpdKPOUsz4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599501318/75c28edc693efbe8befd21e4da64/d18a921a-df4b-4788-833c-12c966a32527?expires=1796385600&amp;signature=d819a6ae85232119e2729443e870f5846afb30bcad2e222899e1ddadc4b0cdcd&amp;req=diUuH8x%2BnIJeUfMW3nq%2Bgcnum%2FlTDX2yoheqhleo9aAuq2Me%2BP8gMdOtc2AN%0Arsi1GF0sFRUDqAoHUxtS%2BbRPf24%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493852/2e58b92d18f307bb79ae30650f26/1bbe52f3-202b-4d5d-9f9a-eeda4d6952c3?expires=1795964400&amp;signature=acefd91c3a0970ab3630676c15ed21f74b4daa21ac2d7daf81fa04418cb8a358&amp;req=diUuH813nolaW%2FMW1HO4zTjXM%2BKFKMThj7blKEDtUI12KgO8aRRkS3%2F3gxHu%0ATx1FtDLGgXOm2%2FRpxCY%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493852/2e58b92d18f307bb79ae30650f26/1bbe52f3-202b-4d5d-9f9a-eeda4d6952c3?expires=1796385600&amp;signature=0945f282529f5186130cd2debebbb037e87e09feacf918312dbff6963fad7c0c&amp;req=diUuH813nolaW%2FMW3nq%2BgSNa%2FzQr2F%2BdTLTeWkerT3FLOeDR1MhyF5nryavk%0AhS7rXwFrHQs1IXj%2F4l6LulcUfAI%3D%0A)
 
 You can also delete the conversation you have open: tap the "⋯" button in the top right corner, tap "Delete," then confirm.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493848/997184c386d0e6fb0bd2d7c1f2b6/5d2bc394-25fc-4814-8c2a-2f54d004f83f?expires=1795964400&amp;signature=b66722c07770a40b0cb8e0c20e1de2a3adc122c4d56f9c35004815ec635d264d&amp;req=diUuH813nolbUfMW1HO4zVCIq5%2FGzdhCzQl%2BKgU984xomaNaKG6RUgI9aK9w%0AV%2FJOSJI1A3kEQx43S7A%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493848/997184c386d0e6fb0bd2d7c1f2b6/5d2bc394-25fc-4814-8c2a-2f54d004f83f?expires=1796385600&amp;signature=aed290eb48503228941235ddcc1cc9cf2dad2e3f4333b533ded002e8e9ea1a23&amp;req=diUuH813nolbUfMW3nq%2BgbvcA5qjtGD8QLobzV4hhFdQSIc6k8fvUWNDYHJD%0Aj5xLM3Zym1289%2FysvY8KUVPZdtY%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493856/799041da9fa918e90068c5ebf5bd/2e8d5cee-c45a-41d7-a14b-486e50a37f88?expires=1795964400&amp;signature=52ce54c4d59807581853eec4f029b309e865d9f966e6a370456fbf652c511246&amp;req=diUuH813nolaX%2FMW1HO4zVCl4Q3712FJEDIU8RT6jk3J%2FsmAxjgEYZjMumEh%0AiOItNrUyznK%2FNQeJ2B8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493856/799041da9fa918e90068c5ebf5bd/2e8d5cee-c45a-41d7-a14b-486e50a37f88?expires=1796385600&amp;signature=75a2dfda2313f9a9a4c55fca06fe594bc0c607f289a2f013455939624973b8cf&amp;req=diUuH813nolaX%2FMW3nq%2Bgd5mh3Cui5ngHUikmGIZWnHhXbpnDGXWNU92Qskf%0A8%2F9XKJbRwoYD3vICXMEaR%2Fl0Edk%3D%0A)
 
 ## Delete or rename a conversation on Claude for Android
 
@@ -66,21 +66,21 @@ These steps apply to the Claude for Android, listed on Google Play as Claude by 
 
 3. If deleting, tap "Delete" again in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493850/a64e6561222d535f2f5bd03e71f0/5de429c2-d8ed-4e8a-89e8-a13ccaa49767?expires=1795964400&amp;signature=e89484ab6498a4b19d54f88479ebeb1963274cf3db87cd1753c4935f1bcaf3f7&amp;req=diUuH813nolaWfMW1HO4zVTddtclxFRxrqtc0YNNUtJuP19mJxKUJIyo%2FNZu%0AXj3BeOC%2BrmEMEjtUEt8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493850/a64e6561222d535f2f5bd03e71f0/5de429c2-d8ed-4e8a-89e8-a13ccaa49767?expires=1796385600&amp;signature=b02d9cc5bd7e34b235a65a5e135f9f541295648c444eb32a307a1e296a1bde23&amp;req=diUuH813nolaWfMW3nq%2BgSg0pZECVecPqdTcwz%2FLdr6DdghouGVP%2BxbNzhli%0ArRiamauO%2Bk6L6F5%2FDGDfFv3%2Buzo%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493851/f21b39c60e88050d4b0745325f0d/0a8c0d08-dc53-4ef1-8d9f-2b995242c1f9?expires=1795964400&amp;signature=ea97af7d59df0d6e2347441797d8a866ec229e361b76dc213d76003a11acce02&amp;req=diUuH813nolaWPMW1HO4zUYvwlACpDpY%2FjekULCQNzX5zW4UgaYvMyfQdh2a%0AHEd8BLyMz18a3GGXv%2BM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493851/f21b39c60e88050d4b0745325f0d/0a8c0d08-dc53-4ef1-8d9f-2b995242c1f9?expires=1796385600&amp;signature=035cf1a34853790582feac38dc4efdac58d00b59f6671c07105d523c0990f28e&amp;req=diUuH813nolaWPMW3nq%2BgYwnzNiSvL5hf%2Bz6TR1xIAosWfS2dXupySeVcY6b%0AYzKfYJec4xzLp6tion3%2Ffvviyow%3D%0A)
 
 **To delete multiple conversations at once:**
 
-1. Open your chat list and tap the checklist icon in the top right corner.
+1. Open your chat list and tap the checklist icon in the top right corner. If you don't see the icon, touch and hold a conversation to select it.
 
 2. Check the box next to each conversation you want to delete.
 
 3. Tap the trash icon, then tap "Delete" in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493849/3013a0ab921337b4544f7ffeffa6/e828ec14-fb52-4205-a840-707b6f2a848d?expires=1795964400&amp;signature=12fb09880ca745d9458b3757a927b09ba6972963afe347edfcf7de0f5a863ab0&amp;req=diUuH813nolbUPMW1HO4zWGamcJ9fInb4AqhTnZa84VXE3mi00FfqdnhS%2Fjx%0A0LKEOcMgYi9Ljyae79E%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493849/3013a0ab921337b4544f7ffeffa6/e828ec14-fb52-4205-a840-707b6f2a848d?expires=1796385600&amp;signature=f49c262bc8fe57a570f741edb141122fa0e89ca1b45f65c289f2f4da9c588f76&amp;req=diUuH813nolbUPMW3nq%2BgUlB5OJ26Ig82Pzw2emiCkTh1Qk8Ky38ElIYBoVk%0AClX3wNHBbObWd6D9xutpZI%2Ffpuc%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493853/e2507f53cce8a26776a22a457b1a/bd79bb8a-b078-420f-a4e1-75590367aa80?expires=1795964400&amp;signature=b95938001ec4a287607a37599a495e1655b7f5a7d8febba69a69c2152179bf82&amp;req=diUuH813nolaWvMW1HO4zQTtEhD4wkQ8SBGfF3I2bRjafsVF4uw8a5HwdoSt%0AgCXjEDMIywkf3fFRnjw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493853/e2507f53cce8a26776a22a457b1a/bd79bb8a-b078-420f-a4e1-75590367aa80?expires=1796385600&amp;signature=eaeec1280e9a5cf05b75a497fbb265072589fbd40cd6901842a338f96526cb88&amp;req=diUuH813nolaWvMW3nq%2Bgc29FUV8yuIdpd3BVsECh7S73hZJmNhy7hC%2FMniG%0ATgci4qxw2G37F69wgTwl8ELpGb8%3D%0A)
 
 ## What happens when you delete a conversation
 

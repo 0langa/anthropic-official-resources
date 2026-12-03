@@ -137,7 +137,7 @@ What changes: You open the tracker the next day, and yesterday’s checkmarks ar
 An artifact can read from tools you've connected, like Asana, Google Calendar, or Slack, and make changes in them.
 
 - To connect a tool to your Claude account, like your calendar, email, or drive, see [connecting your tools to Claude(opens in new tab)](https://academy.claude.com/tutorials/getting-started-with-connectors).
-- [Each person connects their own tools(opens in new tab)](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them), even on a shared artifact. The artifact uses their connections, not yours, so if someone doesn't have access to a source, that part shows an error instead of your data.
+- [Each person connects their own tools(opens in new tab)](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them), even on a shared artifact. For live data, the artifact uses their connections, not yours. Anyone who can open the artifact can see any data Claude copied into it from your tools, so check it before you share.
 
 Animation: the user asks Claude to show who's out of office on a team priorities tracker. The artifact uses a connected tool, Google Calendar, to tag a teammate who is out.
 

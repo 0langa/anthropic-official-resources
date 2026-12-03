@@ -312,11 +312,11 @@ The migrations rule becomes a [`PreToolUse` hook](https://code.claude.com/docs/e
 }
 ```
 
-With this saved, asking Claude what’s in `.env` fails, through the `Read` tool and through `cat .env` alike.
+To check the `deny` rules, ask Claude to open `.env` with the `Read` tool. Claude Code blocks the call.
 Rules match tool calls, not intent, so it’s worth knowing where the edges are:
 
-- The `Read` rule *does* catch `cat .env`, because Claude Code recognizes the [common file-reading commands](https://code.claude.com/docs/en/permissions).
-- It won’t catch a script that opens the file.
+- Claude Code also applies the `Read` rule to [some Bash commands](https://code.claude.com/docs/en/permissions), such as `cat .env`.
+- The rule doesn’t apply to a script that opens the file.
 - A `WebFetch` deny rule for a domain does nothing about `curl` to that same domain, unless the sandbox is on.
 
 For an OS-level limit on filesystem or network access, turn on the [sandbox](https://code.claude.com/docs/en/sandboxing) with `/sandbox` in a session. It confines Claude’s shell commands on macOS, Linux, and WSL2 and [picks up your `Read` deny rules and `WebFetch(domain:...)` rules](https://code.claude.com/docs/en/sandboxing) too, so for anything security-related you want both.
@@ -446,7 +446,7 @@ Ask Claude to `have the reviewer compare the rate limiter against SPEC.md` and t
 
 ### Keep cost and context down
 
-With a 1M-token window on most current models and compaction near the top of it, you’ll rarely run out of context. You can still *pay* for context you don’t need, though. Every request sends the whole conversation, so a session that’s collected three unrelated tasks re-reads all three on every turn of the fourth. That’s [discounted while the cache is warm](https://code.claude.com/docs/en/costs) and full price once it expires.
+With a 1M-token window on most current models and [auto-compaction](https://code.claude.com/docs/en/model-config) before it fills, you’ll rarely run out of context. You can still *pay* for context you don’t need, though. Every request sends the whole conversation, so a session that’s collected three unrelated tasks re-reads all three on every turn of the fourth. That’s [discounted while the cache is warm](https://code.claude.com/docs/en/costs) and full price once it expires.
 [`/usage`](https://code.claude.com/docs/en/costs) is the first place to look. On Pro, Max, Ultra, Team, and Enterprise it breaks your usage down by skill, subagent, plugin, and MCP server. It also flags patterns like long context or frequent cache misses once one of them passes 10% of your usage. From there, the usual fixes:
 
 - `/clear` between unrelated tasks. It costs nothing, and it means the next task doesn’t keep paying for the previous one’s history. `/clear oauth-migration` names the session you’re leaving, so you can come back to it later.

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-l5urtpzk.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bec91nr8.png)
 
-![Build analysis from browser charts and folder data result](https://academy.claude.com/assets/v1/build-analysis-from-browser-charts-and-folder-data-knuj60wq.png)
+![Build analysis from browser charts and folder data result](https://academy.claude.com/assets/media/e11e32bdadb7b8d254cd5cabd23f40ace28d0824a1a371606d8a5c961a175a94.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/build-analysis-from-browser-charts-and-folder-data)
 

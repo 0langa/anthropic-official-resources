@@ -2,7 +2,7 @@
 
 # Experimenting with AI to defend critical infrastructure
 
-![Experimenting with AI to defend critical infrastructure](https://assets.claude.com/3611382c3eaaa77aa174b72f13e1a4061ea21903.jpg?w=1920&q=75&fm=webp&fit=max)
+![Experimenting with AI to defend critical infrastructure](https://assets.claude.com/3611382c3eaaa77aa174b72f13e1a4061ea21903.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jan 8, 2026
@@ -49,8 +49,6 @@ It is also among a growing number of partnerships between frontier AI labs like 
 
 In this research effort, Anthropic provided access to the cutting edge of model intelligence through Claude, and PNNL had the expertise and the cyber-physical assets to provide more realistic testing environments than would have been available to an AI company. Put differently, neither party could have done this kind of experimentation without the other. This is the central logic of the public-private partnerships that we undertake. We will continue to look for these complementarities, and welcome the chance to continue working with exceptional institutions like the national labs on our shared mission of ensuring that AI is used to protect critical infrastructure and other pillars of security and stability.
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 We are grateful to Loc Truong and Kristopher Willis at PNNL for leading this project and sharing data with us for this post. You can read more about the project on PNNL’s [website](https://www.pnnl.gov/news-media/generative-ai-speeds-cybersecurity-defenses).

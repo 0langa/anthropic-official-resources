@@ -55,15 +55,13 @@ Welcome to the Claude for nonprofits community. This guide is a pathway to help 
 
 ### Key resources[](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-guide-for-all-users)
 
-- [Claude train the trainer program(opens in new tab)](https://anthropic.skilljar.com/enterprise-train-the-trainer) (includes a certificate of completion)
 - [Case studies hub(opens in new tab)](https://claude.com/customers)
 
 ### Recommended actions[](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-guide-for-all-users)
 
-1. Participate in the train the trainer program
-2. Use Claude for complex projects: grant narratives, program evaluations, strategic planning
-3. Explore artifacts for editable documents, tables, and visual content
-4. Use [file creation(opens in new tab)](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude) for spreadsheets or slide decks
+1. Use Claude for complex projects: grant narratives, program evaluations, strategic planning
+2. Explore artifacts for editable documents, tables, and visual content
+3. Use [file creation(opens in new tab)](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude) for spreadsheets or slide decks
 
 ### Implementation tips[](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-guide-for-all-users)
 

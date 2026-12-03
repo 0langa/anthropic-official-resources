@@ -1,269 +1,506 @@
-# Grant proposal assembly line
+# Find funders and report on grants with Claude for Nonprofits
 
-Build a modular content library from your successful proposals and organizational materials then produce foundation-ready submissions in a fraction of the usual time.
+Create a map of where your records are kept and a voice guide, then follow a nonprofit as it finds funders and drafts a grant report. In each step you ask Claude for research or a first draft based on your organization's documents, then review it before you use it.
 
-20 minClaude
+10 minClaude
 
-Try in ClaudeCopy prompt
+[Open Claude](https://claude.ai/new)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-npi6590l.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-czljv6z8.png)
+![](https://academy.claude.com/assets/v1/thumbnail.light-b9l86rdi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kmg77r4y.png)
 
-![Grant proposal assembly line result](https://academy.claude.com/assets/v1/grant-proposal-assembly-line-l7pm65pj.png)
+Embedded media: https://www.youtube-nocookie.com/embed/uNXfAXK7e28?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-## 1. Describe the task[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=uNXfAXK7e28)
 
-Claude's ability to analyze documents and identify reusable patterns, paired with your grant writing expertise, lets you transform chaotic proposal archives into systematic content libraries that scale. Instead of rewriting similar content for each funder, you assemble proven modules and customize language to match each funder's priorities—shifting your role from drafter to strategist.
+The last few months of the year are a busy time for fundraising. You may have grant deadlines coming up, with your year-end appeal close behind. At many nonprofits, the person running the programs is also the one raising the money and writing every letter, proposal, and report. Claude can handle the first pass of that work:
 
-First, tell Claude about your core programs and upload any existing grant content. Claude will organize this into a modular library. Then, for each new grant opportunity, share the RFP and Claude will assemble a customized proposal using your library components, write fresh funder-specific sections, and create required attachments like budgets and logic models.
+- Finding funders that give to your cause
+- Checking their eligibility requirements
+- Pulling figures from past proposals into a new draft
+- Choosing a story for your appeal
+- Comparing your outcomes and spending with your award letter
 
-I need to build a grant proposal assembly line system to handle our 20+ annual grant applications more efficiently. We apply to foundations, government agencies, and corporate funders for youth programs, workforce development, and education initiatives. Start by creating a modular content library from the materials I'm providing: 3 recent successful proposals, our annual report, program one-pagers, and outcome data spreadsheets.
+You describe the task and share your organization's documents. Claude prepares a draft, cites its sources, and tells you what's missing. Then you review the draft before you use it.
 
-**Step 1: Build the Content Library**
+
 
-Organize reusable modules including:
+Getting the plugin
 
-- Program descriptions (3 versions: brief/standard/detailed for each program)
-- Need statements with current statistics and community data
-- Organizational capacity sections (history, leadership, fiscal health)
-- Evaluation methodologies and past outcome results
-- Standard attachments (board list, audit, IRS letter)
+The skills in the Claude for Nonprofits plugin help you do that and more. They're installed automatically on most nonprofit plans. If you don't see the plugin, ask your admin, who can [add it for your organization(opens in new tab)](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization). If you're not on a nonprofit plan, [check eligibility and sign up(opens in new tab)](https://claude.com/solutions/nonprofits).
 
-Save everything to Google Drive in a "Grant Content Library" folder with clear naming conventions.
+The tutorial below covers what to set up first, then breaks down two of the fundraising skills: finding funders who fit, and showing funders what their grant made possible. The example follows Kofi Mensah, the development director at Maple Hollow After-School Project, a fictional nonprofit with a reading program. All people, data, documents, and figures are fictional.
 
-**Step 2: Create First Proposal**
+## Set up once[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
 
-Now generate a proposal for the Morrison Foundation Youth Innovation Grant ($75,000) using the library. The RFP requires:
+Start by having Claude create a map of where your records are kept and a voice guide for your organization's writing style. Every other skill in the plugin uses both.
 
-- Executive summary (1 page)
-- Problem statement linking to community needs (2 pages)
-- Proposed program and innovation approach (3 pages)
-- Budget with detailed narrative (2 pages)
-- Logic model showing theory of change
-- Evaluation plan with specific metrics
+
 
-Pull relevant modules from the library, customize language to emphasize "innovation" and "youth voice" (their key priorities), and create new content where needed.
+Where Claude finds your documents
 
-**Step 3: Set Up the Assembly System**
+- **Connected tools:** When you connect a tool, like your shared drive, Claude can open the documents you keep there. Claude's data access mirrors yours, so it can only see what you already have access to. [Learn more about connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
+- **Memory:** Memory allows Claude to use what it has saved in earlier chats to inform future ones. Turn on memory in Settings so Claude can save a data map and voice guide and use them in later chats. If you use Cowork, a task that runs only on your computer might not save to memory. [Check where your tasks run(opens in new tab)](https://support.claude.com/en/articles/15811196-what-to-expect-with-claude-cowork-in-the-cloud). [Learn more about memory(opens in new tab)](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context).
+- **Files you attach:** If you can't reach your data through a connector, download the files and attach them to your message.
 
-Create templates and tracking tools:
+If you don't see a tool or can't turn on memory, ask your admin.
 
-- Master tracking spreadsheet for all grants (deadlines, requirements, amounts, status)
-- Funder research template to capture priorities before writing
-- Module selection guide showing which content blocks work for different funder types
-- Budget template that auto-calculates indirect costs and matches funder categories
-- Email templates for submitting proposals and following up
+### 1. A map of where your data lives[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
 
-Make this a true assembly line where I can produce proposals 60% faster by mixing and matching proven content.
+Your records are probably kept in several places: donor and gift records in a donor database, grant files on a shared drive, budgets somewhere else. Claude creates a map that lists each kind of record and where you keep it, so Claude knows where to look for future tasks.
+
+In this setup, Kofi asks Claude to map where Maple Hollow keeps its records, using the `/where-things-live` skill.
+
+Here is what the skill is built to do:
+
+- Claude asks you where you keep each kind of record.
+- Claude saves the name of the tool or place where each record is kept, without saving any details from your records.
+- Claude shows you the whole map in the chat, then confirms it's saved to memory.
+- From then on, the other skills check the map before they ask you where a record is kept.
+
+Walkthrough: step through a Claude chat where the user has Claude ask where each kind of record is kept, then review a map of the answers before saving it to memory, so later chats can check the map first.
+
+Kofi asks to see the map before Claude saves it
+
+I want to stop explaining where our records are in every chat. Can you ask me about each kind of record and put my answers in a map? Show me the map before you save it.
+
+Kofi asks to see the map before Claude saves it
+
+Yes. There are 11 kinds of records to go through, and I'll ask about them three at a time. Pick a choice or type your own answer.
+
+After the last question I'll show you the whole map here in the chat, and I'll save it only once you tell me it's right. The map will hold the names of tools and places only, with no people's names, addresses or dollar amounts.
+
+Where do your official written documents live?Choose one of 2 options.Question 1 of 3
+
+1 of 3
+
+1On a computer
+
+2We don't track this
+
+Skip
+
+Claude asks where Maple Hollow keeps its records
+
+Nothing is saved yet.
+
+<table class="w-full border-collapse text-[13.5px] leading-5"><thead><tr><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Kind of record</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Where it lives</th></tr></thead><tbody><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Official written documents</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Our shared drive</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Compliance, rules and reference documents</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Our shared drive</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Donor and gift records</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Our donor database</td></tr></tbody></table>
+
+Claude shows Kofi the map, in his words, before saving it
+
+Is this map right, and should I save it?Choose one of 3 options.
+
+1Yes, save it as it is
+
+2Change something first
+
+3Don't save it
+
+Skip
+
+Saved. In later chats I'll check this map first, so you won't need to explain where your records are.
+
+Claude saves the map after Kofi confirms
+
+Next
+
+A simulated example. Every person and organization is fictional. Claude's answers come from test runs of the skills and are shown in part.
+
+Now Kofi has a map of where Maple Hollow keeps each kind of record.
+
+**Before you act:**
+
+- Review the entire map when Claude shows it to you, and correct any location that's wrong.
+- If you aren't sure where a record is kept, say so. Claude offers to look in your connected tools. You can come back and update the map once you find it.
+- [Connect the tools on your map(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) wherever a connector is available. The map tells Claude where a record is kept, and the connector lets Claude open it.
+
+**What you need:**
+
+- Memory turned on. The skill also runs without memory, but the map isn't saved for later chats.
+- No documents required
+- A general sense of where your team keeps each kind of record
+
+**Try it:**
+
+I want to stop explaining where our records are in every chat. Can you ask me about each kind of record and put my answers in a map? Show me the map before you save it.
 
 
 
 Open in Claude
 
-## 2. Give Claude context[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+### 2. A voice guide[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
 
-Connect Google Drive to store your modular library and access past proposals. Connect Gmail to draft submission emails and funder correspondence. This creates an integrated system where all grant content lives in one organized, accessible place.
+Your organization has a unique voice: its writing style and tone, what it calls the people it serves, and how it asks for support. A voice guide codifies that voice in writing so every draft sounds like your organization, whoever writes it.
 
-Your assembly line works best when Claude can access your full grant history, pull successful language that's worked before, and organize everything systematically for future reuse.
+In this setup, Kofi asks Claude to make a voice guide for Maple Hollow from three of its past letters, using the `/org-voice-guide` skill.
 
-### Required context[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+Here is what the skill is built to do:
 
-- **Enable [Google Drive integration(opens in new tab)](https://support.claude.com/en/articles/10166901-using-the-google-drive-integration):** Enable Google Drive access so Claude can create organized folder structure for your content library, save modular components in easily accessible formats, pull from past proposals when assembling new ones, and store templates and tracking tools.
-- **Enable [Gmail integration(opens in new tab)](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors):** Connect Gmail so Claude can draft proposal submission emails with proper attachments, create funder follow-up sequences, and access funder correspondence for context.
-- **Initial materials:** Upload 2-3 successful past proposals, current program descriptions, organizational background documents, and recent outcome data or impact reports.
-- **Enable [code execution file creation(opens in new tab)](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude):** For producing Excel library and different formats.
+- Claude looks for an existing voice guide first. If there isn't one, Claude builds a guide from your organization's existing materials and asks you questions to fill in the rest.
+- Claude marks which guidelines are its own suggestions.
+- Claude writes a short sample in your organization's voice and saves the guide once you confirm the sample sounds right.
+- Claude offers to share the finished guide with your team and add it to your map, so the other skills can use your organization's voice for future drafts.
 
-![](data:image/svg+xml,%3csvg%20viewBox='0%200%2016%2016'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='m1.846%2012.624.64%201.104c.133.233.324.415.548.548l2.284-3.953H.75c0%20.258.066.515.199.748l.897%201.553Z'%20fill='%230066DA'/%3e%3cpath%20d='M8%205.672%205.716%201.72a1.54%201.54%200%200%200-.548.548L.949%209.576a1.53%201.53%200%200%200-.199.747h4.568L8%205.672Z'%20fill='%2300AC47'/%3e%3cpath%20d='M12.966%2014.276c.225-.133.415-.315.548-.548l.266-.457%201.27-2.2a1.5%201.5%200%200%200%20.2-.748h-4.568l.972%201.91%201.312%202.043Z'%20fill='%23EA4335'/%3e%3cpath%20d='M8%205.672%2010.284%201.72a1.5%201.5%200%200%200-.748-.2H6.464a1.5%201.5%200%200%200-.748.2L8%205.672Z'%20fill='%2300832D'/%3e%3cpath%20d='M10.682%2010.323H5.318l-2.284%203.953c.224.133.482.2.747.2h8.438c.265%200%20.523-.075.747-.2l-2.284-3.953Z'%20fill='%232684FC'/%3e%3cpath%20d='m12.941%205.922-2.11-3.655a1.54%201.54%200%200%200-.547-.548L8%205.672l2.682%204.651h4.56a1.5%201.5%200%200%200-.2-.747L12.94%205.922Z'%20fill='%23FFBA00'/%3e%3c/svg%3e)
+Walkthrough: the user steps through a Claude chat where Claude drafts a voice guide from past writing samples, proposes a sample message, then revises a line after the user flags it. Shows how feedback refines a saved voice guide.
 
-Google Drive
+Kofi asks Claude to learn Maple Hollow's voice from three past letters
 
-[Connect](https://claude.ai/directory/google-drive-drivemcp)
+Can you learn how we write, so your drafts sound like us? Work from our spring appeal, our year-end appeal and our welcome letter to families. Show me the guide and a sample so I can check it sounds right.
 
-![](data:image/svg+xml,%3csvg%20width='48'%20height='48'%20viewBox='0%200%2048%2048'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20clip-path='url(%23clip0_4766_38693)'%3e%3cpath%20d='M11.9091%2034H16.3636V23.6969L10%2019.1515V32.1818C10%2033.1879%2010.8559%2034%2011.9091%2034Z'%20fill='%234285F4'/%3e%3cpath%20d='M31.6364%2034H36.0909C37.1473%2034%2038%2033.1848%2038%2032.1818V19.1515L31.6364%2023.6969'%20fill='%2334A853'/%3e%3cpath%20d='M31.6364%2015.8182V23.6969L38%2019.1515V16.7272C38%2014.4788%2035.305%2013.1969%2033.4182%2014.5454'%20fill='%23FBBC04'/%3e%3cpath%20d='M16.3636%2023.697V15.8182L24%2021.2727L31.6364%2015.8182V23.697L24%2029.1515'%20fill='%23EA4335'/%3e%3cpath%20d='M10%2016.7272V19.1515L16.3636%2023.6969V15.8182L14.5818%2014.5454C12.6918%2013.1969%2010%2014.4788%2010%2016.7272Z'%20fill='%23C5221F'/%3e%3c/g%3e%3cdefs%3e%3cclipPath%20id='clip0_4766_38693'%3e%3crect%20width='28'%20height='20'%20fill='white'%20transform='translate(10%2014)'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e)
+Kofi asks Claude to learn Maple Hollow's voice from three past letters
 
-Gmail
+Reading filesReading filesrunning
 
-[Connect](https://claude.ai/directory/gmail-gmailmcp)
+Reading files
 
-[Browse connectors in Claude](https://claude.ai/customize/connectors)
+I made a draft from the three pieces you named. Nothing is saved yet. I will save it once you tell me it sounds like you.
 
-![](data:image/svg+xml,%3csvg%20viewBox='0%200%2016%2016'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='m1.846%2012.624.64%201.104c.133.233.324.415.548.548l2.284-3.953H.75c0%20.258.066.515.199.748l.897%201.553Z'%20fill='%230066DA'/%3e%3cpath%20d='M8%205.672%205.716%201.72a1.54%201.54%200%200%200-.548.548L.949%209.576a1.53%201.53%200%200%200-.199.747h4.568L8%205.672Z'%20fill='%2300AC47'/%3e%3cpath%20d='M12.966%2014.276c.225-.133.415-.315.548-.548l.266-.457%201.27-2.2a1.5%201.5%200%200%200%20.2-.748h-4.568l.972%201.91%201.312%202.043Z'%20fill='%23EA4335'/%3e%3cpath%20d='M8%205.672%2010.284%201.72a1.5%201.5%200%200%200-.748-.2H6.464a1.5%201.5%200%200%200-.748.2L8%205.672Z'%20fill='%2300832D'/%3e%3cpath%20d='M10.682%2010.323H5.318l-2.284%203.953c.224.133.482.2.747.2h8.438c.265%200%20.523-.075.747-.2l-2.284-3.953Z'%20fill='%232684FC'/%3e%3cpath%20d='m12.941%205.922-2.11-3.655a1.54%201.54%200%200%200-.547-.548L8%205.672l2.682%204.651h4.56a1.5%201.5%200%200%200-.2-.747L12.94%205.922Z'%20fill='%23FFBA00'/%3e%3c/svg%3e)
+Draft guide
 
-Past successful proposalsDOC
+**Organization voice guide: Maple Hollow After-School Project**  
+Made from: Spring appeal 2026, Year-end appeal 2025, Welcome letter to families August 2026.
 
-![](data:image/svg+xml,%3csvg%20viewBox='0%200%2016%2016'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='m1.846%2012.624.64%201.104c.133.233.324.415.548.548l2.284-3.953H.75c0%20.258.066.515.199.748l.897%201.553Z'%20fill='%230066DA'/%3e%3cpath%20d='M8%205.672%205.716%201.72a1.54%201.54%200%200%200-.548.548L.949%209.576a1.53%201.53%200%200%200-.199.747h4.568L8%205.672Z'%20fill='%2300AC47'/%3e%3cpath%20d='M12.966%2014.276c.225-.133.415-.315.548-.548l.266-.457%201.27-2.2a1.5%201.5%200%200%200%20.2-.748h-4.568l.972%201.91%201.312%202.043Z'%20fill='%23EA4335'/%3e%3cpath%20d='M8%205.672%2010.284%201.72a1.5%201.5%200%200%200-.748-.2H6.464a1.5%201.5%200%200%200-.748.2L8%205.672Z'%20fill='%2300832D'/%3e%3cpath%20d='M10.682%2010.323H5.318l-2.284%203.953c.224.133.482.2.747.2h8.438c.265%200%20.523-.075.747-.2l-2.284-3.953Z'%20fill='%232684FC'/%3e%3cpath%20d='m12.941%205.922-2.11-3.655a1.54%201.54%200%200%200-.547-.548L8%205.672l2.682%204.651h4.56a1.5%201.5%200%200%200-.2-.747L12.94%205.922Z'%20fill='%23FFBA00'/%3e%3c/svg%3e)
+**What they call people and places**
 
-Program descriptionsDOC
+- People who give: "neighbor". Appeals open "Dear neighbor," and close by thanking the neighbor.
+- Giving money or time: "pitch in". Also "give" and "gift".
 
-![](data:image/svg+xml,%3csvg%20viewBox='0%200%2016%2016'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='m1.846%2012.624.64%201.104c.133.233.324.415.548.548l2.284-3.953H.75c0%20.258.066.515.199.748l.897%201.553Z'%20fill='%230066DA'/%3e%3cpath%20d='M8%205.672%205.716%201.72a1.54%201.54%200%200%200-.548.548L.949%209.576a1.53%201.53%200%200%200-.199.747h4.568L8%205.672Z'%20fill='%2300AC47'/%3e%3cpath%20d='M12.966%2014.276c.225-.133.415-.315.548-.548l.266-.457%201.27-2.2a1.5%201.5%200%200%200%20.2-.748h-4.568l.972%201.91%201.312%202.043Z'%20fill='%23EA4335'/%3e%3cpath%20d='M8%205.672%2010.284%201.72a1.5%201.5%200%200%200-.748-.2H6.464a1.5%201.5%200%200%200-.748.2L8%205.672Z'%20fill='%2300832D'/%3e%3cpath%20d='M10.682%2010.323H5.318l-2.284%203.953c.224.133.482.2.747.2h8.438c.265%200%20.523-.075.747-.2l-2.284-3.953Z'%20fill='%232684FC'/%3e%3cpath%20d='m12.941%205.922-2.11-3.655a1.54%201.54%200%200%200-.547-.548L8%205.672l2.682%204.651h4.56a1.5%201.5%200%200%200-.2-.747L12.94%205.922Z'%20fill='%23FFBA00'/%3e%3c/svg%3e)
+**How it sounds**
 
-Past successful proposalsDOC
+- Short sentences. Most are under ten words. Fragments are fine: "Out loud. One page at a time."
 
-### Optional context[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+**Sign-off**  
+"See you in the Reading Room," then the signer's name, then their title. All three pieces end this way.
 
-Consider adding additional inputs for a stronger, enhanced library:
+Claude drafts the guide, with quotes from the letters
 
-- Annual reports from past 2 years
-- Board-approved strategic plan
-- Audited financials or 990s
-- Program evaluation reports
-- Funder feedback on past proposals
-- Style guide or brand guidelines
-- Letters of support from partners
+Sample: a short post about the Reading Room
 
-[
+Monday at 3:30, Room 12. Students sign in. Snack comes first. Then the books come out.
 
-Web Search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)
+[One true moment from this week. Two or three short lines. No student names.]
 
-## 3. What Claude creates[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+This is the Reading Room. Monday to Thursday, students in grades 1 to 5 read with a reading coach in a small group. Then each student reads one to one with a volunteer tutor. We go until 5:30.
 
-Claude builds a complete grant proposal assembly line system with three integrated components that work together to dramatically reduce writing time.
+Families pay nothing. Every student takes home books to keep.
 
-**1. Modular Content Library (Google Drive)**
+Come and see it. [Day] at 3:30, the Community Room at the Hollow Branch library. There is a small chair for you.
 
-Organized folder structure with reusable components:
+See you in the Reading Room.
 
-- **Program Modules:** Each program gets 3 versions (elevator pitch - 1 paragraph, standard - 1 page, detailed - 3 pages) with consistent messaging but varying detail levels
-- **Need Statements:** Geographic-specific (city/county/state) and issue-specific (education gaps, workforce needs, youth development) modules with updated statistics
-- **Organizational Capacity:** Governance (board strength), fiscal (financial health), programmatic (track record), and partnership (collaboration evidence) modules
-- **Outcome Data Bank:** Impact statistics, success stories, testimonials, and evaluation results organized by program and year
-- **Boilerplate Library:** Mission/vision/values, DEI commitments, sustainability plans, and standard certifications
+This sample is in Maple Hollow's voice, from the draft guide above. Every fact in it comes from your three pieces. The two brackets are for things I do not know: a true moment from this week, and the day you want visitors.
 
-All modules are tagged with metadata (last updated, funder types, word counts) for easy selection.
+Claude writes a sample in Maple Hollow's voice
 
-**2. Customized Grant Proposal**
+Does the sample sound like Maple Hollow?Choose one of 3 options.
 
-Complete proposal for Morrison Foundation using the assembly approach:
+1Yes, that is us
 
-- **Executive Summary:** Pulls mission from boilerplate + youth program description + innovation elements written fresh for this funder
-- **Problem Statement:** Combines community needs module + youth statistics module + localized data for Morrison's geographic focus
-- **Program Description:** Merges youth program detailed version + innovation components + customization emphasizing "youth voice" throughout
-- **Budget & Narrative:** Creates detailed $75,000 budget with 15% indirect, narrative explaining cost-effectiveness, and alignment with Morrison's funding priorities
-- **Logic Model:** Generates visual showing inputs → activities → outputs → short-term outcomes → long-term impact
-- **Evaluation Plan:** Adapts standard evaluation module with Morrison-specific metrics they track across portfolio
+2Close. I have a few fixes
 
-All sections maintain consistent voice while emphasizing funder priorities. Includes margin notes showing which modules were used.
+3Not yet
 
-**3. Assembly Line Infrastructure**
+Skip
 
-- **Grant Tracking Dashboard (Excel):** Master spreadsheet tracking all opportunities with deadlines, requirements, amounts, win rates, and time spent. Includes formulas for ROI analysis.
-- **Funder Intelligence Template:** Research capture tool for each funder's priorities, past grants, review criteria, and preferences
-- **Module Selection Matrix:** Quick reference showing which content modules work best for different funder types (foundation vs. government vs. corporate)
-- **Proposal Assembly Checklist:** Step-by-step process for combining modules, customizing content, and ensuring compliance
-- **Email Templates:** Submission emails, thank you notes, follow-up sequences, and award acceptance letters
+It is close. One line is off: "There is a small chair for you." Nobody does anything in that line. When we invite someone in, a person does something, the way the spring appeal does: "Pull up a chair. A student will be glad to read to you."
 
-**Time Savings Metrics:** The system tracks that reusing modules cuts writing time from 40 hours to 16 hours per proposal. The Morrison proposal that would typically take 3 days took 1 day using the assembly line approach.
+Kofi tells Claude which line sounds off and why
 
-**EXECUTIVE SUMMARY**
+You are right. I checked all three pieces. Every invitation has a person doing something, and "There is" and "There are" never appear in them at all. I fixed the sample and added your rule to the draft guide.
 
-Community Pathways Initiative requests **$75,000** from the Morrison Foundation to launch the ***Youth Innovation Lab***—a transformative program empowering 150 young people ages 14-19 to design and deploy community solutions using human-centered design and emerging technologies.
+Nothing is saved yet. I will save the guide when you say it sounds right.
 
-Metro County youth face compounding barriers: 42% unemployment among 16-19 year olds, 67% lacking reliable technology access, and limited pathways to leadership. Yet these same young people possess intimate knowledge of their communities and untapped capacity for innovation. The Youth Innovation Lab transforms this potential into action.
+Three changes to the draft guide
 
-**Our youth-driven model** distinguishes this program from traditional youth services. Participants don't simply receive programming—they design it. Youth hold 50% of advisory committee seats, co-facilitate workshops, and make decisions about resource allocation. Over nine intensive months, they progress from community researchers to solution architects to change agents.
+**1. Inviting someone in (new rule, from you)**
 
-**Innovation is embedded throughout:** Youth learn ethnographic research methods, prototype with 3D printers and digital tools, and iterate solutions based on community feedback. Last year's pilot yielded twelve youth-designed projects including a multilingual resource app and peer mental health platform—concrete innovations addressing real needs.
+- Before: the guide had no rule for this. It only said an appeal has "An invitation to visit, with the day, time and room."
+- After, a new line under "How it sounds": "When we invite someone in, a person does something: the neighbor, a student, or we. 'Pull up a chair. A student will be glad to read to you.' 'We will save you a small chair.' Never a line where nobody does anything, such as 'There is a small chair for you.'"
 
-With Morrison Foundation support, we will scale this proven approach, engage diverse youth populations, and create a replicable model demonstrating that young people aren't just the future—they're essential partners in solving today's challenges.
+Claude adds Kofi's rule to the draft guide
 
-## 4. Follow up prompts[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+The sample, with the line fixed
 
-Continue the conversation with Claude to refine, expand, or explore further.
+Come and see it. [Day] at 3:30, the Community Room at the Hollow Branch library. Pull up a small chair. A student will read you a page.
 
-### Expand library with new modules[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+The two new lines at the end are mine, written to your rule: the neighbor pulls up the chair, and a student reads. If you would rather keep your own words, the spring appeal's lines fit here exactly as they are.
 
-Add new reusable components as programs evolve and successes accumulate.
+Claude rewrites the line that sounded off
 
-Create 3 new modules for our content library based on this quarter's outcomes: (1) COVID recovery impact statement showing how we've adapted programs, (2) DEI advancement section with new board diversity metrics, (3) Climate resilience component for environmental funders. Format them to match existing modules and save to appropriate library folders.
+With that line fixed, does it sound like Maple Hollow?Choose one of 3 options.
 
-
+1Yes, save it
 
-Open in Claude
+2One more fix
 
-### Generate batch proposals[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+3Not yet
 
-Create multiple proposals simultaneously when similar deadlines hit.
+Skip
 
-Three grants are due next month. Using our content library, create customized proposals for: (1) State Education grant emphasizing academic outcomes, (2) Community Foundation grant focusing on equity, (3) Corporate foundation grant highlighting workforce preparation. Pull from the same program modules but customize framing, metrics, and language for each funder's priorities.
+Saved. The guide is in memory now, so later chats can find it and write in Maple Hollow's voice. I saved it because you said it sounds like you.
 
-
+Claude saves the guide after Kofi confirms
 
-Open in Claude
+Next
 
-### Optimize based on success patterns[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+A simulated example. Every person and organization is fictional. Claude's answers come from test runs of the skills and are shown in part.
 
-Analyze wins and losses to improve your library.
+Now Kofi has a short voice guide for Maple Hollow that Claude can use in later drafts.
 
-Review these 5 winning proposals and 3 rejections from last year. Identify which module language correlates with success, what funder feedback suggests we should emphasize more, and which sections need refreshing. Update the content library modules based on these insights and create a 'winning language' guide for future proposals.
+**Before you act:**
+
+- Read the sample out loud. If part of it doesn't sound like your organization, tell Claude which part and give it feedback before you approve the guide.
+- Check that your examples cover each audience you write to, such as donors, funders, and the people you serve. That's how Claude learns your organization's voice for each one.
+
+**What you need:**
+
+- Your organization's voice or style guide, if it has one
+- Three to five examples of your organization's materials, like newsletters, website pages, grant applications, or donor letters. Claude can find them in your connected tools, or you can attach them to your message.
+
+**Try it:**
+
+Can you learn how we write, so your drafts sound like us? Use [the materials you chose]. Show me the guide and a sample so I can check it sounds right.
 
 
 
 Open in Claude
 
-## 5. Tricks, tips, and troubleshooting[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+## Find funders who fit[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
 
-### Version control prevents content drift[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+One of the most time-consuming parts of applying for grants is figuring out which funders to approach. You're looking for funders that give to your cause, in your area, to organizations your size. You also have to keep track of who already funds you.
 
-As you customize modules for different funders, successful variations should flow back into your library. After each win, ask Claude: "Extract any improved language from this winning proposal and update the relevant library modules. Mark the version date and which funder responded positively." This ensures your library evolves based on what actually works.
+In this section, Kofi asks Claude to find funders for one of Maple Hollow's programs, using the `/funder-and-grant-research` skill.
 
-### Batch similar funders for efficiency[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+Here is what the skill is built to do:
 
-When you have multiple education funders, ask Claude to create a comparison matrix first: "Analyze these 4 education funder RFPs and identify common requirements, unique elements, and priority differences." Then generate proposals in batches, making small adjustments rather than full rewrites. This can cut time by another 30%.
+- Claude reviews your documents before it asks you any questions.
+- Claude finds foundations, companies, agencies, and individual donors that give to causes like yours.
+- Claude finds open grants you can apply for, and cites each funder's website for its eligibility requirements and deadline.
+- Claude tells you when it can't confirm a deadline or a grant amount.
 
-### Track module performance metrics[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+Walkthrough: the user asks Claude to find funders for a reading program, excluding current funders. Step through Claude reading documents, searching the web, ranking funders with eligibility details, and flagging unconfirmed information before asking follow-up questions.
 
-Add tracking codes to each module so you know which content contributes to wins. Ask Claude: "Create a tracking system where each module gets a unique ID. When we win grants, log which modules were used so we can identify our highest-performing content blocks." Over time, you'll know exactly which descriptions and need statements resonate most.
+Kofi tells Claude to skip anyone who already funds Maple Hollow
 
-### Set up funder intelligence alerts[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+Can you find funders that fit the Reading Room, and skip anyone who already funds us? I want a short list so I can decide who to approach first.
 
-Before using the assembly line, gather intelligence: "Search for this funder's recent grants, board members, strategic plan, and stated priorities. How should we adjust our standard modules to align with what they actually fund versus what the RFP says?" This context makes customization more strategic.
+Kofi tells Claude to skip anyone who already funds Maple Hollow
 
-### Maintain freshness with quarterly updates[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+Reading filesReading filesrunning
 
-Reused content can become stale. Set quarterly reviews: "Flag any modules older than 6 months. Update statistics, refresh examples, and add recent outcomes. Mark updated versions with the current date." Fresh statistics and recent success stories keep proposals competitive even when using library content.
+Reading files
 
-## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/grant-proposal-assembly-line)
+Searching the webSearching the webrunning
 
-Transform grant writing from a time-consuming scramble into an efficient assembly line. Start by building your modular library with existing content, then watch as new proposals come together in hours instead of days. Every successful grant makes your library stronger, creating a compounding advantage that grows with each application cycle.
+Searching the web
 
-I need to build a grant proposal assembly line system to handle our 20+ annual grant applications more efficiently. We apply to foundations, government agencies, and corporate funders for youth programs, workforce development, and education initiatives. Start by creating a modular content library from the materials I'm providing: 3 recent successful proposals, our annual report, program one-pagers, and outcome data spreadsheets.
+Claude reads Kofi's two documents, then searches the web
 
-Step 1: Build the Content Library
+I found five funders for the Reading Room and left out the three that already fund you. **Approach the Wren and Alder Family Foundation first.** It funds reading programs for your grades in your county, and anyone may send it a letter of inquiry.
 
-Organize reusable modules including:
+The funder decides who is eligible, so "fit" below is my reading, not a ruling.
 
-• Program descriptions (3 versions: brief/standard/detailed for each program)
-• Need statements with current statistics and community data
-• Organizational capacity sections (history, leadership, fiscal health)
-• Evaluation methodologies and past outcome results
-• Standard attachments (board list, audit, IRS letter)
+Claude starts with a summary: who to approach first, and why
 
-Save everything to Google Drive in a "Grant Content Library" folder with clear naming conventions.
+Short list, best fit first
 
-Step 2: Create First Proposal
+<table class="w-full border-collapse text-[13.5px] leading-5"><thead><tr><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold"></th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Funder</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Gives</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Next date</th></tr></thead><tbody><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">1</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Wren and Alder Family Foundation, 2027 Family Literacy Grant</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Up to $40,000 for one year</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Letter of inquiry due December 12, 2026, 5 p.m. Eastern</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">2</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Sycamore Region Community Foundation, Education Fund</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$5,000 to $25,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Opens January 5, 2027. Closes February 20, 2027</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">3</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Harvest Lane Grocers Community Fund</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$2,500 to $10,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Next quarterly review is January 15, 2027</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">4</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">City of Hollow Bend, 2027 Youth Partnership Grant</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Up to $60,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Due November 14, 2026, 4 p.m.</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">5</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Tri-County Fund for Children</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Typical grants $20,000 to $40,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">None. Invitation only</td></tr></tbody></table>
 
-Now generate a proposal for the Morrison Foundation Youth Innovation Grant ($75,000) using the library. The RFP requires:
+Claude lists the five funders in a table, with grant amounts and dates
 
-• Executive summary (1 page)
-• Problem statement linking to community needs (2 pages)
-• Proposed program and innovation approach (3 pages)
-• Budget with detailed narrative (2 pages)
-• Logic model showing theory of change
-• Evaluation plan with specific metrics
+What to check before you approach each one
 
-Pull relevant modules from the library, customize language to emphasize "innovation" and "youth voice" (their key priorities), and create new content where needed.
+**1. Wren and Alder Family Foundation** (source for all of this: https://wrenalder.example/grants/family-literacy-2027)
 
-Step 3: Set Up the Assembly System
+- It looks for fall-to-spring reading results, families brought into the reading, and more demand than places.
+- It has four rules for who can apply: a 501(c)(3) based in Maple or Tamarack County, a program for kindergarten to grade 5, at least three years running, and an operating budget under $1 million. Your files don't give your tax status, how long you have run, or the organization's whole budget.
 
-Create templates and tracking tools:
+Claude cites the funder's website, lists its eligibility requirements, and tells Kofi what's missing
 
-• Master tracking spreadsheet for all grants (deadlines, requirements, amounts, status)
-• Funder research template to capture priorities before writing
-• Module selection guide showing which content blocks work for different funder types
-• Budget template that auto-calculates indirect costs and matches funder categories
-• Email templates for submitting proposals and following up
+**3. Harvest Lane Grocers Community Fund** (source: https://harvestlane.example/community-fund)
 
-Make this a true assembly line where I can produce proposals 60% faster by mixing and matching proven content.
+- The page doesn't say when a request must arrive to make the January 15 review, or what the money can pay for.
 
-Try in Claude
+**5. Tri-County Fund for Children** (source: https://tricountychildren.example/how-we-give)
+
+- The page doesn't name its three counties, so I can't confirm Maple County is one. I searched for its grantees and found none listed.
+
+Claude tells Kofi which details it couldn't confirm
+
+Three answers would settle the open points above.
+
+What is the organization's whole operating budget this year?Choose one of 4 options.Question 1 of 3
+
+1 of 3
+
+1About $126,000. The Reading Room is all we do
+
+2More than $126,000 but under $1 million
+
+3$1 million or more
+
+4Not sure
+
+Skip
+
+Claude asks Kofi three questions that the documents don't answer
+
+Next
+
+A simulated example. Every person and organization is fictional. Claude's answers come from test runs of the skills and are shown in part.
+
+Now Kofi has a short list of prospective funders for Maple Hollow's reading program, with the strongest fit first.
+
+**Before you act:**
+
+- Follow the source link for each funder and make sure Claude's summary matches the funder's website. Remove any funder that doesn't match.
+- Confirm each deadline on the funder's website before you plan around it, because deadlines and priorities change.
+- Review any details Claude couldn't confirm, and ask the funder about any that aren't on its website.
+
+**What you need:**
+
+- A description of the program you're raising money for
+- The types of funders or funding opportunities you're looking for
+- Your list of current funders
+
+**Try it:**
+
+Can you find funders that fit [program name], and skip anyone who already funds us? I want a short list so I can decide who to approach first.
+
+
+
+Open in Claude
+
+## Show funders what their grant made possible[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
+
+You've put a funder's grant to work in your programs. Now it's time to show the funder the results: how your outcomes and spending compare with the goals and budget in your award letter.
+
+Maple Hollow has a report due to the Maple County Community Foundation, which funds its reading program. In this section, Kofi asks Claude to draft that report, using the `/grant-reporting` skill.
+
+Here is what the skill is built to do:
+
+- Claude reports your outcomes against each goal in your award letter and your spending against each budget line.
+- Claude takes each figure from your documents, cites the source, and shows its work for any figure it calculated.
+- If the report needs a figure or an explanation that isn't in your documents, Claude adds a placeholder in brackets.
+- Claude asks you for what your documents can't explain, like why a result came in under the goal.
+
+Walkthrough: Claude drafting a grant report on a funder's form, citing the source for every figure and flagging gaps with bracketed placeholders instead of guessing. It teaches how Claude grounds reporting in source documents and shows its arithmetic for calculated figures.
+
+Kofi asks for the source of every figure and placeholders for missing numbers
+
+We owe the Maple County Community Foundation a report on our grant. Can you draft it on their form, show the source of every figure, and leave a blank where a number is missing? I'll write the reason for any line where we spent more than we planned.
+
+Kofi asks for the source of every figure and placeholders for missing numbers
+
+Reading filesReading filesrunning
+
+Reading files
+
+Claude reviews Kofi's documents before it writes
+
+Here is the draft on the Foundation's form.
+
+Maple County Community Foundation
+
+Community Needs Grants: interim report form
+
+<table class="w-full border-collapse border-t border-alpha-3 text-[13.5px] leading-5"><tbody><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Grantee</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Maple Hollow After-School Project</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Grant number</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">CN-2025-031</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Grant amount</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$15,000</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Grant period</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">September 1, 2025 to August 31, 2026</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Report due</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">October 31, 2026</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Person filling in this form</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">[BLANK 1: name of the person filling in the form]</td></tr></tbody></table>
+
+Claude follows the Foundation's form and fills in the grant's details
+
+Question 1. Progress on goals (250 words)
+
+**Goal 1: Serve 100 students.** Not met. 88 students were enrolled in the Reading Room in the 2025-26 school year, 12 fewer than the goal.
+
+**Goal 2: Average attendance of 80%.** [BLANK 2: average attendance as a percentage, the months it covers, where the figure comes from, and whether the goal was met]
+
+**Goal 3: 70% of students move up at least one reading level.** Not met, by a small margin. 61 of 88 students (69%) moved up at least one level from fall to spring. Levels come from the school district's fall-to-spring reading benchmark.
+
+Claude reports Maple Hollow's outcomes against each goal and adds a bracketed placeholder for attendance
+
+Question 3. Budget versus actual
+
+<table class="w-full border-collapse text-[13.5px] leading-5"><thead><tr><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Line</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Budget</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Actual</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Difference</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Reason, for any line over by more than 10%</th></tr></thead><tbody><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"><span class="whitespace-nowrap">Reading coaches</span></td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$9,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$9,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$0</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"></td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"><span class="whitespace-nowrap">Books</span></td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$3,500</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$4,400</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">+$900</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">[BLANK 4: your reason. This line is over by 26%.]</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"><span class="whitespace-nowrap">Snacks</span></td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$1,500</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$1,200</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">-$300</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"></td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"><span class="whitespace-nowrap">Assessment licences</span></td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$1,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$1,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$0</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"></td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"><span class="whitespace-nowrap">Total</span></td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$15,000</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">$15,600</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">+$600</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty"></td></tr></tbody></table>
+
+Budget figures are from the award letter. Actual figures are from our accounting records, September 2026. Difference is actual minus budget.
+
+Claude reports spending against each budget line and adds a placeholder for Kofi's reason
+
+Where each figure comes from
+
+<table class="w-full table-fixed border-collapse text-[13.5px] leading-5"><colgroup><col class="w-2/5"/><col/></colgroup><thead><tr><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Figure in the draft</th><th class="border-b border-alpha-3 py-1.5 pe-3 text-start align-bottom font-semibold">Source</th></tr></thead><tbody><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">The three goals (100 students, 80% attendance, 70% moving up)</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">MCCF award letter, "Goals"</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">88 students, 2025-26 school year, both sites</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Outcomes for the grant period, table and notes</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">12 fewer than the goal</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">My arithmetic: 100 minus 88</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">61 of 88 students moved up, fall to spring</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Outcomes for the grant period, table</td></tr></tbody></table>
+
+Claude cites the source for each figure in the draft
+
+<table class="w-full table-fixed border-collapse text-[13.5px] leading-5"><colgroup><col class="w-2/5"/><col/></colgroup><tbody><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">69%</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">My arithmetic: 61 divided by 88 is 69.3%</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Budget column</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">MCCF award letter, "Grant budget". Spending by line shows the same amounts.</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Actual and Difference columns, and the Total row</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Spending by line - MCCF grant, which says it is from the accounting records, September 2026. I copied them as they are. The lines do add up to the totals.</td></tr><tr class="align-top"><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">Books over by 26%</td><td class="border-b border-alpha-2 py-1.5 pe-3 text-pretty">My arithmetic: $900 divided by $3,500 is 25.7%</td></tr></tbody></table>
+
+Claude shows its work for the percentages it calculated
+
+What's left for you
+
+1. **BLANK 1.** Who is filling in the form?
+
+2. **BLANK 2.** Average attendance: the percentage, the months it covers and where it comes from. If attendance wasn't tracked, tell me and I'll rewrite Goal 2 to say so plainly. The goal has to stay in the report, because the Foundation will read the report against the award letter.
+
+3. **BLANK 3.** What you learned. Two questions to start from: Enrollment was 88 against a goal of 100. What held it back? And 74 of 88 families came to a reading night. Did that change how you run the program?
+
+4. **BLANK 4.** Your reason for the Books line. You may also want to say there what covered the extra $600.
+
+Claude lists the placeholders and asks Kofi for the missing name, figure, or reason
+
+Next
+
+A simulated example. Every person and organization is fictional. Claude's answers come from test runs of the skills and are shown in part.
+
+Now Kofi has a draft report that follows the Foundation's form, with a source for every figure. Next, Kofi will add the missing figure and the explanations, then submit the report.
+
+**Before you act:**
+
+- Make sure the figures in the draft match your program and financial records.
+- Wherever the draft has a placeholder, add the missing figure or write the explanation yourself.
+- If a result fell short or a budget line ran over, talk to your program officer before you submit the report.
+
+**What you need:**
+
+- The funder's report form or template
+- Your award letter or grant agreement
+- Your outcomes for the reporting period
+- Your spending by budget line
+
+**Try it:**
+
+We owe [funder] a report on our grant. Can you draft it using their form, show the source of every figure, and leave a placeholder where a number is missing? I'll write the reason for any line where we spent more than we planned.
+
+
+
+Open in Claude
+
+## Work with Claude on other fundraising tasks[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
+
+The fundraising skills also cover these tasks. To start one, describe the task and share your documents.
+
+- **Check your fit for a grant** (`/funder-and-grant-research`). Before you put time into an application, it helps to know whether your organization meets the funder's requirements. Share the request for proposals and documents that describe your organization, and Claude rates each requirement "Met", "Not met", or "Can't tell yet". For each requirement rated "Can't tell yet", share what's missing and ask Claude to check again.
+- **Write a letter of inquiry or a proposal** (`/grant-proposal-writing`). Share the funder's application guidelines, one or two past proposals, and your latest outcomes report, and Claude bases the draft on them. Make sure every figure matches the source Claude cites, because Claude can make mistakes.
+- **Prepare for a funder call, then follow up** (`/donor-and-funder-relations`). Tell Claude who the call is with and what you want from it, and Claude prepares a brief from your records and public sources. Ask Claude to tell you what it couldn't find, and track down those details before the call. After the call, share your notes, and Claude writes them up and drafts the thank-you note.
+- **Thank your donors** (`/donor-and-funder-relations`). Share this year's gift records, and Claude writes each thank-you letter with the amount, date, and purpose of the donor's gift, then lists the letters that need a closer look. Read those first.
+- **Draft your year-end appeal** (`/donor-and-funder-relations`). Share your gift records and one story from your program that the person in it agreed to share, and Claude bases the appeal on them. Read the appeal for any figure or story you didn't give Claude. If Claude can't cite a source for it, cut it.
+
+## Keep the review habit[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
+
+Claude can take a draft up to the point of sending. Before you send it, ask these three questions:
+
+- **Is each claim sourced?** Every figure and claim should have a source you can check.
+- **Is each gap marked?** Look for a bracketed placeholder wherever a figure, name, or date is missing.
+- **Is any fact stated that you didn't provide?** If so, ask Claude for the source.
+
+Then decide whether to use the draft, revise it, or start over.
+
+You can review a board update, a job posting, or any other draft the same way.
+
+## Learn more[](https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits)
+
+- [Teach Claude your way of working using skills(opens in new tab)](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills)
+- [Use connectors to extend Claude's capabilities(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
+- [Use Claude's chat search and memory to build on previous context(opens in new tab)](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+- [Nonprofit solutions page(opens in new tab)](https://claude.com/solutions/nonprofits): plans and pricing for nonprofits.
 
 Was this helpful?

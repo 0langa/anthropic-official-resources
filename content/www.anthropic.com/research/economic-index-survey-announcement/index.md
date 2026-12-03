@@ -1,6 +1,6 @@
 # Announcing the Anthropic Economic Index Survey
 
-![Announcing the Anthropic Economic Index Survey](https://assets.claude.com/ece37935815626d64096c5e4840d8cac79e9fad0.jpg?w=1920&q=75&fm=webp&fit=max)
+![Announcing the Anthropic Economic Index Survey](https://assets.claude.com/ece37935815626d64096c5e4840d8cac79e9fad0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Apr 22, 2026

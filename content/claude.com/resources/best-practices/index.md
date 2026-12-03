@@ -24,6 +24,12 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude CodeClaude Tag1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
+[WebinarUpcoming | Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+
 [ArticleNov 25, 2026
 
 ### Migrating our Messages API to Rust
@@ -42,14 +48,6 @@ How security and technical leaders can understand and bound risk as they scale C
 
 Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 
-[WebinarOn demand
-
-### How the Claude Code team does code review
-
-When agents write the code, pull requests pile up faster than anyone can read them.
-
-Claude Code](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)
-
 [ArticleJul 16, 2026
 
 ### Working with Claude Fable 5 in Claude Cowork
@@ -62,9 +60,13 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 11 of 237 resources
+Showing 11 of 238 resources
 
-[ArticleNov 25, 2026
+[WebinarUpcoming | Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[ArticleNov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -128,12 +130,6 @@ Claude for Nonprofits](https://claude.com/resources/webinars/claude-for-nonprofi
 
 ### Using Claude Opus 5.5 as your daily driver for knowledge work
 
-Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)[ArticleNov 10, 2026
-
-### How Curative is building a national provider network with agents on Claude
-
-Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
-
-Claude PlatformClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)
+Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)
 
 View more

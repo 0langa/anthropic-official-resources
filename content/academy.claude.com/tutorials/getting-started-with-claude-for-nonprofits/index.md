@@ -39,7 +39,7 @@ Explore the [use case library(opens in new tab)](https://academy.claude.com/all)
 - Program design and evaluation
 - AI policy templates for your organization
 - Data visualization and reporting
-- Grant writing and donor communications
+- Grant planning and donor communications
 - Research and landscape analysis
 
 ## Frequently asked questions[](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)

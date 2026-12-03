@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-1w9se75n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mcqayb1y.png)
 
-![One-page meeting prep summary doc Claude creates: The Case for Simplifying Onboarding, with executive summary and current-state metrics](https://academy.claude.com/assets/v1/turn-transit-time-into-research-time-ilpgqnne.png)[Open artifact](https://claude.ai/public/artifacts/21643ab5-f49d-48d3-ba03-5a75676b6c22)
+![One-page meeting prep summary doc Claude creates: The Case for Simplifying Onboarding, with executive summary and current-state metrics](https://academy.claude.com/assets/media/69cf104fc2da1ffbb5d9a6864ac2c817a085d0a6c0ade03ba0c9348183785315.png)[Open artifact](https://claude.ai/public/artifacts/21643ab5-f49d-48d3-ba03-5a75676b6c22)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
 
@@ -50,7 +50,7 @@ I've got your Q1 planning doc in front of me. Let me pull in some fresh research
 
 ### Your Current State (from Q1 Doc)
 
-![Metrics table from the Q1 doc: onboarding completion 34% current vs 60% target (-26pts), time to first value 8.2 min vs under 3 min (5+ min too slow), onboarding steps 7 vs 3 (4 steps to cut), day-7 retention 41% vs 55% (-14pts)](https://academy.claude.com/assets/v1/current-state-metrics-tjpy04ip.png)
+![Metrics table from the Q1 doc: onboarding completion 34% current vs 60% target (-26pts), time to first value 8.2 min vs under 3 min (5+ min too slow), onboarding steps 7 vs 3 (4 steps to cut), day-7 retention 41% vs 55% (-14pts)](https://academy.claude.com/assets/media/a8d8c7ca949f3ec5e7be8dba46eaa69f5f0596b558d044f51a8a2f0cd8278deb.png)
 
 Your doc identified three main friction points:
 

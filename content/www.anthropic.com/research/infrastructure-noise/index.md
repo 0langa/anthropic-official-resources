@@ -2,7 +2,7 @@
 
 # Quantifying infrastructure noise in agentic coding evals
 
-![Quantifying infrastructure noise in agentic coding evals](https://assets.claude.com/e70b09b4873bfbbeab645193c9e675d3e2ed4383.jpg?w=1920&q=75&fm=webp&fit=max)
+![Quantifying infrastructure noise in agentic coding evals](https://assets.claude.com/e70b09b4873bfbbeab645193c9e675d3e2ed4383.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 5, 2026
@@ -64,7 +64,7 @@ On `bn-fit-modify`, a Terminal-Bench task requiring Bayesian network fitting, so
 
 We also tested whether this pattern holds on evals outside Terminal-Bench by running a crossover experiment on SWE-bench. We varied the total available RAM up to 5x the baseline across 227 problems with 10 samples each. The same effect held, though the magnitude was smaller: Scores again increased monotonically with RAM, but were only 1.54 percentage points higher at 5x than 1x. SWE-bench tasks are less resource-intensive, so a smaller effect is expected, but it shows resource allocation isn't neutral there either.
 
-![](https://assets.claude.com/36ce2ba5ce208fb8531d1a840a9cd35ff4959a02.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/36ce2ba5ce208fb8531d1a840a9cd35ff4959a02.png?w=2560&q=70&fm=webp&fit=max)
 
 ## Other sources of variance
 
@@ -92,8 +92,6 @@ Until resource methodology is standardized, our data suggests that leaderboard d
 
 A few-point lead might signal a real capability gap—or it might just be a bigger VM.
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 Written by Gian Segato. Special thanks to Nicholas Carlini, Jeremy Hadfield, Mike Merrill, and Alex Shaw for their contributions. This work reflects the collective efforts of several teams working on evaluations for coding agents. Interested candidates who would like to contribute are welcome to apply at [anthropic.com/careers](http://anthropic.com/careers).

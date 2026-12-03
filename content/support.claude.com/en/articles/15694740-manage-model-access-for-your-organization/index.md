@@ -42,9 +42,9 @@ The organization setting is the ceiling. A role can't grant access to a model th
 
 If any custom role uses the model you’re disabling as its default, you’ll be prompted to change that role’s default before the change can be saved.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693921/02ea72756f5163f14e5d158516dc/69102088-cd86-498e-97aa-c8a6e0004419?expires=1795963500&amp;signature=77077360ebfbde95809c87cb2f010df83be189cb68770faab412193eeb6d391a&amp;req=diUmEs93nohdWPMW1HO4zXlxE%2BKwUdJSQf5Pb7M2Q0sqdVHy%2Fkyf7itsA0kY%0AFZAdDt2ct7ZAqrt6U1E%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693921/02ea72756f5163f14e5d158516dc/69102088-cd86-498e-97aa-c8a6e0004419?expires=1796273100&amp;signature=5d41f1cce9d9fb0eaf68caa51a5f2bb1263a2c71df836aa313e77ee170ee8a12&amp;req=diUmEs93nohdWPMW1HO4zXlxE%2BG7UNJWQf5Pb7M2Q0tF%2FBzl4UTE1Mx%2BhGlW%0ArV2lzjO4ViR9cyV7%2BHQ%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693922/bfc5de6626eb19dca1d7caf818ca/c3cd8bb6-f86c-4d01-92da-6ae4ca966662?expires=1795963500&amp;signature=31a8a8f08286ba36b62f193a03113fe083ab89f676ed1577fd01d399e0c71694&amp;req=diUmEs93nohdW%2FMW1HO4zTqNsIzMQFtSAod9uc510lxHOYZhncNQ1V4qJQxu%0Aug2TI3m378xrZbHMHE0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693922/bfc5de6626eb19dca1d7caf818ca/c3cd8bb6-f86c-4d01-92da-6ae4ca966662?expires=1796273100&amp;signature=21b85ec05b43d3df28918e9670506257949548b45ca96a939002ee8bf3a9a495&amp;req=diUmEs93nohdW%2FMW1HO4zTqNsI%2FHQVtWAod9uc510lypuwVXhJ17w4hguY6i%0A4RgJ3HkdyWDuOdA34Vg%3D%0A)
 
 ---
 
@@ -78,7 +78,7 @@ If any custom role has an effort cap higher than the new organization cap for th
 
 Only models the role grants access to can be selected as that role’s default model.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693923/880665a87dbd4776cf19d6063a37/29d30c6d-f9fc-408c-8c72-4320c6d88d14?expires=1795963500&amp;signature=ee70cd85c8610364cd1953f51aff4458f532452e96c729fb3c2775d8b8e156c4&amp;req=diUmEs93nohdWvMW1HO4zYj9SPAK64K4XsqpNqvyFRKSF1fvlOEg1K4NEaqx%0AvKt5usE4Wt3hakOKoGo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693923/880665a87dbd4776cf19d6063a37/29d30c6d-f9fc-408c-8c72-4320c6d88d14?expires=1796273100&amp;signature=ed55f54fce220a41fb04408d1e221cf2fe92836a538b2f1089e0c2e73f7eb5c5&amp;req=diUmEs93nohdWvMW1HO4zYj9SPMB6oK8XsqpNqvyFRLuQpuYjD5De1teWGN5%0AXl9pZcXUKA53AxumEVQ%3D%0A)
 
 ---
 
@@ -96,7 +96,7 @@ Effort limits determine how much computation members on a role can apply per res
 
 5. Click "Save" to save your changes.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693927/7a25673b3b075d72adb3cdc371e3/d2d7cd8d-a713-4e91-a706-f589ac46a9fe?expires=1795963500&amp;signature=8351f889526ae2fbd459a5136203923f99d4207611beb0be27dba197c7f79beb&amp;req=diUmEs93nohdXvMW1HO4ze1xBza1dbocDeA1RkowXUH%2F6inK41hOmrRRBo80%0AlAIKNvuM%2BXGgQEILhc0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693927/7a25673b3b075d72adb3cdc371e3/d2d7cd8d-a713-4e91-a706-f589ac46a9fe?expires=1796273100&amp;signature=80b48c42d26a0b13c0ada27b31cdbfa6f0450dfcd8d65d5d37d8fab6295101c6&amp;req=diUmEs93nohdXvMW1HO4ze1xBzW%2BdLoYDeA1RkowXUEszJwWFY506xC8U%2BcJ%0ArfF75fVCGLO4uPoNMoI%3D%0A)
 
 Members on the role see only effort levels at or below the cap in their model menu. Note that available effort levels differ depending on the model, and some models don’t support effort level settings at all. For an explanation of each level, see **[Change the model, effort, and thinking settings](https://support.claude.com/en/articles/8664678)**.
 

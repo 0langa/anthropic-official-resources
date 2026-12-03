@@ -62,6 +62,16 @@ In addition to searching past chats, enabling Claude's memory feature adds sever
 
 Claude saves memory as a set of individual topics as you chat, rather than summarizing conversations after they end. Mention that a deadline moved, and your next conversation already knows. Claude saves on its own, and you can also tell Claude to "remember this" to save something directly.
 
+### How Claude reviews your memory
+
+From time to time, Claude reviews your memory in the background on Pro, Max, and Ultra plans. It links related notes, merges duplicates, and moves outdated lines under a History heading in the same note. It doesn't add new facts.
+
+Lines it removes are kept for up to 30 days and may be restored, then deleted. To ask for a restore, contact **[our support team](https://support.claude.com/en/articles/9015913-how-to-get-support)** within 14 days.
+
+You can review and edit your memory any time in Settings. Pausing or resetting memory stops this, and the lines that are kept are usually deleted within a week.
+
+As with other deleted data, copies can remain in our systems for up to 30 more days, or longer where the law or our safety policies require.
+
 ### Project memory
 
 Each project has its own memory. While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects. New memory is saved to the project, and if you have memory turned on, Claude can reference it in chats outside of projects too. To keep a project's memory fully separate, turn off "Use account memory" under **Memory** on the project's page.
@@ -114,7 +124,7 @@ After you send your first message, a crossed-out memory icon appears next to the
 
 2. Tap "+" next to the message box.
 
-3. Turn off the "Memory" switch and close the sheet.
+3. Turn off the "Memory" switch and close the sheet. If you don't see the switch, tap “More” first.
 
 4. Send your first message.
 
@@ -182,7 +192,7 @@ Once Claude has used your linked accounts in Personal Finance in a chat, it's de
 
 - When a conversation is deleted, including under a retention period, memory entries generated from it aren’t removed, but you can delete individual memories while memory is on.
 
-- All memory data is included in data exports.
+- Your saved memory is included in data exports.
 
 - Enterprise data retention policies apply to chat search and incognito chats.
 
@@ -282,7 +292,7 @@ When Claude searches your previous chats, you will see this reflected in your cu
 
 Yes, navigate to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout) and find the **Memory** section. Switch the toggle next to “Search and reference chats” off:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1796056200&amp;signature=228534a6d08a0cc95c6307f13ccf641a2b25189c49fbd93eb9ea02d8e927d4d1&amp;req=dScmH859nYlXUPMW1HO4zRzXHlkwJjfAJG68qZhl782eVxca5v1C4k7QWuDt%0AenfH2VWcBQdF%2BDcmjcM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1796385600&amp;signature=46f05536c02c7006c6deef7f686d5545b0e0a60ee3e8edd624d9e0f545308691&amp;req=dScmH859nYlXUPMW3nq%2BgZWAenTxzXy0QhaiEHajSERYU6ysIygnb9TCP%2F2T%0AgG1R8bkIfxkDDuktu88OnwYWC2s%3D%0A)
 
 ### Can I exclude a specific past chat from searches?
 
@@ -290,7 +300,7 @@ Incognito chats are available to all Claude users (Free, Pro, Max, Ultra, Team, 
 
 When starting a new chat with Claude outside of a project, you'll see a ghost icon in the upper right corner of your screen:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1796056200&amp;signature=12c3b89a1af8da4694fcb41cc69a1ef237353a27cc6924ff17b858dfa22af2ea&amp;req=dScmH859nYlWWvMW1HO4za54saVsOYC5XDpzhlKsgjPZM3dd35TJKzyMcrwa%0ADjpn5wSQOJt0bHNkxt8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1796385600&amp;signature=b5fdadd6e18eb4f9fbc6265be8bf951ffc715232ac3983f33b28b040c57e48bf&amp;req=dScmH859nYlWWvMW3nq%2Bgf44pcp8rO76MWt1mzkyUm2cZDlMq4POvfH4WwMj%0AkC0WEdmb9mVNiYbEvnGaDmdkNDU%3D%0A)
 
 Clicking the ghost icon will open an incognito chat, creating a temporary conversation that isn’t saved to your chat history. Claude won’t pull information from incognito chats when searching previous conversations.
 
@@ -322,7 +332,7 @@ Each project has its own separate memory space and dedicated project summary, so
 
 You can toggle Claude's memory on by navigating to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout):
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1796056200&amp;signature=a9b3f86595043eaf09433c54f3bec78b0ac29c5250c42111e2ed067192bd5377&amp;req=dScmH859nYlWW%2FMW1HO4zTD5McfmcuJHBq9N9dRTKYcjLFaIjbygomcWz%2Bq9%0AJ8yluYV5od4vUJufyoc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1796385600&amp;signature=e31786f9f9abecedbd4d70c533da333785be197544cd3d5716dc0a6ea988cf4f&amp;req=dScmH859nYlWW%2FMW3nq%2BgRexfslT0nEwU2nBdWCMNKMRYqjd0zgviaaqFg0x%0Af%2F1TaWLFHfa2QlH%2BP%2FnEH%2FXc5fs%3D%0A)
 
 If you want to disable Claude’s memory, click the toggle to see two options:
 

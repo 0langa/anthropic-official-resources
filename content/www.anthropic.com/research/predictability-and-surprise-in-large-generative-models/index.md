@@ -2,7 +2,7 @@
 
 [Read Paper](https://arxiv.org/abs/2202.07785)
 
-![Predictability and Surprise in Large Generative Models](https://assets.claude.com/de3f9e915424ae04ba617646637606ecab854fb1.jpg?w=1920&q=75&fm=webp&fit=max)
+![Predictability and Surprise in Large Generative Models](https://assets.claude.com/de3f9e915424ae04ba617646637606ecab854fb1.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 15, 2022

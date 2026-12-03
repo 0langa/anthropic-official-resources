@@ -20,9 +20,9 @@ Related articles
 
 - Frontier Red Team
 
-  Oct 20, 2026
+  Dec 2, 2026
 
-  [Using Claude to reduce the attack surface of code](https://www.anthropic.com/research/attack-surface-reduction)
+  [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

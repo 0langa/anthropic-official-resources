@@ -2,7 +2,7 @@
 
 # Security
 
-15
+16
 
 ARTICLES
 
@@ -14,6 +14,13 @@ Description
 
 Date
 
+- [### Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+
+  Dec 2, 2026
+
+  Dec 2, 2026
+
+  [### Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 - [### Introducing the Anthropic Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)
 
   [We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.](https://www.anthropic.com/news/anthropic-cyber-mission)

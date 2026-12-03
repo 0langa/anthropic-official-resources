@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-eijch8fq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j3tjml45.png)
 
-![Create interactive PDF forms result](https://academy.claude.com/assets/v1/create-interactive-pdf-forms-disuio7a.png)
+![Create interactive PDF forms result](https://academy.claude.com/assets/media/ac3e57ffb3ea4432d35f6cccdda5185646e71ebecdcf6883a0f10998c81ed2ef.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-interactive-pdf-forms)
 

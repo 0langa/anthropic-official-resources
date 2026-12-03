@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-imqgawn0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mkm685zm.png)
 
-![Build customer personas result](https://academy.claude.com/assets/v1/build-customer-personas-e5oq7q7v.png)[Open artifact](https://claude.ai/public/artifacts/9135973a-be0d-4a9a-815d-1689c217b38a)
+![Build customer personas result](https://academy.claude.com/assets/media/1c0c80b572266ab5bc4020477cdae956a89d569afd8f31b6b5bbf85665b2050e.png)[Open artifact](https://claude.ai/public/artifacts/9135973a-be0d-4a9a-815d-1689c217b38a)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/build-customer-personas)
 

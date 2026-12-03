@@ -2,7 +2,7 @@
 
 [Download the report](https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf)
 
-![Reviewing the evidence on worker retraining programs](https://assets.claude.com/edab5fa54efbe3b49d0f1dbdbe7b44c8b3606c73.jpg?w=1920&q=75&fm=webp&fit=max)
+![Reviewing the evidence on worker retraining programs](https://assets.claude.com/edab5fa54efbe3b49d0f1dbdbe7b44c8b3606c73.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Aug 12, 2026
@@ -42,7 +42,7 @@ Their central recommendation is to invest now in demonstrating, evaluating, and 
 
 [Read the report here](https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf).
 
-## Authors & acknowledgements
+## Acknowledgments
 
 ### Citation
 

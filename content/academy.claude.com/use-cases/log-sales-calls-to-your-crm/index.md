@@ -8,7 +8,7 @@ Get Claude in ChromeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-en74js1a.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ora2nm1q.png)
 
-![Log sales calls to your CRM result](https://academy.claude.com/assets/v1/log-sales-calls-to-your-crm-j8g34vm9.png)
+![Log sales calls to your CRM result](https://academy.claude.com/assets/media/e70eea5c3a65bb9bf4750a17e84891d7489459b36f00429e36a64ffe615bc511.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/log-sales-calls-to-your-crm)
 

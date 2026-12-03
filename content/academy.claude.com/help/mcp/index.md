@@ -4,7 +4,7 @@ Claude Academy is Anthropic’s free learning site for Claude. The Claude Academ
 
 ## What the connector does
 
-The connector is a Model Context Protocol (MCP) server at `https://academy.claude.com/mcp` with three read-only tools. Ask for a course on a topic, browse what is available for a product, or open a tutorial and work through it with Claude. Every answer links back to academy.claude.com so you can continue on the site.
+The connector is a Model Context Protocol (MCP) server at `https://academy.claude.com/mcp` with four read-only tools. Ask for a course on a topic, browse what is available for a product, or open a tutorial and work through it with Claude. Every answer links back to academy.claude.com so you can continue on the site.
 
 ### Search Claude Academy `search_academy`
 
@@ -17,6 +17,10 @@ Reads one item by its Academy path or URL. Lessons, tutorials, and use cases com
 ### List Claude Academy content `list_content`
 
 Lists everything published on Academy, optionally filtered by kind or product. Courses show their lesson count; lessons are listed only when you ask for kind=lesson (or through their course). Items with video say how many.
+
+### Show a Claude Academy item `show_content`
+
+Shows you one course, lesson, tutorial, or use case. In apps that support it, the item appears as an interactive card in the conversation, where you can read it with its images. Picking a lesson on a course’s card usually opens it there. Most exercises run in the card when you use Claude in a recent version of the desktop app or of Chrome on a computer. What you type in them clears when you change lessons or close the card. Where an exercise can’t run, the card links to it on the site. You watch videos, take quizzes and quick checks, and read members-only lessons outside the card. Other apps get the item’s text and link, as with get\_content.
 
 Content is English-language; Academy’s translated pages aren’t searched. You can filter by kind (course, lesson, tutorial, use case) and by product — Claude, Claude Cowork, Claude Code, the Claude Platform, and the other products Academy covers.
 
@@ -54,7 +58,7 @@ It’s a standard Streamable HTTP server. Opening [https://academy.claude.com/mc
   list\_content
 - “Open the Academy tutorial at https://academy.claude.com/tutorials/creating-your-first-skill and walk me through it step by step.”
 
-  get\_content
+  show\_content
 - “What does the Claude Code 101 course cover? Show me its lesson list.”
 
   get\_content
@@ -76,6 +80,10 @@ Search covers English content only, and the index refreshes with each site relea
 
 That lesson is a quiz, or is members-only on the site, so the connector carries its summary, objectives, and outline but no text. Follow the link to open it on academy.claude.com.
 
+### Claude gave me text or a link instead of a card
+
+Not every app can show the card. Claude usually shows it when you ask for the item itself, for example “Show me that lesson,” and may ask for your permission first. Without the card, you still get the link, which opens the item on academy.claude.com.
+
 ### “not\_found” or “invalid\_path” when opening a URL
 
 Reading an item uses the path of the link you give, for example `/tutorials/…`, `/courses/…`, or `/use-cases/…` on academy.claude.com, or the full URL starting with https://; a typo gives not\_found. Check the link, or search first and use a result’s URL.
@@ -88,6 +96,8 @@ The connector only reads public learning content. Sign in at academy.claude.com 
 
 The connector is anonymous: there’s no account, sign-in, or token, and it doesn’t know who you are or see your conversation. It receives only the search words or page path Claude sends for a tool call and returns public Academy content. Server logs record which tool was called, the filter values used, the Academy page that was read, how many results came back or an error code, and the MCP client’s reported name and version — never the search text or who you are. Where search ranks by meaning, one of Anthropic’s service providers also processes the search words. See [What happens to what I type in search?](https://academy.claude.com/help/faq)
 
+The card also calls the connector itself, with the page’s path and which images or exercise code it needs, and the logs record those calls the same way. What you type in an exercise isn’t saved, and the card doesn’t send it to the connector or to Claude. When you open a lesson from inside the card, the card tells Claude which lesson is open. Sometimes picking a lesson writes a message from you asking Claude to teach it instead. In some apps, your browser loads the card’s images and fonts directly from academy.claude.com.
+
 Anthropic’s [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and [Usage Policy(opens in new tab)](https://www.anthropic.com/legal/aup) apply.
 
 ## Support
@@ -98,4 +108,4 @@ Questions or problems with the connector: use the support messenger in the corne
 
 For developers
 
-The server is stateless and POST-only; one request is one JSON-RPC message, and auth-discovery probes get a JSON 404 because there is no authentication.
+The server is stateless and POST-only; one request is one JSON-RPC message, and auth-discovery probes get a JSON 404 because there is no authentication. The card is an MCP App. It loads pages, images, and exercise code through three more read-only tools, `get_content_html`, `get_content_image`, and `get_content_code`, which are marked as app-only. A client that ignores that marking lists them too.

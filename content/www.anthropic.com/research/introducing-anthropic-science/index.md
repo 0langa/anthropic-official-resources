@@ -2,7 +2,7 @@
 
 # Introducing our Science Blog
 
-![Introducing our Science Blog](https://assets.claude.com/4def253da8094fb071a246cec9664fcde6151581.jpg?w=1920&q=75&fm=webp&fit=max)
+![Introducing our Science Blog](https://assets.claude.com/4def253da8094fb071a246cec9664fcde6151581.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Mar 23, 2026

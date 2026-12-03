@@ -8,7 +8,7 @@ Get Claude in ChromeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-kwid434h.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oxk6j3m6.png)
 
-![Clean up promotional emails result](https://academy.claude.com/assets/v1/clean-up-promotional-emails-cmtrslyu.png)
+![Clean up promotional emails result](https://academy.claude.com/assets/media/a1aadda3c5a6cf488106fd5308ad4a095b0383a1a55e2b1a736a9ce5b022d67f.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/clean-up-promotional-emails)
 

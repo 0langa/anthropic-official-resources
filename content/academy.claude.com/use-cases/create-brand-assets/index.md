@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-fboe5pt4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ie2wjshc.png)
 
-![Create brand assets result](https://academy.claude.com/assets/v1/create-brand-assets-ermvfjeb.png)
+![Create brand assets result](https://academy.claude.com/assets/media/167525581ca0b0abc10a3f544aea3838a2365c049f2ba037af2697c9746c265b.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-brand-assets)
 

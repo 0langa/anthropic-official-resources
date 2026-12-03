@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-othme1zy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fi3pgdb7.png)
 
-![Stress-test your financial plan across scenarios result](https://academy.claude.com/assets/v1/stress-test-your-financial-plan-across-scenarios-jf5kslme.png)[Open artifact](https://claude.ai/public/artifacts/1ca44b81-2605-4516-935f-25e35b24f955)
+![Stress-test your financial plan across scenarios result](https://academy.claude.com/assets/media/ace1913e6cc2f7faae4df73088802f759679041ec2a3c0256d92d973f16d71d1.png)[Open artifact](https://claude.ai/public/artifacts/1ca44b81-2605-4516-935f-25e35b24f955)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 

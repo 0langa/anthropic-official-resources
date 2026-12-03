@@ -1,6 +1,6 @@
 # Donating our open-source alignment tool
 
-![Donating our open-source alignment tool](https://assets.claude.com/8d90fb4c8a4584ca83af0eb99f53a4561350470a.jpg?w=1920&q=75&fm=webp&fit=max)
+![Donating our open-source alignment tool](https://assets.claude.com/8d90fb4c8a4584ca83af0eb99f53a4561350470a.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   May 7, 2026

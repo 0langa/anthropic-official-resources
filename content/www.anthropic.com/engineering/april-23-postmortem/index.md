@@ -2,7 +2,7 @@
 
 # An update on recent Claude Code quality reports
 
-![An update on recent Claude Code quality reports](https://assets.claude.com/bc4642762edbb6a91985e8a4afae7f09d966964e.jpg?w=1920&q=75&fm=webp&fit=max)
+![An update on recent Claude Code quality reports](https://assets.claude.com/bc4642762edbb6a91985e8a4afae7f09d966964e.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Apr 23, 2026
@@ -55,11 +55,11 @@ Soon after, we received user feedback that Claude Opus 4.6 in high effort mode w
 
 In general, the longer the model thinks, the better the output. Effort levels are how Claude Code lets users set that tradeoff—more thinking versus lower latency and fewer usage limit hits. As we calibrate effort levels for our models, we take this tradeoff into account in order to pick points along the test-time-compute curve that give people the best range of options. In the product layer, we then choose which point along this curve we set as our default, and that is the value we send to the Messages API as the effort parameter; we then make the other options available via `/effort`.
 
-![](https://assets.claude.com/3ca36de232895a8469b5b98022a11cf8f494d433.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/3ca36de232895a8469b5b98022a11cf8f494d433.png?w=2560&q=70&fm=webp&fit=max)
 
 In our internal evals and testing, medium effort achieved slightly lower intelligence with significantly less latency for the majority of tasks. It also didn’t suffer from the same issues with occasional very long tail latencies for thinking, and it helped maximize users’ usage limits. As a result, we rolled out a change making medium the default effort, and explained the rationale via in-product dialog.
 
-![](https://assets.claude.com/7f2ad98d96f6e2c6eaca87eb8446a5ac36aad227.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/7f2ad98d96f6e2c6eaca87eb8446a5ac36aad227.png?w=2560&q=70&fm=webp&fit=max)
 
 Soon after rolling out, users began reporting that Claude Code felt less intelligent. We shipped a number of design iterations to make the current effort setting clearer in order to alert people they could change the default (notices on startup, an inline effort selector, and bringing back ultrathink), but most users retained the medium effort default.
 
@@ -77,7 +77,7 @@ The implementation had a bug. Instead of clearing thinking history once, it clea
 
 Because this would continuously drop thinking blocks from subsequent requests, those requests also resulted in cache misses. We believe this is what drove the separate reports of usage limits draining faster than expected.
 
-![](https://assets.claude.com/979ebec0e54a82a8f600a55225e60e4866be506f.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/979ebec0e54a82a8f600a55225e60e4866be506f.png?w=2560&q=70&fm=webp&fit=max)
 
 Two unrelated experiments made it challenging for us to reproduce the issue at first: an internal-only server-side experiment related to message queuing; and an orthogonal change in how we display thinking suppressed this bug in most CLI sessions, so we didn’t catch it even when testing external builds.
 

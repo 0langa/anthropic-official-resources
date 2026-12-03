@@ -8,7 +8,7 @@ Get Claude in ChromeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ed0994v0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cnxcgtv4.png)
 
-![Prepare and plan from your calendar result](https://academy.claude.com/assets/v1/prepare-and-plan-from-your-calendar-o4y1fyqa.png)
+![Prepare and plan from your calendar result](https://academy.claude.com/assets/media/eb6abbb5b4da7292745b8dcdac9dbe8efc1ca5b5a592c11d356b4be6ac611ecd.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/prepare-and-plan-from-your-calendar)
 

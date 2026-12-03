@@ -8,7 +8,7 @@ Get Claude in ChromeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-lufo6zn0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cuim3wx2.png)
 
-![Compare products across sites result](https://academy.claude.com/assets/v1/compare-products-across-sites-gbbb62e6.png)
+![Compare products across sites result](https://academy.claude.com/assets/media/820f1600381230017c529de17dff2f28eaf34ef79fa66f5b805c1e25d8e4a13c.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/compare-products-across-sites)
 

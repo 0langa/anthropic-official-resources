@@ -40,7 +40,7 @@ Paper notesPDF
 
 Claude clusters by *argument* — so the map is a picture of the debate, not a keyword tree. The blind-spot section in each cluster panel is Claude's reading of what that camp consistently undertheorizes, which is the kind of thing you stop seeing once you're inside a literature. The map is a position you check: where it matches your sense of the field, you've confirmed something; where it doesn't, you've found either a place you're wrong or the beginning of your own reading.
 
-![Claude's response with an argument map of the literature: five clusters — AI literacy, AI-powered pedagogy, Student agency, Assessment & analytics, and Critical & equity — connected by tension lines, with an expanded panel for AI-powered pedagogy listing its core claim, key voices, what they agree on, and blind spots](https://academy.claude.com/assets/v1/lit-review-map-ez8spo4g.png)
+![Claude's response with an argument map of the literature: five clusters — AI literacy, AI-powered pedagogy, Student agency, Assessment & analytics, and Critical & equity — connected by tension lines, with an expanded panel for AI-powered pedagogy listing its core claim, key voices, what they agree on, and blind spots](https://academy.claude.com/assets/media/affccd8ec68e153ff989c8f78e0811a6c51a19586e18a1cef12a6f00a38e579d.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/map-your-lit-review-mid-conversation)
 

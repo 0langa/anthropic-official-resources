@@ -2,7 +2,7 @@
 
 # Introducing advanced tool use on the Claude Developer Platform
 
-![Introducing advanced tool use on the Claude Developer Platform](https://assets.claude.com/77c07ac7247022a815196450f9a4b22a90f8f558.jpg?w=1920&q=75&fm=webp&fit=max)
+![Introducing advanced tool use on the Claude Developer Platform](https://assets.claude.com/77c07ac7247022a815196450f9a4b22a90f8f558.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Nov 24, 2025
@@ -47,7 +47,7 @@ In internal testing, we’ve found these features have helped us build things th
 
 Based on our experience, we believe these features open up new possibilities for what you can build with Claude.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F2MJDdzSXL74%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F2MJDdzSXL74%2Fsddefault.jpg&w=2560&q=75)
 
 ## Tool Search Tool
 
@@ -69,7 +69,7 @@ But token cost isn't the only issue. The most common failures are wrong tool sel
 
 Instead of loading all tool definitions upfront, the Tool Search Tool discovers tools on-demand. Claude only sees the tools it actually needs for the current task.
 
-![Tool Search Tool diagram](https://assets.claude.com/f359296f770706608901eadaffbff4ca0b67874c.png?w=3840&q=75&fm=webp&fit=max)
+![Tool Search Tool diagram](https://assets.claude.com/f359296f770706608901eadaffbff4ca0b67874c.png?w=2560&q=70&fm=webp&fit=max)
 
 Tool Search Tool preserves 191,300 tokens of context compared to 122,800 with Claude’s traditional approach.
 
@@ -195,7 +195,7 @@ You have three tools available:
 
 Instead of each tool result returning to Claude, Claude writes a Python script that orchestrates the entire workflow. The script runs in the Code Execution tool (a sandboxed environment), pausing when it needs results from your tools. When you return tool results via the API, they're processed by the script rather than consumed by the model. The script continues executing, and Claude only sees the final output.
 
-![Programmatic tool calling flow](https://assets.claude.com/65737d69a3290ed5c1f3c3b8dc873645a9dcc2eb.png?w=3840&q=75&fm=webp&fit=max)
+![Programmatic tool calling flow](https://assets.claude.com/65737d69a3290ed5c1f3c3b8dc873645a9dcc2eb.png?w=2560&q=70&fm=webp&fit=max)
 
 Programmatic Tool Calling enables Claude to orchestrate tools through code rather than through individual API round-trips, allowing for parallel tool execution.
 
@@ -591,8 +591,6 @@ These features move tool use from simple function calling toward intelligent orc
 
 We're excited to see what you build.
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 Written by Bin Wu, with contributions from Adam Jones, Artur Renault, Henry Tay, Jake Noble, Noah Picard, Sam Jiang, and the Claude Developer Platform team. This work builds on foundational research by Chris Gorgolewski, Daniel Jiang, Jeremy Fox and Mike Lambert. We also drew inspiration from across the AI ecosystem, including [Joel Pobar's LLMVM](https://github.com/9600dev/llmvm), [Cloudflare's Code Mode](https://blog.cloudflare.com/code-mode/) and [Code Execution as MCP](https://www.anthropic.com/engineering/code-execution-with-mcp). Special thanks to Andy Schumeister, Hamish Kerr, Keir Bradwell, Matt Bleifer and Molly Vorwerck for their support.

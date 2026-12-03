@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-io4qtxwm.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gxdqk7sy.png)
 
-![Understand and extend an inherited spreadsheet result](https://academy.claude.com/assets/v1/understand-and-extend-an-inherited-spreadsheet-7lf1zt77.png)
+![Understand and extend an inherited spreadsheet result](https://academy.claude.com/assets/media/c93d7371ca43a712ed646f7ec5ed27a9043afdeed8a821440c34744f59755875.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/understand-and-extend-an-inherited-spreadsheet)
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-nij2xg3n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ipcuvz2b.png)
 
-![Adapt a standard textbook page to every reading level result](https://academy.claude.com/assets/v1/adapt-a-standard-textbook-page-to-every-reading-level-eix1o9nc.png)
+![Adapt a standard textbook page to every reading level result](https://academy.claude.com/assets/media/993143bb33adbadc09249b8847543bb5f1f507d001bf7b8b8bc6085415c7abb5.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/adapt-a-standard-textbook-page-to-every-reading-level)
 

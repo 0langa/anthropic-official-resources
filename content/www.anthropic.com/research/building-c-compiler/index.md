@@ -2,7 +2,7 @@
 
 # Building a C compiler with a team of parallel Claudes
 
-![Building a C compiler with a team of parallel Claudes](https://assets.claude.com/8f13358a14aecea31d91ea5b85d80030091df0f8.jpg?w=1920&q=75&fm=webp&fit=max)
+![Building a C compiler with a team of parallel Claudes](https://assets.claude.com/8f13358a14aecea31d91ea5b85d80030091df0f8.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Feb 5, 2026
@@ -36,7 +36,7 @@ With agent teams, multiple Claude instances work in parallel on a shared codebas
 
 To stress test it, I tasked 16 agents with writing a Rust-based C compiler, from scratch, capable of compiling the Linux kernel. Over nearly 2,000 Claude Code sessions and $20,000 in API costs, the agent team produced a 100,000-line compiler that can build Linux 6.9 on x86, ARM, and RISC-V.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FvNeIQS9GsZ8%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FvNeIQS9GsZ8%2Fsddefault.jpg&w=2560&q=75)
 
 [The compiler is an interesting artifact](https://github.com/anthropics/claudes-c-compiler) on its own, but I focus here on what I learned about designing harnesses for long-running autonomous agent teams: how to write tests that keep agents on track without human oversight, how to structure work so multiple agents can make progress in parallel, and where this approach hits its ceiling.
 
@@ -153,8 +153,6 @@ We are still early, and fully autonomous development comes with real risks. When
 
 So, while this experiment excites me, it also leaves me feeling uneasy. Building this compiler has been some of the most fun I’ve had recently, but I did not expect this to be anywhere near possible so early in 2026. The rapid progress in both language models and the scaffolds we use to interact with them opens the door to writing an enormous amount of new code. I expect the positive applications to outweigh the negative, but we’re entering a new world which will require new strategies to navigate safely.
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 Special thanks to Josef Bacik, Edwin Chen, Bernardo Meurer Costa, Jake Eaton, Dan Kelley, Felix Klock, Jannet Park, Steve Weis, and many other people across Anthropic for their assistance and contributions.

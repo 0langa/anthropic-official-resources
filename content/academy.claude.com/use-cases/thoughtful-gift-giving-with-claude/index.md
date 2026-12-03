@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-m34zsad8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k5yy2xcp.png)
 
-![Thoughtful gift giving with Claude result](https://academy.claude.com/assets/v1/thoughtful-gift-giving-with-claude-cl8zpvlk.png)[Open artifact](https://claude.ai/public/artifacts/e42819cc-a031-405c-baa9-b62b59e1c06f)
+![Thoughtful gift giving with Claude result](https://academy.claude.com/assets/media/5025a53ee762f4772408f6c46adf2fe5e4dd7bb2f6d072980570d0975def6403.png)[Open artifact](https://claude.ai/public/artifacts/e42819cc-a031-405c-baa9-b62b59e1c06f)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/thoughtful-gift-giving-with-claude)
 

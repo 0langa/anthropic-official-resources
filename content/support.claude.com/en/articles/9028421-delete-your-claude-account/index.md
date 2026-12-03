@@ -2,7 +2,7 @@
 
 This article shows you how to permanently delete your account on the web and in the Claude mobile apps, and explains what happens to your data when you do.
 
-**Important:** Deleting your account is permanent. You'll lose access to your conversations, projects, and other saved data, and you can't recover the account afterward. If you want to keep your data, export it on web or desktop before you delete. Learn more about **[exporting your Claude data](https://support.claude.com/en/articles/9450526-how-can-i-export-my-claude-data)**.
+**Important:** Deleting your account is permanent. You'll lose access to your conversations, projects, and other saved data, and you can't recover the account afterward. If you want to keep your data, export it on web or desktop before you delete. Exports list artifacts as links, so save a separate copy of any artifact you want to keep. Learn more about **[exporting your Claude data](https://support.claude.com/en/articles/9450526-how-can-i-export-my-claude-data)**.
 
 ## Before you delete a paid account
 
@@ -30,13 +30,15 @@ For detailed cancellation instructions, including for Claude for iOS and Android
 
 These steps apply to Claude for iOS, listed on the App Store as Claude by Anthropic.
 
-1. Open the Claude app and tap "Settings."
+1. Open the Claude app and open the side menu.
 
-2. Find the **Account** section and tap "Profile."
+2. Tap the gear (or your initials or photo) at the bottom left to open Settings.
 
-3. Tap "Delete account."
+3. Tap “Profile.”
 
-4. Tap "Delete" to confirm.
+4. Tap "Delete account."
+
+5. Tap "Delete" to confirm.
 
 ## Delete your account on Claude for Android
 
@@ -44,13 +46,13 @@ These steps apply to Claude for Android, listed on Google Play as Claude by Anth
 
 1. Open the Claude app and tap the menu button in the upper left corner.
 
-2. Tap your initials in the lower left corner.
+2. Tap the gear (or your initials or photo) at the bottom of the menu.
 
-3. Tap "Profile."
+3. Tap “Profile.”
 
-4. Under **Account Actions**, tap "Delete Account."
+4. Tap “Delete account.”
 
-5. Tap "I Understand" to confirm.
+5. Tap “I understand,” then tap “Delete” to confirm.
 
 ## What happens when you delete your account
 

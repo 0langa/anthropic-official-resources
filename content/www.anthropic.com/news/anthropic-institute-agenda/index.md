@@ -1,6 +1,6 @@
 # Focus areas for The Anthropic Institute
 
-![Focus areas for The Anthropic Institute](https://assets.claude.com/20565638d0cef4ca8c6803456f8436ab2bcca57f.jpg?w=1920&q=75&fm=webp&fit=max)
+![Focus areas for The Anthropic Institute](https://assets.claude.com/20565638d0cef4ca8c6803456f8436ab2bcca57f.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   May 7, 2026

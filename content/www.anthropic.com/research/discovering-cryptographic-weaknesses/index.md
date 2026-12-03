@@ -2,7 +2,7 @@
 
 # Discovering cryptographic weaknesses with Claude
 
-![Discovering cryptographic weaknesses with Claude](https://assets.claude.com/c3844126f7231fd437188ccea7748972625d0492.jpg?w=1920&q=75&fm=webp&fit=max)
+![Discovering cryptographic weaknesses with Claude](https://assets.claude.com/c3844126f7231fd437188ccea7748972625d0492.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jul 28, 2026

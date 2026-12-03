@@ -2,7 +2,7 @@
 
 [Read Paper](http://arxiv.org/abs/2312.03689)
 
-![Evaluating and mitigating discrimination in language model decisions](https://assets.claude.com/78edf28b5836f33837ea206f8690bcc6c4290490.jpg?w=1920&q=75&fm=webp&fit=max)
+![Evaluating and mitigating discrimination in language model decisions](https://assets.claude.com/78edf28b5836f33837ea206f8690bcc6c4290490.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Dec 7, 2023

@@ -12,6 +12,8 @@ Embedded media: https://www.youtube-nocookie.com/embed/tYOI-WoLS\_o?enablejsapi=
 
 Delegating and scheduling tasks in Claude Cowork · 4 min
 
+Correction: The video says every scheduled task needs your computer awake and the desktop app open, and that a missed run starts as soon as you're back. On most plans, a scheduled task can now run in the cloud. For a task that still needs your computer, a missed run may start late or be skipped. The words in brackets, at 3:13, 3:26, 3:33, and 3:37, correct what the video says.
+
 In the last video, you saw how Claude Cowork handles a simple self-contained task. Now let's tackle something you do before every major call: meeting prep. Connect your calendar, Slack, and email to Claude so you're ready to jump right in.
 
 You'll point Claude at your meeting notes folder and tell Claude, "Prep me for today's call with Acme Corp at 1PM." "Search my calendar for the meeting, research who I'm meeting with, check Slack for recent threads about the account, review my previous meeting notes, and create an agenda for the meeting." "Make sure to follow the format of the other docs in there as a template."
@@ -32,9 +34,9 @@ Cowork can also work on its own, running tasks on a schedule while you focus on 
 
 Claude drafts a prompt for a scheduled task, which you can review. You can make changes, such as updating the cadence to hourly, daily, weekdays, or manual. When everything looks right, you can accept the proposal.
 
-Claude then creates a scheduled task and adds it to the scheduled page in the left sidebar. Claude runs it automatically while your desktop app is open. Each run executes as its own Cowork session with fresh context. So Claude always works from the latest state of your files and connected tools.
+Claude then creates a scheduled task and adds it to the scheduled page in the left sidebar. Claude runs it automatically while your desktop app is open [or, on most plans, even when it's closed if the task needs nothing on your computer]. Each run executes as its own Cowork session with fresh context. So Claude always works from the latest state of your files and connected tools.
 
-For a scheduled task to run on its cadence, your computer needs to be awake and the Claude Desktop app needs to stay open. If your computer was asleep or the app was closed when a task was due, Cowork runs it as soon as you're back and lets you know it was delayed.
+For a scheduled task [that runs on your computer or uses files or apps on it] to run on its cadence, your computer needs to be awake and the Claude Desktop app needs to stay open. If your computer was asleep or the app was closed when [such] a task was due, [that run may start late, once you're back, or be skipped until the next scheduled time].
 
 You can review past runs, edit the instructions, change the cadence, or trigger it on demand from the scheduled page. Any connectors you've set up are available for scheduled tasks.
 
@@ -51,6 +53,8 @@ Was this helpful?
 
 # Delegating and scheduling tasks in Claude Cowork
 
+Correction: The video says every scheduled task needs your computer awake and the desktop app open, and that a missed run starts as soon as you're back. On most plans, a scheduled task can now run in the cloud. For a task that still needs your computer, a missed run may start late or be skipped. The words in brackets, at 3:13, 3:26, 3:33, and 3:37, correct what the video says.
+
 In the last video, you saw how Claude Cowork handles a simple self-contained task. Now let's tackle something you do before every major call: meeting prep. Connect your calendar, Slack, and email to Claude so you're ready to jump right in.
 
 You'll point Claude at your meeting notes folder and tell Claude, "Prep me for today's call with Acme Corp at 1PM." "Search my calendar for the meeting, research who I'm meeting with, check Slack for recent threads about the account, review my previous meeting notes, and create an agenda for the meeting." "Make sure to follow the format of the other docs in there as a template."
@@ -71,9 +75,9 @@ Cowork can also work on its own, running tasks on a schedule while you focus on 
 
 Claude drafts a prompt for a scheduled task, which you can review. You can make changes, such as updating the cadence to hourly, daily, weekdays, or manual. When everything looks right, you can accept the proposal.
 
-Claude then creates a scheduled task and adds it to the scheduled page in the left sidebar. Claude runs it automatically while your desktop app is open. Each run executes as its own Cowork session with fresh context. So Claude always works from the latest state of your files and connected tools.
+Claude then creates a scheduled task and adds it to the scheduled page in the left sidebar. Claude runs it automatically while your desktop app is open [or, on most plans, even when it's closed if the task needs nothing on your computer]. Each run executes as its own Cowork session with fresh context. So Claude always works from the latest state of your files and connected tools.
 
-For a scheduled task to run on its cadence, your computer needs to be awake and the Claude Desktop app needs to stay open. If your computer was asleep or the app was closed when a task was due, Cowork runs it as soon as you're back and lets you know it was delayed.
+For a scheduled task [that runs on your computer or uses files or apps on it] to run on its cadence, your computer needs to be awake and the Claude Desktop app needs to stay open. If your computer was asleep or the app was closed when [such] a task was due, [that run may start late, once you're back, or be skipped until the next scheduled time].
 
 You can review past runs, edit the instructions, change the cadence, or trigger it on demand from the scheduled page. Any connectors you've set up are available for scheduled tasks.
 

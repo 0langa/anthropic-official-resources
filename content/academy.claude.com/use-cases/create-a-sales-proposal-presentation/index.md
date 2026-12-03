@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-3h1av45a.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-eukoxmfk.png)
 
-![Create a sales proposal presentation result](https://academy.claude.com/assets/v1/create-a-sales-proposal-presentation-ixxpg950.png)
+![Create a sales proposal presentation result](https://academy.claude.com/assets/media/3391760f6c41cd3d95263b538887839756d39fd3e7e84bddaf2bec19681b7c7c.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-a-sales-proposal-presentation)
 

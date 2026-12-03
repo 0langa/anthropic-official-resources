@@ -7,7 +7,7 @@ Turn on Claude Approvals in a GitHub repository: start in observe mode, enforce 
 
 ## Prerequisites
 
-Setting up and enforcing Approvals takes each of these:
+To set up and enforce Approvals, you need:
 
 * A Claude organization that [qualifies](/docs/en/approvals#availability), with [usage credits](https://support.claude.com/en/articles/12429409-extra-usage-for-paid-claude-plans) to pay for the model runs that a policy starts
 * The [Claude GitHub App](https://github.com/apps/claude), installed on the repository and [linked to your Claude organization](/docs/en/admin-setup#connected-github-accounts)
@@ -89,7 +89,7 @@ Merge when Claude comments that it "found the policy file in this change valid".
 
 **3. Open another pull request**
 
-Open one into the default branch that isn't a draft. A **Claude Approvals** check appears with a title that starts **(observe mode)**.
+Open a non-draft pull request into the default branch. A **Claude Approvals** check appears with a title that starts **(observe mode)**.
 
 If nothing appears, see [No Claude Approvals check appeared](/docs/en/approvals-troubleshooting#no-claude-approvals-check-appeared).
 

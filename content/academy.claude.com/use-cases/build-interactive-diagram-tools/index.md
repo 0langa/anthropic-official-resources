@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-lmzl8w8i.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-b11puwfg.png)
 
-![Build interactive diagram tools result](https://academy.claude.com/assets/v1/build-interactive-diagram-tools-dbg1inft.png)[Open artifact](https://claude.ai/public/artifacts/f83ae1ec-6136-4b37-a502-4405235ebb05)
+![Build interactive diagram tools result](https://academy.claude.com/assets/media/2107a3d198dafd3f1c12baff93a767bc6d8f74e6f4a958eb986ce69640b0b616.png)[Open artifact](https://claude.ai/public/artifacts/f83ae1ec-6136-4b37-a502-4405235ebb05)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 

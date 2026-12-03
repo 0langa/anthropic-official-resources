@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-og6bg7dh.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-pdhim2sv.png)
 
-![Research and compare travel destinations result](https://academy.claude.com/assets/v1/research-and-compare-travel-destinations-ldeutsce.png)
+![Research and compare travel destinations result](https://academy.claude.com/assets/media/6166d682b45f9d9e4cb2444aa21599f6053cc942926cc34c8e582d4d24e3281a.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/research-and-compare-travel-destinations)
 

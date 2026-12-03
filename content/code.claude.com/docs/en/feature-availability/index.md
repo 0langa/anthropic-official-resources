@@ -52,9 +52,10 @@ These require signing in with a claude.ai account and are not reachable with an 
 * [Claude Approvals](/docs/en/approvals): Team and Enterprise plans
 * [Remote Control](/docs/en/remote-control)
 * [Chrome extension](/docs/en/chrome)
-* [Computer use](/docs/en/computer-use)
+* [Computer use](/docs/en/computer-use): Pro, Max, and Ultra plans
 * [Artifacts](/docs/en/artifacts): Pro, Max, Ultra, Team, and Enterprise plans
 * [Voice dictation](/docs/en/voice-dictation)
+* The [`/access` command](/docs/en/commands#all-commands)
 
 Desktop is the partial exception: [gateway routing can be configured in the app or by an administrator](/docs/en/llm-gateway-connect#desktop-app). [Claude Desktop on 3P](https://claude.com/docs/third-party/claude-desktop/overview) also runs the Code tab on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, or a self-hosted LLM gateway. It also runs the Code tab on the [Claude API](https://claude.com/docs/third-party/claude-desktop/claude-api) with an Anthropic Console API key. For per-plan availability of these features, see [Availability by subscription plan](#availability-by-subscription-plan).
 
@@ -339,7 +340,7 @@ In Enterprise organizations with the [HIPAA configuration](/docs/en/hipaa-setup)
 | [Remote Control](/docs/en/remote-control) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Channels](/docs/en/channels) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Skills from MCP servers](/docs/en/mcp#requirements-for-skills-from-mcp-servers) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
-| Computer use ([CLI](/docs/en/computer-use)) | ✓ | ✓ | ✓ | Owner-enabled, rolling out | Owner-enabled, rolling out |
+| Computer use ([CLI](/docs/en/computer-use)) | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Dispatch ([Desktop](/docs/en/desktop#sessions-from-dispatch)) | Not available to new users | Not available to new users | Not available to new users | Not available to new users | Not available to new users |
 | [Code Review](/docs/en/code-review) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [PR Steward](/docs/en/pr-steward) | ✗ | ✗ | ✗ | ✓ | ✓ |

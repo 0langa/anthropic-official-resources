@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-e9dkyk9m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bt4bz5c3.png)
 
-![Create new hire onboarding guides result](https://academy.claude.com/assets/v1/create-new-hire-onboarding-guides-kz6n6qsj.png)
+![Create new hire onboarding guides result](https://academy.claude.com/assets/media/6dc37165925e00136bc6b6c0dddcdbe567104be374c98a79e258622b7a3a4a16.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-new-hire-onboarding-guides)
 

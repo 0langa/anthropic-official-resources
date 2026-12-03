@@ -2,7 +2,7 @@
 
 [Read Transformer Circuits](https://transformer-circuits.pub/2024/qualitative-essay/index.html)
 
-![Reflections on qualitative research](https://assets.claude.com/6febf7c7b358eef17c76b3ce7fe7fe4144cb0230.jpg?w=1920&q=75&fm=webp&fit=max)
+![Reflections on qualitative research](https://assets.claude.com/6febf7c7b358eef17c76b3ce7fe7fe4144cb0230.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Mar 8, 2024

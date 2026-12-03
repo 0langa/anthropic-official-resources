@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-b4w1njar.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bf5vod0m.png)
 
-![Write an impact report result](https://academy.claude.com/assets/v1/write-an-impact-report-hthtvr2i.png)
+![Write an impact report result](https://academy.claude.com/assets/media/facdde2e22e3db3c44dddfe922b0b87c07e014d0e551e73e3d91d68cf375e505.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/write-an-impact-report)
 

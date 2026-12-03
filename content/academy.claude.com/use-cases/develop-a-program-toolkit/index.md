@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-c3arwr02.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hzh4q2ol.png)
 
-![Develop a program toolkit result](https://academy.claude.com/assets/v1/develop-a-program-toolkit-kqxssobc.png)
+![Develop a program toolkit result](https://academy.claude.com/assets/media/59702a29efa43c5234aada8c8ed4e906f2e055897e15891f8bcdf44656e2172d.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/develop-a-program-toolkit)
 

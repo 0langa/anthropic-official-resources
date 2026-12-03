@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-e1un26db.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-1v53811p.png)
 
-![Turn inspiration into design plans result](https://academy.claude.com/assets/v1/turn-inspiration-to-design-plans-m7f4gwnw.png)
+![Turn inspiration into design plans result](https://academy.claude.com/assets/media/d200eb77894a18ac5ac761b753d63f5947b902d726ab6cb1ccee0c2ca6b0e85b.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/turn-inspiration-to-design-plans)
 

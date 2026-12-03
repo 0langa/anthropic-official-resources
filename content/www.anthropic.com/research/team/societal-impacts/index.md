@@ -1,7 +1,5 @@
 # The Societal Impacts team studies how AI affects people, both individually and collectively. We measure Claude’s effect on how people think, work, and relate to one another, and use what we learn to improve our models and products.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F02nFRuEo0bc%2Fsddefault.jpg&w=3840&q=75)
-
 Anthropic Insights dataset
 :   [Visit](https://huggingface.co/datasets/Anthropic/enabling-independent-research)
 
@@ -13,9 +11,10 @@ How does AI affect people’s wellbeing, reasoning, and relationships? Our resea
 
 Our research identifies ways Claude can serve people better. We act on what we learn by integrating these findings into changes to Claude’s behavior, new evaluations, and product improvements.
 
-- [![What 81,000 people want from AI](https://assets.claude.com/a06f990032e3315c580e85cf03bf5403caa26934.png?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/features/81k-interviews)
-- [![Enabling independent research on how people use Claude](https://assets.claude.com/f1c29d3f02c0d84dc798d901bf8ec0da4b70a5e2.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/enabling-independent-research)
-- [![Measuring AI agent autonomy in practice](https://assets.claude.com/593bab26196f2767d726c87ba5c3a5b5b7f0fb66.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/measuring-agent-autonomy)
+- [![What 81,000 people want from AI](https://assets.claude.com/a06f990032e3315c580e85cf03bf5403caa26934.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/features/81k-interviews)
+- [![Enabling independent research on how people use Claude](https://assets.claude.com/f1c29d3f02c0d84dc798d901bf8ec0da4b70a5e2.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/enabling-independent-research)
+- [![Claude’s values across models and languages](https://assets.claude.com/97d81e9fd586e1a1ec90fd8bbc92594805119447.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/claude-values-models-languages)
+- [![Measuring AI agent autonomy in practice](https://assets.claude.com/593bab26196f2767d726c87ba5c3a5b5b7f0fb66.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/measuring-agent-autonomy)
 
 [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
@@ -35,6 +34,12 @@ We ran a pilot giving external researchers access to aggregate, real-world Claud
 
 [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
+Jul 13, 2026[## Claude’s values across models and languages](https://www.anthropic.com/research/claude-values-models-languages)
+
+New research into how the values expressed by Claude vary across the top 20 languages on Claude.ai.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+
 Feb 18, 2026[## Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy)
 
 We analyzed millions of human-agent interactions across both Claude Code and our public API using our privacy-preserving tool, to ask: How much autonomy do people grant agents? How does that change as people gain experience? Which domains are agents operating in? And are the actions taken by agents risky?
@@ -45,111 +50,109 @@ We analyzed millions of human-agent interactions across both Claude Code and our
 
 /
 
-03
+04
 
-30
+24
 
 ARTICLES
 
 Most recentGrid view
 
-Sep 29, 2026![](https://assets.claude.com/d349fef10a975220d6ee2fc652050ed5be84d966.jpg?w=1080&q=75&fm=webp&fit=max)
+Dec 2, 2026![](https://assets.claude.com/287b0ed00af4bf7cd0a7317bb438b787c409c1af.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
+
+Sep 29, 2026![](https://assets.claude.com/d349fef10a975220d6ee2fc652050ed5be84d966.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [What do you want from AI?](https://www.anthropic.com/research/your-thoughts-on-ai)
 
-Aug 26, 2026![](https://assets.claude.com/9b0f3325da62c054f135c6036fdedeff2fe67c71.jpg?w=1080&q=75&fm=webp&fit=max)
+Aug 26, 2026![](https://assets.claude.com/9b0f3325da62c054f135c6036fdedeff2fe67c71.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Enabling independent research on how people use Claude](https://www.anthropic.com/research/enabling-independent-research)
 
-Jul 13, 2026![](https://assets.claude.com/97d81e9fd586e1a1ec90fd8bbc92594805119447.jpg?w=1080&q=75&fm=webp&fit=max)
+Jul 13, 2026![](https://assets.claude.com/97d81e9fd586e1a1ec90fd8bbc92594805119447.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Claude’s values across models and languages](https://www.anthropic.com/research/claude-values-models-languages)
 
-Jun 12, 2026![](https://assets.claude.com/847ac1337502d3708b1d8ee9c7ca9e4c22660f7c.jpg?w=1080&q=75&fm=webp&fit=max)
-
-### [Results from the first Anthropic Public Record](https://www.anthropic.com/research/anthropic-public-record)
-
-Apr 30, 2026![](https://assets.claude.com/61b54fb50be23f7d9da15350de323d71820f6904.jpg?w=1080&q=75&fm=webp&fit=max)
+Apr 30, 2026![](https://assets.claude.com/61b54fb50be23f7d9da15350de323d71820f6904.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [How people ask Claude for personal guidance](https://www.anthropic.com/research/claude-personal-guidance)
 
-Apr 22, 2026![](https://assets.claude.com/532575bea7ddbacf8d1703771fa7db731123b633.jpg?w=1080&q=75&fm=webp&fit=max)
+Apr 22, 2026![](https://assets.claude.com/532575bea7ddbacf8d1703771fa7db731123b633.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [What 81,000 people told us about the economics of AI](https://www.anthropic.com/research/81k-economics)
 
-Mar 18, 2026![](https://assets.claude.com/a06f990032e3315c580e85cf03bf5403caa26934.png?w=1080&q=75&fm=webp&fit=max)
+Mar 18, 2026![](https://assets.claude.com/a06f990032e3315c580e85cf03bf5403caa26934.png?rect=420%2C0%2C1080%2C1080&w=2560&q=70&fm=webp&fit=max)
 
 ### [What 81,000 people want from AI](https://www.anthropic.com/features/81k-interviews)
 
-Feb 23, 2026![](https://assets.claude.com/35eafc7bb5be9518072dc48be06e89b8423b1240.png?w=1080&q=75&fm=webp&fit=max)
-
-### [Anthropic Education Report: The AI Fluency Index](https://www.anthropic.com/research/AI-fluency-index)
-
-Feb 18, 2026![](https://assets.claude.com/5d6f4faf99311b5ce790bb4e3b2b076556030c02.jpg?w=1080&q=75&fm=webp&fit=max)
+Feb 18, 2026![](https://assets.claude.com/5d6f4faf99311b5ce790bb4e3b2b076556030c02.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy)
 
-Jan 29, 2026![](https://assets.claude.com/fa6d15f242a01e0fce69f1b1bf00ffa4414d947e.jpg?w=1080&q=75&fm=webp&fit=max)
+Jan 29, 2026![](https://assets.claude.com/fa6d15f242a01e0fce69f1b1bf00ffa4414d947e.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [How AI assistance impacts the formation of coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills)
 
-Dec 4, 2025![](https://assets.claude.com/9aa641945e332dd608082b9cf46397fb8370f6ca.jpg?w=1080&q=75&fm=webp&fit=max)
+Dec 4, 2025![](https://assets.claude.com/9aa641945e332dd608082b9cf46397fb8370f6ca.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI](https://www.anthropic.com/research/anthropic-interviewer)
 
-Dec 2, 2025![](https://assets.claude.com/6d626e24fd75d10550a8e96bb0de265ee77811d0.jpg?w=1080&q=75&fm=webp&fit=max)
+Dec 2, 2025![](https://assets.claude.com/6d626e24fd75d10550a8e96bb0de265ee77811d0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)
 
-Nov 13, 2025![](https://assets.claude.com/b459c2967d7a545e0058a8a05595b29e8e09a965.jpg?w=1080&q=75&fm=webp&fit=max)
+Nov 13, 2025![](https://assets.claude.com/b459c2967d7a545e0058a8a05595b29e8e09a965.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring political bias in Claude](https://www.anthropic.com/research/political-even-handedness)
 
-Aug 27, 2025![](https://assets.claude.com/67b09f3d6d4b52260311605fc24ecc75a9fbac7b.jpg?w=1080&q=75&fm=webp&fit=max)
-
-### [Anthropic Education Report: How educators use Claude](https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude)
-
-Jun 27, 2025![](https://assets.claude.com/297962e4279c396ea5cb84c3f32578a5a26548b4.jpg?w=1080&q=75&fm=webp&fit=max)
+Jun 27, 2025![](https://assets.claude.com/297962e4279c396ea5cb84c3f32578a5a26548b4.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [How people use Claude for support, advice, and companionship](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship)
 
-Apr 28, 2025![](https://assets.claude.com/6c51701945657ab043ce0a3649d630617f39df74.jpg?w=1080&q=75&fm=webp&fit=max)
-
-### [Anthropic Economic Index: AI’s impact on software development](https://www.anthropic.com/research/impact-software-development)
-
-Apr 21, 2025![Split image showing minimalist line drawings on the left and white peonies against a brown background on the right.](https://assets.claude.com/f3b44cec99e3de0bbac5910467c5c23b6b069c15.jpg?w=1080&q=75&fm=webp&fit=max)
+Apr 21, 2025![Split image showing minimalist line drawings on the left and white peonies against a brown background on the right.](https://assets.claude.com/f3b44cec99e3de0bbac5910467c5c23b6b069c15.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Values in the wild: Discovering and analyzing values in real-world language model interactions](https://www.anthropic.com/research/values-wild)
 
-Apr 8, 2025![A lamp shining on a document](https://assets.claude.com/a2085a8d8c56d1bbc939f5222cb69a40690a01ae.jpg?w=1080&q=75&fm=webp&fit=max)
-
-### [Anthropic Education Report: How university students use Claude](https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude)
-
-Mar 27, 2025![](https://assets.claude.com/ba7bb5729cb7e2c8c345b796b06c844ab7a36d35.jpg?w=1080&q=75&fm=webp&fit=max)
-
-### [Anthropic Economic Index: Insights from Claude 3.7 Sonnet](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7)
-
-Feb 10, 2025![](https://assets.claude.com/effe5ed9544b3239cf016b44147600133c1cef0d.jpg?w=1080&q=75&fm=webp&fit=max)
-
-### [The Anthropic Economic Index](https://www.anthropic.com/research/the-anthropic-economic-index)
-
-Dec 12, 2024![](https://assets.claude.com/5640c074c84dfa0afdd320fb50cf2bb2eb0f1c04.jpg?w=1080&q=75&fm=webp&fit=max)
+Dec 12, 2024![](https://assets.claude.com/5640c074c84dfa0afdd320fb50cf2bb2eb0f1c04.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Clio: A system for privacy-preserving insights into real-world AI use](https://www.anthropic.com/research/clio)
 
-Oct 25, 2024![](https://assets.claude.com/4082ca813c5023fd34d741075aea8da5e734c7ff.jpg?w=1080&q=75&fm=webp&fit=max)
+Oct 25, 2024![](https://assets.claude.com/4082ca813c5023fd34d741075aea8da5e734c7ff.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Evaluating feature steering: A case study in mitigating social biases](https://www.anthropic.com/research/evaluating-feature-steering)
 
-Apr 9, 2024![](https://assets.claude.com/f64256e2de5dd725172ae743e9dd3de6ed3357c7.jpg?w=1080&q=75&fm=webp&fit=max)
+Apr 9, 2024![](https://assets.claude.com/f64256e2de5dd725172ae743e9dd3de6ed3357c7.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring the persuasiveness of language models](https://www.anthropic.com/research/measuring-model-persuasiveness)
 
-Dec 7, 2023![](https://assets.claude.com/e86f208173949d714f925e3b73dcc573ed2288b5.jpg?w=1080&q=75&fm=webp&fit=max)
+Dec 7, 2023![](https://assets.claude.com/e86f208173949d714f925e3b73dcc573ed2288b5.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Evaluating and mitigating discrimination in language model decisions](https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions)
 
-See more
+Oct 17, 2023![](https://assets.claude.com/3bc856f5bc59a83b43ec8856230b6a58ff176803.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Collective Constitutional AI: Aligning a language model with public input](https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input)
+
+Oct 4, 2023![](https://assets.claude.com/45edbf55189e62f68351df3f6dcd1c0829448dbd.png?w=2560&q=70&fm=webp&fit=max)
+
+### [Challenges in evaluating AI systems](https://www.anthropic.com/research/evaluating-ai-systems)
+
+Jun 29, 2023![](https://assets.claude.com/c13ecabbfa372448b6ca28d04d13e0ea00e759fc.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Towards measuring the representation of subjective global opinions in language models](https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models)
+
+Feb 15, 2023![](https://assets.claude.com/5757e62ce51c2d5fb468856fe6a0737ad9680cf6.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [The capacity for moral self-correction in large language models](https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models)
+
+Aug 22, 2022![](https://assets.claude.com/c135e22871054c19266e41d78ccead3168eebfc0.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Red teaming language models to reduce harms: methods, scaling behaviors, and lessons learned](https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned)
+
+Feb 15, 2022![](https://assets.claude.com/d16c251a11dfe3baabf211dccbe2cf0f96b01420.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Predictability and Surprise in Large Generative Models](https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models)
 
 ## Explore work from other teams
 
@@ -173,7 +176,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-38 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -185,13 +188,13 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Science](https://www.anthropic.com/science)
 
-20 posts
+21 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-30 posts
+24 posts
 
 Studies how AI affects people, both individually and collectively.
 
@@ -215,7 +218,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-38 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -227,12 +230,12 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Science](https://www.anthropic.com/science)
 
-20 posts
+21 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-30 posts
+24 posts
 
 Studies how AI affects people, both individually and collectively.

@@ -2,7 +2,7 @@
 
 [Read Transformer Circuits](https://transformer-circuits.pub/2024/features-as-classifiers/index.html)
 
-![Using dictionary learning features as classifiers](https://assets.claude.com/7b4f46c7e04db69e2c5ffce79b62f669bae7578b.jpg?w=1920&q=75&fm=webp&fit=max)
+![Using dictionary learning features as classifiers](https://assets.claude.com/7b4f46c7e04db69e2c5ffce79b62f669bae7578b.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 16, 2024

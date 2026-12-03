@@ -52,27 +52,29 @@ Explore our [docs (opens in new tab)](https://platform.claude.com/docs/en/manage
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 24, 2026
+[ArticleDec 2, 2026
 
-### Turn artifacts into Mac and Windows apps
+### New ways to build with Claude on AWS
 
-Open the artifacts you use every day like any other app, and let them do more on your computer
+Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
 
-Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24, 2026
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleDec 2, 2026
 
-### MCP servers can now ship skills, run tasks, and more with Claude
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[ArticleNov 23, 2026
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[ArticleNov 23, 2026
+### Run Claude on premises via AWS AI Factories
 
-### Introducing Claude Ship
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
 
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
 
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
+### Claude projects are now in beta on Team and Enterprise plans
+
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
 ## Transform how your organization operates with Claude
 

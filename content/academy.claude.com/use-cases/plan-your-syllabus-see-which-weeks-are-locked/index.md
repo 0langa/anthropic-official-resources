@@ -42,7 +42,7 @@ Previous syllabusPDF
 
 Claude draws the course as a graph — locked weeks in one color, movable weeks in another. Click any topic and a panel shows what comes before it, what it unlocks, and how the major textbooks handle that same spot in the sequence. You get a second opinion on each ordering choice.
 
-![Claude's response with a dependency map of a 10-week Intro to Macroeconomics syllabus: weeks laid out by tier with arrows between topics like Supply & demand, GDP & national income, Unemployment, Savings & investment, Aggregate demand, Aggregate supply, and AD-AS equilibrium, each tagged locked, moderate, or flexible, with an expanded panel for AD-AS equilibrium listing its prerequisites and how Mankiw and Blanchard sequence it](https://academy.claude.com/assets/v1/syllabus-dependency-map-oqub48dw.png)
+![Claude's response with a dependency map of a 10-week Intro to Macroeconomics syllabus: weeks laid out by tier with arrows between topics like Supply & demand, GDP & national income, Unemployment, Savings & investment, Aggregate demand, Aggregate supply, and AD-AS equilibrium, each tagged locked, moderate, or flexible, with an expanded panel for AD-AS equilibrium listing its prerequisites and how Mankiw and Blanchard sequence it](https://academy.claude.com/assets/media/7c6289c9f89342ea95317129586820cd6d7e0973485caca1001dbe9bdfac2262.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/plan-your-syllabus-see-which-weeks-are-locked)
 

@@ -36,7 +36,7 @@ Nothing to upload.
 
 Claude hands you an empty canvas. You click to place points, drag to break things, watch the line respond. Placing the outlier yourself and watching the line pull toward it is what makes the squared-distance weighting click — you've read that big misses count more, and now you can see the counting happen. The influence toggle draws a halo around whichever point the fit depends on most, which is a different question from how far off the point is. Drag one to the edge and the halo grows even when the point sits right on the line.
 
-![Claude's response with an interactive regression canvas: a scatter plot with draggable points, slope, intercept, and R² readouts, toggles for residuals and influence, and an outlier labeled 'drag me'](https://academy.claude.com/assets/v1/regression-canvas-iir2n6w7.png)
+![Claude's response with an interactive regression canvas: a scatter plot with draggable points, slope, intercept, and R² readouts, toggles for residuals and influence, and an outlier labeled 'drag me'](https://academy.claude.com/assets/media/b424ff9058316e9e2a06757c4868ae9e7e4faad61a90f844fc2985c00394b9b1.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/apply-a-formula-as-you-learn-it-in-chat-with-claude)
 

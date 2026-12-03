@@ -73,7 +73,7 @@ You can ask [Analytics chat(opens in new tab)](https://support.claude.com/en/art
 
 ### After your members move: the unified Claude line[](https://academy.claude.com/tutorials/claude-enterprise-spend-controls)
 
-Everything above works with the data you have today, and it keeps working after the move, with a few changes to know about. Once a member has unified Claude, most of their chat and Cowork usage is reported on its own line, `Chat and Cowork unified`. In Analytics, the cards for connectors and skills don't include that line yet. How usage is counted or billed does not change. Keep this in mind when you compare spend before and after. For more on how unified Claude usage is reported, see [Set up and manage the new unified Claude experience for your Enterprise organization(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization).
+Everything above works with the data you have today, and it keeps working after the move, with a few changes to know about. Once a member has unified Claude, their chat and Cowork usage is reported on its own line, `Chat and Cowork unified`. In Analytics, the cards for connectors and skills don't include that line. How usage is counted or billed does not change. Keep this in mind when you compare spend before and after. For more on how unified Claude usage is reported, see [Set up and manage the new unified Claude experience for your Enterprise organization(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization).
 
 ### Going further: combining sources[](https://academy.claude.com/tutorials/claude-enterprise-spend-controls)
 

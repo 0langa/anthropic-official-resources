@@ -2,7 +2,7 @@
 
 # AI for Science expands to foundations and research institutions
 
-![AI for Science expands to foundations and research institutions](https://assets.claude.com/904110e8f07a85310dc0ff53da796e740348466b.jpg?w=1920&q=75&fm=webp&fit=max)
+![AI for Science expands to foundations and research institutions](https://assets.claude.com/904110e8f07a85310dc0ff53da796e740348466b.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 28, 2026

@@ -10,7 +10,7 @@ This feature works with repositories you may not have on your local machine. You
 
 Cloud sessions enable asynchronous development workflows. In a local session in your terminal or editor, you typically work synchronously: you make a request, wait for Claude to respond, review the changes, then make another request. Synchronous work like this gives you fine-grained control but requires your attention throughout the process. A cloud session handles this differently: you can assign a larger task, let Claude work independently, and return later to review the completed work.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1786446157/07ec74cd46317f8278083a317841/6448f3ee-c6df-4417-8a13-90d8c2ca3d55?expires=1796055300&amp;signature=de7bdcf977465c1db26bffee6dad9cf039aa8b78d92824560872306304f7a0a7&amp;req=dScvEM16m4BaXvMW1HO4zR8%2BAVWAR5h17XrRA1YwWGsRkm7g9I%2FttTX2ub%2Be%0AIYZxPpF4EfrDPy9K268%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1786446157/07ec74cd46317f8278083a317841/6448f3ee-c6df-4417-8a13-90d8c2ca3d55?expires=1796274000&amp;signature=31dfa0a63dc3822561a4b844c1655dedacd639d116277e322c8a448d0c6cf9c4&amp;req=dScvEM16m4BaXvMW1HO4zR8%2BAVWCRZl27XrRA1YwWGsJNY6Hia9v5SJu%2BmV3%0AgwyN6o87DZuXcEyj8AI%3D%0A)
 
 You can also run multiple tasks in parallel. Since each task runs in its own isolated environment, you can have Claude working on several different issues or repositories simultaneously. Each task proceeds independently and creates its own pull request when complete. More than one task can work on the same repository at the same time.
 
@@ -20,13 +20,13 @@ You can also run multiple tasks in parallel. Since each task runs in its own iso
 
 When you start a cloud session, Claude Code creates an isolated virtual machine for your work. Your GitHub repository is cloned into this environment, which comes pre-configured with common development tools and language ecosystems.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1786446158/c092f1383826cb871493f74169d4/97b7cb98-5da2-438e-a920-e170b8b9790e?expires=1796055300&amp;signature=6c937fc212f6d939f3873c59259a9e2231bf8423e13414e1b7b08a868a9d9272&amp;req=dScvEM16m4BaUfMW1HO4zcR0rJA0iuzD7DtpMiX%2FBYkULTE1bFivi7gsP7ke%0ApjpbdimKM7ub%2BqxtSJE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1786446158/c092f1383826cb871493f74169d4/97b7cb98-5da2-438e-a920-e170b8b9790e?expires=1796274000&amp;signature=4e86cacdccf4eba8235af0f70426b535b38643273bfd58cf4aea3e66c1c6cfb4&amp;req=dScvEM16m4BaUfMW1HO4zcR0rJA2iO3A7DtpMiX%2FBYlycyV%2FWtiUBnbnKILf%0Aq%2FajXk53fTpbN5Xe%2FE4%3D%0A)
 
 Claude prepares the environment by running any setup commands you've defined in your repository's configuration. This includes installing dependencies, setting up databases, or running other initialization steps your project needs. If your task requires network access, maybe to install packages or fetch data, you can configure the level of internet access the environment has.
 
 Once the environment is ready, Claude begins working on your task. Claude reads your code, makes changes, writes tests, and runs commands to verify the work. You can monitor progress and provide guidance through the web interface if needed.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1786446156/83ecf0a5b98eddc9ffc9694c50f7/353589ce-b678-441d-8909-71b45fa2d065?expires=1796055300&amp;signature=ba8015cf41804a78fb3f3125581ed62ed6284dd0528487692a5b3f711075f497&amp;req=dScvEM16m4BaX%2FMW1HO4zVbcTWWD5sHNUQl3YqgIJdYlLKly7mlVFfOUNURm%0Asofs041ajFdSsBtpabg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1786446156/83ecf0a5b98eddc9ffc9694c50f7/353589ce-b678-441d-8909-71b45fa2d065?expires=1796274000&amp;signature=0841e6e94290713451a3ad409ec675e2b77fbd16e5652ffa778eb14f5dc3d01e&amp;req=dScvEM16m4BaX%2FMW1HO4zVbcTWWB5MDOUQl3YqgIJdbkkRnD6%2FooOEdEwZek%0A9zR8O3ihay0DNM7FEfk%3D%0A)
 
 When Claude completes the task, it pushes the changes to a new branch in your GitHub repository. You receive a notification and can review the changes, then create a pull request directly from the interface. The pull request includes all of Claude's work, ready for your review and any additional changes you want to make.
 

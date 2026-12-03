@@ -2,7 +2,7 @@
 
 # **Preparing for AI’s economic impact:**exploring policy responses
 
-![Preparing for AI’s economic impact: exploring policy responses](https://assets.claude.com/508cf52d34cae5c3e84982423e5034e930c2609b.jpg?w=1920&q=75&fm=webp&fit=max)
+![Preparing for AI’s economic impact: exploring policy responses](https://assets.claude.com/508cf52d34cae5c3e84982423e5034e930c2609b.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Oct 14, 2025

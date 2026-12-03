@@ -32,7 +32,7 @@ Our newest model, Claude Opus 4.5, is available today. It’s intelligent, effic
 
 Claude Opus 4.5 is state-of-the-art on tests of real-world software engineering:
 
-![Chart comparing frontier models on SWE-bench Verified where Opus 4.5 scores highest](https://assets.claude.com/7022a87aeb6eab1458d68412bc927306224ea9eb.png?w=3840&q=75&fm=webp&fit=max)
+![Chart comparing frontier models on SWE-bench Verified where Opus 4.5 scores highest](https://assets.claude.com/7022a87aeb6eab1458d68412bc927306224ea9eb.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.5 is available today on our apps, our API, and on all three major cloud platforms. If you’re a developer, simply use `claude-opus-4-5-20251101` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview). Pricing is now $5/$25 per million tokens—making Opus-level capabilities accessible to even more users, teams, and enterprises.
 
@@ -44,7 +44,7 @@ As our Anthropic colleagues tested the model before release, we heard remarkably
 
 Many of our customers with early access have had similar experiences. Here are some examples of what they told us:
 
-![Jeff Wang logo](https://assets.claude.com/8af2d4a37b63b97252501fecb235fe3b55a1efad.svg)
+![Windsurf logo](https://assets.claude.com/8af2d4a37b63b97252501fecb235fe3b55a1efad.svg)
 
 > “Opus models have always been “the real SOTA” but have been cost prohibitive in the past. Claude Opus 4.5 is now at a price point where it can be your go-to model for most tasks. It’s the clear winner and exhibits the best frontier task planning and tool calling we’ve seen yet.”
 
@@ -52,7 +52,7 @@ Jeff Wang
 
 CEO
 
-![Mario Rodriguez logo](https://assets.claude.com/a8b374be6b1bb1e4331861b6ef4ffb4f860e266b.svg)
+![GitHub logo](https://assets.claude.com/a8b374be6b1bb1e4331861b6ef4ffb4f860e266b.svg)
 
 > “Claude Opus 4.5 delivers high-quality code and excels at powering heavy-duty agentic workflows with GitHub Copilot. Early testing shows it surpasses internal coding benchmarks while cutting token usage in half, and is especially well-suited for tasks like code migration and code refactoring.”
 
@@ -60,7 +60,7 @@ Mario Rodriguez
 
 Chief Product Officer
 
-![Michele Catasta logo](https://assets.claude.com/c9720e7571a7ad3432d77454dd5d7024b6299df0.svg)
+![Replit logo](https://assets.claude.com/c9720e7571a7ad3432d77454dd5d7024b6299df0.svg)
 
 > “Claude Opus 4.5 beats Sonnet 4.5 and competition on our internal benchmarks, using fewer tokens to solve the same problems. At scale, that efficiency compounds.”
 
@@ -68,7 +68,7 @@ Michele Catasta
 
 President
 
-![Fabian Hedin logo](https://assets.claude.com/724e73da14547d5907239026434a56e08be649fb.svg)
+![Lovable logo](https://assets.claude.com/0eb54af78f471540004bbb43ae3a68b8a26e9930.svg)
 
 > “Claude Opus 4.5 delivers frontier reasoning within Lovable's chat mode, where users plan and iterate on projects. Its reasoning depth transforms planning—and great planning makes code generation even better.”
 
@@ -76,7 +76,7 @@ Fabian Hedin
 
 CTO & Co-founder
 
-![Zach Lloyd logo](https://assets.claude.com/87945ed51cbb24e52b1d71a6d018cd0fa5bd775a.svg)
+![Warp logo](https://assets.claude.com/87945ed51cbb24e52b1d71a6d018cd0fa5bd775a.svg)
 
 > “Claude Opus 4.5 excels at long-horizon, autonomous tasks, especially those that require sustained reasoning and multi-step execution. In our evaluations it handled complex workflows with fewer dead-ends. On Terminal Bench it delivered a 15% improvement over Sonnet 4.5, a meaningful gain that becomes especially clear when using Warp’s Planning Mode.”
 
@@ -84,7 +84,7 @@ Zach Lloyd
 
 Founder & CEO
 
-![Kay Zhu logo](https://assets.claude.com/02ed0a5e166abbed936c1703424f9614d4a038f6.svg)
+![Genspark logo](https://assets.claude.com/02ed0a5e166abbed936c1703424f9614d4a038f6.svg)
 
 > “Claude Opus 4.5 achieved state-of-the-art results for complex enterprise tasks on our benchmarks, outperforming previous models on multi-step reasoning tasks that combine information retrieval, tool use, and deep analysis.”
 
@@ -92,7 +92,7 @@ Kay Zhu
 
 CTO
 
-![Scott Wu logo](https://assets.claude.com/cd06ed7f01af497d255eaf697fba661756302d9f.svg)
+![Cognition logo](https://assets.claude.com/cd06ed7f01af497d255eaf697fba661756302d9f.svg)
 
 > “Claude Opus 4.5 delivers measurable gains where it matters most: stronger results on our hardest evaluations and consistent performance through 30-minute autonomous coding sessions.”
 
@@ -100,7 +100,7 @@ Scott Wu
 
 CEO
 
-![Yusuke Kaji logo](https://assets.claude.com/c85b6c1fcbc7a53bf76894928b32d83c5564c4b3.svg)
+![Rakuten logo](https://assets.claude.com/c85b6c1fcbc7a53bf76894928b32d83c5564c4b3.svg)
 
 > “Claude Opus 4.5 represents a breakthrough in self-improving AI agents. For automation of office tasks, our agents were able to autonomously refine their own capabilities—achieving peak performance in 4 iterations while other models couldn’t match that quality after 10. They also demonstrated the ability to learn from experience across technical tasks, storing insights and applying them later.”
 
@@ -108,7 +108,7 @@ Yusuke Kaji
 
 General Manager of AI for Business
 
-![Michael Truell logo](https://assets.claude.com/62424b5d85da8dcda763e6658130ada284c72ca4.svg)
+![Cursor logo](https://assets.claude.com/62424b5d85da8dcda763e6658130ada284c72ca4.svg)
 
 > “Claude Opus 4.5 is a notable improvement over the prior Claude models inside Cursor, with improved pricing and intelligence on difficult coding tasks.”
 
@@ -116,7 +116,7 @@ Michael Truell
 
 CEO & Co-founder
 
-![Eno Reyes logo](https://assets.claude.com/3beb0fbe265e55d504519705101a22223fe93703.svg)
+![Factory logo](https://assets.claude.com/3beb0fbe265e55d504519705101a22223fe93703.svg)
 
 > “Claude Opus 4.5 is yet another example of Anthropic pushing the frontier of general intelligence. It performs exceedingly well across difficult coding tasks, showcasing long-term goal-directed behavior.”
 
@@ -124,7 +124,7 @@ Eno Reyes
 
 CTO & Co-founder
 
-![Paulo Arruda logo](https://assets.claude.com/374325c11fb2208b35ab6c39dc60b1b95b30dd2c.svg)
+![Shopify logo](https://assets.claude.com/374325c11fb2208b35ab6c39dc60b1b95b30dd2c.svg)
 
 > “Claude Opus 4.5 delivered an impressive refactor spanning two codebases and three coordinated agents. It was very thorough, helping develop a robust plan, handling the details and fixing tests. A clear step forward from Sonnet 4.5.”
 
@@ -132,7 +132,7 @@ Paulo Arruda
 
 Staff Engineer, AI Productivity
 
-![Sean Ward logo](https://assets.claude.com/8c9a75c0281646457beabee660b23258c610671f.svg)
+![iGent logo](https://assets.claude.com/8c9a75c0281646457beabee660b23258c610671f.svg)
 
 > “Claude Opus 4.5 handles long-horizon coding tasks more efficiently than any model we’ve tested. It achieves higher pass rates on held-out tests while using up to 65% fewer tokens, giving developers real cost control without sacrificing quality.”
 
@@ -140,7 +140,7 @@ Sean Ward
 
 CEO & Co-founder
 
-![Sarah Sachs logo](https://assets.claude.com/f6a684063e7cccf82751b2921ff38a6d5cbc6ef8.svg)
+![Notion logo](https://assets.claude.com/f6a684063e7cccf82751b2921ff38a6d5cbc6ef8.svg)
 
 > “We’ve found that Opus 4.5 excels at interpreting what users actually want, producing shareable content on the first try. Combined with its speed, token efficiency, and surprisingly low cost, it’s the first time we’re making Opus available in Notion Agent.”
 
@@ -148,7 +148,7 @@ Sarah Sachs
 
 AI Lead Engineer
 
-![Djay Lee logo](https://assets.claude.com/3ceabec92b88de59c13fccd6e5d14a440f3e5a7f.svg)
+![wrtn logo](https://assets.claude.com/3ceabec92b88de59c13fccd6e5d14a440f3e5a7f.svg)
 
 > “Claude Opus 4.5 excels at long-context storytelling, generating 10-15 page chapters with strong organization and consistency. It's unlocked use cases we couldn't reliably deliver before.”
 
@@ -156,7 +156,7 @@ Djay Lee
 
 CPO & Co-founder
 
-![Nico Christie logo](https://assets.claude.com/d7be9db28564ebd6a8e5241d3d4e34a031775e96.svg)
+![Shortcut logo](https://assets.claude.com/d7be9db28564ebd6a8e5241d3d4e34a031775e96.svg)
 
 > “Claude Opus 4.5 sets a new standard for Excel automation and financial modeling. Accuracy on our internal evals improved 20%, efficiency rose 15%, and complex tasks that once seemed out of reach became achievable.”
 
@@ -164,7 +164,7 @@ Nico Christie
 
 Co-founder
 
-![Madhav Jha logo](https://assets.claude.com/eb62ad5aab1cdfd7c9ddc3adb88f74e886060785.svg)
+![Emergent logo](https://assets.claude.com/eb62ad5aab1cdfd7c9ddc3adb88f74e886060785.svg)
 
 > “Claude Opus 4.5 is the only model that nails some of our hardest 3D visualizations. Polished design, tasteful UX, and excellent planning & orchestration - all with more efficient token usage. Tasks that took previous models 2 hours now take thirty minutes.”
 
@@ -172,7 +172,7 @@ Madhav Jha
 
 CTO
 
-![David Loker logo](https://assets.claude.com/f3a8f51a7cb7298ec517369041d07e7d7a469a50.svg)
+![CodeRabbit logo](https://assets.claude.com/f3a8f51a7cb7298ec517369041d07e7d7a469a50.svg)
 
 > “Claude Opus 4.5 catches more issues in code reviews without sacrificing precision. For production code review at scale, that reliability matters.”
 
@@ -180,7 +180,7 @@ David Loker
 
 Director of AI
 
-![Andrew Zakonov logo](https://assets.claude.com/0a460fe232e62df68b5293a1e464968a15266532.svg)
+![JetBrains logo](https://assets.claude.com/0a460fe232e62df68b5293a1e464968a15266532.svg)
 
 > “Based on testing with Junie, our coding agent, Claude Opus 4.5 outperforms Sonnet 4.5 across all benchmarks. It requires fewer steps to solve tasks and uses fewer tokens as a result. This indicates that the new model is more precise and follows instructions more effectively — a direction we’re very excited about.”
 
@@ -188,7 +188,7 @@ Andrew Zakonov
 
 VP of Business, Junie & Kineto
 
-![AJ Orbach logo](https://assets.claude.com/c3a4b3d467e3ce4ed6b7efb58e4e7f2347a7bb1e.svg)
+![Triple Whale logo](https://assets.claude.com/c3a4b3d467e3ce4ed6b7efb58e4e7f2347a7bb1e.svg)
 
 > “The effort parameter is brilliant. Claude Opus 4.5 feels dynamic rather than overthinking, and at lower effort delivers the same quality we need while being dramatically more efficient. That control is exactly what our SQL workflows demand.”
 
@@ -196,7 +196,7 @@ AJ Orbach
 
 CEO & Co-founder
 
-![Nicholas Charriere logo](https://assets.claude.com/7ee89d31f14d35777f50f7cd27e2ac465e8bffce.png?w=1920&q=75&fm=webp&fit=max)
+![Mocha logo](https://assets.claude.com/7ee89d31f14d35777f50f7cd27e2ac465e8bffce.png?w=256&q=70&fm=webp&fit=max)
 
 > “We’re seeing 50% to 75% reductions in both tool calling errors and build/lint errors with Claude Opus 4.5. It consistently finishes complex tasks in fewer iterations with more reliable execution.”
 
@@ -204,7 +204,7 @@ Nicholas Charriere
 
 Founder & CEO
 
-![Quinn Slack logo](https://assets.claude.com/ac76ee04530cdd2eb497a25d208137a399ec9629.svg)
+![Sourcegraph logo](https://assets.claude.com/ac76ee04530cdd2eb497a25d208137a399ec9629.svg)
 
 > “Claude Opus 4.5 is smooth, with none of the rough edges we've seen from other frontier models. The speed improvements are remarkable.”
 
@@ -226,23 +226,23 @@ The take-home test is designed to assess technical ability and judgment under ti
 
 Software engineering isn’t the only area on which Claude Opus 4.5 has improved. Capabilities are higher across the board—Opus 4.5 has better vision, reasoning, and mathematics skills than its predecessors, and it is state-of-the-art in many domains:[2](https://www.anthropic.com/news/claude-opus-4-5)
 
-![Comparison table showing frontier model performance across popular benchmarks](https://assets.claude.com/09de095098bf5eb5c64945a5a08938198ac25196.png?w=3840&q=75&fm=webp&fit=max)
+![Comparison table showing frontier model performance across popular benchmarks](https://assets.claude.com/09de095098bf5eb5c64945a5a08938198ac25196.png?w=2560&q=70&fm=webp&fit=max)
 
 SWE-bench MultilingualAider PolyglotBrowseComp-PlusVending-Bench
 
-![](https://assets.claude.com/c8852ce850bf63ef8225a261f39e717453a9f128.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/c8852ce850bf63ef8225a261f39e717453a9f128.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.5 writes better code, leading across 7 out of 8 programming languages on SWE-bench Multilingual.
 
-![](https://assets.claude.com/e42d6b0db866320caa34b57152fcc32dbbcdc4e0.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/e42d6b0db866320caa34b57152fcc32dbbcdc4e0.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.5 can solve challenging coding problems with ease with a 10.6% jump over Sonnet 4.5 on Aider Polyglot.
 
-![](https://assets.claude.com/4972c49fa4cbb088b9ce077c3f16245bd3425368.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/4972c49fa4cbb088b9ce077c3f16245bd3425368.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.5 improves on frontier agentic search with a significant jump on BrowseComp-Plus.
 
-![](https://assets.claude.com/b0dfeda51ab1d939a45b80faccfe896f4b1d2e46.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/b0dfeda51ab1d939a45b80faccfe896f4b1d2e46.png?w=2560&q=70&fm=webp&fit=max)
 
 Opus 4.5 stays on track over the long haul earning 29% more than Sonnet 4.5 on Vending-Bench.
 
@@ -276,13 +276,13 @@ In other contexts, finding clever paths around intended constraints could count 
 
 As we state in our [system card](https://www.anthropic.com/claude-opus-4-5-system-card), Claude Opus 4.5 is the most robustly aligned model we have released to date and, we suspect, the best-aligned frontier model by any developer. It continues our trend towards safer and more secure models:
 
-![](https://assets.claude.com/d20daa7dc0e8fbd3fce3bcb0107c00992d12bb59.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/d20daa7dc0e8fbd3fce3bcb0107c00992d12bb59.png?w=2560&q=70&fm=webp&fit=max)
 
 In our evaluation, “concerning behavior” scores measure a very wide range of misaligned behavior, including both cooperation with human misuse and undesirable actions that the model takes at its own initiative [3].
 
 Our customers often use Claude for critical tasks. They want to be assured that, in the face of malicious attacks by hackers and cybercriminals, Claude has the training and the “street smarts” to avoid trouble. With Opus 4.5, we’ve made substantial progress in robustness against prompt injection attacks, which smuggle in deceptive instructions to fool the model into harmful behavior. Opus 4.5 is harder to trick with prompt injection than any other frontier model in the industry:
 
-![](https://assets.claude.com/ec661234f9fc762a1ff7d54be956c62ae43ee7f5.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/ec661234f9fc762a1ff7d54be956c62ae43ee7f5.png?w=2560&q=70&fm=webp&fit=max)
 
 Note that this benchmark includes only very strong prompt injection attacks. It was developed and run by [Gray Swan](https://www.grayswan.ai/).
 
@@ -296,11 +296,11 @@ But different tasks call for different tradeoffs. Sometimes developers want a mo
 
 Set to a medium effort level, Opus 4.5 matches Sonnet 4.5’s best score on SWE-bench Verified, but uses 76% fewer output tokens. At its highest effort level, Opus 4.5 exceeds Sonnet 4.5 performance by 4.3 percentage points—while using 48% fewer tokens.
 
-![](https://assets.claude.com/de8c1e205f0d46298dc6fc6082b8fe706566dbaa.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/de8c1e205f0d46298dc6fc6082b8fe706566dbaa.png?w=2560&q=70&fm=webp&fit=max)
 
 With [effort control](https://platform.claude.com/docs/en/build-with-claude/effort), [context compaction](https://platform.claude.com/docs/en/build-with-claude/context-editing), and [advanced tool use](https://www.anthropic.com/engineering/advanced-tool-use), Claude Opus 4.5 runs longer, does more, and requires less intervention.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F2MJDdzSXL74%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F2MJDdzSXL74%2Fsddefault.jpg&w=2560&q=75)
 
 Our [context management](https://platform.claude.com/docs/en/build-with-claude/context-editing) and [memory capabilities](https://platform.claude.com/docs/en/build-with-claude/context-editing) can dramatically boost performance on agentic tasks. Opus 4.5 is also very effective at managing a team of subagents, enabling the construction of complex, well-coordinated multi-agent systems. In our testing, the combination of all these techniques boosted Opus 4.5’s performance on a deep research evaluation by almost 15 percentage points[4](https://www.anthropic.com/news/claude-opus-4-5).
 
@@ -310,13 +310,13 @@ We’re making our Developer Platform more composable over time. We want to give
 
 Products like Claude Code show what’s possible when the kinds of upgrades we’ve made to the Claude Developer Platform come together. Claude Code gains two upgrades with Opus 4.5. Plan Mode now builds more precise plans and executes more thoroughly—Claude asks clarifying questions upfront, then builds a user-editable plan.md file before executing.
 
-Claude Code is also now [available in our desktop app](https://claude.ai/redirect/website.v1.018530db-cbff-452d-89d3-f2caf55e5701/download), letting you run multiple local and remote sessions in parallel: perhaps one agent fixes bugs, another researches GitHub, and a third updates docs.
+Claude Code is also now [available in our desktop app](https://claude.ai/redirect/website.v1.bc9cf382-4df3-437a-b62c-929651eb40ca/download), letting you run multiple local and remote sessions in parallel: perhaps one agent fixes bugs, another researches GitHub, and a third updates docs.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzrcCS9oHjtI%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzrcCS9oHjtI%2Fsddefault.jpg&w=2560&q=75)
 
-For [Claude app](https://www.claude.com/product/overview) users, long conversations no longer hit a wall—Claude automatically summarizes earlier context as needed, so you can keep the chat going. [Claude for Chrome](https://claude.ai/redirect/website.v1.018530db-cbff-452d-89d3-f2caf55e5701/chrome), which lets Claude handle tasks across your browser tabs, is now available to all Max users. We announced [Claude for Excel](https://www.claude.com/claude-for-excel) in October, and as of today we've expanded beta access to all Max, Team, and Enterprise users. Each of these updates takes advantage of Claude Opus 4.5’s market-leading performance in using computers, spreadsheets, and handling long-running tasks.
+For [Claude app](https://www.claude.com/product/overview) users, long conversations no longer hit a wall—Claude automatically summarizes earlier context as needed, so you can keep the chat going. [Claude for Chrome](https://claude.ai/redirect/website.v1.bc9cf382-4df3-437a-b62c-929651eb40ca/chrome), which lets Claude handle tasks across your browser tabs, is now available to all Max users. We announced [Claude for Excel](https://www.claude.com/claude-for-excel) in October, and as of today we've expanded beta access to all Max, Team, and Enterprise users. Each of these updates takes advantage of Claude Opus 4.5’s market-leading performance in using computers, spreadsheets, and handling long-running tasks.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FLpGpwhORWr0%2Fsddefault.jpg&w=3840&q=75)
+![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FLpGpwhORWr0%2Fsddefault.jpg&w=2560&q=75)
 
 For Claude and Claude Code users with access to Opus 4.5, we’ve removed Opus-specific caps. For Max and Team Premium users, we’ve increased overall usage limits, meaning you’ll have roughly the same number of Opus tokens as you previously had with Sonnet. We’re updating usage limits to make sure you’re able to use Opus 4.5 for daily work. These limits are specific to Opus 4.5. As future models surpass it, we expect to update limits as needed.
 

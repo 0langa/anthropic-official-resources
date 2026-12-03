@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-zernvaqe.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dwsv9rpk.png)
 
-![Workflow Improvement Assessment artifact — a multi-step form with 9 numbered sections (Workflow Identification through Additional Context), a progress bar, and fill-in fields for workflow name, owning department, and people involved](https://academy.claude.com/assets/v1/workflow-improvement-planner-gq1j3keu.png)[Open artifact](https://claude.ai/public/artifacts/77610fec-9e07-4abb-a204-46df4dbdc988)
+![Workflow Improvement Assessment artifact — a multi-step form with 9 numbered sections (Workflow Identification through Additional Context), a progress bar, and fill-in fields for workflow name, owning department, and people involved](https://academy.claude.com/assets/media/242bd30f2170b822edfb0a2b4f5735adbe310719e0cea3664fd0beb103775b0b.png)[Open artifact](https://claude.ai/public/artifacts/77610fec-9e07-4abb-a204-46df4dbdc988)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/workflow-improvement-planner)
 

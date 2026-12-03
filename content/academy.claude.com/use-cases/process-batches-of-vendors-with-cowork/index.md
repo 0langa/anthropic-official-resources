@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-fs8n0rwn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dddrlr2v.png)
 
-![Process batches of vendors with Claude result](https://academy.claude.com/assets/v1/process-batches-of-vendors-with-cowork-dcw2eowd.png)
+![Process batches of vendors with Claude result](https://academy.claude.com/assets/media/41c9f3bf73dc507a6b3f802b13a2373ca137f98309e0ae3273dcc42a076d3857.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/process-batches-of-vendors-with-cowork)
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-nopkb6rc.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-is78zafq.png)
 
-![Evaluate a company from the science to the balance sheet result](https://academy.claude.com/assets/v1/evaluate-a-company-from-the-science-to-the-balance-sheet-56l1xsie.png)[Open artifact](https://claude.ai/public/artifacts/6b7948e9-f7fd-4c48-960a-b0b490b99b16)
+![Evaluate a company from the science to the balance sheet result](https://academy.claude.com/assets/media/57b7461e939ccfb081e7a077014c9167b8716e912d4eeba49fb666a11b04642a.png)[Open artifact](https://claude.ai/public/artifacts/6b7948e9-f7fd-4c48-960a-b0b490b99b16)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet)
 

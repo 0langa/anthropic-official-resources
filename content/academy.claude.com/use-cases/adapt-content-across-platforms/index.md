@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-jiiwmich.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kfwebxwg.png)
 
-![Adapt content across platforms result](https://academy.claude.com/assets/v1/adapt-content-across-platforms-okh99dmm.png)[Open artifact](https://claude.ai/public/artifacts/cf6f9f54-74a7-45cc-942a-2dba44fbfa3b)
+![Adapt content across platforms result](https://academy.claude.com/assets/media/a5ba0dfdcd54a9832e9c7cbf5e24820e50512f7153f30e8100075515521a7e08.png)[Open artifact](https://claude.ai/public/artifacts/cf6f9f54-74a7-45cc-942a-2dba44fbfa3b)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/adapt-content-across-platforms)
 

@@ -34,7 +34,7 @@ APSM
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 3, 11:20 AM PT
+[Upcoming · Dec 3, 11:30 AM PT
 
 ### Engineers, agents, and Black Friday: what Shopify learned at peak 
 
@@ -42,7 +42,7 @@ Shopify's Farhan Thawar on how engineers and AI agents prepared the platform for
 
 FT
 
-·Upcoming·Dec 3·11:20 AM PT
+·Upcoming·Dec 3·11:30 AM PT
 
  (opens in new tab)](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[Upcoming · Dec 8, 9:00 AM PT
 
@@ -58,11 +58,29 @@ CTCCMC
 
 ### How Anthropic secures its agents 
 
-How Anthropic stacks model safeguards, controls, and monitoring to contain overreach, hijacking, and misuse in your own agents.
+How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
 
 ·Upcoming·Dec 9·10:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
+ (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Upcoming · Dec 14, 8:30 AM PT
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex 
+
+A hands-on 101 workshop on Claude Security: see how it finds and tracks vulnerabilities, then build a triage workflow you can use the next day.
+
+·Upcoming·Dec 14·8:30 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Upcoming · Dec 17, 10:00 AM PT
+
+### From Claude Code to an AI-native SDLC 
+
+The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
+
+LCRK
+
+·Upcoming·Dec 17·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
 
 ## On demand
 
@@ -98,7 +116,17 @@ MW
 
 ·Recording·Nov 12
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)[Recording · Nov 10
+ (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)[Recording · Nov 12
+
+### Claude in Microsoft Foundry: control the cost, prove the value 
+
+Lower the cost of your Claude workloads in Microsoft Foundry, keep spend visible with gateways and controls, and prove ROI.
+
+AWASAV
+
+·Recording·Nov 12
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value)[Recording · Nov 10
 
 ### Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy 
 
@@ -148,14 +176,4 @@ SMAR
 
 ·Recording·Oct 21
 
- (opens in new tab)](https://claude.com/resources/webinars/tokenomics-on-aws-control-and-optimize-your-claude-spend)[Recording · Oct 20
-
-### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered 
-
-The security and compliance answers wealth firms need before connecting Cowork to your CRM, custodian and portfolio systems.
-
-DF
-
-·Recording·Oct 20
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-financial-advisors-cowork-security-qa)
+ (opens in new tab)](https://claude.com/resources/webinars/tokenomics-on-aws-control-and-optimize-your-claude-spend)

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-nbb5909g.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dixev1s8.png)
 
-![Create a company newsletter result](https://academy.claude.com/assets/v1/create-a-company-newsletter-okvleal3.png)[Open artifact](https://claude.ai/public/artifacts/5c2b5a3f-69ac-4b56-b54e-9cf60dca5bc7)
+![Create a company newsletter result](https://academy.claude.com/assets/media/009a22f4cf304dbbf1140bfbd314505a474578be0797cc8cf410044d84644c68.png)[Open artifact](https://claude.ai/public/artifacts/5c2b5a3f-69ac-4b56-b54e-9cf60dca5bc7)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-a-company-newsletter)
 

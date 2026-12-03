@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-nqyf55m6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ju4mx93c.png)
 
-![Organize files across your desktop result](https://academy.claude.com/assets/v1/organize-files-by-whats-in-them-iaux70mt.png)
+![Organize files across your desktop result](https://academy.claude.com/assets/media/8d4775b4e4a31c64b3875408be65e45023cc5370cbce8fa71d527b664b7cb0b6.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/organize-files-by-whats-in-them)
 

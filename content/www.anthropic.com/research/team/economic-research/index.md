@@ -19,10 +19,10 @@ We build the foundation for understanding AI’s economic impact. The Anthropic 
 
 The speed of AI development means the stakes are unusually high. We need reliable data to inform the decisions that workers, employers, and policymakers make about the future. Our research provides evidence to address uncertainty and help society navigate this transition.
 
-- [![Working with AI](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/working-with-ai)
-- [![AI for scientific discovery: How researchers use Claude](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/how-researchers-use-claude)
-- [![Working at the frontier shapes expectations for the future](https://assets.claude.com/73214b2cdec72a18b4015fceed9f66fc4703c2cd.jpg?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/research/expectations-for-the-future)
-- [![Scenarios for our economic future](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=3840&q=75&fm=webp&fit=max)](https://www.anthropic.com/institute/econ-scenarios)
+- [![Working with AI](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/working-with-ai)
+- [![AI for scientific discovery: How researchers use Claude](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/how-researchers-use-claude)
+- [![Working at the frontier shapes expectations for the future](https://assets.claude.com/73214b2cdec72a18b4015fceed9f66fc4703c2cd.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/expectations-for-the-future)
+- [![Scenarios for our economic future](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/institute/econ-scenarios)
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
@@ -62,99 +62,99 @@ ARTICLES
 
 Most recentGrid view
 
-Nov 23, 2026![](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=1080&q=75&fm=webp&fit=max)
+Nov 23, 2026![](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Working with AI](https://www.anthropic.com/research/working-with-ai)
 
-Nov 5, 2026![](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=1080&q=75&fm=webp&fit=max)
+Nov 5, 2026![](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude)
 
-Oct 16, 2026![](https://assets.claude.com/73214b2cdec72a18b4015fceed9f66fc4703c2cd.jpg?w=1080&q=75&fm=webp&fit=max)
+Oct 16, 2026![](https://assets.claude.com/73214b2cdec72a18b4015fceed9f66fc4703c2cd.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Working at the frontier shapes expectations for the future](https://www.anthropic.com/research/expectations-for-the-future)
 
-Oct 16, 2026![](https://assets.claude.com/2eb110ff642ac9565ebd4ad69263157ad3240806.jpg?w=1080&q=75&fm=webp&fit=max)
+Oct 16, 2026![](https://assets.claude.com/2eb110ff642ac9565ebd4ad69263157ad3240806.jpg?rect=438%2C0%2C1125%2C1125&w=2560&q=70&fm=webp&fit=max)
 
 ### [How employment is changing at Anthropic](https://www.anthropic.com/research/employment-at-anthropic)
 
-Oct 16, 2026![](https://assets.claude.com/748e486d4d727bd5424d1754ea598842fe93287d.jpg?w=1080&q=75&fm=webp&fit=max)
+Oct 16, 2026![](https://assets.claude.com/748e486d4d727bd5424d1754ea598842fe93287d.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [The AI expectations gap](https://www.anthropic.com/research/ai-expectations-gap)
 
-Sep 30, 2026![What work can robots do?](https://assets.claude.com/bbe36973f7154592b8b2a514b65bf2678b6fe8ce.jpg?w=1080&q=75&fm=webp&fit=max)
+Sep 30, 2026![What work can robots do?](https://assets.claude.com/bbe36973f7154592b8b2a514b65bf2678b6fe8ce.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [What work can robots do?](https://www.anthropic.com/research/what-work-can-robots-do)
 
-Sep 24, 2026![Two-panel illustration: on a dark background, five colored bars resembling books on a shelf; on dotted paper, two columns of dots joined by crisscrossing colored lines, like a matching diagram pairing people with books.](https://assets.claude.com/a1057d217736e9e33da05a445a1994f5c1ac5d9f.jpg?w=1080&q=75&fm=webp&fit=max)
+Sep 24, 2026![Two-panel illustration: on a dark background, five colored bars resembling books on a shelf; on dotted paper, two columns of dots joined by crisscrossing colored lines, like a matching diagram pairing people with books.](https://assets.claude.com/a1057d217736e9e33da05a445a1994f5c1ac5d9f.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Project Swap: What happens when agents trade for us?](https://www.anthropic.com/research/project-swap)
 
-Sep 9, 2026![](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=1080&q=75&fm=webp&fit=max)
+Sep 9, 2026![](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?rect=420%2C0%2C1080%2C1080&w=2560&q=70&fm=webp&fit=max)
 
 ### [Scenarios for our economic future](https://www.anthropic.com/institute/econ-scenarios)
 
-Aug 12, 2026![](https://assets.claude.com/4125c7c4b2dba5d8c146ffe4763b81aa5f7df721.jpg?w=1080&q=75&fm=webp&fit=max)
+Aug 12, 2026![](https://assets.claude.com/4125c7c4b2dba5d8c146ffe4763b81aa5f7df721.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Reviewing the evidence on worker retraining programs](https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs)
 
-Jul 14, 2026![](https://assets.claude.com/13649ae8fdca524dc11892ce378141e30e8c04e0.jpg?w=1080&q=75&fm=webp&fit=max)
+Jul 14, 2026![](https://assets.claude.com/13649ae8fdca524dc11892ce378141e30e8c04e0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [How Canada uses Claude: Findings from the Anthropic Economic Index](https://www.anthropic.com/research/how-canada-uses-claude)
 
-Jun 26, 2026![](https://assets.claude.com/42c40c406e97bbde6ae2e3155003b642762c6abe.jpg?w=1080&q=75&fm=webp&fit=max)
+Jun 26, 2026![](https://assets.claude.com/42c40c406e97bbde6ae2e3155003b642762c6abe.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Anthropic Economic Index report: Cadences](https://www.anthropic.com/research/economic-index-june-2026-report)
 
-Jun 16, 2026![](https://assets.claude.com/3c4cf865993f86e11be029e59111f70b16729b66.jpg?w=1080&q=75&fm=webp&fit=max)
+Jun 16, 2026![](https://assets.claude.com/3c4cf865993f86e11be029e59111f70b16729b66.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise)
 
-May 27, 2026![](https://assets.claude.com/0db513b9b828b22e611685d85f758b2bd6bd1b15.jpg?w=1080&q=75&fm=webp&fit=max)
+May 27, 2026![](https://assets.claude.com/0db513b9b828b22e611685d85f758b2bd6bd1b15.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Coding agents in the social sciences](https://www.anthropic.com/research/coding-agents-social-sciences)
 
-Apr 22, 2026![](https://assets.claude.com/532575bea7ddbacf8d1703771fa7db731123b633.jpg?w=1080&q=75&fm=webp&fit=max)
+Apr 22, 2026![](https://assets.claude.com/532575bea7ddbacf8d1703771fa7db731123b633.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [What 81,000 people told us about the economics of AI](https://www.anthropic.com/research/81k-economics)
 
-Apr 22, 2026![](https://assets.claude.com/868558be34cedfe0933a556561ea15743d8ad71b.jpg?w=1080&q=75&fm=webp&fit=max)
+Apr 22, 2026![](https://assets.claude.com/868558be34cedfe0933a556561ea15743d8ad71b.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Announcing the Anthropic Economic Index Survey](https://www.anthropic.com/research/economic-index-survey-announcement)
 
-Mar 31, 2026![](https://assets.claude.com/d46828491d61c541b4d83b8a56c7db5b2eb18ea7.jpg?w=1080&q=75&fm=webp&fit=max)
+Mar 31, 2026![](https://assets.claude.com/d46828491d61c541b4d83b8a56c7db5b2eb18ea7.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [How Australia uses Claude: Findings from the Anthropic Economic Index](https://www.anthropic.com/research/how-australia-uses-claude)
 
-Mar 24, 2026![](https://assets.claude.com/7a1778e755e9d0e9478f087f38f89fd5031677a0.jpg?w=1080&q=75&fm=webp&fit=max)
+Mar 24, 2026![](https://assets.claude.com/7a1778e755e9d0e9478f087f38f89fd5031677a0.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Anthropic Economic Index report: Learning curves](https://www.anthropic.com/research/economic-index-march-2026-report)
 
-Mar 5, 2026![](https://assets.claude.com/35f54fe6537c0f1aeda833dd40699174d2fbac1b.jpg?w=1080&q=75&fm=webp&fit=max)
+Mar 5, 2026![](https://assets.claude.com/35f54fe6537c0f1aeda833dd40699174d2fbac1b.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Labor market impacts of AI: A new measure and early evidence](https://www.anthropic.com/research/labor-market-impacts)
 
-Feb 16, 2026![](https://assets.claude.com/9479e13867d9fd728578ddffc981d79f001ec8eb.jpg?w=1080&q=75&fm=webp&fit=max)
+Feb 16, 2026![](https://assets.claude.com/9479e13867d9fd728578ddffc981d79f001ec8eb.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [India Country Brief: The Anthropic Economic Index](https://www.anthropic.com/research/india-brief-economic-index)
 
-Jan 15, 2026![](https://assets.claude.com/d4a9c63ef5776bd29142df36a1c755d2eef56df7.jpg?w=1080&q=75&fm=webp&fit=max)
+Jan 15, 2026![](https://assets.claude.com/d4a9c63ef5776bd29142df36a1c755d2eef56df7.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Anthropic Economic Index report: Economic primitives](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)
 
-Jan 15, 2026![](https://assets.claude.com/d730406ab8d93c3a3289a4398d1e9c44c52e12ce.jpg?w=1080&q=75&fm=webp&fit=max)
+Jan 15, 2026![](https://assets.claude.com/d730406ab8d93c3a3289a4398d1e9c44c52e12ce.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Anthropic Economic Index: New building blocks for understanding AI use](https://www.anthropic.com/research/economic-index-primitives)
 
-Nov 25, 2025![](https://assets.claude.com/66de806f4e7bc7cb975a2e7c096d0a51afc866d2.jpg?w=1080&q=75&fm=webp&fit=max)
+Nov 25, 2025![](https://assets.claude.com/66de806f4e7bc7cb975a2e7c096d0a51afc866d2.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Estimating AI productivity gains from Claude conversations](https://www.anthropic.com/research/estimating-productivity-gains)
 
-Oct 14, 2025![](https://assets.claude.com/32d9b89344fc4245f04e9394a8d3bb5945635358.jpg?w=1080&q=75&fm=webp&fit=max)
+Oct 14, 2025![](https://assets.claude.com/32d9b89344fc4245f04e9394a8d3bb5945635358.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Preparing for AI’s economic impact: exploring policy responses](https://www.anthropic.com/research/economic-policy-responses)
 
-Sep 15, 2025![](https://assets.claude.com/244d1d62265eb0392bbe2cb587f828651fa8ad4c.jpg?w=1080&q=75&fm=webp&fit=max)
+Sep 15, 2025![](https://assets.claude.com/244d1d62265eb0392bbe2cb587f828651fa8ad4c.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Anthropic Economic Index: Tracking AI’s role in the US and global economy](https://www.anthropic.com/research/economic-index-geography)
 
@@ -176,7 +176,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-39 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -188,13 +188,13 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-30 posts
+24 posts
 
 Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-20 posts
+21 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -218,7 +218,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-39 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -230,13 +230,13 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-30 posts
+24 posts
 
 Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-20 posts
+21 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 

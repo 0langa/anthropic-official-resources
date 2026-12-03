@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-o2j8fq6m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-du8u44gt.png)
 
-![Turn text threads to researched notes result](https://academy.claude.com/assets/v1/turn-text-threads-to-researched-notes-payiriue.png)
+![Turn text threads to researched notes result](https://academy.claude.com/assets/media/92418127eb93e2fac3b83a8a7342b0636f433bf3d11c6777aa7f40fac0acc5f4.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/turn-text-threads-to-researched-notes)
 

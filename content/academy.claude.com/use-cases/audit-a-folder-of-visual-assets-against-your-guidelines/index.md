@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-dk9zo6ae.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-e548vu0j.png)
 
-![Audit a folder of visual assets against your guidelines result](https://academy.claude.com/assets/v1/audit-a-folder-of-visual-assets-against-your-guidelines-jt2onlse.png)
+![Audit a folder of visual assets against your guidelines result](https://academy.claude.com/assets/media/782e82a2417bd9712ade72da3ddf77d270625ffd435ebc5821a3a4bbff62c862.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
@@ -106,7 +106,7 @@ Create an Asana task in the Brand Compliance project for every high-confidence v
 
 ### Save the audit as a skill and put it on a schedule[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
-When the rules and grouping are right, save them as a [skill(opens in new tab)](https://support.claude.com/en/articles/12512176-use-skills-in-cowork) so the check is one line. Then set that skill as a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork) — every Friday, Claude runs the same audit on whatever is new in the folder and posts the result to Slack, with the rules already written down.
+When the rules and grouping are right, save them as a [skill(opens in new tab)](https://support.claude.com/en/articles/12512176-use-skills-in-cowork) so the check is one line. Then set that skill as a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork) — every Friday, Claude runs the same audit on whatever is new in the folder and posts the result to Slack, with the rules already written down. To use a folder on your computer during a scheduled task, keep your computer on and awake with the Claude desktop app open so Claude can access it.
 
 Save this as a skill called brand-compliance-audit, then schedule it to run every Friday at 2pm and post the summary to #brand-ops.
 

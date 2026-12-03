@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-gjth2a6j.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hpj6sgkj.png)
 
-![Organize your business finances result](https://academy.claude.com/assets/v1/organize-your-business-finances-j0fvwk2s.png)
+![Organize your business finances result](https://academy.claude.com/assets/media/c2459e1fa8f1d3bb616172321c99710c11b32e9307ffa4d82c653bcd26b69f28.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/organize-your-business-finances)
 

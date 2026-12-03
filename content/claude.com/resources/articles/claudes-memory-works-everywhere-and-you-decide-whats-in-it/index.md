@@ -8,7 +8,7 @@
 
 ***Update:** Memory is now on by default for members of most Team and Enterprise organizations created on or after October 31, 2026 (Pacific Time). If a member previously turned memory off using the same account, it stays off. Nothing changes for organizations created before that date. Owners can still turn memory off for their organization in Organization settings.*
 
-Starting today, the memory you use in chat is the same as in Claude Cowork. Now, wherever you work with Claude, it starts from what it already knows about you. You can see everything Claude remembers, topic by topic, and edit or delete any of it. Claude does not store subjects considered sensitive, like health or beliefs, to memory by default, but if those are the topics you're tired of re-explaining, you can turn them on in Memory settings.
+Starting today, [the memory you use in chat](https://claude.com/resources/articles/memory) is the same as in Claude Cowork. Now, wherever you work with Claude, it starts from what it already knows about you. You can see everything Claude remembers, topic by topic, and edit or delete any of it. Claude does not store subjects considered sensitive, like health or beliefs, to memory by default, but if those are the topics you're tired of re-explaining, you can turn them on in Memory settings.
 
 ![](https://assets.claude.com/cb0dd2c8bda7c4cbec768f664e528b6c7f8eaa19.png)
 
@@ -48,27 +48,29 @@ Visit [Settings > Memory](https://claude.ai/new) to turn memory on and control w
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 24, 2026
+[ArticleDec 2, 2026
 
-### Turn artifacts into Mac and Windows apps
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
-Open the artifacts you use every day like any other app, and let them do more on your computer
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
 
-Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24, 2026
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
 
-### MCP servers can now ship skills, run tasks, and more with Claude
+### Run Claude on premises via AWS AI Factories
 
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[ArticleNov 23, 2026
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[ArticleNov 23, 2026
+### Claude projects are now in beta on Team and Enterprise plans
 
-### Introducing Claude Ship
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
 
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
+### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
 
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 
 ## Transform how your organization operates with Claude
 

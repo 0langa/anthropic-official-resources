@@ -1,6 +1,6 @@
 # Use Claude in Google Docs, Sheets, and Slides
 
-Claude for Google Workspace adds a Claude sidebar to Google Docs, Google Sheets, and Google Slides. Claude reads the file you have open and edits it directly, so you can draft, analyze, restructure, and restyle without copying content back and forth.
+**[Claude for Google Workspace](https://workspace.google.com/marketplace/app/claude/12459801340)** adds a Claude sidebar to Google Docs, Google Sheets, and Google Slides. Claude reads the file you have open and edits it directly, so you can draft, analyze, restructure, and restyle without copying content back and forth.
 
 Claude for Google Workspace is available in beta for Pro, Max, Ultra, Team, and Enterprise plans. You also need a Google account that is allowed to install Google Workspace Marketplace apps.
 
@@ -28,17 +28,17 @@ If your organization already allows Marketplace apps, this takes about two minut
 
 2. Open a Google Docs, Sheets, or Slides file and go to Extensions > Claude > “Open Claude":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2707281468/abc0497defca04936c9a4b97d147/8b17d05f-3fb1-4e49-8d1f-65364ac3f496?expires=1796056200&amp;signature=b3a34b4fbd1464411101f32952e0d449158b0a25472ad6ae2d9a7f574e8d43cf&amp;req=dicnEct2nIVZUfMW1HO4zRwmJTpsUeJNaAKM49NdBLOPcDoe5jPT5qiNkRgc%0AccfE%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2707281468/abc0497defca04936c9a4b97d147/8b17d05f-3fb1-4e49-8d1f-65364ac3f496?expires=1796274900&amp;signature=71aaaf6efbaf5aad9abc0c0dbda8e0b6063b2d7b9c1d598adb01b957f86bd02f&amp;req=dicnEct2nIVZUfMW1HO4zRwmJTpuU%2BBGaAKM49NdBLO0Brh0kAylLKP8UIcY%0AVvsM%0A)
 
 3. The first time, Google asks you to allow two permissions. Review them and click "Allow":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2707282342/f583a396098ff16e3cbd156d4a2a/112c6459-79c6-4fbb-9bc0-748fda6f592f?expires=1796056200&amp;signature=d6a3f1f44a2b5cadb7df67f6188a4d111ef663adbeb2965f16a0cda2db900c68&amp;req=dicnEct2n4JbW%2FMW1HO4zeKY3poGhQjyeBfHlrCfDWevSi6RJzSQ08%2FWEMsC%0AhFs7%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2707282342/f583a396098ff16e3cbd156d4a2a/112c6459-79c6-4fbb-9bc0-748fda6f592f?expires=1796274900&amp;signature=9cba3ea6bc6123e53d809f922b75e6cb180facf2bc21bef9a8966a469a0e9e4a&amp;req=dicnEct2n4JbW%2FMW1HO4zeKY3poEhwr5eBfHlrCfDWfMMePksj245mtQX2vY%0Ap5ue%0A)
 
 4. Sign in with your Claude account in the sidebar, and optionally enable your connectors.
 
 5. Then ask Claude something about the file. Try "Summarize this document in five bullets" or "What does column F calculate?"
 
-If the install button is greyed out or you see "This application is not allowed by your administrator,” your Google Workspace admin needs to allow or install Claude first. See **[Install for your organization](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides#h_2118c53c4b)** below.
+If the install button is greyed out or you see "This application is not allowed by your administrator,” your Google Workspace admin needs to allow or install Claude first. See **[Install for your organization](#h_2118c53c4b)** below.
 
 ## Install Claude for Google Workspace
 

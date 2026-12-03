@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-gr1skpk7.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hormhdsy.png)
 
-![Create custom course materials result](https://academy.claude.com/assets/v1/create-custom-course-materials-juo6vuzz.png)
+![Create custom course materials result](https://academy.claude.com/assets/media/33679ee02d78acaf61d551e839d678df3b833e4d74f7813e2e67a8600fd8f7d6.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-custom-course-materials)
 

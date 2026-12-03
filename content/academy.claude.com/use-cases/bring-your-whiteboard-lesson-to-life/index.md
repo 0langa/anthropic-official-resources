@@ -40,7 +40,7 @@ Sketch, slide, or descriptionJPEG
 
 The response is a teaching conversation with a visual woven through it. Claude diagnoses why the static sketch loses students — a concept about *movement* needs to move — offers a reframe, and the interactive version streams in where the reframe lands: your curves, a slider the student would drag, a readout that rewrites wherever they set the price. The graph is a prop for the thinking first. What you do with it comes second.
 
-![Claude's response with an interactive supply and demand graph: crossing supply and demand curves with a shaded surplus zone, a market price slider with shift-demand and shift-supply controls, a Snap to equilibrium button, a readout explaining the unsold units piling up at the set price, and follow-up buttons for a demand spike and price floors and ceilings](https://academy.claude.com/assets/v1/equilibrium-graph-g5qe2b55.png)
+![Claude's response with an interactive supply and demand graph: crossing supply and demand curves with a shaded surplus zone, a market price slider with shift-demand and shift-supply controls, a Snap to equilibrium button, a readout explaining the unsold units piling up at the set price, and follow-up buttons for a demand spike and price floors and ceilings](https://academy.claude.com/assets/media/babdac8f879c7f368508ad43b55e0206b762194e52e3bf4a38c5796b8a1d713a.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/bring-your-whiteboard-lesson-to-life)
 

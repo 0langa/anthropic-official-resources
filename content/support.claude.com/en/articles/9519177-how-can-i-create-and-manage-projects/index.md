@@ -2,13 +2,15 @@
 
 Projects are available to all users, including those with free Claude accounts. Free users can create a maximum of five projects.
 
+This article describes classic projects. On Team and Enterprise plans where an owner turned on the new version of projects (beta), you can create either kind. Learn more about **[the new version of projects](https://support.claude.com/en/articles/9517075-what-are-projects#h_e9fb2a161e)**.
+
 ## How to create a project
 
 1. Hover over the left side of your account and click “Projects,” or navigate directly to this section: **[claude.ai/projects](https://claude.ai/projects)**.
 
 2. Click "+ New Project" in the upper right corner.
 
-3. Give your project a name and description (note that Claude will not have access to these details).
+3. Give your project a name and description (note that Claude will not have access to these details). If you see **Project coordinator**, turn it off to create a classic project.
 
 4. If you are on a Team or Enterprise plan, choose the visibility settings:
 
@@ -48,7 +50,7 @@ You'll find the project knowledge base on the right side of your project's main 
 
 ## Share projects
 
-If you're on a Team or Enterprise plan, you can share projects with other users in your organization, unless your admin has turned off project sharing. See **[If you can't share projects](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing#h_d5a68ef397)** for what to expect.
+If you're on a Team or Enterprise plan, you can share projects with other users in your organization, unless your admin has turned off project sharing. See **[If you can't share projects](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing#h_d5a68ef397)** for what to expect. The new version of projects (beta) can't be shared.
 
 ### To share a project
 
@@ -80,9 +82,9 @@ Your **[Projects page](https://claude.ai/projects)** has three tabs: "Your proje
 
 ---
 
-## Star projects for quick access
+## Pin projects for quick access
 
-Starring a project allows for quick access from your projects and chats list, visible when hovering over the left side of your account. You can star a project from two different areas:
+Pinning a project allows for quick access from your projects and chats list, visible when hovering over the left side of your account. You can pin a project from two different areas:
 
 ### From the “Projects” page
 
@@ -90,15 +92,15 @@ Starring a project allows for quick access from your projects and chats list, vi
 
 2. Click on the three dots ("..." button) on the upper right corner of the project.
 
-3. Select "Star" from the menu that appears.
+3. Select "Pin" from the menu that appears.
 
 ### From the project
 
 1. Open the relevant project.
 
-2. Click on the star icon in the upper right corner.
+2. Click on the pin icon in the upper right corner.
 
-3. The project will now appear in your starred items in the left side panel of your account.
+3. The project will now appear in your pinned items in the left side panel of your account.
 
 ---
 
@@ -106,15 +108,15 @@ Starring a project allows for quick access from your projects and chats list, vi
 
 You can move a standalone chat into a project by clicking on the dropdown arrow next to the chat name, then “Add to project”:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190248/0f19c8de18b494a27be252fdfaff/d4e7a5c5-25f5-4623-862b-c593d2dc0b39?expires=1796055300&amp;signature=522f4e914916f4bd31fa06b8fec2bfd44de1a05edd6e1f5e24cb08402ac89901&amp;req=dScvEsh3nYNbUfMW1HO4zQABaGdsT6UWBSXNVFXQ%2FVE0%2FFaxYspH%2Fb0TrJiy%0AGSAQIwFMfAvEN%2BxJ0no%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190248/0f19c8de18b494a27be252fdfaff/d4e7a5c5-25f5-4623-862b-c593d2dc0b39?expires=1796320800&amp;signature=569580e6d083840ccfcd851064093accabb1a5decca8d740cdf44579bbf2446d&amp;req=dScvEsh3nYNbUfMW3nq%2BgXuLDiqr7TYzXPcvfZakkxF%2BukDj%2FmVmJCEXZyOP%0AiC0WN1C2yQHiqVeWBauk7EBu35s%3D%0A)
 
 Browse or search for the correct project in the **Move chat** modal that appears, then click on it to move the chat.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1796055300&amp;signature=db7845885f4a7d4e3073779b6fd9c64003937158f96436ba275509ff293a8332&amp;req=dScvEsh3nYhaWPMW1HO4zSMECyawzgwCgYbpTjViBxCphqc8CEscswSmjjDt%0AbASJhRs0pkuvjnHUviI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1796320800&amp;signature=00763375de0de829472cea40bb71e9464819ac00f735bf12de18fce9f20cd987&amp;req=dScvEsh3nYhaWPMW3nq%2BgaHJV1YElY4e9SOLKq4iewotjco%2B9fIqaN3iM2VO%0A2X15Z9a0%2FSUkMFewEg3VgzLWgbA%3D%0A)
 
 You can also remove chats from projects, or move them between projects, using the same dropdown menu within the chat:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1796055300&amp;signature=552e58e79599f8c6446167e1656eab9ca7bdbb2c89190d5d4185114f0d80dc17&amp;req=dScvEsh2mIdXW%2FMW1HO4zb6DufEsC0AJS2r1%2FGRlqOS9%2BqoZB0Q%2BiJ3yIBar%0ARd0ruMo%2FM93ndykp4bY%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1796320800&amp;signature=5d09aefaf72b56c4b6788a6cd7a655be176ca3c13753f9352a3e6e9fff632149&amp;req=dScvEsh2mIdXW%2FMW3nq%2BgcRackgj61%2BtCoJgXkUx%2BGEACtk2b44WA%2Fut%2Bk6V%0AUBC2k1%2B5ZuWQY1SDnivOkmrDjlI%3D%0A)
 
 ---
 
@@ -196,7 +198,7 @@ There are two ways to make archived project active again:
 
 1. Navigate to the project
 
-2. Click on the three dots ("..." button) next to the star.
+2. Click on the three dots ("..." button) next to the pin.
 
 3. Select "Delete."
 

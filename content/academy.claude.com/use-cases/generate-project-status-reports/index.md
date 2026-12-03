@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-mcxxuwcs.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ctzaje9n.png)
 
-![Generate project status reports result](https://academy.claude.com/assets/v1/generate-project-status-reports-izl8gxwu.png)
+![Generate project status reports result](https://academy.claude.com/assets/media/f0d6d48b6ccaef95bb8257efd45e82d22f6bd7e8705fd3a75997aeda12ad98e6.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/generate-project-status-reports)
 

@@ -36,7 +36,7 @@ Nothing to upload.
 
 Claude builds three linked views of the same mechanism tied to one slider — the trade-off runs in all three at once. The slider hands you the variable. Drag it and the answer to "why can't it just go fast" shows itself: the energy bar pins the total, so speed and distance trade against each other.
 
-![Claude's response with an interactive orbit visualization: an elliptical orbit showing equal-area sectors at aphelion and perihelion, a Kepler's second law note, gravity well and energy budget panels, an orbit eccentricity slider, and buttons for angular momentum, escape velocity, and changing orbits](https://academy.claude.com/assets/v1/orbital-tradeoff-o007te4a.png)
+![Claude's response with an interactive orbit visualization: an elliptical orbit showing equal-area sectors at aphelion and perihelion, a Kepler's second law note, gravity well and energy budget panels, an orbit eccentricity slider, and buttons for angular momentum, escape velocity, and changing orbits](https://academy.claude.com/assets/media/f7a6d01756625ed4af9d17ec2588037551d84c7506cb11d6cda0f926d7df24fb.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/visualize-the-mechanism-behind-an-explanation-mid-chat)
 

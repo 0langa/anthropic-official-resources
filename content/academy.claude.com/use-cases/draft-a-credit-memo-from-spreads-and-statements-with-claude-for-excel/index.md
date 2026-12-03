@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-drgxov36.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kgukvwpv.png)
 
-![Draft a credit memo from spreads and statements with Claude for Excel result](https://academy.claude.com/assets/v1/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel-n3ph4xl2.png)
+![Draft a credit memo from spreads and statements with Claude for Excel result](https://academy.claude.com/assets/media/de674dc0b9b01fbf14d921f91204727721c2e212e5e52a5e38610ae70ada3416.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel)
 

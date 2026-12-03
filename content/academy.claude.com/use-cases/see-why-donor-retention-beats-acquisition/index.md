@@ -36,7 +36,7 @@ Nothing to upload.
 
 Claude draws a five-year line chart with two sliders underneath, one for retention rate and one for new donors per year. Dragging either slider bends the curve and rewrites a one-sentence note below that explains what the new numbers mean in plain terms. What becomes obvious after a few drags is how much harder acquisition has to work to match even a modest retention improvement, and seeing that gap is most of the lesson.
 
-![Claude's interactive donor projection comparing two strategies side by side: a retention scenario with sliders for retention rate, new donors per year, and average gift, an acquisition scenario with its own sliders, stat cards showing each scenario's ten-year donor count and cumulative revenue, line charts of donor count and revenue over time, and follow-up buttons to show the dollar version or find what it would take to get retention to 70%](https://academy.claude.com/assets/v1/donor-projection-dzo4iht6.png)
+![Claude's interactive donor projection comparing two strategies side by side: a retention scenario with sliders for retention rate, new donors per year, and average gift, an acquisition scenario with its own sliders, stat cards showing each scenario's ten-year donor count and cumulative revenue, line charts of donor count and revenue over time, and follow-up buttons to show the dollar version or find what it would take to get retention to 70%](https://academy.claude.com/assets/media/8d9bd2f2e5ddb5111b783629c54a0d53b81e24468ffc98ea8356f2076d6f2ebc.png)
 
 ## 4. Follow up prompts[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 

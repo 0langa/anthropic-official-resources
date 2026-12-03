@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-li4moz7a.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lseu5bnm.png)
 
-![Create a daily travel itinerary result](https://academy.claude.com/assets/v1/create-a-daily-travel-itinerary-jzvnfhnk.png)
+![Create a daily travel itinerary result](https://academy.claude.com/assets/media/2f840fd5fcda71670916ad028690bdcf75812836848190541fd6df39ae33afa6.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-a-daily-travel-itinerary)
 

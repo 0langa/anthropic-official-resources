@@ -1,152 +1,96 @@
-# Analyze fundraising performance
+# See why donor retention beats acquisition, in chat with Claude
 
-Analyze performance across email, events, direct mail, social media, and other channels to identify highest-return investments and optimize resource allocation for maximum fundraising impact.
+Claude builds a five-year donor projection with sliders for retention and acquisition. Drag either one and the curve redraws, and it becomes clear fairly quickly why a modest retention bump does more than doubling the acquisition spend.
 
-15 minMarketingClaude
+15 minClaude
 
 Try in ClaudeCopy prompt
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-hi5bnla4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ls60okh6.png)
+![](https://academy.claude.com/assets/v1/thumbnail.light-ggft1kqa.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i7l537hu.png)
 
-![Analyze fundraising performance result](https://academy.claude.com/assets/v1/analyze-fundraising-performance-9pbg139x.png)
+Embedded media: https://www.youtube-nocookie.com/embed/Ii99RU3mOJM?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-## 1. Describe the task[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=Ii99RU3mOJM)
 
-Claude can analyze fundraising data across all your channels to identify which investments deliver the strongest returns, enabling you to allocate resources based on evidence rather than intuition.
+## 1. Describe the task[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-Tell Claude about your fundraising channels, provide your performance data, and describe what insights you need to inform how you maximize your time and resources.
+Most fundraisers know that keeping a donor costs less than finding a new one, but the argument tends to stay abstract until you see the numbers compound. Claude can build a five-year donor projection with sliders for retention and acquisition, and a one-sentence note under the chart updates each time you drag to explain what the new numbers mean in plain terms. The part that usually surprises people is how much harder acquisition has to work to match even a small retention improvement, which becomes obvious after a few drags.
 
-I run development for a regional nonprofit with 25-30 annual fundraising events plus ongoing email, direct mail, social media, and corporate sponsorship programs. I need to analyze which channels drive the best ROI to inform next year's $500K+ budget decisions.
+Here a development director wants to understand the retention math well enough to make the case internally. Claude builds a five-year projection with two sliders, and dragging retention up ten points turns out to do more than doubling the acquisition spend.
 
-I'm uploading our fundraising data from the past two years, broken down by channel and quarter. The data includes revenue, costs, donor counts, and event-specific details for our major galas, community events, and smaller donor appreciation gatherings.
-
-**Here's what I need to understand:**
-
-1. Which channels deserve increased investment based on ROI?
-2. Where can we reallocate inefficient spending?
-3. Which event types generate the best returns?
-4. What's our donor acquisition cost by channel?
-5. Which high-performing channels are currently underfunded?
-
-**Deliverable:** Comprehensive Excel workbook with consulting-firm quality—I'm presenting this to our board, so visual sophistication matters as much as analytical rigor.
-
-**Required sheets:**
-
-- Executive dashboard: KPIs, year-over-year comparisons, performance rankings
-- Channel details: Quarterly breakdowns with formulas for all key metrics
-- Strategic recommendations: Three-tier investment framework (grow/optimize/restructure)
-- Event analysis: Individual event performance since events consume 40% of our budget
-
-**Design requirements:** Make an extreme effort on visual quality—premium formatting, sophisticated color palette (not Excel defaults), consulting-grade typography, conditional formatting, data bars, color scales, frozen panes, and filters. Every element should look intentional and polished and include professional charts/graphs showing channel comparisons and performance trends.
+Everyone keeps telling me donor retention matters more than acquisition and I understand the argument but I don't really get it. Show me. Start with 100 donors and let me play with the numbers. I want to drag things and watch what happens.
 
 
 
 Open in Claude
 
-## 2. Give Claude context[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+## 2. Give Claude context[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-### Required context[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+No files needed. The prompt deliberately starts with a round number because this is about feeling the shape of the math rather than modeling your actual base. The phrase "let me play with the numbers" is what signals Claude to build sliders rather than a static chart.
 
-If you track your fundraising data in platforms like [Microsoft 365(opens in new tab)](https://www.claude.com/connectors/microsoft-365) or Blackbaud, connect the relevant MCP connector to pull current performance data directly. This eliminates manual exports and ensures Claude analyzes your most up-to-date information.
+### Required context[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-For most organizations, uploading exported CSV or Excel files works perfectly—just gather your revenue, cost, donor, and event data by channel and time period.
+Nothing to upload.
 
-
+## 3. What Claude creates[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-fundraising\_data\_2025.mdCSV
+Claude draws a five-year line chart with two sliders underneath, one for retention rate and one for new donors per year. Dragging either slider bends the curve and rewrites a one-sentence note below that explains what the new numbers mean in plain terms. What becomes obvious after a few drags is how much harder acquisition has to work to match even a modest retention improvement, and seeing that gap is most of the lesson.
 
-
+![Claude's interactive donor projection comparing two strategies side by side: a retention scenario with sliders for retention rate, new donors per year, and average gift, an acquisition scenario with its own sliders, stat cards showing each scenario's ten-year donor count and cumulative revenue, line charts of donor count and revenue over time, and follow-up buttons to show the dollar version or find what it would take to get retention to 70%](https://academy.claude.com/assets/media/8d9bd2f2e5ddb5111b783629c54a0d53b81e24468ffc98ea8356f2076d6f2ebc.png)
 
-fundraising\_data\_2024.mdCSV
-
-## 3. What Claude creates[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
-
-Claude produces a comprehensive Excel workbook with multiple interconnected sheets featuring sophisticated visual design and advanced analytical features.
-
-The workbook includes:
-
-**Executive Dashboard:** High-level performance summary with key metrics including total revenue, ROI, donor acquisition costs, and retention rates. Features year-over-year comparisons with variance calculations, channel performance rankings with visual scoring, and sophisticated conditional formatting using color scales and data bars to highlight top and bottom performers instantly.
-
-**Channel Details:** Comprehensive quarterly breakdown for each fundraising channel with calculated metrics for net return, ROI, average gift size, donor acquisition costs, retention rates, engagement rates, and strategic notes. Includes working formulas that automatically update when you input new data, filterable columns for custom analysis, and color-scaled ROI visualization showing performance patterns at a glance.
-
-**Strategic Recommendations:** Three-tier investment framework organizing all channels into clear action categories—Tier 1 (Maximize Investment) for high-performing channels, Tier 2 (Optimize Efficiency) for channels needing cost improvements, and Tier 3 (Restructure or Sunset) for underperforming initiatives. Each tier includes specific action items, recommended budget shifts, projected revenue impact, implementation timelines, and priority levels with color-coded visual indicators.
-
-**Event Performance:** Event-specific tracking showing individual event ROI, attendee metrics, cost per attendee, revenue per attendee, and staff hour investments for all major galas, community events, and donor gatherings. Enables comparison across event types to identify which formats deliver strongest returns.
-
-## 4. Follow up prompts[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+## 4. Follow up prompts[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
 Continue the conversation with Claude to refine, expand, or explore further.
 
-### Deeper Event Analysis[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+### Click a button in the visual to add a layer[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-Better understand one form of fundraising in order to make data-driven decisions.
+The button rebuilds the chart with a third slider for average gift size, switching the y-axis to revenue so you're watching dollars move instead of headcount.
 
-I want to compare our gala events vs. community events vs. small donor gatherings more systematically. Create an analysis showing average ROI, cost structure breakdown, revenue potential, and donor retention by event type. Help me decide which event categories to expand and which to reduce. Make it visually compelling with charts.
-
-
-
-Open in Claude
-
-### Add an Executive Briefing Document[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
-
-Synthesize analysis to build transparency and gain buy-in.
-
-Create a polished 2-page Word document pulling the key findings from this analysis. Focus on the three biggest opportunities for improving ROI, the dollar impact of recommended changes, and specific action items with timeline. Use sophisticated document design—think McKinsey deliverable quality with professional typography, strategic use of color, and data visualization elements. This goes directly to our board.
+Add an average gift slider and switch the y-axis to revenue. I want to see how retention plays out in dollars, not just donor count.
 
 
 
 Open in Claude
 
-### Build a forecasting model[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+### Ask Claude to find the threshold[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-Understand the impact of different investment levels by forecasting next year's revenue by channel.
+There's a retention rate where piling on more acquisition spend stops making much difference, and Claude can find it and redraw the curve at that point.
 
-Build a forecasting model for next fiscal year based on the ROI patterns you've identified. Show me projected revenue by channel if we implement your reallocation recommendations, with quarterly targets, variance tracking, and confidence intervals. Include scenario toggles so I can model different investment levels.
+At what retention rate does doubling my acquisition budget stop making a visible difference to the five-year line? Show me that curve.
 
 
 
 Open in Claude
 
-## 5. Tricks, tips, and troubleshooting[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+### Ask Claude to count the churn[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-### Design language in prompts drives visual quality[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+The hidden cost of low retention is the sheer number of individual donors you cycle through just to stay flat, and Claude can surface that number.
 
-Notice how the example prompt uses phrases like "premium formatting," "sophisticated color palette," "consulting-grade typography," and "make an extreme effort on visual quality." Claude responds to these design cues with intentional color choices, professional typography, and elevated formatting. Without this design language, outputs default to functional but generic styling. When visual quality matters for stakeholder presentations, be explicit about design expectations.
+Over five years at 45% retention and 30 new a year, how many total individual donors have come and gone just to keep me around the same count I started with?
 
-### Verify key financial calculations[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+
 
-Claude excels at analyzing patterns and structuring analysis, but always verify critical financial calculations before presenting to leadership. Check that formulas calculate correctly, revenue totals match your source data, and ROI calculations use your preferred methodology. Build verification into your workflow for any quantitative decision-making—especially when driving six-figure budget shifts.
+Open in Claude
 
-### Create a skill for recurring analysis[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+## 5. Tricks, tips, and troubleshooting[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-Once you refine this analysis approach, turn it into a reusable skill. Include your data structure preferences, key metrics you track, visual design requirements, and the specific insights your board needs. Then trigger this analysis quarterly or semi-annually by uploading new data—Claude applies the same sophisticated analytical framework automatically without rebuilding from scratch.
+### How you word your prompt shapes what you get[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/analyze-fundraising-performance)
+Phrases like "let me play with the numbers" and "drag things and watch what happens" signal that you want sliders rather than a static chart. Claude reads verbs of interaction as a cue to hand you the controls, while a plainer "explain why retention matters" tends to produce the paragraph you've already read elsewhere.
 
-Gather your fundraising data by channel and let Claude transform it into strategic insights with presentation-quality design. Open your analysis, review the recommendations, and start optimizing your fundraising portfolio based on evidence rather than intuition.
+### Check the visual against your own understanding[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-I run development for a regional nonprofit with 25-30 annual fundraising events plus ongoing email, direct mail, social media, and corporate sponsorship programs. I need to analyze which channels drive the best ROI to inform next year's $500K+ budget decisions.
+The math here is clean, but real donor behavior isn't always as clean. Retention varies by gift size, by acquisition channel, and by how long someone's been giving, so the chart teaches you the shape of the argument rather than a forecast. Ask Claude to split the sliders by donor tier if you want a version closer to how your actual base behaves.
 
-I'm uploading our fundraising data from the past two years, broken down by channel and quarter. The data includes revenue, costs, donor counts, and event-specific details for our major galas, community events, and smaller donor appreciation gatherings.
+### What to do with the visual next[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-Here's what I need to understand:
+Ask Claude to turn the chart into an artifact to keep the sliders live, so you can pull it up in a board meeting and let someone else drag. Watching a board member discover the gap themselves tends to land harder than any slide you could build. Or ask Claude to write the one-paragraph version for your next fundraising plan.
 
-1. Which channels deserve increased investment based on ROI?
-2. Where can we reallocate inefficient spending?
-3. Which event types generate the best returns?
-4. What's our donor acquisition cost by channel?
-5. Which high-performing channels are currently underfunded?
+## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
 
-Deliverable: Comprehensive Excel workbook with consulting-firm quality—I'm presenting this to our board, so visual sophistication matters as much as analytical rigor.
+Try it on whatever fundraising math isn't landing as a spreadsheet. Tell Claude what you want to understand and let it build something you can drag. Hover over the chart for options to copy an image, or ask Claude to turn it into an artifact.
 
-Required sheets:
-
-• Executive dashboard: KPIs, year-over-year comparisons, performance rankings
-• Channel details: Quarterly breakdowns with formulas for all key metrics
-• Strategic recommendations: Three-tier investment framework (grow/optimize/restructure)
-• Event analysis: Individual event performance since events consume 40% of our budget
-
-Design requirements: Make an extreme effort on visual quality—premium formatting, sophisticated color palette (not Excel defaults), consulting-grade typography, conditional formatting, data bars, color scales, frozen panes, and filters. Every element should look intentional and polished and include professional charts/graphs showing channel comparisons and performance trends.
+Everyone keeps telling me donor retention matters more than acquisition and I understand the argument but I don't really get it. Show me. Start with 100 donors and let me play with the numbers. I want to drag things and watch what happens.
 
 Try in Claude
 

@@ -47,7 +47,7 @@ Claude for Excel is now in beta as a research preview for Max, Enterprise, and T
 
 ## Connecting Claude to live information
 
-[**Connectors**](https://claude.ai/redirect/website.v1.793e5d22-9f31-4505-bfb0-26a2ec0854cc/settings/connectors) provide Claude with direct access to external tools and platforms. [In July](https://www.anthropic.com/news/claude-for-financial-services), we added connectors for S&P Capital IQ, Daloopa, Morningstar, and PitchBook. We’re adding new connectors that give Claude immediate access to more information in real time:
+[**Connectors**](https://claude.ai/redirect/website.v1.97b3efd2-0f7b-4eba-9bca-a626874fe6ef/settings/connectors) provide Claude with direct access to external tools and platforms. [In July](https://www.anthropic.com/news/claude-for-financial-services), we added connectors for S&P Capital IQ, Daloopa, Morningstar, and PitchBook. We’re adding new connectors that give Claude immediate access to more information in real time:
 
 - **Aiera** provides Claude with real-time earnings call transcripts and summaries of investor events, like shareholder meetings, presentations, and conferences;
 - Aiera’s connector also enables a data feed from **Third Bridge**, which gives Claude access to a library of insights interviews, company intelligence, and industry analysis from experts and former executives;
@@ -61,7 +61,7 @@ For details on MCP connector setup and prompting guidance to maximize the benefi
 
 ## New Agent Skills for finance tasks
 
-Earlier this month, we introduced [Agent Skills](https://www.anthropic.com/news/skills). Skills are folders that include instructions, scripts, and resources that Claude can use to perform given tasks. Skills work across all Claude apps, including [Claude.ai](http://claude.ai/redirect/website.v1.793e5d22-9f31-4505-bfb0-26a2ec0854cc), Claude Code, and our API. To make Claude better at financial services tasks, we’ve added 6 new skills:
+Earlier this month, we introduced [Agent Skills](https://www.anthropic.com/news/skills). Skills are folders that include instructions, scripts, and resources that Claude can use to perform given tasks. Skills work across all Claude apps, including [Claude.ai](http://claude.ai/redirect/website.v1.97b3efd2-0f7b-4eba-9bca-a626874fe6ef), Claude Code, and our API. To make Claude better at financial services tasks, we’ve added 6 new skills:
 
 - **Comparable company analysis**, with valuation multiples and operating metrics, which can be easily refreshed with updated data;
 - **Discounted cash flow models**, including full free cash flow projections, WACC calculations, scenario toggles, and sensitivity tables;
@@ -102,7 +102,7 @@ David Horn
 
 AI Lead, Brex
 
-![Block logo](https://assets.claude.com/4e990564d34a1bd01be461aadf8918fe3cbfc65c.svg)
+![Block logo](https://assets.claude.com/af1a00158a2b527ace0f662c229bf0ede549e7a1.svg)
 
 > “75% of our engineers now save 8 to 10+ hours every week using our open source AI agent for creating SQL queries (codename goose) — accelerating velocity and cutting down on busywork. For the tasks we care about measuring specifically, the Claude family has performed the best.”
 
@@ -118,7 +118,7 @@ Varsha Mahadevan
 
 Senior Engineering Manager, Coinbase
 
-![British Columbia Investment Management Corporation logo](https://assets.claude.com/38aea6f7503e7ac5d630b71e75b1ecda6640afbf.png?w=128&q=70&fm=webp&fit=max)
+![BCI logo](https://assets.claude.com/38aea6f7503e7ac5d630b71e75b1ecda6640afbf.png?w=128&q=70&fm=webp&fit=max)
 
 > “As one of Canada’s largest institutional investors, BCI is driven to experiment, build, and innovate. Claude has accelerated our ability to get up-to-speed on investments and the underlying portfolio’s progress, making us more effective. As we push boundaries on what’s possible, we’re excited by the opportunities.”
 
@@ -158,7 +158,7 @@ Charlie Tafoya
 
 Co-Founder and CEO, Chronograph
 
-![Moody's logo](https://assets.claude.com/cbf4e08f582ff764f90d72512c4e74402d073f0a.png?w=256&q=70&fm=webp&fit=max)
+![Moody’s logo](https://assets.claude.com/cbf4e08f582ff764f90d72512c4e74402d073f0a.png?w=256&q=70&fm=webp&fit=max)
 
 > “With our GenAI-ready data offerings, we continue to support our customers in their AI evolution—enriching our data via a semantic layer and delivering it through Model Context Protocol (MCP) servers and Smart APIs. Our partnership with Anthropic makes Moody’s vast data estate accessible directly where our customers are innovating.”
 
@@ -166,7 +166,7 @@ Cristina Pieretti
 
 Head of Digital Content and Innovation, Moody's
 
-![London Stock Exchange Group (LSEG) logo](https://assets.claude.com/c44267e39c06075450ac20b9d44793277387c752.png?w=256&q=70&fm=webp&fit=max)
+![LSEG logo](https://assets.claude.com/c44267e39c06075450ac20b9d44793277387c752.png?w=256&q=70&fm=webp&fit=max)
 
 > “LSEG has a long-established reputation for our open, partnership approach and meeting our customers wherever their workflows are taking place. Secure, enterprise grade AI applications, such as Claude, are expanding the opportunities for LSEG to build deep partnerships with customers.”
 

@@ -2,7 +2,7 @@
 
 # An off switch for dual-use knowledge in AI models
 
-![A neat grid of bright green dots on olive at left gives way, on beige at right, to a broken, halftone-textured grid with gaps and a single red dot.](https://assets.claude.com/cb7bda112838531aab350add9ac06b9fc54cbf7a.jpg?w=1920&q=75&fm=webp&fit=max)
+![A neat grid of bright green dots on olive at left gives way, on beige at right, to a broken, halftone-textured grid with gaps and a single red dot.](https://assets.claude.com/cb7bda112838531aab350add9ac06b9fc54cbf7a.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Jul 8, 2026

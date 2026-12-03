@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-cytcoq0y.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gd5fhpr8.png)
 
-![Design a local foraging guide result](https://academy.claude.com/assets/v1/design-a-local-foraging-guide-dh2oo11j.png)[Open artifact](https://claude.ai/public/artifacts/fb72e7a7-3e0f-4f81-859b-0e7a4667cb21)
+![Design a local foraging guide result](https://academy.claude.com/assets/media/ed7d8a7bb4765887219cdedc784a8fcbc6476c9d6af3c25ad483b4d756591c7e.png)[Open artifact](https://claude.ai/public/artifacts/fb72e7a7-3e0f-4f81-859b-0e7a4667cb21)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
 

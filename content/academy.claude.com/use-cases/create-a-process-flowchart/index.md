@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-f5mix6nn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqcpfb77.png)
 
-![Create a process flowchart result](https://academy.claude.com/assets/v1/create-a-process-flowchart-n1sqmq8d.png)[Open artifact](https://claude.ai/public/artifacts/6fd65172-ddef-499e-ad8e-7ed7d3f8d857)
+![Create a process flowchart result](https://academy.claude.com/assets/media/6103a5d04589eea6cedb2a312fb390c1b3fb2169a6c94a9feb15e79c052208f4.png)[Open artifact](https://claude.ai/public/artifacts/6fd65172-ddef-499e-ad8e-7ed7d3f8d857)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-a-process-flowchart)
 

@@ -2,7 +2,7 @@
 
 # Formalizing Fermat's Last Theorem
 
-![Formalizing Fermat's Last Theorem](https://assets.claude.com/8dac8ea46605662c8f6453d4311cb6b49d033645.jpg?w=1920&q=75&fm=webp&fit=max)
+![Formalizing Fermat's Last Theorem](https://assets.claude.com/8dac8ea46605662c8f6453d4311cb6b49d033645.jpg?w=2560&q=70&fm=webp&fit=max)
 
 Published
 :   Sep 4, 2026
@@ -87,7 +87,7 @@ The effort succeeded when we switched to using [Prove2Me](https://prove2me.verce
 2. **Speeding up Lean compilation and minimizing resource consumption** by separating theorem statements and proofs into different files, with the links between them maintained independently.
 3. **Enabling search and reuse** by maintaining a natural-language description of each theorem statement, resulting in a simpler proof path.
 
-![DAG showing Claude formalizing sub-theorems on the way to FLT](https://assets.claude.com/bd5445ef1c64fbdd1b07b15db94e89e501bc1075.png?w=3840&q=75&fm=webp&fit=max)
+![DAG showing Claude formalizing sub-theorems on the way to FLT](https://assets.claude.com/bd5445ef1c64fbdd1b07b15db94e89e501bc1075.png?w=2560&q=70&fm=webp&fit=max)
 
 Key milestones from the Prove2Me plan that Claude used to formalize Fermat’s Last Theorem. The three colored sections correspond to three core sub-theorems that Claude had to prove on the way to its final goal. This graph closely follows Wiles’s original proof.
 
@@ -129,9 +129,7 @@ The full proof is available on [GitHub](https://github.com/anthropics/fermats-la
 
 03This is partly because Mathlib is concise and well-reviewed, while our proof is likely much longer than it needs to be.
 
-## Authors & acknowledgements
-
-### Acknowledgements
+## Acknowledgments
 
 Our formalization effort is a small piece of the long history of Fermat’s theorem and the development of formal mathematics. The first full proof from Andrew Wiles together with Richard Taylor was a culmination of more than 300 years of mathematics, integrating ideas from Gerhard Frey, Jean-Pierre Serre, Ken Ribet, Barry Mazur, Robert Langlands, Jerrold Tunnell, Yutaka Taniyama, Goro Shimura, and André Weil, among others. Claude’s proof follows [the exposition by Henri Darmon, Fred Diamond, and Richard Taylor.](https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf)
 

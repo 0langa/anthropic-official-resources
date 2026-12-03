@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-dqyhqc8w.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-naat4n0h.png)
 
-![Create health and exercise notes result](https://academy.claude.com/assets/v1/create-health-and-exercise-notes-nywplaxg.png)
+![Create health and exercise notes result](https://academy.claude.com/assets/media/db7f303d368869d38f293857810b17a11c51785a58238229ad72c3e9b91b6cc9.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/create-health-and-exercise-notes)
 

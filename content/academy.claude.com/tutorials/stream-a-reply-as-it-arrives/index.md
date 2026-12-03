@@ -12,7 +12,7 @@ If you save text as it arrives, you can resume the reply after an interruption.
 
 Suppose your app answers questions about networking. Your app sends a user's question with `client.messages.create()`: "Explain what a load balancer does, in three short paragraphs." The call returns once Claude has written the whole reply, so your app shows a spinner until then. That wait can last several seconds.
 
-In the animation below, streaming shows the first words in less than half the time that `client.messages.create()` takes to return. The exact timing varies from request to request.
+In the animation below, which is based on one request of each kind, streaming shows the first words in less than half the time that `client.messages.create()` takes to return. The exact timing varies from request to request.
 
 Animation: the same request sent with messages.create and with messages.stream, side by side.
 
@@ -263,7 +263,7 @@ Keep three things in mind when you adapt the script:
 
 ## Try interrupting a stream[](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
 
-In the explorer below, you can send a question and interrupt the reply while it streams. You can then choose what your code sends next and how it joins the saved and resumed text, and see what your user sees. As in the script, `partial` is the text that arrived before the interruption, and `rest` is the resumed text.
+In the explorer below, you can send a question and interrupt the reply while it streams. The explorer plays back real replies from earlier requests, and the first stream is slowed so you have time to interrupt it. You can then choose what your code sends next and how it joins the saved and resumed text, and see what your user sees. As in the script, `partial` is the text that arrived before the interruption, and `rest` is the resumed text.
 
 Explorer: interrupt a stream, set what your code sends next and how it joins the two parts, and read what your user sees.
 

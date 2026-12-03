@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-hy25hv4i.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-la1k0ul8.png)
 
-![Research roadmap Word document Claude creates for a literature review](https://academy.claude.com/assets/v1/plan-your-literature-review-etqhk9vh.png)
+![Research roadmap Word document Claude creates for a literature review](https://academy.claude.com/assets/media/3e27dca32b15ed6279f3875fa02e29138c9b4b4a1607e45889fbf2a2012d99f8.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/plan-your-literature-review)
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-b4hv41sc.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-it72wa8i.png)
 
-![Plan your career path result](https://academy.claude.com/assets/v1/plan-your-career-path-iar8vg4f.png)
+![Plan your career path result](https://academy.claude.com/assets/media/078c894a0bdaf8187baaa78d37aa7e4bc6e7ae1bbf03b276136171dabca84399.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/plan-your-career-path)
 

@@ -8,7 +8,7 @@ Try in ClaudeCopy prompt
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-ll0wwlky.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mjll2bxc.png)
 
-![Statistical reproducibility analysis workbook Claude creates to verify a paper's claims](https://academy.claude.com/assets/v1/verify-statistics-from-raw-data-8du7m0z5.png)
+![Statistical reproducibility analysis workbook Claude creates to verify a paper's claims](https://academy.claude.com/assets/media/4e223239328a2f7f54e7b035808e6f129eae928ec15bf8070edafad5e996b4dd.png)
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/verify-statistics-from-raw-data)
 
