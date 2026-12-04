@@ -16,11 +16,11 @@ Topics
 
 Related articles
 
-- Partnerships
+- Security
 
-  Jun 3, 2026
+  Dec 2, 2026
 
-  [Introducing the Services Track and Partner Hub of the Claude Partner Network](https://www.anthropic.com/news/services-track-partner-hub)
+  [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=healthcare)
 

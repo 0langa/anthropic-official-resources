@@ -20,11 +20,11 @@ Topics
 
 Related articles
 
-- Partnerships
+- Security
 
-  Apr 24, 2026
+  Dec 2, 2026
 
-  [Anthropic and NEC collaborate to build Japan’s largest AI engineering workforce](https://www.anthropic.com/news/anthropic-nec)
+  [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=government-capacity)
 

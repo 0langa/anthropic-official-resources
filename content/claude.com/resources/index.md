@@ -64,7 +64,19 @@ Open a pull request and get back to building. Claude can now review pull request
 
 [Learn more](https://claude.com/resources/articles/introducing-claude-ship)
 
-[ArticleNov 30, 2026
+[ArticleDec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+
+### Run Claude on premises via AWS AI Factories
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
 
 ### Claude projects are now in beta on Team and Enterprise plans
 
@@ -84,18 +96,7 @@ Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[ArticleNov 23, 2026
-
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[Video4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
+Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
 
 ## Best practices
 
@@ -171,7 +172,13 @@ Video
 
 Stripe CEO Patrick Collison joined Boris to talk about how Stripe builds with Claude Code.
 
-[ArticleNov 23, 2026
+[Video9 min watch
+
+### How AI is being used in medical research
+
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
+
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[ArticleNov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -183,15 +190,7 @@ Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-wh
 
 Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
 
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
+(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
 ## Insights
 
@@ -237,9 +236,15 @@ The latest on how enterprises and partners are adopting and building with Claude
 
 [See more](https://claude.com/resources/enterprise-announcements)
 
-[ArticleNov 12, 2026
+[ArticleDec 2, 2026
+
+### New ways to build with Claude on AWS
+
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleNov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
+
+J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
 Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[ArticleNov 9, 2026
 
@@ -251,11 +256,7 @@ Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude CoworkClaude Code1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[ArticleOct 21, 2026
-
-### HCLTech joins the Claude Partner Network as a Global Premier partner
-
-HCLTech will bring Claude into the solutions it provides for banks, hospitals, telecom companies, and manufacturers.](https://claude.com/resources/articles/hcltech-joins-claude-partner-network)
+Claude CoworkClaude Code1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
 
 ## Articles
 
@@ -283,11 +284,13 @@ Claude Platform](https://claude.com/resources/articles/building-agents-when-to-f
 
 ### Introducing Claude Duet
 
-A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)[ArticleNov 30, 2026
+A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)[ArticleDec 3, 2026
 
-### Claude projects are now in beta on Team and Enterprise plans
+### Understanding the business value of Claude Code
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 
 ## Guides
 
@@ -331,7 +334,11 @@ Live and recorded sessions with Anthropic and customer teams — demos, deep div
 
 [See more](https://claude.com/resources/webinars)
 
-[WebinarUpcoming | Dec 14, 2026
+[WebinarUpcoming | Dec 15, 2026
+
+### How legal teams can get started with Claude
+
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[WebinarUpcoming | Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -349,11 +356,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
 
-Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[WebinarUpcoming | Dec 9, 2026
-
-### How Anthropic secures its agents
-
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
+Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
 
 ## Videos
 
@@ -361,7 +364,13 @@ Watchable demos, talks, and tutorials from the teams building and using Claude.
 
 [See more](https://claude.com/resources/videos)
 
-[Video4 min watch
+[Video9 min watch
+
+### How AI is being used in medical research
+
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
+
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[Video4 min watch
 
 ### Five brand new ways to use Claude at work
 
@@ -391,12 +400,4 @@ Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video10 min watch
-
-### How Factory is building autonomous software with Claude
-
-Factory is bringing autonomy to software engineering with Droids, AI coding agents that handle enterprise work. In this conversation, Co-founder and CEO Matan Grinberg sits down with Anthropic's Kai Gill to talk about his journey founding Factory, how Claude's frontier models handle long-horizon tasks across large codebases so teams can trust agent plans with less oversight, and what it will take to build a fully autonomous "dark factory" for software.
-
-Claude Platform
-
-(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)

@@ -58,7 +58,7 @@ Tony Baker
 
 VP, Digital Trust & Chief Product Security Officer, Rockwell Automation
 
-![PwC logo](https://assets.claude.com/3b11d2c9bb56881898e54b4a31428d9d6d8d6131.svg)
+![PwC logo](https://assets.claude.com/8f637bff5613e164060070d6657a6ae53b59764c.svg)
 
 > “Through our work with critical infrastructure organizations, PwC’s cyber OT practice has seen firsthand the gravity of consequences cyber breaches can have in these environments. I firmly believe that a coordinated, industry-wide effort is necessary to identify vulnerabilities, mitigate risks, and strengthen the resilience of our critical systems.”
 
@@ -66,7 +66,7 @@ Harshul Joshi
 
 Partner, US OT/ICS Security Lead, Cyber Data and Tech Risk, PwC
 
-![Palo Alto Networks logo](https://assets.claude.com/c052b975e699b0755c9f88db2252aa7db240b0d0.png?w=256&q=70&fm=webp&fit=max)
+![Palo Alto Networks logo](https://assets.claude.com/9a0bba4985e075082070e2a6112a6fb102ac4d36.svg)
 
 > “Threat actors are using AI to find and exploit exposures at machine speed. By combining Unit 42 threat intelligence and operational expertise with Anthropic’s frontier models, we’re helping operators defend against adversaries looking to attack and disrupt essential services. Together, we are giving defenders the speed and precision needed to close attack paths before exposure becomes impact.”
 
@@ -98,7 +98,7 @@ Jon Lavender
 
 Chief Technology Officer, Dragos
 
-![CrowdStrike logo](https://assets.claude.com/76c53a925387c279bbbe26e9deab307b85095b5c.png?w=384&q=70&fm=webp&fit=max)
+![CrowdStrike logo](https://assets.claude.com/285288093bbab90b56522c2e9288aedc34917dd8.svg)
 
 > “Critical infrastructure is where cyber risk becomes real-world risk. As adversaries use AI to move faster and operate at greater scale, critical infrastructure facing machine-speed threats requires machine-speed defense. By bringing CrowdStrike’s deep security context and expertise together with Anthropic’s frontier AI expertise, we can put a greater advantage in the hands of critical infrastructure defenders.”
 
@@ -106,7 +106,7 @@ Daniel Bernard
 
 Chief Business Officer, CrowdStrike
 
-![Hitachi, Ltd. logo](https://assets.claude.com/725713983720f6f6ef335910412d7b133a33632a.png?w=256&q=70&fm=webp&fit=max)
+![Hitachi logo](https://assets.claude.com/725713983720f6f6ef335910412d7b133a33632a.png?w=256&q=70&fm=webp&fit=max)
 
 > “Amid the rapid evolution of AI and the increasing sophistication and speed of cyber threats, ensuring cybersecurity in OT environments that support social infrastructure has become one of the highest priorities facing society today. Through participation in this program, we look forward to collaborating with Anthropic and fellow partners to further enhance cyber resilience for critical infrastructure.”
 
@@ -114,7 +114,7 @@ Hiroaki Koiwa
 
 Head of Cyber CoE, AI & Software Services Business Unit, Hitachi, Ltd.
 
-![Deloitte & Touche LLP logo](https://assets.claude.com/22857317c8e8d0c1cd3f6d00b8c10a85796df710.png?w=256&q=70&fm=webp&fit=max)
+![Deloitte logo](https://assets.claude.com/a3e9d3ff277e8dcfc1e0961f83dfe49c729c656d.svg)
 
 > “As AI accelerates, critical infrastructure operators need solutions that address security vulnerabilities at machine speed. Together with Anthropic, Deloitte is helping provide these enterprises with the enablement needed to close security gaps and strengthen resilience, moving at pace with the realities of frontier AI.”
 
@@ -130,7 +130,7 @@ Andrew Turner
 
 President of Commercial Cyber, Booz Allen
 
-![Accenture logo](https://assets.claude.com/8cf3e7a12583cce3f9afe1f1081619045776d449.png?w=256&q=70&fm=webp&fit=max)
+![Accenture logo](https://assets.claude.com/28d5864750eb43e012617c0a4814a9d975e72c0b.svg)
 
 > “Organizations that keep our power on, medicine safe, food supply secure, and communications running face some of the most consequential cyber risks in the world. Accenture is committed to bringing our deep OT security expertise to the organizations that protect the critical infrastructure communities depend on every day. This partnership will help put AI-powered defense in the hands of those who need it most.”
 

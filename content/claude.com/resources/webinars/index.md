@@ -8,6 +8,18 @@ Unsubscribe at any time.
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
+[WebinarUpcoming | Dec 15, 2026
+
+### How legal teams can get started with Claude
+
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
+
+[WebinarUpcoming | Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+
 [WebinarOn demand
 
 ### Claude Rearview Roadmap Review: November 2026
@@ -20,53 +32,55 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
 
-[WebinarUpcoming | Dec 9, 2026
+[WebinarUpcoming | Dec 17, 2026
 
-### How Anthropic secures its agents
+### From Claude Code to an AI-native SDLC
 
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
+In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
 
-[WebinarUpcoming | Dec 8, 2026
+Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
 
-### Best Practices for Government: IT Modernization with Claude
+[WebinarUpcoming | Dec 15, 2026
 
-Hear directly from a government technology leader on modernizing a legacy system with Claude, what they learned, and how peers can do it securely.](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)
+### How legal teams can get started with Claude
 
-[WebinarUpcoming | Dec 3, 2026
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-### Engineers, agents, and Black Friday: what Shopify learned at peak
-
-As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)
-
-[WebinarOn demand
-
-### Claude Rearview Roadmap Review: November 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
-
-Featured resource 1 of 5: Claude Rearview Roadmap Review: November 2026
+Featured resource 1 of 5: How legal teams can get started with Claude
 
 Advanced filters
 
-Showing 22 of 123 resources
+Showing 25 of 127 resources
 
 ## Upcoming webinars
 
 Register for the live sessions with Anthropic and partner teams — bring your questions and get answers in real time.
 
-[WebinarUpcoming | Dec 3, 2026
-
-### Engineers, agents, and Black Friday: what Shopify learned at peak
-
-As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[WebinarUpcoming | Dec 8, 2026
+[WebinarUpcoming | Dec 8, 2026
 
 ### Best Practices for Government: IT Modernization with Claude
 
 Hear directly from a government technology leader on modernizing a legacy system with Claude, what they learned, and how peers can do it securely.](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[WebinarUpcoming | Dec 9, 2026
 
+### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[WebinarUpcoming | Dec 9, 2026
+
 ### How Anthropic secures its agents
 
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
+Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[WebinarUpcoming | Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[WebinarUpcoming | Dec 15, 2026
+
+### How legal teams can get started with Claude
+
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[WebinarUpcoming | Dec 17, 2026
+
+### From Claude Code to an AI-native SDLC
+
+In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
+
+Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
 
 ## Recurring webinars
 
@@ -124,7 +138,11 @@ Claude Code](https://claude.com/resources/webinars/claude-code-foundations-serie
 
 Missed the session? Stream past sessions anytime and catch up at your own pace.
 
-[WebinarOn demand
+[WebinarDec 3, 2026
+
+### Engineers, agents, and Black Friday: what Shopify learned at peak
+
+As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[WebinarOn demand
 
 ### Claude Rearview Roadmap Review: November 2026
 
@@ -146,7 +164,7 @@ Claude PlatformClaude Code](https://claude.com/resources/webinars/build-agents-w
 
 Most nonprofit staff on Claude open a chat, get a decent but generic answer, and go back to doing it by hand.
 
-Claude for Nonprofits](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)[WebinarNov 12, 2026
+Claude for Nonprofits](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)[WebinarOn demand
 
 ### Claude in Microsoft Foundry: control the cost, prove the value
 
@@ -180,17 +198,9 @@ Claude CodeClaude Platform3 more: Claude Cowork, Claude apps, and Claude Enterpr
 
 Learn how to control and optimize Claude spend on AWS, from admin controls and default models to cost per task for API agents.
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9040d53-be56-4092-88b5-ec19c178e20c)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9040d53-be56-4092-88b5-ec19c178e20c)
 
-### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered
-
-Your advisors want to use Claude for Financial Advisors. Before you turn on Cowork, you need to know how client data is handled.
-
-Claude CoworkClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)
-
-View more
+[View more](https://claude.com/resources/webinars?page=2)
 
 ## Webinar series
 

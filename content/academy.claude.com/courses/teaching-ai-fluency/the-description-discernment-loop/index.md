@@ -57,7 +57,7 @@ Exercise 1Exercise 2
 
 Estimated time: 10 minutes.
 
-Continue the conversation from Exercise 2, and let your AI partner know that you are designing a Description-Discernment loop focused lesson based on the same scenario as in the previous exercise.
+Continue the conversation from the previous lesson, and let your AI partner know that you are designing a Description-Discernment loop focused lesson based on the same scenario.
 
 *Developing a scenario for your students:*
 
@@ -99,9 +99,9 @@ Estimated time: 20 minutes.
 
 - Work with AI to create a progression where students experiment with different interaction styles and their effects
 - Discuss how to help students recognize when and how AI behaviors are appropriate and useful to their goals
-- Include checkpoints where students document how their Process understanding changes over time
+- Include checkpoints where students document how their Performance understanding changes over time
 
-*(Optional) Export as executable plan :*
+*(Optional) Export as executable plan:*
 
 - Ask the AI to help you compile your scenario, activities, and assessment into a complete lesson plan
 - Include clear learning objectives that emphasize loop thinking

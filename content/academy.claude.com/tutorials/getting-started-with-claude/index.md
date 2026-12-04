@@ -753,7 +753,7 @@ Claude pitches the update at that level.
 
 Check the model
 
-Open the model selector. The default is enough for a short deck. [Learn more →](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+Open the model selector. The default is enough for a short deck. [Learn more →](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Ready to send.
 

@@ -17,11 +17,11 @@ Topics
 
 Related articles
 
-- Partnerships
+- Security
 
-  Mar 12, 2026
+  Dec 2, 2026
 
-  [Anthropic invests $100 million into the Claude Partner Network](https://www.anthropic.com/news/claude-partner-network)
+  [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=education)
 

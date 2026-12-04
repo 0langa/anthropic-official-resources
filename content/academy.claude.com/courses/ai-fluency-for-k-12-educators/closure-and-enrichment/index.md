@@ -31,7 +31,7 @@ one clear next step: a real task to tackle with AI this week.
 
 ## Key takeaways[](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/closure-and-enrichment)
 
-- **The 4D Framework is loop, not a line.** You might flow from Delegation to Description, back to Discernment, and realize you want to delegate differently.
+- **The 4D Framework is a loop, not a line.** You might flow from Delegation to Description, back to Discernment, and realize you want to delegate differently.
 - **Use blueprints to guide your work with AI.** Step-by-step guides for common educator tasks live in the [use case library(opens in new tab)](https://academy.claude.com/all).
 - **Share with your community.** Use your completion badge to start conversations about AI fluency in your school.
 

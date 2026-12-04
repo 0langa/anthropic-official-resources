@@ -112,6 +112,8 @@ Disconnecting removes Claude's access to your Microsoft 365 data. Reconnecting l
 
 - Your IT team may need to approve third-party app access. If your organization restricts unapproved apps, ask your admin to check organizational policies.
 
+- If Microsoft keeps asking you to verify or sends you back to sign in, a Conditional Access policy may be blocking the connection. Ask your Microsoft Entra admin to see **[Conditional Access is blocking the connection](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector#h_c7635fb6e2)**.
+
 - Try a different browser, or disable ad blockers and privacy extensions that might block authentication popups.
 
 - Clear cookies and cache and try again.
@@ -136,7 +138,7 @@ Yes. Claude can search shared mailboxes you have delegate access to in Microsoft
 
 **Why don't I see write tools?**
 
-Write tools require extra setup on the admin side: a Microsoft Entra administrator needs to consent to updated permissions, and your organization needs to enable write tools for your account. If you connected before write tools, or the Teams write tools, launched, ask your admin to complete both steps. On or after December 9, 2026, write tools that are still blocked by default will be turned on and set to **Needs approval**, unless your admin has set them, or the whole connector, to **Blocked**. For details, see **[Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector)**.
+Write tools require extra setup on the admin side: a Microsoft Entra administrator needs to consent to updated permissions, and your organization needs to enable write tools for your account. If you connected before write tools, or the Teams write tools, launched, ask your admin to complete both steps. On or after December 9, 2026, write tools that are still blocked by default will be turned on and will require approval, unless your admin has set them, or the whole connector, to **Blocked**. For details, see **[Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector)**.
 
 **Why does Claude ask me to confirm before it sends or changes something?**
 
@@ -152,7 +154,7 @@ Only ones you're a member of. Claude mirrors your Microsoft 365 permissions, so 
 
 **Why can't Claude open a file or email I can open?**
 
-Your organization may block some Microsoft Purview sensitivity labels in Claude (beta, Enterprise plans). The connector then refuses a file or email with a blocked label, or one whose label can't be determined, even when you can open it in Microsoft 365. Mail folder lists leave these emails out. Learn more in **[Block files and email from Claude by sensitivity label](https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label)**.
+Your organization may block some Microsoft Purview sensitivity labels in Claude (Enterprise plans). The connector then refuses a file or email with a blocked label, or one whose label can't be determined, even when you can open it in Microsoft 365. Mail folder lists leave these emails out. Learn more in **[Block files and email from Claude by sensitivity label](https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label)**.
 
 **What if I try to connect before my admin has set things up?**
 
@@ -344,7 +346,7 @@ Microsoft 365 stays under your control once connected. A few things to keep in m
 
 4. With a work or school account:
 
-  1. Your organization may block the document's sensitivity label (beta, Enterprise plans), which can leave it out of search results. See **Why can't Claude open a file or email I can open?** in **[Frequently asked questions](#h_7d17060986)**.
+  1. Your organization may block the document's sensitivity label (Enterprise plans), which can leave it out of search results. See **Why can't Claude open a file or email I can open?** in **[Frequently asked questions](#h_7d17060986)**.
 
   2. Try specifying the SharePoint site or library name in your prompt.
 

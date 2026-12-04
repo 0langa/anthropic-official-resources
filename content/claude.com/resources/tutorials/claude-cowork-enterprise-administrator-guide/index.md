@@ -51,7 +51,7 @@ Identify who you need before you start. Later steps stall if these people aren�
 
 #### Confirm endpoint and network prerequisites
 
-- By default on Enterprise plans, Claude Cowork runs locally on each user’s machine, with code execution sandboxed in a kernel-isolated environment. As a result, it has different infrastructure requirements than claude.ai. On the web and mobile, Claude Cowork sessions run in Anthropic’s cloud. For an overview of where Claude Cowork runs, see [Use Claude Cowork on Team and Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans).
+- When members use Cowork as a separate option on Enterprise plans, it runs locally by default on each user’s machine, with code execution sandboxed in a kernel-isolated environment. As a result, it has different infrastructure requirements than claude.ai. On the web and mobile, Claude Cowork sessions run in Anthropic’s cloud. In the unified Claude experience, work that needs to run code or use files runs in Anthropic’s cloud. For an overview of where Claude Cowork runs, see [Use Claude Cowork on Team and Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans).
 
 Verify your fleet and network can support it — endpoint and network issues are the most common cause of deployment problems. Ensure that required domains are allowlisted, minimum OS versions are met, and any proxy or firewall rules permit Claude Cowork traffic.
 
@@ -78,7 +78,7 @@ Identity is the foundation everything else depends on. RBAC, connectors, and dep
 
 #### Configure Role-based access controls
 
-- Create [custom roles(opens in new tab)](https://support.claude.com/en/articles/13930452) with the Claude Cowork capability and assign them to groups. Users on a built-in role get Claude Cowork whenever it’s on org-wide. If it’s off, leave it off until users are migrated to custom roles. See [RBAC setup(opens in new tab)](https://support.claude.com/en/articles/13930458) for configuration steps.
+- Create [custom roles(opens in new tab)](https://support.claude.com/en/articles/13930452) with the Claude Cowork capability and assign them to groups. Users on a built-in role get Claude Cowork whenever it’s on org-wide. If it’s off, leave it off until users are migrated to custom roles. Turning Claude Cowork off doesn't turn off the unified Claude experience, which has its own switch, `Chat and Cowork unified`. With Cowork off, Claude can still run code and work with files from a chat if three settings are on: `Chat and Cowork unified`, `Chat`, and `Cloud code execution and file creation`. See the Help Center's [Enterprise setup guide(opens in new tab)](https://support.claude.com/en/articles/17444462). See [RBAC setup(opens in new tab)](https://support.claude.com/en/articles/13930458) for configuration steps.
 - Roles are additive — a user in multiple groups gets the union of permissions. [Spend limits(opens in new tab)](https://support.claude.com/en/articles/13799932) work differently: when a user is in more than one group with a limit, one org-wide setting (Member limit from groups, under Spending defaults in Organization settings > Usage) decides whether the higher or the lower group limit applies.
 - Migrate users to custom roles only once roles are configured and every user you migrate is in a group that has one. Users migrated without a role lose access to every feature custom roles control until they get one or you switch them back to their previous role.
 
@@ -133,7 +133,7 @@ An ideal Claude Cowork task produces a deliverable: a document, a financial mode
 
 ### Claude Cowork Analytics[](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 
-Before defining success metrics, know where your data lives. Claude Cowork usage data is available through two channels: the admin dashboard in claude.ai and the Analytics API. Together, they give you visibility into how your organization is adopting and using Claude Cowork — from high-level active user trends down to which skills and connectors see the most use.
+Before defining success metrics, know where your data lives. Claude Cowork usage data is available through two channels: the admin dashboard in claude.ai and the Analytics API. Together, they give you visibility into how your organization is adopting and using Claude Cowork — from high-level active user trends down to which skills and connectors see the most use. Where members have the unified Claude experience, both channels report their chat and Cowork usage under `Chat and Cowork unified` instead of Chat or Cowork. When you add up Claude Cowork spend, tokens, or messages, include it, or your Cowork numbers will seem to drop as members move over. To count people, use the overall active users figure rather than adding products together. The dashboard’s Top connectors and Top skills cards don’t include it.
 
 #### Admin Dashboard
 

@@ -59,8 +59,8 @@ Start a conversation with Claude (for convenience, we will refer to Claude in ma
 
 *Before you begin:*
 
-- Share the fluency summary attached to this lesson with the AI so it can understand which Framework you mean
-- Share the video transcripts (see Lesson 1 resources) with the AI so they understand the four teaching approaches
+- Share [a copy of the AI Fluency Framework(opens in new tab)](https://ringling.libguides.com/ai/framework) with the AI so it can understand which Framework you mean
+- Share the video transcript (open the Transcript tab under the lesson video) with the AI so it understands the four teaching approaches
 
 *Opening the conversation:*
 
@@ -115,7 +115,7 @@ Continue your conversation to explore how each approach would work for your cont
 - Plan how to dive deep into all three sub-components of your chosen competency
 - Design activities that thoroughly explore your chosen D from multiple angles
 
-Note that we’ll work on designing loop-based lessons in parts 2 and 3 of this lesson.
+Note that we’ll work on designing loop-based lessons in the next two lessons.
 
 
 ## Video transcript

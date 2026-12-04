@@ -50,7 +50,19 @@ Once an Owner [turns projects on (opens in new tab)](https://claude.ai/admin-set
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 30, 2026
+[ArticleDec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+
+### Run Claude on premises via AWS AI Factories
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
 
 ### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
 
@@ -62,15 +74,7 @@ Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-
 
 Open the artifacts you use every day like any other app, and let them do more on your computer
 
-Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24, 2026
-
-### MCP servers can now ship skills, run tasks, and more with Claude
-
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[ArticleNov 23, 2026
-
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Claude apps](https://claude.com/resources/articles/install-as-app)
 
 ## Transform how your organization operates with Claude
 

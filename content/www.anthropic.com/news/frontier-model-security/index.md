@@ -16,11 +16,11 @@ Topics
 
 Related articles
 
-- Policy
+- Security
 
-  Jun 12, 2026
+  Dec 2, 2026
 
-  [Statement on the US government directive to suspend access to Fable 5 and Mythos 5](https://www.anthropic.com/news/fable-mythos-access)
+  [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

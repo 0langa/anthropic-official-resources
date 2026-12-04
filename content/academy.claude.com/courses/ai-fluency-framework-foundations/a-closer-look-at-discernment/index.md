@@ -58,7 +58,7 @@ Practice Product, Process, and Performance Discernment by evaluating AI-generate
 
 **Step 1: Return to Your Area of Expertise**
 
-Recall the topic you discussed with Claude in the earlier exercise (Lesson 2, Exercise 2: "Explore something you love"). This was a topic where you had strong knowledge and passion.
+Recall the topic you discussed with Claude in the earlier exercise ("Explore something you love" in The 4D Framework lesson). This was a topic where you had strong knowledge and passion.
 
 **Step 2: Ask for Multiple Explanations**
 
@@ -94,7 +94,7 @@ Drawing on your expertise, carefully evaluate each explanation provided by Claud
 
 Based on your evaluation:
 
-1. Identify the strongest explanation and specifically tell Claude specifically why it's effective
+1. Identify the strongest explanation and tell Claude specifically why it's effective
 2. Identify the weakest explanation and provide specific feedback on what makes it problematic
 3. Work with Claude to create an improved version that addresses the issues you identified
 

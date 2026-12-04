@@ -95,6 +95,8 @@ json
 }
 ```
 
+On Windows outside WSL, `api-policy.sh` can't start, so the hook checks no edits.
+
 The hook needs `jq`. If `jq` is missing or fails, it tells Claude that the edit was not checked. Save the script as `.claude/hooks/api-policy.sh` and make it executable with `chmod +x`:
 
 bash

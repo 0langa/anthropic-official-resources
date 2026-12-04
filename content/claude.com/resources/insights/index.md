@@ -138,4 +138,4 @@ Claude Enterprise](https://claude.com/resources/guides/claude-for-the-legal-indu
 
 Claude Cowork](https://claude.com/resources/articles/claude-for-the-legal-industry)
 
-View more
+[View more](https://claude.com/resources/insights?page=2)

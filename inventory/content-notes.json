@@ -7135,6 +7135,9 @@
   "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed": [
     "Native source; upstream MDX components retained."
   ],
@@ -7604,6 +7607,18 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/ruby?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/authentication": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/operations": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/typescript": [
@@ -8413,6 +8428,9 @@
   "https://platform.claude.com/docs/en/models/fable-5-2/overview": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/models/fable-5-2/overview?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2": [
     "Native source; upstream MDX components retained."
   ],
@@ -8462,6 +8480,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/models/mythos-5-2/overview": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/models/mythos-5-2/overview?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/models/mythos-5/overview": [
@@ -10306,6 +10327,9 @@
   "https://support.claude.com/en/articles/17318731": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/17318731-use-claude-code-local-mode-and-claude-cowork-local-mode-on-a-hipaa-ready-enterprise-plan": [
     "Native source; upstream MDX components retained."
   ],
@@ -10547,6 +10571,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for": [
@@ -11361,6 +11388,10 @@
   "https://www.anthropic.com/research": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
+  "https://www.anthropic.com/research/2026-midterms": [
+    "Embedded media URLs preserved; video/audio binaries are not mirrored.",
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html, https://assets.claude.ai/brand/artifacts/research/post-election-2026/Figure%204_Interactive.html, https://assets.claude.ai/brand/artifacts/research/post-election-2026/fig2-tiles-1.html"
+  ],
   "https://www.anthropic.com/research/2028-ai-leadership": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
@@ -11678,6 +11709,9 @@
     "Embedded media URLs preserved; video/audio binaries are not mirrored.",
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
+  "https://www.anthropic.com/research/honeytokens": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
   "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
@@ -11840,7 +11874,7 @@
   ],
   "https://www.anthropic.com/research/self-replicating-ai": [
     "Embedded media URLs preserved; video/audio binaries are not mirrored.",
-    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/04-inference-setup-grid-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/07-end-to-end-replication-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/08-replication-with-setup-scripted-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/09-small-model-capability-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/19-device-population-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/20-spear-phishing-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/21-test-network-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/22-guidance-grid-light.html"
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/04-inference-setup-grid-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/07-end-to-end-replication-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/08-replication-with-setup-scripted-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/09-small-model-capability-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/13-memory-per-box-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/14-prefill-speed-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/15-decode-speed-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/16-context-window-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/17-tokens-per-memento-chain-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/19-device-population-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/20-spear-phishing-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/21-test-network-light.html, https://assets.claude.ai/brand/artifacts/editorial/ai-worms-figures-blog/22-guidance-grid-light.html"
   ],
   "https://www.anthropic.com/research/server-firmware-vulnerability": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"

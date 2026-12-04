@@ -16,9 +16,9 @@ Build your skills with written guides and video lessons, from quick tasks to com
 
 ·7 min](https://academy.claude.com/tutorials/intro-to-projects)[![](https://academy.claude.com/assets/v1/thumbnail.light-lala3ba3.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-d7ynyke1.png)
 
-### Choosing a Claude model for knowledge workers
+### Choosing a Claude model for work
 
-·7 min](https://academy.claude.com/tutorials/choosing-the-right-claude-model)[![](https://academy.claude.com/assets/v1/thumbnail.light-dhh4ob67.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-zr9ufl29.png)
+·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)[![](https://academy.claude.com/assets/v1/thumbnail.light-dhh4ob67.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-zr9ufl29.png)
 
 ### Getting started with connectors
 

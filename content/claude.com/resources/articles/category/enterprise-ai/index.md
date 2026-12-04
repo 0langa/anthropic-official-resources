@@ -8,6 +8,12 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[ArticleNov 23, 2026
+
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
+
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+
 [ArticleNov 10, 2026
 
 ### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
@@ -32,33 +38,21 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 30, 2026
+[ArticleDec 3, 2026
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+### Understanding the business value of Claude Code
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
 
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 
-[ArticleNov 25, 2026
+[ArticleNov 23, 2026
 
-### Migrating our Messages API to Rust
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
 
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
-
-[ArticleNov 10, 2026
-
-### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
-
-Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
-
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
-
-Featured resource 1 of 5: Introducing Claude Whiteboards, Claude Sheets, and Claude Data
+Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
 
 Advanced filters(1)
 

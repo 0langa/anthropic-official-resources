@@ -109,8 +109,8 @@ Spend 5-10 minutes chatting with Claude about a topic you're passionate about an
 2. Have a natural conversation with Claude about this topic, like you would with someone who shares your interest.
 3. Try to notice moments where:
    - Claude enhances your thinking
-   - You need to clarify or correct the Claude's understanding
-   - Your expertise leads you to evaluate the Claude's responses
+   - You need to clarify or correct Claude's understanding
+   - Your expertise leads you to evaluate Claude's responses
 
 
 ## Exercise 3
@@ -123,7 +123,7 @@ Spend 5-10 minutes asking Claude to teach you about a topic you're unfamiliar wi
 
 1. Choose a topic you'd like to learn more about.
 2. Engage Claude in a conversation to help you understand the basics of this topic. Don't worry about prompting the "wrong way" or the "right way." Just ask Claude to teach you.
-3. Try to notice moments where the Claude:
+3. Try to notice moments where Claude:
    - Offers helpful explanations
    - Provides examples that make abstract ideas concrete
    - Responds naturally to your questions as they arise

@@ -18,7 +18,7 @@ You will need:
 - **A funded usage balance:** on a Team plan, Claude Tag won't answer in channels until your organization's usage balance is funded. How channel work bills, and the card-billed vs. invoiced difference, is in [Set a spend limit(opens in new tab)](https://claude.com/docs/claude-tag/admins/set-spend-limit).
 - **An IP allowlist entry, filed early:** if a connected service restricts by source IP, add Anthropic's published egress range now; enterprise allowlist changes can take days, and every connected service must be reachable from the internet ([network requirements(opens in new tab)](https://claude.com/docs/claude-tag/admins/network-requirements) has the range).
 - **A Claude organization without Zero Data Retention (ZDR), customer-managed encryption keys (CMEK), or Anthropic's HIPAA configuration for Claude Code and Cowork in local mode:** none of these permits Claude Tag. If other Claude products need them, ask your account team about a separate Claude organization to hold the Slack pairing.
-- **`Scheduled tasks (Was Routines)` enabled for your Claude organization (Organization settings › Capabilities › Remote sessions):** Claude Tag requires the feature. Until an admin enables it, every mention and direct message (DM) gets an "unavailable" reply and no work happens.
+- **`Scheduled tasks` enabled for your Claude organization (Organization settings › Capabilities › Remote sessions):** Claude Tag requires the feature. Until an admin enables it, every mention and direct message (DM) gets an "unavailable" reply and no work happens.
 - **One Claude organization to hold the pairing:** a Slack workspace (or Enterprise Grid) pairs with one Claude organization at a time. If your company has multiple organizations, determine which one holds the pairing before you connect.
 
 ### The six decisions you own[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
@@ -26,7 +26,7 @@ You will need:
 1. **Where Claude Tag lives:** the paired workspace and which channels it works in (sections 3–4).
 2. **Who steers it:** Owners hold the admin controls (on Enterprise, they can share most of them through a custom role); channel members shape their own channel from within it (sections 4–5).
 3. **What it can touch:** repositories, credentials, connections, and plugins, organized into access bundles and scoped to different levels (section 4).
-4. **How it behaves:** ambient or mention-only, controlled by a switch on each channel's `Configure` page, plus written instructions (section 5).
+4. **How it behaves:** ambient or mention-only, set with the `How Claude participates` choice on each channel's `Configure` page, plus written instructions (section 5).
 5. **What it remembers:** channel and workspace memory that you can open, edit, and delete (section 5).
 6. **What it costs:** a monthly ceiling for the organization and a limit per channel (section 6).
 
@@ -36,9 +36,9 @@ When a question about Claude Tag comes up later, start by working out which of t
 
 Claude Tag's settings are spread across several pages in claude.ai and Slack, each controlling a different type of configuration.
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Surface</th><th class="border-b border-strong p-sm text-left font-medium">Who changes it</th><th class="border-b border-strong p-sm text-left font-medium">What it controls</th></tr></thead><tbody><tr><td class="border-b p-sm">The Claude Tag admin page, under Organization settings › Products</td><td class="border-b p-sm">An Owner (on Enterprise, a Claude Tag admin can manage most of it; section 4)</td><td class="border-b p-sm">Access, custom instructions, the default model, and where Claude Tag may operate, per scope, plus each channel's <code class="cds-inline-code">Respond automatically</code> switch</td></tr><tr><td class="border-b p-sm">The Usage page, under Organization settings › Usage</td><td class="border-b p-sm">An Owner or Admin</td><td class="border-b p-sm">The organization spend limit, per-channel limits, and the per-channel spend breakdown</td></tr><tr><td class="border-b p-sm">The <code class="cds-inline-code">Configure</code> link, in the footer of Claude's replies in Slack (Grid-shared channels have no <code class="cds-inline-code">Configure</code> link)</td><td class="border-b p-sm">Channel members in your Claude organization</td><td class="border-b p-sm">That one channel's <code class="cds-inline-code">Respond automatically</code> switch, its instructions, and its plugins (an Owner or a Claude Tag admin can block member edits to this page)</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5i16upj35mq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/customize/connectors/yours" rel="noopener" target="_blank">Personal connectors<span class="sr-only" hidden="" id="_R_5i16upj35mq_">(opens in new tab)</span></a> on claude.ai</td><td class="border-b p-sm">Each user</td><td class="border-b p-sm">Which of their own tools apply in their one-to-one direct messages with Claude Tag and, after they allow it, for their own tasks in a channel or group DM</td></tr><tr><td class="border-b p-sm">The Analytics page, under Analytics › Claude Tag</td><td class="border-b p-sm">Anyone who can view the Analytics dashboard</td><td class="border-b p-sm">Read-only: spend to date and projected, spend by channel, and spend by kind of work</td></tr></tbody></table>
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Surface</th><th class="border-b border-strong p-sm text-left font-medium">Who changes it</th><th class="border-b border-strong p-sm text-left font-medium">What it controls</th></tr></thead><tbody><tr><td class="border-b p-sm">The Claude Tag admin page, under Organization settings › Products</td><td class="border-b p-sm">An Owner (on Enterprise, a Claude Tag admin can manage most of it; section 4)</td><td class="border-b p-sm">Access, custom instructions, the default model, and where Claude Tag may operate, per scope, plus each channel's <code class="cds-inline-code">How Claude participates</code> choice</td></tr><tr><td class="border-b p-sm">The Usage page, under Organization settings › Usage</td><td class="border-b p-sm">An Owner or Admin</td><td class="border-b p-sm">The organization spend limit, per-channel limits, and the per-channel spend breakdown</td></tr><tr><td class="border-b p-sm">The <code class="cds-inline-code">Configure</code> link, in the footer of Claude's replies in Slack (Grid-shared channels have no <code class="cds-inline-code">Configure</code> link)</td><td class="border-b p-sm">Channel members in your Claude organization</td><td class="border-b p-sm">That one channel's <code class="cds-inline-code">How Claude participates</code> choice, its instructions, and its plugins (an Owner or a Claude Tag admin can block member edits to this page)</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5i16upj35mq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/customize/connectors/yours" rel="noopener" target="_blank">Personal connectors<span class="sr-only" hidden="" id="_R_5i16upj35mq_">(opens in new tab)</span></a> on claude.ai</td><td class="border-b p-sm">Each user</td><td class="border-b p-sm">Which of their own tools apply in their one-to-one direct messages with Claude Tag and, after they allow it, for their own tasks in a channel or group DM</td></tr><tr><td class="border-b p-sm">The Analytics page, under Analytics › Claude Tag</td><td class="border-b p-sm">Anyone who can view the Analytics dashboard</td><td class="border-b p-sm">Read-only: spend to date and projected, spend by channel, and spend by kind of work</td></tr></tbody></table>
 
-Channel memory and individual routines aren't created on a settings page: you shape both by talking to Claude Tag in the channel. An Owner can review both (memory files from the `⋯` menu on a workspace's or channel's page, section 5; routines from the Activity page's Scheduled work tab, section 7), and the org-level `Scheduled tasks (Was Routines)` feature itself is switched on by an admin (see Before you start). The [settings map(opens in new tab)](https://claude.com/docs/claude-tag/concepts/settings-map) is the one-page reference.
+Channel memory and individual routines aren't created on a settings page: you shape both by talking to Claude Tag in the channel. An Owner can review both (memory files from the `⋯` menu on a workspace's or channel's page, section 5; routines from the Activity page's Scheduled work tab, section 7), and the org-level `Scheduled tasks` feature itself is switched on by an admin (see Before you start). The [settings map(opens in new tab)](https://claude.com/docs/claude-tag/concepts/settings-map) is the one-page reference.
 
 ### Access is granted in scopes, and scopes inherit downward[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
@@ -257,7 +257,7 @@ After launch, come back to the Claude Tag page (claude.ai's Organization setting
 **On the Slack page's `Advanced` tab, under `Access`, set the restriction toggle: `Restrict to your organization` on a Team plan, `Restrict to roles with Claude Tag access` on Enterprise.** The toggle decides who can use Claude Tag, and it applies to channels and direct messages alike:
 
 - **Off (the default):** anyone in the workspace can use Claude Tag in channels, whether or not they have a Claude account, and so can the other company's people in a Slack Connect channel where it answers. Someone who hasn't connected a Claude account, other than a Slack guest, can also DM Claude Tag one-to-one for a limited time on your organization's bill (section 6); after that, Claude Tag asks them to connect one, and their one-to-one DMs then run on that account (the identity model below). In a group DM they can ask without connecting one, and the per-person limits in section 6 don't apply.
-- **On:** only Slack users with a Claude account in your organization can.
+- **On:** only Slack users with a Claude account in your organization can. On a Team plan, people from another company can sometimes still use it in a Slack Connect channel. To stop Claude Tag answering there, set `How should Claude work in channels with guests` to `Restrict`.
 
 On Enterprise, every built-in role already grants the `Claude Tag in Slack` capability, so in an organization with no custom roles, turning it on simply limits Claude Tag to your organization's members. To narrow further, create a custom role that grants or withholds the capability; see [restrict by role on Enterprise(opens in new tab)](https://claude.com/docs/claude-tag/admins/restrict-access).
 
@@ -281,7 +281,7 @@ Claude Tag is off in any channel that includes a Slack guest unless the scope's 
 
 The same setting decides whether Claude Tag answers in Slack Connect channels, the ones your workspace shares with another company, so a scope you've opened to guests also answers in its Slack Connect channels. Under `Restrict`, the default, it stays silent there. Under `Channel only` or `Full access`, it answers, but with limited access either way: no memory, skills, repositories, or workspace search, and nothing inherited from the workspace or the organization except a bundle attached specifically for Slack Connect channels.
 
-Where it answers, treat the channel's instructions and everything Claude Tag can use there as available to the other company: their people can read its replies and, unless you've turned on the member-access restriction, ask it for help with its connectors there. Before you turn it on in a Slack Connect channel, or share a channel where it's already on, check the bundles listed on the channel's page and remove the channel from any bundle you don't want used there. For exactly what it can use there, which bundles apply and when it still won't answer, see [Slack Connect channels(opens in new tab)](https://claude.com/docs/claude-tag/admins/restrict-access).
+Where it answers, treat the channel's instructions and everything Claude Tag can use there as available to the other company: their people can read its replies and, unless you're on an Enterprise plan and have turned on the member-access restriction, ask it for help with its connectors there. Before you turn it on in a Slack Connect channel, or share a channel where it's already on, check the bundles listed on the channel's page and remove the channel from any bundle you don't want used there. For exactly what it can use there, which bundles apply and when it still won't answer, see [Slack Connect channels(opens in new tab)](https://claude.com/docs/claude-tag/admins/restrict-access).
 
 #### Grid-shared channels
 
@@ -305,10 +305,10 @@ Under `Claude’s access`, the `Channels` tab lists your scopes, and each scope 
 
 #### A scope's page
 
-Each scope's page has a `General` tab, with the enable switch and the instructions, and an `Advanced` tab (below). A workspace's or channel's `General` tab also holds `Model`, and a channel's holds `Respond automatically` too:
+Each scope's page has a `General` tab, with the enable switch and the instructions, and an `Advanced` tab (below). A workspace's or channel's `General` tab also holds `Model`, and a channel's holds `How Claude participates` too:
 
 - **Model:** the model new sessions start on, drawn from the models your organization allows for Claude Code. A scope without its own setting inherits its parent's. For the whole organization, the setting is the `Model` row on the main Claude Tag page.
-- **Respond automatically** (a per-channel setting; workspaces and the organization have no such switch): on by default; turn it off and Claude Tag replies in that channel only when mentioned. Channel members can also flip this by asking Claude Tag in Slack, unless `Channel member edits` is set to `Block`.
+- **How Claude participates** (a per-channel setting; workspaces and the organization have no such choice): `Respond automatically` by default; pick `Only when @-mentioned` and Claude Tag replies in that channel only when mentioned. Channel members can also change this by asking Claude Tag in Slack, unless `Channel member edits` is set to `Block`.
 
 Each page's `Claude’s access` table lists every connection (shown as a connector), plugin, skill, repository, and bundle that reaches the scope, with an `Inheritance` column saying where each comes from. These are Claude Tag's own connections, not anyone's personal connectors (section 3's boundary). `Add` gives the scope a single item without a bundle, and [check or remove what a place has(opens in new tab)](https://claude.com/docs/claude-tag/admins/attach-to-scope) covers removing each item.
 
@@ -384,9 +384,13 @@ When off, Claude won’t respond to @-mentions here. Direct messages aren’t af
 
 Inherited: On
 
-Respond automatically
+How Claude participates
 
-Claude replies here without being @-mentioned. Channel members can also change this by asking Claude in Slack.
+Channel members can also change this by asking Claude in Slack.
+
+Only when @-mentioned
+
+Respond automatically
 
 Model
 
@@ -450,7 +454,7 @@ A scope's `Advanced` tab holds `Claude Tag version`: New, plus Inherit on worksp
 - **Environment:** the cloud environment the scope's sessions run in, which sets their network access level (see Credentials never reach the sandbox, below).
 - **Channel name rules:** two pattern lists on the Slack page and each workspace's page: blocked channel patterns keep Claude Tag out of channels whose names match, and auto-join channel patterns add it to new public ones.
 - **How should Claude work in channels with guests:** three values. `Restrict`, the default, means Claude Tag doesn't reply wherever a guest is present; `Channel only` lets it answer with only what's set directly on the channel (its own instructions and connections, plus any bundle attached directly to it; treat those as in use while guests are present, and check the channel's bundles before you open it to guests), with nothing inherited from the workspace or the organization, no memory or skills, and the standard environment in place of the scope's own ([how Channel only works(opens in new tab)](https://claude.com/docs/claude-tag/admins/restrict-access) has the full exclusion list); `Full access` lets Claude Tag use everything the scope gives it. Even on `Full access`, workspace search is unavailable while a guest is present, and `Channel only` takes effect only on scopes set to `New`. This setting also decides whether Claude Tag answers in Slack Connect channels, with limited access (see Guests and Slack Connect, above).
-- **Channel member edits:** whether channel members can edit this channel's settings from the `Configure` link in Slack. `Block` on a workspace's page or the Slack page makes the whole `Configure` page read-only for members across every channel beneath it, and Claude Tag declines to change `Respond automatically` when anyone asks in Slack (section 5 has the details). A channel manager (on Enterprise, someone an Owner or a Claude Tag admin has delegated that channel's setup to) can still edit the instructions and the default model, and switch `Respond automatically`, regardless of this setting.
+- **Channel member edits:** whether channel members can edit this channel's settings from the `Configure` link in Slack. `Block` on a workspace's page or the Slack page makes the whole `Configure` page read-only for members across every channel beneath it, and Claude Tag declines to change `How Claude participates` when anyone asks in Slack (section 5 has the details). A channel manager (on Enterprise, someone an Owner or a Claude Tag admin has delegated that channel's setup to) can still edit the instructions and the default model, and change `How Claude participates`, regardless of this setting.
 
 Several of these offer Inherit, which follows the scope above. Environment's picker shows `Organization default` when unset even if sessions run on an environment set on the workspace or the Slack page (see [which environment a channel's sessions use(opens in new tab)](https://claude.com/docs/claude-tag/admins/customize)), so check those too when one channel behaves differently from its siblings. See [which settings admins control(opens in new tab)](https://claude.com/docs/claude-tag/admins/customize).
 
@@ -547,7 +551,7 @@ What it can see follows the same shape: it reads the channels it has been added 
 
 <table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Where the message is</th><th class="border-b border-strong p-sm text-left font-medium">Does Claude Tag reply without a mention?</th></tr></thead><tbody><tr><td class="border-b p-sm">A one-to-one direct message</td><td class="border-b p-sm">Yes, where DMs are enabled.</td></tr><tr><td class="border-b p-sm">A thread it's already in</td><td class="border-b p-sm">Yes, until someone quiets the thread.</td></tr><tr><td class="border-b p-sm">A channel, top-level</td><td class="border-b p-sm">Sometimes, when it judges it can answer the question or pick up the task.</td></tr><tr><td class="border-b p-sm">A group DM that includes Claude, top-level</td><td class="border-b p-sm">Sometimes, as in a channel.</td></tr></tbody></table>
 
-With Claude Tag enabled for your organization (section 4) and `Scheduled tasks (Was Routines)` enabled (section 1), four settings decide whether one-to-one DMs work, and all four must allow it:
+With Claude Tag enabled for your organization (section 4) and `Scheduled tasks` enabled (section 1), four settings decide whether one-to-one DMs work, and all four must allow it:
 
 <table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">One-to-one DMs work only if</th><th class="border-b border-strong p-sm text-left font-medium">Where that lives</th></tr></thead><tbody><tr><td class="border-b p-sm"><code class="cds-inline-code">Allow direct messages</code> is on</td><td class="border-b p-sm">The Claude Tag page (section 4)</td></tr><tr><td class="border-b p-sm">The person has connected a Claude account, or, in a workspace where Claude Tag is on, is a full workspace member (not a Slack guest) still within the limited time your organization pays for</td><td class="border-b p-sm">The identity model (section 4); the limited time is in section 6</td></tr><tr><td class="border-b p-sm">The member-access restriction includes them</td><td class="border-b p-sm">The member-access toggle (section 4), which applies to DMs too</td></tr><tr><td class="border-b p-sm">Their home workspace is paired (Enterprise Grid only)</td><td class="border-b p-sm">Pairing, step 1 (section 3)</td></tr></tbody></table>
 
@@ -555,7 +559,7 @@ Group DMs follow the same `Allow direct messages` toggle and member-access restr
 
 ### Quieting a channel[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
-The volume knob lives where the noise is heard. Anyone in the channel can turn it by telling Claude Tag there; a channel member in your Claude organization can also flip `Respond automatically` on the channel's `Configure` page, and an Owner or a Claude Tag admin can switch it on the channel's page in Organization settings. Either way it applies to everyone's threads there. With `Channel member edits` set to `Block`, Claude Tag declines to change `Respond automatically` when anyone asks in Slack, and channel members can't flip it on the `Configure` page; a channel manager you've assigned can still switch `Respond automatically` there.
+The volume knob lives where the noise is heard. Anyone in the channel can turn it by telling Claude Tag there; a channel member in your Claude organization can also change `How Claude participates` on the channel's `Configure` page, and an Owner or a Claude Tag admin can change it on the channel's page in Organization settings. Either way it applies to everyone's threads there. With `Channel member edits` set to `Block`, Claude Tag declines to change it when anyone asks in Slack, and channel members can't change it on the `Configure` page; a channel manager you've assigned can still change it there.
 
 Quiet one noisy thread by saying so in that thread, and remove Claude Tag entirely with `/remove @Claude`. The exact prompts to paste are in [Control when Claude Tag responds(opens in new tab)](https://claude.com/docs/claude-tag/users/when-claude-responds).
 
@@ -565,7 +569,7 @@ Two behaviors surprise people before they read the docs: reacting 👎 to one of
 
 ### The hard boundaries[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
-`Respond automatically` and the muting commands are guidance Claude Tag follows, and there is no organization-wide mention-only switch. If your security team wants an enforced boundary, use one of these:
+`How Claude participates` and the muting commands are guidance Claude Tag follows, and there is no organization-wide mention-only setting. If your security team wants an enforced boundary, use one of these:
 
 <table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Enforced control</th><th class="border-b border-strong p-sm text-left font-medium">What it stops</th></tr></thead><tbody><tr><td class="border-b p-sm">The spend limit</td><td class="border-b p-sm">New work in a channel once either limit is reached (section 6)</td></tr><tr><td class="border-b p-sm">The member-access toggle</td><td class="border-b p-sm">Who can use Claude Tag at all (section 4)</td></tr><tr><td class="border-b p-sm">A connector your organization blocks under Organization settings › Connectors</td><td class="border-b p-sm">That connector, when a member's own connectors serve their request in a channel (section 4, For companies that handle PHI)</td></tr><tr><td class="border-b p-sm"><code class="cds-inline-code">Enable Claude Tag in Slack</code>, at the top of the Claude Tag admin page (<code class="cds-inline-code">Enable Claude Tag for your organization</code> on the earlier admin page), turned off</td><td class="border-b p-sm">Everything, direct messages included</td></tr><tr><td class="border-b p-sm">A scope's enable switch (<code class="cds-inline-code">Enable Claude Tag in this workspace</code> or <code class="cds-inline-code">Enable Claude Tag in this channel</code>), turned off</td><td class="border-b p-sm">That workspace or channel; a scope beneath it with its own On setting stays on until set back to <code class="cds-inline-code">Inherit</code> (section 4)</td></tr></tbody></table>
 
@@ -573,13 +577,13 @@ Two behaviors surprise people before they read the docs: reacting 👎 to one of
 
 Every Claude reply in Slack ends with a footer, and outside Grid-shared channels its `Configure` link opens a page for that channel. Anyone in the channel who is also in your Claude organization can adjust how Claude Tag behaves there.
 
-The page's two levers are the `Respond automatically` switch and `Channel instructions`: standing guidance read in every session there, which outranks channel memory. Instructions cover tone, scope, what to route to a human, and what never to touch. A pilot channel's might read:
+The page's two levers are the `How Claude participates` choice and `Channel instructions`: standing guidance read in every session there, which outranks channel memory. Instructions cover tone, scope, what to route to a human, and what never to touch. A pilot channel's might read:
 
 > Keep answers short and cite the dashboard you used. Only take on reporting questions for this team. Route anything about customer contracts to a human. Never touch production configs.
 
 The rest of the page shows the channel's connections and allowed domains read-only, lets members add plugins, and lists the channel's routines; the tab-by-tab tour is in [Configure Claude for a channel(opens in new tab)](https://claude.com/docs/claude-tag/users/good-habits).
 
-If you set `Channel member edits` to `Block`, the whole page goes read-only for members, the `Respond automatically` switch included; a channel manager you've assigned can still edit the instructions and the default model, and switch `Respond automatically`.
+If you set `Channel member edits` to `Block`, the whole page goes read-only for members, the `How Claude participates` choice included; a channel manager you've assigned can still edit the instructions and the default model, and change `How Claude participates`.
 
 ### Memory: who can see it, and how you review it[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
@@ -721,7 +725,7 @@ This page shows list-price spend against your limits; the Analytics dashboard sh
 
 ### Lowering spend in a high-volume channel[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
-A channel where Claude Tag follows every message uses more of the budget than a mention-only channel, because it starts more working sessions on its own (reading the channel itself isn't billed). Where volume is high and value is low, turning off `Respond automatically` is your first lever, before the limit.
+A channel where Claude Tag follows every message uses more of the budget than a mention-only channel, because it starts more working sessions on its own (reading the channel itself isn't billed). Where volume is high and value is low, setting `How Claude participates` to `Only when @-mentioned` is your first lever, before the limit.
 
 ## 7. Review what Claude Tag has done[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
@@ -753,7 +757,7 @@ Nothing here is a big-bang install. The organization ceiling is set once; everyt
 3. **Fund usage and set limits:** buy usage credits during setup (organizations that don't see that step set the monthly limit at launch instead), launch, then set a limit on the pilot channel from the Usage page, plus the organization spend limit if you didn't set it at launch.
 4. **Decide who may use Claude Tag at all:** the restriction toggle on the Slack page's `Advanced` tab, under `Access`.
 5. **Bind the pilot channel's access:** keep elevated credentials on private-channel scopes.
-6. **Write the pilot channel's instructions on day one:** tone, scope, what routes to a human, what never to touch; and turn off `Respond automatically` if it should stay quiet unless tagged.
+6. **Write the pilot channel's instructions on day one:** tone, scope, what routes to a human, what never to touch; and set `How Claude participates` to `Only when @-mentioned` if it should stay quiet unless tagged.
 7. **Run one test task:** ask Claude Tag to file a ticket or create a draft document in a connected tool, and confirm the action appears in that tool's own audit log under Claude Tag's account.
 
 **Watch the first week:** check the Usage page for spend by channel, the Activity page for what's scheduled, or just ask Claude Tag in the channel what it's been working on. Then stop watching. Widen to ring two only after all of the above is dull.
@@ -770,7 +774,7 @@ The `Channels` tab under `Claude’s access` (section 4) is the roster: every ch
 
 ### Can I make it mention-only across the whole organization?[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
-Not organization-wide; the switch is per channel. **Turn off `Respond automatically`** on the channel's `General` tab in Organization settings, on the channel's `Configure` page, or just by telling Claude Tag in the channel (with `Channel member edits` set to `Block`, neither of the last two works for channel members, though a channel manager can still use the `Configure` page), and it holds for everyone there; see [controlling when Claude Tag responds(opens in new tab)](https://claude.com/docs/claude-tag/users/when-claude-responds). If you need a hard organization-wide boundary instead, use the enforced controls listed under "The hard boundaries" in section 5.
+Not organization-wide; the setting is per channel. **Set `How Claude participates` to `Only when @-mentioned`** on the channel's `General` tab in Organization settings, on the channel's `Configure` page, or just by telling Claude Tag in the channel (with `Channel member edits` set to `Block`, neither of the last two works for channel members, though a channel manager can still use the `Configure` page), and it holds for everyone there; see [controlling when Claude Tag responds(opens in new tab)](https://claude.com/docs/claude-tag/users/when-claude-responds). If you need a hard organization-wide boundary instead, use the enforced controls listed under "The hard boundaries" in section 5.
 
 ### Whose permissions does Claude Tag use?[](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 

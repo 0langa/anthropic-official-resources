@@ -26,8 +26,8 @@ Diligence in the builder model is full ownership: you’re responsible for
 the product from whether it should exist to whether it’s serving users
 after launch. This lesson covers what it means to ship, the technical
 realities AI won’t warn you about, why tests become your safety net the
-moment something is live, and the underrated skill of deprecating your own
-work.
+moment something is live, and how logs, error tracking, and feature flags
+catch what slips through.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=wrgLtG-IHKk)
 

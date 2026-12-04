@@ -44,7 +44,7 @@ To make Claude more useful for scientific work, we’re now adding several [new 
 
 ## Connecting Claude to scientific tools
 
-[**Connectors**](https://claude.ai/redirect/website.v1.b4eccc43-7b31-4f18-baee-c5f7b861bce4/settings/connectors) allow Claude to access other platforms and tools directly. We’re adding several new connectors that are designed to make it easier to use Claude for scientific discovery:
+[**Connectors**](https://claude.ai/redirect/website.v1.a185d5ee-89bf-4735-a651-8c3a346ca172/settings/connectors) allow Claude to access other platforms and tools directly. We’re adding several new connectors that are designed to make it easier to use Claude for scientific discovery:
 
 - **Benchling** gives Claude the ability to respond to scientists’ questions with links back to source experiments, notebooks, and records;
 - **BioRender** connects Claude to its extensive library of vetted scientific figures, icons, and templates;
@@ -107,7 +107,7 @@ Ashu Singhal
 
 Co-founder and President, Benchling
 
-![Broad Institute of MIT and Harvard logo](https://assets.claude.com/46a2ad4d31c83e209e0faaaf29c18393e87510d9.png?w=256&q=70&fm=webp&fit=max)
+![Broad Institute logo](https://assets.claude.com/46a2ad4d31c83e209e0faaaf29c18393e87510d9.png?w=256&q=70&fm=webp&fit=max)
 
 > “Broad Institute scientists pursue the most ambitious questions in biology and medicine, creating tools to empower scientists everywhere. We're working with Manifold on Terra Powered by Manifold. AI agents built on Claude enable scientists to work at entirely new scale and efficiency, exploring scientific domains in previously impossible ways. ”
 
@@ -115,7 +115,7 @@ Heather Jankins
 
 Head of Data Science Platform, Broad Institute of MIT and Harvard
 
-![10x Genomics  logo](https://assets.claude.com/043fa5e6dc68737d96b5a32c376079aadf2d4caa.png?w=128&q=70&fm=webp&fit=max)
+![10x Genomics logo](https://assets.claude.com/043fa5e6dc68737d96b5a32c376079aadf2d4caa.png?w=128&q=70&fm=webp&fit=max)
 
 > “10x's single cell and spatial analysis capabilities traditionally required computational expertise. Now, with Claude, researchers perform analytical tasks—aligning reads, generating matrices, clustering, secondary analysis—through plain English conversation. This lowers the barrier for new users while scaling to meet the needs of advanced research teams.”
 
@@ -131,7 +131,7 @@ Hisham Hamadeh
 
 Senior Vice President, Global Head of Data, Digital and AI, Genmab
 
-![Komodo Health logo](https://assets.claude.com/a54fa2e3ef7c86bd68f2c74f4969c20975318e0a.svg)
+![Komodo logo](https://assets.claude.com/a54fa2e3ef7c86bd68f2c74f4969c20975318e0a.svg)
 
 > “Healthcare analytics demands AI purpose-built for our industry's complexity and rigor. Komodo Health's partnership with Anthropic delivers transparent, auditable solutions designed for regulated healthcare environments. Together, we're enabling healthcare and life sciences teams to transform weeks-long analytical workflows into actionable intelligence in minutes.”
 
@@ -147,7 +147,7 @@ Louise Lind Skov
 
 Director Content Digitalisation, Novo Nordisk
 
-![Stanford University  logo](https://assets.claude.com/e7743444ed3664c6609617c16114be37d5474a7b.png?w=256&q=70&fm=webp&fit=max)
+![Stanford logo](https://assets.claude.com/e7743444ed3664c6609617c16114be37d5474a7b.png?w=256&q=70&fm=webp&fit=max)
 
 > “Claude Code and partnership with Anthropic have been extremely valuable for developing Paper2Agent, our moonshot to transform passive research papers into interactive AI agents that can act as virtual corresponding authors and co-scientists.”
 
@@ -172,7 +172,7 @@ Pat Lorton
 
 EVP, Chief Technology Officer, and Chief Operating Officer, Schrödinger
 
-![Latch Bio logo](https://assets.claude.com/932c77d2d4b1fe36c4bfd9b16d2db1b6bc284b2d.png?w=256&q=70&fm=webp&fit=max)
+![LatchBio logo](https://assets.claude.com/5179272148f59e7877dec465cc3d8dbdc2933823.svg)
 
 > “When creating an AI agent for bioinformatics analyses, we focused on three key factors: top software development, life sciences alignment, and startup support. We evaluated half a dozen platforms, and Claude was the standout leader. We're excited to continue this collaboration and bring cutting-edge AI agents into biotech research.
 > ”

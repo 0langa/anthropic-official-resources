@@ -25,7 +25,7 @@ With streaming enabled, Claude sends back different types of events as it proces
 Each `InputJsonEvent` contains two key properties:
 
 - **partial\_json** - A chunk of JSON representing part of the tool arguments
-- **snapshot** - The cumulative JSON built up from all chunks received so far
+- **snapshot** - The arguments received so far, already parsed into a Python dictionary
 
 Here's how you handle these events in your streaming pipeline:
 
@@ -103,16 +103,18 @@ With fine-grained tool calling, you might receive a `word_count` value much earl
 
 ## Handling Invalid JSON[](https://academy.claude.com/courses/building-with-the-claude-api/fine-grained-tool-calling)
 
-When using fine-grained tool calling, Claude might generate invalid JSON like `"word_count": undefined` instead of a proper number. Your application needs to handle these cases gracefully:
+When using fine-grained tool calling, Claude might generate invalid JSON like `"word_count": undefined` instead of a proper number. Your application needs to handle these cases gracefully. With `client.messages.stream`, the SDK parses the chunks as they arrive. It raises a `ValueError` on JSON like the `undefined` example, so wrap the whole loop in `try`:
 
 python
 
 ```
 try:
-    parsed_args = json.loads(chunk.snapshot)
-except json.JSONDecodeError:
-    # Handle invalid JSON appropriately
-    print("Received invalid JSON, continuing...")
+    for chunk in stream:
+        if chunk.type == "input_json":
+            current_args = chunk.snapshot
+except ValueError as error:
+    # The arguments are incomplete, so don't run the tool with them
+    print(error)
 ```
 
 Without fine-grained tool calling, the API's validation would catch this error and potentially wrap problematic values in strings, which might not match your expected schema.

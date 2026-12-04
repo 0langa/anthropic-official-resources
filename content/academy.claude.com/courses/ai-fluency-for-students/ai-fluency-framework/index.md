@@ -6,7 +6,7 @@ Lesson 2 of 5 · AI Fluency for studentsAI Fluency Framework
 
 In this lessonBy the end, you’ll be able to
 
-- Define AI Fluency means and explain why it matters for your academic and professional future
+- Define what AI Fluency means and explain why it matters for your academic and professional future
 - Apply the 4D Framework (Delegation, Description, Discernment, Diligence) to your AI interactions
 - Recognize the difference between using AI for automation versus augmentation
 - Create a personal learning context document to guide future AI collaborations

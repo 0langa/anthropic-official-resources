@@ -1,187 +1,374 @@
-# Use Claude Code \(local mode\) and Claude Cowork \(local mode\) on a HIPAA-ready Enterprise plan
+# Unified Claude Coverage for HIPAA customers
 
-The HIPAA configuration is an organization setting on Enterprise plans. It brings local Claude Code and Claude Cowork sessions under your Business Associate Agreement (BAA) with Anthropic. Cloud sessions, including Claude Code sessions in the cloud and Cowork in the cloud, aren't covered. This article calls them Claude Code (local mode) and Cowork (local mode). They run in one of these places:
-
-- Claude Code in the terminal
-
-- Claude Code in the Code section of Claude Desktop
-
-- Cowork in Claude Desktop
-
-With the configuration applied, members can use both products with protected health information (PHI), on the conditions in **[Check what your BAA covers](#h_eba343b314)**. Applying it also turns off certain features across your organization.
-
-Available on Enterprise plans with an Anthropic account team. Only the Primary Owner can apply the HIPAA configuration.
-
-This article is for the Primary Owner, who applies the configuration, and for any Owner who helps decide whether to apply it, prepare for it, and confirm it.
+The unified HIPAA configuration is an organization setting on Enterprise plans. It includes chat, Claude Code, and Claude Cowork on members' computers, and several cloud features, and your Business Associate Agreement (BAA) with Anthropic can cover them under one configuration. This article is for the Primary Owner, who applies the configuration, and for Owners who help prepare for it.
 
 "HIPAA-ready" means the product is configured to support your HIPAA obligations under the BAA. Compliance remains your organization's responsibility.
 
-**Note:**
+## Find your path
 
-- If your organization hasn't enabled HIPAA, start with **[HIPAA-ready Enterprise plans](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans)**. Enabling HIPAA brings chat under your BAA. That step alone doesn't bring Claude Code (local mode) or Cowork (local mode) under your BAA.
+Start here:
 
-- If you prepare members' computers, see **[Set up Claude Code (local mode) for a HIPAA-ready organization](https://code.claude.com/docs/en/hipaa-setup)** and **[Set up Cowork (local mode) for a HIPAA-ready organization](https://claude.com/docs/cowork/hipaa-setup)**.
+- **[What the unified HIPAA configuration is](#h_02e6b6fe31)**
 
-- If you want to check whether a specific feature is covered under your BAA, see the list of Eligible Services in the **[Implementation Guide for HIPAA Entities](https://trust.anthropic.com/resources?s=l1wrssd9hsbi4gak0tp5a6&name=%5Banthropic%5D-hipaa-ready-offering-implementation-guide)** and **[Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)**.
+- **[Compare the configurations](#h_d7ce2e58e2)**
 
-## Check what your BAA covers
+Choose where your organization is today:
 
-After you apply the HIPAA configuration, your BAA covers each product in the table, on the condition in the second column. Applying the configuration turns off Cowork and the Code section of Claude Desktop, even if they were on, so an Owner has to turn each one on afterward.
+- **[We use HIPAA for chat only](#h_8fa7e371d8)**
 
-| **Product**                                       | **Covered under your BAA when**                                                                                                               |
-| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Claude Code in the terminal                       | Members sign in with their Claude Enterprise account, and Claude Code connects directly to Anthropic, not through a cloud provider or gateway |
-| Claude Code in the Code section of Claude Desktop | An Owner has turned on the "Desktop" toggle in **Organization settings > Claude Code**                                                        |
-| Cowork in Claude Desktop                          | An Owner has turned on the "Enable for your organization" toggle in **Organization settings > Cowork**                                        |
+- **[We use HIPAA for Claude Code and Cowork (local mode)](#h_0661d987dc)**
 
-You don't need zero data retention (ZDR) to apply the configuration. If your organization has ZDR for Claude Code, see **[Replace ZDR with the configuration](#h_a6b761685a)**.
+- **[We haven't enabled HIPAA](#h_931ca6916f)**
 
-### Products and features your BAA doesn't cover
+- **[We have ZDR for Claude Code](#h_4ba8fc7e17)**
 
-Keep PHI out of these products and features. Your BAA doesn't cover them, even with the configuration applied:
+Then:
 
-- The Claude Code extensions for VS Code and JetBrains, which keep working after you apply the configuration
+- **[Check what's covered, and what isn't](#h_4ac1002022)**
 
-- Any feature labeled beta or research preview
+- **[Apply the configuration](#h_bb86e1da33)**
 
-- Claude Code sessions that connect through a cloud provider such as Amazon Bedrock, an LLM gateway, or a custom base URL
+- **[Turn features on](#h_0b64169fca)**
 
-- Claude Code sessions that use a Claude Console API key, unless the Claude Console organization has ZDR enabled
+- **[Confirm the configuration and manage data](#h_37d57d42d5)**
 
-- Connectors, MCP servers, plugins, desktop extensions, Claude in Chrome, and skills, including after an Owner turns them on
+---
 
-- Cloud and remote features such as Claude Code cloud sessions, which the configuration makes unavailable
+## What the unified HIPAA configuration is
 
-Ask your IT team to **[deploy managed settings](https://code.claude.com/docs/en/hipaa-setup#deploy-managed-settings)**, a policy file on each computer that directs members to sign in with a Claude Enterprise account and refuses cloud providers and gateways. For a full list of Eligible Services, please review the **[Implementation Guide](https://trust.anthropic.com/resources?s=l1wrssd9hsbi4gak0tp5a6&name=%5Banthropic%5D-hipaa-ready-offering-implementation-guide)** and **[Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)**.
+The unified HIPAA configuration includes:
 
-## Ask Anthropic to turn on the HIPAA configuration
+- Chat
 
-You apply the configuration with the "Apply HIPAA configuration" button in **Organization settings > Data and privacy**. The button is grayed out until Anthropic turns it on for your organization. Ask your Anthropic account team to turn it on. The HIPAA configuration is only available to organizations with an Anthropic account team at this time. Anthropic Support can’t turn it on for your organization.
+- Claude Code (local mode): Claude Code in the terminal and in the Code tab of Claude Desktop
 
-See **[Coverage until you apply the configuration](#h_415ff36247)** and **[Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)** for what your BAA covers if you haven't applied it.
+- Cowork (local mode): Cowork in Claude Desktop
 
-### Coverage until you apply the configuration
+- Unified Claude, which combines chat and Cowork in one experience
 
-Until you apply the configuration, members can still use Claude Code (local mode) and Cowork (local mode) where an Owner has them turned on, but your BAA may not cover their use. Coverage differs for organizations with and without zero data retention (ZDR) for Claude Code:
+- Claude Code cloud sessions, such as Claude Code on the web
 
-- **Without ZDR for Claude Code:** Your BAA doesn't cover Claude Code or Cowork, so don't use them to process PHI.
+- Scheduled tasks that run in the cloud
 
-- **With ZDR for Claude Code:** Your BAA covers Claude Code through ZDR. It doesn't cover Cowork, so don't use Cowork to process PHI.
+- Remote Control
 
-Your account team can tell you whether your organization has ZDR for Claude Code.
+Know these points before you start:
 
-### Replace ZDR with the configuration
+- **Applying it doesn't turn any cloud feature on.** Your BAA covers unified Claude, cloud sessions, cloud scheduled tasks, and Remote Control only after the configuration is applied and an Owner has the feature turned on.
 
-The configuration is meant to replace ZDR for Claude Code (local mode). Applying it doesn't turn ZDR off. Don't apply the configuration if you wish to keep your existing access through ZDR.
+- **It applies to your whole organization, and you can't undo it.** Some settings turn off, and your earlier settings aren't restored automatically.
 
-If you have ZDR enabled for Claude Code within Claude for Enterprise, email your account team for help switching to the HIPAA configuration.
+- **It doesn't cover every feature.** Cowork in the cloud, for example, isn't included. See **[Check what's covered](#h_4ac1002022)**.
 
-Once ZDR is removed, Anthropic keeps Claude Code data under standard retention, as it does for your organization's chat data.
+- **Two names sound alike.** "Unified Claude" is a product experience. The "unified HIPAA configuration" is the organization setting that this article describes. You can have the configuration without turning on unified Claude.
 
-## Prepare your organization
+Only the Primary Owner can apply the configuration. If **Apply** is grayed out and tells you to contact Anthropic Support, your organization can't apply it on its own.
 
-Complete these tasks before you apply the configuration.
+---
 
-### Review what changes for members
+## Compare the configurations
 
-The table shows the changes members are most likely to notice, and what to do about each one before you apply the configuration. The **[Implementation Guide for HIPAA Entities](https://trust.anthropic.com/resources?s=l1wrssd9hsbi4gak0tp5a6&name=%5Banthropic%5D-hipaa-ready-offering-implementation-guide)** and **[Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)** list the Eligible Services under your BAA.
+An organization that has enabled HIPAA has one of these configurations. "Covered" means your BAA covers the feature once it's on, on the conditions in **[Check what's covered](#h_4ac1002022)**.
 
-| **What changes**                                                                                                                                                     | **What to do before you apply**                                                                                                     |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Cowork, the Code section of Claude Desktop, skills, and Claude in Chrome turn off, even if an Owner had turned them on                                               | List the ones you want back and who approves each one                                                                               |
-| Every other setting that enabling HIPAA turns off by default turns off again, including chat settings                                                                | List the settings an Owner has turned on since you enabled HIPAA                                                                    |
-| Each connector turns off, and its tool permissions change to **Blocked**, unless an Owner accepted the terms when they added or enabled it                           | Record each connector's tool permissions, because turning the connector back on doesn't restore them                                |
-| The built-in GitHub integration turns off                                                                                                                            | Note whether you want it back                                                                                                       |
-| Each desktop extension is removed from your organization's allowlist, unless an Owner accepted the terms when they added it                                          | List the extensions you want to add again                                                                                           |
-| Within minutes, members can't start Claude Code cloud sessions or use Cowork in the cloud. Sessions that are already running stop. Members will lose access to them. | Ask members to finish that work and save what they need                                                                             |
-| Claude Code Remote Control and Claude Tag aren't available. Claude Design turns off until an Owner turns it on                                                       | Ask members who use them to finish that work                                                                                        |
-| Computer access in Claude Cowork isn't available for sessions and scheduled tasks that run in the cloud                                                              | Ask members who use them to finish that work, and tell them that scheduled tasks in Cowork (local mode) still run on their computer |
-| Approvals that members gave to scheduled tasks in Cowork and the Code section of Claude Desktop expire                                                               | Tell members to expect to approve their scheduled tasks again                                                                       |
+| **Feature**                  | **Chat only**                                       | **Claude Code and Cowork (local mode)** | **Unified**     |
+| ---------------------------- | --------------------------------------------------- | --------------------------------------- | --------------- |
+| Chat                         | ✅ Covered                                           | ✅ Covered                               | ✅ Covered       |
+| Claude Code (local mode)     | ⚠️ Not covered, unless you have ZDR for Claude Code | ✅ Covered                               | ✅ Covered       |
+| Cowork (local mode)          | ⚠️ Not covered                                      | ✅ Covered                               | ✅ Covered       |
+| Unified Claude               | ❌ Not available                                     | ❌ Not available                         | ✅ Covered       |
+| Claude Code cloud sessions   | ⚠️ Not covered                                      | ❌ Not available                         | ✅ Covered       |
+| Scheduled tasks in the cloud | ⚠️ Not covered                                      | ❌ Not available                         | ✅ Covered       |
+| Remote Control               | ⚠️ Not covered                                      | ❌ Not available                         | ✅ Covered       |
+| Cowork in the cloud          | ⚠️ Not covered                                      | ❌ Not available                         | ❌ Not available |
 
-Chat uses the same connectors, skills, and Claude in Chrome settings, so when these turn off, they turn off in chat too.
+What changes depends on where your organization starts:
 
-### Have your team review the terms
+| **Where you start**                 | **What changes**                                                                                             |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Chat only                           | **Most changes.** Many settings turn off, and some features become unavailable.                              |
+| Claude Code and Cowork (local mode) | **Fewest changes.** Up to four kinds of settings turn off. No feature you can use today becomes unavailable. |
+| HIPAA not enabled                   | **Most changes.** Everything in the chat-only path, plus the limits that come with enabling HIPAA.           |
+| ZDR for Claude Code                 | **Extra steps.** Your account team helps you replace ZDR first. The chat-only changes then apply.            |
 
-When you apply the configuration, you accept the BAA and confirm that you reviewed the **[Implementation Guide for HIPAA Entities](https://trust.anthropic.com/resources?s=l1wrssd9hsbi4gak0tp5a6&name=%5Banthropic%5D-hipaa-ready-offering-implementation-guide)**, which includes a list of Eligible Services under your BAA. Ask your legal and compliance teams to review both documents before you apply the configuration.
+---
 
-### Ask your IT team to prepare computers
+## Move from chat only
 
-Ask your IT team to follow **[Set up Claude Code (local mode) for a HIPAA-ready organization](https://code.claude.com/docs/en/hipaa-setup)**. If members use Cowork, ask the team to follow **[Set up Cowork (local mode) for a HIPAA-ready organization](https://claude.com/docs/cowork/hipaa-setup)** too. They update Claude Code and Claude Desktop to the latest versions, allow network access to Anthropic's servers, and deploy managed settings and the Claude Desktop policy.
+Use this section if your organization has enabled HIPAA but hasn't applied a HIPAA configuration to Claude Code and Cowork. You move in one step. These changes affect chat too, where chat uses the same setting.
 
-The update matters because once the configuration is applied, Anthropic's servers reject requests from versions older than the minimum.
+### What turns off
 
-### Choose a time and tell members
+An Owner can turn these back on. Turning a feature on doesn't change whether your BAA covers it. Pages are in **Organization settings**.
 
-Apply the configuration at a quiet time for your organization because Cowork, the Code section of Claude Desktop, and some connectors stay off until an Owner turns them on. Keep an Owner available afterward, and plan time to turn on each connector separately.
+| **What turns off**                                                                                  | **Where an Owner turns it back on**                                                                    |
+| --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Connectors whose terms no Owner has accepted. Their tool permissions change to **Blocked**          | **Connectors**, one connector at a time. Accept the terms, then set tool permissions again             |
+| The built-in GitHub integration, even if an Owner accepted its terms                                | **Connectors**                                                                                         |
+| Desktop extensions whose terms no Owner has accepted. They're removed from the allowlist            | **Connectors** > **Desktop extension allowlist**. Add each one again                                   |
+| "Always allow" for connector tools that make changes, in Cowork, unified Claude, and cloud sessions | **Capabilities** > **Tool approvals**                                                                  |
+| Network egress, unless an Owner accepted its terms. Your domain list is kept                        | **Capabilities** > **Code execution**                                                                  |
+| Code execution and file creation                                                                    | **Capabilities** > **Code execution**                                                                  |
+| Cowork (local mode)                                                                                 | **Cowork**                                                                                             |
+| "Automatically approve" mode                                                                        | **Capabilities** > **Tool approvals**                                                                  |
+| The Code tab in Claude Desktop                                                                      | **Claude Code** > **Desktop**                                                                          |
+| Dynamic workflows                                                                                   | **Capabilities** > **Dynamic workflows**                                                               |
+| Skills, skill creation, and skill sharing                                                           | **Plugins & skills** > **Policy**                                                                      |
+| Plugins that your organization distributes                                                          | **Plugins**. Distribute each one again                                                                 |
+| Claude in Chrome                                                                                    | **Claude in Chrome**                                                                                   |
+| Inference hooks. **Requests aren't inspected while hooks are off**                                  | **Data and privacy** > **Inference hooks**. Turn on hooks, then **Enforce verdicts**                   |
+| Artifacts, including existing ones. They aren't deleted                                             | **Artifacts**. Accept the notice again                                                                 |
+| Ask your org and interactive content                                                                | **Capabilities** > **Data sources**                                                                    |
+| Connectors in artifacts                                                                             | **Capabilities** > **Visuals**                                                                         |
+| Claude for Microsoft 365: "Let Claude work across apps"                                             | **Office Agents**                                                                                      |
+| Claude Design and Claude Science                                                                    | Each product's own page                                                                                |
+| Cloud session sharing and Computer access                                                           | Sharing: **Data and privacy** > **Sharing**<br>Computer access: **Capabilities** > **Remote sessions** |
 
-Tell members the date and time, which features turn off, and which ones you plan to turn back on.
+Members also need to approve their local scheduled tasks again.
 
-## Apply the HIPAA configuration
+**Cloud features that are already on:** Cloud sessions, Remote Control, and cloud scheduled tasks stay on only if they were already on and available to your members. If one was off, or never set, it's off after you apply. Remote Control stays on only if cloud sessions do. Unified Claude starts off.
 
-To apply the configuration, you must be the Primary Owner and have a verified email address. Other Owners and Admins can't apply it, because applying it includes accepting the BAA for your organization.
+### What becomes unavailable
 
-The configuration applies to your existing Claude Enterprise organization, the same one your members use for chat, not to a separate account. It applies to Claude Code and Cowork together, and to every member.
+No setting turns these on after you apply:
 
-**Warning:** When you apply the HIPAA configuration, certain features start turning off across your organization as soon as you confirm. An Owner can turn some features back on, but cloud features such as Claude Code cloud sessions stay unavailable.
+- Cowork in the cloud, and Dispatch
 
-To apply the configuration:
+- Claude Code Review, Claude Security, and Claude Tag
 
-1. Sign in to Claude as the Primary Owner and go to **[Organization settings > Data and privacy](https://claude.ai/admin-settings/data-privacy-controls)**.
+- Self-hosted environments and MCP tunnels, including existing tunnels
 
-2. In the "Compliance" section, find the row for Claude Code (local mode) and Cowork (local mode).
+- Web fetch in Claude Code. Web fetch in Cowork is already unavailable
 
-3. Select "Apply HIPAA configuration." A dialog opens.
+- The built-in browser, and "Skip all approvals" mode
 
-4. In the dialog, review what changes, then download the Implementation Guide for HIPAA Entities, and the BAA if your organization has none on file. The "Apply HIPAA configuration" button in the dialog stays grayed out until you download them. Selecting it accepts Anthropic's updated BAA.
+- Claude Code usage and GitHub analytics, and Channels
 
-5. Select "Apply HIPAA configuration" to confirm. A message confirms that the configuration is applied.
+- The plugin directory, team memory, and memory sync in Claude Code, and export of Cowork and local sessions
 
-If the button is grayed out, check that you're signed in as the Primary Owner and that your email address is verified. If it's still grayed out, **[ask Anthropic to turn it on](#h_a54ff1eb7a)**.
+Chat, Projects in chat, web search, and Research keep working. Claude Code in the terminal stays available, with the limits above.
 
-## Turn features back on
+### Do these first
 
-Cowork, the Code section of Claude Desktop, skills, and Claude in Chrome are off after you apply the configuration, and so is each connector whose terms no Owner had accepted. An Owner turns on the ones your organization approved. The **[Implementation Guide for HIPAA Entities](https://trust.anthropic.com/resources?s=l1wrssd9hsbi4gak0tp5a6&name=%5Banthropic%5D-hipaa-ready-offering-implementation-guide)** and **[Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)** list the Eligible Services under your BAA.
+1. Record which settings are on, and each connector's tool permissions.
 
-Turning a feature on doesn't change whether your BAA covers it.
+2. In GitHub, remove any required Claude Code Review check. Otherwise, pull requests that need it can't merge.
 
-Connectors take more steps, because you turn on each one separately. Go to **Organization settings > Connectors**, open the connector, select "Enable" in the banner, select the checkbox to accept the terms, and click "Continue." Then set the connector's tool permissions again.
+3. Plan how to replace MCP tunnels, and who turns inference hooks back on right away.
 
-## Confirm the configuration is applied
+4. Ask members to save work from Cowork in the cloud. They can't open it after you apply.
 
-Ask members to restart Claude Code and Claude Desktop, so that both get the configuration right away. Without a restart, a running Claude Code session gets it within about an hour. Claude Desktop might not get it until a member restarts or reloads the app.
+5. Ask members to back up local work. Their computers can permanently delete Code tab sessions, Cowork (local mode) tasks, and Claude Code transcripts and prompt history that have been idle for 30 days, or for the cleanup period you set. This can start within minutes of the app next opening.
 
-Organization settings, Claude Code, and Claude Desktop each show the configuration once it's applied:
+6. Ask your IT team to update Claude Code and Claude Desktop and prepare members' computers. Older versions stop working. See **[Set up Claude Code (local mode) for a HIPAA-ready organization](https://code.claude.com/docs/en/hipaa-setup)**.
 
-- **Organization settings:** Go to **[Organization settings > Data and privacy](https://claude.ai/admin-settings/data-privacy-controls)**. Confirm that the row for Claude Code (local mode) and Cowork (local mode) says they're HIPAA configured for this organization, and shows the date you applied the configuration.
+Next: **[Apply the configuration](#h_bb86e1da33)**.
 
-- **Claude Code:** Ask a member to run `/status` in a session. Confirm that the **Status** tab lists `HIPAA` on the `Organization configuration` line.
+---
 
-- **Claude Desktop:** Confirm that the title bar shows a **HIPAA configured** label. On a Mac, open the sidebar to see it.
+## Move from Claude Code and Cowork (local mode)
 
-Tell members not to process PHI until they see `HIPAA` in `/status`, or the **HIPAA configured** label, on their own computer.
+Use this section if your organization already has the HIPAA configuration for Claude Code (local mode) and Cowork (local mode). You keep that coverage, and no feature you can use today becomes unavailable.
 
-If either one is missing on a member's computer, ask your IT team to follow **[Confirm the configuration on a computer](https://code.claude.com/docs/en/hipaa-setup#confirm-the-configuration-on-a-computer)**, which lists the likely causes in order. For the Claude Desktop label, see **[The HIPAA configured label is missing](https://claude.com/docs/cowork/hipaa-setup#the-hipaa-configured-label-is-missing)**. If it's still missing, contact your account team.
+### What turns off
 
-## Manage data on members' computers
+Only these settings turn off, and only if they're on today. An Owner can turn them back on in **Organization settings**. If none of them is on, nothing you use today turns off.
 
-Claude Code (local mode) and Cowork (local mode) store session data, such as transcripts, on each member's computer. Securing and deleting that data is your organization's responsibility.
+| **What turns off**                                                                         | **Where an Owner turns it back on**                                                        |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| Network egress, unless an Owner accepted its terms. Your domain list is kept               | **Capabilities** > **Code execution**                                                      |
+| The built-in GitHub integration, even if an Owner accepted its terms                       | **Connectors**                                                                             |
+| "Always allow" for connector tools that make changes                                       | **Capabilities** > **Tool approvals**                                                      |
+| Connectors whose terms no Owner has accepted. Their tool permissions change to **Blocked** | **Connectors**, one connector at a time. Accept the terms, then set tool permissions again |
 
-Removing a member from your organization deletes nothing on their computer, so wipe the computer when a member leaves. Keep full-disk encryption turned on.
+### What stays the same
 
-**[Manage local session data](https://code.claude.com/docs/en/hipaa-setup#manage-local-session-data)** lists where the data is stored, what Claude Code (local mode) and Claude Desktop delete automatically, and how to delete the rest. For Cowork data, see **[Manage Cowork data on each computer](https://claude.com/docs/cowork/hipaa-setup#manage-cowork-data-on-each-computer)**.
+- Cowork (local mode), the Code tab, code execution, Skills, and Claude in Chrome stay as you've set them.
 
-## Monitor sessions
+- Features that are unavailable today stay unavailable, except the four newly covered features: unified Claude, cloud sessions, cloud scheduled tasks, and Remote Control. They start off until an Owner turns them on.
 
-These tools show what happens in Claude Code (local mode) and Cowork (local mode). They differ in whether they include session content:
+- The move itself doesn't delete local work. The cleanup that already runs on members' computers continues.
 
-- **Compliance API:** With the **[Compliance API](https://support.claude.com/en/articles/13015708)** turned on for your organization, Anthropic captures session activity and content from both products so that your organization can read it through the API. Sessions are readable for 30 days, or for your organization's retention period if it's shorter. While your organization has ZDR for Claude Code, Anthropic doesn't capture Claude Code sessions.
+### Do these first
 
-- **Audit logs and data exports:** Audit logs and data exports don't include session content. The audit log records administrative changes, such as enabling HIPAA and applying the configuration.
+1. Record which of the four settings above are on, and each connector's tool permissions.
 
-- **OpenTelemetry:** You can send events from both products to your own monitoring tools. The data you export is your organization's responsibility. Set the destination for Cowork in **Organization settings > Data and privacy > Monitoring**. Your IT team sets the destination for Claude Code in **[managed settings](https://code.claude.com/docs/en/monitoring-usage#administrator-configuration)**.
+2. Review your own network policy before you turn network egress or GitHub back on. Both can open an outbound path from cloud sessions.
 
-**Important:** Cowork's OpenTelemetry events can include prompt text, Claude's responses, and tool inputs, so PHI in a session may reach your monitoring tools. Current versions of Claude Desktop only send metadata unless content capture is turned on, but some older versions send content such as prompt text and tool inputs by default. No organization setting turns that content off. Ask your IT team to set `otlpContentCapture` to `[]` so that every version that supports the policy sends metadata only, as described in **[Content capture](https://claude.com/docs/cowork/monitoring#content-capture)**. Metadata still includes the paths of connected folders, user email addresses, and API error messages, and an API error message can sometimes repeat part of the request. If these can contain PHI, filter or redact them at your collector.
+3. Tell members what will turn off, and when.
+
+4. Read the local Cowork note in **[Turn features on](#h_0b64169fca)** before you turn on unified Claude.
+
+Next: **[Apply the configuration](#h_bb86e1da33)**.
+
+---
+
+## Enable HIPAA for the first time
+
+Use this section if your organization hasn't enabled HIPAA. When the Primary Owner enables HIPAA, the unified HIPAA configuration is applied in the same step. Enabling HIPAA for chat only does not confer coverage for unified Claude, please review your settings to configure the correct coverage. For eligibility and steps, see **[HIPAA-ready Enterprise plans](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans)**.
+
+Everything in **[Move from chat only](#h_8fa7e371d8)** applies, with these differences:
+
+- **Connectors and extensions:** All connectors, built-in integrations, and desktop extensions turn off, and some default connectors are removed. Network egress also turns off.
+
+- **Cloud features:** Cloud sessions, Remote Control, and cloud scheduled tasks turn off, even if they were on. Only unified Claude can stay on, with code execution, if members could already use it.
+
+- **Also unavailable:** Computer use, feedback, ratings and surveys, sharing chats outside your organization, and some other features.
+
+Enabling HIPAA can't be undone from organization settings. Before you enable it, download and review the BAA and the Implementation Guide, and follow the steps in **[Do these first](#h_b88fe29411)**.
+
+---
+
+## Move from zero data retention (ZDR) for Claude Code
+
+Use this section if your organization has ZDR for Claude Code. If you want to keep your existing access through ZDR, don't apply the configuration. With ZDR, your BAA covers Claude Code (local mode) through ZDR. It doesn't cover Cowork, unified Claude, cloud sessions, cloud scheduled tasks, or Remote Control.
+
+The configuration is meant to replace ZDR for Claude Code, but applying it doesn't remove ZDR. Contact your Anthropic account team before you change anything. They'll help you switch.
+
+When you switch:
+
+- The changes in **[Move from chat only](#h_8fa7e371d8)** apply. If you haven't enabled HIPAA, the changes in **[Enable HIPAA for the first time](#h_931ca6916f)** apply too.
+
+- Once ZDR is removed, Anthropic keeps Claude Code data under standard retention, as it does for your chat data.
+
+---
+
+## Check what's covered
+
+These tables apply after the unified HIPAA configuration is applied. Process protected health information (PHI) only with features marked ✅. The Implementation Guide for HIPAA Entities on the **[Anthropic Trust Center](https://trust.anthropic.com/resources)** is the authoritative list. For more detail, see **[Business Associate Agreements (BAA) for Commercial Customers](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)**.
+
+### ✅ Covered
+
+Coverage depends on the version of your BAA. Chat and Cowork (local mode) need a BAA accepted after December 2, 2025.
+
+| **Feature**                                     | **Covered when**                                                                                                            |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Chat, including voice, web search, and Research | HIPAA is enabled                                                                                                            |
+| Projects in chat                                | Used in chat                                                                                                                |
+| Artifacts in chat                               | Only legacy artifacts created in a chat. New artifacts aren't covered                                                       |
+| File creation and code execution                | An Owner has it on. Network access and external websites aren't covered                                                     |
+| Claude Code in the terminal                     | Members sign in with their Claude Enterprise account, and Claude Code connects directly to Anthropic                        |
+| Claude Code in the Code tab (local sessions)    | An Owner has **Desktop** on                                                                                                 |
+| Cowork (local mode)                             | An Owner has Cowork on                                                                                                      |
+| Unified Claude                                  | An Owner has **Chat and Cowork unified** on                                                                                 |
+| Claude Code cloud sessions                      | An Owner has cloud sessions on                                                                                              |
+| Scheduled tasks in the cloud                    | An Owner has them on, after unified Claude                                                                                  |
+| Remote Control                                  | An Owner has it on                                                                                                          |
+| Skills                                          | An Owner has Skills on. Only storage of skill files is covered, not actions that skills drive. Don't put PHI in skill names |
+| Inference hooks                                 | An Owner has set them up. The endpoint that receives requests isn't covered                                                 |
+| Compliance API                                  | Covered for chat, local session, and cloud session records                                                                  |
+
+### ⚠️ Available but not covered
+
+Keep PHI out of these features, even after an Owner turns them on:
+
+- Connectors and MCP servers, including the GitHub integration, and Ask your org. An Owner must accept the terms for each connector managed in organization settings before members can use it. *Accepting the terms doesn't add BAA coverage.*
+
+- Plugins, desktop extensions, and Claude in Chrome
+
+- Network access from code execution or cloud sessions, and external websites
+
+- New artifacts, Claude for Microsoft 365, Claude Design, and Claude Science
+
+- Claude Code extensions for VS Code and JetBrains
+
+- Claude Code through a cloud provider, LLM gateway, or custom base URL
+
+- Claude Code with a Claude Console API key, unless that Console organization has ZDR
+
+- Computer access
+
+- Any other beta or research preview feature that isn't marked ✅ above
+
+### ❌ Not available
+
+No setting turns these on:
+
+- Web fetch, including in cloud sessions
+
+- Cowork in the cloud, and Dispatch
+
+- Claude Tag, Claude Code Review, and Claude Security
+
+- Self-hosted environments and MCP tunnels
+
+- Computer use, the built-in browser, and "Skip all approvals" mode
+
+- The new version of projects (beta). Classic projects in chat stay covered
+
+- The plugin directory, Channels, and Claude Code usage analytics
+
+- Sharing artifacts outside your organization, session export, and feedback
+
+---
+
+## Apply the configuration
+
+Use these steps if you're moving from chat only or from Claude Code and Cowork (local mode). You must be the Primary Owner and have a verified email address. Choose a quiet time, and keep an Owner available afterward to turn features back on.
+
+**Warning:** Settings start turning off as soon as you confirm. You can't undo this, and earlier settings aren't restored automatically.
+
+1. Sign in to Claude as the Primary Owner and go to **[Organization settings](https://claude.ai/admin-settings/data-privacy-controls)**[> **Data and privacy**](https://claude.ai/admin-settings/data-privacy-controls).
+
+2. Find **Unified HIPAA configuration** and select **Apply unified HIPAA configuration**.
+
+3. Review what changes. Download the Implementation Guide, and the BAA if your organization has none on file. Have your legal and compliance teams review both.
+
+4. Select **Apply unified HIPAA configuration**. This accepts Anthropic's updated BAA.
+
+5. Check which features are on. *Wait one hour before you turn on any cloud feature.*
+
+Sessions and scheduled runs that started before, or just after, you apply aren't stopped. They can keep their earlier network access.
+
+If the button is grayed out, check that you're the Primary Owner and that your email address is verified. If it's still grayed out, follow the message next to it, or contact your account team if you have one.
+
+---
+
+## Turn features on
+
+Turn on only what your policies allow. To restore a setting that turned off, use the table for your path. For new cloud features, wait one hour after you apply, then use this order. If you use custom roles, also check that each role includes the feature.
+
+1. **Unified Claude:** Go to **[Organization settings](https://claude.ai/admin-settings/capabilities)**[> **Capabilities**](https://claude.ai/admin-settings/capabilities). Make sure chat and code execution are on, then turn on **Chat and Cowork unified**.
+
+2. **Cloud sessions and Remote Control:** Go to **[Organization settings](https://claude.ai/admin-settings/claude-code)**[> **Claude Code**](https://claude.ai/admin-settings/claude-code). Turn on cloud sessions before Remote Control.
+
+3. **Scheduled tasks:** Go to **[Organization settings](https://claude.ai/admin-settings/capabilities)**[> **Capabilities**](https://claude.ai/admin-settings/capabilities) > **Remote sessions**. Turn on unified Claude first, or cloud tasks created in chat or Cowork fail. Existing Claude Code routines start running again by themselves when you turn scheduled tasks on, so review them first. Some organizations see **Routines** instead of **Scheduled tasks**.
+
+4. **Network access and GitHub:** Review your own network policy first. Both can open an outbound path from cloud sessions, and your BAA doesn't cover data that leaves through them.
+
+**Important:** After unified Claude is on for a member, their new tasks run in the cloud, and they can't start a new Cowork (local mode) task. To keep some members on Cowork (local mode), give them a custom role without unified Claude.
+
+---
+
+## Confirm the configuration and manage data
+
+### Confirm it's applied
+
+Keep PHI out of newly covered features until all the checks that apply pass:
+
+- **Organization settings:** **Data and privacy** shows that the unified HIPAA configuration is applied. If your organization was already on Claude Code and Cowork (local mode), an older HIPAA label doesn't confirm the move.
+
+- **Cloud features:** At least one hour has passed, and an Owner has turned on the feature you plan to use.
+
+- **Claude Code (local mode):** After a restart, `/status` lists **HIPAA** on the **Organization configuration** line.
+
+- **Claude Desktop:** After a restart, the title bar shows a **HIPAA configured** label. On a Mac, open the sidebar to see it.
+
+The Claude Code and Claude Desktop checks confirm local coverage only. They don't confirm that the unified HIPAA configuration is applied.
+
+### Manage local data
+
+Claude Code (local mode) and Cowork (local mode) store session data on members' computers. Securing and deleting that data is your organization's responsibility. Automatic cleanup runs only when a member opens the app. Keep full-disk encryption on, and wipe a computer when a member leaves.
+
+### Monitor sessions
+
+- **Compliance API:** Reads chat activity, and local Claude Code and Cowork sessions for up to 30 days, or for your retention period if it's shorter. It must be on for your organization. Claude Code sessions aren't captured while you have ZDR for Claude Code. The Compliance API also reads cloud sessions.
+
+- **Audit logs:** Record administrative changes, such as applying the configuration. They don't include session content.
+
+- **OpenTelemetry:** Sends local Claude Code and Cowork events to your own tools. Exported data isn't covered. By default, Cowork events include prompts, responses, and tool inputs, which may contain PHI. Your IT team can turn this content off on each computer.
+
+---
 
 ## Get help
 
-For questions about the BAA, the Implementation Guide for HIPAA Entities, or the configuration, contact your Anthropic account team. If your organization doesn’t have an account team, contact **[our Support team](https://support.claude.com/en/articles/9015913-how-to-get-support)**. Do not include PHI in a support request.
+For questions about your BAA, the Implementation Guide, or the configuration, contact your Anthropic account team. If you don't have one, contact **[our support team](https://support.claude.com/en/articles/9015913-how-to-get-support)**. Don't include PHI in a support request.

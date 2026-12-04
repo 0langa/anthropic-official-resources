@@ -1,6 +1,6 @@
 # What are artifacts and how do I use them?
 
-Updated over a week ago
+Updated today
 
 Copy for LLM
 
@@ -55,7 +55,7 @@ Designs and decks can use a design system, so new work picks up your colors, fon
 
 ## Find your artifacts
 
-Everything you make is saved to the **[Artifacts](https://claude.ai/artifacts)** tab in your Claude sidebar, so you can find it again from any conversation. From there you can view all your artifacts in one place, start a new one from a template, and organize what you've made.
+Everything you make is saved to Artifacts (**[claude.ai/artifacts](https://claude.ai/artifacts)**), so you can find it again from any conversation. From there you can view all your artifacts in one place, start a new one from a template, and organize what you've made.
 
 ## Work with artifacts
 
@@ -183,7 +183,7 @@ Available on Pro, Max, Ultra, Team, and Enterprise plans, on Claude on web and d
 
 Artifacts can connect to the apps you've connected to Claude, so they can read from and write to tools like Asana, Google Calendar, and Slack. They can also connect to any **[custom connectors](https://support.claude.com/en/articles/11175166)** you've set up.
 
-The first time an artifact needs a connected app, Claude shows which apps and tools it will use and asks you to approve them. You can turn individual tools off, and your choice carries over to later uses of that artifact. If your organization sets a tool to "Needs approval," you're asked each time an artifact uses it, unless "Always allow" is offered and you choose it.
+The first time an artifact needs a connected app, Claude shows which apps and tools it will use and asks you to approve them. You can turn individual tools off, and your choice carries over to later uses of that artifact. If your organization requires approval for a tool, you're asked each time an artifact uses it, unless "Always allow" is offered and you choose it.
 
 **Important:** Everyone connects their own apps, even when using a shared or published artifact. The exception is live sharing, which shows results from the connection of the editor who shared it. On Team and Enterprise plans, an owner can turn this off for your whole organization. Learn more in the **[Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751)**.
 

@@ -20,7 +20,7 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluen
 
 Embedded media: https://www.youtube-nocookie.com/embed/eNNSZhk\_W74?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-The 4D Framework · 12 min
+The 4D Framework · 7 min
 
 SummaryTranscript
 

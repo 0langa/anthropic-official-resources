@@ -28,7 +28,7 @@ The deck and facilitator guide live together in the next lesson, **Deck and faci
 
 ## How to use the learner workbook[](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/how-to-use-the-kit)
 
-The workbook is in the last lesson, give it to the participants to follow along. They review key points, work through the exercises as they go, and can download or print their responses to keep after the session.
+The workbook is in the last lesson, **Learner workbook**. Give it to the participants to follow along. They review key points, work through the exercises as they go, and can download or print their responses to keep after the session.
 
 #### Acknowledgments and license
 

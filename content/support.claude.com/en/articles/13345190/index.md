@@ -178,7 +178,7 @@ Claude pauses until you choose "Allow once" or decline. Your answer replaces Aut
 
 "Always ask" applies only to the tool you choose. Claude may be able to get the same information with a different tool, in this connector or another one, without asking you. If other tools can reach that information, set them to "Always ask" too, if they have this option.
 
-Scheduled tasks may wait for your answer or finish without the tool. To let one task use the tool without asking, click "Scheduled" in the left sidebar on the web or in Claude Desktop, then open the task and edit it. Set its approval mode to Manual, and choose "Allow for all scheduled runs" when Claude asks.
+Scheduled tasks may wait for your answer or finish without the tool. To let one task use the tool without asking, click "Scheduled" in the left sidebar on the web or in Claude Desktop, or go to **[your scheduled tasks](https://claude.ai/scheduled-task)**. Then open the task and edit it. Set its approval mode to Manual, and choose "Allow for all scheduled runs" when Claude asks.
 
 ---
 
@@ -198,7 +198,7 @@ To set global instructions:
 
 3. Type your instructions in the text box and click "Save":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1796057100&amp;signature=4a83f4ef59dddd800c49bcb9f3359d234f08f95026bb62bb83a9198347df2445&amp;req=diUlE8B8m4lYXfMW1HO4zcDl697sM1ax8iWjaktE940bdqUsO85h8D%2Bkuo%2Br%0AFo1uxbdKKr%2BGrAxwUhw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1796365800&amp;signature=2f004c0d35e1927d46a1577f937b2af56584d7ae28af822b0872373ef63d9951&amp;req=diUlE8B8m4lYXfMW1HO4zcDl697vMFS48iWjaktE9413BGNy6p%2F08VyLtyoy%0AR3q9w6vZ7vVdY8fUCBc%3D%0A)
 
 ### Folder instructions
 
@@ -214,7 +214,7 @@ Plugins customize how Claude works for your role, team, and company. Each one bu
 
 ## Schedule recurring tasks
 
-You can set up tasks that Claude runs automatically or on demand. To schedule a task, type `/schedule` in any Cowork task. You can also click "Scheduled" in the left sidebar to view, create, and manage your scheduled tasks.
+You can set up tasks that Claude runs automatically or on demand. To schedule a task, type `/schedule` in any Cowork task. You can also click "Scheduled" in the left sidebar, or go to **[your scheduled tasks](https://claude.ai/scheduled-task)**, to view, create, and manage your scheduled tasks.
 
 Scheduled tasks run in the cloud, so they don't need your computer to be awake or the desktop app open.
 

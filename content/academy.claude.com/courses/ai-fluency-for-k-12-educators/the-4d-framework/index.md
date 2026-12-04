@@ -60,7 +60,7 @@ You'll use this document to give AI context about you throughout the course, exp
 
 ## What's next[](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/the-4d-framework)
 
-In the next lesson, we'll dive deeper into AI's capabilities and limits to establish a foundation for the remaining lessons.
+After the Explore! lesson, we'll dive deeper into AI's capabilities and limits to establish a foundation for the remaining lessons.
 
 Was this helpful?
 

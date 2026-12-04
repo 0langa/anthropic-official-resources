@@ -70,7 +70,7 @@ Congratulations on completing the AI Fluency: Framework and Foundations course! 
 
 Remember that fluency develops through practice. Each interaction with AI is an opportunity to refine your skills and deepen your understanding. By approaching AI as a thinking partner rather than just a tool, and by maintaining a commitment to effectiveness, efficiency, ethics, and safety, you're well-positioned to navigate the future of human-AI collaboration.
 
-We encourage you to continue exploring, experimenting, and reflecting on your AI interactions. There are many good additional exercises in Lesson 12 to continue your journey.
+We encourage you to continue exploring, experimenting, and reflecting on your AI interactions. There are many good additional exercises in the Additional activities lesson to continue your journey.
 
 We encourage you to share what you've learned with others (and us!), seek out diverse perspectives, and contribute to the ongoing conversation about how we can work with AI in ways that amplify human potential while respecting our values and responsibilities to each other. Thank you for your participation and engagement throughout this course!
 

@@ -29,15 +29,17 @@ Adding an MCP server to Claude Code is straightforward. You use the command line
 bash
 
 ```
-claude mcp add [server-name] [command-to-start-server]
+claude mcp add [server-name] -- [command-to-start-server]
 ```
+
+The `--` marks where your server's command starts. Without it, a command like `npx -y` fails because Claude Code reads `-y` as its own option.
 
 For example, if you have a document processing server that starts with `uv run main.py`, you'd run:
 
 bash
 
 ```
-claude mcp add documents uv run main.py
+claude mcp add documents -- uv run main.py
 ```
 
 Once registered, Claude Code will automatically connect to your server when it starts up.

@@ -27,7 +27,7 @@ The portal must be opened from within a Claude or Console web session:
 
 4. Click the portal link at the top of the panel (“Looking for your company’s conversations? Go to customer portal”).
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327968/cebd68e8fd893a51c8bdf3edcb10/2ebb320b-15cf-4e60-a380-c6bb173ea611?expires=1796058000&amp;signature=00bed59a15ed240794de500b19cff4d42b0c4b227b519ab5e17bf707bc48d5ef&amp;req=diUjE8p8mohZUfMW1HO4zapwI0Q0YZne2xzTpDBjzI%2Bw0x7p1a%2BQ6hWfRl99%0APgoIMurXRNBCSc2cAk8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327968/cebd68e8fd893a51c8bdf3edcb10/2ebb320b-15cf-4e60-a380-c6bb173ea611?expires=1796366700&amp;signature=cba5e66a6f7260fc5277d4325502fbd53dcc855c088cf631652f5971e91b9f39&amp;req=diUjE8p8mohZUfMW1HO4zapwI0Q3YpfZ2xzTpDBjzI9IV%2BlwziB8U5OnBCvb%0Ag%2B2B9qoHnAMQdCjkz%2B0%3D%0A)
 
 **Note:** The portal requires session authentication from the messenger, so opening the portal from a direct link or bookmark may not work reliably.
 
@@ -39,7 +39,7 @@ The portal must be opened from within a Claude or Console web session:
 
 3. Click any row to open the full conversation thread and see its status.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327970/e8e46b36c7e4ea25a7bcf621e024/e867f372-1192-4a1a-9345-d53ae985ca60?expires=1796058000&amp;signature=a34637a228663d74072ebf2cd3bd5780377dc1d5cdc618aab263a7ba78a74492&amp;req=diUjE8p8mohYWfMW1HO4zagalNn9r0u3UedsMn4pB%2BN8OnjDn5JQzGRdvUvr%0AWyqjdDcI26RCn286yV0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327970/e8e46b36c7e4ea25a7bcf621e024/e867f372-1192-4a1a-9345-d53ae985ca60?expires=1796366700&amp;signature=bd23802570317c57f8c282ad5dd8a153d54b01f72c4fd0101496931779d4fc73&amp;req=diUjE8p8mohYWfMW1HO4zagalNn%2BrEWwUedsMn4pB%2BPvxgW%2BpggLXg9rYJsC%0AkQA6rKIYfkkgjSArZQs%3D%0A)
 
 ## Why is there an organization dropdown?
 

@@ -53,7 +53,7 @@ genuine cognitive partnership.
 
 Estimated time: 50 minutes.
 
-Re-using your Teaching Context document from Lesson 1 as part of your initial prompt, work through a partial/full course (re)design process. You can also share this course's video transcripts with your AI partner (see Lesson resources).
+Re-using your Teaching Context document from Lesson 1 as part of your initial prompt, work through a partial/full course (re)design process. You can also share this course's video transcripts with your AI partner (open the Transcript tab under each lesson video).
 
 ### Stage 1: Planning Your Approach
 
@@ -86,7 +86,7 @@ Before starting with AI, clarify for yourself:
 
 ### Stage 3: Build the conversation through Description & Discernment
 
-Work through relevant course elements, applying Discernment throughout and revising your Description though ongoing conversation:
+Work through relevant course elements, applying Discernment throughout and revising your Description through ongoing conversation:
 
 **Content Identification:**
 

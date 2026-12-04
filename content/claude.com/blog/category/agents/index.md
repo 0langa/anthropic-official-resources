@@ -38,11 +38,13 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 30, 2026
+[ArticleDec 3, 2026
 
-### Claude projects are now in beta on Team and Enterprise plans
+### Understanding the business value of Claude Code
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 
 [ArticleNov 23, 2026
 

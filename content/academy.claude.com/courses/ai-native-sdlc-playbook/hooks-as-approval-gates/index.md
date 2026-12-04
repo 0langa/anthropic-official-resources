@@ -136,7 +136,9 @@ json
 
 ## Governance considerations[](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates)
 
-Hooks are the approval gates. An engineer's own settings can't switch off a gate in managed settings, though the limits above and the delivery limits in the next section still apply. A gate in the project's `.claude/settings.json` is one an engineer can switch off, for example with `disableAllHooks` in their local settings. Once OpenTelemetry events are exported, Claude Code can log allow and block decisions with a timestamp, though older builds leave no record when a managed hook refuses a direct tool call. The gate also defines what counts as approval, whether that's an approved change ticket or the release manager's sign-off.
+Hooks are the approval gates. An engineer's own settings can't switch off a gate in managed settings, though the limits above and the delivery limits in the next section still apply. A gate in the project's `.claude/settings.json` is one an engineer can switch off, for example with `disableAllHooks` in their local settings. In the terminal, Claude Code loads that gate only from the folder a session starts in or moves to with `/cd`. So a session started in a subfolder, or moved to one, skips the gate.
+
+Once OpenTelemetry events are exported, Claude Code can log allow and block decisions with a timestamp, though older builds leave no record when a managed hook refuses a direct tool call. The gate also defines what counts as approval, whether that's an approved change ticket or the release manager's sign-off.
 
 ## Managed settings for a regulated enterprise[](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates)
 
@@ -152,8 +154,8 @@ json
       "WebFetch", "Bash(curl *)", "Bash(wget *)"
     ],
     "allow": [
-      "Bash(git *)", "Bash(make build)",
-      "Bash(make test)", "Bash(make lint)"
+      "Bash(git status *)", "Bash(git add *)", "Bash(git commit *)",
+      "Bash(make build)", "Bash(make test)", "Bash(make lint)"
     ],
     "disableBypassPermissionsMode": "disable"
   },
@@ -216,7 +218,9 @@ json
 **Permissions:**
 
 - `permissions.deny` stops Claude's file tools, and by default sandboxed commands, from reading the project's `.env` files and its `./secrets` folder. It also blocks the WebFetch tool and the usual `curl` and `wget` commands.
-- `permissions.allow` lets the listed `git` and `make` commands run without a prompt.
+- `permissions.allow` lets the listed `git` and `make` commands run without a prompt. The sample leaves out `Bash(git *)` because that rule allows every `git` command, even forms that run a program Claude names. Plain `git diff` and `git log` still run without a prompt, but `git push`, `git checkout`, and `git reset` prompt each time.
+- An unattended `claude -p` run has no one to ask. So this policy needs an allow rule for each `git` command in the run that would prompt. Keep each rule exact, such as `Bash(git push origin HEAD)`, because `Bash(git push *)` also allows a force push.
+- The allowed `make` commands run whatever the `Makefile` says. So an edited `Makefile` can still run a push or a reset without a prompt.
 - `allowManagedPermissionRulesOnly` makes managed settings the only settings source of permission rules. Claude Code ignores the allow, ask, and deny rules in an engineer's or a project's settings, and it ignores `--allowedTools`. `--disallowedTools` still applies, because it can only restrict.
 - `disableBypassPermissionsMode` stops anyone from entering `bypassPermissions` mode.
 - `disableAutoMode` removes auto mode from the `Shift+Tab` cycle. A session that would have started in auto mode starts in Manual mode (`default`) instead, whether `--permission-mode auto`, a settings file, or the built-in default chose it. So under this policy, auto mode isn't available in the plan mode play from **Stage 3: Build**, and approving a plan offers auto-accept edits instead.

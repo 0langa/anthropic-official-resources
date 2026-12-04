@@ -30,7 +30,7 @@ asset when working with AI.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=P5JLNNLvpdg)
 
-*Prefer reading to watching? Click "Watch on YouTube" on any video in this course, then choose "Show transcript" in the video description.*
+*Prefer reading to watching? Select **Transcript** under any video in this course.*
 
 ## Key takeaways[](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/welcome-to-ai-fluency-for-k-12-educators)
 

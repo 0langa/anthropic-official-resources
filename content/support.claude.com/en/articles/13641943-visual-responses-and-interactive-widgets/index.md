@@ -18,7 +18,7 @@ Claude can show current weather conditions and forecasts when you ask about the 
 
 Claude automatically displays temperatures in Fahrenheit for US locations and Celsius for everywhere else.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544927/3a9c695b24df387ecdd766ad308c/8be9f393-dcb0-4ff8-89e8-5fa47bedaa38?expires=1796057100&amp;signature=069d9156138dbd708c8d3cf137f218db21151c0a18c5f5de5f5ffc5c3448f0f3&amp;req=diAjFsx6mYhdXvMW1HO4zXlB7Di60B%2BJdgndksVD5R3MMS7OPY4vYY%2BubV9r%0AukG1UjoYAvN71xGlfrU%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544927/3a9c695b24df387ecdd766ad308c/8be9f393-dcb0-4ff8-89e8-5fa47bedaa38?expires=1796365800&amp;signature=bc5d05c516dc03bc0b8991c0a1734637eb1895b51e7d0bee0440372e5088b251&amp;req=diAjFsx6mYhdXvMW1HO4zXlB7Di50x2AdgndksVD5R3r50f6fZOngQ285ZGM%0AYM3dGH8ex7eZ67%2BRyx4%3D%0A)
 
 Weather is powered by Google Maps (<https://policies.google.com/privacy>).
 
@@ -28,7 +28,7 @@ When you ask about recipes, Claude can display formatted recipe cards that are e
 
 **Note:** Visual recipe cards are available on web and desktop only. On mobile, Claude provides recipe information as text in the conversation.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544929/12f4c51eda7779d65d3ea2c7ab16/d0f4a314-cff8-421a-b401-10c2bf50374e?expires=1796057100&amp;signature=df923ceb6b45b71530d24d209f6c7082e22b218107dcbe8d2bc2611360e2b468&amp;req=diAjFsx6mYhdUPMW1HO4zUQperYV11OWrIPm%2FImZVg0zflMCVIO%2B%2FIkHCp2p%0AD3XtMzGIId4bM9hJxdU%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544929/12f4c51eda7779d65d3ea2c7ab16/d0f4a314-cff8-421a-b401-10c2bf50374e?expires=1796365800&amp;signature=26606b82e8b29c0765955534dc4840fb5d8654a9978830543706097da6a13f9c&amp;req=diAjFsx6mYhdUPMW1HO4zUQperYW1FGfrIPm%2FImZVg2v%2B1ULOXKFFasoonWK%0Ad2v3nN8zlTOdFrizPFc%3D%0A)
 
 ### Custom visuals
 
@@ -76,7 +76,7 @@ For example, if you ask Claude to help you plan a trip, it might ask you to:
 
 This content appears at the bottom of the chat. You can still type a response if you prefer.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544930/9ad066e137d11e4b559b0217e12d/9bf30d2d-1715-42b3-9da5-2a9298f41f08?expires=1796057100&amp;signature=1a9cf48c68e779d8110becc50e0db5eb960c63b006abe764a16edbbb282d3c5a&amp;req=diAjFsx6mYhcWfMW1HO4zWmF5vO%2BbBmjx4wz0C7CTAJYzOH9lTOjevU%2FmrQb%0ANJ1qo2DptgvaVzmQxVQ%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544930/9ad066e137d11e4b559b0217e12d/9bf30d2d-1715-42b3-9da5-2a9298f41f08?expires=1796365800&amp;signature=03faa8deb4b4db5e05bffa9f23a230ceebcb7906840e7e432ebced6668233b1c&amp;req=diAjFsx6mYhcWfMW1HO4zWmF5vO9bxuqx4wz0C7CTAJ%2Fla64ZtCMV8fnRraT%0AqRFooVrga3eM%2FTHZyfY%3D%0A)
 
 ---
 

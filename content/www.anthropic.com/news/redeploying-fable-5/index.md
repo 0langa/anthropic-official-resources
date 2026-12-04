@@ -116,7 +116,7 @@ We propose to use this severity framework to calibrate our response to newly dis
 
 Any method of scoring jailbreaks will be imperfect. Still, there is value in being able to communicate the approximate severity of a given finding through a common framework. This is a work in progress; as we receive feedback from more partners, we expect the framework to evolve over time.
 
-We expect to share more details on the proposed framework soon. In the meantime, we’re also launching a new [HackerOne program](https://hackerone.com/anthropic-cyber-jailbreak/) where security researchers can submit potential cyber jailbreaks they’ve discovered in Fable 5 (once available) for our review.
+We expect to share more details on the proposed framework soon. In the meantime, we’re also launching a new [HackerOne program](https://hackerone.com/anthropic-model-safety) where security researchers can submit potential cyber jailbreaks they’ve discovered in Fable 5 (once available) for our review.
 
 ### Partnering with the US government on frontier AI security
 

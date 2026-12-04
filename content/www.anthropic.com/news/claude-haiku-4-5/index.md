@@ -48,7 +48,7 @@ Claude Haiku 4.5 is available everywhere today. If you’re a developer, simply 
 
 Claude Haiku 4.5 is one of our most powerful models to date. See footnotes for methodology.
 
-![Guy Gur-Ari logo](https://assets.claude.com/7dd362e8d11efa315e15cffdb168281c6d8cf055.svg)
+![Augment Code logo](https://assets.claude.com/a459292723216745877b65148ba6fc6c6f4c76fc.svg)
 
 > “Claude Haiku 4.5 hit a sweet spot we didn't think was possible: near-frontier coding quality with blazing speed and cost efficiency. In Augment's agentic coding evaluation, it achieves 90% of Sonnet 4.5's performance, matching much larger models. We're excited to offer it to our users.”
 
@@ -56,7 +56,7 @@ Guy Gur-Ari
 
 Co-Founder
 
-![Zach Lloyd logo](https://assets.claude.com/87945ed51cbb24e52b1d71a6d018cd0fa5bd775a.svg)
+![Warp logo](https://assets.claude.com/87945ed51cbb24e52b1d71a6d018cd0fa5bd775a.svg)
 
 > “Claude Haiku 4.5 is a leap forward for agentic coding, particularly for sub-agent orchestration and computer use tasks. The responsiveness makes AI-assisted development in Warp feel instantaneous.”
 
@@ -64,7 +64,7 @@ Zach Lloyd
 
 Founder & CEO
 
-![Jeff Wang logo](https://assets.claude.com/8af2d4a37b63b97252501fecb235fe3b55a1efad.svg)
+![Windsurf logo](https://assets.claude.com/8af2d4a37b63b97252501fecb235fe3b55a1efad.svg)
 
 > “Historically models have sacrificed speed and cost for quality. Claude Haiku 4.5 is blurring the lines on this trade off: it's a fast frontier model that keeps costs efficient and signals where this class of models is headed.”
 
@@ -72,7 +72,7 @@ Jeff Wang
 
 CEO
 
-![Ben Lafferty logo](https://assets.claude.com/374325c11fb2208b35ab6c39dc60b1b95b30dd2c.svg)
+![Shopify logo](https://assets.claude.com/374325c11fb2208b35ab6c39dc60b1b95b30dd2c.svg)
 
 > “Claude Haiku 4.5 delivers intelligence without sacrificing speed, enabling us to build AI applications that utilize both deep reasoning and real-time responsiveness.”
 
@@ -80,7 +80,7 @@ Ben Lafferty
 
 Staff Engineer
 
-![Andrew Filev logo](https://assets.claude.com/9828d2a50800c139976f274bd54093eb8464d5a7.svg)
+![Zencoder logo](https://assets.claude.com/9828d2a50800c139976f274bd54093eb8464d5a7.svg)
 
 > “Claude Haiku 4.5 is remarkably capable—just six months ago, this level of performance would have been state-of-the-art on our internal benchmarks. Now it runs up to 4-5 times faster than Sonnet 4.5 at a fraction of the cost, unlocking an entirely new set of use cases.”
 
@@ -88,7 +88,7 @@ Andrew Filev
 
 CEO
 
-![Brad Axen logo](https://assets.claude.com/af1a00158a2b527ace0f662c229bf0ede549e7a1.svg)
+![Block logo](https://assets.claude.com/af1a00158a2b527ace0f662c229bf0ede549e7a1.svg)
 
 > “Speed is the new frontier for AI agents operating in feedback loops. Haiku 4.5 proves you can have both intelligence and rapid output. It handles complex workflows reliably, self-corrects in real-time, and maintains momentum without latency overhead. For most development tasks, it's the ideal performance balance.”
 
@@ -104,7 +104,7 @@ Jon Noronha
 
 Co-Founder, Gamma
 
-![Matthew Isabel logo](https://assets.claude.com/a8b374be6b1bb1e4331861b6ef4ffb4f860e266b.svg)
+![GitHub logo](https://assets.claude.com/a8b374be6b1bb1e4331861b6ef4ffb4f860e266b.svg)
 
 > “Our early testing shows that Claude Haiku 4.5 brings efficient code generation to GitHub Copilot with comparable quality to Sonnet 4 but at faster speed. Already we're seeing it as an excellent choice for Copilot users who value speed and responsiveness in their AI-powered development workflows.”
 

@@ -10,8 +10,6 @@ Search for articles...`⌘K`
 
 [Log in to your Claude account](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
-[Release notes](https://support.claude.com/en/articles/12138966-release-notes)
-
 [Paid plan billing FAQs](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
 
 ## Collections
@@ -22,7 +20,7 @@ Search for articles...`⌘K`
 
 Get started with Claude across everyday conversations, projects, and files.
 
-92 articles
+91 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938301/38ac2cf80abb9aeb3af2b9bef14b/141413.svg)
 
@@ -38,7 +36,7 @@ Compare paid plans, manage your subscription, and understand usage limits.
 
 Set up your workspace, add seats, and administer Claude across your organization.
 
-93 articles
+94 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938304/5ffb4feea1e2b255910fc58e99d4/141413.svg)
 

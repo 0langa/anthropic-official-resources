@@ -62,7 +62,7 @@ Over the next 12 months, at least 400 nonprofits will host Claude Corps Fellows.
 
 You can hear more from our hosts below:
 
-![CEO logo](https://assets.claude.com/c1261e8fc7d951af836d9b900b9bfb4e6e7ac7b5.png?w=256&q=70&fm=webp&fit=max)
+![StriveTogether logo](https://assets.claude.com/c1261e8fc7d951af836d9b900b9bfb4e6e7ac7b5.png?w=256&q=70&fm=webp&fit=max)
 
 > “In 70 communities across the US, we’re working to put more young people on a path to economic opportunity. That requires constantly tracking, analyzing, and sharing data and on-the-ground insights so the strategies that work in one place can take root everywhere. AI changes that equation. With our Claude Corps fellow, we’ll be able to do analysis to connect the dots at a pace that was unimaginable in the past. This sort of dedicated technical talent enables us to move faster on work that directly benefits the millions of young people we serve.”
 
@@ -70,7 +70,7 @@ Jennifer Blatz
 
 StriveTogether, CEO
 
-![Goodwill Industries International  logo](https://assets.claude.com/b7edf2c9929b7b0fc46942679052258898158f36.png?w=64&q=70&fm=webp&fit=max)
+![Goodwill logo](https://assets.claude.com/b7edf2c9929b7b0fc46942679052258898158f36.png?w=64&q=70&fm=webp&fit=max)
 
 > “Goodwill Industries International is participating in Claude Corps to help us bridge the gap between AI's potential and its responsible, real-world application. We look forward to learning from peers, sharing our experience and gaining insights that will drive meaningful impact across our work.”
 
@@ -78,7 +78,7 @@ Steve Preston
 
 President & CEO , Goodwill Industries International
 
-![Team Red, White & Blue logo](https://assets.claude.com/d0d58f90186055b8f550cddb00a1892730a857b2.png?w=128&q=70&fm=webp&fit=max)
+![Team RWB logo](https://assets.claude.com/d0d58f90186055b8f550cddb00a1892730a857b2.png?w=128&q=70&fm=webp&fit=max)
 
 > “Team Red, White & Blue has always innovated with technology to enrich veterans’ lives. AI is reshaping the landscape we operate in, and we’re investing in the tools that will define how we deliver our mission for the next decade. For Team RWB, community is the solution. Claude Corps fellows will help us scale it with data, automation, and personalization.”
 
@@ -86,7 +86,7 @@ Dan Brostek
 
 Senior Director of Technology, Team Red, White & Blue
 
-![Montgomery County Food Bank  logo](https://assets.claude.com/d9f1411c5fcdab72d745d59d02b791c75398ac6e.png?w=256&q=70&fm=webp&fit=max)
+![Montgomery County Food Bank logo](https://assets.claude.com/d9f1411c5fcdab72d745d59d02b791c75398ac6e.png?w=256&q=70&fm=webp&fit=max)
 
 > “Hunger doesn’t wait, and neither can innovation. Food banks need to be as forward-thinking in how we solve problems as we are committed to the people we serve. Claude Corps applies AI talent where it makes an immediate difference, from understanding donors and distribution forecasting to turning data into faster decisions for families counting on us.”
 
@@ -94,7 +94,7 @@ Scott Burns
 
 President and CEO, Montgomery County Food Bank
 
-![Heartland Forward  logo](https://assets.claude.com/dcb4ae9f28a085903ee3a2bbadb3e3ce4029bda9.png?w=256&q=70&fm=webp&fit=max)
+![Heartland Forward logo](https://assets.claude.com/dcb4ae9f28a085903ee3a2bbadb3e3ce4029bda9.png?w=256&q=70&fm=webp&fit=max)
 
 > “Heartland Forward is committed to ensuring the 20 states in the middle of the country are prepared for an economy that’s changing because of artificial intelligence. From recent graduates to late-career professionals, having the AI skills and knowledge to advance economically has never been more important. Our partnership with Anthropic and Claude Corps helps ensure that the heartland workforce is setting the pace in harnessing the transformative power of AI for good.”
 
@@ -118,7 +118,7 @@ Martha Klitzkie
 
 Co-Executive Director, REEF
 
-![MyFriendBen logo](https://assets.claude.com/a6e6e3577caf605b8e8f3ab173e6b11256bfd833.png?w=384&q=70&fm=webp&fit=max)
+![MyFriendBen logo](https://assets.claude.com/00354a3281954cd67da0a6dd6e3435c9c182e853.png?w=384&q=70&fm=webp&fit=max)
 
 > “At MyFriendBen, we are a small team tackling big public benefits challenges, and we’re always looking for ways to do more with less. Claude Corps gives us the chance to build real AI capacity within our organization—not just a one-time fix, but lasting skills and workflows that will help us serve our community more effectively for years to come. I know this initiative is going to bring energy and learning to our organization and encourage young, talented folks to support nonprofits and growing teams.”
 
@@ -174,7 +174,7 @@ Bulbul Gupta
 
 CEO, Pacific Community Ventures
 
-![International Rescue Committee logo](https://assets.claude.com/76e4ddeb551cf7d2c03ee07160280d91bbe786cb.jpg?w=256&q=70&fm=webp&fit=max)
+![IRC logo](https://assets.claude.com/318e5a18863ea6a282f2147e3b56663a2f59ee5a.svg)
 
 > “This initiative gives us the chance to embed engineering talent alongside teams serving people in war and crisis to drive meaningful transformation. From streamlining operations to building AI-powered services that reach people faster and more effectively, Claude Corps fellows can help us rethink how humanitarian organizations deliver impact at scale at the last mile.”
 
@@ -182,7 +182,7 @@ Jeannie Annan
 
 Chief Research and Innovation Officer, International Rescue Committee
 
-![Sound Off logo](https://assets.claude.com/81fc13c22da9ed2379707833a8747dc222568dca.png?w=128&q=70&fm=webp&fit=max)
+![SoundOff logo](https://assets.claude.com/81fc13c22da9ed2379707833a8747dc222568dca.png?w=128&q=70&fm=webp&fit=max)
 
 > “Sound Off exists to leverage technology to scale care to thousands who wouldn’t otherwise engage. Looking to tech first is in our bones—all the more vital as philanthropic dollars stay finite. We’ve invested in AI since these models emerged. Working with Claude Corps to enhance our pace of software development, automate organizational management, and broadly support our small team—all the while holding costs flat—is a tremendous opportunity for us to impact veterans’ mental health.”
 

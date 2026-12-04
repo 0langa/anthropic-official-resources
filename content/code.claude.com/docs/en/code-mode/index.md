@@ -203,6 +203,14 @@ To check the code itself, write a `PreToolUse` hook that matches `REPL`, the too
 >
 > Bash rules match command text, so Claude can run a denied command [in a form the rule doesn't match](/docs/en/permissions#bash-rule-limits), with or without Code Mode. For limits that don't depend on command text, see [sandboxing](/docs/en/sandboxing).
 
+#### Check file searches from code
+
+If you check file searches with `Bash` rules or hooks, cover the [`Grep` and `Glob` tools](/docs/en/tools-reference#glob-tool-behavior) too, because by default code can search with them without running a `Bash` command. Add the same kind of check that you use for `Bash`:
+
+* **Hook**: use the matcher `Grep|Glob` and read [those tools' input](/docs/en/hooks#pretooluse-input), such as `pattern` and the optional `path`
+* **Rules for the whole tool**: add `Grep` and `Glob` to your `ask` rules to require approval, or to your `deny` rules to remove both tools
+* **Rule for a path**: in place of a [`Grep` or `Glob` path rule](/docs/en/permissions#path-rules-that-never-match), write a `Read` deny rule such as `Read(./secrets/**)`, and check [what `Read` rules cover](/docs/en/permissions#what-read-and-edit-rules-cover)
+
 #### Require approval for a command
 
 To see a prompt for a specific command in auto or `bypassPermissions` mode, add an `ask` rule for it. You're prompted for the [forms of the command that the rule matches](/docs/en/permissions#bash-rule-limits). To be prompted for commands that start with `git push`, save this rule in `~/.claude/settings.json`:

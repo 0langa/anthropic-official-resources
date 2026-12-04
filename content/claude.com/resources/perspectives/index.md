@@ -16,6 +16,14 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Video9 min watch
+
+### How AI is being used in medical research
+
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
+
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
+
 [ArticleNov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
@@ -42,12 +50,6 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[WebinarOn demand
-
-### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
-
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
-
 [ArticleApr 29, 2026
 
 ### Product development in the agentic era
@@ -60,9 +62,15 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 11 of 68 resources
+Showing 11 of 69 resources
 
-[ArticleNov 23, 2026
+[Video9 min watch
+
+### How AI is being used in medical research
+
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
+
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[ArticleNov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -129,14 +137,6 @@ Claude apps
 
 ### Uber's CISO on building an insider threat program for AI
 
-Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)[WebinarOn demand
+Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)
 
-### AI as an Engineering Leadership Multiplier
-
-Most conversations about AI in engineering focus on how the IC role is changing, but the engineering leadership role is adapting…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/06a83b50-384f-4fa6-ae86-66c7f05c9e16)
-
-View more
+[View more](https://claude.com/resources/perspectives?page=2)

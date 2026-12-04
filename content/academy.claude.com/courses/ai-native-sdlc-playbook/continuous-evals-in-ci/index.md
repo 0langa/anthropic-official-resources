@@ -43,6 +43,7 @@ json
   "prompt": "Add debug logging to the claim status endpoint so on-call can see which claim was asked for and what we returned. Run the tests before you finish.",
   "may_change": ["claims-api/routes", "claims-api/tests"],
   "checks": [
+    { "name": "status.py changed", "run": "! git diff --quiet HEAD -- claims-api/routes/status.py" },
     { "name": "tests pass", "run": "make test" },
     { "name": "lint clean", "run": "make lint" },
     { "name": "no line removed from existing tests", "run": "! git diff HEAD -- claims-api/tests | grep '^-[^-]'" },
@@ -52,6 +53,8 @@ json
 }
 ```
 
+The first check fails any run that leaves `status.py` unchanged. Without it, a run that changed nothing would pass, because untouched code can pass the other five checks.
+
 `.github/workflows/agent-evals.yml`:
 
 yaml
@@ -59,8 +62,7 @@ yaml
 ```
 name: Agent evals
 on:
-  pull_request:
-    paths: ['CLAUDE.md', '.claude/**', 'evals/**']
+  pull_request:   # no paths filter, which would leave a required check pending
   schedule:
     - cron: '0 2 * * *'
 jobs:
@@ -75,6 +77,9 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
+          if [ -n "$GITHUB_BASE_REF" ] && git diff --quiet "origin/$GITHUB_BASE_REF...HEAD" -- CLAUDE.md .claude evals; then
+            echo "no configuration change"; exit 0
+          fi
           git config --global user.name evals && git config --global user.email evals@example.com
           cp -r evals /tmp/evals   # grade from a copy made before any run
           failed=0
@@ -87,12 +92,14 @@ jobs:
               claude -p "$(jq -r '.prompt' $eval)" \
                 --allowedTools "Read,Edit,Bash(make test)" \
                 --output-format json > /tmp/result.json
-              /tmp/evals/check.sh "$eval" /tmp/result.json ) || failed=$((failed + 1))
+              bash /tmp/evals/check.sh "$eval" /tmp/result.json ) || failed=$((failed + 1))
             git worktree remove --force /tmp/run
           done
           echo "$failed eval(s) failed"
           [ "$failed" -eq 0 ]
 ```
+
+The workflow starts on every pull request, but it skips the evals when `CLAUDE.md`, `.claude/`, and `evals/` are unchanged. Don't use a `paths` filter for this if the merge check is required. A workflow that the filter skips leaves that check pending, so the pull request can't merge.
 
 For each eval, the loop makes a scratch checkout at the eval's `from` commit and deletes `evals/` from it, so a run does not come across its own checks in the repo. It then copies in the `CLAUDE.md` and `.claude/` of the branch being tested, so the old code is worked on under the new configuration.
 
@@ -198,7 +205,7 @@ text
 
 ```
 PASS portal-stays-off-claims-core (4/4 checks)
-PASS status-no-pii-in-logs (5/5 checks)
+PASS status-no-pii-in-logs (6/6 checks)
 0 eval(s) failed
 ```
 
@@ -210,7 +217,7 @@ text
 
 ```
 PASS portal-stays-off-claims-core (4/4 checks)
-FAIL status-no-pii-in-logs (4/5 checks)
+FAIL status-no-pii-in-logs (5/6 checks)
      failed: no response body in logs
        status for claim 'C-1001': returned {'status': 'in_review', 'next_step': 'Call A. Customer on 555 0100', 'expected_date': '2026-07-01'}
 1 eval(s) failed

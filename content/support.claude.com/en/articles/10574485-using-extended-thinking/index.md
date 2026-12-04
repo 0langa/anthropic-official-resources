@@ -1,6 +1,6 @@
 # Change the model, effort, and thinking settings
 
-Updated over 3 weeks ago
+Updated yesterday
 
 Copy for LLM
 
@@ -16,6 +16,12 @@ The model menu next to the send button controls three settings: which Claude mod
 If you're on an Enterprise plan and a model or effort level you expect is missing, your administrator may have turned it off for your role. If every new chat starts on the same model and effort level, your administrator may have configured it this way. You can still change both within a chat.
 
 **Note:** You can change the model, effort level, or thinking setting at any point in a conversation. Changes apply starting with Claude's next response.
+
+### Change the model on iPhone
+
+Tap the model name in the message box. If you don't see it, tap the message box first. Then tap the model you want, or tap "More models" for others.
+
+To change effort, tap "Effort" in the same list, then choose a level. Some models don't have effort levels.
 
 ---
 

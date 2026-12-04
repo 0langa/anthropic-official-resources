@@ -56,7 +56,7 @@ objectives, and embody your pedagogical vision.
 
 Estimated time: 50 minutes.
 
-Continue your course (re)design conversation from lesson 2, or output a summary of that conversation to use as input for a new one. You can also share this course's video transcripts with your AI partner (see Lesson resources).
+Continue your course (re)design conversation from the previous lesson, or output a summary of that conversation to use as input for a new one. You can also share this course's video transcripts with your AI partner (open the Transcript tab under each lesson video).
 
 Building on this context, create one or more of these learning materials.
 

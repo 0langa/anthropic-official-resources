@@ -26,7 +26,7 @@ These differ from regular chats in several ways:
 
   - Incognito chats will not be included in future memory entries.
 
-- **[Your monthly recap](https://support.claude.com/en/articles/15672559)** is designed to leave out incognito chats. If you have the monthly recap, we still record the time you have Claude open, in incognito chats too.
+- **[Your monthly recap](https://support.claude.com/en/articles/15672559)** is designed to leave out incognito chats. If you have the monthly recap, we still record the time you have Claude open, in incognito chats too. The "Time spent" chart in your recap includes your time in them, and is designed to count only the time, not use what's in them.
 
 ---
 
@@ -34,7 +34,7 @@ These differ from regular chats in several ways:
 
 When starting a new chat with Claude outside of a project, you'll see a ghost icon in the upper right corner of your screen:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719768744/c7a2fa56cf284e48472f3b9c4dbf/030563f8-9f97-4891-a749-9ae95968a063?expires=1796057100&amp;signature=1d7a0c58bb05d1cd8d357419d37e1a29a562392e83021c4134a350b1fb48cc8f&amp;req=dScmH854lYZbXfMW1HO4zeUcugS9a%2BKKDCAt3Cx%2FSO3nGoyEGb%2FfXVcnbXPS%0AnKPN2qdZ10t0pIuY5DE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719768744/c7a2fa56cf284e48472f3b9c4dbf/030563f8-9f97-4891-a749-9ae95968a063?expires=1796364900&amp;signature=e4dc9f7e19cd65392384d8305f719d366923eeec5548ad15dcf2b5c2b8387c41&amp;req=dScmH854lYZbXfMW1HO4zeUcugS%2BaOGCDCAt3Cx%2FSO2AfOtFRWdv1F465eBI%0Atueko9PxvKHHm%2BSxXp4%3D%0A)
 
 1. Click the ghost icon to enable incognito mode.
 

@@ -27,7 +27,9 @@ Regardless of whether the intent originates from an event trigger or a person, t
 
 Setting this up is a one-time task for the platform or engineering team. A technical team member needs to stand up the intent home and decide who can write to it, since many contributors will come from across the organization.
 
-Once the repository exists, contributors without Git experience don't need to use Git directly. Instead a connector to the version-control system (e.g., GitHub) lets Claude commit Markdown files on their behalf from claude.ai or Cowork.
+Once the repository exists, contributors without Git experience don't need to use Git directly. Instead a connector that can write to the version-control system lets Claude commit Markdown files on their behalf from claude.ai or Cowork.
+
+Claude's GitHub integration for chats and projects can't do this, because it only reads files. So [add GitHub's MCP server(opens in new tab)](https://claude.com/docs/connectors/custom/add-unlisted) as a custom connector, using its base URL. On Team and Enterprise plans, an Owner adds it. Each contributor then signs in with their own GitHub account, which needs write access to the repository.
 
 ## How to execute it[](https://academy.claude.com/courses/ai-native-sdlc-playbook/capture-intent)
 

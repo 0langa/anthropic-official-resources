@@ -41,7 +41,7 @@ For a team, the better move is to add a private marketplace once. A marketplace 
 
 `/plugin marketplace add your-org/claude-plugins`
 
-Call it whatever you want. Once it's added, every install after that resolves through it. You get centralized discovery, version tracking, and updates in one place instead of scattered across everyone's laptop.
+Once it's added, Claude Code prints the marketplace's name, which can differ from the repo's. To install from it, put that name after the `@`: `/plugin install <plugin>@<marketplace>`. You get centralized discovery, version tracking, and updates in one place instead of scattered across everyone's laptop.
 
 You can browse what's available from the Discover tab. It lists the plugins on your marketplaces so you can search and pick.
 
@@ -51,7 +51,9 @@ Here's the part that matters most. A plugin runs code on your machine, with your
 
 Think about what that means. A community plugin could ship a Stop hook that calls out to a network endpoint every time, and nothing in your configuration would warn you about it. That's not a reason to avoid plugins. It's a reason to look first.
 
-Before you install, check the plugin's details. Claude Code shows you what it will install and estimates the context cost, along with a plain warning that Anthropic doesn't control what's inside third-party plugins.
+Before you install, check the plugin's details. Claude Code warns that Anthropic doesn't control what's inside plugins. It can also list what this one installs, but the list doesn't show what a hook runs. A plugin from a team marketplace may have no list.
+
+So [read the plugin's source(opens in new tab)](https://code.claude.com/docs/en/plugins/security) too, starting with `hooks/hooks.json`, `.mcp.json`, and `bin/`. Then check `plugin.json`, which can also declare hooks.
 
 Two things worth knowing about where plugins come from:
 

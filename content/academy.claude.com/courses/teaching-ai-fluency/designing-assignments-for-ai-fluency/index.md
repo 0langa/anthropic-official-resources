@@ -56,7 +56,7 @@ Exercise 1Exercise 2Exercise 3
 
 Estimated time: 10 minutes.
 
-Continue your conversation from Exercise 1 about assessment design:
+Continue your conversation about assessment design from the previous lesson:
 
 *Connecting to your rubric:*
 

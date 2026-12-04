@@ -32,6 +32,18 @@ emergent capabilities.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=RyvXxApfHkk)
 
+## Key takeaways[](https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals)
+
+- **Generative AI creates new content.** Traditional AI might sort an email as spam; generative AI can write a new one.
+- **Three developments made it possible:** the transformer architecture, large amounts of digital text, and enough computing power to train on it.
+- **Training happens in two stages.** In pre-training, the model learns patterns by predicting what comes next. In fine-tuning, it learns to follow instructions and be helpful.
+- **A model writes its answer as it goes.** It doesn't look up an answer someone wrote earlier. It generates text that follows from your prompt.
+- **The context window is its working memory.** It can only use what fits there, unless it has tools such as web search.
+
+## What's next[](https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals)
+
+The next lesson covers what these systems do well and where they fall short.
+
 Was this helpful?
 
 

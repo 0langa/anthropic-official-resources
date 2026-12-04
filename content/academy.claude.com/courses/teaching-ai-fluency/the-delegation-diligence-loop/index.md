@@ -54,10 +54,10 @@ Exercise 1Exercise 2
 
 Estimated time: 10 minutes.
 
-Continue the conversation from Exercise 1, and let your AI partner know that you are designing a Delegation-Diligence loop focused lesson:
+Continue your conversation from the previous lesson, or start a new one with your teaching context document, and let your AI partner know that you are designing a Delegation-Diligence loop focused lesson:
 
 - Work with the AI to create a realistic scenario/workflow from your discipline
-- Include specific details that will enable students to think about nature of work, human and AI capabilities and limitation, ethics, transparency, and accountability
+- Include specific details that will enable students to think about the nature of work, human and AI capabilities and limitations, ethics, transparency, and accountability
 - Create decision points where students must navigate between strategic choices and ethical considerations
 - Plan how students will document their thinking as they work through the scenario
 
@@ -88,7 +88,7 @@ Estimated time: 20 minutes.
 - Include reflection prompts that help students see accountability as empowering rather than limiting
 - Plan how students will recognize that responsible practices enhance rather than restrict possibilities
 
-*(Optional) Export as executable plan :*
+*(Optional) Export as executable plan:*
 
 - Ask the AI to help you compile your scenario, activities, and assessment into a complete lesson plan
 - Include clear learning objectives that emphasize loop thinking

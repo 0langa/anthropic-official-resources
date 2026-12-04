@@ -138,7 +138,7 @@ The in-chat preview may not show the final typography, spacing hierarchy, and fo
 
 ### Match effort and model to task complexity[](https://academy.claude.com/use-cases/draft-investment-memos)
 
-Start with your default model. If the memo falls short, raise the effort level first, then switch to a more capable model if it still falls short. For quick jobs like brainstorming or simple formatting, lower the effort level first, then try a less capable model if you still want faster answers. Change the model and effort level in the [model menu(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings), next to the send button. To learn more, see [Choosing a Claude model for knowledge workers(opens in new tab)](https://academy.claude.com/tutorials/choosing-the-right-claude-model).
+Start with your default model. If the memo falls short, raise the effort level first, then switch to a more capable model if it still falls short. For quick jobs like brainstorming or simple formatting, lower the effort level first, then try a less capable model if you still want faster answers. Change the model and effort level in the [model menu(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings), next to the send button. To learn more, see [Choosing a Claude model for work(opens in new tab)](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work).
 
 ### Unlock specialized capabilities[](https://academy.claude.com/use-cases/draft-investment-memos)
 

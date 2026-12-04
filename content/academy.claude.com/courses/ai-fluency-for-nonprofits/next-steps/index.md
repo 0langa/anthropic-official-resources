@@ -75,7 +75,7 @@ After completing the task, consider:
 
 Access step-by-step guides for common nonprofit tasks in [the use case library(opens in new tab)](https://academy.claude.com/all). These blueprints cover:
 
-- Grant writing and reporting
+- Grant planning and impact reporting
 - Donor communications and prospecting
 - Data analysis and visualization
 - And more

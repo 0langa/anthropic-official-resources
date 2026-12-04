@@ -40,7 +40,7 @@ CLAUDE.md isn't just one file sitting in your project. There are four places it 
 
 Here's what each one is for:
 
-- **Managed policy** — the org-level file your platform team controls. You can't exclude it, so org policy is always in play.
+- **Managed policy** — the org-level file your platform team controls. You can't exclude this file on its own. But a session skips it if CLAUDE.md loading is off, as it is with `--bare`. So enforce hard org rules with a deny rule or hook in [managed settings(opens in new tab)](https://code.claude.com/docs/en/managed-settings) instead.
 - **User** — your personal preferences that follow you across every project on your machine, in `~/.claude/CLAUDE.md`.
 - **Project** — the `CLAUDE.md` file shared with your team, checked into the repo.
 - **Local** — your personal notes for this one repository only, in `CLAUDE.local.md`. Add it to `.gitignore` so it isn't committed.
@@ -59,7 +59,7 @@ When your project file starts getting long, you can break it into pieces using t
 
 
 
-This is great for organizing. But know exactly what it buys you, because it's easy to get the wrong idea. When Claude launches, it expands those imported files inline, right where you referenced them. So imports help you keep things tidy, but everything still loads up front. They do not reduce the amount of context Claude has to read. Use imports to organize, not to shrink the load.
+This is great for organizing. But know exactly what it buys you, because it's easy to get the wrong idea. When Claude launches, it loads those imported files along with your CLAUDE.md. So imports help you keep things tidy, but everything still loads up front. They do not reduce the amount of context Claude has to read. Use imports to organize, not to shrink the load.
 
 ## Phrasing is what makes rules stick[](https://academy.claude.com/courses/claude-code-in-action/a-claude-md-that-follows)
 

@@ -18,11 +18,11 @@ Go to the [Claude Console(opens in new tab)](https://platform.claude.com/) and s
 
 ### Step Two: Check your credit[](https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key)
 
-Open the [Billing page(opens in new tab)](https://platform.claude.com/settings/billing). If you have no credit, add some there. You can create a key without credit, but your requests fail until you add it.
+Open the [Billing page(opens in new tab)](https://platform.claude.com/spending/billing). If you have no credit, add some there. You can create a key without credit, but your requests fail until you add it.
 
 ### Step Three: Create a key[](https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key)
 
-Open the [API keys page(opens in new tab)](https://platform.claude.com/settings/keys) and click **Create key**. If the Console first asks where your code runs, choose **Somewhere else**. Then fill in the dialog:
+Open the [API keys page(opens in new tab)](https://platform.claude.com/keys/api-keys) and click **Create key**. If the Console first asks where your code runs, choose **Somewhere else**. Then fill in the dialog:
 
 - **Name:** Use 'Anthropic Course', so you can identify the key later.
 - **Expires:** Choose a period long enough to finish the course, such as **30 days**.

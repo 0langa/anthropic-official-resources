@@ -12,11 +12,13 @@ Claude's summary of a task can be true and still leave out changes you'd want to
 
 ## Read the diff[](https://academy.claude.com/courses/claude-code-101/code-review)
 
-Start with the diff, which shows every line removed and added, file by file. **Run `/diff` to see your uncommitted changes.** It can also show what each of Claude's turns changed.
+Start with the diff, which shows the lines removed and added, file by file. **Run `/diff` to see your uncommitted changes.** It can also show what each of Claude's turns changed.
 
 `/diff`
 
 If it opens above the prompt, use the up and down arrows to move between files and `Enter` to open one. If it opens as a panel beside the conversation, click a file to jump to it. The panel hides test files and generated files until you click their count line.
+
+A new file that isn't added to git yet shows as untracked, without its lines. To read it, open it in your editor.
 
 Read more Nothing shows up in /diff?
 

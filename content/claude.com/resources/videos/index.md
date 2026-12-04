@@ -8,6 +8,15 @@ Unsubscribe at any time.
 
 Watchable demos, talks, and tutorials from the teams building and using Claude.
 
+[Video4 min watch
+
+### Five brand new ways to use Claude at work
+
+Claude's family of tools helps teams work at the speed of thought.
+Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
+
+(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
+
 [Video3 min watch
 
 ### A season on the farm with AI
@@ -37,15 +46,13 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
 
-[Video10 min watch
+[Video9 min watch
 
-### How Factory is building autonomous software with Claude
+### How AI is being used in medical research
 
-Factory is bringing autonomy to software engineering with Droids, AI coding agents that handle enterprise work. In this conversation, Co-founder and CEO Matan Grinberg sits down with Anthropic's Kai Gill to talk about his journey founding Factory, how Claude's frontier models handle long-horizon tasks across large codebases so teams can trust agent plans with less oversight, and what it will take to build a fully autonomous "dark factory" for software.
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
 
-Claude Platform
-
-(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
 [Video4 min watch
 
@@ -56,21 +63,19 @@ Add Claude to your call with Claude Meetings, and ask it out loud to start a boa
 
 (opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
 
-[Video3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
-
-Featured resource 1 of 5: A season on the farm with AI
+Featured resource 1 of 5: Five brand new ways to use Claude at work
 
 Advanced filters
 
-Showing 11 of 58 resources
+Showing 11 of 59 resources
 
-[Video4 min watch
+[Video9 min watch
+
+### How AI is being used in medical research
+
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
+
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[Video4 min watch
 
 ### Five brand new ways to use Claude at work
 
@@ -144,14 +149,6 @@ Claude Tag
 
 Claude Sonnet 5.5 runs more than 30% faster than Sonnet 5 and writes more clearly, so it’s well suited to quick back-and-forth on the things you do most.
 
-(opens in new tab)](https://www.youtube.com/watch?v=s5nkj-L2vAw)[Video3 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=s5nkj-L2vAw)
 
-### Building verification loops in Claude Code
-
-Claude Code already runs your tests, type checks, and linters.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=mQZB0l-rhxE)
-
-View more
+[View more](https://claude.com/resources/videos?page=2)

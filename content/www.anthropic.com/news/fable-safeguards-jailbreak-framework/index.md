@@ -35,7 +35,7 @@ Second, we lay out an early draft version of **our proposed AI jailbreak severit
 
 Jailbreaks vary in severity: sometimes they only unblock minor undesirable behaviors, and sometimes they unblock a wide range of harmful outputs, making a model much more dangerous. Yet there is no agreed-upon framework for describing a given jailbreak’s severity. Such a framework would allow AI developers to speak to governments (and vice versa) in consistent terms about the risks posed by each jailbreak.
 
-What we’re sharing today reflects our current thinking. Our hope is to spark a helpful discussion across academia, industry, civil society, and government about how and where these lines should be drawn. We welcome feedback and critique on this framework at [cyber-safeguards@anthropic.com](mailto:cyber-safeguards@anthropic.com). We’ve also launched a [HackerOne program](https://hackerone.com/anthropic-cyber-jailbreak/) where security researchers can submit potential cyber jailbreaks they discover in Fable 5 for our review.
+What we’re sharing today reflects our current thinking. Our hope is to spark a helpful discussion across academia, industry, civil society, and government about how and where these lines should be drawn. We welcome feedback and critique on this framework at [cyber-safeguards@anthropic.com](mailto:cyber-safeguards@anthropic.com). We’ve also launched a [HackerOne program](https://hackerone.com/anthropic-model-safety) where security researchers can submit potential cyber jailbreaks they discover in Fable 5 for our review.
 
 We believe that by working together, we can establish a standard that enables the defensive uses of this technology while preventing its misuse.
 
@@ -355,7 +355,7 @@ In the Appendix to this post, we provide several hypothetical and historical exa
 
 This framework is our initial attempt at a system that will enable the safe deployment of increasingly advanced AI models. We are building it based on our own experience in preventing misuse, and assisted by feedback from our industry partners and the government. We hope to receive further feedback to help us continually refine both the framework and our cybersecurity safeguards.
 
-We welcome feedback on the framework or our cyber safeguards at [cyber-safeguards@anthropic.com](mailto:cyber-safeguards@anthropic.com), and information about potential jailbreaks can be submitted to our [HackerOne program](https://hackerone.com/anthropic-cyber-jailbreak/).
+We welcome feedback on the framework or our cyber safeguards at [cyber-safeguards@anthropic.com](mailto:cyber-safeguards@anthropic.com), and information about potential jailbreaks can be submitted to our [HackerOne program](https://hackerone.com/anthropic-model-safety).
 
 ## Appendix
 

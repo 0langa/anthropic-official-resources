@@ -38,7 +38,7 @@ But be clear about what that net does and doesn't do. The classifier never judge
 Don't start with Claude's summary of what it did. Start with the diff itself.
 
 1. Run `/code-review` to walk the changes and flag issues.
-2. Then put your own eyes on `git diff`.
+2. Then put your own eyes on the diff. Plain `git diff` skips new files and anything already staged or committed. So run `git diff <commit>` with the commit Claude started from. Next, run `git status` and open any new files it lists.
 
 The trap is a tidy summary that reads perfectly fine, while the actual diff touched a file you honestly didn't expect it to touch. The summary won't tell you that. The diff will.
 
@@ -53,7 +53,9 @@ A couple of hooks do the job:
 - A **stop hook** that runs your tests and refuses to end the turn on a failure.
 - A **post-tool-use hook** that lints and type checks after every edit.
 
-The key detail is the exit code. A hook that exits with `exit 2` feeds the failure straight back to Claude. Claude reads that failure and fixes it without you asking. Best of all, the check fires on every run, whether or not you remember to ask for it.
+The key detail is the exit code. A hook that exits with `exit 2` feeds the failure straight back to Claude. Claude reads that failure and fixes it without you asking. Best of all, the check fires whether or not you remember to ask for it.
+
+Watch for two common gaps. The `--bare` flag skips your hooks, so leave it off these runs. And `exit 2` can let Claude stop when a test reports a missing file. So have the stop hook [block with JSON(opens in new tab)](https://code.claude.com/docs/en/hooks) instead, print nothing else, and exit 0.
 
 ## Get a cold second opinion[](https://academy.claude.com/courses/claude-code-in-action/trust-it-verifying-unsupervised-runs)
 

@@ -46,11 +46,11 @@ engagement with these technologies.
 
 ### Building a shared teaching vision
 
-Estimated time: 30 minutes.
+Estimated time: 35 minutes.
 
 This foundational exercise is good for fostering reflection and creates a reusable artifact for future AI collaborations.
 
-**Part 1: Self-Reflection (10minutes)**
+**Part 1: Self-Reflection (10 minutes)**
 
 Before engaging with AI, clarify your own position:
 
@@ -86,7 +86,7 @@ Take your time. The goal is a back-and-forth conversation that surfaces importan
 *Make it conversational:*
 
 - Don't feel you need to share everything at once
-- Encourage the AI ask follow-up questions
+- Encourage the AI to ask follow-up questions
 - Share specific examples when they help illustrate your context (be aware of privacy and sensitive data)
 - It's okay to think out loud and refine your thoughts as you go
 

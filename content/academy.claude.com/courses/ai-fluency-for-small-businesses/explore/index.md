@@ -43,7 +43,7 @@ This course was created in partnership between Anthropic, PayPal, Prospect Butch
 
 ## AI diligence statement[](https://academy.claude.com/courses/ai-fluency-for-small-businesses)
 
-In the development of the AI Fluency: Framework and Foundations course, we engaged in extensive collaboration with Claude from Anthropic.
+In the development of the AI Fluency for small businesses course, we engaged in extensive collaboration with Claude from Anthropic.
 
 The base content for this course came from:
 

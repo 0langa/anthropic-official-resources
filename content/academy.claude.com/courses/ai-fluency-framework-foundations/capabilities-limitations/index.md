@@ -44,9 +44,7 @@ and AI working together.
 - Current limitations include knowledge cutoff dates, potential for hallucinations, context window constraints, and challenges with complex reasoning
 - The most effective applications combine human and AI strengths, with humans providing critical thinking, judgment, creativity, and ethical oversight
 
-## Exercises[](https://academy.claude.com/courses/ai-fluency-framework-foundations/capabilities-limitations)
-
-### Reflection[](https://academy.claude.com/courses/ai-fluency-framework-foundations/capabilities-limitations)
+## Reflection[](https://academy.claude.com/courses/ai-fluency-framework-foundations/capabilities-limitations)
 
 Before moving on, take a moment to consider:
 

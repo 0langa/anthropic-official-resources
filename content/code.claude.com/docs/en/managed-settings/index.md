@@ -56,7 +56,7 @@ When more than one mechanism delivers a policy to the same machine, Claude Code 
 
 The MDM and file rows are together called endpoint-managed settings, because the policy is stored on the developer's device, as opposed to the server-managed row, where Claude Code fetches it.
 
-Pick a mechanism by how you already manage devices, using the table below.
+The following table compares the mechanisms by how you deliver them, when Claude Code reads them, and when each one fits:
 
 | Mechanism | How you deliver it | When Claude Code reads it | Use it when |
 | :- | :- | :- | :- |
@@ -278,10 +278,22 @@ After you deploy the policy, Claude can save files under that folder in a new Co
 
 ### What a developer can change
 
-A developer's own settings files, `--settings` values, and project files never override a managed value; the [exceptions](/docs/en/settings#exceptions-to-managed-settings-precedence) only let a stricter lower-level value count. These cases sit outside that rule:
+Some managed keys set a default that a developer can change with a flag, a command, or an environment variable.
 
-* **The model for a session**: a managed `model` is a default, not a lock. `--model` and `ANTHROPIC_MODEL` still pick the model for that session, so deploy [`availableModels`](/docs/en/settings-reference#availablemodels) to restrict the choice.
-* **The auto-compact window for a session**: a managed [`autoCompactWindow`](/docs/en/settings-reference#autocompactwindow) is a default too. The `--autocompact` flag and the `CLAUDE_CODE_AUTO_COMPACT_WINDOW` variable still set the [auto-compact window](/docs/en/model-config#set-the-auto-compact-window) for that session.
+The following table shows five of those keys, how a developer changes each one, and the key you deploy to limit the choice:
+
+| Managed key | How a developer changes it | Key that limits the choice |
+| :- | :- | :- |
+| [`model`](/docs/en/settings-reference#model) | `--model`, `ANTHROPIC_MODEL`, `/model` | [`deniedModels`](/docs/en/settings-reference#deniedmodels), or [`availableModels`](/docs/en/settings-reference#availablemodels) plus [`enforceAvailableModels`](/docs/en/settings-reference#enforceavailablemodels) to cover the model picker's Default option |
+| [`fallbackModel`](/docs/en/settings-reference#fallbackmodel) | `--fallback-model` | `deniedModels` or `availableModels` |
+| [`permissions.defaultMode`](/docs/en/settings-reference#permissions-defaultmode) | `--permission-mode`, `--dangerously-skip-permissions`, `Shift+Tab` during a session | A [key that blocks one mode](/docs/en/permissions#permission-modes), such as [`permissions.disableBypassPermissionsMode`](/docs/en/settings-reference#permissions-disablebypasspermissionsmode) |
+| [`effortLevel`](/docs/en/settings-reference#effortlevel) | `--effort`, `/effort`, `CLAUDE_CODE_EFFORT_LEVEL` | [`maxEffortLevel`](/docs/en/settings-reference#maxeffortlevel), which caps the level |
+| [`autoCompactWindow`](/docs/en/settings-reference#autocompactwindow) | [`--autocompact`](/docs/en/model-config#set-the-auto-compact-window), `CLAUDE_CODE_AUTO_COMPACT_WINDOW` | A managed [`env`](/docs/en/settings-reference#env) value for that variable, which also overrides the flag, unless the [Desktop or self-hosted runner launch environment](/docs/en/settings-reference#how-env-values-interact-with-your-shell) already sets it |
+
+For other keys, see the **Per-session overrides** lines in the [settings reference](/docs/en/settings-reference#all-settings).
+
+Managed settings also have these limits:
+
 * **Local admin rights**: a developer who is an administrator on the machine can edit the managed source itself, which is why MDM tooling can redeploy the profile or file on a schedule and why the HKLM registry and the macOS managed preferences domain exist.
 * **The server-managed cache**: server-managed settings come from Anthropic's servers, and an edit to the local cache [lasts only until the next successful fetch](/docs/en/server-managed-settings#security-considerations).
 * **Other tools**: managed settings bind Claude Code only. A developer who calls the API from another tool isn't under them.

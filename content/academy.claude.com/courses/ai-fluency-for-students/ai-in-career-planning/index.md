@@ -107,7 +107,7 @@ Now practice this systematic CV/resume improvement workflow:
 
 **Step 1: Initial CV/resume Critique (5 minutes)** In a new conversation (or clearly separated section):
 
-- Share your current CV/resume/resume
+- Share your current CV/resume
 - Provide a specific job spec (either an opportunity you are currently targeting or one representative of your general target)
 - Ask the AI to
   - Analyze the job spec: What skills, experiences, etc are they looking for? Given the general role, are there other criteria that are not mentioned but are relevant.

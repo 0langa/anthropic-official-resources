@@ -44,6 +44,9 @@ Here's the basic structure:
 python
 
 ```
+messages = []
+add_user_message(messages, "How do I solve 5x + 2 = 3 for x?")
+
 system_prompt = """
 You are a patient math tutor.
 Do not directly answer a student's questions.
@@ -92,8 +95,12 @@ Now you can call your chat function with or without a system prompt:
 python
 
 ```
+messages = []
+add_user_message(messages, "How do I solve 5x + 2 = 3 for x?")
+
 # Without system prompt
 answer = chat(messages)
+print(answer)
 
 # With system prompt
 system = """
@@ -102,6 +109,7 @@ Do not directly answer a student's questions.
 Guide them to a solution step by step.
 """
 answer = chat(messages, system=system)
+print(answer)
 ```
 
 System prompts are essential for creating AI applications that behave consistently and appropriately for their intended purpose. They transform generic AI responses into specialized, role-appropriate interactions.

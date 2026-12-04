@@ -58,7 +58,7 @@ Start a new conversation with Claude or continue the conversation from Lesson 1:
 
 *Setting up the conversation:*
 
-- Provide the AI with the transcripts from the two lesson videos.
+- Provide the AI with the transcript from this lesson's video.
 - If starting fresh, share your teaching context and explain you're working on assessment for teaching AI Fluency
 - If continuing, remind the AI you're now focusing on assessment strategies for your course
 - Describe a specific assignment or project you're planning where students will use AI

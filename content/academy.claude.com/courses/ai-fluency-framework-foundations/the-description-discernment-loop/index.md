@@ -18,11 +18,11 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluen
 
 ### Project execution with description-discernment loops
 
-Now it's time to put everything you've learned into practice by working on the project you planned in Lesson 5, using the Description and Discernment skills you've been developing.
+Now it's time to put everything you've learned into practice by working on the project you planned in the "Project planning and Delegation" lesson, using the Description and Discernment skills you've been developing.
 
 #### Step 1: Review your project plan
 
-- Pull up the project plan you created in Lesson 5
+- Pull up the project plan you created in the "Project planning and Delegation" lesson
 - Quickly review your delegation decisions about which tasks would benefit from human expertise, AI capabilities, or collaboration
 - Feel free to refine your plan based on what you've learned since then
 
@@ -65,7 +65,7 @@ Before moving on, take a moment to consider:
 
 - What patterns did you notice in the types of descriptions that led to the best outcomes?
 - Which required more effort from you: Description or Discernment? Why do you think that was the case?
-- How did your actual project execution compare to your initial plan from Lesson 5? What adjustments did you make along the way?
+- How did your actual project execution compare to your initial plan from the "Project planning and Delegation" lesson? What adjustments did you make along the way?
 
 ## What's next[](https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop)
 

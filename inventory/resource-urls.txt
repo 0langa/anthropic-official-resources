@@ -599,6 +599,7 @@ https://academy.claude.com/tutorials/build-custom-artifacts-with-claude
 https://academy.claude.com/tutorials/building-a-powerpoint-with-claude
 https://academy.claude.com/tutorials/building-ai-fluent-organizations
 https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you
+https://academy.claude.com/tutorials/choosing-a-claude-model-for-work
 https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat
 https://academy.claude.com/tutorials/choosing-the-right-claude-model
 https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code
@@ -635,9 +636,14 @@ https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps
 https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum
 https://academy.claude.com/tutorials/getting-started-with-claude
 https://academy.claude.com/tutorials/getting-started-with-claude-ai
+https://academy.claude.com/tutorials/getting-started-with-claude-for-finance
 https://academy.claude.com/tutorials/getting-started-with-claude-for-financial-services
+https://academy.claude.com/tutorials/getting-started-with-claude-for-hr
+https://academy.claude.com/tutorials/getting-started-with-claude-for-legal
 https://academy.claude.com/tutorials/getting-started-with-claude-for-life-sciences
+https://academy.claude.com/tutorials/getting-started-with-claude-for-marketing
 https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits
+https://academy.claude.com/tutorials/getting-started-with-claude-for-sales
 https://academy.claude.com/tutorials/getting-started-with-claude-in-excel
 https://academy.claude.com/tutorials/getting-started-with-claude-security
 https://academy.claude.com/tutorials/getting-started-with-claude-tag
@@ -1452,6 +1458,7 @@ https://claude.com/resources/articles/tool-use-ga
 https://claude.com/resources/articles/trainium2-and-distillation
 https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams
 https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai
+https://claude.com/resources/articles/understanding-the-business-value-of-claude-code
 https://claude.com/resources/articles/unified-claude-enterprise
 https://claude.com/resources/articles/upgraded-anthropic-console
 https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context
@@ -1493,6 +1500,7 @@ https://claude.com/resources/collections/top-claude-sales-articles
 https://claude.com/resources/collections/top-claude-startup-articles
 https://claude.com/resources/courses
 https://claude.com/resources/enterprise-announcements
+https://claude.com/resources/enterprise-announcements?page=2
 https://claude.com/resources/guides
 https://claude.com/resources/guides/2026-agentic-coding-trends-report
 https://claude.com/resources/guides/2026-agentic-coding-trends-report/capability-trends-what-agents-can-do
@@ -1640,9 +1648,12 @@ https://claude.com/resources/guides/zero-trust-for-ai-agents/from-principles-to-
 https://claude.com/resources/guides/zero-trust-for-ai-agents/security-considerations-for-autonomous-systems
 https://claude.com/resources/guides/zero-trust-for-ai-agents/the-principles-behind-zero-trust
 https://claude.com/resources/insights
+https://claude.com/resources/insights?page=2
 https://claude.com/resources/perspectives
+https://claude.com/resources/perspectives?page=2
 https://claude.com/resources/product-announcements
 https://claude.com/resources/product-updates
+https://claude.com/resources/product-updates?page=2
 https://claude.com/resources/tutorials
 https://claude.com/resources/tutorials-category/healthcare
 https://claude.com/resources/tutorials-category/life-sciences
@@ -1668,6 +1679,7 @@ https://claude.com/resources/use-cases/draft-investment-memos
 https://claude.com/resources/use-cases/reconcile-transactions-across-your-accounts
 https://claude.com/resources/use-cases/update-your-financial-model-after-earnings
 https://claude.com/resources/videos
+https://claude.com/resources/videos?page=2
 https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings
 https://claude.com/resources/webinar-series/claude-code
 https://claude.com/resources/webinar-series/claude-on-google-cloud
@@ -1685,6 +1697,7 @@ https://claude.com/resources/webinars/build-agents-with-claude-platform-on-googl
 https://claude.com/resources/webinars/building-agents-on-claude-opus-4-8-live-demos-with-letta-and-browserbase
 https://claude.com/resources/webinars/building-ai-infrastructure-for-healthcare-a-customer-success-story-zingages-0-to-1-story
 https://claude.com/resources/webinars/building-claude-commerce-agents
+https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude
 https://claude.com/resources/webinars/building-on-the-claude-platform-claude-fable-5-and-model-orchestration-patterns
 https://claude.com/resources/webinars/building-products-on-claude-opus-4-6-a-customer-success-story-with-shortcut-and-hex
 https://claude.com/resources/webinars/building-products-on-claude-opus-4-7
@@ -1803,6 +1816,7 @@ https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a
 https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins
 https://claude.com/resources/webinars/voice-and-intelligence-building-the-human-interface-for-customer-experience
 https://claude.com/resources/webinars/what-we-shipped-feature-updates-tips-and-live-q-a-with-the-claude-code-team
+https://claude.com/resources/webinars?page=2
 https://code.claude.com/docs
 https://code.claude.com/docs/en
 https://code.claude.com/docs/en/accessibility
@@ -2968,6 +2982,7 @@ https://platform.claude.com/docs/en/api/beta/webhooks
 https://platform.claude.com/docs/en/api/canceling-message-batches
 https://platform.claude.com/docs/en/api/claude-code/routines-fire
 https://platform.claude.com/docs/en/api/claude-models-on-google-cloud-anthropic-managed-iam-permissions
+https://platform.claude.com/docs/en/api/claude-models-on-google-cloud-anthropic-managed-iam-permissions?sdk_languages=curl
 https://platform.claude.com/docs/en/api/claude-platform-on-aws-iam-actions
 https://platform.claude.com/docs/en/api/claude-platform-on-aws-iam-actions?sdk_languages=curl
 https://platform.claude.com/docs/en/api/cli/beta/environments
@@ -3876,7 +3891,9 @@ https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundr
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed
+https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview
+https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy
 https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/claude-on-vertex-ai
@@ -3902,6 +3919,7 @@ https://platform.claude.com/docs/en/build-with-claude/context-windows?sdk_langua
 https://platform.claude.com/docs/en/build-with-claude/data-residency
 https://platform.claude.com/docs/en/build-with-claude/effort
 https://platform.claude.com/docs/en/build-with-claude/effort-per-message
+https://platform.claude.com/docs/en/build-with-claude/effort-per-message?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/effort?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/embeddings
 https://platform.claude.com/docs/en/build-with-claude/embeddings?sdk_languages=curl
@@ -3919,6 +3937,7 @@ https://platform.claude.com/docs/en/build-with-claude/files?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons
 https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/message-threads
+https://platform.claude.com/docs/en/build-with-claude/message-threads?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/mid-conversation-effort-example
 https://platform.claude.com/docs/en/build-with-claude/mid-conversation-effort-example?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/mid-conversation-system-messages
@@ -3947,6 +3966,7 @@ https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompti
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2
+https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5?sdk_languages=curl
@@ -4036,6 +4056,10 @@ https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python
 https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python?sdk_languages=curl
 https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/ruby
 https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/ruby?sdk_languages=curl
+https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform
+https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/authentication
+https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior
+https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/operations
 https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/typescript
 https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/typescript?sdk_languages=curl
 https://platform.claude.com/docs/en/docs/build-with-claude/tool-useAnthropic
@@ -4127,6 +4151,7 @@ https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/flagged-cases
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/human-review-and-access-transparency
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-case-files
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-amazon-bedrock
@@ -4153,6 +4178,7 @@ https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/mana
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/set-up-your-app
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/test-and-publish
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/what-your-customers-see
+https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/oauth-reference
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/overview
@@ -4172,6 +4198,7 @@ https://platform.claude.com/docs/en/manage-claude/rate-limits-api?sdk_languages=
 https://platform.claude.com/docs/en/manage-claude/spend-limits-api
 https://platform.claude.com/docs/en/manage-claude/spend-limits-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api
+https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/usage-cost-api
 https://platform.claude.com/docs/en/manage-claude/usage-cost-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-management
@@ -4182,6 +4209,7 @@ https://platform.claude.com/docs/en/manage-claude/user-profiles/attribute-reques
 https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work
 https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles
 https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms
+https://platform.claude.com/docs/en/manage-claude/user-profiles?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api?sdk_languages=http
@@ -4307,9 +4335,11 @@ https://platform.claude.com/docs/en/models/fable-5-1/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5-1/whats-new-fable-5-1
 https://platform.claude.com/docs/en/models/fable-5-1/whats-new-fable-5-1?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5-2/migration-guide
+https://platform.claude.com/docs/en/models/fable-5-2/migration-guide?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5-2/overview
 https://platform.claude.com/docs/en/models/fable-5-2/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2
+https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2?sdk_languages=curl
 https://platform.claude.com/docs/en/models/fable-5/introducing-claude-fable-5-and-claude-mythos-5
 https://platform.claude.com/docs/en/models/fable-5/migration-guide
 https://platform.claude.com/docs/en/models/fable-5/overview
@@ -4372,6 +4402,7 @@ https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5-1
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5-1?sdk_languages=curl
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5-2
+https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5-2?sdk_languages=curl
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5?sdk_languages=curl
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-haiku-3
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-haiku-3-5
@@ -4704,6 +4735,7 @@ https://support.claude.com/en/articles/13171706-crisis-helpline-support-in-claud
 https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account
 https://support.claude.com/en/articles/13189465-logging-in-to-your-claude-account
 https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions
+https://support.claude.com/en/articles/13200993
 https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting
 https://support.claude.com/en/articles/13296973
 https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans
@@ -4914,6 +4946,7 @@ https://support.claude.com/en/articles/15672868
 https://support.claude.com/en/articles/15672868-set-break-reminders-and-quiet-hours
 https://support.claude.com/en/articles/15694740
 https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization
+https://support.claude.com/en/articles/15707726
 https://support.claude.com/en/articles/15707726-using-claude-for-legal-work-privilege-confidentiality-and-how-to-think-about-configuration
 https://support.claude.com/en/articles/15811196-what-to-expect-with-claude-cowork-in-the-cloud
 https://support.claude.com/en/articles/15862783
@@ -5076,6 +5109,7 @@ https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch
 https://support.claude.com/en/articles/18672918
 https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization
 https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization
+https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer
@@ -5674,6 +5708,7 @@ https://www.anthropic.com/news/yes-claude-can-do-nine-loops
 https://www.anthropic.com/news/zoom-partnership-and-investment
 https://www.anthropic.com/research
 https://www.anthropic.com/research/2
+https://www.anthropic.com/research/2026-midterms
 https://www.anthropic.com/research/2028-ai-leadership
 https://www.anthropic.com/research/81k-economics
 https://www.anthropic.com/research/AI-assistance-coding-skills
@@ -5812,6 +5847,7 @@ https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capa
 https://www.anthropic.com/research/global-workspace
 https://www.anthropic.com/research/golden-gate-claude
 https://www.anthropic.com/research/harness-design-long-running-apps
+https://www.anthropic.com/research/honeytokens
 https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
 https://www.anthropic.com/research/how-australia-uses-claude
 https://www.anthropic.com/research/how-canada-uses-claude

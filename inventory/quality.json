@@ -1,7 +1,5 @@
 {
-  "actionable_unresolved_urls": [
-    "https://code.claude.com/docs/mcp"
-  ],
+  "actionable_unresolved_urls": [],
   "archived_without_pipeline_validation": 0,
   "complete_definition": "Fetched textual representation passed automated extraction checks; not a guarantee of media/interactive fidelity.",
   "language_policy": "English locale paths and declared English HTML; undeclared language is reported, not guessed.",
@@ -338,6 +336,7 @@
     "https://www.anthropic.com/news/visible-extended-thinking",
     "https://www.anthropic.com/news/yes-claude-can-do-nine-loops",
     "https://www.anthropic.com/research",
+    "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/2028-ai-leadership",
     "https://www.anthropic.com/research/81k-economics",
     "https://www.anthropic.com/research/AI-assistance-coding-skills",
@@ -437,6 +436,7 @@
     "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
     "https://www.anthropic.com/research/global-workspace",
     "https://www.anthropic.com/research/harness-design-long-running-apps",
+    "https://www.anthropic.com/research/honeytokens",
     "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
     "https://www.anthropic.com/research/how-australia-uses-claude",
     "https://www.anthropic.com/research/how-canada-uses-claude",
@@ -526,11 +526,10 @@
   ],
   "statuses": {
     "blocked": 27,
-    "complete": 5322,
-    "failed": 1,
+    "complete": 5340,
     "gone": 50,
     "out_of_scope": 43,
-    "partial": 517
+    "partial": 519
   },
   "terminal_unarchived_urls": [
     "https://academy.claude.com/courses/tool-use-with-the-messages-api/**call.input",
@@ -872,7 +871,6 @@
     "https://claude.com/resources/webinars",
     "https://code.claude.com/docs/en/examples",
     "https://code.claude.com/docs/en/reference",
-    "https://code.claude.com/docs/mcp",
     "https://platform.claude.com/cookbook/URL",
     "https://platform.claude.com/cookbook/block",
     "https://platform.claude.com/cookbook/name",
@@ -1074,6 +1072,7 @@
     "https://www.anthropic.com/news/yes-claude-can-do-nine-loops",
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/research/2",
+    "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/2028-ai-leadership",
     "https://www.anthropic.com/research/81k-economics",
     "https://www.anthropic.com/research/AI-assistance-coding-skills",
@@ -1175,6 +1174,7 @@
     "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
     "https://www.anthropic.com/research/global-workspace",
     "https://www.anthropic.com/research/harness-design-long-running-apps",
+    "https://www.anthropic.com/research/honeytokens",
     "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
     "https://www.anthropic.com/research/how-australia-uses-claude",
     "https://www.anthropic.com/research/how-canada-uses-claude",

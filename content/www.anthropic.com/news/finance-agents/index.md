@@ -109,7 +109,7 @@ Atte Lahtiranta
 
 Head of Core Engineering, Citadel
 
-![FIS logo](https://assets.claude.com/48fcf6c8dea0cdc118017e58844534d507282488.svg)
+![FIS logo](https://assets.claude.com/5bb6b4189c3900444a8534f9d2e97cdd245e05fc.svg)
 
 > “FIS sits at the center of how money moves for thousands of financial institutions worldwide. When we began to build AI agents, we knew we needed a provider we could trust. Anthropic was the clear choice. Together we're building an agent that compresses AML investigations from days to minutes, with credit decisioning, fraud prevention, and deposit retention agents to follow. FIS clients won't need to build this infrastructure themselves. It's already here.”
 
@@ -149,7 +149,7 @@ Mojgan Lefebvre
 
 Executive Vice President and Chief Technology & Operations Officer, Travelers
 
-![Walleye logo](https://assets.claude.com/927048980a9bca45e2f076ab50493e2b81664c0c.svg)
+![Walleye Capital logo](https://assets.claude.com/927048980a9bca45e2f076ab50493e2b81664c0c.svg)
 
 > “100% of employees at Walleye Capital use Claude Code. This level of adoption across our 400-person hedge fund reflects our AI-first mindset: we expect everyone to constantly rethink how they work, always asking 'How can AI help me do this?'—whether or not they're in a traditionally technical role.”
 

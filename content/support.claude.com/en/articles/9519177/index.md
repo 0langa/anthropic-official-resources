@@ -82,9 +82,9 @@ Your **[Projects page](https://claude.ai/projects)** has three tabs: "Your proje
 
 ---
 
-## Star projects for quick access
+## Pin projects for quick access
 
-Starring a project allows for quick access from your projects and chats list, visible when hovering over the left side of your account. You can star a project from two different areas:
+Pinning a project allows for quick access from your projects and chats list, visible when hovering over the left side of your account. You can pin a project from two different areas:
 
 ### From the “Projects” page
 
@@ -92,15 +92,15 @@ Starring a project allows for quick access from your projects and chats list, vi
 
 2. Click on the three dots ("..." button) on the upper right corner of the project.
 
-3. Select "Star" from the menu that appears.
+3. Select "Pin" from the menu that appears.
 
 ### From the project
 
 1. Open the relevant project.
 
-2. Click on the star icon in the upper right corner.
+2. Click on the pin icon in the upper right corner.
 
-3. The project will now appear in your starred items in the left side panel of your account.
+3. The project will now appear in your pinned items in the left side panel of your account.
 
 ---
 
@@ -108,15 +108,15 @@ Starring a project allows for quick access from your projects and chats list, vi
 
 You can move a standalone chat into a project by clicking on the dropdown arrow next to the chat name, then “Add to project”:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190248/0f19c8de18b494a27be252fdfaff/d4e7a5c5-25f5-4623-862b-c593d2dc0b39?expires=1796191200&amp;signature=b32764a0194a450654ca77c63e96be03d0c5036f8a752f2ebcfbfadbe73d2055&amp;req=dScvEsh3nYNbUfMW3nq%2BgXuLDiqr7TQ4Xf0vfZakkxG4Ip3Wl2VUqv1VMbz7%0AoMaDUNACTLOtdkGuCsWoNmWAOb4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190248/0f19c8de18b494a27be252fdfaff/d4e7a5c5-25f5-4623-862b-c593d2dc0b39?expires=1796366700&amp;signature=d0b1ce09dee66a59c3d7b3d2b2d3bda1b2efd970096b37c7045bdfc0581f6c23&amp;req=dScvEsh3nYNbUfMW1HO4zQABaGdvTKYSBSXNVFXQ%2FVE1irK1eiUF6h1NNCHk%0Ai0LH4h%2BW%2BNlNn3ww4h0%3D%0A)
 
 Browse or search for the correct project in the **Move chat** modal that appears, then click on it to move the chat.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1796191200&amp;signature=fd28a8f1daabcbc8daa38d52b9f05585a6c6ddf5c5b52949242c08790ac867b4&amp;req=dScvEsh3nYhaWPMW3nq%2BgaHJV1YElYwV9CmLKq4iewrDNgjs%2BJy5STAERbvs%0AFBQ2V%2BHW6uTGWr%2FymsFW7ps8MDQ%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1796366700&amp;signature=e9c227b7785e2e0eaca1630250b009cfdf954f42f9e722802b34eb1e4ae35dd0&amp;req=dScvEsh3nYhaWPMW1HO4zSMECyazzQ8GgYbpTjViBxDeAB7mXbLHfG97QVll%0Aa0Iq9%2BNuCNfKCHR3RaA%3D%0A)
 
 You can also remove chats from projects, or move them between projects, using the same dropdown menu within the chat:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1796191200&amp;signature=9879b899de2ab9fa554b2614bf9b794d43bb459844a3b377fdc40015cf0a6917&amp;req=dScvEsh2mIdXW%2FMW3nq%2BgcRackgj612mC4hgXkUx%2BGE7U1krfAB7Oudkf8dS%0ALN1Hj04gaSqDrn8EN9AG8BxT8%2B0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1796366700&amp;signature=c0fb06262cf62c61d1c0131d44fb8b71e6a983c3f83ef91a9e4c84801209bcff&amp;req=dScvEsh2mIdXW%2FMW1HO4zb6DufEvCEMNS2r1%2FGRlqOQF%2FgzL%2B5X3FoFMyejv%0AjwYftNwLYNKeOONftGw%3D%0A)
 
 ---
 
@@ -198,7 +198,7 @@ There are two ways to make archived project active again:
 
 1. Navigate to the project
 
-2. Click on the three dots ("..." button) next to the star.
+2. Click on the three dots ("..." button) next to the pin.
 
 3. Select "Delete."
 

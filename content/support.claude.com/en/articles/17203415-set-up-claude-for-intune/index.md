@@ -1,6 +1,6 @@
 # Set up Claude for Intune
 
-Claude for Intune is a managed version of Claude for iOS for organizations that use Microsoft Intune. This article explains how Intune admins add Claude for Intune in the Microsoft Intune admin center and which app to tell employees to install.
+Claude for Intune is a managed version of Claude for iOS for organizations that use Microsoft Intune. This article explains how to add Claude for Intune in the Microsoft Intune admin center, turn on browser single sign-on (SSO), and tell employees which app to install.
 
 ## What is Claude for Intune?
 
@@ -10,7 +10,7 @@ Claude for Intune is built for organizations that manage mobile devices with Mic
 
 - IT teams can apply Intune app-protection policies to Claude for Intune on company-owned and employee-owned iPhones and iPads.
 
-- It signs in with Microsoft only.
+- It signs in with Microsoft, then your company's SSO page in a browser.
 
 - It supports Intune app-protection policies and Microsoft Entra Conditional Access.
 
@@ -18,29 +18,35 @@ Claude for Intune is built for organizations that manage mobile devices with Mic
 
 Before you set up Claude for Intune, check that you meet these requirements:
 
-- You have an Enterprise plan.
+- You have an Enterprise plan. You also have SSO set up for Claude.
 
-- Your organization uses Microsoft Intune, and you have access to the Microsoft Intune admin center.
+- Your organization uses Microsoft Intune, and you have access to the Microsoft Intune admin center. You may have different people as admins performing these tasks.
 
-- Employees sign in to Claude for Intune with Microsoft. Other sign-in methods aren't available in Claude for Intune.
+- A Claude Owner, Primary Owner, or someone who can change SSO settings is available to turn on browser SSO. This is often not the person who manages Intune.
+
+- Employees sign in to Claude for Intune with Microsoft, then your company's SSO. Other sign-in methods such as Login with Email aren't available in Claude for Intune.
 
 - You’re using iOS or iPadOS version 18.0 or later.
 
-- Anthropic has enabled Microsoft sign-in for your organization's email domains.
+- Employees have Claude for Intune version 1.261116 or later.
 
-- If you use Conditional Access, Claude for Intune is registered in your Microsoft Entra tenant.
+- Anthropic has enabled Microsoft sign-in for your organization's email domains.
 
 - An admin in your Microsoft Entra tenant has granted admin consent for Claude for Intune. This is required for every organization.
 
-- You have an Intune app-protection policy that includes Claude for Intune and is assigned to everyone who will use it. Claude for Intune signs employees out if no policy applies to them.
+- You have an Intune app-protection policy that includes Claude for Intune and is assigned to everyone who will use it. Assign it before anyone signs in.
 
 - Each employee who will use Claude for Intune has a Microsoft Intune license.
+
+- Each employee has a Claude account, and the email your SSO sends to Claude exactly matches their Entra Mail or UPN, on a domain Anthropic enabled. Mail can't be empty.
+
+- Each employee is a member of your Microsoft Entra tenant. Guest accounts aren't supported in Claude for Intune today.
 
 ## Get your organization ready
 
 ### 1. Ask Anthropic to enable Microsoft sign-in
 
-Before employees can sign in to Claude for Intune, Anthropic needs to enable Microsoft sign-in for your organization's email domains. Contact your Anthropic account team or support, and tell them which email domains your employees use to sign in.
+Before employees can sign in to Claude for Intune, Anthropic needs to enable Microsoft sign-in for your organization's email domains. First, verify those domains in Claude and, if your SSO provider isn't Microsoft Entra ID, turn on "Require SSO for Claude." Require SSO applies to all Claude apps. If it's already on, there's nothing to change. Then contact your Anthropic account team or support, and tell them which email domains your employees use to sign in.
 
 ### 2. Register Claude for Intune in your Entra tenant
 
@@ -54,13 +60,15 @@ After you select “Accept,” the browser may show a blank page. This is expect
 
 If employees are signed out within a few seconds of signing in, see **[Employees are signed out right after signing in](#h_d28e61fd3f)** below.
 
-To require app protection at sign-in, target the Conditional Access rule at "All resources" with Grant = Require app protection policy. A rule that names only Office 365 or Claude SSO does not cover Claude for Intune. Microsoft Authenticator must be installed on the device.
+Optional. No new Conditional Access rule is needed. To require app protection at sign-in, target the Conditional Access rule at "All resources" with Grant = Require app protection policy. Under **Conditions > Device platforms**, include only "iOS." Without that limit the rule can block sign-in to Entra apps on computers and Android devices. Start in report-only mode with a pilot group, and exclude your emergency access accounts.
+
+This rule covers every Entra app for the users in scope, and they'll need Edge (see **[Turn on browser SSO](#h_f81ad77b42)**). A rule that names only Office 365 or Claude SSO does not cover Claude for Intune. Microsoft Authenticator must be installed on the device.
 
 ## Add Claude for Intune in the Microsoft Intune admin center
 
 ### 1. Install Claude for Intune on employees’ devices
 
-Create the app-protection policy in step 2 before anyone signs in. Employees who sign in without one are signed out right away.
+Create the app-protection policy in step 2 before anyone signs in, otherwise employees are normally signed out right after signing in.
 
 How employees get Claude for Intune depends on how their iPhone or iPad is managed:
 
@@ -76,25 +84,25 @@ To add Claude for Intune for enrolled company-owned devices:
 
 1. In the Microsoft Intune admin center, select "Apps" from the left side navigation panel:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700192269/ce2bf95a18aba11042da50f4c1ad/dda0f9a2-d585-4b09-ae4f-a1ff70b1e010?expires=1796057100&amp;signature=c87b8ab7275ae2e4893e8f9dcc9f87587eea6d8fb3f2dff4d0606492740e37f3&amp;req=dicnFsh3n4NZUPMW1HO4ze7khjfR52xhAMLV2Uu0R4UOXS8HClPibGyhqHqA%0AvDKU%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700192269/ce2bf95a18aba11042da50f4c1ad/dda0f9a2-d585-4b09-ae4f-a1ff70b1e010?expires=1796364900&amp;signature=20bd623e1ce1749fea06e20c0b70052bd9da8966248fdc02a88a62decbb88fd4&amp;req=dicnFsh3n4NZUPMW1HO4ze7khjfS5G9pAMLV2Uu0R4UsHJr1dQBC1L8u2s8t%0AWOox%0A)
 
 2. Under Platforms, select "iOS/iPadOS":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195036/b70c6c0bdeff5f2b72568ef4943b/67cc834c-5e91-42da-9d3b-1f32c8dd8c05?expires=1796057100&amp;signature=0701e3bacba4bcf6f6540a5da52a424b1c6009b7ac6d778a2eca13c4b80e3e97&amp;req=dicnFsh3mIFcX%2FMW1HO4zeH1oUvntHSVQ7hR7Wh%2Bi71RDU7ygzpib7IiZTJc%0AWfgb%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195036/b70c6c0bdeff5f2b72568ef4943b/67cc834c-5e91-42da-9d3b-1f32c8dd8c05?expires=1796364900&amp;signature=e86283e34094a21cc92a8402b1e539b30dc74a94d93e18c4993c2c87370268b0&amp;req=dicnFsh3mIFcX%2FMW1HO4zeH1oUvkt3edQ7hR7Wh%2Bi736qOdcUU5tJezhjK1G%0AedZ3%0A)
 
 3. Click "+ Create." For the App type, select the "iOS store app," and click the "Select" button on the bottom:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195791/9a01290b4189e6a39c473af0a448/cfed06da-f35a-4b22-b687-286ea48864c1?expires=1796057100&amp;signature=b2af03255cb3c4434e7894a0410453505499d745c1a6d219b1cf138df09f37c1&amp;req=dicnFsh3mIZWWPMW1HO4zTni3cApZ5kt2SRx6amjj9F2rPGDiiHpfJWlY%2B1Y%0AEjwK%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195791/9a01290b4189e6a39c473af0a448/cfed06da-f35a-4b22-b687-286ea48864c1?expires=1796364900&amp;signature=0fff6bad6e69b0d060c62a02ca12a02caf5bc25bc852688c251ec88cdf4d6bbc&amp;req=dicnFsh3mIZWWPMW1HO4zTni3cAqZJol2SRx6amjj9Ek1kBVTlM85Ju8AP4Z%0AkMv5%0A)
 
 4. Search "Claude Intune" and click the "Select" button on the bottom.
 
 5. In **App Information**, set **Minimum operating system** to iOS 18, then click the "Next" button:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700196458/588327ab209e9524c45111a244a1/258697c2-2f82-471b-9104-2bccb1b01614?expires=1796057100&amp;signature=2546b8e0b6cdb1e170175a51dcd64992b9a5cceee85e688c1a3eb066c94da911&amp;req=dicnFsh3m4VaUfMW1HO4zbxl5Y5XcjUvDNNSLAHCCFrClsdDcNThl7%2BxBBPQ%0AXgrR%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700196458/588327ab209e9524c45111a244a1/258697c2-2f82-471b-9104-2bccb1b01614?expires=1796364900&amp;signature=53e3d2c59a1ea7b490a708f6f372ed595e94862b9e23a794c90300d1432f1f66&amp;req=dicnFsh3m4VaUfMW1HO4zbxl5Y5UcTYnDNNSLAHCCFrE%2FUXNrymsUU5q77Fd%0AdMbV%0A)
 
 6. For **Assignments**, add the groups that should get the app: under Required to install it automatically, or under Available for enrolled devices so employees can install it from Company Portal. You can use user groups or device groups.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2741107114/8f15b0d179a54c2ca4effaad8577/55bed25a-4b20-47b0-9e89-7f8adc86c04f?expires=1796057100&amp;signature=3b5ed7d7873d9f6f1781df9fa13ac8e3cade3c82c65b77d01f026b13afd816e2&amp;req=dicjF8h%2BmoBeXfMW1HO4zYaZMe68fPSfmN%2B6UXepdg970ixBZ4ozGYJcWLBk%0A0ToJ%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2741107114/8f15b0d179a54c2ca4effaad8577/55bed25a-4b20-47b0-9e89-7f8adc86c04f?expires=1796364900&amp;signature=ee60f74b993955e247633097235385a3150001d63778a2b42879861d71226c85&amp;req=dicjF8h%2BmoBeXfMW1HO4zYaZMe6%2Ff%2FeXmN%2B6UXepdg9zzNIpFeritcCymK%2F7%0AG76K%0A)
 
 7. Click "Next," review and create.
 
@@ -102,67 +110,96 @@ To add Claude for Intune for enrolled company-owned devices:
 
 ### 2. Apply an app-protection policy to Claude for Intune
 
+An existing policy that targets "All apps" doesn't cover Claude for Intune. Follow these steps even if you already have one.
+
 1. In the Microsoft Intune admin center, select "Apps" from the left side navigation panel:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700190760/9f6412fe68632cffee29826f7d30/42fdeb30-64af-4089-a976-5094bb6b8292?expires=1796057100&amp;signature=d2aff40d2d121f55d7b469e810d303636d6cd4e354ce2f52f3ba081398707fe3&amp;req=dicnFsh3nYZZWfMW1HO4zQwrZIwCVtU9LtTCoSp4D6rv7G7z5Xqo3Uos7bb8%0A4hkL%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700190760/9f6412fe68632cffee29826f7d30/42fdeb30-64af-4089-a976-5094bb6b8292?expires=1796364900&amp;signature=f705710c0cd7da91e709c50f8744515869dcb20ac4e62f7e954a70c5f8d6b894&amp;req=dicnFsh3nYZZWfMW1HO4zQwrZIwBVdY1LtTCoSp4D6rOLFhRdOJPdYO0PDPf%0AJ11v%0A)
 
 2. Under **Manage apps**, select "Protection":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700200858/a7ddd4265aeb6d61a7a096297cd5/fc9a1fe2-3d0e-4038-9b2c-f96bd19e4020?expires=1796057100&amp;signature=5080b15bdda04401e25fc2becead2137a9310505bfb359c24171a867b2c0fe9d&amp;req=dicnFst%2BnYlaUfMW1HO4zeBHXBk98PrsnJWY0xu8hzIU0VCS3xGjSr2H6fwG%0AzcJo%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700200858/a7ddd4265aeb6d61a7a096297cd5/fc9a1fe2-3d0e-4038-9b2c-f96bd19e4020?expires=1796364900&amp;signature=283d25fea10f53cb6e491ddd66d12a3cce634e791ceb6d3548193b4069b07e88&amp;req=dicnFst%2BnYlaUfMW1HO4zeBHXBk%2B8%2FnknJWY0xu8hzKDBIxayGm7bQg7t11%2B%0A0Arq%0A)
 
 3. Click "+ Create" and then select "iOS/iPadOS":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201382/6240e257b2b498b5fa5ac1111561/11ef4f59-aba1-4d2b-ac58-9aec1dd60a4d?expires=1796057100&amp;signature=ecaee6845dfc822651f53b16371068d8c59f67dd43d205c329cfad448368b0ca&amp;req=dicnFst%2BnIJXW%2FMW1HO4zc89y01WB31PV2VWh%2B9zzErH2KvjG3uJGv2NwJK0%0AodUF%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201382/6240e257b2b498b5fa5ac1111561/11ef4f59-aba1-4d2b-ac58-9aec1dd60a4d?expires=1796364900&amp;signature=eb6681722c457a76e375b77102defba8630c0acc852c677323fb2ed7e0895ba5&amp;req=dicnFst%2BnIJXW%2FMW1HO4zc89y01VBH5HV2VWh%2B9zzEp%2B4glwiP%2FbJlNyYtrD%0AyI1n%0A)
 
 4. Enter Name in the **Basics** tab, then click "Next" to **Apps**. Set **Target policy to** "Selected apps." Click "+ Select custom apps":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201929/2edf45cedc0bc03204f86d01a49e/4d96c12d-962b-43f6-8b3f-668e3247d4c1?expires=1796057100&amp;signature=c31c780e4a9afe9e3feb80cdfc6ea7d28d5f196149a91fde7f0ccb1f0946dcc1&amp;req=dicnFst%2BnIhdUPMW1HO4zVmMRJcUVjoJKETwku7gMsuBJFekHx6SRB3A1EOx%0AquTZ%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201929/2edf45cedc0bc03204f86d01a49e/4d96c12d-962b-43f6-8b3f-668e3247d4c1?expires=1796364900&amp;signature=f8910210b35d6d5430df158647078a0546cf83be3b88b95cbf6b93ae80c2d934&amp;req=dicnFst%2BnIhdUPMW1HO4zVmMRJcXVTkBKETwku7gMstrMW5mvdAJ3%2B4jak76%0AGJsw%0A)
 
 5. Type in the bundle ID `com.anthropic.claudeforintune`. Select it so it appears under **Selected Apps** before clicking "Select":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700202816/3565aea2d1b9c22a5f8d105825c5/3de6d241-6259-463e-a503-a6ca9f2095e0?expires=1796057100&amp;signature=16c6df30430456f1d5dffd2786aeca123b5b0d523e22d1ab1f9af1856ef6b4d9&amp;req=dicnFst%2Bn4leX%2FMW1HO4zf6tYiUoza1212LT9vQL0W6S8peMuoJvmId3LJ5u%0AWZuo%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700202816/3565aea2d1b9c22a5f8d105825c5/3de6d241-6259-463e-a503-a6ca9f2095e0?expires=1796364900&amp;signature=0d50a4bbe11bc55e689e9b74e4f784a334dd897c249fb59ecfb9ac5931857b32&amp;req=dicnFst%2Bn4leX%2FMW1HO4zf6tYiUrzq5%2B12LT9vQL0W6QKPQslKlYhffFDfxO%0ADl0%2B%0A)
 
 6. In Apps, confirm the bundle ID now appears under **Custom apps** before clicking "Next":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700203780/24ed354ef0de87bf0a0c1bc129a1/46eed662-f488-48ee-a4d1-8a9a76079884?expires=1796057100&amp;signature=6e574fb02dfcacc997f146646013dc8ee41039a4f9625e63eca8953340bbccf9&amp;req=dicnFst%2BnoZXWfMW1HO4zQd95NOK3s%2Fe8F6Cfy2R7u9L8wyT45Mbuo72%2Bl4C%0AlTWP%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700203780/24ed354ef0de87bf0a0c1bc129a1/46eed662-f488-48ee-a4d1-8a9a76079884?expires=1796364900&amp;signature=ccda4618a159009f06ef1c6e31f945c7d5065d498f6f324eca1b4722472fa211&amp;req=dicnFst%2BnoZXWfMW1HO4zQd95NOJ3czW8F6Cfy2R7u%2F52Mlbpyo5YxYbT1QK%0AqHqv%0A)
 
 7. Configure the Data protection, Access requirements, and Conditional launch settings as needed.
 
-8. In the **Assignments** tab, assign the policy to a user group that includes everyone who will use Claude for Intune—app-protection policies can only target user groups, not device groups. Make sure it also applies to unmanaged devices: don't limit it to Intune-managed devices with the device-type setting or an assignment filter, even if all your phones are company-owned. A copy of Claude for Intune installed from the App Store can count as unmanaged on an enrolled phone, so the policy skips it and the employee is signed out right after signing in. Also check that no excluded group leaves out anyone who will use the app*.*
+8. In the **Assignments** tab, assign the policy to a user group that includes everyone who will use Claude for Intune—app-protection policies can only target user groups, not device groups. Make sure it also applies to unmanaged devices: don't limit it to Intune-managed devices with the device-type setting or an assignment filter, even if all your phones are company-owned. A copy of Claude for Intune installed from the App Store can count as unmanaged on an enrolled phone, so the policy skips it and the employee is normally signed out right after signing in. Also check that no excluded group leaves out anyone who will use the app*.*
 
-9. Review and create.
+9. Review and create. Before you continue, check that the policy includes `com.anthropic.claudeforintune`, is assigned to a user group that includes everyone who will use the app, has no excluded group or filter that leaves anyone out, and applies to all device types.
 
 10. The app only becomes "managed" after the user signs in with org credentials post-install (may require a restart).
 
-11. Wait about 30 minutes for the policy to reach your employees, then have one employee sign in before you tell everyone else.
+11. Wait about 30 minutes for the policy to reach your employees. Before you tell employees, test with one person, as described at the end of "Turn on browser SSO."
 
-12. In the Microsoft Intune admin center, go to "Apps," then "Monitor," then "App protection status." Claude for Intune should be listed for that employee with your policy applied.
+## Turn on browser SSO
+
+Turning on browser SSO is required for every organization, including those that use Entra for SSO. Turn this on before employees sign in to Claude for Intune. It changes sign-in only for Claude for Intune. Claude on the web, desktop, and the standard mobile apps keep working as they do today, and turning it on doesn't sign anyone out.
+
+Already using Claude for Intune? Ask your account team for migration steps before you turn this on.
+
+| **Setting**                                                       | **What it affects**                                                                     |
+| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Browser SSO                                                       | Only Claude for Intune                                                                  |
+| Require SSO for Claude (only needed if your provider isn't Entra) | This setting applies to all Claude apps. If it's already on, there's nothing to change. |
+
+You don't need to change JIT, SCIM, or your SSO mappings.
+
+1. Browser SSO uses your existing Claude SSO sign-in page. If you block that sign-in on iPhones and iPads, Claude for Intune can't finish signing in. Contact your account team before changing the block, since it may also control the standard Claude app and claude.ai in mobile browsers.
+
+2. If an app-protection policy covers Microsoft Edge, add `https://applinks.claude.ai/*` to that policy under **Data protection > Data Transfer > Select managed universal links** (not the exempt list).
+
+3. If Conditional Access requires app protection at sign-in, employees need Microsoft Authenticator and Edge signed in with their work account. In the Claude for Intune policy, set **Restrict web content transfer with other apps** to "Microsoft Edge." If sign-in opens another browser and is refused, make Edge the default browser.
+
+4. If you filter network traffic, allow claude.ai, *.claude.ai, *.anthropic.com, *.claude.com, *.workos.com, Microsoft's sign-in and Intune endpoints, and your SSO pages.
+
+5. A Claude Owner, Primary Owner, or someone who can change SSO settings opens **Organization settings > Organization and access > Security**, turns on "Use browser SSO for Claude for Intune," and confirms the dialog. The setting won't save without confirmation. With centralized management, a parent organization owner or admin uses **admin.claude.com > Organizations > Security**. It can take about 10 minutes to apply.
+
+Have one employee sign in before you tell everyone else. In the Microsoft Intune admin center, go to "Apps," then "Monitor," then "App protection status." Claude for Intune should be listed for that employee with your policy applied.
+
+**Note:** Contact your account team before turning browser SSO off, removing SSO, or removing an enabled domain, because each can stop sign-in to Claude for Intune.
 
 ## Tell employees which app to install
 
 Claude for Intune and the standard Claude app are separate apps. Your Intune app-protection policies apply to Claude for Intune.
 
-Wherever your organization requires Intune protection, tell employees on managed or employee-owned iPhones and iPads to install **[Claude for Intune](https://apps.apple.com/us/app/claude-intune/id6812855318)**, not the standard Claude app.
+Wherever your organization requires Intune protection, tell employees on managed or employee-owned iPhones and iPads to install **[Claude for Intune](https://apps.apple.com/us/app/claude-intune/id6812855318)**, not the standard Claude app. If your SSO provider is Entra, employees may see Microsoft sign-in twice. This is expected.
 
-## Before Microsoft lists Claude for Intune as a protected app
+## Employees see "Microsoft sign-in isn't available for your organization's email domain"
 
-Claude for Intune doesn't yet appear in Microsoft's list of protected apps, so you can't search for it when you create an app-protection policy. Until it's listed, add it to your policy by entering its bundle ID manually:
-
-1. Follow the steps in **[Apply an app-protection policy to Claude for Intune](#h_4ca21beece).**
-
-2. When you select apps, choose "Select custom apps" and enter the bundle ID `com.anthropic.claudeforintune`.
-
-After Microsoft adds Claude for Intune to its protected apps list, you'll select it from the list of public apps instead of using "Select custom apps."
+Check that **Use browser SSO for Claude for Intune** is on. A Claude Owner can turn it on under **Organization settings > Organization and access > Security**, then confirm the dialog. It can take about 10 minutes to apply. If it's on, ask your Anthropic account team or support to confirm your domain is enabled.
 
 ## Employees are signed out right after signing in
 
-Sign-in appears to work, then Claude for Intune returns to the sign-in screen with the message "Couldn’t sign in with Microsoft. Something went wrong."
+Sign-in appears to work, then Claude for Intune returns to the sign-in screen with the message "Couldn’t sign in with Microsoft," usually followed by "Enrollment error code" and a number. Examples of error codes include:
+
+- 225: No app-protection policy applies to the employee.
+
+- 203: Usually, admin consent is missing.
+
+- 200: The employee doesn't have an Intune license.
+
+- 216: Intune didn't answer in time. Have the employee try again. If it repeats, see the company network or VPN check below.
 
 If it happens once, have the employee try again on a stable connection. If it happens every time, the fix is in your Intune or Entra setup. Check both causes below, because fixing one can reveal the other.
 
 Most often, no app-protection policy applies to that employee. Check that:
 
-1. An iOS/iPadOS app-protection policy includes the custom app `com.anthropic.claudeforintune`.
+1. An iOS/iPadOS app-protection policy includes the custom app `com.anthropic.claudeforintune` under **Selected apps**. A policy that targets "All apps" doesn't cover it.
 
 2. The policy is assigned to a user group that includes the employee.
 
@@ -180,4 +217,4 @@ To tell the two apart, open the Microsoft Entra admin center and go to "Sign-in 
 
 If it happens only on your company network or VPN, check that the network allows Microsoft Intune’s endpoints and doesn’t inspect their TLS traffic.
 
-If employees are still signed out, contact Anthropic support with the employee’s email address, the time they tried to sign in (with time zone), and the app version. We can look up the cause. Support may refer to it by its Intune error code: 225 (no policy), 203 (consent), or 200 (no license).
+If employees are still signed out, contact Anthropic support with the employee’s email address, the time they tried to sign in (with time zone), and the app version. We can look up the cause.
