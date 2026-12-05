@@ -30,7 +30,7 @@ Related articles
 
 *Claude Sonnet 4.6 is our most capable Sonnet model yet*. It’s a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta.
 
-For those on our [Free and Pro plans](https://claude.com/pricing), Claude Sonnet 4.6 is now the default model in [claude.ai](https://claude.ai/redirect/website.v1.732ced6d-46b0-47b6-a0c2-d6f4a8ec6d72) and [Claude Cowork](https://claude.com/product/cowork). [Pricing](https://claude.com/pricing) remains the same as Sonnet 4.5, starting at $3/$15 per million tokens.
+For those on our [Free and Pro plans](https://claude.com/pricing), Claude Sonnet 4.6 is now the default model in [claude.ai](https://claude.ai/redirect/website.v1.3e9d170b-8632-4137-995b-2aad1e99d615) and [Claude Cowork](https://claude.com/product/cowork). [Pricing](https://claude.com/pricing) remains the same as Sonnet 4.5, starting at $3/$15 per million tokens.
 
 Sonnet 4.6 brings much-improved coding skills to more of our users. Improvements in consistency, instruction following, and more have made developers with early access prefer Sonnet 4.6 to its predecessor by a wide margin. They often even prefer it to our smartest model from November 2025, Claude Opus 4.5.
 
@@ -132,7 +132,7 @@ Aabhas Sharma
 
 CTO, Hebbia
 
-![Box logo](https://assets.claude.com/6be37f83645dcfc480d4735c8855c229cb559914.svg)
+![Box logo](https://assets.claude.com/74fd0d2fd773a33a164b69619522debcc2bee296.svg)
 
 > “Box evaluated how Claude Sonnet 4.6 performs when tested on deep reasoning and complex agentic tasks across real enterprise documents. It demonstrated significant improvements, outperforming Claude Sonnet 4.5 in heavy reasoning Q&A by 15 percentage points.”
 
@@ -140,7 +140,7 @@ Ben Kus
 
 CTO, Box
 
-![Pace logo](https://assets.claude.com/c78a52e33627cd65139ca71330c5719b56950d72.svg)
+![Pace logo](https://assets.claude.com/fe589a0aa36e33c56394434790c0b85d636cc510.svg)
 
 > “Claude Sonnet 4.6 hit 94% on our insurance benchmark, making it the highest-performing model we’ve tested for computer use. This kind of accuracy is mission-critical to workflows like submission intake and first notice of loss.”
 

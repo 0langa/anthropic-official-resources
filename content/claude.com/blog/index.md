@@ -38,11 +38,15 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 30, 2026
+[ArticleDec 3, 2026
 
-### Claude projects are now in beta on Team and Enterprise plans
+### Containing AI agents with honeytokens
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)
 
 [ArticleNov 23, 2026
 
@@ -54,9 +58,41 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters
 
-Showing 11 of 333 resources
+Showing 11 of 338 resources
 
-[ArticleNov 30, 2026
+[ArticleDec 3, 2026
+
+### Containing AI agents with honeytokens
+
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleDec 3, 2026
+
+### Understanding the business value of Claude Code
+
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[ArticleDec 2, 2026
+
+### New ways to build with Claude on AWS
+
+Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
+
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleDec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+
+### Run Claude on premises via AWS AI Factories
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
 
 ### Claude projects are now in beta on Team and Enterprise plans
 
@@ -90,34 +126,6 @@ Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mc
 
 Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
 
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[ArticleNov 23, 2026
+Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 23, 2026
-
-### Introducing Claude Ship
-
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
-
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)[ArticleNov 17, 2026
-
-### Linked billing on the Claude Platform
-
-Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-platform)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
-
-View more
+[View more](https://claude.com/resources/articles?page=2)

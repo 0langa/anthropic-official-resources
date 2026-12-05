@@ -72,7 +72,7 @@ Each custom role can grant or restrict access to the following capabilities:
 | Meetings with external guests             | Let org members with this role add Claude to meetings with external guests.                                                                                                                                                                                                                                                                                          |
 | Claude in Chrome                          | Access to Claude in Chrome, the browser extension that lets Claude browse and act on web pages on the user's behalf.                                                                                                                                                                                                                                                 |
 | Computer access                           | Ability to access their computer’s files, apps, and browser from scheduled tasks, Claude on the web, or Claude Mobile. This also applies to chats in the new unified Claude experience that connect to a user’s computer. Sessions run from Claude Desktop on that computer aren’t affected. Claude Code remote control is a separate capability and isn’t affected. |
-| Computer use (beta)                       | Access to computer use in Chat and Cowork unified, which lets Claude see the screen and use the apps the user allows, through Claude Desktop. This is rolling out to organizations gradually.                                                                                                                                                                        |
+| Computer use (beta)                       | Access to computer use in Chat and Cowork unified and in Claude Code (the Code tab in Claude Desktop, and the terminal on a Mac), which lets Claude see the screen and use the apps the user allows. This is rolling out to organizations gradually.                                                                                                                 |
 | Scheduled tasks (Was Routines)            | Ability to create scheduled and webhook-triggered routines that run Claude Code autonomously in the cloud. Turning this off also turns off scheduled tasks for Cowork in the cloud and scheduled routines in the new unified Claude experience.                                                                                                                      |
 
 *Claude Code dynamic workflows are on for your whole organization by default. Because a single run can last for hours and use more tokens than a typical session, decide which roles should have access. For members on custom roles, this capability follows the additive model like any other—a role must grant it for those members to use it. To restrict a specific group, leave this capability off in their role.
@@ -159,7 +159,7 @@ You can also assign custom roles when creating or editing a group in **[Organiza
 
 If a member belongs to multiple groups with different custom roles, their permissions are **additive**—they get the union of all permissions from all roles in their chain. If any role grants a feature, the member has access to it.
 
-This means you can't use one role to remove a permission granted by another role. This is by design — it enables a layered approach where a base role covers common features and additional roles layer on specific capabilities and admin permissions.
+This means you can't use one role to remove a permission granted by another role. This is by design — it enables a layered approach where a base role covers common features and additional roles layer on specific capabilities and admin permissions. Mobile app restrictions work differently: if any of a member's custom roles restricts mobile apps, that restriction applies. Learn more about **[restricting access to Claude Mobile apps](https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps)**.
 
 **Example:** A member is in two groups. The "All Users" group is assigned a "Standard Access" role with web search and memory. The "Engineering" group is assigned a "Developer" role with Cowork and Claude Code. The member gets all four: web search, memory, Cowork, and Claude Code.
 
@@ -293,7 +293,7 @@ On the **Connectors** tab, you set all connectors, each connector, or each tool 
 
 - **Always allow:** Every tool on the connector is available, and members can set their own approval to “Always allow” to skip the per-call confirmation.
 
-- **Needs approval:** Every tool is available, but members confirm each call. The “Always allow” option is removed from their personal approval menu for these tools.
+- **Needs approval:** Every tool is available, but members confirm each call. The “Always allow” option is removed from their personal approval menu for these tools. Scheduled tasks in the cloud may wait for approval or finish without tools on Needs approval. Scheduled tasks on a member's computer, other than Claude Code routines, do the same once Claude Desktop is up to date.
 
 - **Blocked:** The connector or tool is hidden. Claude can’t see it or call it.
 

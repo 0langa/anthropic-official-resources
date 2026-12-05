@@ -52,14 +52,6 @@ Analyze campaign performance data to identify your best and worst performing cha
 
 ·Use case·Marketing·10 min](https://academy.claude.com/use-cases/analyze-campaign-performance)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-hi5bnla4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ls60okh6.png)
-
-## Analyze fundraising performance
-
-Analyze performance across email, events, direct mail, social media, and other channels to identify highest-return investments and optimize resource allocation for maximum fundraising impact.
-
-·Use case·Marketing·15 min](https://academy.claude.com/use-cases/analyze-fundraising-performance)
-
 [![](https://academy.claude.com/assets/v1/thumbnail.light-b9tjjlgm.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c5dd1y7u.png)
 
 ## Analyze patterns in user feedback
@@ -84,6 +76,14 @@ Work through how to teach a concept with Claude sketching alongside. The visual 
 
 ·Use case·Education·15 min](https://academy.claude.com/use-cases/bring-your-whiteboard-lesson-to-life)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.light-h6tp8cgu.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-js7mbth9.png)
+
+## Build a battle card library
+
+Turn sales losses and competitive data into ready-to-use battlecards with winning talk tracks, objection handlers, and differentiation strategies your team can use during actual calls.
+
+·Use case·Sales·10 min](https://academy.claude.com/use-cases/build-a-battle-card-library)
+
 ## Learn more
 
 [View all](https://academy.claude.com/all)
@@ -94,9 +94,9 @@ Work through how to teach a concept with Claude sketching alongside. The visual 
 - [Check your AI use policy with ClaudeTutorial—
 
   ·Tutorial](https://academy.claude.com/tutorials/claude-for-nonprofits-in-action-ai-policy)
-- [Choosing a Claude model for knowledge workersTutorial7 min
+- [Choosing a Claude model for workTutorial7 min
 
-  ·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 - [Claude Enterprise Administrator GuideTutorial20 min
 
   ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
@@ -121,7 +121,17 @@ CTCCMC
 
 ·Upcoming·Dec 8·9:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Upcoming · Dec 15, 11:00 AM PT
+
+### How legal teams can get started with Claude 
+
+See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
+
+RM
+
+·Upcoming·Dec 15·11:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -131,18 +141,8 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 12
-
-### Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One 
-
-A same-day staff guide to connecting your files and using Claude for Nonprofits skills to draft a year-end appeal in your voice.
-
-MW
-
-·Recording·Nov 12
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
-[Use cases70 use cases](https://academy.claude.com/all)[Tutorials84 tutorials](https://academy.claude.com/all)[Courses13 courses](https://academy.claude.com/all)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Use cases68 use cases](https://academy.claude.com/all)[Tutorials89 tutorials](https://academy.claude.com/all)[Courses13 courses](https://academy.claude.com/all)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

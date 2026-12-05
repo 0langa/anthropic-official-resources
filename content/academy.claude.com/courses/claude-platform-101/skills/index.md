@@ -37,14 +37,31 @@ One more thing worth knowing: Skills don't load fully into context on startup. O
 
 ## Uploading a Skill[](https://academy.claude.com/courses/claude-platform-101/skills)
 
-Skills are uploaded once to your workspace, then referenced by ID. You can upload directly on the Claude Platform, or do it programmatically:
+Skills are uploaded once to your workspace, then referenced by ID. You can upload directly on the Claude Platform, or do it programmatically.
+
+To follow along, create a folder named `status-report-skill` beside your `.env.local` file. Save this text in that folder as `SKILL.md`:
+
+markdown
+
+```
+---
+name: status-report-skill
+description: Turns an activity log into a daily status report. Use it when asked for a status report.
+---
+
+Reply with three sections: Done, Blockers, and a two-sentence Summary. List each log entry with its time. Keep the tone short and factual.
+```
+
+Then upload the folder with this script:
 
 python
 
 ```
 import anthropic
 from anthropic.lib import files_from_dir
+from dotenv import load_dotenv
 
+load_dotenv(".env.local")  # loads ANTHROPIC_API_KEY
 client = anthropic.Anthropic()
 
 skill = client.skills.create(
@@ -59,11 +76,16 @@ For this example, I want a **status report generator**. All the rules for what m
 
 ## Attaching a Skill to a request[](https://academy.claude.com/courses/claude-platform-101/skills)
 
-Skills attach to a request through the container configuration — a `skills` array inside the container, where each entry names a `skill_id` and `version`. Here's the full call for the status report generator:
+Skills attach to a request through the container configuration — a `skills` array inside the container, where each entry names a `skill_id` and `version`. Here's the full call for the status report generator. Add it to the same script, below the upload:
 
 python
 
 ```
+activity_log = """09:12 Refactored proposal sidebar
+10:45 Kickoff meeting with Riverside Pavilion stakeholders
+14:02 Added fact-check route
+15:30 Waiting on legal review of MSA"""
+
 response = client.messages.create(
     model="claude-opus-5",
     max_tokens=4096,
@@ -89,6 +111,12 @@ response = client.messages.create(
         }
     ],
 )
+
+for block in response.content:
+    if block.type == "text":
+        print(block.text)
+
+print(f"Stop reason: {response.stop_reason}")
 ```
 
 A few things worth pointing out:
@@ -99,9 +127,13 @@ A few things worth pointing out:
 
 ## Running it[](https://academy.claude.com/courses/claude-platform-101/skills)
 
+Save the script as `status_report.py` beside your `.env.local` file. Run `python status_report.py` in the virtual environment from "The agent loop explained."
+
 The output is a status report formatted exactly the way the Skill says to format it. Sections, tone, blocker handling — all of it comes from the `SKILL.md` file you uploaded. The user prompt is one line; the procedure lives in the Skill.
 
 ![Terminal output of the generated daily status report, with Done and Blockers sections and a summary formatted by the Skill](https://academy.claude.com/assets/media/5c1e886ab00552e07e934c958bbd602d6064d8e85fe68d5e2f889f6475936085.png)
+
+You need to upload the Skill only once. So after the first run, remove the `skill = client.skills.create(...)` block and the `print(skill.id)` line. Then replace `skill.id` in the request with the printed ID, in quotes.
 
 In a production app, this is how a team standardizes output across an entire feature. With this daily status report endpoint, every PM gets the same structure, the same tone, the same sections, in the same order — without anyone copy-pasting a template into a prompt.
 

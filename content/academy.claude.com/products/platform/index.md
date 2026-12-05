@@ -76,7 +76,17 @@ Build MCP servers and clients from scratch with the Python SDK, covering the thr
 
 [View all webinars](https://academy.claude.com/all)
 
-[Upcoming · Dec 9, 10:00 AM PT
+[Upcoming · Dec 9, 9:00 AM PT
+
+### Building Long-Running Agents for Finance with Rogo and Claude 
+
+How Rogo builds long-running, event-based agents on Claude for earnings season and manual finance workflows, plus triggers, state, and trust.
+
+NWSW
+
+·Upcoming·Dec 9·9:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Upcoming · Dec 9, 10:00 AM PT
 
 ### How Anthropic secures its agents 
 
@@ -94,17 +104,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 12
-
-### Claude in Microsoft Foundry: control the cost, prove the value 
-
-Lower the cost of your Claude workloads in Microsoft Foundry, keep spend visible with gateways and controls, and prove ROI.
-
-AWASAV
-
-·Recording·Nov 12
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 

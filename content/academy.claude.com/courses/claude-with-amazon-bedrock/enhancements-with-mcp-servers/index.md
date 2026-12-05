@@ -31,13 +31,15 @@ Setting up an MCP server is straightforward. First, stop any running Claude Code
 bash
 
 ```
-claude mcp add documents uv run main.py
+claude mcp add documents -- uv run main.py
 ```
 
 This command takes two arguments:
 
 - The server name (can be anything you want - "documents" in this case)
 - The command to start your MCP server
+
+The `--` marks where your server's command starts. Without it, a command like `npx -y` fails because Claude Code reads `-y` as its own option.
 
 After adding the server, restart Claude Code and it will automatically connect to your MCP server.
 

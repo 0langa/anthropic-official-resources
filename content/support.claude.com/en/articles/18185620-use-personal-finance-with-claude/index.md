@@ -180,7 +180,7 @@ When your paid plan ends, you can’t open Personal Finance, and Claude can’t 
 
 ## Unlink your banks after your plan has ended
 
-1. On the web, click "Customize" in the sidebar. If you see "Plugins" instead, go to claude.ai/customize/connectors/yours and skip step 2.
+1. On the web, click "Customize" in the sidebar. If you don't see "Customize," go to claude.ai/customize/connectors/yours and skip step 2.
 
 2. Click "Connectors," then click "Yours."
 
@@ -216,6 +216,6 @@ When you delete your account, Claude unlinks your banks automatically. This happ
 
 ## Get help
 
-On the web, click your initials or name in the lower left corner, then click “Get help.” Learn **[how to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)**.
+On the web, click your initials or name in the lower left corner, click "Help," and then click "Get help." Learn **[how to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)**.
 
 **Important:** Don’t share your bank login or full account numbers with anyone, including Support.

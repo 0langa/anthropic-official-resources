@@ -119,7 +119,7 @@ Overall level of misaligned behaviors from our automated alignment assessment. S
 
 Customers with early access ran their own tests on Fable 5. Below, in their words, is a selection of what they’re seeing:
 
-![Michael Truell logo](https://assets.claude.com/62424b5d85da8dcda763e6658130ada284c72ca4.svg)
+![Cursor logo](https://assets.claude.com/62424b5d85da8dcda763e6658130ada284c72ca4.svg)
 
 > “Claude Fable 5 is the state of the art model on CursorBench. It's opened up a class of long-horizon problems that were out of reach for earlier models.”
 
@@ -127,7 +127,7 @@ Michael Truell
 
 CEO and Co-founder
 
-![Mario Rodriguez logo](https://assets.claude.com/a8b374be6b1bb1e4331861b6ef4ffb4f860e266b.svg)
+![GitHub logo](https://assets.claude.com/a8b374be6b1bb1e4331861b6ef4ffb4f860e266b.svg)
 
 > “Claude Fable 5 is a real step forward for the developers GitHub serves. In our early testing, it took on complex, long-horizon coding tasks with a level of autonomy and reliability that exceeded previous benchmarks. But what excites us most is the direction it points: a future where developers can hand increasingly ambitious work to agents and trust the results across the software lifecycle.”
 
@@ -135,7 +135,7 @@ Mario Rodriguez
 
 Chief Product Officer
 
-![Matt Colyer logo](https://assets.claude.com/35b2fc2757d2c4418749f848362932f6015b8d68.svg)
+![Figma logo](https://assets.claude.com/35b2fc2757d2c4418749f848362932f6015b8d68.svg)
 
 > “These are the strongest results of any Claude model we've had the opportunity to test. Claude Fable 5 is a clear step forward on agentic coding and prototyping.”
 
@@ -143,7 +143,7 @@ Matt Colyer
 
 Director of Product, Developers
 
-![Sean Ward logo](https://assets.claude.com/8c9a75c0281646457beabee660b23258c610671f.svg)
+![iGent logo](https://assets.claude.com/8c9a75c0281646457beabee660b23258c610671f.svg)
 
 > “Claude Fable 5's reasoning is a clear step beyond Opus 4.8. It works at senior research scientist grade — picking directions, allocating resources, killing its incorrect beliefs, and producing novel first-principles outputs.”
 
@@ -151,7 +151,7 @@ Sean Ward
 
 CEO and Co-founder
 
-![Fabian Hedin logo](https://assets.claude.com/0eb54af78f471540004bbb43ae3a68b8a26e9930.svg)
+![Lovable logo](https://assets.claude.com/0eb54af78f471540004bbb43ae3a68b8a26e9930.svg)
 
 > “Claude Fable 5 understands what builders mean, not just what they type. Apps that took a hundred prompts a year ago, it now one-shots. When a customer really hits a wall, it's the model we reach for to get them past it quickly, so they can finish what they set out to build.”
 
@@ -159,7 +159,7 @@ Fabian Hedin
 
 CTO & Co-founder
 
-![Aveek Duttagupta logo](https://assets.claude.com/aac23b865dde8b55afd3ea57c38e3de96aef0209.svg)
+![Crosby logo](https://assets.claude.com/aac23b865dde8b55afd3ea57c38e3de96aef0209.svg)
 
 > “Claude Fable 5 feels materially different. In blind review, our lawyers found its redlines matched or beat our current model every time.”
 
@@ -167,7 +167,7 @@ Aveek Duttagupta
 
 Member of Technical Staff
 
-![Yusuke Kaji logo](https://assets.claude.com/c85b6c1fcbc7a53bf76894928b32d83c5564c4b3.svg)
+![Rakuten logo](https://assets.claude.com/c85b6c1fcbc7a53bf76894928b32d83c5564c4b3.svg)
 
 > “At the highest effort, Claude Fable 5 reflects on and validates its own work. For us, that's what makes highly autonomous operations possible — the extra thinking pays for itself.”
 
@@ -175,7 +175,7 @@ Yusuke Kaji
 
 GM, AI for Business
 
-![Luke Anderson logo](https://assets.claude.com/927048980a9bca45e2f076ab50493e2b81664c0c.svg)
+![Walleye Capital logo](https://assets.claude.com/927048980a9bca45e2f076ab50493e2b81664c0c.svg)
 
 > “Claude Fable 5 delivers more capable engineering in fewer turns than prior models — handling the complex multi-agent workflows our employees run daily in Claude Code.”
 
@@ -183,7 +183,7 @@ Luke Anderson
 
 CTO
 
-![Scott Wu logo](https://assets.claude.com/cd06ed7f01af497d255eaf697fba661756302d9f.svg)
+![Cognition logo](https://assets.claude.com/cd06ed7f01af497d255eaf697fba661756302d9f.svg)
 
 > “Claude Fable 5 is the highest-scoring model on FrontierBench, Cognition's frontier coding eval. It excels at long-horizon reasoning and generalizes to unfamiliar tools out of the box.”
 
@@ -191,7 +191,7 @@ Scott Wu
 
 CEO
 
-![Damian Miraglia logo](https://assets.claude.com/7174dce5a19b00932761c60d1833240d2dd9679e.svg)
+![Balyasny Asset Management logo](https://assets.claude.com/7174dce5a19b00932761c60d1833240d2dd9679e.svg)
 
 > “Claude Fable 5 is the strongest finance-first model we've tested, both on general finance and reasoning. It's a notable step up.”
 
@@ -199,7 +199,7 @@ Damian Miraglia
 
 Principal Engineer, Applied AI
 
-![Izzy Miller logo](https://assets.claude.com/759911b442e6b5aa1ff3d64e47eabeb68bb86596.svg)
+![Hex logo](https://assets.claude.com/759911b442e6b5aa1ff3d64e47eabeb68bb86596.svg)
 
 > “Claude Fable 5 is the first to break 90% on our core analytics benchmark of complex, long-running analytical tasks — a 10-point jump over Opus. On the hardest questions, it shows strong judgment and attention to nuance.”
 
@@ -207,7 +207,7 @@ Izzy Miller
 
 AI Research Lead
 
-![Matthew Pines logo](https://assets.claude.com/d6f14a271098e5b815be0dda04bd1bb84ef56c79.png?w=640&q=70&fm=webp&fit=max)
+![Physical Superintelligence logo](https://assets.claude.com/d6f14a271098e5b815be0dda04bd1bb84ef56c79.png?w=640&q=70&fm=webp&fit=max)
 
 > “Claude Fable 5 is the strongest model we've tested on frontier physics research while using a third of the reasoning tokens. In 36 hours it got nearly to where GPT-5.5 landed after four days.”
 
@@ -215,7 +215,7 @@ Matthew Pines
 
 CEO
 
-![Michele Catasta logo](https://assets.claude.com/c9720e7571a7ad3432d77454dd5d7024b6299df0.svg)
+![Replit logo](https://assets.claude.com/c9720e7571a7ad3432d77454dd5d7024b6299df0.svg)
 
 > “On ViBench, our end-to-end vibe-coding benchmark, Claude Fable 5 is the highest-performing model we've tested — nearly saturating our base use cases and building apps in less time with fewer tokens.”
 
@@ -223,7 +223,7 @@ Michele Catasta
 
 President & Head of AI
 
-![Peter Wang logo](https://assets.claude.com/d7be9db28564ebd6a8e5241d3d4e34a031775e96.svg)
+![Shortcut logo](https://assets.claude.com/d7be9db28564ebd6a8e5241d3d4e34a031775e96.svg)
 
 > “Claude Fable 5 beats Opus 4.8 on our everyday spreadsheet suite at every effort level — and it does it with fewer turns, finishing runs 25–30% faster.”
 

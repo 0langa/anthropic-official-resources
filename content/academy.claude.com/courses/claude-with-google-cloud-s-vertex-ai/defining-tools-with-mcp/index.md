@@ -49,8 +49,8 @@ python
     description="Add two integers together",
 )
 def tool_fn(
-    a=Field(description="First number to add"),
-    b=Field(description="Second number to add"),
+    a: int = Field(description="First number to add"),
+    b: int = Field(description="Second number to add"),
 ) -> int:
     return a + b
 ```

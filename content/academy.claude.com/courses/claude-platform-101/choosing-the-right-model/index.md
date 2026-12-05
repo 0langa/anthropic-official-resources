@@ -50,18 +50,28 @@ Then work your way up the tiers:
 
 Let's see the difference between the tiers, not just talk about it. We'll send the same prompt through all three models and watch the latency and token counts:
 
-python
+typescript
 
 ```
-models = ["claude-haiku-5-5", "claude-sonnet-5-5", "claude-opus-5-5"]
+import Anthropic from "@anthropic-ai/sdk";
 
-for model in models:
-    response = client.messages.create(
-        model=model,
-        max_tokens=1024,
-        messages=[{"role": "user", "content": prompt}],
-    )
-    print(model, response.usage)
+const client = new Anthropic();
+const models = ["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"];
+const prompt = "Define prompt caching in two sentences.";
+
+for (const model of models) {
+  const start = Date.now();
+  const response = await client.messages.create({
+    model,
+    max_tokens: 1024,
+    messages: [{ role: "user", content: prompt }],
+  });
+  const { input_tokens, output_tokens } = response.usage;
+  console.log(`\n[${model}] ${Date.now() - start}ms in=${input_tokens} out=${output_tokens}`);
+  for (const block of response.content) {
+    if (block.type === "text") console.log(block.text);
+  }
+}
 ```
 
 The model IDs in this sample were the latest in November 2026, so copy today's IDs from the [models overview(opens in new tab)](https://platform.claude.com/docs/en/models/overview) before you run it. Recent models think by default, and their thinking tokens count toward `max_tokens`, so set it high enough to leave room for both the thinking and the response text.
@@ -71,9 +81,13 @@ Two things are going on here:
 - The loop swaps the `model` field on each request. Same prompt, same max tokens — only the model changes.
 - `response.usage` gives you the input and output tokens straight back from the API, which is what your bill is calculated on.
 
+Save the script as `compare.mts` in your project folder from "Your first API call." That folder already has the SDK and your `.env.local` file. Run the script with Node.js 24 or later:
+
+`node --env-file=.env.local compare.mts`
+
 ![Terminal output from running the same prompt through Opus, Sonnet, and Haiku, showing each model's latency and input/output token counts](https://academy.claude.com/assets/media/f2fcad36116d737b93f677526df1b0af5c4be6477b87b4797e8700751c97ac56.png)
 
-Run it and you'll see three models and three sets of numbers. **Opus** takes the longest and reads the most polished — but for a two-sentence definition, that polish is wasted. **Sonnet** tightens the writing up a little. And **Haiku** comes back, often in under a second, with a very competent two-sentence answer. It's honestly perfect for this kind of scenario.
+Run it and you'll see three models and three sets of numbers. **Opus** usually takes the longest and reads the most polished — but for a two-sentence definition, that polish is wasted. **Sonnet** tightens the writing up a little. And **Haiku** comes back, often in under a second, with a very competent two-sentence answer. It's honestly perfect for this kind of scenario.
 
 And that's the whole point: **the right model is the cheapest one whose output you'd actually ship.** For a definition, Haiku is plenty. For drafting a regulatory response, you'd run the same comparison and probably end up on Opus. The eval is the same shape every single time.
 

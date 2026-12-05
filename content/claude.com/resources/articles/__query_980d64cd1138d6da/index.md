@@ -38,11 +38,15 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleNov 30, 2026
+[ArticleDec 3, 2026
 
-### Claude projects are now in beta on Team and Enterprise plans
+### Containing AI agents with honeytokens
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)
 
 [ArticleNov 23, 2026
 
@@ -54,9 +58,15 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters(1)
 
-Showing 12 of 113 resources
+Showing 12 of 114 resources
 
-[ArticleNov 23, 2026
+[ArticleDec 3, 2026
+
+### Understanding the business value of Claude Code
+
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[ArticleNov 23, 2026
 
 ### The enterprise guide to securing coding agents
 
@@ -130,14 +140,6 @@ As merges to Anthropic's monorepo grew from about 2,500 to more than 30,000 a da
 
 Claude Code
 
-(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)[ArticleOct 16, 2026
-
-### How the Claude Code team does code review
-
-How do you review code at the volume agents produce it? The Claude Code team shares its review process, from Claude verifying its own work to risk-tiered human approval, plus a checklist for adopting it.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)
+(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)
 
 View more

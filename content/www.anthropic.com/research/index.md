@@ -20,7 +20,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [## Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-39 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -32,13 +32,13 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [## Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-23 posts
+24 posts
 
 Studies how AI affects people, both individually and collectively.
 
 [## Science](https://www.anthropic.com/science)
 
-20 posts
+21 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -62,7 +62,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [## Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-39 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -74,13 +74,13 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [## Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-23 posts
+24 posts
 
 Studies how AI affects people, both individually and collectively.
 
 [## Science](https://www.anthropic.com/science)
 
-20 posts
+21 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -119,13 +119,33 @@ As AI does more of the hands-on work, the hope is that experts still make the ju
 
 04
 
-213
+216
 
 ARTICLES
 
 Filter
 
 Most recentGallery view
+
+Dec 4, 2026![](https://assets.claude.com/105d9bbc7744153eb45473e80b4918a631c4111c.png?w=2560&q=70&fm=webp&fit=max)
+
+### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+
+Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+
+Dec 3, 2026![Collage of three images: a black line crossing green and purple chart paper; a blue circle and a red circle on speckled beige paper; and an open portable voting booth with a punch-card ballot device against a gray background.](https://assets.claude.com/e58bec1c4f7c64f79771cd9acc6719ae8cb06557.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
+
+We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+
+Dec 2, 2026![](https://assets.claude.com/beea90bf13cd33be087831c0971583582795ed45.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
+
+We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.
 
 [Engineering](https://www.anthropic.com/engineering)
 
@@ -161,7 +181,7 @@ We’re shortening the disclosure window in our coordinated vulnerability disclo
 
 [Engineering](https://www.anthropic.com/engineering)
 
-Nov 13, 2026![Illustration of a tilted red gridded square and an upright blue gridded square overlapping imperfectly to form a dark green square, on a light green background.](https://assets.claude.com/abd5df81fa75d3f4a2b489a120e93f7af2f7456f.jpg?w=2560&q=70&fm=webp&fit=max)
+Nov 13, 2026![Illustration of two dark green gridded squares on a light green background. On the left, a tilted red square and an upright blue square overlap imperfectly, leaving their edges exposed; on the right, the two align exactly.](https://assets.claude.com/bab5121b9ac9a4bc3d4f5a212714bb21736398e8.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)
 
@@ -169,7 +189,7 @@ Recommendations for designing, running, and reporting safety evaluations, based 
 
 [Science](https://www.anthropic.com/science)
 
-Nov 9, 2026![Abstract collage combining a close-up photograph of a circuit board with bright green panels of winding copper-track patterns.](https://assets.claude.com/da1561d7096742c3620943441254fa9d4aaa5590.jpg?w=2560&q=70&fm=webp&fit=max)
+Nov 9, 2026![Abstract collage combining a close-up photograph of a circuit board with bright green panels of winding copper-track patterns.](https://assets.claude.com/48f86f517e975d4b7d500a4e445e0608577f41db.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Testing Claude on real-world electronics design](https://www.anthropic.com/research/claude-electronics-design)
 
@@ -201,7 +221,7 @@ We analyzed 207,000 research sessions to learn how Claude is used in science, wh
 
 [Science](https://www.anthropic.com/science)
 
-Nov 4, 2026![Collage illustration pairing vintage measuring scales over a black-and-white photograph with a green print of a ribbed, vaulted cathedral ceiling.](https://assets.claude.com/50d60818006da4782dc5edb2d5ee1fe9586cd787.jpg?w=2560&q=70&fm=webp&fit=max)
+Nov 4, 2026![Collage illustration pairing vintage measuring scales over a black-and-white photograph with a green print of a ribbed, vaulted cathedral ceiling.](https://assets.claude.com/2f15c0f8ea55da524841be51c8fde89d75f9b0d9.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Investigating vault particles with Claude](https://www.anthropic.com/research/investigating-vault-particles-with-claude)
 
@@ -217,7 +237,7 @@ We have made progress on a type of cryptographic proof known as a “zkSNARK.”
 
 [Science](https://www.anthropic.com/science)
 
-Oct 27, 2026![](https://assets.claude.com/e5bf870837273d5d1e0e5966af0cb1c7efbdeaae.jpg?w=2560&q=70&fm=webp&fit=max)
+Oct 27, 2026![](https://assets.claude.com/eb51635204f8a73d9a0016d3c80cd7a93c7cbdda.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Early progress on accelerating drug development with Claude](https://www.anthropic.com/research/early-progress-drug-development)
 
@@ -294,29 +314,5 @@ Oct 9, 2026![](https://assets.claude.com/2e582d4f7099801aaafa3098a8df6513f3c3833
 ### [Investigating unintended model actions in our evaluations and internal use](https://www.anthropic.com/research/investigating-unintended-model-actions)
 
 This report describes examples of unintended model actions we’ve observed during evaluations and internal use of Claude.
-
-[Science](https://www.anthropic.com/science)
-
-Oct 8, 2026![](https://assets.claude.com/dde28f2eb899eade347dd07314a9c6b65bfbbb3c.png?rect=285%2C0%2C630%2C630&w=2560&q=70&fm=webp&fit=max)
-
-### [The missing map of the sky](https://www.anthropic.com/research/the-missing-map-of-the-sky)
-
-Brice Ménard, an astrophysicist at Johns Hopkins University and a researcher at Anthropic, explains how he worked with Claude Science to produce the first complete map of the sky in UV light.
-
-[Science](https://www.anthropic.com/science)
-
-Oct 1, 2026![](https://assets.claude.com/e4e600f231865db49262d4181f68dbd497ac3c96.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Claude-shaped science](https://www.anthropic.com/research/claude-shaped-science)
-
-Guest author Prof. Matthew Schwartz describes what happened when he stopped fighting Claude and allowed Claude to find “Claude-shaped” problems: ones best suited to the capabilities of the current generation of LLM tools. This led him to build BootLoops, a toolkit for exact calculations in quantitative science, which he has been applying across scientific fields alongside experts.
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Sep 30, 2026![What work can robots do?](https://assets.claude.com/cf4343e7048637bd6328dab91ad6a02afd51bbcf.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [What work can robots do?](https://www.anthropic.com/research/what-work-can-robots-do)
-
-We built an index of how well today’s robots can perform US job tasks. Robots can already do three-quarters of physical tasks, mostly in limited settings, but are cost-competitive for just 0.3% of them.
 
 See more

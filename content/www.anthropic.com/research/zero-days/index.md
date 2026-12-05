@@ -23,9 +23,9 @@ Related articles
 
 - Frontier Red Team
 
-  Nov 16, 2026
+  Dec 3, 2026
 
-  [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
+  [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

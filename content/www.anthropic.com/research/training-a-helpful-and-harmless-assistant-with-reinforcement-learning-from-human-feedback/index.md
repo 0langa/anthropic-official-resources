@@ -18,11 +18,9 @@ Topics
 
 Related articles
 
-- Alignment
+- Dec 4, 2026
 
-  Oct 24, 2023
-
-  [Specific versus general principles for Constitutional AI](https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai)
+  [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
 [View more](https://www.anthropic.com/search?topic=alignment)
 

@@ -69,31 +69,31 @@ To get started with Claude working across Excel and PowerPoint, download the add
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 30, 2026
+[ArticleDec 3, 2026
+
+### Containing AI agents with honeytokens
+
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleDec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+
+### Run Claude on premises via AWS AI Factories
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
 
 ### Claude projects are now in beta on Team and Enterprise plans
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
-
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 24, 2026
-
-### Turn artifacts into Mac and Windows apps
-
-Open the artifacts you use every day like any other app, and let them do more on your computer
-
-Claude apps](https://claude.com/resources/articles/install-as-app)
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
 ## Transform how your organization operates with Claude
 

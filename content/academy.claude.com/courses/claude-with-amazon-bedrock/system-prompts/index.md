@@ -102,7 +102,7 @@ When working with system prompts, keep these requirements in mind:
 - System prompts are processed before any user messages in the conversation
 - You can change the top-level `system` value between requests, but not partway through a single `messages` list
 
-If you've worked with Anthropic's Claude API directly, you might know that some Claude models support mid-conversation system messages — adding a message with the `system` role to the `messages` array instead of changing the top-level field. That feature isn't available on Amazon Bedrock. In this course, you'll always set system instructions through the top-level `system` parameter on each `converse` call.
+If you've worked with Anthropic's Claude API directly, you might know that some Claude models support mid-conversation system messages — adding a message with the `system` role to the `messages` array instead of changing the top-level field. Amazon Bedrock's `bedrock-runtime` client offers that feature for some newer models, through the InvokeModel API only. The Converse API that this course uses doesn't offer it. In this course, you'll always set system instructions through the top-level `system` parameter on each `converse` call.
 
 System prompts give you powerful control over AI behavior without complex rule systems. By assigning Claude a specific professional role, you get consistent, appropriate responses that naturally follow the constraints and expertise of that role.
 

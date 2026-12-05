@@ -149,7 +149,7 @@ A new grant or a newly enabled service can take a moment to apply. If both check
 
 ### A model that isn't available[](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed)
 
-The error message reads `Model {model} is not available for this organization's inference configuration.` It comes back when you request a model that isn't available to your Anthropic organization. You can look up the [models and their IDs(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed), and [Anthropic Support(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed) handles Claude itself, including models and API errors.
+You get an HTTP 404 `not_found_error` when you request a model that your Anthropic organization doesn't have access to. The SDK client raises it as `NotFoundError`. A model ID that doesn't exist gets the same error, so start by checking the `model` value in `first_reply.py`. You can look up the [models and their IDs(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed), and [Anthropic Support(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed) handles Claude itself, including models and API errors.
 
 ## Run any Claude API sample[](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed)
 

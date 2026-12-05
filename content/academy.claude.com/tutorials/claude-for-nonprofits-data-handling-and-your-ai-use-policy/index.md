@@ -6,6 +6,8 @@ Get to a clear yes on AI use: answer "how does Claude handle our data?", write a
 
 [Open Claude](https://claude.ai/new)
 
+![](https://academy.claude.com/assets/v1/thumbnail.light-mtqdfj34.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lyje4qo2.png)
+
 ## What you'll have at the end[](https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy)
 
 Your organization has Claude seats. You may be just starting out or mid-rollout. Some may be sitting unused, and some staff may already be using personal AI accounts you can't see. Training and use cases are part of the answer, but the first step is to put in writing how to use AI safely at work and what the guardrails are. This tutorial is that foundation, in three phases.
@@ -159,7 +161,7 @@ name the systems staff may connect, and the ones they can't connect until you've
 
 On Enterprise
 
-**On Enterprise**, you aren't covered automatically. Your Primary Owner turns on HIPAA under Organization settings > Data and privacy, and accepts the BAA in that same flow - there's no separate document to sign. It can't be reversed from organization settings, so read the BAA and the Implementation Guide in the flow before accepting. Once it's on, the BAA covers chat, projects, artifacts and file creation (with limits), but not every feature: connectors and skills can be turned on but aren't covered, and memory is unavailable. Read the Implementation Guide for HIPAA Entities on the Trust Center (summarized in [Business Associate Agreements for commercial customers(opens in new tab)](https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)) before you follow the connector and settings steps in Phase 3.
+**On Enterprise**, you aren't covered automatically. Your Primary Owner turns on HIPAA under Organization settings > Data and privacy, and accepts the BAA in that same flow - there's no separate document to sign. It can't be reversed from organization settings, so read the BAA and the Implementation Guide in the flow before accepting. Turning HIPAA on doesn't bring every feature under your BAA. Connectors and skills, for example, can be turned on but aren't covered. Use PHI only in covered features. The Implementation Guide for HIPAA Entities on the Trust Center lists every feature's status and is the authoritative source, and [Business Associate Agreements for commercial customers(opens in new tab)](https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers) summarizes it. Read the guide before you follow the connector and settings steps in Phase 3.
 
 - **Not sure whether HIPAA applies to you?** That depends on the services you provide and who you provide them for. Anthropic can't make that determination for you. Check with your legal counsel or compliance lead before client health details go in.
 - **When in doubt, ask one question:** would I be comfortable if a colleague saw this in a shared project? If not, leave it out or strip the identifying details first. Staff can apply that test without legal training.

@@ -38,7 +38,9 @@ The short version: **tools are for your stuff, skills are for your processes, an
 
 ## Connecting to an MCP server[](https://academy.claude.com/courses/claude-platform-101/mcp)
 
-The cleanest way to get a feel for MCP is to point Claude at any MCP server and let it discover what's there. For this example, we'll use the Linear MCP server. It needs an auth token, and the docs show [how to get one(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector). Add the token to your `.env.local` file on a new line: `LINEAR_MCP_TOKEN=` followed by its value.
+The cleanest way to get a feel for MCP is to point Claude at any MCP server and let it discover what's there. For this example, we'll use the Linear MCP server. It needs an auth token, and Linear [accepts an API key(opens in new tab)](https://linear.app/docs/mcp) as that token.
+
+Create a personal API key in your Linear account settings. Give it only the Read permission, so Claude can't change your workspace. Add the key to your `.env.local` file on a new line: `LINEAR_MCP_TOKEN=` followed by its value.
 
 Two pieces work together in the request. The `mcp_servers` key declares the connection — a type, a URL, a name to refer to it by, and optionally an auth token. Then a tool with the type `mcp_toolset` configures which tools Claude can use from that server. The default is all of them, but if you want to scope it down, this is where you do it.
 
@@ -88,7 +90,7 @@ Run it, and if your MCP URL points at Linear's MCP endpoint, Claude lists Linear
 
 MCP servers often expose many, many tools — and you don't always want Claude using all of them. Maybe you don't want it to have write permissions, or you just don't want all those tool definitions taking up context.
 
-The fix: disable everything by default, then enable only the specific tools you want. Here's that pattern with a Slack MCP server:
+The fix: disable everything by default, then enable only the specific tools you want. Here's that pattern for the Linear server. It replaces the `tools=[...],` lines in the script above, comma included:
 
 python
 
@@ -96,19 +98,21 @@ python
 tools=[
     {
         "type": "mcp_toolset",
-        "mcp_server_name": "slack",
+        "mcp_server_name": "linear",
         "default_config": {
             "enabled": False,
         },
         "configs": {
-            "search_messages": {"enabled": True},
-            "list_channels": {"enabled": True},
+            "list_issues": {"enabled": True},
+            "get_issue": {"enabled": True},
         },
     }
-]
+],
 ```
 
-Now Claude can search Slack and list channels, but it can't post or delete. This is useful when you trust a service for reads but don't want Claude writing on your behalf by accident.
+Now Claude can list and read issues, but it can't create or change them. This is useful when you trust a service for reads but don't want Claude writing on your behalf by accident.
+
+Claude may show a tool with your server name in front, such as `linear_list_issues`. Leave that prefix out of `configs`. The API [ignores unknown names(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) without an error, so a prefixed name leaves the tool off.
 
 ## Recap[](https://academy.claude.com/courses/claude-platform-101/mcp)
 

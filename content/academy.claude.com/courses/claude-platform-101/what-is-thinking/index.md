@@ -54,13 +54,17 @@ Skip it for simple classification, extraction, or boilerplate. For those tasks i
 
 ## Thinking in action[](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
 
-Let's see it work. Here's an agent loop with one weather tool, and we'll ask Claude to plan a road trip out of San Francisco — two stops, weighing weather and drive time. That's a real trade-off, the kind of question where thinking earns its keep.
+Let's see it work. Here's an agent loop with one fake weather tool, and we'll ask Claude to plan a road trip out of San Francisco — two stops, weighing weather and drive time. That's a real trade-off, the kind of question where thinking earns its keep.
 
 python
 
 ```
-import anthropic
+import random
 
+import anthropic
+from dotenv import load_dotenv
+
+load_dotenv(".env.local")  # loads ANTHROPIC_API_KEY
 client = anthropic.Anthropic()
 
 weather_tool = {
@@ -75,25 +79,52 @@ weather_tool = {
     },
 }
 
-response = client.messages.create(
-    model="claude-opus-5",
-    max_tokens=16000,
-    thinking={"type": "adaptive", "display": "summarized"},  # summarized = return the reasoning text
-    output_config={"effort": "high"},  # low | medium | high | xhigh | max
-    tools=[weather_tool],
-    messages=[
-        {
-            "role": "user",
-            "content": "Plan a road trip out of San Francisco with two stops, "
-                       "weighing weather and drive time.",
-        }
-    ],
-)
+messages = [
+    {
+        "role": "user",
+        "content": "Plan a road trip out of San Francisco with two stops, "
+                   "weighing weather and drive time.",
+    }
+]
+
+while True:
+    response = client.messages.create(
+        model="claude-opus-5",
+        max_tokens=16000,
+        thinking={"type": "adaptive", "display": "summarized"},  # summarized = return a summary of the reasoning
+        output_config={"effort": "high"},  # low | medium | high | xhigh | max
+        tools=[weather_tool],
+        messages=messages,
+    )
+
+    for block in response.content:
+        if block.type == "thinking":
+            print(f"Thinking: {block.thinking}")
+        elif block.type == "text":
+            print(block.text)
+
+    print(f"Stop reason: {response.stop_reason}")
+    if response.stop_reason != "tool_use":
+        break
+
+    tool_results = []
+    for block in response.content:
+        if block.type == "tool_use":
+            # Made-up weather. A real app would call a weather service.
+            result = f"{random.randint(55, 85)}F, {random.choice(['sunny', 'cloudy', 'foggy', 'rainy'])}"
+            print(f"Tool call: {block.name} {block.input} -> {result}")
+            tool_results.append({"type": "tool_result", "tool_use_id": block.id, "content": result})
+
+    # Send Claude's response back unchanged, thinking blocks included.
+    messages.append({"role": "assistant", "content": response.content})
+    messages.append({"role": "user", "content": tool_results})
 ```
 
-When you run this, the output is more interesting than usual. You'll see **thinking blocks** where Claude works through the trade-offs, followed by tool calls to check each city, and finally a text block with the actual recommendation.
+Save the script as `road_trip.py` beside your `.env.local` file. Run `python road_trip.py` in the virtual environment from "The agent loop explained."
 
-The reasoning is visible — that's the whole point.
+When you run this, the output is more interesting than usual. You'll see tool calls to check each city and **thinking blocks** that summarize how Claude weighs the trade-offs. A text block with the actual recommendation comes last. Claude decides on each turn whether to think, so thinking can come before the tool calls, after them, or both.
+
+A summary of the reasoning is visible — that's the whole point.
 
 ## Why this matters in production[](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
 
@@ -104,7 +135,7 @@ In a production app, this is the difference between an agent that finds problems
 ## Recap[](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
 
 - **Extended thinking** gives Claude room to reason before it answers. On Opus 5, the response carries a summary of that reasoning only when you ask for it.
-- On Opus 5, adaptive thinking is on by default — no token budget needed. Add `"display": "summarized"` to see the reasoning in the response.
+- On Opus 5, adaptive thinking is on by default — no token budget needed. Add `"display": "summarized"` to see a summary of the reasoning in the response.
 - Dial the depth with the **effort** parameter inside `output_config`: `low`, `medium`, `high` (default), `xhigh`, or `max`.
 - Use it for hard, trade-off-heavy problems. Skip it for simple ones — there it just costs latency and tokens.
 

@@ -30,7 +30,7 @@ In "Manually approve," Claude checks with you before it acts. What that looks li
 
 Claude creates a plan from your prompt, which you can approve before Claude starts. The plan specifies which websites you're allowing Claude to access, as well as the approach it will follow:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1796169600&amp;signature=c766c15a4b264cc495f53c2118d3a56762ad2f6ad336ccc908fda7832bb941e6&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMRM%2BouxgN0ADj5oqFBw%2BeSfF%2BZ6eEA33zdE%0AJ49sBc9TrVlFDEXqghk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1796481000&amp;signature=8faf494dba31003534c70017fcbbef0480320e3c92afcce8014eb264b6494022&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMRJ9IO3gN0ADj5oqFA7RB4pYqWO7iOSn5Y1%0AcdfxmtRYKuj%2FI3pptm4%3D%0A)
 
 Note that Claude will only use the websites listed in the plan, so you’ll need to manually approve any additional access requests.
 
@@ -66,7 +66,7 @@ Only use Skip when you completely trust every action, connector, file, app, etc.
 
 There are some websites on which Claude requires approval for every action. If you navigate to one of these sites, a **New permissions required** prompt will appear in the extension side panel, Claude Cowork, or Claude Code where Claude will ask for permission before accessing the page or taking any action.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1796169600&amp;signature=23d75af520de07259d1a4b9c70f6f239126cab3080fb756a38656343007863a8&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2BxjiXq7A4lHPBihAU%2BzLH4XDZ2Jlkl6sLO%0A9B7wyGvDXcbdrMuXjWI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1796481000&amp;signature=1e92135dcabc3cd239ec64cf8b6de653a85d968d2c3451e7570f7610fee07072&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2B0gC3s7A4lHPBihAVZ49Lx14opTo9i39pn%0AFE1LXhYXvR%2F%2BrRk%2Fs1M%3D%0A)
 
 ### Permission options
 

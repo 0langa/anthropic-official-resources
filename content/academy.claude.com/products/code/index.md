@@ -75,17 +75,17 @@ Go deep on Claude Code power skills: context engineering, MCP, hooks and permiss
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Upcoming · Dec 17, 10:00 AM PT
 
-### Claude Rearview Roadmap Review: November 2026 
+### From Claude Code to an AI-native SDLC 
 
-A live look back at what shipped across Claude chat, Cowork, Claude Code and the Platform, what it means for your admins and users, plus a demo and Q&A.
+The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
 
-SS
+LCRK
 
-·Recording·Nov 19
+·Upcoming·Dec 17·10:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
 
 ## Docs and reference
 

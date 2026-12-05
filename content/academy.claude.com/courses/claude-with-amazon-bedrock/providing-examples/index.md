@@ -30,7 +30,7 @@ To handle this, you can add examples that show Claude exactly how to respond:
 
 The key elements are:
 
-- Clear introduction: "Here is a example input with an ideal response"
+- Clear introduction: "Here is an example input with an ideal response"
 - XML tags for structure: `<sample_input>` and `<ideal_output>`
 - Concrete examples that demonstrate the desired behavior
 

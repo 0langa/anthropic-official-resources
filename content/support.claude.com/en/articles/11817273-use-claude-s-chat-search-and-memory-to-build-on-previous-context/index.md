@@ -124,11 +124,11 @@ After you send your first message, a crossed-out memory icon appears next to the
 
 2. Tap "+" next to the message box.
 
-3. Turn off the "Memory" switch and close the sheet.
+3. Turn off the "Memory" switch and close the sheet. If you don't see the switch, tap “More” first.
 
 4. Send your first message.
 
-After you send your first message, the switch stays visible in the "+" menu but locked, so you can check a chat's settings at any time.
+After you send your first message, the switch stays visible in the "+" menu (under “More” in some versions) but locked, so you can check a chat's settings at any time.
 
 This works the same way in projects. A chat started with memory off in a project doesn't use your memory or the project's memory. If you want to start the chat in voice mode, turn memory off first, then tap the voice button.
 
@@ -292,7 +292,7 @@ When Claude searches your previous chats, you will see this reflected in your cu
 
 Yes, navigate to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout) and find the **Memory** section. Switch the toggle next to “Search and reference chats” off:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1796191200&amp;signature=7f0a397c1def3777525fc84f90fcdf47ffa2d7b686c968d9810ffdd86d10eed3&amp;req=dScmH859nYlXUPMW3nq%2BgZWAenTxzX61RhKiEHajSETTfCaAJK2StgF90%2F2d%0AS%2FKEvTB38pjtQ7WFc5vD8MFh7dY%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1796515200&amp;signature=63e880fba777f6496f717457273358813bc0b43b0b8ea5e2992b925d824e3601&amp;req=dScmH859nYlXUPMW3nq%2BgZWAenTxzXq9QhKiEHajSERzTHl7%2FcwgKRc0rrom%0AxmD1fO%2BdBpsHCu3fVYlBzwCSoFs%3D%0A)
 
 ### Can I exclude a specific past chat from searches?
 
@@ -300,7 +300,7 @@ Incognito chats are available to all Claude users (Free, Pro, Max, Ultra, Team, 
 
 When starting a new chat with Claude outside of a project, you'll see a ghost icon in the upper right corner of your screen:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1796191200&amp;signature=7d5ce5e1f6161a93e8ec4f871976344409e7e301678e62112382194414ef2578&amp;req=dScmH859nYlWWvMW3nq%2Bgf44pcp8rOz7NW91mzkyUm1cbd%2FxEClDAUIGxggk%0AOZTb7XdAav09St3Sfjbp%2FECLAfE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1796515200&amp;signature=8d367eeb67178abb67da181cfa2525635d11281f6ba9707357af74ece629e77b&amp;req=dScmH859nYlWWvMW3nq%2Bgf44pcp8rOjzMW91mzkyUm1GhryeXyc2YozzGe68%0AnY%2F63qoSL61z4RB4Le4QL646%2BG8%3D%0A)
 
 Clicking the ghost icon will open an incognito chat, creating a temporary conversation that isn’t saved to your chat history. Claude won’t pull information from incognito chats when searching previous conversations.
 
@@ -332,7 +332,7 @@ Each project has its own separate memory space and dedicated project summary, so
 
 You can toggle Claude's memory on by navigating to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout):
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1796191200&amp;signature=110c8ead867698a22ec59caa54d94c2b45a779592fb02cc2ed302aa4f08e6427&amp;req=dScmH859nYlWW%2FMW3nq%2BgRexfslT0nMxV23BdWCMNKN4um2GepO56iawbrjJ%0APbsthvDELhDed%2B%2F7ffJy05nwCzs%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1796515200&amp;signature=155d98126d2cb0927cc3376f1d8b06a1cc5bc2912e335a8fd7ab75f0538f76a1&amp;req=dScmH859nYlWW%2FMW3nq%2BgRexfslT0nc5U23BdWCMNKNfo%2Fo%2B5ayeeYecoiJH%0AfZhDuil7yyfYdIY3yGmN5W%2BoaE8%3D%0A)
 
 If you want to disable Claude’s memory, click the toggle to see two options:
 

@@ -22,11 +22,9 @@ Topics
 
 Related articles
 
-- Societal Impacts
+- Dec 4, 2026
 
-  Nov 13, 2025
-
-  [Measuring political bias in Claude](https://www.anthropic.com/research/political-even-handedness)
+  [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
 [View more](https://www.anthropic.com/search?topic=red-teaming)
 

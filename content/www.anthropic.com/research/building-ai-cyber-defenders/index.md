@@ -21,11 +21,11 @@ Topics
 
 Related articles
 
-- Models
+- Frontier Red Team
 
-  Feb 17, 2026
+  Dec 2, 2026
 
-  [Introducing Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6)
+  [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

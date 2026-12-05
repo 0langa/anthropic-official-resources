@@ -66,7 +66,7 @@ If your skill doesn't appear when you ask Claude "what skills are available," ch
 - The `SKILL.md` file must be inside a named directory, not at the skills root
 - The file name must be exactly `SKILL.md` — all caps on "SKILL", lowercase "md"
 
-Run `claude --debug` to see loading errors. Look for messages mentioning your skill name. Sometimes this alone will point you straight to the problem.
+Run `claude --debug`, then open the newest log in `~/.claude/debug/` to see loading errors. Search it for your skill's directory name. Sometimes this alone will point you straight to the problem. The log doesn't list a file that breaks either requirement above, so check both yourself.
 
 ## Wrong Skill Gets Used[](https://academy.claude.com/courses/introduction-to-agent-skills/troubleshooting-skills)
 
@@ -80,7 +80,7 @@ If your personal skill is being ignored, an enterprise or higher-priority skill 
 
 For example, if there's an enterprise "code-review" skill and you also have a personal "code-review" skill, the enterprise one wins every time. Your options:
 
-1. Rename your skill to something more distinct (this is usually the easier path)
+1. Rename your skill's directory to something more distinct, because skills with the same directory name conflict. Then update `name` to match. Renaming is usually the easier path.
 2. Talk to your admin about the enterprise skill
 
 ## Plugin Skills Not Appearing[](https://academy.claude.com/courses/introduction-to-agent-skills/troubleshooting-skills)

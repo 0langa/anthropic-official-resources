@@ -2,7 +2,7 @@
 
 
 
-84 tutorials
+89 tutorials
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-oi1gl21n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqg67vsk.png)
 
@@ -20,11 +20,11 @@ Ask Claude for an interactive page that fits your work, one that can save what y
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-lala3ba3.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-d7ynyke1.png)
 
-## Choosing a Claude model for knowledge workers
+## Choosing a Claude model for work
 
 What each Claude model is for, which one to start with, and how to tell when a different model or effort level would help.
 
-·7 min](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
 
@@ -58,7 +58,9 @@ A phased implementation framework to help nonprofit admins launch, scale, and su
 
 ·4 min](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-success-guide-for-admins)
 
-[## Claude for Nonprofits: Data handling and your AI use policy
+[![](https://academy.claude.com/assets/v1/thumbnail.light-mtqdfj34.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lyje4qo2.png)
+
+## Claude for Nonprofits: Data handling and your AI use policy
 
 Get to a clear yes on AI use: answer "how does Claude handle our data?", write a one-page AI use policy leadership will sign, and invite your whole staff to the account you govern.
 
@@ -120,6 +122,14 @@ What Claude can do, how to write your first prompt, and how to set up a task wit
 
 ·5 min](https://academy.claude.com/tutorials/getting-started-with-claude)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.light-ozf89xwo.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c96saqt3.png)
+
+## Getting started with Claude for finance
+
+What Claude can do for finance teams, how to set it up with your data and templates, and how to try a first task with your team.
+
+·15 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-finance)
+
 [![](https://academy.claude.com/assets/v1/thumbnail.light-molyh3zn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dr7exrd4.png)
 
 ## Getting Started with Claude for Financial Services
@@ -127,6 +137,22 @@ What Claude can do, how to write your first prompt, and how to set up a task wit
 Introduction to Claude for Financial Services connecting professionals to key data sources through AI for market analysis and investment research.
 
 ·2 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-financial-services)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-dw21st90.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ea9qvs8c.png)
+
+## Getting started with Claude for HR
+
+What Claude can do for HR teams, how to set it up with your policies and tools, and how to try a first task with your team.
+
+·10 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-hr)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-b58iq010.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-e330h7eg.png)
+
+## Getting started with Claude for legal
+
+What Claude can do for legal teams, how to set it up with your playbook and tools, and how to try a first task with your team.
+
+·15 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-legal)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-nl47vzgi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-e9qz4tjy.png)
 
@@ -136,6 +162,14 @@ Learn what Claude for Life Sciences offers and how to access the connectors and 
 
 ·4 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-life-sciences)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.light-ibuok2ic.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mgx474r2.png)
+
+## Getting started with Claude for marketing
+
+What Claude can do for marketing teams, how to set it up with your brand and channel tools, and how to try a first task with your team.
+
+·15 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-marketing)
+
 [![](https://academy.claude.com/assets/v1/thumbnail.light-mql8m27m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hkk3syn7.png)
 
 ## Getting started with Claude for nonprofits
@@ -144,6 +178,14 @@ Learn how to access Claude's nonprofit pricing, connect to fundraising and donor
 
 ·3 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.light-feg404ev.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ee1re7wp.png)
+
+## Getting started with Claude for sales
+
+What Claude can do for sales teams, how to set it up with your CRM, email, and calendar, and how to try a first task with your team.
+
+·15 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-sales)
+
 [![](https://academy.claude.com/assets/v1/thumbnail.light-dhh4ob67.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-zr9ufl29.png)
 
 ## Getting started with connectors
@@ -151,43 +193,5 @@ Learn how to access Claude's nonprofit pricing, connect to fundraising and donor
 Learn how to supercharge Claude by connecting the tools you already use. This tutorial shows you how to set up connectors that give Claude access to your files, apps, and workflows.
 
 ·4 min](https://academy.claude.com/tutorials/getting-started-with-connectors)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-dn7gj15c.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-htmc9ng5.png)
-
-## Hire and onboard a new team member with Claude
-
-From open role to first 90 days. An operations manager has an open seat for a development associate.](https://academy.claude.com/tutorials/claude-for-nonprofits-in-action-people)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-iyu8ose6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jnwlc3r7.png)
-
-## How to build a plugin from scratch in Claude
-
-Build a Claude plugin from scratch to encode your team's workflows, institutional knowledge, and tool connections into a repeatable, shareable process.
-
-·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-fzn854ec.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-imvtyyxr.png)
-
-## How to choose between Claude's Voice Mode and Dictation
-
-Understand when to choose voice mode versus dictation while working with Claude.
-
-·6 min](https://academy.claude.com/tutorials/how-to-choose-between-voice-mode-and-dictation)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-nwtcf705.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-icztef7c.png)
-
-## How to create a skill with Claude through conversation
-
-Learn how to create Claude Skills through natural conversation by describing workflows and having Claude structure them into reusable formats.
-
-·6 min](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-gsf1x23c.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-eb5bteog.png)
-
-## How to customize plugins in Claude
-
-Customize Anthropic's pre-built plugins with your team's tools, processes, and expertise so every skill runs from your context.
-
-·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
 
 Load more

@@ -49,7 +49,7 @@ The agent skills open standard defines the core fields in the SKILL.md frontmatt
 - **name** (optional) — Identifies your skill. Defaults to the directory name. If you upload the skill to Claude.ai or the Claude API, it's required and limited to lowercase letters, numbers, and hyphens, up to 64 characters.
 - **description** (recommended) — Tells Claude when to use the skill. If you upload the skill to Claude.ai or the Claude API, it's required and capped at 1,024 characters. This is the most important field because Claude uses it for matching.
 - **allowed-tools** (optional) — Pre-approves the listed tools, so Claude can use them without asking permission while the skill is active.
-- **model** (optional) — Specifies which Claude model to use for the skill.
+- **model** (optional) — Sets the Claude model for one turn, when you start a message with `/skill-name`. When Claude runs the skill on its own, the session keeps its model. Even when you type the name, the session can keep its model. That can happen in plan mode, in auto mode, or when your organization or settings restrict models.
 
 ## Writing Effective Descriptions[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
 

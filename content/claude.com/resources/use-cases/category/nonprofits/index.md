@@ -276,12 +276,6 @@ GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearc
 
 ·Marketing·10 min](https://academy.claude.com/use-cases/analyze-campaign-performance)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-hi5bnla4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ls60okh6.png)
-
-### Analyze fundraising performance
-
-·Marketing·15 min](https://academy.claude.com/use-cases/analyze-fundraising-performance)
-
 [![](https://academy.claude.com/assets/v1/thumbnail.light-imqgawn0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mkm685zm.png)
 
 ### Build customer personas

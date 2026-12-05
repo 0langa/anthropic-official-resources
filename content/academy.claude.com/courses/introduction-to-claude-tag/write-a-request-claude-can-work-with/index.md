@@ -66,7 +66,7 @@ Next case 
 
 ## Step 3: Let Claude work[](https://academy.claude.com/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with)
 
-Claude reacts to your message and posts a short note that it's started. It keeps working without you, and if you're working in a channel, anyone in it can jump in to add context or adjust Claude's plan. Everything stays in the thread, so anyone can pick up where you left off.
+Claude reacts to your message and posts a short note that it's started. It keeps working without you, and if you're working in a channel, anyone in it can jump in to add context, adjust Claude's plan, or pick up where you left off. The exception is a task that uses your personal connectors: Claude is designed to take direction on it only from you ([lesson 3(opens in new tab)](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)).
 
 You'll see:
 

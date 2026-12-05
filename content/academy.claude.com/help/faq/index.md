@@ -26,9 +26,9 @@ That message means your Claude account isn’t attached to your organization’s
 
 ## Migrating from Skilljar
 
-### What’s happening to anthropic.skilljar.com, and when?
+### What happened to anthropic.skilljar.com?
 
-Our old course site, anthropic.skilljar.com, moves to Claude Academy in early December. After that, you won’t be able to take courses on the old site, and links to it will bring you here. You can still import your history.
+Our old course site, anthropic.skilljar.com, has moved to Claude Academy, so links to its courses now bring you here, and you can still import your history.
 
 ### How do I bring my Skilljar progress over to Claude Academy?
 
@@ -52,7 +52,7 @@ Academy learning is attached to your Claude account rather than an email address
 
 ### My company’s email domain was allowlisted for partner access on Skilljar. Is that automatically enabled on the new platform?
 
-No. If your company is in Anthropic’s partner program, keep using the partner training site, anthropic-partners.skilljar.com. The anthropic.skilljar.com closure doesn’t affect it.
+No. If your company is in Anthropic’s partner program, keep using the partner training site, anthropic-partners.skilljar.com. The anthropic.skilljar.com move doesn’t affect it.
 
 ### I have two accounts, one on anthropic.skilljar.com and one on anthropic-partners.skilljar.com. Which one migrated? Can you merge them?
 
@@ -60,7 +60,7 @@ Neither moves over on its own, and we can’t merge them. Import your anthropic.
 
 ### I earned certificates on Skilljar. Where do I find them?
 
-Once you import, each one appears on Your journey as a completion badge with its original date, and you can download or share it. You may not be able to download PDFs from the old site once it moves here in early December, so save any you want while it still opens.
+Once you import, each one appears on Your journey as a completion badge with its original date, and you can download or share it.
 
 ## Completion badges
 

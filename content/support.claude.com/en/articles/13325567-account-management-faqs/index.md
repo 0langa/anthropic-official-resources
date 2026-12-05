@@ -2,7 +2,7 @@
 
 ## How do I change my team name?
 
-Owners can update the team name on their plan by navigating to **[Organization settings > Organization](https://claude.ai/admin-settings/organization)** and clicking "Update" under the current team name. Type in a new name and click "Save."
+Owners can update the team name on their plan by navigating to **[Organization settings > Organization and access](https://claude.ai/admin-settings/organization)** and clicking "Update" under the current team name. Type in a new name and click "Save."
 
 ## How can I change a Team or Enterprise plan member’s name?
 
@@ -44,6 +44,6 @@ The email domain that was used to create your Team or Enterprise plan organizati
 
 Owners can remove domains by opening up the same modal and clicking the trash can icon to the right of the domain:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2053873852/1cbccea3b7067e03205f2ff8546b/CleanShot+2026-02-11+at+11_16_07%402x.png?expires=1796169600&amp;signature=88faaf5f6e88efb20131d315d8659268331339e9b5760761e52df580a0b2ea78&amp;req=diAiFcF5nolaW%2FMW1HO4zUrhF%2B2ZbwEckeFUnrkrQZjY2rKh9FRfEECWXWg%2B%0Aei66NVdrbtpsQ4HZUCU%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2053873852/1cbccea3b7067e03205f2ff8546b/CleanShot+2026-02-11+at+11_16_07%402x.png?expires=1796515200&amp;signature=ce0c50b9e173e17add77937a488944209069b065ba2bacd4c3cbf655342b04fa&amp;req=diAiFcF5nolaW%2FMW3nq%2Bgd3h0RvtKN8T3cvXLIOewIz7f1cl2dUBqVjP0oLC%0AkgIWACO9q1tFg71SThGuh%2BfYaeo%3D%0A)
 
 While the account creator must use a business email address, you can add public domains like @gmail.com, @yahoo.com, and @hotmail.com as allowed domains for other members of your organization.

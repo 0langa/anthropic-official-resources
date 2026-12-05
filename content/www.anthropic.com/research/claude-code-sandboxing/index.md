@@ -21,11 +21,11 @@ Topics
 
 Related articles
 
-- Engineering
+- Frontier Red Team
 
-  May 25, 2026
+  Dec 3, 2026
 
-  [How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude)
+  [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
 
 [View more](https://www.anthropic.com/search?topic=claude-code)
 
@@ -94,7 +94,7 @@ Our new sandboxed bash tool and Claude Code on the web offer substantial improve
 To get started with these tools:
 
 1. Run `/sandbox` in Claude and check out [our docs](https://docs.claude.com/en/docs/claude-code/sandboxing) on how to configure this sandbox.
-2. Go to [claude.com/code](http://claude.ai/redirect/website.v1.bfdf28e4-448f-41b8-b2e6-c99f810870ef/code) to try out Claude Code on the web.
+2. Go to [claude.com/code](http://claude.ai/redirect/website.v1.790eeb08-e212-4117-9315-d42449bfd6b4/code) to try out Claude Code on the web.
 
 Or, if you're building your own agents, check out our [open-sourced sandboxing code](https://github.com/anthropic-experimental/sandbox-runtime), and consider integrating it into your work. We look forward to seeing what you build.
 

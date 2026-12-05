@@ -82,14 +82,15 @@ You are extracting structured data from a Meridianmonthly project report.If the 
 
 Next jobStart over
 
-Take case r045 again. The model now has to point to a sentence that shows a risk, and the report's own words show none: "the team does not anticipate any issues with the renewal." When a report holds no sentence like that, the new prompt says what to return: `<source>none</source>`, then `null`.
+Take case r045 again. The model now has to point to a sentence that shows a risk, and the report's own words show none: "the team does not anticipate any issues with the renewal." When a report holds no sentence like that, the new prompt says what to return: `<source>none</source>`, then the JSON object with `null` for `top_risk`.
 
-Your code has one new job too. Since the quote now comes first in the response, the whole text is no longer valid JSON, and `json.loads` on it fails. Parse only what follows the closing `</source>` tag.
+Your code has one new job too. Since the quote now comes first in the response, the whole text is no longer valid JSON, and `json.loads` on it fails. Parse only what follows the closing `</source>` tag. A model may wrap that JSON in a code block, so keep only the text from the first `{` to the last `}`.
 
 python
 
 ```
-answer = json.loads(text.split("</source>")[-1])
+tail = text.split("</source>")[-1]
+answer = json.loads(tail[tail.index("{"):tail.rindex("}") + 1])
 ```
 
 ## Rerun all 50 cases on all three models[](https://academy.claude.com/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model)

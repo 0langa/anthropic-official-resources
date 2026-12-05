@@ -6,6 +6,8 @@ Claude Tag (beta) brings Claude into your team's Slack workspace. Learn where to
 
 [Start course](https://academy.claude.com/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fintroduction-to-claude-tag)
 
+![](https://academy.claude.com/assets/v1/thumbnail.light-o28vjjo6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-l8qozo4m.png)
+
 11 lessons · 1 quizIntroduction to Claude Tag
 
 What you’ll learnBy the end of this course, you’ll be able to

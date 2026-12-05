@@ -41,7 +41,7 @@ This course covers the technical implementation of MCP servers and clients, from
 
 Learn the advanced features that make MCP servers more powerful. Covers sampling to offload AI costs to clients, implementing progress notifications for better UX, and using roots to safely handle file access.
 
-![](https://academy.claude.com/assets/media/5bdcc9418bd07c5514ede460169762602818f352a497bb5389d5e08a1907e376.webp)![](https://academy.claude.com/assets/media/f9b2a456fc8a67e74c926b9657c97e15a9b36d6a1f50676256d0d75e919ca6ce.webp)![](https://academy.claude.com/assets/media/561a207951198432f78adb5e96d75fd561580e6137f029938708744b0d2f38ff.webp)
+![](https://academy.claude.com/assets/media/5bdcc9418bd07c5514ede460169762602818f352a497bb5389d5e08a1907e376.webp)![](https://academy.claude.com/assets/media/f9b2a456fc8a67e74c926b9657c97e15a9b36d6a1f50676256d0d75e919ca6ce.webp)
 
 ### Transports and communication
 

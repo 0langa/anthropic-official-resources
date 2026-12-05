@@ -662,7 +662,7 @@ Because batch tools are your own custom definitions, they stack cleanly with the
 
 ## **The advisor tool (beta)**
 
-The [advisor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool) pairs an executor model with a higher-intelligence advisor model that the executor can consult mid-generation for strategic guidance. The executor runs the loop and when it hits something that needs deeper reasoning, it calls the advisor, receives a plan or course correction, and continues. This happens server-side inside a single request, no extra round trips on your side.
+The [advisor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool) [pairs an executor model with a higher-intelligence advisor model](https://claude.com/resources/articles/the-advisor-strategy) that the executor can consult mid-generation for strategic guidance. The executor runs the loop and when it hits something that needs deeper reasoning, it calls the advisor, receives a plan or course correction, and continues. This happens server-side inside a single request, no extra round trips on your side.
 
 For computer use specifically, this pattern is most useful on long-horizon tasks where most turns are mechanical clicking but occasional planning moments (choosing which tab to open, recovering from an unexpected modal, deciding whether to abandon a strategy) benefit from Opus-level reasoning. You get close to advisor-solo quality while the bulk of token generation happens at executor rates.
 

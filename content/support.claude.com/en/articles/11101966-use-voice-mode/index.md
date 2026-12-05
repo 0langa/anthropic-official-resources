@@ -24,7 +24,7 @@ Voice mode transforms how you interact with Claude by:
 
 2. Tap the sound wave symbol in the lower right corner of the chat window to activate voice mode:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042358620/1bf2311353615c1c494da1312a17/124b93a8-0a9b-4c84-9d1f-ede6ca3498dd?expires=1796256000&amp;signature=34edcdbddf48251beb3ba4f4fdaf381703730f44ee9545b78fd5f0e022d50b9c&amp;req=diAjFMp7lYddWfMW3nq%2BgVqEjrDZ2%2FIqV5Dr7xpnfP0RxxlxLf9YegBxLj9k%0AGg4YnkbYxgj%2B79TUef3fbCtRqic%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042358620/1bf2311353615c1c494da1312a17/124b93a8-0a9b-4c84-9d1f-ede6ca3498dd?expires=1796480100&amp;signature=a8ce9f2ae8777db7b059a200d2d1d4d84735217bfaa73b636fa16f351fd65884&amp;req=diAjFMp7lYddWfMW1HO4zZyGr8h2s1cRF6uXnTLMvvDwJcg6E5JVrMFzXqvz%0AwgQT%0A)
 
 3. Start talking and see your prompt automatically populate in the chat input.
 
@@ -32,15 +32,13 @@ Voice mode transforms how you interact with Claude by:
 
 5. Claude will remain in voice mode until you click the “Stop” button in the lower right corner of the chat window:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352060/162f9e61f7fbeb689201dfc1cac1/6a7fafb2-31df-43be-a43f-0059d735e3c4?expires=1796256000&amp;signature=a74d25d6781ace06ff82fd768e7141d0dc31ef78f5aa99f0904bb55df3b76c91&amp;req=diAjFMp7n4FZWfMW3nq%2BgcPTdC%2BRfpLChG5q1qMmRNsQMfzIJM%2B9kZbFxOGI%0AcsH871oedMZvS%2Bjxg5KU1nG0pm8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352060/162f9e61f7fbeb689201dfc1cac1/6a7fafb2-31df-43be-a43f-0059d735e3c4?expires=1796480100&amp;signature=15aab4c4edf20ab3e1bdbe331cbbd7004fd467fcd4a6e2a88ba428cec36cef55&amp;req=diAjFMp7n4FZWfMW1HO4zU6VRPvOQLxoxNdRzYWrfF5m3q8e%2B%2BpRO6ViNvC%2B%0AWNG0fmSomx7oAQHVBc0%3D%0A)
 
 ### On mobile (iOS and Android)
 
 1. Open the Claude app on your device.
 
-2. Tap the voice mode icon (sound wave symbol next to the microphone icon) in the text input field:
-
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042359690/68879db64559ecf87991f73ce058/671ff972-9e08-4686-bc04-955dab4b2de3?expires=1796256000&amp;signature=013b0b08d9ec76384f26d4b5e50d21757f02b7551ee694769165430242f56cc9&amp;req=diAjFMp7lIdWWfMW3nq%2BgbSmcSbR3GQilNkUGEAmwhJ2Za0QtJ3is0zO%2F466%0AfX57q0xCzrYDJU%2BXAB49rYW1jKs%3D%0A)
+2. Tap the voice mode icon (sound wave symbol next to the microphone icon) in the text input field.
 
 3. Choose a voice to personalize your experience.
 
@@ -76,15 +74,13 @@ To change the voice later:
 
 - **On the web and desktop:** Go to **Settings > Capabilities** and scroll down to **Voice settings**. If **Voice** isn't there, go to **Settings > General** instead. Select your preferred voice from the options. You’ll hear a preview when you click each option; click it again to stop the preview.
 
-- **On mobile:** Click the settings button in the bottom left corner while chatting with Claude in voice mode, then tap your preferred voice and pace:
-
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352063/25eca25bcfd573ecab30dd53158c/074454a6-fa5a-4c49-8b19-02d434b4ca50?expires=1796256000&amp;signature=88d42c30f9587729151557fe3d27da57f31c6d51658653579dd69a23ca378963&amp;req=diAjFMp7n4FZWvMW3nq%2Bgb4g782fZJTDM47wZcbnIM0cUsxHfSwubfW2SHyA%0Aed4RpmIvdQK5MzGLdMZ%2Fl9pK5lY%3D%0A)
+- **On mobile:** While in voice mode, tap the gear in the top right corner (on iPhone, it's at the bottom left in some chats). Then choose your preferred voice and speed.
 
 ## Choose a model
 
 Voice mode can use the same Claude models you use in text chat, so it can keep up with harder questions, not just quick ones. The models available to you in voice mode follow your plan. When you turn on voice mode, it starts with the model you last used in text chat (for example, Sonnet, Opus, Haiku) and will automatically switch to the latest generation of that model.
 
-Tap or click on the model selector when you're in voice mode to switch models during a conversation. You’ll choose a model without picking a specific generation.
+Tap or click on the model selector when you're in voice mode to switch models during a conversation. You’ll choose a model without picking a specific generation. Voice mode can use a different effort level from the one you picked in text chat. If effort appears in the model selector while you're in voice mode, you can change it there.
 
 **Note:** Claude Fable is not currently available in voice mode.
 

@@ -1,4 +1,4 @@
-Dec 3, 2026 — 11:30 AM – 12:00 PM PT
+On demand
 
 # Engineers, agents, and Black Friday: what Shopify learned at peak
 
@@ -8,7 +8,7 @@ Every Black Friday, millions of merchants run their biggest weekend on Shopify. 
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 ## Featured speakers
 

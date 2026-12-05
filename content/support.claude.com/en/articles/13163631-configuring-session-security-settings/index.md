@@ -18,7 +18,7 @@ Session duration controls allow Enterprise and Console Admins to set a maximum s
 
 5. Confirm your selection by clicking “Enable.”
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1888469436/1725e63ea1a2615948faecf4ec73/9bd276a1-7329-414d-87a1-d04dac93fff7?expires=1796169600&amp;signature=d192d4a67182f87fd7176571b901999b7d552c1569fa556e593384785ab576d9&amp;req=dSgvHs14lIVcX%2FMW1HO4zQNx6uQmRVNWg%2F6XaftFnjzLK048Ap1taHY6C8%2F6%0AC55vfZt4HkIHJRLz%2BJE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1888469436/1725e63ea1a2615948faecf4ec73/9bd276a1-7329-414d-87a1-d04dac93fff7?expires=1796481000&amp;signature=02774f2bc3ff04e88283ed19d54e6757e7b5e57ef9806dcc42d4486e0061a88f&amp;req=dSgvHs14lIVcX%2FMW1HO4zQNx6uQjS1tQg%2F6XaftFnjxUW3xe0Sm0jDNpkl7G%0AZnE%2FfQBzrlIHQZzvUk0%3D%0A)
 
 ### For Console Admins
 
@@ -32,7 +32,7 @@ Session duration controls allow Enterprise and Console Admins to set a maximum s
 
 5. Confirm your selection by clicking “Enable.”
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1888469435/7a766bbe02e61c7d8f05deb5b8f0/b0bda400-47c6-43dd-9907-131ebe180b36?expires=1796169600&amp;signature=7d38fa13621301b166931d97b33e45264cbd5191ab882ecb078472aa108c1197&amp;req=dSgvHs14lIVcXPMW1HO4zWzx2b83IXYnXZ5D7eVpMtdb0lgVhRjn7UQgEP70%0Ajd%2BNmB03UgwDFUilmhg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1888469435/7a766bbe02e61c7d8f05deb5b8f0/b0bda400-47c6-43dd-9907-131ebe180b36?expires=1796481000&amp;signature=93a6ac25e4cec86c78c89a2eef18aec293f0048ef42fb687c654b2bd96803834&amp;req=dSgvHs14lIVcXPMW1HO4zWzx2b8yL34hXZ5D7eVpMtdJ5VlaNyMJxqkZDsBE%0AXVgJv8ZI%2BnnzUtuA1vQ%3D%0A)
 
 ### What happens after enabling shortened session length?
 
@@ -50,7 +50,7 @@ You can change the session duration at any time by selecting a new value from th
 
 - Sessions scheduled to expire beyond the new duration will have their expiration shortened accordingly.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1888469437/46ac5bc55484ca01556d87a5ade7/b01a7651-ad65-4b32-93ff-16dbc9ca97c0?expires=1796169600&amp;signature=0ff2cc70cd042e2e358da17f3ee2742cf2b20cb715230e8ae6e557dacab9c86b&amp;req=dSgvHs14lIVcXvMW1HO4zZ7mW86a4TClA00cbyPOLDWx%2FFIOrNooFLfyddm9%0Ap6id4VHlN8x0rKRp%2FNA%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1888469437/46ac5bc55484ca01556d87a5ade7/b01a7651-ad65-4b32-93ff-16dbc9ca97c0?expires=1796481000&amp;signature=87761fbb328b4a8abb8b9476dca16184cd806ee49668f4041770461407cc27a0&amp;req=dSgvHs14lIVcXvMW1HO4zZ7mW86f7zijA00cbyPOLDVOoB8FyFubAAnYJm1D%0A9R9cFG%2FQaY4a%2BHRU1Ao%3D%0A)
 
 ## Disabling session length settings
 

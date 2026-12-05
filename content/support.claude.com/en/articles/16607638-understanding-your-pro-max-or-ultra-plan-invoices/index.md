@@ -40,7 +40,7 @@ You can also open any invoice from your account:
 
 **Amount due.** The invoice total minus any applied balance. This is what your payment method was charged.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2629072970/c514f489b65072ccad08e803864f/e8c7a7de-905f-4a40-815f-c9c66edcdbf6?expires=1796168700&amp;signature=f58b44359f459a7f78194d81032fd53939464d057c34f9c6848d4b0138881454&amp;req=diYlH8l5n4hYWfMW1HO4zdWraRc%2B6FwZPZYKVlMiWEWF2sHRkBxsusNDJ8e%2B%0Ak43fIXz1cuoro6%2BbSkM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2629072970/c514f489b65072ccad08e803864f/e8c7a7de-905f-4a40-815f-c9c66edcdbf6?expires=1796480100&amp;signature=d8f7a8f9392a4be6326225bb1dbbe3874f11fddcef65c0952d109d8866c01b28&amp;req=diYlH8l5n4hYWfMW1HO4zdWraRc75lQfPZYKVlMiWEU%2FbKqGjxp1e5sX2vqf%0AiPI%2B2%2B8jgqTIVLKiTUs%3D%0A)
 
 ## Billing details on your invoice
 

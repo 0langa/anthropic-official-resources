@@ -53,11 +53,13 @@ The events always arrive in a predictable order: `messageStart`, multiple `conte
 
 ## Extracting the Text[](https://academy.claude.com/courses/claude-with-amazon-bedrock/streaming)
 
-To get just the generated text from each chunk, filter for `contentBlockDelta` events and extract the text:
+To get just the generated text from each chunk, filter for `contentBlockDelta` events and extract the text. You can read a stream only once, so make a new request first:
 
 python
 
 ```
+response = client.converse_stream(messages=messages, modelId=model_id)
+
 text = ""
 for event in response["stream"]:
     if "contentBlockDelta" in event:

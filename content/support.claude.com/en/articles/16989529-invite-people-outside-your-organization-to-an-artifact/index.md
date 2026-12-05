@@ -1,6 +1,6 @@
 # Share artifacts
 
-Updated over a week ago
+Updated this week
 
 Copy for LLM
 
@@ -34,7 +34,7 @@ Legacy artifacts show "Publish" or "Share & copy link" instead of "Share." To sh
 
 ### Choose an access level
 
-<table><tbody><tr><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Access</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>What people can do</b></p></div></td></tr><tr><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Can view</b></p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Open the artifact and read its comments.</p></div></td></tr><tr><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Commenter</b></p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Everything in <b>Can view</b>, plus add comments and download any files the artifact offers.</p></div></td></tr><tr><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Can edit</b></p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Everything in <b>Commenter</b>, plus make changes.</p></div></td></tr></tbody></table>
+<table><tbody><tr><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Access</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>What people can do</b></p></div></td></tr><tr><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Viewer</b></p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Open the artifact and read its comments.</p></div></td></tr><tr><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Commenter</b></p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Everything in <b>Viewer</b>, plus add comments and download any files the artifact offers.</p></div></td></tr><tr><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Editor</b></p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Everything in <b>Commenter</b>, plus make changes.</p></div></td></tr></tbody></table>
 
 ---
 
@@ -46,8 +46,8 @@ You can invite specific people by email to access an artifact. They sign in to C
 
 ### Before you invite someone
 
-- **Who can invite:** The artifact's owner. On Team and Enterprise plans, anyone who can edit the artifact can also invite people, including people invited from outside your organization. The owner is notified of any sharing changes someone else makes.
-- **Team and Enterprise plans:** **Email invitations outside your organization** needs to be on in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. It's on by default on Team plans and off on Enterprise plans. If you don't see the option, ask an Owner or Primary Owner.
+- **Who can invite:** The artifact's owner. On Team and Enterprise plans, anyone who can edit the artifact can also invite people, including people invited from outside your organization. The owner is notified when someone else invites a person or changes an invited person's access.
+- **Team and Enterprise plans:** **Email invitations outside your organization** needs to be on in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. It's on by default on Team plans and off on Enterprise plans. If you don't see the option, ask an Owner or Primary Owner. On Enterprise plans, an Owner can turn on **Email invitations within your parent organization** instead, to allow invitations only to colleagues in your company's other organizations.
 - **The invitee needs a Claude account** with the email address you invited. If they don't have one, they need to create one with that address before they can open the artifact. Claude doesn't tell you whether or not they have an account.
 - **Some artifacts can't be shared this way.** The "Share" menu tells you when this applies:
 
@@ -59,16 +59,33 @@ You can invite specific people by email to access an artifact. They sign in to C
 1. Open the artifact and click "Share."
 2. In the field at the top of the **Share** menu (**Add people**, or **Invite people by email** on Pro, Max, and Ultra plans), type the person's email address.
 3. Select the **Invite** option that shows their address.
-4. Under **Their access**, choose "Can view," "Commenter," or "Can edit."
+4. Under **Their access**, choose "Viewer," "Commenter," or "Editor."
 5. Click "Invite."
 
 On Team and Enterprise plans, if you type the address of someone in your organization, they're added to the artifact directly instead of getting an invitation.
 
+### Invite a colleague in another organization
+
+Available in beta on Enterprise plans.
+
+If your company has more than one organization under the same parent organization, an Owner can let you invite colleagues in the others, even when **Email invitations outside your organization** is off. If the steps here don't work, ask your admin whether **Email invitations within your parent organization** is on.
+
+Follow the steps in **[Send an invitation](https://support.claude.com/en/articles/9547008-share-artifacts)**, with two differences:
+
+- **Type the full address.** Colleagues in other organizations aren't suggested as you type. Use their work email address, at a domain your company has verified.
+- **Check the label.** When only this setting allows invitations, the **Invite** option reads "Within your parent organization" for an address at a domain your company has verified. Any other address is refused: "Your organization only allows inviting people with an email address at your company. Check the address, or ask your admin."
+
+**What your colleague does**
+
+They follow **[Open an artifact you were invited to](https://support.claude.com/en/articles/9547008-share-artifacts)**, signed in with the address you invited. They also need to be signed in to an organization under the same parent organization. If they belong to more than one organization, or also have a personal account, they switch to the right one first. Otherwise they see "This invitation isn't available" or "Page not found."
+
+Your colleague counts as someone invited from outside your organization in every other way, including the limit of 50 people per artifact. At any access level, they can duplicate most artifacts into their own organization, and removing their access doesn't remove that copy. See **[What people you invite can do](https://support.claude.com/en/articles/9547008-share-artifacts)**. To comment, edit, or open a doc or sheet, they need **Artifacts** turned on in their own organization.
+
 ### What people you invite can do
 
-People you invite from outside your organization with "Can edit" access can invite others, the same as people in your organization who can edit the artifact. The artifact’s owner is notified of any sharing changes. Parts of the artifact that use Claude or your connectors don't work for them. Docs are different: people you invite to a doc can ask their own Claude to work on it. Learn more about **[how people you invite can use Claude in a doc](https://support.claude.com/en/articles/16923645)**. People with "Can edit" access can't delete the artifact, and they can upload only images and videos to it.
+People you invite from outside your organization with "Editor" access can invite others, the same as people in your organization who can edit the artifact. The artifact’s owner is notified when someone else invites a person or changes an invited person's access. Parts of the artifact that use Claude or your connectors don't work for them. Docs are different: people you invite to a doc can ask their own Claude to work on it. Learn more about **[how people you invite can use Claude in a doc](https://support.claude.com/en/articles/16923645)**. People with "Editor" access can't delete the artifact, and they can upload only images and videos to it.
 
-People you invite with “Commenter” or "Can edit" access can comment, but they can't mention people, and they don’t get email notifications about comments. They can’t ask Claude in a comment, except in a doc, where people with "Can edit" access can. They can't comment on a sheet, or on any artifact that's also shared with "Anyone with the link."
+People you invite with “Commenter” or "Editor" access can comment, but they can't mention people, and they don’t get email notifications about comments. They can’t ask Claude in a comment, except in a doc, where people with "Editor" access can. They can't comment on a sheet, or on any artifact that's also shared with "Anyone with the link."
 
 ### Manage people you've invited
 
@@ -82,7 +99,7 @@ If someone didn't get an invitation email because they didn't have a Claude acco
 - **If you change who can open the artifact to "Only you":** On Team and Enterprise plans, everyone you invited from outside your organization loses access, and their invitations are removed. On Pro, Max, and Ultra plans, people you invited keep their access.
 - **If you delete the artifact:** Everyone you invited loses access.
 - **If the person who sent an invitation leaves your organization or loses edit access:** Their pending invitations stop working. People who already accepted keep access until someone removes them.
-- **If an owner turns off email invitations:** People you invited can't open the artifact until the setting is turned back on. Accepted invitations aren't deleted, and pending ones still expire 30 days after they were sent.
+- **If an owner turns off email invitations:** People you invited can't open the artifact until the setting is turned back on. Accepted invitations aren't deleted, and pending ones still expire 30 days after they were sent. Colleagues you invited at a domain your company has verified keep access while they're signed in to another organization under your parent organization and **Email invitations within your parent organization** is on.
 
 ### Limits
 
@@ -152,7 +169,7 @@ Legacy artifacts show "Publish" (Free, Pro, Max, and Ultra plans) or "Share & co
 2. Click "Publish."
 3. Copy the public link and send it.
 
-Publishing adds the artifact to **[Artifacts](https://claude.ai/artifacts)** in your sidebar, so you can find it again outside the original chat.
+Publishing adds the artifact to Artifacts (**[claude.ai/artifacts](https://claude.ai/artifacts)**), so you can find it again outside the original chat.
 
 **Who can open a published chat artifact:**
 
@@ -203,7 +220,7 @@ Disappointed ReactionNeutral ReactionSmiley Reaction
 ## Related Articles
 
 - [Use live artifacts in Claude Cowork](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
-- [Share a chat with specific people](https://support.claude.com/en/articles/16762496-share-a-chat-with-specific-people)
 - [Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)
 - [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+- [Get started with Claude Data](https://support.claude.com/en/articles/17454700-get-started-with-claude-data)
 - [Install an artifact as an app](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)

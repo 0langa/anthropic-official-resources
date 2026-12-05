@@ -106,9 +106,9 @@ Some ideas worth scheduling:
 
 So far we've covered tasks you start at your desk and tasks Claude runs on a schedule. The third case is work you start while you're nowhere near your computer.
 
-Cowork also works on the web and in the Claude mobile app: start a task from your phone, check on it from any browser, and pick up the deliverable at your desk. A task started this way runs remotely rather than on your computer, so there's nothing to leave on or keep awake.
+Cowork also works on the web and in the Claude mobile app: start a task from your phone, check on it from any browser, and pick up the deliverable at your desk. A task started this way runs remotely rather than on your computer, so it keeps going when your computer is off.
 
-Two things to know before you rely on it. First, a task you start from the web or your phone reaches your connectors, not the folders on your computer — if a task needs files that live only on your machine, start it from the desktop app. Second, a task stays where it started — to change where the work happens, start a new one.
+Two things to know before you rely on it. First, if a task needs files that live only on your machine, start it from the desktop app, and keep the computer awake and the app open so Claude can reach them. Second, opening a remote task in the desktop app doesn't move it to your computer. It still runs remotely.
 
 Examples:
 
