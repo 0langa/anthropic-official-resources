@@ -4,7 +4,9 @@
 
 7 tutorials
 
-[## One request, a workflow, or an agent
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
+
+## One request, a workflow, or an agent
 
 Test the simplest option first to choose whether your feature on Claude needs a single request, a workflow, or an agent.
 
@@ -34,7 +36,9 @@ Reach Claude through Google Cloud's Agent Platform from Claude Code, Claude Desk
 
 ·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)
 
-[## Stream Claude's replies into your app
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)
+
+## Stream Claude's replies into your app
 
 Stream Claude's replies from the Messages API so your users can start reading while Claude is still writing.
 
@@ -48,7 +52,9 @@ See what Claude Managed Agents lets you build, to decide if it fits your project
 
 ·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
 
-[## Write a prompt your app can ship
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-np36c4rh.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-np36c4rh.png)
+
+## Write a prompt your app can ship
 
 Give Claude the details your prompt is missing, so it can write a reply your app can use.
 

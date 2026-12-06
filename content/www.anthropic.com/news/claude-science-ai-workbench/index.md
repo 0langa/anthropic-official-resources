@@ -42,7 +42,7 @@ Claude Science brings these fragmented tools into a single research environment 
 
 Users interact with a generalist coordinating agent, and Claude Science’s life sciences plugin includes analysis skills and tools for genomics, single-cell, proteomics, structural biology, cheminformatics, and more. These agents can spin up others and engage with specialist agents created by users. And a reviewer agent checks citations and calculations, flagging and correcting errors.
 
-We are releasing Claude Science today in beta for Claude Pro, Max, Team, and Enterprise users, and will continue to refine the platform as we collect feedback from users.
+We are releasing Claude Science today in beta for Claude Pro, Max, Ultra, Team, and Enterprise users, and will continue to refine the platform as we collect feedback from users.
 
 ## How it works
 

@@ -1,4 +1,4 @@
-# Choosing a Claude model for knowledge workers
+# Choosing a Claude model for work
 
 What each Claude model is for, which one to start with, and how to tell when a different model or effort level would help.
 
@@ -12,10 +12,10 @@ Checklist: lists four learning objectives for the tutorial, each linking to its 
 
 What you’ll learn
 
-- [Learn what the four models are](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
-- [Understand where to start, and how to adjust from there](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
-- [See how the models may look in practice](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
-- [Test the models on your own work](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+- [Learn what the four models are](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
+- [Understand where to start, and how to adjust from there](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
+- [See how the models may look in practice](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
+- [Test the models on your own work](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Claude comes in four models: Fable, Opus, Sonnet, and Haiku. They differ in capability, speed, and how much of your usage limit they use.
 
@@ -27,7 +27,7 @@ For most knowledge work, we recommend starting with Opus. From there, you can ad
 
 Which models you have and how high your limit is both depend on your [Claude account plan(opens in new tab)](https://claude.com/pricing). Free includes Haiku and Sonnet. Paid plans add Opus and more headroom. How you get Fable depends on [your plan(opens in new tab)](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan): on some it runs on usage credits. At work, your admin can also set which models appear in your menu.
 
-## 1. Meet the four models[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+## 1. Meet the four models[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 The four models are listed in the order you see them in the model menu.
 
@@ -91,22 +91,22 @@ Excels at
 Good to know
 :   Haiku isn't as effective for complex work, and isn't recommended as a default.
 
-## 2. When to adjust the model or effort[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+## 2. When to adjust the model or effort[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
-### Where to start[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+### Where to start[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 **Claude Opus is the default model** on Pro, Max, Ultra, and Team plans. **For most coding and knowledge work, we recommend starting with Opus,** then moving up or down based on the scope and complexity of your work, and how much cost and speed matter to you.
 
 Some plans and organizations start you on Sonnet. If that's your default, start there. The same approach applies: raise effort first, then switch to a more capable model if the result still falls short.
 
-### What you can adjust[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+### What you can adjust[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 After using the default, you may notice it isn't quite right for some of your work. Claude's results may **miss the mark**, like missed instructions, unfinished work, or quality below what you need. Or you may be **getting more than you need**, like longer waits, longer answers, or extra work you didn't request. In both cases, you can adjust two settings, both in the model menu, next to the send button.
 
 - **Model:** the model you choose determines the level of capability you are working with. You can switch up to a larger model (like Opus or Fable), or down to a less capable one (like Sonnet).
 - **Effort:** effort is a signal of how hard you want that model to work. Raise it, and Claude thinks longer, makes more tool calls, and checks more of its work before answering. Lower it, and Claude takes a quicker, more direct pass and comes back sooner. [Learn more about effort(opens in new tab)](https://academy.claude.com/tutorials/how-to-select-the-right-effort-setting-for-claude-cowork-and-chat).
 
-### How to adjust[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+### How to adjust[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Start at the default, and see what comes back. If a result isn't right, first check that your prompt and files gave Claude what it needed. From there, change one setting at a time, starting with effort, so you can tell what made the difference. Which change to make depends on what you notice:
 
@@ -132,7 +132,7 @@ Illustrative
 
 **Try a less capable model** if results stay at the quality you need after you've lowered effort, and you still want quicker responses. Compare the results before you rely on it.
 
-### How these settings affect your usage[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+### How these settings affect your usage[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Your usage is counted in tokens, which are small units of text Claude processes. Everything Claude does (reading your prompt, processing files, thinking, writing responses) is measured that way and draws from your usage limit. Both settings affect how fast you use it.
 
@@ -155,13 +155,13 @@ Illustrative
 
 **If you want to use less of your limit, lower effort first.** Switching to a less capable model changes both cost and capability. Lowering effort changes cost while keeping the model's judgment and reasoning intact.
 
-## 3. What this looks like in practice[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+## 3. What this looks like in practice[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 We recommend choosing the model that fits how you usually work. For most coding and knowledge work, that starts with Opus. If Opus easily handles everything you give it, Sonnet may also be a great fit. If your hardest projects still fall short after you raise effort on Opus, try the same task on Fable and compare the results.
 
 The work itself can give you an early sense. This illustration asks two questions, **how long the work would take you without AI** and **how clear the correct output is**. Longer projects and less clear outputs are where a more capable model tends to help most. Still, other factors also matter, like the stakes of your work, how easily you yourself could verify it, or how quickly you need a response.
 
-### How would you describe the work?[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+### How would you describe the work?[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Move the sliders to describe the kind of work you usually do, and see where it may fall.
 
@@ -190,7 +190,7 @@ FableOpusSonnetHaiku
 
 This picture is an illustration to explore. The best way to tell whether a model suits your work is to try it, then look closely at what comes back. Check whether Claude followed your instructions, finished the work, and reached the quality you need. To learn more ways to practice discernment, read [How people check Claude's work(opens in new tab)](https://academy.claude.com/tutorials/discernment-toolkit).
 
-## Try it out on your own work[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+## Try it out on your own work[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Pick two tasks you've done recently, one bounded and one long, multi-step job. Run both on Opus and on Sonnet, and compare what it took to finish each one.
 
@@ -209,13 +209,13 @@ Summarize the attached report in five bullet points, then flag the one claim in 
 
 Open in Claude
 
-## Choosing models over time[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+## Choosing models over time[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 Claude is always evolving, and so are the types of problems you can hand it. Each new model brings its own strengths, so the tasks worth giving Claude grow and shift with every release. When a new model comes out, try out more ambitious tasks that may have hit a ceiling in the past.
 
 Whenever there is a new model, including a newer version of the one you already use, revisit the tasks you have been doing. See if you can get the same results with the more capable model at a lower effort, which might make those tasks cheaper. Spend a few minutes running your go-to tasks across models.
 
-## Learn more[](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+## Learn more[](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 - [**How to select the right effort setting in Claude**(opens in new tab)](https://academy.claude.com/tutorials/how-to-select-the-right-effort-setting-for-claude-cowork-and-chat): how effort settings work in claude.ai and why adjusting effort on a frontier model often costs less per task than switching to a cheaper model.
 - [**Choosing the right effort level in Claude Code**(opens in new tab)](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code): the same setting in Claude Code, with `/effort`, the settings that control it, and a worked example.

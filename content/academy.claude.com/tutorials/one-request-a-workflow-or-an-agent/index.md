@@ -4,6 +4,8 @@ Test the simplest option first to choose whether your feature on Claude needs a 
 
 10 minClaude Platform
 
+![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
+
 Say your product gets support tickets, and you want Claude to write a reply to each one. Before you build anything, choose how much to build. A bigger build often gets better results, but it also tends to cost more and keep your customers waiting longer.
 
 **You can send a single request, run a workflow of several requests in an order your code sets, or use an agent that picks its own steps.** Start with the simplest, and move to the next one only when a test shows the simpler one falls short.

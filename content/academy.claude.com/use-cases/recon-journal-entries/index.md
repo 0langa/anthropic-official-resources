@@ -238,7 +238,7 @@ FinanceStreamline finance and accounting workflows, from journal entries and rec
 
 [Open in Claude](https://claude.ai/new?surface=cowork&q=%2Freconciliation)
 
-Show all 7 skills
+Show all 5 skills
 
 ### Connect your tools[](https://academy.claude.com/use-cases/recon-journal-entries)
 

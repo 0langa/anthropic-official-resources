@@ -126,4 +126,4 @@ Accelerate your enterprise AI transformation with lessons from retailers already
 
 Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-retail)
 
-View more
+[View more](https://claude.com/resources/guides?page=2)

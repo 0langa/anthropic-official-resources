@@ -12,6 +12,14 @@ Claude can now work alongside you in your browser, in your context, on your actu
 
 Embedded media: https://www.youtube-nocookie.com/embed/IypXvHej9eY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
+Claude in Chrome brings AI where you're already working
+
+Claude for Chrome brings the power of Sonnet 4.5, our state-of-the-art model for computer use, directly to your browser. In this example, Claude is helping with a home renovation. It will organize your renovation budget, which is currently spread across a planning doc and several contractor email exchanges.
+
+Once prompted, Claude gets to work to collect the right context. In this case, finding all the relevant emails and receipts you've requested. Claude uses what it learns and actively works with your spreadsheet, tracking down the missing numbers and updating your budget in real time. Finally, Claude makes it easy for you to share your plans with your partner by drafting an email for you. But don't worry, you're still in control of the final edits before you send that email.
+
+We took many steps to build this product with safety and security at its core. For example, you control what actions Claude can take through granular permissions. We've also implemented protection against prompt injection attacks and added restrictions around what websites Claude can use. And it always asks before taking sensitive actions like making purchases. Bring Claude to your browser today.
+
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=IypXvHej9eY)
 
 Claude in Chrome is available for paid plan users on the Chrome web browser.
@@ -135,3 +143,15 @@ For safety, Claude cannot access certain types of high-risk websites. See [Use C
 Claude in your browser represents an early step in our work on AI that can handle increasingly complex workflows and work seamlessly where you do. Try our [interactive demo(opens in new tab)](https://claude.ai/chrome/installed) to build confidence before working with real tasks.
 
 Was this helpful?
+
+
+## Video transcript
+
+# Claude in Chrome brings AI where you're already working
+
+Claude for Chrome brings the power of Sonnet 4.5, our state-of-the-art model for computer use, directly to your browser. In this example, Claude is helping with a home renovation. It will organize your renovation budget, which is currently spread across a planning doc and several contractor email exchanges.
+
+Once prompted, Claude gets to work to collect the right context. In this case, finding all the relevant emails and receipts you've requested. Claude uses what it learns and actively works with your spreadsheet, tracking down the missing numbers and updating your budget in real time. Finally, Claude makes it easy for you to share your plans with your partner by drafting an email for you. But don't worry, you're still in control of the final edits before you send that email.
+
+We took many steps to build this product with safety and security at its core. For example, you control what actions Claude can take through granular permissions. We've also implemented protection against prompt injection attacks and added restrictions around what websites Claude can use. And it always asks before taking sensitive actions like making purchases. Bring Claude to your browser today.
+

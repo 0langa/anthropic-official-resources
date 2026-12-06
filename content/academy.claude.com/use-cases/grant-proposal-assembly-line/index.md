@@ -10,6 +10,24 @@ Create a map of where your records are kept and a voice guide, then follow a non
 
 Embedded media: https://www.youtube-nocookie.com/embed/uNXfAXK7e28?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
+From open call to award letter
+
+This is Nadia. She runs operations at Cedar Row Youth Club. The club has no fundraising staff, so grants land on her desk. Two grant calls are open this month, and she only has time to apply for one.
+
+Claude uses the funder and grant research skill, which has it check every rule against the club's own records. Nadia has memory turned on, so Claude already knows where Cedar Row keeps its files. It pulls the budget, the board minutes, and the program overview from Google Drive. The Wrenfield call looks like a fit on all four rules. The bigger one from Pellwood needs a university partner Cedar Row doesn't have.
+
+Nadia goes with Wrenfield and asks Claude to help write the letter of inquiry. She asks for $40,000 for Learning Club, the club's after-school program. Claude uses the grant proposal writing skill. It builds on what the club has already written and never fills a gap with something that sounds right. It starts from last year's proposal in Drive and the reading result in Airtable.
+
+One number isn't in the files, though: how many children the club expects to serve next year. So Claude asks instead of just guessing. Nadia picks a rough number, and Claude writes the letter as a doc she can edit. Every answer fits inside the funder's 200-word limit. The results come from the club's own record in Airtable. Claude also lists what the funder still needs, and one document is missing. So Nadia submits the letter herself.
+
+A few months later, the award letter arrives. Nadia opens a new chat and asks what Cedar Row owes Wrenfield and when. She drags in the award letter and sends it. Claude uses the grant reporting skill, which plans what a new grant requires. Because memory is on, Claude remembers what Nadia applied for. It turns the letter into a plan: what's due and when. A signed agreement in January, then an interim report and a final report. It saves the award terms to memory too, so later chats can start from them.
+
+Nadia asks Claude to put those dates on her calendar. Claude adds them to Google Calendar and sets reminders two weeks before each deadline. Each event lists what the report has to cover.
+
+One thing is left, though: a thank-you to Sasha, the program officer at Wrenfield. Claude uses the donor and funder relations skill, which is built to write a thank-you that is warm, specific, and asks for nothing. The email thanks the Wrenfield board and says the signed agreement is on its way. Nadia reads it over and sends it herself.
+
+From the first grant call to the thank-you, Claude keeps the work moving. Less time on paperwork and more time on the mission.
+
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=uNXfAXK7e28)
 
 The last few months of the year are a busy time for fundraising. You may have grant deadlines coming up, with your year-end appeal close behind. At many nonprofits, the person running the programs is also the one raising the money and writing every letter, proposal, and report. Claude can handle the first pass of that work:
@@ -504,3 +522,25 @@ You can review a board update, a job posting, or any other draft the same way.
 - [Nonprofit solutions page(opens in new tab)](https://claude.com/solutions/nonprofits): plans and pricing for nonprofits.
 
 Was this helpful?
+
+
+## Video transcript
+
+# From open call to award letter
+
+This is Nadia. She runs operations at Cedar Row Youth Club. The club has no fundraising staff, so grants land on her desk. Two grant calls are open this month, and she only has time to apply for one.
+
+Claude uses the funder and grant research skill, which has it check every rule against the club's own records. Nadia has memory turned on, so Claude already knows where Cedar Row keeps its files. It pulls the budget, the board minutes, and the program overview from Google Drive. The Wrenfield call looks like a fit on all four rules. The bigger one from Pellwood needs a university partner Cedar Row doesn't have.
+
+Nadia goes with Wrenfield and asks Claude to help write the letter of inquiry. She asks for $40,000 for Learning Club, the club's after-school program. Claude uses the grant proposal writing skill. It builds on what the club has already written and never fills a gap with something that sounds right. It starts from last year's proposal in Drive and the reading result in Airtable.
+
+One number isn't in the files, though: how many children the club expects to serve next year. So Claude asks instead of just guessing. Nadia picks a rough number, and Claude writes the letter as a doc she can edit. Every answer fits inside the funder's 200-word limit. The results come from the club's own record in Airtable. Claude also lists what the funder still needs, and one document is missing. So Nadia submits the letter herself.
+
+A few months later, the award letter arrives. Nadia opens a new chat and asks what Cedar Row owes Wrenfield and when. She drags in the award letter and sends it. Claude uses the grant reporting skill, which plans what a new grant requires. Because memory is on, Claude remembers what Nadia applied for. It turns the letter into a plan: what's due and when. A signed agreement in January, then an interim report and a final report. It saves the award terms to memory too, so later chats can start from them.
+
+Nadia asks Claude to put those dates on her calendar. Claude adds them to Google Calendar and sets reminders two weeks before each deadline. Each event lists what the report has to cover.
+
+One thing is left, though: a thank-you to Sasha, the program officer at Wrenfield. Claude uses the donor and funder relations skill, which is built to write a thank-you that is warm, specific, and asks for nothing. The email thanks the Wrenfield board and says the signed agreement is on its way. Nadia reads it over and sends it herself.
+
+From the first grant call to the thank-you, Claude keeps the work moving. Less time on paperwork and more time on the mission.
+

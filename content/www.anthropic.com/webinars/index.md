@@ -50,21 +50,19 @@ Featured resource 1 of 5: How legal teams can get started with Claude
 
 Advanced filters
 
-Showing 25 of 126 resources
+Showing 25 of 127 resources
 
 ## Upcoming webinars
 
 Register for the live sessions with Anthropic and partner teams — bring your questions and get answers in real time.
 
-[WebinarUpcoming | Dec 3, 2026
-
-### Engineers, agents, and Black Friday: what Shopify learned at peak
-
-As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[WebinarUpcoming | Dec 8, 2026
+[WebinarUpcoming | Dec 8, 2026
 
 ### Best Practices for Government: IT Modernization with Claude
 
 Hear directly from a government technology leader on modernizing a legacy system with Claude, what they learned, and how peers can do it securely.](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[WebinarUpcoming | Dec 9, 2026
+
+### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[WebinarUpcoming | Dec 9, 2026
 
 ### How Anthropic secures its agents
 
@@ -140,7 +138,11 @@ Claude Code](https://claude.com/resources/webinars/claude-code-foundations-serie
 
 Missed the session? Stream past sessions anytime and catch up at your own pace.
 
-[WebinarOn demand
+[WebinarDec 3, 2026
+
+### Engineers, agents, and Black Friday: what Shopify learned at peak
+
+As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[WebinarOn demand
 
 ### Claude Rearview Roadmap Review: November 2026
 
@@ -196,17 +198,9 @@ Claude CodeClaude Platform3 more: Claude Cowork, Claude apps, and Claude Enterpr
 
 Learn how to control and optimize Claude spend on AWS, from admin controls and default models to cost per task for API agents.
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9040d53-be56-4092-88b5-ec19c178e20c)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9040d53-be56-4092-88b5-ec19c178e20c)
 
-### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered
-
-Your advisors want to use Claude for Financial Advisors. Before you turn on Cowork, you need to know how client data is handled.
-
-Claude CoworkClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)
-
-View more
+[View more](https://claude.com/resources/webinars?page=2)
 
 ## Webinar series
 

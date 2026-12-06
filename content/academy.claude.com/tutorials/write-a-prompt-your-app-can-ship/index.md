@@ -4,6 +4,8 @@ Give Claude the details your prompt is missing, so it can write a reply your app
 
 10 minClaude Platform
 
+![](https://academy.claude.com/assets/v1/thumbnail.dark-np36c4rh.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-np36c4rh.png)
+
 When your app sends Claude's reply straight to a user, nobody checks it first. Whatever Claude writes is what the user gets. So Claude needs to know where the reply goes, how it should look, and what to leave out.
 
 **To make a prompt clear and direct, give Claude those three things: context, the output format you want, and constraints.** Each one answers a question that a new colleague would ask you before starting the task.

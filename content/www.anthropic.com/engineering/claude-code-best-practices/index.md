@@ -389,7 +389,7 @@ The opposite problem is the classifier repeatedly stopping something that’s ro
 
 Keep `"$defaults"` in every list you set, because without it your entries [can replace](https://code.claude.com/docs/en/auto-mode-config) that list’s built-in rules instead of adding to them. You can lose the built-in context in `environment`, the exceptions in `allow`, and the blocks on force pushes and production deploys in `soft_deny`.The `autoMode` block also has to live in `~/.claude/settings.json` rather than the project, because the classifier ignores `autoMode` in project settings.
 
-If you’d rather see every edit and command before it happens, `Shift+Tab` in the session cycles through the permission modes, Manual included, or start with `claude --permission-mode manual` from your shell. And if Manual then asks too often, `/fewer-permission-prompts` scans your recent transcripts for common read-only Bash and MCP calls and adds them to an allowlist in `.claude/settings.json`.
+If you’d rather see an edit or command before it happens, `Shift+Tab` in the session cycles through the permission modes, Manual included, or start with `claude --permission-mode manual` from your shell. If Manual then asks too often, `/fewer-permission-prompts` scans your recent transcripts for common read-only Bash and MCP calls and adds them to an allowlist in `.claude/settings.json`.
 
 ### Change the model and effort
 
@@ -489,7 +489,7 @@ Once it’s going, Claude will carry a long task through on its own. The parts t
 [`claude -p "prompt"`](https://code.claude.com/docs/en/headless) runs once and exits, which is how Claude Code ends up in CI jobs, git hooks, and shell loops.
 In a script you’ll almost always want a few more flags:
 
-- [`--bare`](https://code.claude.com/docs/en/headless) skips your hooks, skills, plugins, MCP servers, and `CLAUDE.md` files from the repo and your home directory. It also doesn’t use your claude.ai login: auth comes from `ANTHROPIC_API_KEY`, an `apiKeyHelper` in the file you pass with `--settings`, or your cloud provider’s credentials.
+- [`--bare`](https://code.claude.com/docs/en/headless) skips your hooks, skills, MCP servers, and `CLAUDE.md` files from the repo and your home directory. Set `ANTHROPIC_API_KEY`, pass an [`apiKeyHelper`](https://code.claude.com/docs/en/settings-reference) in the `--settings` file, or use your cloud provider’s credentials, because bare mode doesn’t use your claude.ai login.
 - `--append-system-prompt`, `--mcp-config`, and `--settings` explicitly pass in what the run *does* need. Hooks you pass with `--settings` [don’t run under `--bare`](https://code.claude.com/docs/en/headless), so don’t use `--bare` for a run that needs them.
 - `--allowedTools` pre-approves its tools, and [`--permission-mode dontAsk`](https://code.claude.com/docs/en/permission-modes) refuses anything else that would have prompted.
 - `--output-format json` gives you a single result object to parse, and `stream-json` with `--verbose` streams events as they happen.

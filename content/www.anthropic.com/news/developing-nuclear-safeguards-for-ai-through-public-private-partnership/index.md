@@ -19,11 +19,11 @@ Topics
 
 Related articles
 
-- Policy
+- Announcements
 
-  Feb 24, 2026
+  Dec 5, 2026
 
-  [Anthropic’s Responsible Scaling Policy: Version 3.0](https://www.anthropic.com/news/responsible-scaling-policy-v3)
+  [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=cbrn-risks)
 

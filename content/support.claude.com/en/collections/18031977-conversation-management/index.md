@@ -24,4 +24,4 @@
 
 [Claude Haiku 4.5 was removed from the model selector](https://support.claude.com/en/articles/17444146-claude-haiku-4-5-was-removed-from-the-model-selector)
 
-[Claude Sonnet 4.6 is leaving the model selector](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector)
+[Claude Sonnet 4.6 is leaving the model selector and model list](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)

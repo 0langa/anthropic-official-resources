@@ -97,7 +97,7 @@ Upload brand styling documents and screenshots of designs you want to match rath
 
 ### Create a [Skill(opens in new tab)](https://www.anthropic.com/news/skills) for consistent quality[](https://academy.claude.com/use-cases/create-brand-assets)
 
-After refining these materials to your satisfaction, turn the workflow into a reusable Skill. Have a [conversation with Claude(opens in new tab)](https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation) about creating a skill that captures your specific branding approach, then upload your style guidelines and reference documents to it. Future design requests automatically apply this expertise without re-explaining.
+After refining these materials to your satisfaction, turn the workflow into a reusable Skill. Have a [conversation with Claude(opens in new tab)](https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation) about creating a skill that captures your specific branding approach, and upload your style guidelines and reference documents in that conversation. Future design requests automatically apply this expertise without re-explaining.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/create-brand-assets)
 

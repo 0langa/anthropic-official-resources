@@ -288,15 +288,15 @@ The Sales plugin ships with `/account-research` and other prospecting skills as 
 
 
 
-SalesProspect, craft outreach, and build deal strategy faster. Prep for calls, manage your pipeline, and write personalized messaging that moves deals forward.
+SalesSales skills that work with the tools your team already uses, such as your CRM, email, calendar, chat, and call recorder, or with uploaded files. Prep calls, summarize and follow up, research accounts, review deals and pipeline, and write the forecast.
 
 [Add](https://claude.ai/desktop/customize/plugins/new?marketplace=github.com%2Fanthropics%2Fknowledge-work-plugins&plugin=sales)
 
-`/account-research`Research a company or person and get actionable sales intel.
+`/account-research`Research a target company and optionally a specific contact: company overview, recent news, likely priorities, and fit against your ICP.
 
 [Open in Claude](https://claude.ai/new?surface=cowork&q=%2Faccount-research)
 
-`/call-prep`Prepare for a sales call with account context, attendee research, and suggested agenda.
+`/call-prep`Pre-call brief for an upcoming meeting: attendees, account history, prior call context from transcripts, open opportunity status, and suggested discovery questions.
 
 [Open in Claude](https://claude.ai/new?surface=cowork&q=%2Fcall-prep)
 

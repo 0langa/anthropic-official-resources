@@ -18,11 +18,11 @@ Learn what changes when you use Claude in the desktop app, and what it can do ac
 
 ·Tutorial·6 min](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)[![](https://academy.claude.com/assets/v1/thumbnail.light-lala3ba3.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-d7ynyke1.png)
 
-### Choosing a Claude model for knowledge workers
+### Choosing a Claude model for work
 
 What each Claude model is for, which one to start with, and how to tell when a different model or effort level would help.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 ## Dig deeper with courses
 

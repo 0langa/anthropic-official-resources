@@ -65,7 +65,15 @@ We're proud of our partnership with Microsoft and aspire to help more people exp
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[ArticleDec 3, 2026
+
+### Containing AI agents with honeytokens
+
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
@@ -81,13 +89,7 @@ Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-vi
 
 ### Claude projects are now in beta on Team and Enterprise plans
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
-
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
 ## Transform how your organization operates with Claude
 

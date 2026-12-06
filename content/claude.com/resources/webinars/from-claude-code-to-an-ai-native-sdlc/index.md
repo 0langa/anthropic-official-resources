@@ -19,7 +19,7 @@ Fill out the form below to reserve your seat.
 
   Reshmi Krishna
 
-  Applied AI Architect, Anthropic
+  Applied AI Leader, Anthropic
 
 ## What you’ll learn
 

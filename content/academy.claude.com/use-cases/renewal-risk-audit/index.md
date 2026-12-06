@@ -214,15 +214,15 @@ The Sales plugin ships with `/pipeline-review` and other account-health skills a
 
 
 
-SalesProspect, craft outreach, and build deal strategy faster. Prep for calls, manage your pipeline, and write personalized messaging that moves deals forward.
+SalesSales skills that work with the tools your team already uses, such as your CRM, email, calendar, chat, and call recorder, or with uploaded files. Prep calls, summarize and follow up, research accounts, review deals and pipeline, and write the forecast.
 
 [Add](https://claude.ai/desktop/customize/plugins/new?marketplace=github.com%2Fanthropics%2Fknowledge-work-plugins&plugin=sales)
 
-`/pipeline-review`Analyze pipeline health — prioritize deals, flag risks, get a weekly action plan.
+`/pipeline-review`Stage-by-stage pipeline health check: coverage, aging, conversion, and at-risk deals, from CRM opportunity data.
 
 [Open in Claude](https://claude.ai/new?surface=cowork&q=%2Fpipeline-review)
 
-`/call-prep`Prepare for a sales call with account context, attendee research, and suggested agenda.
+`/call-prep`Pre-call brief for an upcoming meeting: attendees, account history, prior call context from transcripts, open opportunity status, and suggested discovery questions.
 
 [Open in Claude](https://claude.ai/new?surface=cowork&q=%2Fcall-prep)
 

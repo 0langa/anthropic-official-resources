@@ -4,6 +4,8 @@ Stream Claude's replies from the Messages API so your users can start reading wh
 
 10 minClaude Platform
 
+![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)
+
 **Streaming lets your user start reading a reply while Claude is still writing.** The reply reaches your app a few words at a time, and your app can show the words as they arrive.
 
 If you save text as it arrives, you can resume the reply after an interruption.

@@ -2,7 +2,7 @@
 
 Latest news
 
-December 3, 2026
+December 6, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
@@ -14,23 +14,17 @@ Nov 9, 2026
 
 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
+[Scaling laws](https://www.anthropic.com/search?topic=scaling-laws)
+
+Dec 4, 2026[### Measuring model capabilities for pacing the frontier
+
+Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+
 [Announcements](https://www.anthropic.com/news/announcements)
 
-Oct 18, 2026[![Investing in the public benefit](https://assets.claude.com/eed596be48a4b322690a6175794cdbd970ec4df4.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/news/public-benefit-fund)[### Investing in the public benefit
+Dec 5, 2026[### Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
-We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.](https://www.anthropic.com/news/public-benefit-fund)
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-Oct 26, 2026[### Anthropic files S-1 with the SEC for proposed initial public offering
-
-Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.](https://www.anthropic.com/news/s1-sec)
-
-[Science](https://www.anthropic.com/science)
-
-Oct 27, 2026[### Early progress on accelerating drug development with Claude
-
-We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.](https://www.anthropic.com/research/early-progress-drug-development)
+We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
@@ -43,6 +37,12 @@ Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume
 Sep 22, 2026[### Introducing Claude Opus 5.5
 
 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.](https://www.anthropic.com/claude-opus-5-5)
+
+[Science](https://www.anthropic.com/science)
+
+Oct 27, 2026[### Early progress on accelerating drug development with Claude
+
+We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.](https://www.anthropic.com/research/early-progress-drug-development)
 
 Features
 
@@ -102,7 +102,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-287
+288
 
 ARTICLES
 
@@ -118,6 +118,19 @@ Category
 
 Date
 
+- [### Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+
+  [We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  Dec 5, 2026
+
+  Dec 5, 2026
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  [### Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)[We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
 - [### Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
   [Security](https://www.anthropic.com/news/security)
@@ -415,19 +428,6 @@ Date
   [Announcements](https://www.anthropic.com/news/announcements)
 
   [### Barclays scales Claude to upgrade operations and improve client experience](https://www.anthropic.com/news/barclays-scales-claude)[Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.](https://www.anthropic.com/news/barclays-scales-claude)
-- [### Introducing Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)
-
-  [Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.](https://www.anthropic.com/claude-sonnet-5-5)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Sep 28, 2026
-
-  Sep 28, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Introducing Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)[Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.](https://www.anthropic.com/claude-sonnet-5-5)
 
 See more
 

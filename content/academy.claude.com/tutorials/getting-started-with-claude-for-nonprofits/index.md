@@ -56,6 +56,10 @@ Government agencies, political campaigns, higher education institutions, and hea
 
 We partner with [Goodstack(opens in new tab)](https://validate.poweredbypercent.com/anthropic) for nonprofit verification. Team plan validation takes 2–3 minutes. If you have issues with verification, [contact Goodstack(opens in new tab)](https://help.goodstack.org/).
 
+#### Does my approval expire?
+
+It can. If you don't yet have a Claude account with the email address you used for verification, create one within 30 days of your approval, or you'll need to [apply again(opens in new tab)](https://validate.poweredbypercent.com/anthropic). Teams already on nonprofit pricing aren't affected.
+
 #### How long does the discount last?
 
 The nonprofit discount remains active as long as your organization maintains its nonprofit status.

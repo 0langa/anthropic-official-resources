@@ -2,11 +2,7 @@
 
 Get started with Claude across everyday conversations, projects, and files.
 
-92 articles
-
-## Articles
-
-[Release notes](https://support.claude.com/en/articles/12138966-release-notes)
+91 articles
 
 ## Collections
 

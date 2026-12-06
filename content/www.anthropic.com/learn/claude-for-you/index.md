@@ -36,9 +36,9 @@ Build an accurate mental model of what large language models can and cannot do: 
 
 ## Get more out of every conversation
 
-- [Choosing a Claude model for knowledge workersTutorial7 min
+- [Choosing a Claude model for workTutorial7 min
 
-  ·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 - [Intro to ProjectsTutorial7 min
 
   ·Tutorial·7 min](https://academy.claude.com/tutorials/intro-to-projects)

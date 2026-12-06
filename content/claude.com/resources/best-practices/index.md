@@ -132,4 +132,4 @@ Claude for Nonprofits](https://claude.com/resources/webinars/claude-for-nonprofi
 
 Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)
 
-View more
+[View more](https://claude.com/resources/best-practices?page=2)
