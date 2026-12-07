@@ -4,6 +4,8 @@ How to set up and get the most out of Claude Duet (research preview).
 
 9 min
 
+![](https://academy.claude.com/assets/v1/thumbnail.light-jdyla45e.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dmr9kt8a.png)
+
 Claude Duet (research preview) is a proactive agent you message the way you’d message a trusted coworker. You can give it anything from a quick request, to a bigger task, to ongoing work it keeps moving while you’re away.
 
 ## How Claude Duet is different from Claude[](https://academy.claude.com/tutorials/use-claude-duet)

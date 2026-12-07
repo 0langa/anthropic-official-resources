@@ -6,7 +6,7 @@ How billing works depends on whether your organization is on a self-serve or sal
 
 **Important:** The main sections of this article describe the current Enterprise seat billing model, which applies to all new Enterprise plans.
 
-- If your organization was provisioned before the transition to the single Enterprise seat and you see **Chat** and **Chat + Claude Code** seat types in **[Organization settings > Organization](https://claude.ai/admin-settings/organization)**, skip to the **[Chat and Chat + Claude Code seats section](#h_f6aa4f4dd2)**.
+- If your organization was provisioned before the transition to the single Enterprise seat and you see **Chat** and **Chat + Claude Code** seat types in **[Organization settings > Organization and access](https://claude.ai/admin-settings/organization)**, skip to the **[Chat and Chat + Claude Code seats section](#h_f6aa4f4dd2)**.
 
 - If your organization is on a seat-based plan with **Standard** and **Premium** seats, skip to the **[seat-based plans section](#h_3b87de90bd)**.
 
@@ -58,7 +58,7 @@ For details on ACH, including activation timing and auto-reload, see **[What is 
 
 **Usage billing**
 
-Usage is **billed monthly in arrears** based on your organization's actual consumption during each billing period. You'll receive a monthly invoice reflecting usage for that period. Speak with your account manager for questions about your usage invoices.
+Usage is **billed monthly in arrears** based on your organization's actual consumption during each billing period. You'll receive a monthly invoice reflecting usage for that period. If a usage invoice in **[Organization settings > Billing](https://claude.ai/admin-settings/billing)** has "View detail" next to it, click it to see usage by product and model. You can also download it as a PDF or CSV. Speak with your account manager for questions about your usage invoices.
 
 **Payment methods**
 
@@ -67,6 +67,12 @@ On sales-assisted Enterprise plans, invoices aren’t charged automatically to a
 You can pay by bank transfer (ACH or wire) or by credit card. Invoices of $50,000 or more can only be paid by bank transfer. The credit card option won’t appear on the payment page for invoices at or above this amount.
 
 To have future invoices charged automatically to a card, contact your Anthropic account manager, who will arrange it with our billing team. With automatic payment, your card is charged on the invoice date instead of at the end of your payment term. You can’t set this up in **[Organization settings > Billing](https://claude.ai/admin-settings/billing)** because those payment method settings only apply to self-serve Enterprise plans.
+
+**PO number and invoice recipients**
+
+You can change the purchase order (PO) number and invoice recipients in **[Organization settings > Billing](https://claude.ai/admin-settings/billing)**. You need to be an Owner or Primary Owner, or have a custom role with the **Billing** permission set to "Can manage". Changes apply to invoices issued afterward.
+
+If these details are read-only for you, ask an owner or your Anthropic account manager to change them. Plans billed through AWS Marketplace don't have these settings.
 
 ---
 
@@ -134,7 +140,7 @@ You can adjust limits from the same page, including raising a seat type's defaul
 
 ### Monthly invoices
 
-See detailed usage per user for the billing period (sales-assisted plans).
+See your organization's usage for the billing period (sales-assisted plans).
 
 ### Spend limit notifications
 
@@ -156,7 +162,7 @@ If usage stops on your Enterprise plan, here's how Owners, Primary Owners, and c
 
 **Important:** Chat and Chat + Claude Code are legacy seat types that are no longer available for new Enterprise contracts. This section only applies to organizations that were provisioned with these seat types before the transition to the single Enterprise seat. If you recently signed a new Enterprise contract, the main sections of this article apply to you—your plan uses the single Enterprise seat.
 
-Some existing usage-based Enterprise organizations currently have two seat types with different pricing. If you see **Chat** and **Chat + Claude Code** seats in **[Organization settings > Organization](https://claude.ai/admin-settings/organization)**, this section applies to you.
+Some existing usage-based Enterprise organizations currently have two seat types with different pricing. If you see **Chat** and **Chat + Claude Code** seats in **[Organization settings > Organization and access](https://claude.ai/admin-settings/organization)**, this section applies to you.
 
 Seat fees are billed annually. Usage billing works the same way as described in the **[Usage billing section](#h_540cbc3861)** above: separately from seat fees, at API rates, and in arrears on sales-assisted plans.
 
@@ -174,7 +180,7 @@ If you have questions about your upcoming renewal, reach out to your Anthropic C
 
 Some Enterprise organizations are on older seat-based plans with **Standard** and **Premium** seats. These plans charge a flat monthly fee per seat that includes a usage allowance, which is a different model than the usage-based billing described above.
 
-If you see "Standard" and "Premium" seats in **[Organization settings > Organization](https://claude.ai/admin-settings/organization)**, this section applies to you.
+If you see "Standard" and "Premium" seats in **[Organization settings > Organization and access](https://claude.ai/admin-settings/organization)**, this section applies to you.
 
 On seat-based plans, usage credits are available to allow team members to continue working after reaching their seat's included limits. For details on how usage credits work and how they're billed on your plan, see **[Manage usage credits for Team and seat-based Enterprise plans](https://support.claude.com/en/articles/12005970-)**.
 

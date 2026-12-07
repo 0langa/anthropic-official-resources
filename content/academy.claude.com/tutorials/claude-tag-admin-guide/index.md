@@ -116,7 +116,7 @@ Products
 
 Claude Code
 
-Claude TagBeta
+Claude Tag
 
 Activity
 
@@ -354,7 +354,7 @@ Products
 
 Claude Code
 
-Claude TagBeta
+Claude Tag
 
 Activity
 
@@ -654,7 +654,7 @@ Products
 
 Claude Code
 
-Claude TagBeta
+Claude Tag
 
 Plugins
 
@@ -668,7 +668,7 @@ Personal settings
 
 Usage › Claude Tag
 
-Claude TagBeta
+Claude Tag
 
 ← Back to UsageSee spend trends in Analytics →
 

@@ -17,11 +17,11 @@ Topics
 
 Related articles
 
-- Frontier Red Team
+- Announcements
 
-  May 22, 2026
+  Dec 5, 2026
 
-  [Measuring LLMs’ ability to develop exploits](https://www.anthropic.com/research/exploit-evals)
+  [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=wellbeing)
 

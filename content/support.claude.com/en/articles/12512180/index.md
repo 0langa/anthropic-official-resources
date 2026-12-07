@@ -214,7 +214,7 @@ To remove a custom skill you've uploaded:
 
 4. To delete the custom skill entirely, click the "..." button next to the toggle, then select "Delete":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1796364900&amp;signature=be3611aedcaa191e729b8015998acf4a92cc4e9e66c102c63013d54ff1b134c5&amp;req=diEnE8p3nINYWvMW1HO4zSOgDi0rxOKkH%2BdCnFXB0ugRSgVIXZLDcQCPd2jn%0AdxVf%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1796661000&amp;signature=d91c6aeaa57049a67d1bffddd13e41c3279fa69da1dbb444f58fa2df8e26d0d9&amp;req=diEnE8p3nINYWvMW1HO4zSOgDi0uxOetH%2BdCnFXB0ujW7fePlCD4GNsZqFf8%0A1SOi%0A)
 
 5. Click "Delete" in the confirmation prompt.
 

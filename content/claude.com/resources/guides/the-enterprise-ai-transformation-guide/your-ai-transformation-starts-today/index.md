@@ -37,7 +37,7 @@ Join enterprises like IG Group, Novo Nordisk, Cox Automotive, Palo Alto Networks
 #### Start building today
 
 - [Contact Anthropic's Sales team (opens in new tab)](https://claude.com/contact-sales) to discuss your specific use cases and implementation strategy
-- Access Claude through our [API (opens in new tab)](https://console.anthropic.com/), [web interface (opens in new tab)](https://claude.ai/redirect/claude_com.v1.9961c46b-8662-4449-9e2f-631fd10c4660), or [Claude for Work (opens in new tab)](https://www.anthropic.com/learn/claude-for-work) to begin piloting with your teams
+- Access Claude through our [API (opens in new tab)](https://console.anthropic.com/), [web interface (opens in new tab)](https://claude.ai/redirect/claude_com.v1.a91aa8f6-361b-4a61-b8b6-3036769facf2), or [Claude for Work (opens in new tab)](https://www.anthropic.com/learn/claude-for-work) to begin piloting with your teams
 - Review our enterprise documentation and safety guidelines at [docs.anthropic.com (opens in new tab)](https://docs.anthropic.com/) and our Trust Center
 - Explore [Claude Code (opens in new tab)](https://claude.com/product/claude-code) to accelerate engineering workflows
 

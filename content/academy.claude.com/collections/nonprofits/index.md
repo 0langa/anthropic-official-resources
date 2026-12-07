@@ -72,11 +72,11 @@ From open role to first 90 days. An operations manager has an open seat for a de
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-lala3ba3.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-d7ynyke1.png)
 
-## Choosing a Claude model for knowledge workers
+## Choosing a Claude model for work
 
 What each Claude model is for, which one to start with, and how to tell when a different model or effort level would help.
 
-·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-the-right-claude-model)
+·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-ofwck6bq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-09in3lr8.png)
 

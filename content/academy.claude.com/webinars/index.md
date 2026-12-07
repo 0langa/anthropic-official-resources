@@ -34,17 +34,7 @@ APSM
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 3, 11:30 AM PT
-
-### Engineers, agents, and Black Friday: what Shopify learned at peak 
-
-Shopify's Farhan Thawar on how engineers and AI agents prepared the platform for peak Black Friday traffic over nine months.
-
-FT
-
-·Upcoming·Dec 3·11:30 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[Upcoming · Dec 8, 9:00 AM PT
+[Upcoming · Dec 8, 9:00 AM PT
 
 ### Best Practices for Government: IT Modernization with Claude 
 
@@ -54,7 +44,17 @@ CTCCMC
 
 ·Upcoming·Dec 8·9:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Upcoming · Dec 9, 10:00 AM PT
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Upcoming · Dec 9, 9:00 AM PT
+
+### Building Long-Running Agents for Finance with Rogo and Claude 
+
+How Rogo builds long-running, event-based agents on Claude for earnings season and manual finance workflows, plus triggers, state, and trust.
+
+NWSW
+
+·Upcoming·Dec 9·9:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Upcoming · Dec 9, 10:00 AM PT
 
 ### How Anthropic secures its agents 
 
@@ -70,7 +70,17 @@ A hands-on 101 workshop on Claude Security: see how it finds and tracks vulnerab
 
 ·Upcoming·Dec 14·8:30 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Upcoming · Dec 17, 10:00 AM PT
+ (opens in new tab)](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Upcoming · Dec 15, 11:00 AM PT
+
+### How legal teams can get started with Claude 
+
+See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
+
+RM
+
+·Upcoming·Dec 15·11:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Upcoming · Dec 17, 10:00 AM PT
 
 ### From Claude Code to an AI-native SDLC 
 

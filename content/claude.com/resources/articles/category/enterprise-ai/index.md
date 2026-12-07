@@ -38,13 +38,13 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleDec 3, 2026
+[ArticleDec 7, 2026
 
-### Understanding the business value of Claude Code
+### How Anthropic's engineers turn ideas into AI agents
 
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 [ArticleNov 23, 2026
 
@@ -56,9 +56,17 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters(1)
 
-Showing 12 of 49 resources
+Showing 12 of 50 resources
 
-[ArticleNov 23, 2026
+[ArticleDec 3, 2026
+
+### Containing AI agents with honeytokens
+
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleNov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -120,12 +128,6 @@ Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[A
 
 In this guide, written with Accenture, we share seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make to get there.
 
-Claude Enterprise](https://claude.com/resources/articles/deploying-ai-from-pilot-to-production)[ArticleSep 14, 2026
-
-### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
-
-Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
-
-Claude CodeClaude Enterprise1 more: Claude TagClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)
+Claude Enterprise](https://claude.com/resources/articles/deploying-ai-from-pilot-to-production)
 
 View more

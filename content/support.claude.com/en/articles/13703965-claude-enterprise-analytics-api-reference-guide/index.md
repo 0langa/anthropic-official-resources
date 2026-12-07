@@ -2036,6 +2036,29 @@ Tagged user identifier (e.g. `user_...`). Present only when the request grouped 
 
 
 
+BetaAnalyticsProjectCreatorActor object{ type: "user\_actor", email\_address, user\_id }
+
+The user who created the project, identified by user ID and email
+address.
+
+
+
+type: "user\_actor"
+
+Actor type. Always `user_actor`.
+
+defaultuser\_actor
+
+email\_address: string
+
+Email address of the user
+
+user\_id: string
+
+Tagged user identifier (e.g. `user_...`)
+
+
+
 BetaAnalyticsProjectGroupBy = "rbac\_group\_id" or "user\_id"
 
 A dimension to group chat project activity by.
@@ -2131,6 +2154,125 @@ One of the following:
 "priority\_on\_demand"
 
 "standard"
+
+
+
+BetaAnalyticsSessionProjectActivity object{ attributed\_list\_price, created\_at, created\_by, 12 more }
+
+Per-project activity data for a given day, for projects in the new
+projects experience.
+
+attributed\_list\_price: string or null
+
+List-price (rate-card) value of the requests sessions made in this project, as a decimal string in the minor unit of `currency`. Undiscounted, and it does not tie to billed spend. Null under the same conditions as `estimated_overage_spend`.
+
+
+
+created\_at: string or null
+
+Project creation timestamp in RFC 3339 format. Null if no creation was recorded.
+
+formatdate-time
+
+
+
+created\_by: [BetaAnalyticsProjectCreatorActor](https://platform.claude.com/docs/en/api/http/beta/organization/analytics) { type: "user\_actor", email\_address, user\_id } or null
+
+User who created the project. Null if no creation was recorded, or if the creator's account no longer exists.
+
+
+
+type: "user\_actor"
+
+Actor type. Always `user_actor`.
+
+defaultuser\_actor
+
+email\_address: string
+
+Email address of the user
+
+user\_id: string
+
+Tagged user identifier (e.g. `user_...`)
+
+currency: string or null
+
+Currency for this row's monetary fields (`estimated_overage_spend` and `attributed_list_price`), as an uppercase ISO-4217 code. Always "USD" when either amount is populated; null whenever both amounts are null.
+
+distinct\_session\_count: number or null
+
+Number of sessions (the project chat or a thread) that made at least one request to Claude. A failed or cancelled request counts only if its list price is above zero. Null on aggregated rows where a distinct count cannot be computed.
+
+distinct\_user\_count: number
+
+Number of distinct users with activity in the project on the requested day, or, in date-range mode, over the requested window — recomputed as an exact distinct count over the window's per-member daily rows, never a sum of per-day values. A user has activity if they sent a message, or if a session or routine they started made a request to Claude. A failed or cancelled request counts only if its list price is above zero.
+
+estimated\_overage\_spend: string or null
+
+Estimated overage spend attributed to this project, as a decimal string in the minor unit of `currency` (cents for USD): an allocation of each member's daily post-discount, pre-credit metered overage spend on each product these sessions billed under, across that member's projects, in proportion to the list price of the requests their sessions made in each. Usage outside a project is not represented. An estimate, not a billing number. Null when spend reporting is not enabled for this organization or spend data is temporarily unavailable. Date-range rollup mode returns the window's sum.
+
+message\_count: number
+
+Number of messages users sent in the project on the requested day
+
+project\_id: string
+
+Tagged project identifier (e.g. `chan_...`)
+
+project\_name: string or null
+
+Name a member gave the project. Null when there is no name to show: the project has no name, is private, is deleted, or cannot be resolved.
+
+
+
+project\_status: [BetaAnalyticsSessionProjectStatus](https://platform.claude.com/docs/en/api/http/beta/organization/analytics) or null
+
+State of the project now, not on the requested day. `active` or `archived`, or null when the project is deleted or cannot be resolved. More values may be added.
+
+One of the following:
+
+"active"
+
+"archived"
+
+product: optional string or null
+
+Product the project's usage bills under for its whole life, set when the project is created: `claude_code` or `chat_cowork_unified` (Chat and Cowork unified). Omitted when the product is not known. More values may be added. Not a `group_by[]` or `filter[]` dimension here.
+
+rbac\_group\_id: optional string or null
+
+Tagged RBAC group identifier (`rbac_group_...`), matching the spend-limits API spelling. Present only when the request grouped by `rbac_group_id`.
+
+rbac\_group\_name: optional string or null
+
+Resolved RBAC group display name, alongside `rbac_group_id` when name resolution is available. Null if the group has been deleted or its name could not be resolved; `rbac_group_id` remains the stable key.
+
+user\_id: optional string or null
+
+Tagged user identifier (e.g. `user_...`). Present only when the request grouped by `user_id`.
+
+
+
+BetaAnalyticsSessionProjectGroupBy = "rbac\_group\_id" or "user\_id"
+
+A dimension to group project activity by.
+
+One of the following:
+
+"rbac\_group\_id"
+
+"user\_id"
+
+
+
+BetaAnalyticsSessionProjectStatus = "active" or "archived"
+
+One of the following:
+
+"active"
+
+"archived"
 
 
 
@@ -2288,7 +2430,7 @@ Number of users with Claude Science activity in the 7-day rolling window. Omitte
 
 
 
-BetaAnalyticsSkillActivity object{ attributed\_list\_price, chat\_metrics, claude\_code\_metrics, 15 more }
+BetaAnalyticsSkillActivity object{ attributed\_list\_price, chat\_metrics, claude\_code\_metrics, 16 more }
 
 Per-skill activity data for a given day.
 
@@ -2351,6 +2493,10 @@ Total number of times this skill was invoked on the requested day (the skill ana
 office\_metrics: [BetaAnalyticsSkillOfficeMetrics](https://platform.claude.com/docs/en/api/http/beta/organization/analytics) { excel, outlook, powerpoint, word }
 
 Office Agent activity metrics for a single skill on a given day, broken out by Office product.
+
+plugin\_id: string or null
+
+ID of the plugin recorded as having delivered the skill (for example `plugin_01JyHfbRkZvD1gW7oTqXc3Ne`): the `id` that the Plugins API (`/v1/organizations/plugins`) returns for that plugin, so that a skill's usage can be matched to its plugin. The value is the same on every `group_by[]` and `filter[]` cut of the skill. In date-range rollup mode (`starting_date`/`ending_date`) it is the one ID recorded in the range, or null if more than one was. Null when `skill_name` is a name rather than an opaque skill id, when no plugin is recorded as having delivered the skill, for skills from plugins that Anthropic publishes, and when plugin IDs are not enabled for this organization. One skill's usage can be split between a row keyed by its id and a row keyed by its name, so a sum by `plugin_id` can under-count a plugin's use. The plugin may since have been deleted, so a lookup of the ID can return 404. This is not the `plugin_id` of `/v1/organizations/analytics/plugins`, which is a `name@marketplace` identifier.
 
 
 
@@ -3414,6 +3560,14 @@ Get per-user activity for a given day, with cursor-based pagination.
 ##### [Get Chat Project Usage](https://platform.claude.com/docs/en/api/http/beta/organization/analytics/apps/chat/projects/list)
 
 GET/v1/organizations/analytics/apps/chat/projects
+
+Get per-project activity for a given day, with cursor-based pagination.
+
+#### Analytics[Projects](https://platform.claude.com/docs/en/api/http/beta/organization/analytics/projects)
+
+##### [Get Project Usage](https://platform.claude.com/docs/en/api/http/beta/organization/analytics/projects/list)
+
+GET/v1/organizations/analytics/projects
 
 Get per-project activity for a given day, with cursor-based pagination.
 

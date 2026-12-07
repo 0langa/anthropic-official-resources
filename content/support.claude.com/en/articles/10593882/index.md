@@ -40,12 +40,12 @@ To unshare a chat:
 
 Users on Free, Pro, Max, or Ultra plans can review a log of shared chats by navigating to **[Settings > Privacy](https://claude.ai/settings/data-privacy-controls)**. Find the **Privacy settings** section and click “Manage” next to **Shared chats:**
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1921669913/7cc7be48cfc7a18f9f469d6cd83c/CleanShot+2026-01-08+at+10_20_43%402x.png?expires=1796364900&amp;signature=4fbbb4c3abac15fc8ea76bf1ad4a89a3239f81d3eeeb5e226bb1c3d7ccd8c80e&amp;req=dSklF894lIheWvMW1HO4zWn5HjUeZEFic9cNIYuX0GH6HKxWCUFDUQt%2FRMvx%0AYYtrW0znSpDP3iKPQxc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1921669913/7cc7be48cfc7a18f9f469d6cd83c/CleanShot+2026-01-08+at+10_20_43%402x.png?expires=1796661000&amp;signature=2553f435035f2f93362f96248f4e5ccf6ed413c98244c9e35caa3714f30d64d6&amp;req=dSklF894lIheWvMW1HO4zWn5HjUbZERrc9cNIYuX0GHEI7GQaOIE0d%2F1Bd7K%0Az5Pc6wPJWi4Vfq1%2Fy5o%3D%0A)
 
 This will open a **Shared chats** modal listing the title, date shared, and link to each chat, allowing you to easily review and access all your previously-shared content. From here, you also have the option to click “Unshare” next to each listed chat to revoke access to the last snapshot you shared:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1624243810/e6fe1d262597446c7fe21dff9f10/AD_4nXdW-GhByF8uKV7fCq9lTbkVB91FglSL6TSyXAOUk_MLcTV9YsEMBMkm9rgm1oXqv0k3sJh1JhlzZP6tHVkKbDJJ71pDRRtM3aVNG64MDuKDIzgmknh-XDZdNa7biTsTdwGoPr5GRg?expires=1796364900&amp;signature=1dec33b938717a31c6349dbbce5c9cb8abf699f8a61f59f8376c790aeb2b5e1d&amp;req=dSYlEst6noleWfMW1HO4ze44eSFikhY3guvTv9woD7Y5llSe%2F2y9lT8Vt8KV%0ASdc1cDOAEpFMCF2SFO8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1624243810/e6fe1d262597446c7fe21dff9f10/AD_4nXdW-GhByF8uKV7fCq9lTbkVB91FglSL6TSyXAOUk_MLcTV9YsEMBMkm9rgm1oXqv0k3sJh1JhlzZP6tHVkKbDJJ71pDRRtM3aVNG64MDuKDIzgmknh-XDZdNa7biTsTdwGoPr5GRg?expires=1796661000&amp;signature=dabea49104913fb37a297c0f76339565726723c81caddcbf5ae154a43f0000d4&amp;req=dSYlEst6noleWfMW1HO4ze44eSFnkhM%2BguvTv9woD7a%2FMXpehSujUdNLtUEr%0Ac9vblhvOjNKIgGrfMR4%3D%0A)
 
 If you don’t have any shared chat snapshots, the **Shared chats** modal will show “No shared content found”:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1624243808/b025db8e598f0c88fb16d83d48d5/AD_4nXeUwCKnmFzzrjMHhfr5By4zk5pJlkEn3wbJ8-aNfu13Yl99IjBywpqPx9G07QRzpH1EwRY7uG7Q9m9fib98Gql1cIV7XwUCTzEgBNu79Ey8tCOS5CEVmwveIcEOxJ4fonBhe3g9MA?expires=1796364900&amp;signature=638f904fe8869e7f31f2426a5d3b806c01a5e77a337587b094de713509ef1e2b&amp;req=dSYlEst6nolfUfMW1HO4zdaFnMN3h424DeZsm0Gz1Hu%2BBL1HEZ20pnNoPzsz%0Ao%2BKT8tG7QZImVzfaOQ0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1624243808/b025db8e598f0c88fb16d83d48d5/AD_4nXeUwCKnmFzzrjMHhfr5By4zk5pJlkEn3wbJ8-aNfu13Yl99IjBywpqPx9G07QRzpH1EwRY7uG7Q9m9fib98Gql1cIV7XwUCTzEgBNu79Ey8tCOS5CEVmwveIcEOxJ4fonBhe3g9MA?expires=1796661000&amp;signature=5a66282821d7286a863cf83815f5345490405828ab33cc2350bf680cd0274780&amp;req=dSYlEst6nolfUfMW1HO4zdaFnMNyh4ixDeZsm0Gz1HufSsz4bS80%2Bdn5T1%2Bg%0AoOptLQnwKgtqtV%2F7KnM%3D%0A)

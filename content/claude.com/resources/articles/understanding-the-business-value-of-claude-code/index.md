@@ -2,6 +2,7 @@
 
 We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
 
+- Category[Insights](https://claude.com/resources/insights)
 - ProductClaude Code
 - DateDecember 3, 2026
 - Reading time4 min
@@ -38,29 +39,35 @@ We hope you find this study useful as a reference point for your own evaluations
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[ArticleDec 3, 2026
 
-### New ways to build with Claude on AWS
+### Containing AI agents with honeytokens
 
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleDec 2, 2026
+Claude Enterprise
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleNov 25, 2026
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+### Migrating our Messages API to Rust
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
 
-### Run Claude on premises via AWS AI Factories
+Claude Platform
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 13, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Building strong safety evaluations
 
-### Claude projects are now in beta on Team and Enterprise plans
+Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)[ArticleNov 9, 2026
+
+### Claude can design electronic prototypes from start to finish
+
+We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.
+
+(opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)
 
 ## Transform how your organization operates with Claude
 

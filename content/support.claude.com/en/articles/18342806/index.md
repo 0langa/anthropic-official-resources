@@ -42,7 +42,7 @@ The new unified Claude experience isn't available yet for organizations that use
 
 4. Ask users to refresh the Claude app if they don't see the new experience right away.
 
-Scheduled tasks and session history keep working after the change. You don't need to update or recreate anything. Scheduled tasks in the cloud may wait for approval or finish without tools on Needs approval.
+Scheduled tasks and session history keep working after the change. You don't need to update or recreate anything. Scheduled tasks in the cloud may wait for approval or finish without tools on Needs approval. Scheduled tasks on a member's computer, other than Claude Code routines, do the same once Claude Desktop is up to date.
 
 ### If you take no action
 
@@ -117,7 +117,7 @@ The new unified Claude experience gets its own line in your reports. When a memb
 
 **A page of its own.** Admins who can view analytics will find a Chat and Cowork unified page under Apps. It shows daily active users.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2806001895/531860da20ab38cc20552671aa8a/60d7f385-93e4-44cb-a767-3c68bb033f2e?expires=1796450400&amp;signature=ce9118d6835e64f2eade67ed69aed84507117b4cc32e79ab6ded09040766c3f6&amp;req=dignEMl%2BnIlWXPMW3nq%2BgUzi1Seg7LBYO2aZ5eJAZKzqgSJ67qtkHQaHcM%2BH%0AzlrhKVodKJHTyNI0%2BfbJ0S4rTXQ%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2806001895/531860da20ab38cc20552671aa8a/60d7f385-93e4-44cb-a767-3c68bb033f2e?expires=1796662800&amp;signature=81a82fb2b5194784368bf8ffca81e3c7002597fca6cb9f54fc68b4a26737cf9f&amp;req=dignEMl%2BnIlWXPMW1HO4zX%2FArvbQypCWu58a%2FWgvbyy0xA7DqymLrDrOlcPd%0AtXjd5zv46RcJx%2BFzyUc%3D%0A)
 
 **Across the dashboard.** You can pick "Chat and Cowork unified" in the **Active members** and **Spend by model** charts, and **Total spend** shows it as its own line. Spend charts appear only if usage credits are on.
 

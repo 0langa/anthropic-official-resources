@@ -10,7 +10,7 @@ ProductAll
 
 RoleAll
 
-442 resources
+443 resources
 
 [## AI capabilities and limitations
 
@@ -480,7 +480,9 @@ A phased implementation framework to help nonprofit admins launch, scale, and su
 
 ·4 min](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-success-guide-for-admins)
 
-[## Claude for Nonprofits: Data handling and your AI use policy
+[![](https://academy.claude.com/assets/v1/thumbnail.light-mtqdfj34.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lyje4qo2.png)
+
+## Claude for Nonprofits: Data handling and your AI use policy
 
 Get to a clear yes on AI use: answer "how does Claude handle our data?", write a one-page AI use policy leadership will sign, and invite your whole staff to the account you govern.
 
@@ -752,7 +754,7 @@ ProductAll
 
 StatusAll
 
-114 webinars
+115 webinars
 
 [Upcoming
 
@@ -767,6 +769,18 @@ CTCCMC
 ·Upcoming·Dec 8·9:00 AM PT
 
  (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Upcoming
+
+## Building Long-Running Agents for Finance with Rogo and Claude 
+
+How Rogo builds long-running, event-based agents on Claude for earnings season and manual finance workflows, plus triggers, state, and trust.
+
+NWSW
+
+·Dec 9·9:00 AM PT
+
+·Upcoming·Dec 9·9:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Upcoming
 
 ## How Anthropic secures its agents 
 
@@ -1022,16 +1036,4 @@ JAAR
 
 ·Recording·Sep 30
 
- (opens in new tab)](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-emea-rebroadcast)[Recording
-
-## Claude in Microsoft Foundry: Tool Integrations in Practice 
-
-Build agents with Claude in Microsoft Foundry on Azure using tool search, the MCP connector, web search, web fetch, and structured outputs.
-
-AWHC
-
-·Sep 30
-
-·Recording·Sep 30
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-tool-integrations-in-practice-emea-rebroadcast)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-emea-rebroadcast)Load more

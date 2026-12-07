@@ -20,11 +20,11 @@ Topics
 
 Related articles
 
-- Frontier Red Team
+- Announcements
 
-  Nov 16, 2026
+  Dec 5, 2026
 
-  [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
+  [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

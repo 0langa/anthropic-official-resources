@@ -123,7 +123,7 @@ When you ask Claude to "Create a spreadsheet," it might default to basic formatt
 
 ### Track progress in a [Project(opens in new tab)](https://support.claude.com/en/articles/9517075-what-are-projects)[](https://academy.claude.com/use-cases/turn-inspiration-to-design-plans)
 
-Keep all your decisions, quotes, and progress organized as the renovation unfolds. Projects remember your complete context—the style guide, material choices, budget decisions—so you can ask questions weeks later without re-explaining everything.
+Keep all your decisions, quotes, and progress organized as the renovation unfolds. Add the style guide, material choices, and budget decisions to the project's files so you can ask questions weeks later without re-explaining everything.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/turn-inspiration-to-design-plans)
 

@@ -41,7 +41,7 @@ privacy protections, and how to prepare sensitive data for safe AI use.
 A note on Claude's privacy settings
 
 For Claude specifically, you can find detailed data policy information at
-[privacy.anthropic.com(opens in new tab)](https://privacy.anthropic.com/) and
+[privacy.claude.com(opens in new tab)](https://privacy.claude.com/) and
 [trust.anthropic.com(opens in new tab)](https://trust.anthropic.com/). You can adjust your
 privacy settings directly in the Claude app, including opting out of having
 your conversations used for training. Other AI providers should have similar
