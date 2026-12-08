@@ -25,11 +25,11 @@ Topics
 
 Related articles
 
-- Safeguards
+- Announcements
 
-  Jul 2, 2026
+  Dec 5, 2026
 
-  [More details on Fable 5’s cyber safeguards and our jailbreak framework](https://www.anthropic.com/news/fable-safeguards-jailbreak-framework)
+  [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

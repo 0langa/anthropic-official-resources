@@ -51,24 +51,32 @@ After finishing the course, you will have the opportunity to take a final assess
 
 ### Introduction and approaches to teaching AI Fluency
 
-3 lessons
-
 Scaffolding student AI Fluency through the 4D Framework.
+
+- [Welcome & approaches to teaching AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)
+- [The Delegation-Diligence loop](https://academy.claude.com/courses/teaching-ai-fluency/the-delegation-diligence-loop)
+- [The Description-Discernment loop](https://academy.claude.com/courses/teaching-ai-fluency/the-description-discernment-loop)
 
 ![](https://academy.claude.com/assets/media/0daa56890def1a10406fc948b02b7ce1f02d4b2b0725ba157cca32a120cb364c.webp)![](https://academy.claude.com/assets/media/31d27924a286f20ba9d503b6590586f14d48a22bd4b1774517cde9b38cd52c25.webp)![](https://academy.claude.com/assets/media/5906cf60bbbf81e05dc62cffb8f8578c729d5dd6c95a4a72cd5b2d5346f6b497.webp)
 
 ### Assessing AI Fluency
 
-2 lessons
-
 Designing assessments and assignments that develop and measure student AI Fluency alongside disciplinary expertise.
+
+- [How do we assess the 4Ds?](https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)
+- [Designing assignments for AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency)
 
 ![](https://academy.claude.com/assets/media/ed786b8bd7d501d3407a113cdbc3b23cbab0fd88c6cbb7eb99a6bfaf1ba96bda.webp)![](https://academy.claude.com/assets/media/d34e389ea4154dc68503a1a916069e40f44b96993e8b394aead214679502b10c.webp)![](https://academy.claude.com/assets/media/bd39c9a58cc8cf1f0f6d8997c27e25b16526a837e5bbbeda5b6b51b90875a3e2.webp)
 
 ### AI's Impact on disciplinary content
 
-2 lessons
-
 Building institutional capacity for responsible and meaningful AI integration in pedagogy, assessment, and curricula across disciplines.
 
+- [AI's impact and your discipline](https://academy.claude.com/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)
+- [Applying discipline expertise to AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency)
+
 ![](https://academy.claude.com/assets/media/c3ce46721fbcfdfa3495f9aaff658aeb000f90d86ace70b66a259bf02e3b463e.webp)![](https://academy.claude.com/assets/media/f75087cc0aaad32e03a784470d636c57bd54b44aeafc3d1e027b253653f40d3f.webp)![](https://academy.claude.com/assets/media/a65e720b5e3b683ba7a92a97ff91f632c87490b49dbc3eda8fc433577d542fb2.webp)
+
+### Conclusion & badge
+
+- [Course quizQuiz](https://academy.claude.com/courses/teaching-ai-fluency/certificate-of-completion)

@@ -136,7 +136,13 @@ There’s an opportunity developing for teams that adopt tools like Claude Code 
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[ArticleDec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleNov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -158,15 +164,7 @@ How Claude spent two weeks load testing a staging cluster, breaking the Claude D
 
 Claude CodeClaude apps
 
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
 
 ## Transform how your organization operates with Claude
 

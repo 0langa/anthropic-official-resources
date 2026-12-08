@@ -165,7 +165,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-28 posts
+29 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -207,7 +207,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-28 posts
+29 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 

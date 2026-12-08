@@ -24,7 +24,7 @@ Voice mode transforms how you interact with Claude by:
 
 2. Tap the sound wave symbol in the lower right corner of the chat window to activate voice mode:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042358620/1bf2311353615c1c494da1312a17/124b93a8-0a9b-4c84-9d1f-ede6ca3498dd?expires=1796450400&amp;signature=9c0a41eb3405dd4e09c806cfc86439410f97cfb2f7de9d9ea8f7ed64760c054b&amp;req=diAjFMp7lYddWfMW3nq%2BgVqEjrDZ2%2FQqUZTr7xpnfP3J1dIHSRs3uS0%2FHqd9%0AaulrW2mOsXGMZhTnBz5PuHIc5m0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042358620/1bf2311353615c1c494da1312a17/124b93a8-0a9b-4c84-9d1f-ede6ca3498dd?expires=1796746500&amp;signature=5d335a675dd45cb6bf7564a4abf96992a0880b0d9baac299173b663abd6cbf16&amp;req=diAjFMp7lYddWfMW1HO4zZyGr8h1v1EVF6uXnTLMvvD%2B8AgF92nQp5o%2F0zCq%0AF5vR%0A)
 
 3. Start talking and see your prompt automatically populate in the chat input.
 
@@ -32,7 +32,7 @@ Voice mode transforms how you interact with Claude by:
 
 5. Claude will remain in voice mode until you click the “Stop” button in the lower right corner of the chat window:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352060/162f9e61f7fbeb689201dfc1cac1/6a7fafb2-31df-43be-a43f-0059d735e3c4?expires=1796450400&amp;signature=20f8d6b16911a2d98c453f2f93d701b691e1cfb672d85cb9db326c274c5daf97&amp;req=diAjFMp7n4FZWfMW3nq%2BgcPTdC%2BRfpTCgmpq1qMmRNviiXVGbjE3rjtOa0Jc%0AdkvhwzQn2bmLVbZCT%2FhjsvZTXKg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352060/162f9e61f7fbeb689201dfc1cac1/6a7fafb2-31df-43be-a43f-0059d735e3c4?expires=1796746500&amp;signature=f0cc8b5bff6b0d4c40a7045d39e6f722bafe686ec0ccdcdf893958a7d85806ca&amp;req=diAjFMp7n4FZWfMW1HO4zU6VRPvNTLpsxNdRzYWrfF6J29fO01bwZett%2Fbpz%0AydcvKPJlxQGD0iSqMA8%3D%0A)
 
 ### On mobile (iOS and Android)
 
@@ -74,9 +74,7 @@ To change the voice later:
 
 - **On the web and desktop:** Go to **Settings > Capabilities** and scroll down to **Voice settings**. If **Voice** isn't there, go to **Settings > General** instead. Select your preferred voice from the options. You’ll hear a preview when you click each option; click it again to stop the preview.
 
-- **On mobile:** Click the settings button in the bottom left corner while chatting with Claude in voice mode, then tap your preferred voice and pace:
-
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2042352063/25eca25bcfd573ecab30dd53158c/074454a6-fa5a-4c49-8b19-02d434b4ca50?expires=1796450400&amp;signature=865264f5486ab4b76a3b2776730794f422844c0154f86bb4ce4ed0097282039a&amp;req=diAjFMp7n4FZWvMW3nq%2Bgb4g782fZJLDNYrwZcbnIM34RDE6zt8U6SRUDAr3%0Ar1HICWJ1fncZrutnckrLrvsdRd4%3D%0A)
+- **On mobile:** While in voice mode, tap the gear in the top right corner (on iPhone, it's at the bottom left in some chats). Then choose your preferred voice and speed.
 
 ## Choose a model
 

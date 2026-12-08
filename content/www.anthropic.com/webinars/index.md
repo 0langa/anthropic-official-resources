@@ -24,7 +24,9 @@ A hands-on workshop with Tenex for security leaders: build a Claude workflow tha
 
 ### Claude Rearview Roadmap Review: November 2026
 
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)
 
 [WebinarOn demand
 
@@ -146,7 +148,9 @@ As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, 
 
 ### Claude Rearview Roadmap Review: November 2026
 
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[WebinarOn demand
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)[WebinarOn demand
 
 ### How the Claude Code team does code review
 

@@ -37,16 +37,29 @@ This course covers the technical implementation of MCP servers and clients, from
 
 ### Core MCP features
 
-6 lessons
-
 Learn the advanced features that make MCP servers more powerful. Covers sampling to offload AI costs to clients, implementing progress notifications for better UX, and using roots to safely handle file access.
+
+- [Sampling](https://academy.claude.com/courses/model-context-protocol-advanced-topics/sampling)
+- [Sampling walkthrough](https://academy.claude.com/courses/model-context-protocol-advanced-topics/sampling-walkthrough)
+- [Log and progress notifications](https://academy.claude.com/courses/model-context-protocol-advanced-topics/log-and-progress-notifications)
+- [Notifications walkthrough](https://academy.claude.com/courses/model-context-protocol-advanced-topics/notifications-walkthrough)
+- [Roots](https://academy.claude.com/courses/model-context-protocol-advanced-topics/roots)
+- [Roots walkthrough](https://academy.claude.com/courses/model-context-protocol-advanced-topics/roots-walkthrough)
 
 ![](https://academy.claude.com/assets/media/5bdcc9418bd07c5514ede460169762602818f352a497bb5389d5e08a1907e376.webp)![](https://academy.claude.com/assets/media/f9b2a456fc8a67e74c926b9657c97e15a9b36d6a1f50676256d0d75e919ca6ce.webp)
 
 ### Transports and communication
 
-5 lessons
-
 Understand how MCP messages flow between clients and servers. Explores the JSON message protocol, STDIO transport for local development, and the complexities of StreamableHTTP including when to sacrifice features for scalability.
 
+- [JSON message types](https://academy.claude.com/courses/model-context-protocol-advanced-topics/json-message-types)
+- [The STDIO transport](https://academy.claude.com/courses/model-context-protocol-advanced-topics/the-stdio-transport)
+- [The StreamableHTTP transport](https://academy.claude.com/courses/model-context-protocol-advanced-topics/the-streamablehttp-transport)
+- [StreamableHTTP in depth](https://academy.claude.com/courses/model-context-protocol-advanced-topics/streamablehttp-in-depth)
+- [State and the StreamableHTTP transport](https://academy.claude.com/courses/model-context-protocol-advanced-topics/state-and-the-streamablehttp-transport)
+
 ![](https://academy.claude.com/assets/media/19e52532332101ba2897a869fd8863891b38f603c8e9286b0ea3a55ad6ba9637.webp)![](https://academy.claude.com/assets/media/834d063d1f71a0a1f2df2aeac1f4da0b2f3929e74af70ab0c234dd327cbe5986.webp)![](https://academy.claude.com/assets/media/d729ba2e72f1ed18852a81918d0a2e8c3f9d40b033c67d114d47572c44272bea.webp)
+
+### Assessment and next steps
+
+- [Assessment on MCP conceptsQuiz](https://academy.claude.com/courses/model-context-protocol-advanced-topics/assessment-on-mcp-concepts)

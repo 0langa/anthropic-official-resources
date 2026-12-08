@@ -56,11 +56,19 @@ Anthropic’s Economics team is sharing a new model of how AI may affect economi
 
 04
 
-28
+## Reports
 
-ARTICLES
+ReportsWorking Papers
+
+29
+
+REPORTS
 
 Most recentGrid view
+
+Dec 7, 2026![](https://assets.claude.com/0f8ee5a000a068894b6fb3310821888f7681eca7.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
 
 Nov 23, 2026![](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -154,10 +162,6 @@ Oct 14, 2025![](https://assets.claude.com/32d9b89344fc4245f04e9394a8d3bb59456353
 
 ### [Preparing for AI’s economic impact: exploring policy responses](https://www.anthropic.com/research/economic-policy-responses)
 
-Sep 15, 2025![](https://assets.claude.com/244d1d62265eb0392bbe2cb587f828651fa8ad4c.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Anthropic Economic Index: Tracking AI’s role in the US and global economy](https://www.anthropic.com/research/economic-index-geography)
-
 See more
 
 ## Explore work from other teams
@@ -200,7 +204,7 @@ Explores how AI can increase the pace of scientific progress through both resear
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-28 posts
+29 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -242,6 +246,6 @@ Explores how AI can increase the pace of scientific progress through both resear
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-28 posts
+29 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.

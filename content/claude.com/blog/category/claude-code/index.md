@@ -38,13 +38,13 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleDec 3, 2026
+[ArticleDec 8, 2026
 
-### Understanding the business value of Claude Code
+### Bringing QuickBooks Financial Platform into Claude
 
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 [ArticleNov 23, 2026
 

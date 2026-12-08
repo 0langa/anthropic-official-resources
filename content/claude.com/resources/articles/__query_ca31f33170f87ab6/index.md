@@ -38,15 +38,13 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleDec 3, 2026
+[ArticleDec 8, 2026
 
-### Containing AI agents with honeytokens
+### Bringing QuickBooks Financial Platform into Claude
 
-We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude Enterprise
-
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 [ArticleNov 23, 2026
 
@@ -58,9 +56,15 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters(1)
 
-Showing 12 of 50 resources
+Showing 12 of 51 resources
 
-[ArticleDec 3, 2026
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 3, 2026
 
 ### Containing AI agents with honeytokens
 
@@ -124,12 +128,6 @@ Claude CodeClaude Enterprise](https://claude.com/resources/articles/claude-opus-
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[ArticleSep 14, 2026
-
-### Deploying AI from pilot to production
-
-In this guide, written with Accenture, we share seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make to get there.
-
-Claude Enterprise](https://claude.com/resources/articles/deploying-ai-from-pilot-to-production)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 View more

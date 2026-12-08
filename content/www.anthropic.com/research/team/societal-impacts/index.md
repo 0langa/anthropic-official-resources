@@ -11,10 +11,17 @@ How does AI affect people’s wellbeing, reasoning, and relationships? Our resea
 
 Our research identifies ways Claude can serve people better. We act on what we learn by integrating these findings into changes to Claude’s behavior, new evaluations, and product improvements.
 
+- [![Wellbeing and AI use: A study of 2,000 Claude users](https://assets.claude.com/287b0ed00af4bf7cd0a7317bb438b787c409c1af.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/wellbeing-ai-use)
 - [![What 81,000 people want from AI](https://assets.claude.com/a06f990032e3315c580e85cf03bf5403caa26934.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/features/81k-interviews)
 - [![Enabling independent research on how people use Claude](https://assets.claude.com/f1c29d3f02c0d84dc798d901bf8ec0da4b70a5e2.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/enabling-independent-research)
 - [![Claude’s values across models and languages](https://assets.claude.com/97d81e9fd586e1a1ec90fd8bbc92594805119447.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/claude-values-models-languages)
 - [![Measuring AI agent autonomy in practice](https://assets.claude.com/593bab26196f2767d726c87ba5c3a5b5b7f0fb66.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/measuring-agent-autonomy)
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+
+Dec 2, 2026[## Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
+
+We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.
 
 [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
@@ -50,7 +57,7 @@ We analyzed millions of human-agent interactions across both Claude Code and our
 
 /
 
-04
+05
 
 24
 
@@ -164,7 +171,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-28 posts
+29 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -206,7 +213,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-28 posts
+29 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 

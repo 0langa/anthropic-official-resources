@@ -8,6 +8,14 @@ Unsubscribe at any time.
 
 The latest news about Claude, including new products, features, and updates.
 
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
+
 [ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
@@ -30,39 +38,37 @@ Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-vi
 
 Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
-[ArticleNov 30, 2026
-
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-
 [WebinarUpcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[ArticleDec 2, 2026
+[ArticleDec 8, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Bringing QuickBooks Financial Platform into Claude
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
-Featured resource 1 of 5: Claude Managed Agents for Amazon Bedrock is now available in public preview
+Featured resource 1 of 5: Bringing QuickBooks Financial Platform into Claude
 
 Advanced filters
 
-Showing 11 of 178 resources
+Showing 11 of 179 resources
 
 [WebinarUpcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[ArticleDec 2, 2026
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
@@ -111,10 +117,6 @@ Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)[Vide
 Claude's family of tools helps teams work at the speed of thought.
 Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
 
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)[ArticleNov 17, 2026
-
-### Linked billing on the Claude Platform
-
-Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-platform)
+(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
 
 [View more](https://claude.com/resources/product-updates?page=2)

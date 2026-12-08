@@ -14,6 +14,14 @@ The latest news about Claude, including new products, features, and updates.
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
+
 [ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
@@ -36,14 +44,6 @@ Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-vi
 
 Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 
-[ArticleNov 30, 2026
-
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-
 [WebinarUpcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
@@ -54,9 +54,13 @@ Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 178 resources
+Showing 12 of 179 resources
 
-[ArticleNov 12, 2026
+[ArticleNov 17, 2026
+
+### Linked billing on the Claude Platform
+
+Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-platform)[ArticleNov 12, 2026
 
 ### Operate Claude Managed Agents inside your security perimeter
 
@@ -112,12 +116,6 @@ Claude EnterpriseClaude apps](https://claude.com/resources/articles/claude-enter
 
 New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.
 
-Claude Platform](https://claude.com/resources/articles/message-threads)[ArticleOct 28, 2026
-
-### Smart reports, surveys, and pooled group budgets for Claude Enterprise
-
-In many organizations, members have identified the unique work that Claude can unlock. The next step is expanding that work to every team.
-
-Claude Enterprise](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets)
+Claude Platform](https://claude.com/resources/articles/message-threads)
 
 [View more](https://claude.com/resources/product-updates?page=3)[View previous](https://claude.com/resources/product-updates)

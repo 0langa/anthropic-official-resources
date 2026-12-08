@@ -247,8 +247,6 @@ Tomlinson, K., Jaffe, S., Wang, W., Counts, S., & Suri, S. (2025). Working with 
 ## Acknowledgments
 
 - [Maxim Massenkoff\*→](https://www.anthropic.com/search?author=maxim-massenkoff)
-
-  Co-author of this article.
 - [Peter McCrory\*→](https://www.anthropic.com/search?author=peter-mccrory)
 
   Co-author of this article.

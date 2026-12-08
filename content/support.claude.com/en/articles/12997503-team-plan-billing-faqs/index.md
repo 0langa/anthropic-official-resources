@@ -18,7 +18,7 @@ Your organization's billing address determines where your invoices are sent. You
 
 If you want to use a name other than the one tied to your payment method, an organization Owner should check the "Use a different name on invoices" box when adding or updating your payment method in **[Organization settings > Billing](https://claude.ai/admin-settings/billing)**:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922145253/f2e3d4e0fe43a2ea07e89244764c/image.png?expires=1796481000&amp;signature=b997c366ff6a64fa9e18b3ad7b95f1b2459f09777f003b00997aa8c9ee532bdc&amp;req=dSklFMh6mINaWvMW1HO4zRZTxVzFs8rTKAqLF4ERnlXyAxbhpP1tfgEfJ%2F0P%0A7eIJhbGH6isG0LUVWKk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922145253/f2e3d4e0fe43a2ea07e89244764c/image.png?expires=1796748300&amp;signature=67d1d976f8389c03c400a9e5e0acdb6752194f1c1701bf5db80ca03c4ad44068&amp;req=dSklFMh6mINaWvMW1HO4zRZTxVzGv8PQKAqLF4ERnlXy3A33GK5oB%2FUegwFi%0A%2FBVOrOJNhKwGq%2FoEPCs%3D%0A)
 
 ## When will I be billed?
 

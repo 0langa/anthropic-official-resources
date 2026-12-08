@@ -38,13 +38,13 @@ A research preview is available by waitlist today, starting with US Pro, Max, an
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[ArticleDec 3, 2026
+[ArticleDec 8, 2026
 
-### Understanding the business value of Claude Code
+### Bringing QuickBooks Financial Platform into Claude
 
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 [ArticleNov 23, 2026
 
@@ -56,9 +56,15 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters(1)
 
-Showing 12 of 166 resources
+Showing 12 of 167 resources
 
-[ArticleDec 2, 2026
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
@@ -114,10 +120,6 @@ Claude PlatformClaude Managed Agents](https://claude.com/resources/articles/self
 
 ### Introducing Claude for Manufacturing
 
-A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.](https://claude.com/resources/articles/claude-for-manufacturing)[ArticleNov 12, 2026
-
-### Introducing Claude Meetings
-
-Add Claude to your video call and get the work started while you talk](https://claude.com/resources/articles/claude-meetings)
+A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.](https://claude.com/resources/articles/claude-for-manufacturing)
 
 View more

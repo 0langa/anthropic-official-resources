@@ -10,31 +10,31 @@ Projects in Cowork require the latest version of Claude Desktop. Download or upd
 
 Claude Cowork is available on desktop on all paid plans (Pro, Max, Ultra, Team, and Enterprise). On web and mobile, it's available on Pro, Max, Ultra, and Team plans (in beta on Team), and on Enterprise plans when an owner enables it.
 
-The new Claude experience, which combines chat and Cowork, is rolling out to Pro, Max, and Ultra plans. On Team and Enterprise plans, it's available where **Chat and Cowork unified** is turned on. If your message box no longer shows "Chat" and "Cowork" options, you have the new experience, and some steps in this article may look different. Learn more in **[Claude Cowork and chat are one Claude](https://support.claude.com/en/articles/16761823)**.
+The new Claude experience, which combines chat and Cowork, is available on Pro, Max, and Ultra plans. On Team and Enterprise plans, it's available where **Chat and Cowork unified** is turned on. If your message box no longer shows "Chat" and "Cowork" options, you have the new experience, and some steps in this article may look different. Learn more in **[Claude Cowork and chat are one Claude](https://support.claude.com/en/articles/16761823)**.
 
 ---
 
 ## Create a project
 
-Find **Projects** in the left navigation panel and click the “+” button to see the three different ways to create a project:
+Find **Projects** in the left navigation panel and click the “+” button (or "New," if you see it) to see the three different ways to create a project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183720240/6f6ef438913391703598d86d606c/CleanShot+2026-03-20+at+09_11_43.png?expires=1796481900&amp;signature=b3b371430d285db1d16ccf13076edf1f634a8f059829842a8d1fddcb3892419e&amp;req=diEvFc58nYNbWfMW1HO4zcOgigO%2B2Sl8ZwSvwegvtgz4SKGO4zpFe8Ufriea%0Aq6tDr5GWxvF3tOZlXxk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183720240/6f6ef438913391703598d86d606c/CleanShot+2026-03-20+at+09_11_43.png?expires=1796774400&amp;signature=11e68c54be3f8b7750873e7f89c5dc0df4b860d409506af8855d69dc22d534a2&amp;req=diEvFc58nYNbWfMW3nq%2BgS9JzlhU7fOLRbnmZ15UIz0Huhr7KNETZwtyQ9YP%0AWe%2FJxwo6dd01oEKAv%2FtxhAlmEdw%3D%0A)
 
 ### Start from scratch
 
 Selecting “Start from scratch” allows you to set up a new folder with instructions and files:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177090014/07832b50003cf7fd3b4e9c7c448b/3385d9b8-c3e7-42b9-ae3f-4d213baa53a7?expires=1796481900&amp;signature=f7058f2ba0d57927e339124e4bfe97d2d10bd9a3befc08a3f0bec97db639d755&amp;req=diEgEcl3nYFeXfMW1HO4zZCoQotBRnSfvb0suCMAnj1fbndjLx%2F3hXObuSX0%0Ae1zbIDLzaimepID889g%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177090014/07832b50003cf7fd3b4e9c7c448b/3385d9b8-c3e7-42b9-ae3f-4d213baa53a7?expires=1796774400&amp;signature=06662ac50cc415ce37eaf246a01db07303890f488dd506e3305b26b9b944f7ff&amp;req=diEgEcl3nYFeXfMW3nq%2BgQzh0zjogiDPyX9%2FmMBCSA2hFFj6xqGOUE3MjWva%0AixLCJsj2JD02CfqI8f%2Fy9PD%2Ftgk%3D%0A)
 
 ### Import from a Claude project
 
 After selecting “Import from project,” you’ll see a “Search projects in Chat…” field:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1796481900&amp;signature=d7ccc9353d52974e74310d087de7016a431647844766782f61427f6ae36fc72d&amp;req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UWVZwpkWjggUT7FIJz9XJlLlIjbSyFqorlhp%0AjsB%2BJbEzt06ITbfhiZw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1796774400&amp;signature=b4bb2f502e344b9d7ab9e8d9b63daebcbeca0d4d38d6ae376c3b2883002c9408&amp;req=diEvFc5%2FmohZW%2FMW3nq%2BgTD%2BXnQPQQRgf8SJnMKe4XsCJLQepGo%2Bb7%2F6k3jx%0APpQGMumuvy7OD9xmu3lLjrzXOhw%3D%0A)
 
 Clicking into the field will display a drop-down showing your recent projects, but you can also use it to search all your projects. After you select a chat project (bulk upload is not supported), you can name the new Cowork project and choose where to save it on your computer:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183727973/7a25430123d9e13e7c3cdd411f70/CleanShot+2026-03-20+at+09_13_41.png?expires=1796481900&amp;signature=e02c756e4e39eb24adc026432f68b3baf02cb26b5c9cf20c826eba574accba02&amp;req=diEvFc58mohYWvMW1HO4zU%2FKAyVC9CLFI7f%2FdY0VL6heBjdiiQqAi%2F7HymGD%0ALKm57n4t8jPMIM8JRCI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183727973/7a25430123d9e13e7c3cdd411f70/CleanShot+2026-03-20+at+09_13_41.png?expires=1796774400&amp;signature=b16b1075264c63b49457ce2520b85feb8d889bdcc7cac341abb6297e715ec46a&amp;req=diEvFc58mohYWvMW3nq%2Bga1gukvj%2FMcBoweHI3TxybNJ4wDKnfyIRzIgtl4u%0AYp4cWHFhTkib4vlocJkTG79K8tU%3D%0A)
 
 Clicking “Create” will transfer the files and instructions from your existing Claude project and create a new Cowork project.
 
@@ -42,11 +42,11 @@ Clicking “Create” will transfer the files and instructions from your existin
 
 If you select “Use an existing folder,” you’ll be prompted to pick a file to use as context for the new Cowork project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087935/2f0052dae601d0b7fecdc029e1c3/2e3ca9e7-23b1-436e-bbdb-edcd31c41f15?expires=1796481900&amp;signature=d163531643e1596165ba6820ba5835ddbecc288485ce80b2d531d3d2878cd75b&amp;req=diEgEcl2mohcXPMW1HO4zejrnjDSHSJWuv8e2Xj2xOUMcqHYGDYH5LDcsphN%0Aocm4KAc1%2BRMSVKK8DDM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087935/2f0052dae601d0b7fecdc029e1c3/2e3ca9e7-23b1-436e-bbdb-edcd31c41f15?expires=1796774400&amp;signature=b222cf5054d04493b7b30d209080b6a1d3c6fb88fc933c6f50a7176ed40ebbb4&amp;req=diEgEcl2mohcXPMW3nq%2BgQekV9tTOMwVFZwJNd33oKqUyR1cW6Zln9fGEpU5%0AqfeebEp6%2FzOgzSJp7cUp4ozqra0%3D%0A)
 
 After selecting a folder, you can name the new Cowork project, choose where to save it on your computer, add instructions, and attach any additional files. Click “Create” to start using your new project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087937/f59dbe3fc28448a9597ea097cb4d/96a59acb-4054-4b4b-a208-751f9711f535?expires=1796481900&amp;signature=9ebe5cc63d60a0ba7fc45d0f43f3593fae292f0f911e7c937ea24cdcd773cb57&amp;req=diEgEcl2mohcXvMW1HO4zUq4VuWwi6MzMfnqHouW6MI5iDbm%2BreQiPriIzqX%0As907x7dWr5cBD1aEtP4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087937/f59dbe3fc28448a9597ea097cb4d/96a59acb-4054-4b4b-a208-751f9711f535?expires=1796774400&amp;signature=6c0429132b2a0603d160ff57fca5ac17cb0f2e40fc26d5a5ec68020eaa031cbd&amp;req=diEgEcl2mohcXvMW3nq%2BgY9ePC74roj3qsWgV6Sj3BIQO64Xb6Dn4paBFjWU%0AFApzDVCWQDI2eaakaJa2hqPPDCU%3D%0A)
 
 ---
 

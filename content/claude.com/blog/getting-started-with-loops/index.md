@@ -173,7 +173,13 @@ For more information, read the Claude Code docs on [running agents in parallel,]
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[ArticleDec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleNov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -193,15 +199,7 @@ Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-wh
 
 How security and technical leaders can understand and bound risk as they scale Claude Code
 
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
+Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 
 ## Transform how your organization operates with Claude
 

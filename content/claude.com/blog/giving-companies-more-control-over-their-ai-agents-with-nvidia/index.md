@@ -52,7 +52,13 @@ Explore our [docs (opens in new tab)](https://platform.claude.com/docs/en/manage
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
 
 ### New ways to build with Claude on AWS
 
@@ -70,11 +76,7 @@ Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agen
 
 Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
-
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
 
 ## Transform how your organization operates with Claude
 

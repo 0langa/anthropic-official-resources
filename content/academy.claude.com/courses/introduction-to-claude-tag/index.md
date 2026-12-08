@@ -1,6 +1,6 @@
 # Introduction to Claude Tag
 
-Claude Tag (beta) brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
+Claude Tag brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
 
 11 lessons2.5 hr1 quizCompletion badge
 
@@ -43,24 +43,35 @@ You work with Claude Tag in your channels and threads, by writing to it the way 
 
 ### Get started with Claude Tag
 
-5 lessons
-
 What Claude Tag is, the main places you can work with it (a DM, a public channel, a private channel), and how to choose between them
+
+- [Tag Claude to see what you can do](https://academy.claude.com/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens)
+- [Claude in a DM](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-dm)
+- [Claude in a public channel](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)
+- [Claude in a private channel](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-private-channel)
+- [Pick the right place for the work](https://academy.claude.com/courses/introduction-to-claude-tag/pick-the-right-place-for-the-work)
 
 ### Shape how Claude works in your channels
 
-3 lessons
-
 How Claude remembers your corrections, how to give a channel its own rules and job, and how to have Claude reply or repeat tasks without being tagged
+
+- [Refine Claude's work through memory and instructions](https://academy.claude.com/courses/introduction-to-claude-tag/refine-claudes-learning-through-feedback)
+- [Proactivity: let Claude reply without being tagged](https://academy.claude.com/courses/introduction-to-claude-tag/proactivity-let-claude-reply-without-being-tagged)
+- [Put recurring work on a schedule](https://academy.claude.com/courses/introduction-to-claude-tag/put-recurring-work-on-a-schedule)
 
 ### Run one task well
 
-1 lesson
-
 One task from start to finish: choose it, write the request, let Claude work, and review the result
+
+- [Write a request Claude can work with](https://academy.claude.com/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with)
 
 ### Expand Claude's ownership to larger tasks and ongoing work
 
-2 lessons
-
 How to hand Claude something to look after over time, and a checklist to review how your team works with it
+
+- [Expand what Claude owns](https://academy.claude.com/courses/introduction-to-claude-tag/expand-what-claude-owns)
+- [Review your team's habits](https://academy.claude.com/courses/introduction-to-claude-tag/review-your-teams-habits)
+
+### Check your understanding
+
+- [Course quizQuiz](https://academy.claude.com/courses/introduction-to-claude-tag/course-quiz)

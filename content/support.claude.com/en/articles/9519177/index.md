@@ -106,17 +106,15 @@ Pinning a project allows for quick access from your projects and chats list, vis
 
 ## How to move chats into projects
 
-You can move a standalone chat into a project by clicking on the dropdown arrow next to the chat name, then “Add to project”:
-
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190248/0f19c8de18b494a27be252fdfaff/d4e7a5c5-25f5-4623-862b-c593d2dc0b39?expires=1796366700&amp;signature=d0b1ce09dee66a59c3d7b3d2b2d3bda1b2efd970096b37c7045bdfc0581f6c23&amp;req=dScvEsh3nYNbUfMW1HO4zQABaGdvTKYSBSXNVFXQ%2FVE1irK1eiUF6h1NNCHk%0Ai0LH4h%2BW%2BNlNn3ww4h0%3D%0A)
+You can move a standalone chat into a project by clicking on the three-dot menu "···" next to the chat name, then "Add to project."
 
 Browse or search for the correct project in the **Move chat** modal that appears, then click on it to move the chat.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1796366700&amp;signature=e9c227b7785e2e0eaca1630250b009cfdf954f42f9e722802b34eb1e4ae35dd0&amp;req=dScvEsh3nYhaWPMW1HO4zSMECyazzQ8GgYbpTjViBxDeAB7mXbLHfG97QVll%0Aa0Iq9%2BNuCNfKCHR3RaA%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1796839200&amp;signature=ffbf162247425091c244642901b2a9c6abe3371f0cc9e9412feaff3f52b4b523&amp;req=dScvEsh3nYhaWPMW3nq%2BgaHJV1YElYUf%2FCmLKq4iewpoUSMp0sqfDHEVjw%2Bv%0ASxidQDx5qvtSz%2F0tje83F9RFB44%3D%0A)
 
 You can also remove chats from projects, or move them between projects, using the same dropdown menu within the chat:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1796366700&amp;signature=c0fb06262cf62c61d1c0131d44fb8b71e6a983c3f83ef91a9e4c84801209bcff&amp;req=dScvEsh2mIdXW%2FMW1HO4zb6DufEvCEMNS2r1%2FGRlqOQF%2FgzL%2B5X3FoFMyejv%0AjwYftNwLYNKeOONftGw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1796839200&amp;signature=0b3d77c3f67e0e5fb268e31e03c7b7b80766bbb15a79075b2b8cffa95b6003e9&amp;req=dScvEsh2mIdXW%2FMW3nq%2BgcRackgj61SsA4hgXkUx%2BGFzS%2FzgSzHxm6YhqABR%0ASw0G0%2FennGd195onigx%2FASRexcU%3D%0A)
 
 ---
 

@@ -18,6 +18,14 @@ Claude Enterprise
 
 (opens in new tab)](https://www.anthropic.com/research/honeytokens)
 
+[ArticleDec 3, 2026
+
+### Understanding the business value of Claude Code
+
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
+
 [ArticleNov 25, 2026
 
 ### Migrating our Messages API to Rust
@@ -44,16 +52,6 @@ We asked Claude to design three electronic devices: a speakerphone, a voice-assi
 
 (opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)
 
-[ArticleNov 6, 2026
-
-### The components of agent memory
-
-For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next. Here's how "dreaming" helps it organize memory and correct mistakes.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/components-of-agent-memory)
-
 [ArticleDec 3, 2026
 
 ### Containing AI agents with honeytokens
@@ -68,9 +66,15 @@ Featured resource 1 of 5: Containing AI agents with honeytokens
 
 Advanced filters
 
-Showing 9 of 20 resources
+Showing 10 of 21 resources
 
-[ArticleMay 12, 2026
+[Guide32 min read
+
+### Claude for the legal industry
+
+A practical deployment guide: Claude products for legal teams, real workflow examples, and a phased rollout roadmap.
+
+Claude Enterprise](https://claude.com/resources/guides/claude-for-the-legal-industry)[ArticleMay 12, 2026
 
 ### Claude for the legal industry
 
@@ -122,6 +126,6 @@ How enterprises are building and deploying AI agents in production, based on a s
 
 Claude Platform](https://claude.com/resources/guides/the-2026-state-of-ai-agents-report)
 
-Showing 9 of 20 resources
+Showing 10 of 21 resources
 
 [View previous](https://claude.com/resources/insights)

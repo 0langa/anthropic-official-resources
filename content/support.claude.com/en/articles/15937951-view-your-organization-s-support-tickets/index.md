@@ -21,13 +21,11 @@ The portal must be opened from within a Claude or Console web session:
 
 1. Log in to your Claude or Console account.
 
-2. Click your initials or name in the lower left corner and select “Get help” from the menu.
+2. Click your initials or name in the lower left corner. In Claude, select "Help," and then select "Get help." In Console, select "Get help."
 
 3. Select the “Messages” panel in the messenger that appears.
 
 4. Click the portal link at the top of the panel (“Looking for your company’s conversations? Go to customer portal”).
-
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327968/cebd68e8fd893a51c8bdf3edcb10/2ebb320b-15cf-4e60-a380-c6bb173ea611?expires=1796367600&amp;signature=41a690acc0ea0b1dd3235798c9bee3f3b17cf4cda010b5704cfa6b96ddd9b391&amp;req=diUjE8p8mohZUfMW1HO4zapwI0Q3YpbY2xzTpDBjzI%2FqSWf8OywZZRImAwbD%0AAM8a4QRT%2Fr%2FjU6prHuY%3D%0A)
 
 **Note:** The portal requires session authentication from the messenger, so opening the portal from a direct link or bookmark may not work reliably.
 
@@ -39,7 +37,7 @@ The portal must be opened from within a Claude or Console web session:
 
 3. Click any row to open the full conversation thread and see its status.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327970/e8e46b36c7e4ea25a7bcf621e024/e867f372-1192-4a1a-9345-d53ae985ca60?expires=1796367600&amp;signature=b23d6c56d1bf16332ce4892f3c77190cbeeb05a41ba2022e53b46175d1efb344&amp;req=diUjE8p8mohYWfMW1HO4zagalNn%2BrESxUedsMn4pB%2BNqO9rEuzw2IFkKMYuN%0AkWvUDHvQkSTHF%2Frp2%2BU%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327970/e8e46b36c7e4ea25a7bcf621e024/e867f372-1192-4a1a-9345-d53ae985ca60?expires=1796747400&amp;signature=c095e32835c10a4e86be63e28bf63ee52aa99b39c0e15c27c2a4abac6e6d8927&amp;req=diUjE8p8mohYWfMW1HO4zagalNn6rkSzUedsMn4pB%2BMGBzU9IS1SLm1rMnPq%0AV2mg26ARaQH0MX0BWZY%3D%0A)
 
 ## Why is there an organization dropdown?
 

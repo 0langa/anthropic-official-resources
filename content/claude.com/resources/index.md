@@ -9,11 +9,11 @@ Search AI agents`⌘K`
   ### The AI-native SDLC playbook
 
   Claude Enterprise2 more: Claude Code and Claude TagClaude CodeClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
-- [ArticleAug 20, 2026
+- [ArticleNov 23, 2026
 
-  ### The Claude Code guide for startups
+  ### The enterprise guide to securing coding agents
 
-  Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)
+  Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 - [ArticleNov 12, 2026
 
   ### Using Claude Opus 5.5 as your daily driver for knowledge work](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)
@@ -64,7 +64,13 @@ Open a pull request and get back to building. Claude can now review pull request
 
 [Learn more](https://claude.com/resources/articles/introducing-claude-ship)
 
-[ArticleDec 2, 2026
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
@@ -92,11 +98,7 @@ Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-
 
 Open the artifacts you use every day like any other app, and let them do more on your computer
 
-Claude apps](https://claude.com/resources/articles/install-as-app)[ArticleNov 24, 2026
-
-### MCP servers can now ship skills, run tasks, and more with Claude
-
-Claude appsClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
+Claude apps](https://claude.com/resources/articles/install-as-app)
 
 ## Best practices
 
@@ -104,15 +106,15 @@ Proven workflows and practical guides to help your team get more out of Claude, 
 
 [See more](https://claude.com/resources/best-practices)
 
-![Animated diagram of a request passing through external checks, a model inside an environment with a hard ceiling, and external checks on the way out.](https://assets.claude.com/81ca1073236829b885ca6f2ae029e643beaba415.gif)
+![A two-by-two grid of commercial fit against technical fit. High on both: highest priority builds. High commercial fit only: agent candidate, prove the tech case. High technical fit only: agent candidate, prove the business case. Low on both: deprioritize.](https://assets.claude.com/d3a6d5112410530d134d26d8220926014a3d0345.png?w=2400&q=75&fm=webp&fit=max)
 
 Article
 
-### The enterprise guide to securing coding agents
+### How Anthropic's engineers turn ideas into AI agents
 
-How security and technical leaders can understand and bound risk as they scale Claude Code
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-[Learn more](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
+[Learn more](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 [WebinarUpcoming | Dec 14, 2026
 
@@ -126,13 +128,13 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[WebinarOn demand
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
 
-### How the Claude Code team does code review
+### The enterprise guide to securing coding agents
 
-When agents write the code, pull requests pile up faster than anyone can read them.
+How security and technical leaders can understand and bound risk as they scale Claude Code
 
-Claude Code](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)
+Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 
 Recurring webinars
 
@@ -142,21 +144,19 @@ Recurring webinars
 - [Building your first workflow with CoworkWebinar](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
 - [Claude Code: FoundationsWebinar](https://claude.com/resources/webinars/claude-code-foundations-series)
 
-[WebinarNov 17, 2026
+[WebinarOn demand
+
+### How the Claude Code team does code review
+
+When agents write the code, pull requests pile up faster than anyone can read them.
+
+Claude Code](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)[WebinarNov 17, 2026
 
 ### Build Agents with Claude Models on Google Cloud
 
 The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
 
-Claude PlatformClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
+Claude PlatformClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)
 
 ## Perspectives
 
@@ -198,15 +198,11 @@ Research, trends, and analysis on how AI is reshaping the way organizations work
 
 [See more](https://claude.com/resources/insights)
 
-![Diagram of three nested loops. An inner loop checks in under a second whether an edit to the Rust fixes a difference, an outer loop watches live traffic for hours or days to see if it is gone in production, and a memory loop turns people's corrections into new rules.](https://assets.claude.com/646b10239f5531800d19fc555ce25dd091f823e2.png?w=2400&q=75&fm=webp&fit=max)
+[ArticleDec 3, 2026
 
-Article
+### Understanding the business value of Claude Code
 
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-[Learn more (opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 
 Claude Academy
 
@@ -216,19 +212,23 @@ Claude Academy
 - [Claude Code 101Course](https://academy.claude.com/courses/claude-code-101)
 - [Connect your tools to unlock a smarter, more capable AI companionTutorial](https://academy.claude.com/tutorials/connect-your-tools-to-unlock-a-smarter-more-capable-ai-companion)
 
-[ArticleNov 13, 2026
+[ArticleDec 3, 2026
 
-### Building strong safety evaluations
+### Containing AI agents with honeytokens
 
-Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
 
-(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)[ArticleNov 9, 2026
+Claude Enterprise
 
-### Claude can design electronic prototypes from start to finish
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleNov 25, 2026
 
-We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.
+### Migrating our Messages API to Rust
 
-(opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)
+How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Enterprise announcements
 
@@ -284,13 +284,13 @@ Claude Platform](https://claude.com/resources/articles/building-agents-when-to-f
 
 ### Introducing Claude Duet
 
-A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)[ArticleDec 3, 2026
+A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)[ArticleDec 8, 2026
 
-### Understanding the business value of Claude Code
+### Bringing QuickBooks Financial Platform into Claude
 
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Guides
 
@@ -346,7 +346,9 @@ A hands-on workshop with Tenex for security leaders: build a Claude workflow tha
 
 ### Claude Rearview Roadmap Review: November 2026
 
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[WebinarOn demand
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)[WebinarOn demand
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 

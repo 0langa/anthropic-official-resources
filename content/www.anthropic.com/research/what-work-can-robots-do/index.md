@@ -699,8 +699,6 @@ Webb, Michael. 2020. "The Impact of Artificial Intelligence on the Labor Market.
 - [Russell Legate-Yang\*→](https://www.anthropic.com/search?author=russell-legate-yang)
 - [Maxim Massenkoff\*→](https://www.anthropic.com/search?author=maxim-massenkoff)
 
-  Co-author of this article.
-
 \*Lead authors. Contributed equally to this report
 
 ### Contributors

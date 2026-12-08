@@ -220,7 +220,7 @@ Disappointed ReactionNeutral ReactionSmiley Reaction
 ## Related Articles
 
 - [Use live artifacts in Claude Cowork](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+- [Get started with Claude Docs](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs)
 - [Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)
 - [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
-- [Get started with Claude Data](https://support.claude.com/en/articles/17454700-get-started-with-claude-data)
 - [Install an artifact as an app](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)

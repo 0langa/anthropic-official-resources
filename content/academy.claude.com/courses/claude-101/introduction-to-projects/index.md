@@ -46,7 +46,7 @@ For example, if you are working on creating new brand guidelines for a specific 
 
 Sometimes your project knowledge will approach the context window limit. Claude will automatically enable RAG mode to expand your project's capacity.
 
-Once your project is set up, you can initiate chats with Claude within the project. You can learn more about best practices for chatting with Claude by reviewing one of our other videos. You can make chats public so teammates can view and build onto your work.
+Once your project is set up, you can initiate chats with Claude within the project. You can learn more about best practices for chatting in Claude by reviewing one of our other videos. You can make chats public so teammates can view and build onto your work.
 
 There are three permission levels that control who can do what in your projects. Can view members can view project contents, access knowledge, and chat, but can't make changes. Think read-only access with discussion rights. Can edit members have full collaboration power. They can modify instructions, update knowledge, manage members, and actively contribute to the project. Project creators control everything. Plus, they decide who sees the project. They can share with specific people or make private projects visible to the entire organization. The right permissions keep your project secure while enabling smooth collaboration, so pick the options that work best for your team.
 
@@ -236,7 +236,7 @@ For example, if you are working on creating new brand guidelines for a specific 
 
 Sometimes your project knowledge will approach the context window limit. Claude will automatically enable RAG mode to expand your project's capacity.
 
-Once your project is set up, you can initiate chats with Claude within the project. You can learn more about best practices for chatting with Claude by reviewing one of our other videos. You can make chats public so teammates can view and build onto your work.
+Once your project is set up, you can initiate chats with Claude within the project. You can learn more about best practices for chatting in Claude by reviewing one of our other videos. You can make chats public so teammates can view and build onto your work.
 
 There are three permission levels that control who can do what in your projects. Can view members can view project contents, access knowledge, and chat, but can't make changes. Think read-only access with discussion rights. Can edit members have full collaboration power. They can modify instructions, update knowledge, manage members, and actively contribute to the project. Project creators control everything. Plus, they decide who sees the project. They can share with specific people or make private projects visible to the entire organization. The right permissions keep your project secure while enabling smooth collaboration, so pick the options that work best for your team.
 

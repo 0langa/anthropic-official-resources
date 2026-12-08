@@ -132,7 +132,7 @@ You can toggle the skill off again at any time, or delete it from your list enti
 
 ### Install a skill from your organization's directory
 
-1. In Cowork, click **Customize** in the left sidebar, then click the "+" button to open the directory.
+1. In Cowork, click "Customize" (or "Explore" if you have the new look) in the left sidebar, then click the "+" button to open the directory.
 
 2. Click the **Skills** tab.
 
@@ -214,7 +214,7 @@ To remove a custom skill you've uploaded:
 
 4. To delete the custom skill entirely, click the "..." button next to the toggle, then select "Delete":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1796481000&amp;signature=d2e45e2ec8f5546eafad31fcd0526f79029bcc21341ee1bbc2e2c5560bea29fa&amp;req=diEnE8p3nINYWvMW1HO4zSOgDi0syuetH%2BdCnFXB0uhLVGpwoqbCoi5vVK25%0AwuLi%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1796774400&amp;signature=0ff0a2e6f060caf172c8df5229810b3af391a3534da47a14e0f80e374bef71b6&amp;req=diEnE8p3nINYWvMW3nq%2BgQ%2B4%2F5bohmZLwFUT2ztkCRgq59z6vNipiyjPcvp1%0AYqkGds3GfY417GQzyQ1R7kX%2F%2F4A%3D%0A)
 
 5. Click "Delete" in the confirmation prompt.
 

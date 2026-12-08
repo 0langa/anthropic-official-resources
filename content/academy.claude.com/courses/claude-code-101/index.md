@@ -43,32 +43,44 @@ New developers entering software engineering who want AI-assisted workflows from
 
 ### What is Claude Code?
 
-2 lessons
-
 Before you write your first prompt, it helps to know what's actually happening when Claude Code runs. This section explains what separates an AI coding agent from a chat-based assistant, then walks through the agentic loop — gather context, take action, verify results — and the tools and permissions that govern each step. You'll come away with a mental model that makes everything in the rest of the course click.
+
+- [What is Claude Code?](https://academy.claude.com/courses/claude-code-101/what-is-claude-code)
+- [How Claude Code works](https://academy.claude.com/courses/claude-code-101/how-claude-code-works)
 
 ![](https://academy.claude.com/assets/media/f3f8601abc89482c2dff18caa08559f50cf354ab4afbc987d17baf3497c43ebe.webp)![](https://academy.claude.com/assets/media/f6ce8becca8105c3a825b2735b711fb69c6f8c57238998ecb6a11d8fb37a73ab.webp)
 
 ### Your first prompt
 
-2 lessons
-
 Get Claude Code running wherever you already work — in the terminal, inside VS Code or JetBrains, in Claude Desktop, or on the web. Then write your first prompt and see how manual mode, accept edits, auto mode, and Plan Mode change the way Claude responds, so you can pick the right level of oversight for the task in front of you.
+
+- [Installing Claude Code](https://academy.claude.com/courses/claude-code-101/installing-claude-code)
+- [Your first prompt](https://academy.claude.com/courses/claude-code-101/your-first-prompt)
 
 ![](https://academy.claude.com/assets/media/c2deac535ccf8f76f8500b9b21ac768c7f2184cfbb9a41b06c441db221278d55.webp)![](https://academy.claude.com/assets/media/fc5d6d80530612974166d59deff6b0fa8176f1b6a7625521c02af9e849a69487.webp)
 
 ### Daily workflows
 
-3 lessons
-
 This is where Claude Code becomes part of how you ship. Learn the Explore → Plan → Code → Commit rhythm for tackling real tasks, use the context-management commands to keep long sessions fast and focused, and review what Claude changed, with your own eyes and a fresh-context reviewer, before you commit it.
+
+- [The explore → plan → code → commit workflow](https://academy.claude.com/courses/claude-code-101/the-explore-plan-code-commit-workflow)
+- [Context management](https://academy.claude.com/courses/claude-code-101/context-management)
+- [Code review](https://academy.claude.com/courses/claude-code-101/code-review)
 
 ![](https://academy.claude.com/assets/media/748c538ad8ccba07f4d2383a9c823daec03412c57cb2da573b58b603a816b348.webp)
 
 ### Customizing Claude Code
 
-5 lessons
-
 Out of the box, Claude Code is general-purpose. This section shows you how to make it yours: write a CLAUDE.md file so it remembers your project's conventions, build subagents and skills for the workflows you repeat, wire in external systems through MCP servers, and add hooks for deterministic guardrails. By the end you'll have a setup tuned to the way your team actually works.
 
+- [The CLAUDE.md file](https://academy.claude.com/courses/claude-code-101/the-claude-md-file)
+- [Subagents](https://academy.claude.com/courses/claude-code-101/subagents)
+- [Skills](https://academy.claude.com/courses/claude-code-101/skills)
+- [MCP](https://academy.claude.com/courses/claude-code-101/mcp)
+- [Hooks](https://academy.claude.com/courses/claude-code-101/hooks)
+
 ![](https://academy.claude.com/assets/media/0ae9230fa9bd43f8d0cf694b149bd8b311a893f79b94b660136310909e2bd842.webp)![](https://academy.claude.com/assets/media/b1a06d488fbd0b3bd40c5226de55c92181a9e9b83f959615ce75d8d21faf5cbc.webp)![](https://academy.claude.com/assets/media/805d1fe947397190164712de4dff83d32460cb51718ec55e40ef47ed3117fbc9.webp)
+
+### Quiz
+
+- [Course quizQuiz](https://academy.claude.com/courses/claude-code-101/course-quiz)

@@ -50,7 +50,13 @@ Once an Owner [turns projects on (opens in new tab)](https://claude.ai/admin-set
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[ArticleDec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
 
 ### Claude Managed Agents for Amazon Bedrock is now available in public preview
 
@@ -68,13 +74,7 @@ Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-vi
 
 Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
 
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[ArticleNov 24, 2026
-
-### Turn artifacts into Mac and Windows apps
-
-Open the artifacts you use every day like any other app, and let them do more on your computer
-
-Claude apps](https://claude.com/resources/articles/install-as-app)
+Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
 
 ## Transform how your organization operates with Claude
 
