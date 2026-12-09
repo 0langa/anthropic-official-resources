@@ -4,11 +4,11 @@ How to transform your software development lifecycle with AI—stage by stage.
 
 ‍
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Enterprise, Claude Code, Claude Tag
-- AuthorLouis Claxton
-- DateAugust 21, 2026
-- Reading time40 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Enterprise, Claude Code, Claude Tag
+- Author Louis Claxton
+- Date August 21, 2026
+- Reading time 40 min
 - ShareCopy link
 
 Prefer a PDF?
@@ -198,7 +198,7 @@ Once approved by the product owner, Claude takes the accepted `intent.md` and pr
 
 The product owner reviews that spec, but doesn't write it. The goal of this process is to create a spec the engineering team can plan against, with flagged areas of concern.
 
-Front-end work is the clearest example. Once the `intent.md` is accepted, the product owner mocks the design up in [Claude Design](https://claude.com/product/design) (beta) from the `intent.md`, iterates on the mock, and then exports it to Claude Code to build.
+Front-end work is the clearest example. Once the `intent.md` is accepted, the product owner mocks the design up in [Claude Design](https://claude.com/product/design) from the `intent.md`, iterates on the mock, and then exports it to Claude Code to build.
 
 TraditionalRequirements and design are separate phases run by separate teams. Analysts formalize the idea into requirements and designers then parse those back into a design. The separation exists for accountability, but it is slow and lossy.
 
@@ -798,7 +798,7 @@ Copy
           "matcher": "Bash",
           "hooks": [
             { "type": "command",
-              "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/production-gate.sh" }
+              "command": "\"${CLAUDE_PROJECT_DIR}\"/.claude/hooks/production-gate.sh" }
           ]
         }
       ]
@@ -813,7 +813,11 @@ Copy
 ```
 #!/bin/bash
 # Production deploys require a named release authorization
-cmd=$(jq -r '.tool_input.command' < /dev/stdin)
+shopt -s nocasematch
+if ! cmd=$(jq -er '.tool_input.command'); then
+   echo "The release gate couldn't read the command. Is jq installed?" >&2
+   exit 2
+fi
 if [[ "$cmd" == *"deploy"* && "$cmd" == *"production"* ]]; then
    if [ -z "$RELEASE_APPROVAL" ]; then
      echo "Production deploys need a release authorization." >&2
@@ -822,6 +826,8 @@ if [[ "$cmd" == *"deploy"* && "$cmd" == *"production"* ]]; then
 fi
 exit 0
 ```
+
+Make the script executable: `chmod +x .claude/hooks/production-gate.sh`. A hook in project settings doesn’t run if Claude starts in a subfolder, so put any gate that must always hold in managed settings. This gate only checks Bash commands, so deploy tools that Claude calls over MCP need a gate of their own.
 
 #### Governance considerations
 
@@ -881,7 +887,7 @@ What each line buys, in control terms
 
 `credentials` closes the gap the deny rules leave open. `permissions.deny` governs Claude's file tools, but a sandboxed shell command could still read `~/.ssh` or `~/.aws/credentials` by default; this block denies those reads and strips the named secrets from the environment of every sandboxed command.
 
-`allowManagedHooksOnly` means the approval gates from this play are the only hooks that run; nothing local can add to or replace them.
+`allowManagedHooksOnly` means only managed hooks, Agent SDK hooks and hooks from plugins that managed settings force-enable run; hooks in user, project, and local settings are blocked, including the .claude/settings.json example above. To keep this play’s approval gate enforced, define it in the managed file’s own hooks block.
 
 `disableSideloadFlags` and `strictKnownMarketplaces` mean every skill, agent, hook and MCP server on an engineer's machine arrived through the organization's approved plugin marketplace, never from a home directory.
 
@@ -977,7 +983,7 @@ AI-nativeA trigger such as a control-band breach, a ticket, a channel message or
 
 ### Closing the loop
 
-A deterministic script watches production and invokes Claude when a control band is breached. Monitoring of a breach is a helpful example of the pattern for the loop running autonomously, while the [Claude Tag](https://claude.com/product/tag) (public beta) section at the end of the stage covers work arriving through different channels.
+A deterministic script watches production and invokes Claude when a control band is breached. Monitoring of a breach is a helpful example of the pattern for the loop running autonomously, while the [Claude Tag](https://claude.com/product/tag) section at the end of the stage covers work arriving through different channels.
 
 Getting started
 
@@ -1086,7 +1092,7 @@ Vulnerabilities found by the scheduled scan set against those found in productio
 
 ### Claude on call with Claude Tag
 
-Incidents can also arrive via other means such as workplace communication apps, like Slack or Teams. Incidents can look like a 10pm Slack message for an urgent fix on an incident channel and can now be actioned immediately. Claude Tag (public beta currently available in Slack) makes Claude a member of those channels under its own identity, so each new incident gets a first responder and the response itself becomes part of the loop and memory for future incidents.
+Incidents can also arrive via other means such as workplace communication apps, like Slack or Teams. Incidents can look like a 10pm Slack message for an urgent fix on an incident channel and can now be actioned immediately. Claude Tag (currently available in Slack) makes Claude a member of those channels under its own identity, so each new incident gets a first responder and the response itself becomes part of the loop and memory for future incidents.
 
 The conversation and institutional knowledge stay in the channel, with anyone in the channel able to guide and action the response. Any team member can test hypotheses, explore new options and investigate in real time with the channel history adding to the auditability. Through access to MCP Claude verifies the metric is back at baseline and confirms it in the thread, writes the post-mortem to a version-controlled lessons file that future investigations can read.
 
@@ -1118,7 +1124,29 @@ Thanks to Jim Blackhurst, Will Steuk, and Jamal Arif for their contributions to 
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -1126,29 +1154,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

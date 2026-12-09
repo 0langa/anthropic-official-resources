@@ -8,39 +8,39 @@ Unsubscribe at any time.
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[WebinarUpcoming | Dec 15, 2026
+[Webinar Upcoming | Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[WebinarUpcoming | Dec 14, 2026
+[Webinar Upcoming | Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
 A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
 
-[WebinarOn demand
+[Webinar On demand
 
 ### Claude Rearview Roadmap Review: November 2026
 
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.
 
-[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)
+
+[Webinar On demand
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
 A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
 
-[WebinarUpcoming | Dec 17, 2026
+[Webinar Upcoming | Jan 20, 2027
 
-### From Claude Code to an AI-native SDLC
+### How Anthropic secures its agents
 
-In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
+Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
 
-Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
-
-[WebinarUpcoming | Dec 15, 2026
+[Webinar Upcoming | Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
@@ -52,7 +52,23 @@ Advanced filters
 
 Showing 12 of 127 resources
 
-[WebinarOn demand
+[Webinar On demand
+
+### Enterprise Transformation with Claude on AWS: Paths to Production
+
+There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
+
+Claude Platform Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ceba8af9-f89f-4c14-bfda-7b2bf684e185)[Webinar On demand
+
+### Claude in Microsoft Foundry: Tool Integrations in Practice
+
+A single well-crafted prompt only gets an agent so far. This session shows how to take agents further with tool integrations…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/88114514-a17c-445d-8616-664ac3747124)[Webinar On demand
 
 ### How to control costs and show ROI for Claude Code on Google Cloud
 
@@ -60,7 +76,7 @@ Teams running Claude Code at scale eventually get the same two questions. What i
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4508fc6a-abed-4aab-b1e0-d5277d015d6e)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4508fc6a-abed-4aab-b1e0-d5277d015d6e)[Webinar On demand
 
 ### Claude in Microsoft Foundry: Tool Integrations in Practice
 
@@ -68,7 +84,7 @@ A single well-crafted prompt only gets an agent so far. This session shows how t
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/711836c2-1711-439c-8431-9a37b0115d0b)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/711836c2-1711-439c-8431-9a37b0115d0b)[Webinar On demand
 
 ### Opus 5.5 for Work
 
@@ -76,7 +92,7 @@ Claude Opus 5.5 is now available, and it’s our most capable Opus model for eve
 
 Claude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Webinar On demand
 
 ### Modernizing Legacy Code with Claude Code
 
@@ -84,13 +100,13 @@ Most modernization programs stall before the new system ships. Legacy code is po
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[Webinar On demand
 
 ### How to Roadmap with Decisions Rather Than Dates
 
 Many of the "best practices" of engineering leadership have been built around managing dates, timelines and priorities. However,…
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)[Webinar On demand
 
 ### Enterprise Readiness: A CISO's Guide to Deploying Claude
 
@@ -98,7 +114,7 @@ The best security teams don't block AI. They lead the rollout, with full visibil
 
 Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[Webinar On demand
 
 ### Inside Claude for Financial Advisors
 
@@ -106,15 +122,15 @@ Most advisors spend more of their week getting ready for client meetings and fol
 
 Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)[Webinar On demand
 
 ### Enterprise Transformation with Claude on AWS: Paths to Production
 
 There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
 
-Claude PlatformClaude Enterprise
+Claude Platform Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/13647298-532d-4383-8615-cc332a560936)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/13647298-532d-4383-8615-cc332a560936)[Webinar On demand
 
 ### Scaling Claude with Cost Controls
 
@@ -122,51 +138,37 @@ Join Anthropic for a practical session on Claude Enterprise cost controls. In 45
 
 Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[WebinarOn demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Webinar On demand
 
 ### Building Claude Commerce Agents
 
 AI is rapidly changing commerce, and consumer brands and platforms are on the move to respond. In today's webinar, Ali Shazal…
 
-Claude Platform](https://claude.com/resources/webinars/building-claude-commerce-agents)[WebinarOn demand
-
-### Maximizing Value from Claude Code
-
-The same completed task can cost two very different amounts depending on how you are using Claude Code. In this session, we'll…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-maximizing-value)[WebinarOn demand
-
-### Claude in Microsoft Foundry: Tool Integrations in Practice
-
-A single well-crafted prompt only gets an agent so far. This session shows how to take agents further with tool integrations…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4e017033-014c-4089-9b6c-64ff1af7005b)
+Claude Platform](https://claude.com/resources/webinars/building-claude-commerce-agents)
 
 [View more](https://claude.com/resources/webinars?page=4)[View previous](https://claude.com/resources/webinars?page=2)
 
 ## Webinar series
 
-[Webinar series2 webinars
+[Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
 Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)
 
-[Webinar series3 webinars
+[Webinar series 3 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 
 Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
-[Webinar series6 webinars
+[Webinar series 6 webinars
 
 ### Build faster with Claude on Google Cloud
 
 This technical webinar series from Anthropic and Google Cloud is built for developers who want to move from prototype to…](https://claude.com/resources/webinar-series/claude-on-google-cloud)
 
-[Webinar series3 webinars
+[Webinar series 3 webinars
 
 ### From manual coding to multi-agent orchestration
 

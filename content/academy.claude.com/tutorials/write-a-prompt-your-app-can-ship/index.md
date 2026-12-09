@@ -137,19 +137,19 @@ Quick check
 
 The weather app's prompt says only "Write a notification for this forecast." Which line would you add to give Claude context?
 
-Morning notifications bring people back to the app, so this one matters a great deal to our team.Your reply goes out unedited as a push notification. People read it on a lock screen at 7 AM.Our app has two million users in 40 cities and has sent forecasts every day since 2019.
+Morning notifications bring people back to the app, so this one matters a great deal to our team.  Your reply goes out unedited as a push notification. People read it on a lock screen at 7 AM.  Our app has two million users in 40 cities and has sent forecasts every day since 2019.
 
 Quick check
 
 The notification has to fit on a lock screen. Which line would you add as the output format?
 
-Keep it short and easy to read, because people glance at their phone for a second.Write a bold headline, then two bullets for the morning and the afternoon.Write one sentence of plain text, under 100 characters, with no Markdown.
+Keep it short and easy to read, because people glance at their phone for a second.  Write a bold headline, then two bullets for the morning and the afternoon.  Write one sentence of plain text, under 100 characters, with no Markdown.
 
 Quick check
 
 The same prompt runs every morning, with a new forecast each day. Which line would you add as a constraint?
 
-Mention the weather that changes what people wear or carry. Skip the rest.Leave out the wind, because most people want to know whether it will rain.Choose your words with care, so that the forecast doesn't alarm anyone.
+Mention the weather that changes what people wear or carry. Skip the rest.  Leave out the wind, because most people want to know whether it will rain.  Choose your words with care, so that the forecast doesn't alarm anyone.
 
 ## Where to go next[](https://academy.claude.com/tutorials/write-a-prompt-your-app-can-ship)
 

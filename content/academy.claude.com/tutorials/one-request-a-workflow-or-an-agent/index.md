@@ -24,7 +24,7 @@ Quick check
 
 You plan a feature that drafts release notes from merged pull requests. You haven't built anything yet. What do you write down before you choose how much to build?
 
-The steps a workflow would run, in their orderThe tools an agent would need for the jobWhat a good release note looks like
+The steps a workflow would run, in their order  The tools an agent would need for the job  What a good release note looks like
 
 ## Start with a single request[](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)
 
@@ -40,7 +40,7 @@ Quick check
 
 A single request drafts release notes from merged pull requests. You run it on last month's releases and grade each note. What result tells you to try a workflow?
 
-Each fix for one kind of release makes another worseA few notes miss the first time you run the testEvery note passes, but more steps might score higher
+Each fix for one kind of release makes another worse  A few notes miss the first time you run the test  Every note passes, but more steps might score higher
 
 ## Move to a workflow when you can list the steps[](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)
 
@@ -81,7 +81,7 @@ Quick check
 
 Your release-notes workflow handles routine releases, but some need steps you can't list ahead of time. An agent would publish straight to customers, with no review and no way to pull a note back. What do you do for those releases?
 
-Move them to the agent, because you can't list the stepsKeep the workflow, and send those releases to a personMove them to the agent, and test it once it's live
+Move them to the agent, because you can't list the steps  Keep the workflow, and send those releases to a person  Move them to the agent, and test it once it's live
 
 ## Try it on a few feature ideas[](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)
 

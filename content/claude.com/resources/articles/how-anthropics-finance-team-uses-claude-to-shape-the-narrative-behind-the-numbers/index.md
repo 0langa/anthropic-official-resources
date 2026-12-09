@@ -2,10 +2,10 @@
 
 Alice Fong, on the corporate finance and strategy team at Anthropic, shares how she uses Claude to maintain a single coherent financial narrative for the CFO and board, and free up 10 to 20 hours a week for higher-impact work.
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude apps
-- DateMay 22, 2026
-- Reading time8 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude apps
+- Date May 22, 2026
+- Reading time 8 min
 - ShareCopy link
 
 In finance, your job is to shape the story behind the numbers: explaining why a key metric shifted, setting expectations based on market trends, and connecting financial results to product strategy. But it's easy to spend most of your time just making sure the numbers are right—re-reading a deck for the fourth time after the figures refresh again—instead of thinking about what those figures mean.
@@ -63,7 +63,29 @@ And if you don't know which Claude product to use, just ask Claude. With Claude 
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -71,29 +93,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

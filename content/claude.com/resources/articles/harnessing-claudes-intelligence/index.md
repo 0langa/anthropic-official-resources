@@ -2,10 +2,10 @@
 
 *Building applications that balance intelligence, latency, and cost.*
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Platform
-- DateApril 2, 2026
-- Reading time11 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Platform
+- Date April 2, 2026
+- Reading time 11 min
 - ShareCopy link
 
 One of Anthropic’s co-founders, Chris Olah, [says](https://www.darioamodei.com/post/the-urgency-of-interpretability) that generative AI systems like Claude are grown more than they are built. Researchers set the conditions to direct growth, but the exact structure or capabilities that emerge aren’t always predictable.
@@ -16,7 +16,7 @@ An agent harness is the software scaffolding around a model: the loop, tools, [c
 
 In this article, we share three patterns that teams should use when building applications that keep pace with Claude’s evolving intelligence while balancing latency and cost: use what it already knows, ask what you can stop doing, and carefully set boundaries with the agent harness.
 
-### **1. Lean on the model, not the harness: use what Claude knows**
+## **1. Lean on the model, not the harness: use what Claude knows**
 
 We suggest building applications using tools that Claude understands well.
 
@@ -32,7 +32,7 @@ We've seen Claude compose these general tools into patterns that solve different
 
 Programmatic tool calling, skills, and memory are compositions of our bash and text editor tools.
 
-### **2. Strip your agent harness down: ask what you can stop doing**
+## **2. Strip your agent harness down: ask what you can stop doing**
 
 [Agent harnesses encode assumptions](https://www.anthropic.com/engineering/harness-design-long-running-apps) about what Claude can’t do on its own. As Claude gets more capable, those assumptions should be tested.
 
@@ -108,7 +108,7 @@ Copy
 - B1F y=16 wall CONFIRMED SOLID at ALL x=9-28 (step 14557)
 ```
 
-### **3. Set boundaries carefully in your harness design**
+## **3. Set boundaries carefully in your harness design**
 
 Agent harnesses provide structure around Claude to enforce UX, cost, or security.
 
@@ -138,7 +138,7 @@ Finally, tools are useful for observability. When the action is a typed tool, th
 
 The decision to promote actions to tools should be continually re-evaluated. For example, Claude Code's [auto-mode](https://www.anthropic.com/engineering/claude-code-auto-mode) (in research mode at the time of publication) provides a security boundary around the bash tool: it has a second Claude read the command string and judge whether it's safe. This pattern can *limit* the need for dedicated tools, and should only be used for tasks where users trust the general direction. Dedicated tools can still earn their place for certain high-stakes actions.
 
-### The future of agent harness design
+## The future of agent harness design
 
 The frontier of Claude’s intelligence is always changing. Assumptions about what Claude can’t do need to be re-tested with each step change in its capability.
 
@@ -148,7 +148,7 @@ Removing this dead weight is important [because it can bottleneck](http://www.in
 
 *To use all tools and patterns discussed here, check out [our claude-api skill](https://github.com/anthropics/skills/tree/main/skills/claude-api).*
 
-### Acknowledgements
+## Acknowledgements
 
 Written by Lance Martin, member of technical staff on the Claude Platform team. Special thanks to Thariq Shihipar, Barry Zhang, Mike Lambert, David Hershey, and Daliang Li for helpful discussion on the topics covered. Thanks to Lydia Hallie, Lexi Ross, Katelyn Lesse, Andy Schumeister, Rebecca Hiscott, Jake Eaton, Pedram Navid, and Molly Vorwerck for their editorial review and feedback.
 
@@ -156,7 +156,29 @@ Written by Lance Martin, member of technical staff on the Claude Platform team. 
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -164,29 +186,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

@@ -2,13 +2,13 @@
 
 See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Platform
-- DateOctober 5, 2026
-- Reading time9 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Platform
+- Date October 5, 2026
+- Reading time 9 min
 - ShareCopy link
 
-*In our series, **How startups build with Claude**, we look at the decisions behind AI products. Here, we explore how [Cresta](https://cresta.com/) brought its expertise building AI-native customer experience into [Conductor](https://cresta.com/blog/cresta-conductor-the-agent-for-ai-agent-development), an agent that helps developers build and improve other agents.*
+*In our series, [**How startups build with Claude**](https://claude.com/resources/collections/how-startups-build-with-claude), we look at the decisions behind AI products. Here, we explore how [Cresta](https://cresta.com/) brought its expertise building AI-native customer experience into [Conductor](https://cresta.com/blog/cresta-conductor-the-agent-for-ai-agent-development), an agent that helps developers build and improve other agents.*
 
 <table class="DataTable-module-scss-module__1wNx5a__table"><thead><tr><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">The quick pitch</span></th></tr></thead><tbody><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Name</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Cresta</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Founded</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">2017</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">CEO</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Ping Wu</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Growth</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">$270M+ raised. $100M+ ARR. Helping organizations like United Airlines, CVS Health, and Marriott deliver exceptional customer experiences</span></td></tr></tbody></table>
 
@@ -97,7 +97,29 @@ See how [Conductor](https://cresta.com/blog/cresta-conductor-the-agent-for-ai-ag
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -105,29 +127,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

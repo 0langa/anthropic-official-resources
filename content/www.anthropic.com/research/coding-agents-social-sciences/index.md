@@ -30,9 +30,9 @@ Related articles
 
 - Economics
 
-  Nov 5, 2026
+  Dec 7, 2026
 
-  [AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude)
+  [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
 
 [View more](https://www.anthropic.com/search?topic=how-people-use-ai)
 
@@ -160,8 +160,6 @@ Wilmers, N., & Engzell, P. (2026). The Paper Factory. SocArXiv Preprints.
 
 - [Thomas Lyttelton\*→](https://www.anthropic.com/search?author=thomas-lyttelton)
 - [Maxim Massenkoff\*→](https://www.anthropic.com/search?author=maxim-massenkoff)
-
-  Co-author of this article.
 - [Nathan Wilmers\*→](https://www.anthropic.com/search?author=nathan-wilmers)
 
 \*Lead authors. Contributed equally to this report

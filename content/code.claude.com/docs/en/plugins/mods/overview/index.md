@@ -42,7 +42,7 @@ A mod installs as a plugin, from a marketplace. Give the plugin's name, an `@`, 
 
 [Install plugins](/docs/en/plugins/install) covers marketplaces, scopes, the VS Code extension and the Desktop app, and [keeping plugins updated](/docs/en/plugins/install#keep-plugins-updated).
 
-If you install or update a mod from your shell while a session is open, run `/reload-plugins` in that session to load it. Otherwise it loads the next time you start Claude Code.
+If you install or update a mod from your shell while a session is open, run `/reload-plugins` in that session to load it.
 
 ### Try a sample mod
 

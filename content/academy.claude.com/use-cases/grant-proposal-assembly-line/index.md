@@ -523,6 +523,16 @@ You can review a board update, a job posting, or any other draft the same way.
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-mql8m27m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hkk3syn7.png)
+
+  Getting started with Claude for nonprofits
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)[Start Getting started with Claude for nonprofits](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)
+
 
 ## Video transcript
 

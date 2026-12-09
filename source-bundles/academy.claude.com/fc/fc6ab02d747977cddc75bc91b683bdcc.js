@@ -1,0 +1,11 @@
+import{n as e,r as t}from"../../../../../react-ml7fx0sn.js";var n=t();function r(t){let r={a:"a",h2:"h2",h3:"h3",p:"p",strong:"strong",...e(),...t.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:"Seeing what other scientists have built helps you judge what is worth building for your own work."}),`
+`,(0,n.jsx)(r.p,{children:"Here are two examples. As you read, notice the job each one does and how the work gets checked."}),`
+`,(0,n.jsx)(r.h2,{id:"read-the-summaries",children:"Read the summaries"}),`
+`,(0,n.jsx)(r.h3,{id:"teaching-claude-how-a-clinician-thinks",children:"Teaching Claude how a clinician thinks"}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:"A university research team."})," This team built an agent that can use hundreds of biology tools and databases. On rare disease diagnosis, Claude’s approach was different from a clinician’s. So the team interviewed an expert, wrote down their process step by step, and gave it to Claude as a skill. The agent then performed well."]}),`
+`,(0,n.jsx)(r.p,{children:"Featured through Anthropic’s AI for Science program, which gives researchers free API credits."}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.a,{href:"https://www.anthropic.com/research/accelerating-scientific-research",children:"Read the full post"})}),`
+`,(0,n.jsx)(r.h3,{id:"writing-long-literature-reviews",children:"Writing long literature reviews"}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:"A team at a research institute."})," A long review could take this team two years. One of its scientists built about 20 skills and a set of agents that read thousands of papers, record each main finding, and write the review one section at a time. One agent writes, and a second agent checks the facts and citations. The team now has about 10 reviews."]}),`
+`,(0,n.jsx)(r.p,{children:"This team had early access to an Anthropic product."}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.a,{href:"https://www.anthropic.com/news/claude-science-ai-workbench",children:"Read the full post"})})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}export{i as default};

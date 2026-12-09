@@ -2,11 +2,11 @@
 
 *Producing customer-ready collateral, compiling weekly issue reports, and running legal review, all where the work already happens.*
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Tag
-- AuthorAleksandra Todorova
-- DateAugust 28, 2026
-- Reading time11 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Tag
+- Author Aleksandra Todorova
+- Date August 28, 2026
+- Reading time 11 min
 - ShareCopy link
 
 [Claude Tag](https://www.anthropic.com/news/introducing-claude-tag) brings Claude into chat tools like Slack, where you can tag @Claude in a thread the way you would a colleague and it picks up the context of the conversation, completes the task, and posts the answer or results back in the thread. It can also [follow conversations](https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room) and draw on available context, its memory, and standing instructions it’s been given to decide when to participate in the chat. Over the past several months, teams at Anthropic have been using Claude Tag to [self-serve data analysis](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions) in shared channels, work through support tickets, or help find [the root cause](https://www.anthropic.com/news/introducing-claude-tag) of tricky bugs.
@@ -85,7 +85,7 @@ This feedback loop inspired Molly to create a new routine, instructing Claude to
 
 Each of the workflows we’ve shared above is saving Anthropic employees hours or days of work, and enables projects that simply wouldn’t have happened before. What workflows or projects would your team hand over to Claude first?
 
-Claude Tag, currently in public beta, is available on Team and Enterprise plans, on Anthropic’s first-party service. Set it up for your workspace at [claude.ai/admin-settings/claude-tag](https://claude.ai/admin-settings/claude-tag) or learn more at [claude.com/docs/claude-tag](https://claude.com/docs/claude-tag).
+Claude Tag is available on Team and Enterprise plans, on Anthropic’s first-party service. Set it up for your workspace at [claude.ai/admin-settings/claude-tag](https://claude.ai/admin-settings/claude-tag) or learn more at [claude.com/docs/claude-tag](https://claude.com/docs/claude-tag).
 
 *Turnaround times in this post reflect individual employees' experiences with specific tasks; results vary with the task, the tools connected, and how Claude Tag is set up.*
 
@@ -95,7 +95,29 @@ Claude Tag, currently in public beta, is available on Team and Enterprise plans,
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -103,29 +125,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

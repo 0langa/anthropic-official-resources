@@ -144,11 +144,9 @@ Whether Claude asks for approval before clicking "send," "publish," "post," "sub
 
 ### Save your workflow as a skill[](https://academy.claude.com/use-cases/log-sales-calls-to-your-crm)
 
-Once you have an activity log format that works, ask Claude to save the prompt as a [skill(opens in new tab)](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Trigger the workflow by typing "/" and selecting it.
+Once you have an activity log format that works, ask Claude to save the prompt as a [skill(opens in new tab)](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Trigger the workflow by typing "/" and selecting it. If you still have the classic side panel, click the shortcut icon below a successful prompt to save it as a shortcut instead.
 
 To run it on a schedule, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the same prompt, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open.
-
-If you still have the classic side panel, click the shortcut icon below a successful prompt to save it as a shortcut instead, which you can also schedule.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/log-sales-calls-to-your-crm)
 
@@ -157,3 +155,11 @@ Claude in Chrome is available to all paid plan users. Install the extension, log
 [Try in Claude(opens in new tab)](https://claude.com/download)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

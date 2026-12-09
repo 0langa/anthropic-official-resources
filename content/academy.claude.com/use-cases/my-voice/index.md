@@ -351,3 +351,11 @@ When you ask for a draft, Claude can load `/my-voice`, or you can ask for it by 
 [Next: Thread to decision doc](https://academy.claude.com/use-cases/thread-to-decision)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

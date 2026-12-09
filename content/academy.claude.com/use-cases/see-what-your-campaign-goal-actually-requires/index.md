@@ -95,3 +95,13 @@ We're thinking about a $2M capital campaign. Show me what the gift pyramid needs
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ggft1kqa.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i7l537hu.png)
+
+  See why donor retention beats acquisition, in chat with Claude
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)[Start See why donor retention beats acquisition, in chat with Claude](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)

@@ -1,9 +1,9 @@
 # Four role-based certifications for the people who put Claude to work for customers
 
-- Category[Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude apps, Claude Platform
-- DateJuly 23, 2026
-- Reading time8 min
+- Category [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude apps, Claude Platform
+- Date July 23, 2026
+- Reading time 8 min
 - ShareCopy link
 
 We're expanding the Claude Certification Program with three new role-based certifications that span the full team a customer needs to deploy AI. Anthropic's goal is to be the leader of AI enablement. In support of this goal, we launched the [Claude Partner Network](https://claude.com/partners) in March alongside a [$100 million investment](https://www.anthropic.com/news/claude-partner-network) and a [Services Track](https://www.anthropic.com/news/services-track-partner-hub) in June to help enterprise buyers find the right firms to put Claude to work inside their business.
@@ -67,29 +67,29 @@ Firms can join the Claude Partner Network and register practitioners at <http://
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
 
 Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleNov 12, 2026
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[ArticleNov 9, 2026
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[ArticleOct 28, 2026
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
 
 ### IDC brings Quanta into Claude and adopts Claude across the company
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude CoworkClaude Code1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
 
 ## Transform how your organization operates with Claude
 

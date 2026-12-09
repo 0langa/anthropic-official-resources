@@ -84,7 +84,7 @@ Quick check
 
 Your app logs the events of a streamed reply, and the last event in the log is "content\_block\_stop". Can your app treat the reply as complete?
 
-Yes, because the block that holds the text closedNo, because "message\_stop" hasn't arrived yetNo, because every reply has several blocks
+Yes, because the block that holds the text closed  No, because "message\_stop" hasn't arrived yet  No, because every reply has several blocks
 
 ## What to do if a stream breaks[](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
 
@@ -135,7 +135,7 @@ Quick check
 
 Your app looks only at the HTTP status to decide whether a streamed reply succeeded. The connection drops halfway through a reply. Will your app notice the interruption?
 
-No, because the status was already 200 by thenYes, because the drop makes the status an errorNo, because the status comes after the last word
+No, because the status was already 200 by then  Yes, because the drop makes the status an error  No, because the status comes after the last word
 
 ## How to resume a reply[](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
 
@@ -156,7 +156,7 @@ Quick check
 
 A stream is interrupted after the text "take the cab". Your app resumes the reply, and the resumed text begins with "le car up the hill". How should your app join the saved text and the resumed text?
 
-Put one space between the two textsKeep only the resumed textPut nothing between the two texts
+Put one space between the two texts  Keep only the resumed text  Put nothing between the two texts
 
 To avoid guessing whether to add a space, your app can remove the last word of the saved text before it resumes. The saved text then ends with a whole word. Your app can put back the space that came after that word, unless the resumed text starts with a space or punctuation. This approach works in languages that put spaces between words.
 

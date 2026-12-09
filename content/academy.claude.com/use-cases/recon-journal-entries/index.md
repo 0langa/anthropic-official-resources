@@ -397,3 +397,13 @@ Review the breaks and reconcile in the workbook
 [Next: Explain a variance](https://academy.claude.com/use-cases/explain-a-variance)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-nfd6ar2t.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-noyiroch.png)
+
+  Reconcile transactions across your accounts
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/reconcile-transactions-across-your-accounts)[Start Reconcile transactions across your accounts](https://academy.claude.com/use-cases/reconcile-transactions-across-your-accounts)

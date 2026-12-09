@@ -1,9 +1,9 @@
 # JPMorganChase expands Claude Code to more employees across the firm
 
-- Category[Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude Code
-- DateNovember 9, 2026
-- Reading time4 min
+- Category [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude Code
+- Date November 9, 2026
+- Reading time 4 min
 - ShareCopy link
 
 JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.
@@ -34,25 +34,25 @@ Over the past year, JPMorganChase’s use of Claude has grown from software engi
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
 
 Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleNov 12, 2026
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[ArticleOct 28, 2026
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Oct 28, 2026
 
 ### IDC brings Quanta into Claude and adopts Claude across the company
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude CoworkClaude Code1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[ArticleOct 21, 2026
+Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 21, 2026
 
 ### HCLTech joins the Claude Partner Network as a Global Premier partner
 

@@ -2,10 +2,10 @@
 
 You don’t have to choose where a task goes. Claude does more of the work.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude apps, Claude Cowork
-- DateSeptember 16, 2026
-- Reading time4 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude apps, Claude Cowork
+- Date September 16, 2026
+- Reading time 4 min
 - ShareCopy link
 
 Starting today, Claude Cowork and chat are merging into one Claude. Bring a quick question, or hand over a report due at noon, and Claude takes it from there, even after you’ve closed your laptop. It’s rolling out on Pro, Max, and Ultra plans over the next few weeks, with more plans to follow.
@@ -18,7 +18,7 @@ We built Cowork as a separate place for bigger work, and Design for visual work.
 
 > “I could have Claude pull up [my legal research database], and it would pull all the cases, read them, figure out which other cases I might need, download them, and store them in a folder for my personal review.”
 
-Andrew KellerSenior Economist
+Andrew Keller Senior Economist
 
 ## What it looks like
 
@@ -46,29 +46,27 @@ The full list of capabilities is in the [Help Center](https://support.claude.com
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Claude Tag is now generally available in Slack
 
-### Run Claude on premises via AWS AI Factories
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Workload Authorization Grant: an open standard for secure agent access
 
-### Claude projects are now in beta on Team and Enterprise plans
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+### Bringing QuickBooks Financial Platform into Claude
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

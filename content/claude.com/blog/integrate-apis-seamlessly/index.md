@@ -2,10 +2,10 @@
 
 Build resilient API integrations from the start. Handle authentication, rate limits, and edge cases before they break production.
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Code
-- DateOctober 27, 2025
-- Reading time9 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Code
+- Date October 27, 2025
+- Reading time 9 min
 - ShareCopy link
 
 API integration failures cost hours you can't afford. Authentication tokens expire during critical workflows, triggering 401 errors that cascade through your services. Rate limits silently throttle requests, causing timeout failures downstream. Schema changes in third-party APIs break production integrations without warning.
@@ -38,7 +38,7 @@ You can integrate AI coding assistants like Claude into your integration workflo
 
 You can work with Claude in two different ways:
 
-[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.6ae5a04c-c96f-42d4-8444-5e34c5012976) provides a free web interface where you can paste API specifications, explore authentication flows, and receive integration guidance with specific failure scenarios to prevent. Accessible from any browser, desktop, or mobile device.
+[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.9d1431ff-5d8c-4a27-a954-6c49efff733f) provides a free web interface where you can paste API specifications, explore authentication flows, and receive integration guidance with specific failure scenarios to prevent. Accessible from any browser, desktop, or mobile device.
 
 [**Claude Code**](https://claude.com/product/claude-code) integrates directly into your development environment as an [agentic](https://claude.com/resources/articles/introduction-to-agentic-coding) terminal tool. It autonomously analyzes entire codebases, generates production-ready clients with comprehensive error handling, and implements authentication flows that match your existing patterns.
 
@@ -124,7 +124,7 @@ Generates descriptive commit messages, crafts clear PR descriptions linking chan
 
 ## Choose your integration approach
 
-[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.6ae5a04c-c96f-42d4-8444-5e34c5012976): to evaluate new APIs, understand authentication requirements, or plan error handling strategies before implementation. The browser interface supports sharing integration approaches with your team or conducting research about vendor-specific API behaviors via web search functionality.
+[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.9d1431ff-5d8c-4a27-a954-6c49efff733f): to evaluate new APIs, understand authentication requirements, or plan error handling strategies before implementation. The browser interface supports sharing integration approaches with your team or conducting research about vendor-specific API behaviors via web search functionality.
 
 [**Claude Code**](https://claude.com/product/claude-code): Use Claude Code when you need to generate boilerplate client code, implement complex authentication flows across multiple files, or create comprehensive test suites. The agentic terminal integration is essential for implementations that touch configuration files, environment variables, and CI/CD pipelines.
 
@@ -134,15 +134,15 @@ Describe the integration you're trying to build, and [Claude Code](https://claud
 
 How can I identify API rate limiting issues before hitting production?
 
-Analyzing API documentation upfront helps identify rate limit thresholds, counting methods (per user, per IP, per API key), and reset windows before deployment. AI tools like [Claude](https://claude.ai/redirect/claude_com.v1.6ae5a04c-c96f-42d4-8444-5e34c5012976) analyze specifications to suggest appropriate backoff strategies, request queuing patterns, and circuit breaker implementations based on your specific API requirements. This prevents the trial-and-error cycle of discovering rate limits through production failures.
+Analyzing API documentation upfront helps identify rate limit thresholds, counting methods (per user, per IP, per API key), and reset windows before deployment. AI tools like [Claude](https://claude.ai/redirect/claude_com.v1.9d1431ff-5d8c-4a27-a954-6c49efff733f) analyze specifications to suggest appropriate backoff strategies, request queuing patterns, and circuit breaker implementations based on your specific API requirements. This prevents the trial-and-error cycle of discovering rate limits through production failures.
 
 What's the fastest way to understand a third-party API's authentication flow?
 
-Paste the API documentation into [Claude.ai](https://claude.ai/redirect/claude_com.v1.6ae5a04c-c96f-42d4-8444-5e34c5012976) and ask specific questions about the authentication requirements. Claude breaks down OAuth2 flows, token refresh cycles, and header requirements in plain language. You get concrete implementation guidance for handling token expiration, refresh logic, and credential rotation without parsing through pages of vendor documentation.
+Paste the API documentation into [Claude.ai](https://claude.ai/redirect/claude_com.v1.9d1431ff-5d8c-4a27-a954-6c49efff733f) and ask specific questions about the authentication requirements. Claude breaks down OAuth2 flows, token refresh cycles, and header requirements in plain language. You get concrete implementation guidance for handling token expiration, refresh logic, and credential rotation without parsing through pages of vendor documentation.
 
 Should I use polling or webhooks for real-time data updates?
 
-The choice depends on your latency requirements, data volume, and infrastructure constraints. Webhooks provide immediate updates but require webhook validation, idempotency handling, and retry logic for failed deliveries. Polling offers simpler implementation but increases API calls and introduces latency. [Claude](https://claude.ai/redirect/claude_com.v1.6ae5a04c-c96f-42d4-8444-5e34c5012976) can analyze your specific use case and API constraints to recommend the approach that fits your requirements, including hybrid strategies that combine both methods.
+The choice depends on your latency requirements, data volume, and infrastructure constraints. Webhooks provide immediate updates but require webhook validation, idempotency handling, and retry logic for failed deliveries. Polling offers simpler implementation but increases API calls and introduces latency. [Claude](https://claude.ai/redirect/claude_com.v1.9d1431ff-5d8c-4a27-a954-6c49efff733f) can analyze your specific use case and API constraints to recommend the approach that fits your requirements, including hybrid strategies that combine both methods.
 
 How do I handle API schema changes without breaking production?
 
@@ -152,7 +152,29 @@ Implement versioned clients that support multiple API versions simultaneously, u
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -160,29 +182,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[ArticleNov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

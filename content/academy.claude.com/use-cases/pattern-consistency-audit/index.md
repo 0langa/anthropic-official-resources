@@ -305,3 +305,13 @@ Mock up the reuse option with your design system
 [Next: Heuristic audit a flow](https://academy.claude.com/use-cases/design-heuristic-audit)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-n3rpgf21.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jww7pt0u.png)
+
+  Performance review administrator
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/performance-review-admin)[Start Performance review administrator](https://academy.claude.com/use-cases/performance-review-admin)

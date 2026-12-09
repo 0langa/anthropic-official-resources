@@ -16,7 +16,7 @@ Quick check
 
 If you type "Hello Claude" and hit send, what do you imagine arrives at the model?
 
-The word "Hello" and the word "Claude"A list of letters: H, e, l, l, o, , C, l, a, u, d, eA list of numbersA tiny picture of each word
+The word "Hello" and the word "Claude"  A list of letters: H, e, l, l, o, , C, l, a, u, d, e  A list of numbers  A tiny picture of each word
 
 ## Three ways to represent text[](https://academy.claude.com/tutorials/tokens-and-embeddings)
 

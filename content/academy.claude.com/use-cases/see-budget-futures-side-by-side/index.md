@@ -95,3 +95,13 @@ We might lose our $400K federal grant next year. Current budget is about $2.1M: 
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-gokcztzn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqgcnxqq.png)
+
+  See what your campaign goal actually requires
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/see-what-your-campaign-goal-actually-requires)[Start See what your campaign goal actually requires](https://academy.claude.com/use-cases/see-what-your-campaign-goal-actually-requires)

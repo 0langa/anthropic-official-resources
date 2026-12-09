@@ -443,3 +443,11 @@ You did this for one incident. The same approach covers on-call handoffs, runboo
 [Next: Sprint retro and on-call handoff](https://academy.claude.com/use-cases/sprint-retro-handoff)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

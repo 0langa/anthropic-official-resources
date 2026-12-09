@@ -2,10 +2,10 @@
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-- Category[Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude Cowork, Claude Code, Claude Enterprise
-- DateOctober 28, 2026
-- Reading time6 min
+- Category [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude Cowork, Claude Code, Claude Enterprise
+- Date October 28, 2026
+- Reading time 6 min
 - ShareCopy link
 
 IDC Research (IDC), a global leader in technology intelligence for more than 60 years, worked with Anthropic to bring IDC Quanta into Claude, available to IDC customers today. IDC Quanta gives customers access to IDC’s trusted and validated forecasts, market data, research, and more, and now, they can ask questions in Claude to get answers enriched with IDC’s insights in minutes. IDC has also rolled Claude out across the company, where teams use it every day.
@@ -47,23 +47,23 @@ IDC Quanta customers who use Claude can add the IDC Quanta connector from within
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
 
 Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleNov 12, 2026
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[ArticleNov 9, 2026
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[ArticleOct 21, 2026
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 21, 2026
 
 ### HCLTech joins the Claude Partner Network as a Global Premier partner
 

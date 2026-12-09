@@ -8,7 +8,7 @@ Unsubscribe at any time.
 
 Watchable demos, talks, and tutorials from the teams building and using Claude.
 
-[Video9 min watch
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -16,7 +16,7 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video4 min watch
+[Video 4 min watch
 
 ### Five brand new ways to use Claude at work
 
@@ -25,7 +25,7 @@ Add Claude to your call with Claude Meetings, and ask it out loud to start a boa
 
 (opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
 
-[Video3 min watch
+[Video 3 min watch
 
 ### A season on the farm with AI
 
@@ -33,7 +33,7 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video15 min watch
+[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -43,7 +43,7 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[Video21 min watch
+[Video 21 min watch
 
 ### How Ramp engineers work with AI agents at every step
 
@@ -54,7 +54,7 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
 
-[Video9 min watch
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -68,13 +68,13 @@ Advanced filters
 
 Showing 12 of 59 resources
 
-[Video2 min watch
+[Video 2 min watch
 
 ### Frontier Day | Claude for startups
 
 Hear from founders attending Frontier Day on what it’s like building a startup with Claude.
 
-(opens in new tab)](https://www.youtube.com/watch?v=LQkcGtkSLNQ)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=LQkcGtkSLNQ)[Video 1 min watch
 
 ### Salesforce in Claude
 
@@ -82,7 +82,7 @@ A plugin built with Salesforce that brings a seller's accounts, opportunities, a
 
 Claude apps
 
-(opens in new tab)](https://www.youtube.com/watch?v=t6z0Ea0GwSk)[Video2 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=t6z0Ea0GwSk)[Video 2 min watch
 
 ### How data retention works when using Claude
 
@@ -90,7 +90,7 @@ Starting with Claude Fable 5, the last thirty days of prompts and Claude’s out
 
 Claude Enterprise
 
-(opens in new tab)](https://www.youtube.com/watch?v=PQGxYvkMobQ)[Video35 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=PQGxYvkMobQ)[Video 35 min watch
 
 ### How founders build on Claude Managed Agents
 
@@ -98,21 +98,21 @@ We sat down with three founders to chat about what they learned building and sca
 
 Claude Managed Agents
 
-(opens in new tab)](https://www.youtube.com/watch?v=hm8NzEd5io0)[Video22 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=hm8NzEd5io0)[Video 22 min watch
 
 ### How the Claude Code team uses Claude Code
 
 A year ago, using Claude Code meant prompting, giving feedback, and accepting permission prompts. What does it look like now?
 
-Claude CodeClaude Tag
+Claude Code Claude Tag
 
-(opens in new tab)](https://www.youtube.com/watch?v=S-sYlFiGFv8)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=S-sYlFiGFv8)[Video 1 min watch
 
 ### Claude codes a watercolor engine
 
 Claude built a working watercolor simulator from scratch.
 
-(opens in new tab)](https://www.youtube.com/watch?v=3TJ9vWl0Ewo)[Video2 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=3TJ9vWl0Ewo)[Video 2 min watch
 
 ### Building Enterprise Frontier Safeguards with our customers
 
@@ -120,7 +120,7 @@ The most capable AI models raise the stakes for the businesses that deploy them.
 
 Claude Enterprise
 
-(opens in new tab)](https://www.youtube.com/watch?v=FoteuzPpx7E)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=FoteuzPpx7E)[Video 1 min watch
 
 ### Claude Fable 5.1 builds the ops review in Slack
 
@@ -128,25 +128,25 @@ Claude Fable 5.1 can take a job from a folder of raw data to a finished deck, an
 
 Claude Tag
 
-(opens in new tab)](https://www.youtube.com/watch?v=G3vwVsh9RtU)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=G3vwVsh9RtU)[Video 1 min watch
 
 ### Claude codes turn-by-turn directions for the Moon
 
 Claude built a working navigation app for the Moon from scratch.
 
-(opens in new tab)](https://www.youtube.com/watch?v=KcRcbHxeoKk)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=KcRcbHxeoKk)[Video 1 min watch
 
 ### Claude turns flight data into "look behind you"
 
 Claude built a Mac app that tells you when to look up, and where.
 
-(opens in new tab)](https://www.youtube.com/watch?v=NkJPtSLLDLs)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=NkJPtSLLDLs)[Video 1 min watch
 
 ### Claude codes a sentence traveling through a brain
 
 Claude built an interactive model of the human brain from scratch.
 
-(opens in new tab)](https://www.youtube.com/watch?v=PK_twqwWqp4)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=PK_twqwWqp4)[Video 1 min watch
 
 ### Claude designs proteins that bind in the lab
 

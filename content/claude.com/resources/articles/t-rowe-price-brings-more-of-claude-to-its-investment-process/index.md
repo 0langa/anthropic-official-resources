@@ -2,10 +2,10 @@
 
 T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
 
-- Category[Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude apps, Claude Code, Claude Cowork
-- DateSeptember 10, 2026
-- Reading time4 min
+- Category [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude apps, Claude Code, Claude Cowork
+- Date September 10, 2026
+- Reading time 4 min
 - ShareCopy link
 
 T. Rowe Price, a global investment management firm, and Anthropic today [announced the expansion](https://www.prnewswire.com/news-releases/t-rowe-price-works-with-anthropic-to-bring-claude-to-more-of-its-investment-process-302875582.html) of Claude across the firm’s investment organization. Portfolio managers and analysts at the global investment management firm are working with Claude and Claude Cowork on their research, and its developers are building investment tools with Claude Code.
@@ -36,29 +36,29 @@ This work fits into T. Rowe Price’s broader AI efforts, which include training
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
 
 Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleNov 12, 2026
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[ArticleNov 9, 2026
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[ArticleOct 28, 2026
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
 
 ### IDC brings Quanta into Claude and adopts Claude across the company
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude CoworkClaude Code1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
 
 ## Transform how your organization operates with Claude
 

@@ -187,14 +187,15 @@ Some features can seem similar. For a deeper walkthrough of choosing between the
 >
 > **Pair a hook with a skill.** Use a `PostToolUse` hook to run your linter and [send the errors to Claude](/docs/en/hooks#exit-code-2-behavior-per-event). To give Claude your own rules for fixing the errors, write a skill such as `/fix-lint`.
 
-### Understand how features layer
+### Precedence among personal, project, and organization features
 
-Features can be defined at multiple levels: user-wide, per-project, via plugins, or through managed policies. You can also nest CLAUDE.md files in subdirectories or place skills in specific packages of a monorepo. When the same feature exists at multiple levels, here's how they layer:
+Personal features apply only to you, project features are shared with your team through the repository, and organization features come from your administrators. If you have the same feature in two places, such as a personal and a project `deploy` skill, what Claude Code uses depends on the feature:
 
-* **CLAUDE.md files** are additive: all levels contribute content to Claude's context simultaneously. Files from your working directory and above load at launch; subdirectories load as you work in them. When instructions conflict, Claude uses judgment to reconcile them. See [how CLAUDE.md files load](/docs/en/memory#how-claude-md-files-load).
-* **Skills and subagents** override by name: when the same name exists at multiple levels, one definition wins based on priority (managed > user > project for skills; managed > CLI flag > project > user > plugin for subagents). Plugin skills are [namespaced](/docs/en/plugins/components#skills) to avoid conflicts. See [skill discovery](/docs/en/skills#resolve-skills-that-share-a-name) and [subagent scope](/docs/en/sub-agents#choose-the-subagent-scope).
-* **MCP servers** override by name: local > project > user. See [MCP scope](/docs/en/mcp#scope-hierarchy-and-precedence).
-* **Hooks** merge: all registered hooks fire for their matching events regardless of source. See [hooks](/docs/en/hooks).
+* **CLAUDE.md files and hooks:** all of them apply. When [CLAUDE.md](/docs/en/memory#how-claude-md-files-load) instructions conflict, Claude may follow either one, so keep them consistent. See [hook locations](/docs/en/hooks#hook-locations) for settings that disable some hooks.
+* **Skills, subagents, and MCP servers with the same name:** only one applies. If your organization deploys one through [managed settings](/docs/en/managed-settings#delivery-mechanisms), Claude Code uses that one over any that you saved for yourself or in the project. Otherwise, it uses the one that ranks first:
+  * [Skills](/docs/en/skills#resolve-skills-that-share-a-name): your personal skill over the project's. A [plugin skill](/docs/en/plugins/components#skills) is prefixed with the plugin's name, so you can use both it and your own.
+  * [Subagents](/docs/en/sub-agents#choose-the-subagent-scope): the project's over your personal one.
+  * [MCP servers](/docs/en/mcp#scope-hierarchy-and-precedence): the server you added for yourself in this project, then the project's shared one, then the one you added for all your projects.
 
 ### Combine features
 
@@ -241,7 +242,7 @@ Each feature loads at different points in your session. The tabs below explain w
 >
 > **What loads:** Content of each CLAUDE.md file that loads at session start (managed, user, and project levels).
 >
-> **Inheritance:** Claude reads CLAUDE.md files from your working directory up to the root, and discovers nested ones in subdirectories as it accesses those files. See [How CLAUDE.md files load](/docs/en/memory#how-claude-md-files-load) for details. If a nested CLAUDE.md is over its [per-file size limit](/docs/en/memory#claude-ignores-the-end-of-my-subdirectory-claude-md), Claude receives only the start of the file.
+> **Inheritance:** Claude reads CLAUDE.md files from your working directory and the directories above it. It discovers nested ones under your working directory as it works with files there. See [How CLAUDE.md files load](/docs/en/memory#how-claude-md-files-load) for details. If a nested CLAUDE.md is over its [per-file size limit](/docs/en/memory#claude-ignores-the-end-of-my-subdirectory-claude-md), Claude receives only the start of the file.
 >
 > > [!TIP]
 > >

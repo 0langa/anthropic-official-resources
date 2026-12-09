@@ -11,7 +11,7 @@ Pick the date that works for you in the registration form. Upcoming sessions (al
 - Thursday, Dec. 10
 - Thursday, Dec. 17
 
-Want answers sooner? Watch our recording of our first unified Claude webinar for security teams and admins [here](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins) or review our setup and governance [guide](https://docs.google.com/document/d/1MxUELw_YW07H42_yNcv72r0D6QX5MkGci3m2LyCz9aI/edit).
+Want answers sooner? Watch our recording of our first unified Claude webinar for security teams and admins [here](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins) or review our setup and governance [guide](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization).
 
 Register for the webinar
 

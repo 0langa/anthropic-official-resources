@@ -2,9 +2,9 @@
 
 Claude Academy gives users the educational tools they need to learn how to use AI effectively. In this post, we highlight why we’re launching it and how our own approach to teaching and learning influenced its development.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- DateAugust 20, 2026
-- Reading time9 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Date August 20, 2026
+- Reading time 9 min
 - ShareCopy link
 
 Millions of people visit Anthropic.com every month to learn about how to use AI. At Anthropic, we consider this a tremendous responsibility—and we have a team of educators dedicated to creating educational materials about how to use AI safely, effectively, and with intention. AI instruction should increase agency and empower learners to expand their capabilities.
@@ -87,29 +87,27 @@ We welcome your feedback about what learning works best for you. Every course, t
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Claude Tag is now generally available in Slack
 
-### Run Claude on premises via AWS AI Factories
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Workload Authorization Grant: an open standard for secure agent access
 
-### Claude projects are now in beta on Team and Enterprise plans
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+### Bringing QuickBooks Financial Platform into Claude
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

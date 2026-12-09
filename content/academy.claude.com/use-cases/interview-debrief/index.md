@@ -422,3 +422,13 @@ re-reading scorecards.
 [Next: Offer process](https://academy.claude.com/use-cases/offer-process)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-jslgxynt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fx1l2f4o.png)
+
+  Offer process
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/offer-process)[Start Offer process](https://academy.claude.com/use-cases/offer-process)

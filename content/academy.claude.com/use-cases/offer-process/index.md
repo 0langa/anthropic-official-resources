@@ -434,3 +434,13 @@ You have a complete, consistent offer package for each finalist — drafted from
 [Next: Open a new role](https://academy.claude.com/use-cases/open-new-role)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-lbgzsezl.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-crjbtqxa.png)
+
+  Open a new role
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/open-new-role)[Start Open a new role](https://academy.claude.com/use-cases/open-new-role)

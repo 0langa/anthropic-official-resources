@@ -2,10 +2,10 @@
 
 Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
 
-- Category[Product updates](https://claude.com/resources/product-updates), [Best practices](https://claude.com/resources/best-practices), [Insights](https://claude.com/resources/insights)
-- ProductClaude Platform
-- DateSeptember 2, 2026
-- Reading time5 min
+- Category [Product updates](https://claude.com/resources/product-updates), [Best practices](https://claude.com/resources/best-practices), [Insights](https://claude.com/resources/insights)
+- Product Claude Platform
+- Date September 2, 2026
+- Reading time 5 min
 - ShareCopy link
 
 Many of the world’s largest [retailers](https://claude.com/resources/articles/j-crew-style-advisor-with-claude), marketplaces, e-commerce platforms, and travel companies use Claude to build agents that make shopping easier. Enterprise customers like Shopify, Priceline, and others have agents that let consumers use AI to search for what they want in plain language, find it, compare it, and buy it.
@@ -173,31 +173,27 @@ Register for our [webinar](https://claude.com/resources/webinars/building-claude
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 3, 2026
+[Article Dec 9, 2026
 
-### Containing AI agents with honeytokens
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Enterprise
+### Claude Tag is now generally available in Slack
 
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleDec 2, 2026
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+### Workload Authorization Grant: an open standard for secure agent access
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-### Run Claude on premises via AWS AI Factories
+### Bringing QuickBooks Financial Platform into Claude
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
-
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

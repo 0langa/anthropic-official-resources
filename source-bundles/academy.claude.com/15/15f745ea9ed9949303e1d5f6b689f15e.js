@@ -1,0 +1,11 @@
+import{n as e,r as t}from"../../../../../react-ml7fx0sn.js";var n=t();function r(t){let r={a:"a",h2:"h2",h3:"h3",p:"p",strong:"strong",...e(),...t.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:"Seeing what other scientists use AI for helps you decide where to start in your own work."}),`
+`,(0,n.jsx)(r.p,{children:"Here are two examples. As you read, notice what each team gave the AI before it started."}),`
+`,(0,n.jsx)(r.h2,{id:"read-the-summaries",children:"Read the summaries"}),`
+`,(0,n.jsx)(r.h3,{id:"making-sense-of-gene-knockout-screens",children:"Making sense of gene knockout screens"}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:"A cell biology lab."})," One CRISPR screen gives this lab hundreds of gene clusters, and the lab head used to interpret them personally. A colleague studied how the lab head does it: which sources to check, and what makes a finding interesting. They built those steps into a tool that runs on Claude. It suggests what each cluster has in common, flags genes worth following up, and says how confident it is."]}),`
+`,(0,n.jsx)(r.p,{children:"Featured through Anthropic’s AI for Science program, which gives researchers free API credits."}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.a,{href:"https://www.anthropic.com/research/accelerating-scientific-research",children:"Read the full post"})}),`
+`,(0,n.jsx)(r.h3,{id:"checking-drug-manufacturing-records",children:"Checking drug manufacturing records"}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:"A drug discovery company."})," This company’s manufacturing chemists spent up to 75% of their time on paperwork. It connected its manufacturing documents to Claude and asked it to flag problems. Across several runs on 1,061 pages, Claude raised all 11 issues that human reviewers found. One timed run raised seven more and, with reviewers checking its comments, took under three hours, down from over 25."]}),`
+`,(0,n.jsx)(r.p,{children:"Anthropic gives this company usage credits and engineering support."}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.a,{href:"https://www.anthropic.com/research/early-progress-drug-development",children:"Read the full post"})})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}export{i as default};

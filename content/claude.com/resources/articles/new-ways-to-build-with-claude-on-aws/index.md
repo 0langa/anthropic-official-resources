@@ -2,10 +2,10 @@
 
 *Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.*
 
-- Category[Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude Managed Agents
-- DateDecember 2, 2026
-- Reading time6 min
+- Category [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude Managed Agents
+- Date December 2, 2026
+- Reading time 6 min
 - ShareCopy link
 
 This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.
@@ -49,23 +49,23 @@ To get started, contact your AWS or Anthropic account team.
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 12, 2026
+[Article Nov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[ArticleNov 9, 2026
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[ArticleOct 28, 2026
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
 
 ### IDC brings Quanta into Claude and adopts Claude across the company
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude CoworkClaude Code1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[ArticleOct 21, 2026
+Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 21, 2026
 
 ### HCLTech joins the Claude Partner Network as a Global Premier partner
 

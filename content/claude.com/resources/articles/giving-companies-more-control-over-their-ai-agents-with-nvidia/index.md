@@ -2,10 +2,10 @@
 
 *Note: This blog has been updated from its original version to include additional technical details on Claude Managed Agents.*
 
-- Category[Product updates](https://claude.com/resources/product-updates), [Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude Platform
-- DateSeptember 28, 2026
-- Reading time4 min
+- Category [Product updates](https://claude.com/resources/product-updates), [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude Platform
+- Date September 28, 2026
+- Reading time 4 min
 - ShareCopy link
 
 On September 28, NVIDIA announced the [Open Agent Safety Platform (opens in new tab)](https://nvidianews.nvidia.com/news/open-agent-safety-platform), an open software platform and reference system design for strengthening AI security. Anthropic and NVIDIA collaborated to bring additional layers of security and control to the agent stack.
@@ -52,29 +52,27 @@ Explore our [docs (opens in new tab)](https://platform.claude.com/docs/en/manage
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 9, 2026
 
-### New ways to build with Claude on AWS
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleDec 2, 2026
+### Claude Tag is now generally available in Slack
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Workload Authorization Grant: an open standard for secure agent access
 
-### Run Claude on premises via AWS AI Factories
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+### Bringing QuickBooks Financial Platform into Claude
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

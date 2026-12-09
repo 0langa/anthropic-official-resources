@@ -99,3 +99,13 @@ I've read 20 papers on AI in K-12 and I've lost the thread. Can you map out who'
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-hy25hv4i.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-la1k0ul8.png)
+
+  Plan your literature review
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/plan-your-literature-review)[Start Plan your literature review](https://academy.claude.com/use-cases/plan-your-literature-review)

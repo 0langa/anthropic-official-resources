@@ -54,7 +54,7 @@ A removed card isn't used for future renewals or auto-reload unless you add it b
 
 If you want to use a name other than the one tied to your payment method, check the "Use a different name on invoices" box when adding or updating your payment method in **[Settings > Billing](https://claude.ai/settings/billing)**.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922141785/666191101c11030b05f03a668a74/image.png?expires=1796568300&amp;signature=d7e23db1fec4e892445b41b3d074221587d4719e4fe62dd491f25544480810da&amp;req=dSklFMh6nIZXXPMW1HO4zVXW8WuubTvPQoNvNFTb5ceJqi5759%2BmQHvioJ7W%0AMKNEPqdrjNvNvYs5WMg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922141785/666191101c11030b05f03a668a74/image.png?expires=1796842800&amp;signature=c369b26127aef43186409c083c11af9a2bc0392c77c68e9cb2aaeeb6d41c811e&amp;req=dSklFMh6nIZXXPMW1HO4zVXW8WujbzHEQoNvNFTb5cfUjoic3thAC5nREYkk%0ArIARxqc1t42A4G4qamc%3D%0A)
 
 ## How can I edit a paid invoice?
 
@@ -62,7 +62,7 @@ Once an invoice is paid, there isn't a way to edit the information on the finali
 
 ## Can I change the date I'm charged for my Pro, Max, or Ultra subscription?
 
-No, there isn't a direct way to change your subscription billing date. However, you can unsubscribe from your current plan, then resubscribe on your preferred billing date to establish your new monthly billing cycle on a different date.
+No, there isn't a direct way to change your subscription billing date. However, you can unsubscribe from your current plan, then resubscribe on your preferred billing date to establish your new monthly billing cycle on a different date. If you have unused limit resets, use them before your plan ends, because we can't guarantee they'll be available when you resubscribe.
 
 ## What alternate payment methods are available?
 

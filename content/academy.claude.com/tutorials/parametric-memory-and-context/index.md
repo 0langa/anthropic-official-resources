@@ -18,7 +18,7 @@ Quick check
 
 When an AI chat model answers your question, where does the answer come from?
 
-It looks it up on the web each timeIt memorized it during trainingIt reads whatever is in the conversationSome mix, depending on the question
+It looks it up on the web each time  It memorized it during training  It reads whatever is in the conversation  Some mix, depending on the question
 
 All three happen. The lesson goes through them in that order: knowledge from training, whatever you put into the conversation, and what the model looks up on its own.
 

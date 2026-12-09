@@ -80,7 +80,7 @@ Before you migrate, do the following in **[your personal account](#h_c20f7490d4)
 
 1. To keep a copy of your chats, **[export your data](https://support.claude.com/en/articles/9450526-export-your-claude-data)**. Download the file before you start the move: that export's link stops working once the account closes. The export doesn't include copies of your artifacts or the original files you uploaded.
 
-2. Export any Claude Docs or Claude Sheets you want to keep. You can **[export a doc](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs#h_9920271284)** as Word, PDF, Markdown, or Google Docs.
+2. Export any Claude Docs or Claude Sheets you want to keep. You can **[export a doc](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs#h_9920271284)** as Word, PDF, Markdown, HTML, plain text, or Google Docs.
 
 3. Download any custom skills you want to keep: go to **[Customize > Skills](https://claude.ai/customize/skills)**, click the skill to open it, then click "..." and select "Download."
 
@@ -210,7 +210,7 @@ For the full walkthrough of your options, deadlines, and what happens to your su
 
 You may have both a personal account and an organization account tied to the same email address. You can switch between them by clicking your initials or name in the lower left corner of the screen.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1796569200&amp;signature=0302321a398a4bf1cd3e57c1c637741028db66bb1f1d5a4f5dbc83748879e977&amp;req=diMmFMh3noJbXvMW1HO4zXhPnNYzzhZjufhmlOXMdYaVQKKyo%2BlObAfAJPUq%0Aa%2FavnD5gtuYdYUpU%2Bf4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1796904000&amp;signature=3f114f38fa5a3898871d41dcc410b0df79970da675891dfc7907af79ea3a7c0d&amp;req=diMmFMh3noJbXvMW3nq%2BgXydQ01V6k4OB%2Bxl6PawEbmT8TEymSFy7du%2BD5w9%0AWirJcoykqPbrQZN4wUB0Tn7MVvc%3D%0A)
 
 A blue checkmark shows which account you're currently using. Click the other account to switch to it and access its separate chats and projects.
 

@@ -87,9 +87,9 @@ Continue the conversation with Claude to refine, expand, or explore further.
 
 ### Remove the duplicates[](https://academy.claude.com/use-cases/organize-files-in-google-drive)
 
-Clean up redundant copies once you've confirmed which version to keep. Claude can delete in bulk or one at a time.
+Clean up redundant copies once you've confirmed which version to keep. Claude can move them to the trash in bulk or one at a time.
 
-Go ahead and delete the duplicate files you found. Keep the most recent version of each.
+Go ahead and move the duplicate files you found to the trash. Keep the most recent version of each.
 
 Copy prompt
 
@@ -117,11 +117,11 @@ Once you've refined your folder structure preferences, ask Claude to save your p
 
 ### Schedule monthly maintenance[](https://academy.claude.com/use-cases/organize-files-in-google-drive)
 
-To run this workflow on a schedule, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the same prompt, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open. Claude runs the workflow automatically and notifies you when there's something to review. This keeps a regular scan for new unsorted files and duplicates to keep your Drive organized long term. If you still have the classic side panel, turn on the schedule toggle when you save a shortcut instead.
+To run this workflow on a schedule, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the same prompt, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open. Claude runs the workflow automatically and notifies you when there's something to review. This keeps a regular scan for new unsorted files and duplicates to keep your Drive organized long term.
 
-### Claude asks before deleting anything[](https://academy.claude.com/use-cases/organize-files-in-google-drive)
+### Check the list before you delete[](https://academy.claude.com/use-cases/organize-files-in-google-drive)
 
-File deletion is a high-risk action. Even in "Act without asking" mode, Claude will pause and request approval before permanently removing files. Duplicates and old files get flagged for review—nothing disappears without your explicit confirmation.
+The first prompt on this page asks Claude to flag anything it thinks you should delete. Check that list before you ask Claude to remove duplicates, because Claude may not ask again for each file. Have Claude move files to the trash, and empty the trash yourself. New chats often start in Auto mode, where Claude may act without asking. For more control, switch to "Manual" ("Manually approve" in some menus) and choose "Allow once" instead of allowing the whole site. One approval can still cover several steps. If you still have the classic side panel, use "Ask before acting" rather than "Act without asking," and read the plan before you approve it.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/organize-files-in-google-drive)
 
@@ -132,3 +132,11 @@ I need to organize my Google Drive by reviewing all files and creating a logical
 Get Claude in Chrome
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

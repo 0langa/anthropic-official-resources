@@ -176,3 +176,13 @@ Create an overview document of my must-dos, daily structure, preparation I still
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-nrgu8exx.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bav3xbdv.png)
+
+  Compare and analyze competing options
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/compare-and-analyze-competing-options)[Start Compare and analyze competing options](https://academy.claude.com/use-cases/compare-and-analyze-competing-options)

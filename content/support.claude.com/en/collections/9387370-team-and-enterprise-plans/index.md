@@ -2,7 +2,7 @@
 
 Set up your workspace, add seats, and administer Claude across your organization.
 
-94 articles
+95 articles
 
 ## Collections
 
@@ -16,6 +16,6 @@ Set up your workspace, add seats, and administer Claude across your organization
 
 [Analytics and usage6 articles](https://support.claude.com/en/collections/18901831-analytics-and-usage)
 
-[Capabilities11 articles](https://support.claude.com/en/collections/9811414-capabilities)
+[Capabilities12 articles](https://support.claude.com/en/collections/9811414-capabilities)
 
 [Security and compliance22 articles](https://support.claude.com/en/collections/10351014-security-and-compliance)

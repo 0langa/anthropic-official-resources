@@ -58,7 +58,7 @@ This policy can start a billed Code Review at each push, and observe mode is bil
 
 Use this starter policy to ask for two people on each change. Once you enforce it, a pull request usually needs one person besides the author, and Claude only comments.
 
-In this policy, both rules ask for two people. The first rule lists `claude/code_review` under [`advisory`](/docs/en/approvals-policy#advisory), so reviews follow your Code Review settings:
+In this policy, the first rule lists `claude/code_review` under [`advisory`](/docs/en/approvals-policy#advisory), so pull requests can get a [billed Code Review](#what-approvals-costs):
 
 ```yaml theme={null}
 # .claude/approvals.yml
@@ -140,9 +140,14 @@ Set the required check's source to the Claude app. If you allow **any source**, 
 
 Approvals bills your organization's usage credits for the model runs that a policy starts, and observe mode is billed. Billing can start, and [continues, while usage credits are turned off](/docs/en/claude-ship#how-each-claude-ship-agent-is-billed). To keep any policy file from starting billing, an Owner can [turn off Approvals](#turn-off-approvals) for the whole organization.
 
+You can stop the billed runs that a policy starts in the following ways:
+
+* **Remove the classifiers**: take `claude/code_review` and any other [classifiers](/docs/en/approvals-classifiers) out of your policy files. That can change who has to approve, and normally also [stops automatic Code Reviews](/docs/en/approvals#keep-automatic-code-reviews).
+* **Delete the policy files or turn off Approvals**: follow the order in [Turn off Approvals](#turn-off-approvals), for a repository or your organization. Code Review then runs by [its own settings](/docs/en/code-review-setup#set-when-reviews-run), and those reviews are billed.
+
 ### What Approvals costs
 
-A policy with `claude/code_review` in an `if` condition can start a [billed Code Review](/docs/en/code-review-costs) when a pull request opens and at each push. To stop those reviews, move it from the conditions to `advisory`. When `claude/code_review` is only under `advisory`, with no [`level`](/docs/en/approvals-classifiers#read-a-classifier’s-answer-from-a-rule), reviews follow your Code Review settings.
+If you name `claude/code_review` in an `if` condition or under [`advisory`](/docs/en/approvals-policy#advisory), you can be [billed for a Code Review](/docs/en/code-review-costs) when a pull request opens and at each push.
 
 A rule can also read other [classifiers](/docs/en/approvals-classifiers). For `claude/diff` and custom classifiers, each [run that calls a model](/docs/en/approvals-classifiers#what-a-classifier-run-costs) is billed. To limit each run of a custom classifier, set its [`budget`](/docs/en/approvals-classifiers#budget) key.
 

@@ -106,7 +106,7 @@ Can you also pull our revenue metrics from Stripe? I need MRR, new subscriptions
 
 ### Schedule weekly metrics pulls[](https://academy.claude.com/use-cases/pull-metrics-from-analytics-dashboards)
 
-To run this workflow on a schedule, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the prompt from step 1, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open. Give it each dashboard's address instead of relying on open tabs. Set it to run Monday morning and Claude will have your metrics summary ready before your weekly product sync. No more scrambling to pull numbers before the meeting. If you still have the classic side panel, turn on the schedule toggle when you save a shortcut instead.
+To run this workflow on a schedule, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the prompt from step 1, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open. Give it each dashboard's address instead of relying on open tabs. Set it to run Monday morning and Claude will have your metrics summary ready before your weekly product sync. No more scrambling to pull numbers before the meeting.
 
 ### Drag all your analytics tabs into one group[](https://academy.claude.com/use-cases/pull-metrics-from-analytics-dashboards)
 
@@ -127,3 +127,11 @@ Claude in Chrome is available to all paid plan users. Install the extension, log
 [Try in Claude(opens in new tab)](https://claude.com/download)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

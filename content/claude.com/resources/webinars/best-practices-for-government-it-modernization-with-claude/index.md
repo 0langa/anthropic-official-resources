@@ -1,4 +1,4 @@
-Dec 8, 2026 — 9:00 – 9:45 AM PT
+On demand
 
 # Best Practices for Government: IT Modernization with Claude
 
@@ -6,7 +6,7 @@ Government teams run the services people count on, often on systems decades old.
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 We'll send occasional emails on the topics you pick. You can unsubscribe at any time. [Privacy Policy](https://www.anthropic.com/legal/privacy).
 

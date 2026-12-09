@@ -1,6 +1,6 @@
 # Features and capabilities
 
-41 articles
+43 articles
 
 [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
 
@@ -83,3 +83,7 @@
 [Get started with Claude Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)
 
 [Use the cloud browser in Claude](https://support.claude.com/en/articles/18442783-use-the-cloud-browser-in-claude)
+
+[Use Intuit QuickBooks in Claude](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)
+
+[Use Explore to find and make your own artifacts](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts)

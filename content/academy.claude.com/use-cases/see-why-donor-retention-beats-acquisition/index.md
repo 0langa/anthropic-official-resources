@@ -95,3 +95,13 @@ Everyone keeps telling me donor retention matters more than acquisition and I un
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oxaeog5i.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-l5d1fd7u.png)
+
+  See your theory of change in chat with Claude
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/see-your-theory-of-change-in-chat-with-claude)[Start See your theory of change in chat with Claude](https://academy.claude.com/use-cases/see-your-theory-of-change-in-chat-with-claude)

@@ -29,9 +29,9 @@ Related articles
 
 - Societal Impacts
 
-  Sep 29, 2026
+  Dec 2, 2026
 
-  [What do you want from AI?](https://www.anthropic.com/research/your-thoughts-on-ai)
+  [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
 
 [View more](https://www.anthropic.com/search?topic=transparency)
 

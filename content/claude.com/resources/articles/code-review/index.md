@@ -1,16 +1,16 @@
 # Bringing Code Review to Claude Code
 
-Practical guidance on how to structure agent tasks using three common workflow patterns, with tradeoffs and benefits for each.
+Code Review sends a team of agents to every pull request to find, verify, and rank bugs before they reach production.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude Code
-- DateMarch 9, 2026
-- Reading time5 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude Code
+- Date March 9, 2026
+- Reading time 5 min
 - ShareCopy link
 
 ***Update:** [Code Review is now generally available](https://claude.com/resources/articles/code-review-is-now-generally-available).*
 
-Today we're introducing Code Review, which dispatches a team of agents on every PR to catch the bugs that skims miss, built for depth, not speed. It's the system we run on nearly every PR at Anthropic. Now in research preview for Team and Enterprise.
+Today we're introducing [Code Review](https://claude.com/product/code-review), which dispatches a team of agents on every PR to catch the bugs that skims miss, built for depth, not speed. It's the system we run on nearly every PR at Anthropic. Now generally available for Team and Enterprise.
 
 Embedded media: https://www.youtube-nocookie.com/embed/RKsADl0ZC3Y?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 
@@ -48,7 +48,7 @@ Admins have many ways to control spend and usage:
 
 ## **Getting started**
 
-Code Review is available now as a research preview in beta for Team and Enterprise plans.
+Code Review is now generally available for Team and Enterprise plans.
 
 - **For admins**: Enable Code Review in your [Claude Code settings](http://claude.ai/admin-settings/claude-code), install the GitHub App, and select repositories you’d like to run reviews on.
 - **For developers**: Once enabled, reviews run automatically on new PRs. No configuration needed.
@@ -59,29 +59,27 @@ Code Review is available now as a research preview in beta for Team and Enterpri
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Claude Tag is now generally available in Slack
 
-### Run Claude on premises via AWS AI Factories
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Workload Authorization Grant: an open standard for secure agent access
 
-### Claude projects are now in beta on Team and Enterprise plans
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+### Bringing QuickBooks Financial Platform into Claude
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

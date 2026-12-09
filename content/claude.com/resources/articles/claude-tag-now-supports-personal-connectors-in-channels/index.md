@@ -2,13 +2,13 @@
 
 Claude Tag can now use your connectors for requests you make in a channel. Nobody else can use them, and you're in control of how to present the output.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude Tag
-- DateSeptember 24, 2026
-- Reading time5 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude Tag
+- Date September 24, 2026
+- Reading time 5 min
 - ShareCopy link
 
-[Claude Tag (beta)](https://claude.com/product/tag) lets you add Claude to a Slack channel, where it [works alongside your team](https://claude.com/resources/articles/claude-tag-guide-for-startups). Until now, Claude could only use the connectors an [admin attached to the channel](https://claude.com/resources/articles/agent-identity-access-model), and most organizations keep that list short on purpose: they want access to follow the person, not the channel.
+[Claude Tag](https://claude.com/product/tag) lets you add Claude to a Slack channel, where it [works alongside your team](https://claude.com/resources/articles/claude-tag-guide-for-startups). Until now, Claude could only use the connectors an [admin attached to the channel](https://claude.com/resources/articles/agent-identity-access-model), and most organizations keep that list short on purpose: they want access to follow the person, not the channel.
 
 Now Claude can use your own [connectors](https://claude.com/docs/claude-tag/concepts/settings-map) for a request you make in a channel. For example, your calendar, your drive, your assigned accounts on the CRM, or your staging deploys. If you have [connected it to your Claude account,](http://claude.ai/customize) you can access it in the channel.
 
@@ -58,29 +58,27 @@ Ask @Claude in a channel for what only you can reach. Learn more about [Claude T
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Claude Tag is now generally available in Slack
 
-### Run Claude on premises via AWS AI Factories
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Workload Authorization Grant: an open standard for secure agent access
 
-### Claude projects are now in beta on Team and Enterprise plans
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+### Bringing QuickBooks Financial Platform into Claude
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

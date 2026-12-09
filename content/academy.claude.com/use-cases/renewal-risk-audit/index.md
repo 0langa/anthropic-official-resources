@@ -403,3 +403,13 @@ You did this for one renewal cycle. The same approach covers expansion reviews, 
 [Next: Account tracking and health](https://academy.claude.com/use-cases/account-tracking)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-f5u6vtsc.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-0bz1039p.png)
+
+  Repurpose content across channels
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/repurpose-content)[Start Repurpose content across channels](https://academy.claude.com/use-cases/repurpose-content)

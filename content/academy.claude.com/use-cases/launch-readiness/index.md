@@ -461,3 +461,13 @@ Launch readiness is one current checklist with each item owned, blockers named, 
 [Next: PRD from a problem statement](https://academy.claude.com/use-cases/prd-from-a-one-pager)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-fxf6oslq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lntba6wn.png)
+
+  PRD from a problem statement
+
+  ·Use case·6 min
+
+  ·Use case](https://academy.claude.com/use-cases/prd-from-a-one-pager)[Start PRD from a problem statement](https://academy.claude.com/use-cases/prd-from-a-one-pager)

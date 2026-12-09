@@ -2,10 +2,10 @@
 
 How collaboration with domain experts, like custom circuit board manufacturers, helps us train Claude to handle specialized tasks more effectively.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude Enterprise
-- DateDecember 12, 2025
-- Reading time6 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude Enterprise
+- Date December 12, 2025
+- Reading time 6 min
 - ShareCopy link
 
 [Diode Computers](https://www.diode.computer/) designs and manufactures custom circuit boards with AI. Diode’s toolchain turns circuit board design into a software problem; much like how software engineers can be more efficient with tools like [Claude Code](https://claude.com/product/claude-code), Diode is applying the same techniques to help electrical engineers design boards that are ready to fab in hours.
@@ -56,29 +56,27 @@ This article was written in collaboration between Davide Asnaghi and Lenny Khaza
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 2, 2026
+[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Claude Tag is now generally available in Slack
 
-### Run Claude on premises via AWS AI Factories
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Workload Authorization Grant: an open standard for secure agent access
 
-### Claude projects are now in beta on Team and Enterprise plans
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[ArticleNov 30, 2026
+### Bringing QuickBooks Financial Platform into Claude
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 ## Transform how your organization operates with Claude
 

@@ -8,19 +8,19 @@ Build Claude into your products. Go from first call to production with the API, 
 
 Build on the Claude Platform from your first API call, so Claude can become part of your product.
 
-·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
+·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
 
 [### Building with the Claude API
 
 The full spectrum of working with Anthropic models using the Claude API: prompting, tool use, RAG, agents, MCP, and production patterns.
 
-·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
+·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
 
 [### Introduction to Model Context Protocol
 
 Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
 
-·Course·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
+·Course·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
 
 ## Learn more
 
@@ -76,23 +76,13 @@ Build MCP servers and clients from scratch with the Python SDK, covering the thr
 
 [View all webinars](https://academy.claude.com/all)
 
-[Upcoming · Dec 9, 9:00 AM PT
-
-### Building Long-Running Agents for Finance with Rogo and Claude 
-
-How Rogo builds long-running, event-based agents on Claude for earnings season and manual finance workflows, plus triggers, state, and trust.
-
-NWSW
-
-·Upcoming·Dec 9·9:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Upcoming · Dec 9, 10:00 AM PT
+[Upcoming · Jan 20, 11:00 AM PT
 
 ### How Anthropic secures its agents 
 
 How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
 
-·Upcoming·Dec 9·10:00 AM PT
+·Upcoming·Jan 20·11:00 AM PT
 
  (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Recording · Nov 19
 
@@ -104,7 +94,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 12
+
+### Claude in Microsoft Foundry: control the cost, prove the value 
+
+Lower the cost of your Claude workloads in Microsoft Foundry, keep spend visible with gateways and controls, and prove ROI.
+
+AWASAV
+
+·Recording·Nov 12
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value)
 
 ## Browse it all
 

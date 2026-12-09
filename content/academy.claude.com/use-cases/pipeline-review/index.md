@@ -444,3 +444,13 @@ You did this for pipeline review. The same approach covers forecast roll-ups, re
 [Next: Account tracking](https://academy.claude.com/use-cases/account-tracking)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-kb8jxxpj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lt8ltc3p.png)
+
+  Account tracking
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/account-tracking)[Start Account tracking](https://academy.claude.com/use-cases/account-tracking)

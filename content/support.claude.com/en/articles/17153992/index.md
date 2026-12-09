@@ -19,7 +19,7 @@ The Sheets and Whiteboards templates are in beta on Pro, Max, Ultra, Team, and E
 | Connect your apps to an artifact              |          | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Store data in an artifact                     |          | ✅       | ✅       | ✅         | ✅        | ✅              |
 
-**Important:** Artifacts require **Cloud code execution and file creation** (called **Create and edit files** in the updated Settings layout) to be turned on in **Settings > Capabilities** (Free, Pro, Max, Ultra) or **Organization settings > Capabilities** (Team, Enterprise).
+**Important:** Claude needs **Cloud code execution and file creation** (called **Create and edit files** in the updated Settings layout) only to create or edit artifacts in chat. Turn it on in **Settings > Capabilities** (Free, Pro, Max, Ultra) or **Organization settings > Capabilities** (Team, Enterprise). Without it, you can still turn on artifacts, move projects from the standalone version of Claude Design, and open those projects.
 
 ---
 
@@ -49,7 +49,7 @@ Claude can make an artifact out of almost anything, including documents, code sn
 
 ## Start from a template
 
-Templates are starting points for work you'll share with others. Ask for one in any chat, select "Output" in the message box and choose a template, or pick one in the **Artifacts** tab.
+Templates are starting points for work you'll share with others. Ask for one in any chat, select "Output" in the message box and choose a template, or pick one in the **Artifacts** tab. If you have the new look, click the arrow next to **New chat** (or “Create,” if you see it), or click "New" in Library. Learn more about the **[new look in Claude](https://support.claude.com/en/articles/18694317-get-started-with-the-new-look-in-claude).**
 
 - **Docs:** Living documents you write with Claude and your team in real time. Learn more in **[Get started with Claude Docs](https://support.claude.com/en/articles/16923645)**.
 
@@ -73,6 +73,8 @@ Designs and decks can use a design system, so new work picks up your colors, fon
 
 Everything you make is saved to Artifacts (**[claude.ai/artifacts](https://claude.ai/artifacts)**), so you can find it again from any conversation. From there you can view all your artifacts in one place, start a new one from a template, and organize what you've made.
 
+On Pro, Max, and Ultra plans, this includes interactive animations (beta) that Claude shows in your chats. Learn more about **[interactive animations](https://support.claude.com/en/articles/18938497)**.
+
 ## Work with artifacts
 
 An artifact opens in its own window beside your conversation. Artifacts made from a template open on a canvas or page you can work in directly.
@@ -88,6 +90,32 @@ An artifact opens in its own window beside your conversation. Artifacts made fro
 - Edit an earlier message to create a different version of the chat, with its own artifacts, so you can explore another direction without losing previous work.
 
 **Note:** When Claude drafts content across multiple Markdown files, such as a skill or plugin, you can leave edit requests in several files before submitting. Each request is added to your next message, and the file list shows how many are waiting in each file. Send the message and Claude applies the whole batch in one pass.
+
+## Ask Claude from inside an artifact (beta)
+
+This beta is rolling out to some Pro, Max, and Ultra accounts on Claude on the web, Claude Desktop, and mobile browsers. It isn't available in Claude for iOS or Claude for Android yet.
+
+You can ask Claude for a change without leaving the artifact:
+
+1. Open an artifact you can edit and select the Claude icon in the corner.
+
+2. If you want to change a specific part of the page, point at it.
+
+3. Type what you want changed.
+
+Claude makes the edit and saves a new version. To reverse it, select "Undo." Bigger jobs, such as ones that need files, search, or connectors, continue in your chat.
+
+Keep in mind:
+
+- Claude can use what you said in the chat beside the artifact.
+
+- Requests count toward your plan's usage limits, starting when you begin typing.
+
+- Your recent requests show only in the browser tab where you asked, until you close it or for up to a day. Select "Clear requests" to clear them sooner. Usual data retention still applies, and anything passed to your chat stays there. Edits Claude saved stay in the artifact.
+
+- Your recent requests aren't included in data exports.
+
+- It isn't available in incognito chats, or on public artifacts, artifacts shared by email invitation, Docs, Sheets, Whiteboards, Motion, Data, or artifacts that use your computer's permissions.
 
 ## View and export
 

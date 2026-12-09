@@ -1,0 +1,26 @@
+import{n as e,r as t}from"../../../../../react-ml7fx0sn.js";var n=t();function r(t){let r={a:"a",h2:"h2",li:"li",ol:"ol",p:"p",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",ul:"ul",...e(),...t.components},{GenericPrompt:i}=r;return i||a("GenericPrompt",!0),(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:["You can give Claude standing instructions. Claude already has a set of standing instructions built in, called its ",(0,n.jsx)(r.strong,{children:"system prompt"}),". You can ",(0,n.jsx)(r.a,{href:"https://platform.claude.com/docs/en/release-notes/system-prompts",children:"read Claude’s system prompt here"}),". The system prompt is part of Claude’s context, so it is sent along with every message you send."]}),`
+`,(0,n.jsx)(r.p,{children:"There are other ways to give Claude standing instructions that are more flexible than adding global instructions. These include:"}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:"A folder with files that Claude can reference."})," It can be a Claude project, a connected third-party cloud drive, or a folder on your computer. Use this approach for context you want Claude to access selectively."]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:"A skill."})," This is a set of standing instructions you can trigger when helpful."]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:"Claude’s memory."})," If it is turned on, Claude takes notes on important things you share and includes those notes in its context."]}),`
+`]}),`
+`,(0,n.jsx)(r.h2,{id:"what-is-included-in-claudes-context-window",children:"What is included in Claude's context window?"}),`
+`,(0,n.jsxs)(r.table,{children:[(0,n.jsx)(r.thead,{children:(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.th,{children:"What"}),(0,n.jsx)(r.th,{children:"Who writes it, and when Claude reads it"})]})}),(0,n.jsxs)(r.tbody,{children:[(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:"System prompt"})}),(0,n.jsx)(r.td,{children:"Anthropic writes it. It is in every chat."})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:"Global instructions"})}),(0,n.jsx)(r.td,{children:"You write them. They are in every chat."})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:"Memory"})}),(0,n.jsx)(r.td,{children:"Claude writes the notes, if memory is turned on. They are in every chat."})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:"A folder with files"})}),(0,n.jsx)(r.td,{children:"You and Claude write them. Claude reads a file when the task needs it. In a Claude project, it can read all of them in every chat."})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:"A skill"})}),(0,n.jsx)(r.td,{children:"Instructions for one kind of job. Claude loads them when the skill is triggered."})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:(0,n.jsx)(r.strong,{children:"Your message"})}),(0,n.jsx)(r.td,{children:"You write it. It comes after the standing instructions."})]})]})]}),`
+`,(0,n.jsx)(r.p,{children:"The system prompt, your instructions and memory take up room in every chat. A skill takes up little room until it is used. So do files, unless they are in a Claude project."}),`
+`,(0,n.jsx)(r.h2,{id:"try-it-in-claude",children:"Try it in Claude"}),`
+`,(0,n.jsx)(r.p,{children:"In this exercise you will set up a folder with files where Claude can track important context about your work."}),`
+`,(0,n.jsxs)(r.ol,{children:[`
+`,(0,n.jsx)(r.li,{children:"Go to your course chat."}),`
+`]}),`
+`,(0,n.jsx)(i,{children:(0,n.jsx)(r.p,{children:"My goal is to ensure you have the context you need about my work, my goals, my preferences, etc. without me having to tell you every time. I would like to set this up as a folder structure that you have read and write access to. First, give me three different options for where we can create this folder."})}),`
+`,(0,n.jsxs)(r.ol,{start:"2",children:[`
+`,(0,n.jsxs)(r.li,{children:[`
+`,(0,n.jsx)(r.p,{children:"Now, have a conversation with Claude. Ask any clarifying questions, and continue until Claude has set up a set of folders for you. If you want it to connect to a third-party cloud provider, ask it for a step-by-step guide on how to do that."}),`
+`]}),`
+`,(0,n.jsxs)(r.li,{children:[`
+`,(0,n.jsx)(r.p,{children:"Don’t worry about getting the folder structure exactly right. It’s very easy to change later."}),`
+`]}),`
+`]}),`
+`,(0,n.jsx)(r.h2,{id:"key-takeaway",children:"Key takeaway"}),`
+`,(0,n.jsx)(r.p,{children:"You likely have context that is relevant to some, but not all, of your conversations. Claude can keep this context organized in folders so it can pull it only when relevant."})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}function a(e,t){throw Error("Expected "+(t?"component":"object")+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}i.uses=["GenericPrompt"];export{i as default};

@@ -16,11 +16,11 @@ Topics
 
 Related articles
 
-- Frontier Red Team
+- Science
 
-  Oct 22, 2026
+  Dec 8, 2026
 
-  [LLMs are making formal software verification feasible at a much larger scale](https://www.anthropic.com/research/formal-verification)
+  [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
 [View more](https://www.anthropic.com/search?topic=partnerships)
 

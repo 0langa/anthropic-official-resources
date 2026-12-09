@@ -1,0 +1,10 @@
+import{n as e,r as t}from"../../../../../react-ml7fx0sn.js";var n=t();function r(t){let r={a:"a",h2:"h2",h3:"h3",p:"p",strong:"strong",...e(),...t.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:"Other scientists have built benchmarks from their own work, and their choices can improve yours."}),`
+`,(0,n.jsx)(r.p,{children:"Here are two examples. As you read, notice what one item asks for and how the team knows the right answer."}),`
+`,(0,n.jsx)(r.h2,{id:"read-the-summaries",children:"Read the summaries"}),`
+`,(0,n.jsx)(r.h3,{id:"can-an-agent-pull-the-right-virus-sequences",children:"Can an agent pull the right virus sequences?"}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:"A team of biology researchers."})," This team wrote 120 realistic requests for virus sequences and checked the correct count for each by hand. Scores varied widely between AI agents, and between runs of the same agent. So they built a tool that fetches the data the same way every time. With it, every agent scored above 90%."]}),`
+`,(0,n.jsx)(r.p,{children:"One of the researchers is now at Anthropic."}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.a,{href:"https://www.anthropic.com/research/agents-in-biology",children:"Read the full post"})}),`
+`,(0,n.jsx)(r.h3,{id:"questions-that-the-data-can-answer",children:"Questions that the data can answer"}),`
+`,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.strong,{children:"Anthropic’s science team."})," BioMysteryBench has 99 questions written by experts, such as which gene was knocked out in a set of samples. Each answer comes from a known fact about the data, not from a scientist’s opinion. Only the final answer is graded, so Claude can use any method. Up to five experts tried each question, which gives a human score to compare with."]}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.a,{href:"https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",children:"Read the full post"})})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}export{i as default};

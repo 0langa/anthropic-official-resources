@@ -10,37 +10,37 @@ How leading startups use Claude Tag to ship faster and scale operations
 
 [Read more](https://claude.com/resources/articles/claude-tag-guide-for-startups)
 
-[ArticleAug 20, 2026
+[Article Aug 20, 2026
 
 ### The Claude Code guide for startups
 
 How fast-growing startups use Claude Code to ship—five operating principles drawn from interviews with more than a dozen companies.
 
-Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[ArticleAug 26, 2026
+Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[Article Aug 26, 2026
 
 ### How Warp builds self-improving agents on Claude
 
 Learn how Warp devised a simple development pattern that anyone can use to create self-improving agents.
 
-Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude)[ArticleMay 14, 2026
+Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude)[Article May 14, 2026
 
 ### The founder's playbook: Building an AI-native startup
 
 We share how founders are using AI at every stage of the startup journey, with practical exercises, frameworks, and prompts for using Claude.
 
-Claude CoworkClaude Platform2 more: Claude Code and Claude appsClaude CodeClaude apps](https://claude.com/resources/articles/the-founders-playbook)[ArticleNov 10, 2026
+Claude Cowork Claude Platform 2 more: Claude Code and Claude appsClaude CodeClaude apps](https://claude.com/resources/articles/the-founders-playbook)[Article Nov 10, 2026
 
 ### How Curative is building a national provider network with agents on Claude
 
 Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
 
-Claude PlatformClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[ArticleMay 27, 2026
+Claude Platform Claude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article May 27, 2026
 
 ### How CodeRabbit used Claude to build an agent orchestration system
 
 CodeRabbit built a layer on Claude that sits between a coding request and a coding agent, producing a structured coding plan the team can review before any code gets generated.
 
-Claude Code](https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system)[Video1 min watch
+Claude Code](https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system)[Video 1 min watch
 
 ### The Claude founders playbook
 

@@ -1,6 +1,6 @@
 # Account management
 
-15 articles
+17 articles
 
 [Log in to your Claude account](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
@@ -18,7 +18,7 @@
 
 [Why is a coupon or promotion not available for my account?](https://support.claude.com/en/articles/11107691-why-is-a-coupon-or-promotion-not-available-for-my-account)
 
-[Managing your active sessions](https://support.claude.com/en/articles/13124001-managing-your-active-sessions)
+[Manage your active sessions](https://support.claude.com/en/articles/13124001-manage-your-active-sessions)
 
 [Understanding your billing address and tax calculation](https://support.claude.com/en/articles/12997130-understanding-your-billing-address-and-tax-calculation)
 
@@ -31,3 +31,7 @@
 [Claude 4 Invite Contest](https://support.claude.com/en/articles/11408405-claude-4-invite-contest)
 
 [Claude Fable 5.2 launch offers](https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers)
+
+[Use two-step verification by text message](https://support.claude.com/en/articles/18927075-use-two-step-verification-by-text-message)
+
+[Create a Claude profile and choose a username](https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username)
