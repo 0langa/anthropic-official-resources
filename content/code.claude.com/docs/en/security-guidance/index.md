@@ -28,10 +28,10 @@ In a terminal Claude Code session, install from the [official Anthropic marketpl
 
 * **Claude desktop app, local session**: use the **Desktop app** tab under [Install a plugin](/docs/en/plugins/install#install-a-plugin)
 * **Claude desktop app, SSH session**: [install the plugin on the remote machine](/docs/en/desktop#install-a-plugin-on-the-remote-machine), where the [prerequisites](#prerequisites) apply. Don't rely on a copy on your computer: the plugin's reviews are hooks, and Desktop [doesn't always send a plugin's hooks](/docs/en/desktop#plugin-hooks-that-dont-run-in-an-ssh-session) to the remote machine. After the install, start a new session. To check that the plugin's reviews run there, see [Troubleshooting](#troubleshooting): the log that it names is on the remote machine.
-* **VS Code extension**: install from the [**Manage plugins** dialog](/docs/en/vs-code#manage-plugins)
+* **VS Code extension**: install from the [**Manage plugins** dialog](/docs/en/vs-code-guide#manage-plugins)
 * **Cloud sessions**: a cloud session doesn't load plugins from your user settings, as [What carries over from your setup](/docs/en/cloud-environments#what-carries-over-from-your-setup) explains. For plugins your organization distributes through managed settings, see [Manage plugins for your organization](/docs/en/plugins/org)
 
-The terminal install prompts for a scope. Choose user scope to write the plugin to your user settings, so it loads in every new local session you start on this machine.
+If you're asked for a [scope](/docs/en/plugins/install#choose-an-install-scope), choose user scope so the plugin loads in every new local session you start on this machine.
 
 If the install fails, match the message Claude Code reports:
 

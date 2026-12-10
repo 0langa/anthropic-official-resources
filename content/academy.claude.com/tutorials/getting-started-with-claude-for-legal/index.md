@@ -573,7 +573,7 @@ Save the way you did this review as a skill named nda-first-review, so any revie
 
 ### Share the skill with your team[](https://academy.claude.com/tutorials/getting-started-with-claude-for-legal)
 
-A skill packages your process, so others can run it on their own NDAs and get reviews in the same format. On Team and Enterprise plans, unless skill sharing is off for your organization, [share it(opens in new tab)](https://support.claude.com/en/articles/12512180) with the other reviewers. Shared skills are view-only, so each reviewer who turns it on and types /nda-first-review runs the steps you wrote.
+A skill packages your process, so others can run it on their own NDAs and get reviews in the same format. On Team and Enterprise plans, unless skill sharing is off for your organization, [share it(opens in new tab)](https://support.claude.com/en/articles/12512180) with the other reviewers. Shared skills are view-only, so each reviewer who has the skill turned on and types /nda-first-review runs the steps you wrote.
 
 ## 4. Where to go next[](https://academy.claude.com/tutorials/getting-started-with-claude-for-legal)
 

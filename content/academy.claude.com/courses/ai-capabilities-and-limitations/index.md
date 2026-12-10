@@ -41,48 +41,56 @@ Anyone who uses, or is about to start using, generative AI in their work or stud
 
 ### Getting started
 
-3 lessons
-
 The word 'AI' covers a lot of ground. This section narrows it to the kind of system you'll actually be working with — large language models — and explains how two training stages, pretraining and fine-tuning, turn a raw text predictor into the helpful assistant you interact with. Along the way you'll meet the four-property framework that organizes the rest of the course.
+
+- [Intro to AI Capabilities and Limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations)
+- [What We Mean by AI](https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai)
+- [How AI Gets Its Character](https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character)
 
 ![](https://academy.claude.com/assets/media/c2454b822555ff263348a0334022c9e72be215d60e5e5a92d4f0ca86c18f0bd5.jpg)![](https://academy.claude.com/assets/media/400df184525ec6697d5c4e53e63ef1cc311f64eb4dfa358d142dbae3a4471050.png)![](https://academy.claude.com/assets/media/fae4f6c1ca04e87469f91eb3924043b9351ad183d18f68a6fed22596219f475a.jpg)
 
 ### Next Token Prediction
 
-2 lessons
-
 Every answer an AI gives is built one token at a time, by predicting what should come next. This section shows what that means in practice: why the model is excellent at well-worn paths like summarizing or reformatting, why it can produce things that sound true but aren't, and how to recognize when a task is pushing into territory where prediction alone isn't enough.
+
+- [Next Token Prediction](https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction)
+- [Try It Out: Next Token Prediction](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out)
 
 ![](https://academy.claude.com/assets/media/d397359e1b14b95cd7628082918d1beaf8f5d586ede1a9fbae3aeebbdcf4a17d.jpg)![](https://academy.claude.com/assets/media/a11c5f181bf051291e21977d7fc1f9e9254fe7c4116d540d4fd47023c67d5dc5.png)
 
 ### Knowledge
 
-2 lessons
-
 A model knows what was in its training data — frequently, recently, and consistently. This section unpacks what that implies: it's strong on mainstream topics and popular languages, weaker on anything rare, recent, niche, or contested. You'll practice judging where a question sits on that spectrum, so you know when to trust the answer and when to bring your own sources.
+
+- [Knowledge](https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge)
+- [Try It Out: Knowledge](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-31vzkl2dgi907)
 
 ![](https://academy.claude.com/assets/media/c4dec91632230257703b766deda489fb08500e6492488c534bf049cd1440d472.jpg)![](https://academy.claude.com/assets/media/afe66a1e099d8231f6e0101d75439f2e9d0856b169c3446d3521756b0481c138.png)
 
 ### Working Memory
 
-2 lessons
-
 The context window is the model's working memory: everything it can pay attention to right now, and nothing else. This section covers what fits, what quietly falls off the edge, why attention isn't uniform across a long document, and why a fresh session doesn't remember the last one. You'll learn to size up a task against the window before you start, instead of discovering the limit mid-conversation.
+
+- [Working Memory](https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory)
+- [Try It Out: Working Memory](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-q7hdjm9twcbt)
 
 ![](https://academy.claude.com/assets/media/bff2cd7201fa80237da9723c3f0681ae91dce7a999fec9ff6ab2fc935bb32722.jpg)![](https://academy.claude.com/assets/media/64b37801eae32925fe0b55fea06b2a574670e673cd7993e0063eb62a66779b42.png)
 
 ### Steerability
 
-2 lessons
-
 Your instructions are how you steer — but not all instructions land equally. Short, concrete, verifiable asks ('respond as a table', 'under 100 words') work reliably; long reasoning chains, abstract requests, and demands for native precision are where steering starts to slip. This section helps you tell the difference and rewrite a wobbly instruction into one the model can actually follow.
+
+- [Steerability](https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability)
+- [Try It Out: Steerability](https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-y02xgkpa6wa7)
 
 ![](https://academy.claude.com/assets/media/a05cad364711ae639b4fee2f78f27f0e6e7ed24c92079e543403a97d10228ea6.jpg)![](https://academy.claude.com/assets/media/004276a0d85ae21acb5026a00d8d03dc646dda85f7d7b128c0115e649964c54f.png)
 
 ### Putting it all together and next steps
 
-3 lessons
-
 Real tasks rarely test one property at a time. A long contract review strains working memory while reaching past the model's knowledge; a vague creative brief tests steerability right where next-token prediction wants to fill in something plausible. This section shows you how the four properties collide, and gives you a diagnostic for any unexpected output: name which property is in play, place the task on its spectrum, and apply a targeted fix instead of just trying again.
+
+- [When Properties Collide](https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide)
+- [Next Steps](https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps)
+- [Course QuizQuiz](https://academy.claude.com/courses/ai-capabilities-and-limitations/course-quiz)
 
 ![](https://academy.claude.com/assets/media/5d92329ca297ab7e1e842263b68122b80e53a37c3116824e45830e46bc95a193.jpg)![](https://academy.claude.com/assets/media/5bbcf48c033c840bc679be5a639323a5b4e26519518861e66a9bb883bf84a49a.png)

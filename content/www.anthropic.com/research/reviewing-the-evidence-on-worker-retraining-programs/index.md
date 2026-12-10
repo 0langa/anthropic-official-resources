@@ -1,6 +1,6 @@
 # Reviewing the evidence on worker retraining programs
 
-[Download the report](https://assets.claude.com/169e4adceebbab066b91e0b45127d73cb2bda24b.pdf)
+[Download the report](https://www.anthropic.com/research/working-papers/2026-01)
 
 ![Reviewing the evidence on worker retraining programs](https://assets.claude.com/edab5fa54efbe3b49d0f1dbdbe7b44c8b3606c73.jpg?w=2560&q=70&fm=webp&fit=max)
 

@@ -22,11 +22,11 @@ Topics
 
 Related articles
 
-- Models
+- Societal Impacts
 
-  Jul 24, 2026
+  Dec 9, 2026
 
-  [Introducing Claude Opus 5](https://www.anthropic.com/news/claude-opus-5)
+  [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 [View more](https://www.anthropic.com/search?topic=agents)
 

@@ -4,7 +4,7 @@
 
 [Read the paper](https://transformer-circuits.pub/2025/attribution-graphs/biology.html)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FBj9BD2D3DzA%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/Bj9BD2D3DzA/sddefault.jpg)
 
 Published
 :   Mar 27, 2025

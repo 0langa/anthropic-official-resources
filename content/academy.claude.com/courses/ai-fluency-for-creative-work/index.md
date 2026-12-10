@@ -41,54 +41,56 @@ It is also recommended that learners have access to an AI tool for hands-on prac
 
 ### Introduction
 
-1 lesson
-
 This video frames the moment creators are in and sets the central stance of the course: begin with no AI use, and from there use the analytical tools introduced in the course to make informed, intentional decisions about AI use in your creative practice.
+
+- [Welcome to AI Fluency for creative work](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)
 
 ![](https://academy.claude.com/assets/media/016d8ad2297c76fd3e756fc58a1e9db1554fca4e4116a77e3c0263baa3e5652d.webp)
 
 ### The Creative Lenses
 
-2 lessons
-
 This video introduces the first analytical tool, the Creative Value Lens, which names three kinds of value creative work produces: Creative Expression, Human Connection, and Distinctiveness. It examines each dimension, how they interact, and how authenticity relates to the value of creative work. This video introduces the Production Lens, which describes Production Constraints, the baseline costs of making creative work, and Technological Complexity, how technology acts on those constraints. It closes on a structural observation: as production constraints fall, the Value Lens dimensions matter more, not less. When baseline output is cheap, the differentiator is what the work is for and what makes it specific.
+
+- [The creative value lens](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens)
+- [The production lens](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens)
 
 ![](https://academy.claude.com/assets/media/59c72d5c1637e748ae4cf247cdbe35f1196bda61906873b6817fb8e174b0addf.webp)![](https://academy.claude.com/assets/media/ef1c27ef81fff239b6b9f3f8abd78c63ba02d5b941c47aa0809a33deb8bf4ea4.webp)
 
 ### The AI Fluency Framework
 
-1 lesson
-
 This video introduces the AI Fluency Framework: the ability to interact with AI systems in ways that are effective, efficient, ethical, and safe. The framework breaks fluency into four interconnected competencies: Delegation, Description, Discernment, and Diligence. It examines each competency and demonstrates how they form the Two Nested Loops.
+
+- [The 4D Framework](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework)
 
 ![](https://academy.claude.com/assets/media/391fa50a83b05f41fd6f907adba5a70e78e8c2cb188ebd54d4c774f3b115d4ce.webp)![](https://academy.claude.com/assets/media/6b868db8eed206eeff56d7142c04f9df171b7931c21b4e8d86a917bf23fcdf1c.webp)
 
 ### The Inner Loop
 
-1 lesson
-
 This video examines your own creative practice using the inner loop of Description and Discernment: articulating what you do, how you do it, and how you work, and using that articulation to create explicit standards to evaluate work against.
+
+- [Description and Discernment](https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment)
 
 ![](https://academy.claude.com/assets/media/350896ba6f4e4b5b2c55551eb1578a7ba929d26b43860f51e1b6595b8d46d1f0.webp)![](https://academy.claude.com/assets/media/333fb9b06b295c8473e8b580ae775e9ca10ec2eca5bee095341cd6cca48cfc71.webp)
 
 ### The Outer Loop
 
-1 lesson
-
 This video points your analytical toolkit at an actual decision, using the Delegation-Diligence loop to break down when and how to apply AI to your creative work. AI use in creative practice also brings common pitfalls; this video names them while building the muscle to know when to step back and not delegate.
+
+- [Delegation and Diligence](https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence)
 
 ![](https://academy.claude.com/assets/media/d15f71ee79c8a15123bdf43426a07d10be730937c1951ba4e8c402f1f84f4cc4.webp)![](https://academy.claude.com/assets/media/02057b099c2e92906117150d6684637d43191f7286a5dadd3cfb171f978f471e.webp)
 
 ### Putting it all together
 
-2 lessons
-
 This video names the five shapes a Delegation decision tends to take. They split along one clear line: whether AI-generated material appears in the final work the audience encounters. No AI, Consultant, and Tool Builder sit on one side of the line. Co-Creator and Medium sit on the other. This video assembles the full analytical flow using one illustrator's work and workflows to demonstrate how to move from articulating your practice, to analyzing your work using the lenses, to applying Delegation and Diligence to land at different outcomes for different pieces of work.
+
+- [AI roles as Delegation outcomes](https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes)
+- [Putting it all together](https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together)
 
 ![](https://academy.claude.com/assets/media/8d824546ec847905a40de02ec58b3875ef19ed8ee30e51373558070309183d4b.webp)![](https://academy.claude.com/assets/media/aead763ca02ab80b581712613635f2de8f35213adbc5099a937cd222eaa0d87f.webp)
 
 ### Conclusion and badge
 
-1 lesson
-
 Complete the course quiz to earn your completion badge.
+
+- [Course quizQuiz](https://academy.claude.com/courses/ai-fluency-for-creative-work/course-quiz)

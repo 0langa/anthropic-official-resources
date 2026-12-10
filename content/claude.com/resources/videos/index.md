@@ -8,7 +8,15 @@ Unsubscribe at any time.
 
 Watchable demos, talks, and tutorials from the teams building and using Claude.
 
-[Video4 min watch
+[Video 9 min watch
+
+### How AI is being used in medical research
+
+At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
+
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
+
+[Video 4 min watch
 
 ### Five brand new ways to use Claude at work
 
@@ -17,7 +25,7 @@ Add Claude to your call with Claude Meetings, and ask it out loud to start a boa
 
 (opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
 
-[Video3 min watch
+[Video 3 min watch
 
 ### A season on the farm with AI
 
@@ -25,7 +33,7 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video15 min watch
+[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -35,18 +43,17 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[Video21 min watch
+[Video 7 min watch
 
-### How Ramp engineers work with AI agents at every step
+### Claude Code Review, explained
 
-Ramp runs AI agents across its entire engineering lifecycle: writing code, reviewing it, watching production, and root-causing incidents.
-Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how they got there. Building for the models that are coming rather than the ones that exist, giving every engineer uncapped access to intelligence, and the guardrails that make it work. They compare notes on Claude Code setups, loops versus dynamic workflows, and what Claude Fable 5 unlocked.
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
-[Video9 min watch
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -54,41 +61,40 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
-
-Featured resource 1 of 5: Five brand new ways to use Claude at work
+Featured resource 1 of 5: How AI is being used in medical research
 
 Advanced filters
 
-Showing 11 of 59 resources
+Showing 11 of 60 resources
 
-[Video9 min watch
+[Video 7 min watch
+
+### Claude Code Review, explained
+
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)[Video 9 min watch
 
 ### How AI is being used in medical research
 
 At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
 
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[Video4 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[Video 4 min watch
 
 ### Five brand new ways to use Claude at work
 
 Claude's family of tools helps teams work at the speed of thought.
 Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
 
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)[Video3 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)[Video 3 min watch
 
 ### A season on the farm with AI
 
 Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
 
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video15 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -96,7 +102,7 @@ Engineering leaders from Salesforce explain how they measure AI coding ROI with 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)[Video21 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)[Video 21 min watch
 
 ### How Ramp engineers work with AI agents at every step
 
@@ -105,7 +111,7 @@ Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video10 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video 10 min watch
 
 ### How Factory is building autonomous software with Claude
 
@@ -113,13 +119,13 @@ Factory is bringing autonomy to software engineering with Droids, AI coding agen
 
 Claude Platform
 
-(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)[Video12 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)[Video 12 min watch
 
 ### Inside Shopify's AI strategy with CTO Mikhail Parakhin
 
 In this conversation with Boris, Shopify's CTO explains why the real value of working with Claude is in building things that weren't possible before. He describes solving a problem he'd worked on for seven years, how Shopify built a digital twin of the company, and the unique barbell strategy he recommends for getting the most out of Claude.
 
-(opens in new tab)](https://www.youtube.com/watch?v=9GtcbnmldcY)[Video33 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=9GtcbnmldcY)[Video 33 min watch
 
 ### Building secure agents for knowledge work
 
@@ -127,7 +133,7 @@ Katelyn Lesse sat down with Dan Shipper and Willie William at Every to talk abou
 
 Claude Platform
 
-(opens in new tab)](https://www.youtube.com/watch?v=z7cNbsr3b5s)[Video2 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=z7cNbsr3b5s)[Video 2 min watch
 
 ### How an Anthropic designer uses Claude Slides
 
@@ -135,7 +141,7 @@ Make slides with Claude starting from a voice memo. Nate, a designer at Anthropi
 
 Claude Design
 
-(opens in new tab)](https://www.youtube.com/watch?v=bVXiNb9RyyI)[Video3 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=bVXiNb9RyyI)[Video 3 min watch
 
 ### Getting started with Claude Tag
 
@@ -143,12 +149,6 @@ Add Claude to a channel in a team workspace like Slack and it can keep up with y
 
 Claude Tag
 
-(opens in new tab)](https://www.youtube.com/watch?v=_f_rtbW_uFM)[Video1 min watch
-
-### Introducing Claude Sonnet 5.5
-
-Claude Sonnet 5.5 runs more than 30% faster than Sonnet 5 and writes more clearly, so it’s well suited to quick back-and-forth on the things you do most.
-
-(opens in new tab)](https://www.youtube.com/watch?v=s5nkj-L2vAw)
+(opens in new tab)](https://www.youtube.com/watch?v=_f_rtbW_uFM)
 
 [View more](https://claude.com/resources/videos?page=2)

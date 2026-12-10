@@ -52,17 +52,17 @@ You can also create and upload your own skills to teach Claude your specific wor
 
 2. Package your skill folder as a ZIP file.
 
-3. Navigate to **[Customize > Skills](https://claude.ai/customize/skills)**.
+3. Click "Plugins" in the sidebar, or go to **[claude.ai/plugins](https://claude.ai/plugins)**.
 
-4. To add custom skills, click the "+" button, then “+ Create skill.”
+4. Click "Add," then select "Upload plugin."
 
-5. Select "Upload a skill.”
+5. Upload the ZIP file containing your skill folder.
 
-6. Upload a ZIP file containing your skill folder.
+Your skill appears under **Your plugins**.
 
-7. Your skill will appear in your skills list and can be toggled on or off.
+If you still see **Customize** in your sidebar, go to **[Customize > Skills](https://claude.ai/customize/skills)**, click the "+" button, click "+ Create skill," then select "Upload a skill."
 
-**Note:** Custom skills you upload aren't visible to colleagues until you share them. Admins can see their names and sharing status, but not their files On Team and Enterprise plans, you can share skills (see **Share a skill** below), or provision skills for your organization. Learn more about **[provisioning skills for your organization](https://support.claude.com/en/articles/13119606-managing-skills-as-an-admin#h_4dea113421)**.
+**Note:** Custom skills you upload aren't visible to colleagues until you share them. Admins can see the skills' names and sharing status. On Enterprise plans, your organization can also download the skills' files with an **[Enterprise Admin API key](https://platform.claude.com/docs/en/manage-claude/admin-api-keys)**. On Team and Enterprise plans, you can share skills (see **Share a skill** below), or provision skills for your organization. Learn more about **[provisioning skills for your organization](https://support.claude.com/en/articles/13119606-managing-skills-as-an-admin#h_4dea113421)**.
 
 ---
 
@@ -70,7 +70,7 @@ You can also create and upload your own skills to teach Claude your specific wor
 
 On Team and Enterprise plans, you can share skills you've created with specific colleagues, groups. To make a skill available to your entire organization, publish it instead. Skill sharing works in both chat and Cowork.
 
-**Note:** The **Skill sharing** toggle is on by default for Team plans and for Enterprise plans that haven't set a skills preference. For organizations with HIPAA readiness or other regulated configurations, skills and skill sharing are off by default and an admin can enable them. The **Share with organization** and **Share with groups** toggles are also off by default. An owner must navigate to **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)**, click the “Policy” tab, and enable at least one of the toggles before the "Share" button appears. If your organization uses custom roles, your role must also have the **Share skills with groups** capability enabled. If you don't see the option to share, check with your organization owner.
+**Note:** The **Skill sharing** toggle is on by default for Team plans and for Enterprise plans that haven't set a skills preference. For organizations with HIPAA readiness or other regulated configurations, skills and skill sharing are off by default and an admin can enable them. The toggle for sharing with groups (Enterprise plans only) is also off by default. An owner must navigate to **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)**, click the “Policy” tab, and enable at least one of the toggles before the "Share" button appears. If your organization uses custom roles, your role must also have the **Share skills with groups** capability enabled. If you don't see the option to share, check with your organization owner.
 
 To share a skill:
 
@@ -132,7 +132,7 @@ You can toggle the skill off again at any time, or delete it from your list enti
 
 ### Install a skill from your organization's directory
 
-1. In Cowork, click **Customize** in the left sidebar, then click the "+" button to open the directory.
+1. In Cowork, click "Customize" (or "Explore" if you have the new look) in the left sidebar, then click the "+" button to open the directory.
 
 2. Click the **Skills** tab.
 
@@ -214,7 +214,7 @@ To remove a custom skill you've uploaded:
 
 4. To delete the custom skill entirely, click the "..." button next to the toggle, then select "Delete":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1796661000&amp;signature=d91c6aeaa57049a67d1bffddd13e41c3279fa69da1dbb444f58fa2df8e26d0d9&amp;req=diEnE8p3nINYWvMW1HO4zSOgDi0uxOetH%2BdCnFXB0ujW7fePlCD4GNsZqFf8%0A1SOi%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1796935500&amp;signature=4772484e8350ab28bf0b1384e0a435084b5e990213fb9d81f10662533090c70a&amp;req=diEnE8p3nINYWvMW1HO4zSOgDi0hweOoH%2BdCnFXB0ujaohpltf6QkX%2BRGQO%2B%0AqGYE%0A)
 
 5. Click "Delete" in the confirmation prompt.
 
@@ -282,7 +282,7 @@ The group needs the **Share resources with this group** visibility setting turne
 
 ### Share button not visible
 
-The **Skill sharing** toggle is on by default for Team plans and for Enterprise plans that haven't set a skills preference. For organizations with HIPAA readiness or other regulated configurations, skills and skill sharing are off by default and an admin can enable them. The **Share with organization** and **Share with groups** toggles are also off by default. An owner must navigate to **[Organization settings > Skills](https://claude.ai/admin-settings/skills)** and enable at least one of the toggles before the "Share" button appears. If your organization uses custom roles, your role must also have the **Share skills with groups** capability enabled. If you don't see the option to share, check with your organization owner.
+The **Skill sharing** toggle is on by default for Team plans and for Enterprise plans that haven't set a skills preference. For organizations with HIPAA readiness or other regulated configurations, skills and skill sharing are off by default and an admin can enable them. The toggle for sharing with groups (Enterprise plans only) is also off by default. An owner must navigate to **[Organization settings > Skills](https://claude.ai/admin-settings/skills)** and enable at least one of the toggles before the "Share" button appears. If your organization uses custom roles, your role must also have the **Share skills with groups** capability enabled. If you don't see the option to share, check with your organization owner.
 
 ### "Publish to org" button not visible
 

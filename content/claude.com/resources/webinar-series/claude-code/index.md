@@ -16,9 +16,9 @@ Register once and we'll add you to every session. Recordings will be shared, so 
 
 ## Webinars
 
-- [On demandClaude Code in an Hour: A Developer's Intro(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/09d55ee8-3223-481e-88df-357b3e7868c4)
-- [On demandClaude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)
-- [On demandWhat We Shipped: Feature Updates, Tips, and Live Q&A with the Claude Code Team(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9e373c2d-26b9-4a37-917d-c355df38c6a1)
+- [On demand Claude Code in an Hour: A Developer's Intro(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/09d55ee8-3223-481e-88df-357b3e7868c4)
+- [On demand Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)
+- [On demand What We Shipped: Feature Updates, Tips, and Live Q&A with the Claude Code Team(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9e373c2d-26b9-4a37-917d-c355df38c6a1)
 
 Register now
 
@@ -30,15 +30,15 @@ Register once and we’ll send you the details for every session.
 
 More webinar series from Anthropic experts and the teams building with Claude in production.
 
-[Webinar series2 webinars
+[Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
-Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series3 webinars
+Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series 3 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series6 webinars
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 6 webinars
 
 ### Build faster with Claude on Google Cloud
 

@@ -49,7 +49,7 @@ Quick check
 
 You decide which parts of your data work are safe to hand to AI, and which must stay with you. Which move is that?
 
-DelegationDiligence
+Delegation  Diligence
 
 ## Key takeaways[](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ethics-responsible-use)
 

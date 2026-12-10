@@ -107,3 +107,11 @@ Link list: two further resources opening in new tabs, one on how people check Cl
 - [Building effective human-agent teams (beta)The Claude Academy course on moving your team from single-player to multiplayer AI.(opens in new tab)](https://academy.claude.com/courses/building-effective-human-agent-teams)
 
 Was this helpful?
+
+## Up next
+
+- [Building effective human-agent teams (beta)
+
+  ·Course·5 lessons·1 quiz·45 min
+
+  ·Course](https://academy.claude.com/courses/building-effective-human-agent-teams)[Start Building effective human-agent teams (beta)](https://academy.claude.com/courses/building-effective-human-agent-teams)

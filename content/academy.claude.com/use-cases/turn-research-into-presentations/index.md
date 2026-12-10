@@ -169,3 +169,13 @@ Speaker notes document with minimalist design, box structures, muted color palet
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ktp24exx.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gapzxql3.png)
+
+  Create a custom webpage
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/create-a-custom-webpage)[Start Create a custom webpage](https://academy.claude.com/use-cases/create-a-custom-webpage)

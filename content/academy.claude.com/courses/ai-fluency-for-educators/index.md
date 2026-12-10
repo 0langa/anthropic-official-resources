@@ -51,16 +51,22 @@ After finishing the course, you will have the opportunity to take a final assess
 
 ### Introduction and AI Fluency Framework
 
-2 lessons
-
 A summary of Delegation, Description, Discernment, and Diligence applied to teaching
+
+- [Introduction to AI Fluency for Educators](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
+- [AI Fluency Framework review](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review)
 
 ![](https://academy.claude.com/assets/media/71d8c60b856f92ca8d6a3b7e647e6d71edbb442380ce95aa12f55c788089c45b.webp)![](https://academy.claude.com/assets/media/1c80240f9e872d32e188e76a67c612b984e57aca90bcab8adb9e07ca000aa256.webp)![](https://academy.claude.com/assets/media/afd02c327dfc297f6a76ba2c58ace91e1c70ae7ec82763c3c55e349872ae15a4.webp)
 
 ### AI Fluency applications for educators
 
-2 lessons
-
 Applying the 4D framework to course design and learning materials.
 
+- [Applying AI Fluency to course design and learning outcomes](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)
+- [Applying AI Fluency to learning materials and assignments](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
+
 ![](https://academy.claude.com/assets/media/24eac18c37b93452f6218d47c314f400b1d9d9fb905df9d7ab5a7ffaf9ef24a3.webp)![](https://academy.claude.com/assets/media/59c69fd995e020bf589474631c9c9e46bfcc12770fb2c1f54e4055564e3bcbf6.webp)![](https://academy.claude.com/assets/media/19f4fe9750ebd2d8ecc763d546ec917e8c16c3c44d9644d243bcb1b2d0703e82.webp)
+
+### Conclusion & badge
+
+- [Course quizQuiz](https://academy.claude.com/courses/ai-fluency-for-educators/certificate-of-completion)

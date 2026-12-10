@@ -222,3 +222,13 @@ Whenever there is a new model, including a newer version of the one you already 
 - [**Change the model, effort, and thinking settings**(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings): the Help Center article on where each setting is and how to change it.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-dhh4ob67.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-zr9ufl29.png)
+
+  Getting started with connectors
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/getting-started-with-connectors)[Start Getting started with connectors](https://academy.claude.com/tutorials/getting-started-with-connectors)

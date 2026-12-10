@@ -53,17 +53,20 @@ json
     "deploy-dev": {
       "type": "http",
       "url": "https://deploy.example.com/mcp/dev",
-      "headers": { "Authorization": "Bearer ${DEPLOY_DEV_TOKEN}" }
+      "headers": { "Authorization": "Bearer ${DEPLOY_DEV_TOKEN}" },
+      "timeout": 600000
     },
     "deploy-staging": {
       "type": "http",
       "url": "https://deploy.example.com/mcp/staging",
-      "headers": { "Authorization": "Bearer ${DEPLOY_STAGING_TOKEN}" }
+      "headers": { "Authorization": "Bearer ${DEPLOY_STAGING_TOKEN}" },
+      "timeout": 600000
     },
     "deploy-prod": {
       "type": "http",
       "url": "https://deploy.example.com/mcp/prod",
-      "headers": { "Authorization": "Bearer ${DEPLOY_PROD_TOKEN}" }
+      "headers": { "Authorization": "Bearer ${DEPLOY_PROD_TOKEN}" },
+      "timeout": 600000
     }
   }
 }
@@ -72,6 +75,8 @@ json
 Every server offers the same three tools:
 
 <table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium" style="text-align:left">Tool</th><th class="border-b border-strong p-sm text-left font-medium" style="text-align:left">Input</th><th class="border-b border-strong p-sm text-left font-medium" style="text-align:left">Returns</th></tr></thead><tbody><tr><td class="border-b p-sm" style="text-align:left"><code class="cds-inline-code">release</code></td><td class="border-b p-sm" style="text-align:left"><code class="cds-inline-code">version</code>, and in production a <code class="cds-inline-code">ticket</code></td><td class="border-b p-sm" style="text-align:left">The release ID, once the rollout finishes</td></tr><tr><td class="border-b p-sm" style="text-align:left"><code class="cds-inline-code">status</code></td><td class="border-b p-sm" style="text-align:left">None</td><td class="border-b p-sm" style="text-align:left">Waits until five minutes after the last release, then returns each endpoint's 5xx rate over that time</td></tr><tr><td class="border-b p-sm" style="text-align:left"><code class="cds-inline-code">rollback</code></td><td class="border-b p-sm" style="text-align:left">None</td><td class="border-b p-sm" style="text-align:left">The version that is live again</td></tr></tbody></table>
+
+By default, Claude Code gives an HTTP server 60 seconds to start responding. Because `status` waits up to five minutes, each server has a `timeout` of ten minutes, written in milliseconds. The `timeout` also limits `release` and `rollback`, so raise it if either can take longer.
 
 The staging job runs on a push to `main` and pre-approves the staging server's three tools and no others. It holds the staging token only, so the other two servers get no valid token and refuse the job. This is the pipeline step for the staging job:
 

@@ -745,3 +745,13 @@ Every meeting on next week's calendar has its context gathered and an agenda dra
 [Next: My voice skill](https://academy.claude.com/use-cases/my-voice)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-jpnl9xn4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cdz8tber.png)
+
+  Write in my voice
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/my-voice)[Start Write in my voice](https://academy.claude.com/use-cases/my-voice)

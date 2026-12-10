@@ -8,7 +8,7 @@ Unsubscribe at any time.
 
 Ideas and points of view on where AI is headed, from builders and leaders thinking through what comes next.
 
-[ArticleApr 29, 2026
+[Article Apr 29, 2026
 
 ### Product development in the agentic era
 
@@ -16,7 +16,7 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
-[Video9 min watch
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -24,7 +24,7 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[ArticleNov 23, 2026
+[Article Nov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -32,7 +32,7 @@ Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on ado
 
 Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
 
-[Video3 min watch
+[Video 3 min watch
 
 ### A season on the farm with AI
 
@@ -40,7 +40,7 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video15 min watch
+[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -50,7 +50,7 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[ArticleApr 29, 2026
+[Article Apr 29, 2026
 
 ### Product development in the agentic era
 
@@ -64,25 +64,25 @@ Advanced filters
 
 Showing 11 of 69 resources
 
-[Video9 min watch
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
 At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
 
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[ArticleNov 23, 2026
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[Article Nov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
 Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
 
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[Video3 min watch
+Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[Video 3 min watch
 
 ### A season on the farm with AI
 
 Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
 
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video15 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -90,11 +90,11 @@ Engineering leaders from Salesforce explain how they measure AI coding ROI with 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)[WebinarOn demand
+(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)[Webinar On demand
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)[Video21 min watch
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)[Video 21 min watch
 
 ### How Ramp engineers work with AI agents at every step
 
@@ -103,7 +103,7 @@ Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video10 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video 10 min watch
 
 ### How Factory is building autonomous software with Claude
 
@@ -111,13 +111,13 @@ Factory is bringing autonomy to software engineering with Droids, AI coding agen
 
 Claude Platform
 
-(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)[ArticleOct 22, 2026
+(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)[Article Oct 22, 2026
 
 ### Building agents: When to fold subagents into your main agent loop
 
 When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
 
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Video33 min watch
+Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Video 33 min watch
 
 ### Building secure agents for knowledge work
 
@@ -125,7 +125,7 @@ Katelyn Lesse sat down with Dan Shipper and Willie William at Every to talk abou
 
 Claude Platform
 
-(opens in new tab)](https://www.youtube.com/watch?v=z7cNbsr3b5s)[WebinarOct 13, 2026
+(opens in new tab)](https://www.youtube.com/watch?v=z7cNbsr3b5s)[Webinar Oct 13, 2026
 
 ### DRI-ing Your Career
 
@@ -133,7 +133,7 @@ Your career is yours. It always was - but when the market was hot, it didn't see
 
 Claude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)[ArticleOct 13, 2026
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)[Article Oct 13, 2026
 
 ### Uber's CISO on building an insider threat program for AI
 

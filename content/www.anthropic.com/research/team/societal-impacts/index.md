@@ -59,11 +59,19 @@ We analyzed millions of human-agent interactions across both Claude Code and our
 
 05
 
-24
+26
 
 ARTICLES
 
 Most recentGrid view
+
+Dec 10, 2026![Rows of people drawn in small dots](https://assets.claude.com/1211d662149b46031ea20952ceb4e9c818e7206d.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+
+Dec 9, 2026![](https://assets.claude.com/16194f7cb602e45abc0c59bb09a5d2183e7629eb.png?w=2560&q=70&fm=webp&fit=max)
+
+### [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 Dec 2, 2026![](https://assets.claude.com/287b0ed00af4bf7cd0a7317bb438b787c409c1af.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -141,7 +149,7 @@ Oct 17, 2023![](https://assets.claude.com/3bc856f5bc59a83b43ec8856230b6a58ff1768
 
 ### [Collective Constitutional AI: Aligning a language model with public input](https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input)
 
-Oct 4, 2023![](https://assets.claude.com/45edbf55189e62f68351df3f6dcd1c0829448dbd.png?w=2560&q=70&fm=webp&fit=max)
+Oct 4, 2023![](https://assets.claude.com/487c971eb7245643e58d7b8f92b550d2f6b534e1.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Challenges in evaluating AI systems](https://www.anthropic.com/research/evaluating-ai-systems)
 
@@ -153,13 +161,7 @@ Feb 15, 2023![](https://assets.claude.com/5757e62ce51c2d5fb468856fe6a0737ad9680c
 
 ### [The capacity for moral self-correction in large language models](https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models)
 
-Aug 22, 2022![](https://assets.claude.com/c135e22871054c19266e41d78ccead3168eebfc0.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Red teaming language models to reduce harms: methods, scaling behaviors, and lessons learned](https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned)
-
-Feb 15, 2022![](https://assets.claude.com/d16c251a11dfe3baabf211dccbe2cf0f96b01420.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Predictability and Surprise in Large Generative Models](https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models)
+See more
 
 ## Explore work from other teams
 
@@ -195,13 +197,13 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Science](https://www.anthropic.com/science)
 
-21 posts
+22 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-24 posts
+26 posts
 
 Studies how AI affects people, both individually and collectively.
 
@@ -237,12 +239,12 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Science](https://www.anthropic.com/science)
 
-21 posts
+22 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-24 posts
+26 posts
 
 Studies how AI affects people, both individually and collectively.

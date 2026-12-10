@@ -416,3 +416,11 @@ Every role you open gets the same structured intake and a complete spec in your 
 [Next: Interview debrief synthesis](https://academy.claude.com/use-cases/interview-debrief)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

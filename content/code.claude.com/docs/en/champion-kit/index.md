@@ -74,8 +74,8 @@ it finished. Configuration is in the thread.
 
 ```text theme={null}
 Plan mode is the reason I am comfortable using this on code that matters.
-Press Shift+Tab until you see "plan"; it lays out the changes it proposes
-without editing your source.
+Press Shift+Tab until you see "plan"; Claude lays out the changes it proposes
+before starting the work.
 ```
 
 ## Be the person people ask
@@ -103,7 +103,7 @@ A response such as "Try plan mode, press `Shift+Tab` until you see it" is more u
 | Question | Suggested response | Follow-up resource |
 | - | - | - |
 | "What should I try it on first?" | Recommend a real but contained task, ideally a bug or chore the person has been postponing because it is tedious rather than difficult. | [Common workflows](/docs/en/common-workflows) |
-| "How do I trust it with my code?" | Introduce plan mode: pressing `Shift+Tab` cycles into it, and Claude researches and proposes changes without editing your source. | [Permissions](/docs/en/permissions) |
+| "How do I trust it with my code?" | Introduce plan mode: pressing `Shift+Tab` cycles into it, and Claude researches and proposes changes before starting the work. | [Permissions](/docs/en/permissions) |
 | "Is the setup worth the effort?" | Installation takes roughly two minutes, runs in the terminal, and requires no IDE extension. Running `/init` once is sufficient to begin working. | [Quickstart](/docs/en/quickstart) |
 | "It produced an incorrect result." | Encourage them to provide the failure back to Claude. Pasting the error message or failing test is far more effective than rephrasing the original request. | [Common workflows](/docs/en/common-workflows) |
 | "It does not understand our codebase conventions." | Suggest running `/init` to generate a `CLAUDE.md` file, then adding the team's conventions, test commands, and any directories that should be avoided. | [Memory](/docs/en/memory) |
@@ -176,7 +176,7 @@ The techniques below are the ones that most reliably move someone from a first t
 | Technique | How to apply it |
 | - | - |
 | Provide the right context | Use `@file` or `@directory/` references, or paste the error or log output directly. Supplying relevant context is more effective than elaborate prompting. |
-| Review the plan before the edit | Press `Shift+Tab` to enter plan mode. Claude researches and proposes changes without editing your source. |
+| Review the plan before the edit | Press `Shift+Tab` to enter plan mode. Claude researches and proposes changes before starting the work. |
 | Teach it your repository | Run `/init` to generate a `CLAUDE.md` file, then add your conventions, test commands, and any directories that should not be modified. See [Memory](/docs/en/memory). |
 | Reuse a workflow | Save a `SKILL.md` file in `.claude/skills/<name>/` to create a `/name` skill that the entire team can use. See [Skills](/docs/en/skills). |
 | Stay informed during long tasks | Configure a Stop hook to receive a desktop notification when a long-running task completes. See [Hooks](/docs/en/hooks-guide). |

@@ -12,7 +12,7 @@ Claude Cowork is available on paid plans (Pro, Max, Ultra, Team, and Enterprise)
 
 - **Claude in Chrome side panel:** All paid plans. On Enterprise plans, an owner needs to enable Claude in Chrome and Cowork in the cloud. See **[Get started with Claude in Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome)** for more information.
 
-The new Claude experience, which combines chat and Cowork, is rolling out to Pro, Max, and Ultra plans. On Team plans (in beta) and Enterprise plans, it's available where **Chat and Cowork unified** is turned on. If your message box no longer shows "Chat" and "Cowork" options, you have the new experience, and some steps in this article may look different. Learn more in **[Claude Cowork and chat are one Claude](https://support.claude.com/en/articles/16761823)**.
+The new Claude experience, which combines chat and Cowork, is available on Pro, Max, and Ultra plans. On Team and Enterprise plans, it's available where **Chat and Cowork unified** is turned on. If your message box no longer shows "Chat" and "Cowork" options, you have the new experience, and some steps in this article may look different. Learn more in **[Claude Cowork and chat are one Claude](https://support.claude.com/en/articles/16761823)**.
 
 On desktop, web, and mobile, chat and Cowork share one home, so you start both from the same place. Find the message box and select "Cowork," then describe your task. To go back to a regular conversation, select "Chat." In the Chrome side panel, opening the panel starts a Cowork session directly.
 
@@ -32,7 +32,7 @@ With Cowork, you can describe an outcome, step away, and come back to finished w
 
   - **Important:** Network egress permissions don't apply to the web fetch or **[web search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)** tools or MCPs, including Claude in Chrome. Web fetch runs server-side and is limited to search results and URLs you've shared.
 
-  - Team or Enterprise plan owners can turn off web search for Cowork and Chat in **[Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities)**, or Claude in Chrome via **[Organization settings > Claude in Chrome](https://claude.ai/admin-settings/browser-extension).**
+  - Team or Enterprise plan owners can turn off web search for Cowork and Chat in **[Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities)**. They can also turn off Claude in Chrome in **[Organization settings](https://claude.ai/admin-settings/browser-extension)**.
 
 - You control your Cowork tasks and can delete a task at any time using the "Delete" option (click "⋮" next to the task, or select tasks from your Tasks list and click the trash icon). Your Cowork task will be removed from your task history immediately, and deleted from our backend storage systems within 30 days, in accordance with our **[data retention periods](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)**.
 
@@ -164,7 +164,7 @@ Auto mode applies to all of your existing connectors, plugins, the built-in brow
 
 "Always ask" is rolling out gradually on Pro, Max, Ultra, Team, and Enterprise plans. On Team and Enterprise plans, your organization's settings come first, so you may not see this option.
 
-To approve a specific connector tool yourself, such as one that sends email, set it to "Always ask." Claude is built to ask before each use of that tool, in chat and Cowork, in every mode. It isn't fully supported in Dispatch or research yet.
+To approve a specific connector tool yourself, such as one that sends email, set it to "Always ask." Claude is built to ask before each use of that tool, in chat and Cowork, in every mode. It isn't fully supported in research yet.
 
 1. On the web or in Claude Desktop, navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
 
@@ -198,7 +198,7 @@ To set global instructions:
 
 3. Type your instructions in the text box and click "Save":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1796661900&amp;signature=a668335c9e6808fb54a8ff98bc273babd53bec83680e668cf84f6857bd29bb07&amp;req=diUlE8B8m4lYXfMW1HO4zcDl697qMFC58iWjaktE940B9qH2bHU6pRoo0Knl%0ADeNtUhuNuXluXnzq8qo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1797033600&amp;signature=aa3e0f7e89c937d7993b7ed8ba660296a48008b3803701f2bfcfeac15ac648f6&amp;req=diUlE8B8m4lYXfMW3nq%2BgcqgxG%2BC27bfaFeMqW%2FkK1d1GFqROgyp3cPgNOsY%0AS2ndExmYRdBSkUHBxfppNi5BDT4%3D%0A)
 
 ### Folder instructions
 

@@ -53,24 +53,27 @@ After finishing the course, you will have the opportunity to take a final assess
 
 ### Introduction and AI Fluency Framework
 
-2 lessons
-
 A summary of Delegation, Description, Discernment, and Diligence applied to student contexts
+
+- [Welcome to AI Fluency for students](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)
+- [AI Fluency Framework](https://academy.claude.com/courses/ai-fluency-for-students/ai-fluency-framework)
 
 ![](https://academy.claude.com/assets/media/c45d5c636e0613b3da545a6167ffb06f19636105ca9cee25b1ce3e3536264fc9.webp)![](https://academy.claude.com/assets/media/328604a81248ac219dceb38ac5519ac33041f375d12473fc2b8b52516206f403.webp)![](https://academy.claude.com/assets/media/1e679c25eda1d71823efc0f70e38747253a5ae5a86d2824388b57d11a381beff.webp)
 
 ### AI Fluency Framework applications for students
 
-2 lessons
-
 Applying the 4D framework to learning and career planning.
+
+- [AI as a learning partner](https://academy.claude.com/courses/ai-fluency-for-students/ai-as-a-learning-partner)
+- [AI in career planning](https://academy.claude.com/courses/ai-fluency-for-students/ai-in-career-planning)
 
 ![](https://academy.claude.com/assets/media/fc0d513b2ae9659c405f1fe9db4a23e008b947ba398ea296c4a939006c932a11.webp)![](https://academy.claude.com/assets/media/ef2c5d5f9db65b1e56ce53b5f549f631caffafc523c823ffa683fc2144c959cd.webp)![](https://academy.claude.com/assets/media/b60e3d59ae902006e6fc4719de2c9c70f3067b8136cc50ec6e67c0471673db4a.webp)
 
 ### Conclusion & badge
 
-2 lessons
-
 Developing personal commitments for responsible AI collaboration and maintaining agency.
+
+- [Being the human in the loop](https://academy.claude.com/courses/ai-fluency-for-students/being-the-human-in-the-loop)
+- [Course quizQuiz](https://academy.claude.com/courses/ai-fluency-for-students/certificate-of-completion)
 
 ![](https://academy.claude.com/assets/media/8519349a3e5d1f2be8222f8260226a316815ee66f2cdcb9bd5e32d8b925e291a.webp)![](https://academy.claude.com/assets/media/1967b21af3a038bb33eb5fe969de65bd90c021ecc6e575aedbcd3bb758f8cb12.webp)![](https://academy.claude.com/assets/media/8d868fbc40624657e82ace439e3aaf89792173eb42566d5ffbb1fb56f64133ce.webp)

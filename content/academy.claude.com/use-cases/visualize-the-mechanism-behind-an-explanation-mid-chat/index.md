@@ -95,3 +95,13 @@ I'm learning orbital mechanics and I understand that the planet speeds up when i
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-m2mff15b.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lc54n5dd.png)
+
+  Visuals that appear as you study with Claude
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/imagine-with-claude-student-guide)[Start Visuals that appear as you study with Claude](https://academy.claude.com/tutorials/imagine-with-claude-student-guide)

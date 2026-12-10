@@ -71,7 +71,7 @@ I've verified the statistical claims in "Effects of Chronic Sleep Deprivation on
 
 **2. Unit Conversion Error (Open Field - Total Distance)**
 
-- Manuscript reports: 2456 ± 234 cm (control), 1834 ± 187 cm (SD)
+- Manuscript reports: 24.56 ± 2.34 cm (control), 18.34 ± 1.87 cm (SD)
 - Data shows: 24.43 ± 1.8 meters (control), 18.38 ± 1.1 meters (SD)
 - Issue: Values off by factor of 100 - data stored in meters but reported as centimeters
 - Why this matters: This type of error suggests inadequate data checking, which raises questions about other results
@@ -159,3 +159,11 @@ Make the spreadsheet well-designed and easy to navigate - professional formattin
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

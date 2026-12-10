@@ -4,7 +4,7 @@
 
 [Read the paper](https://transformer-circuits.pub/2026/emotions/index.html)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FD4XTefP3Lsc%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/D4XTefP3Lsc/sddefault.jpg)
 
 Published
 :   Apr 2, 2026

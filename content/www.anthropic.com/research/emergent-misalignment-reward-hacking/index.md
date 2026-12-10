@@ -4,7 +4,7 @@
 
 [Read the paper](https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FlvMMZLYoDr4%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/lvMMZLYoDr4/sddefault.jpg)
 
 Published
 :   Nov 21, 2025

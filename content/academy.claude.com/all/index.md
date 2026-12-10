@@ -10,7 +10,7 @@ ProductAll
 
 RoleAll
 
-443 resources
+444 resources
 
 [## AI capabilities and limitations
 
@@ -53,6 +53,12 @@ This course empowers pK–12 educators to lead AI fluency training for their col
 Helps pK-12 educators build practical AI fluency through the 4D Framework, supporting student learning while staying true to their mission and values. Created in partnership with Teach For America.
 
 ·Course·10 lessons · 1 quiz·3 hr](https://academy.claude.com/courses/ai-fluency-for-k-12-educators)
+
+[## AI Fluency for Scientists (beta)
+
+A structured program that teaches you how to approach your work in an AI-fluent way.
+
+·Course·40 lessons·3 hr](https://academy.claude.com/courses/ai-fluency-for-scientists)
 
 [## AI Fluency for small businesses
 
@@ -140,7 +146,7 @@ Delegate multi-step work to Claude in Cowork: set up workspaces, give context, r
 
 [## Introduction to Claude Tag
 
-Claude Tag (beta) brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
+Claude Tag brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
 
 ·Course·11 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-tag)
 
@@ -149,12 +155,6 @@ Claude Tag (beta) brings Claude into your team's Slack workspace. Learn where to
 Build a small eval on your own data to choose a Claude model and prompt from evidence.
 
 ·Course·4 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
-
-[## Introduction to Model Context Protocol
-
-Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
-
-·Course·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
 
 Load more
 
@@ -173,7 +173,7 @@ ProductAll
 
 RoleAll
 
-29 courses
+30 courses
 
 [## AI capabilities and limitations
 
@@ -216,6 +216,12 @@ This course empowers pK–12 educators to lead AI fluency training for their col
 Helps pK-12 educators build practical AI fluency through the 4D Framework, supporting student learning while staying true to their mission and values. Created in partnership with Teach For America.
 
 ·10 lessons · 1 quiz·3 hr](https://academy.claude.com/courses/ai-fluency-for-k-12-educators)
+
+[## AI Fluency for Scientists (beta)
+
+A structured program that teaches you how to approach your work in an AI-fluent way.
+
+·40 lessons·3 hr](https://academy.claude.com/courses/ai-fluency-for-scientists)
 
 [## AI Fluency for small businesses
 
@@ -303,7 +309,7 @@ Delegate multi-step work to Claude in Cowork: set up workspaces, give context, r
 
 [## Introduction to Claude Tag
 
-Claude Tag (beta) brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
+Claude Tag brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
 
 ·11 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-tag)
 
@@ -312,12 +318,6 @@ Claude Tag (beta) brings Claude into your team's Slack workspace. Learn where to
 Build a small eval on your own data to choose a Claude model and prompt from evidence.
 
 ·4 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
-
-[## Introduction to Model Context Protocol
-
-Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
-
-·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
 
 Load more
 
@@ -336,7 +336,7 @@ ProductAll
 
 RoleAll
 
-145 tutorials
+146 tutorials
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-blskv34c.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bv9w6wt2.png)
 
@@ -510,6 +510,14 @@ Pair your Slack workspace with Claude Tag and decide what systems it can access.
 
 ·25 min](https://academy.claude.com/tutorials/claude-tag-admin-guide)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.light-owzyjwk8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nrmmazqv.png)
+
+## Collaborate on artifacts in Claude
+
+Create and share artifacts in Claude so your team can edit docs, trackers, and dashboards together, right from a chat.
+
+·3 min](https://academy.claude.com/tutorials/collaborate-on-artifacts-in-claude)
+
 [![](https://academy.claude.com/assets/v1/thumbnail.light-bbsyvsy0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cyg3k7ot.png)
 
 ## Collaborate with your team in Claude artifacts
@@ -517,14 +525,6 @@ Pair your Slack workspace with Claude Tag and decide what systems it can access.
 Build a doc, a deck, a design, a spreadsheet, a whiteboard, a dashboard, or an animation with Claude, then share it so your team can work on it too.
 
 ·8 min](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-ctra72zy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ktlv28wr.png)
-
-## Configuration and multi-file skills
-
-Split a large Claude Code skill across supporting files, to save context window space.
-
-·4 min](https://academy.claude.com/tutorials/configuration-and-multi-file-skills)
 
 Load more
 
@@ -754,43 +754,9 @@ ProductAll
 
 StatusAll
 
-115 webinars
+114 webinars
 
 [Upcoming
-
-## Best Practices for Government: IT Modernization with Claude 
-
-A government tech leader shares how to securely modernize legacy systems with Claude, where to start, and how to stay in control.
-
-CTCCMC
-
-·Dec 8·9:00 AM PT
-
-·Upcoming·Dec 8·9:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Upcoming
-
-## Building Long-Running Agents for Finance with Rogo and Claude 
-
-How Rogo builds long-running, event-based agents on Claude for earnings season and manual finance workflows, plus triggers, state, and trust.
-
-NWSW
-
-·Dec 9·9:00 AM PT
-
-·Upcoming·Dec 9·9:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Upcoming
-
-## How Anthropic secures its agents 
-
-How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
-
-·Dec 9·10:00 AM PT
-
-·Upcoming·Dec 9·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Upcoming
 
 ## Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex 
 
@@ -824,7 +790,29 @@ LCRK
 
 ·Upcoming·Dec 17·10:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Recording
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming
+
+## How Anthropic secures its agents 
+
+How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
+
+·Jan 20·11:00 AM PT
+
+·Upcoming·Jan 20·11:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Recording
+
+## Best Practices for Government: IT Modernization with Claude 
+
+A government tech leader shares how to securely modernize legacy systems with Claude, where to start, and how to stay in control.
+
+CTCCMC
+
+·Dec 8
+
+·Recording·Dec 8
+
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Recording
 
 ## Claude Rearview Roadmap Review: November 2026 
 
@@ -1036,4 +1024,16 @@ JAAR
 
 ·Recording·Sep 30
 
- (opens in new tab)](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-emea-rebroadcast)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-emea-rebroadcast)[Recording
+
+## Claude in Microsoft Foundry: Tool Integrations in Practice 
+
+Build agents with Claude in Microsoft Foundry on Azure using tool search, the MCP connector, web search, web fetch, and structured outputs.
+
+AWHC
+
+·Sep 30
+
+·Recording·Sep 30
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-tool-integrations-in-practice-emea-rebroadcast)Load more

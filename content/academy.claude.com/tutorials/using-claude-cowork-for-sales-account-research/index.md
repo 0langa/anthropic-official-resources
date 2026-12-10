@@ -107,3 +107,13 @@ Claude does the gathering. The judgment about what to do with it is yours.
 - [**Use Claude Cowork safely**(opens in new tab)](https://support.claude.com/en/articles/13364135-use-cowork-safely). Understand access, approvals, and what Claude can see.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-cx9tbvoi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k5ry1o36.png)
+
+  Using Claude for marketing ops: run a weekly review that preps itself
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)[Start Using Claude for marketing ops: run a weekly review that preps itself](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)

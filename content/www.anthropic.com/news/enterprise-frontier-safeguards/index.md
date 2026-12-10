@@ -34,7 +34,7 @@ We developed EFS in close collaboration with more than 100 customers in industri
 
 EFS will be supported on Claude Code, Claude Enterprise, the Claude Platform, Amazon Bedrock, Claude Platform on AWS, Google’s Agent Platform, and Microsoft Foundry.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FFoteuzPpx7E%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/FoteuzPpx7E/sddefault.jpg)
 
 ## Solving the dilemma of frontier security
 

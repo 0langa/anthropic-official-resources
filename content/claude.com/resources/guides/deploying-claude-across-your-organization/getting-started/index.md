@@ -53,4 +53,4 @@ It's also a clean illustration of the Level 1 to Level 2 jump. The HR team had r
 
 > “We built a skill that turns a complex performance review spreadsheet, seven competency facets, branching logic by level and role, into a guided, interactive experience in Claude Cowork. What would have required a team of engineers building a custom React app, Claude Cowork delivered in 45 minutes. And it's more adaptive than anything we would have built.”
 
-Matt BenyoDirector of AI Initiatives, Jamf
+Matt Benyo Director of AI Initiatives, Jamf

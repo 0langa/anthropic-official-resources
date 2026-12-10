@@ -365,3 +365,13 @@ Spec writing starts from a structured draft in your template with the open quest
 [Next: Launch readiness sweep](https://academy.claude.com/use-cases/launch-readiness)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-cfvv79hl.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fa1zco5y.png)
+
+  Launch readiness sweep
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/launch-readiness)[Start Launch readiness sweep](https://academy.claude.com/use-cases/launch-readiness)

@@ -42,12 +42,14 @@ This course was created in partnership between Anthropic and the American Federa
 
 ### Welcome
 
-1 lesson
-
 From learner to trainer: what it means to facilitate AI fluency for your colleagues, and how this course prepares you to lead the workshop with confidence.
+
+- [Introduction: From learner to trainer](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
 
 ### pK-12 Train the Trainer Kit
 
-3 lessons
-
 Everything you need to run the workshop: how to use the kit, the slide deck with its facilitator guide, and the learner workbook with grade-band exercises built around the 4D Framework.
+
+- [How to use the kit](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/how-to-use-the-kit)
+- [Deck and facilitator guide](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/deck-and-facilitator-guide)
+- [Learner workbook](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/learner-workbook)

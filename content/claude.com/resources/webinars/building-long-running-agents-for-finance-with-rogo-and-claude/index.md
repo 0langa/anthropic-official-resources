@@ -1,4 +1,4 @@
-Dec 9, 2026 — 9:00 – 10:00 AM PT
+On demand
 
 # Building Long-Running Agents for Finance with Rogo and Claude
 
@@ -8,7 +8,7 @@ Long-running, event-based agents work differently. They run in the background, w
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By registering, you agree that Anthropic will share your details with our co-host Rogo, who may contact you about its products. You can unsubscribe from either at any time. See [Anthropic’s Privacy Policy (opens in new tab)](https://www.anthropic.com/legal/privacy) and [Rogo’s Privacy Policy (opens in new tab)](https://rogo.com/legal/privacy-policy).
 

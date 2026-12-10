@@ -47,13 +47,11 @@ Explore and Plan start without your CLAUDE.md files and the git status snapshot 
 
 > [tab] Plan
 >
-> A research agent used during [plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode) to gather context before presenting a plan.
+> A planning agent Claude can use during [plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode) to design an implementation.
 >
 > * **Model**: inherits from the [parent conversation](#which-model-a-nested-subagent-runs-on), unless you set `CLAUDE_CODE_SUBAGENT_MODEL` and [force it onto every subagent](#run-every-subagent-on-one-model)
 > * **Tools**: includes Bash and MCP tools; excludes Edit, Write, and NotebookEdit
-> * **Purpose**: codebase research for planning
->
-> When you're in plan mode and Claude needs to understand your codebase, it delegates research to the Plan subagent so that exploration output stays in a separate context window while the main conversation remains read-only.
+> * **Purpose**: designing implementation plans
 
 > [tab] General-purpose
 >
@@ -634,7 +632,7 @@ The main conversation's permission mode decides whether Claude Code uses the val
 | `auto` | [Auto mode](/docs/en/permission-modes#eliminate-prompts-with-auto-mode): a background classifier reviews commands and protected-directory writes |
 | `dontAsk` | Auto-denies calls that would prompt, though a [mod](/docs/en/plugins/mods/overview) you installed can still approve [some of those calls](/docs/en/permissions#precedence-among-rules-hooks-and-mods). Explicitly allowed tools still work. `AskUserQuestion`, MCP tools marked [`requiresUserInteraction`](/docs/en/mcp#require-approval-for-a-specific-tool), [reads from network paths](/docs/en/permissions#network-paths), and connector tools [your organization set to `ask`](/docs/en/mcp#organization-controls-on-connector-tools) in sessions where that setting reaches Claude Code are denied even if you've allowed them |
 | `bypassPermissions` | [Skip permission prompts](/docs/en/permission-modes#skip-all-checks-with-bypasspermissions-mode). A subagent runs in this mode only when the main conversation does |
-| `plan` | Plan mode (read-only exploration) |
+| `plan` | [Plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode) |
 
 #### Preload skills into subagents
 
@@ -973,7 +971,7 @@ For a skill with `context: fork`, Claude Code follows the rules in [Run skills i
 
 3. Ask Claude to wait when you need a result first, for example "run the reviewer subagent and wait for its report".
 
-To keep working while Claude waits, press **Ctrl+B** in the terminal or click [**Run in background**](/docs/en/vs-code#move-a-running-command-or-subagent-to-the-background) in VS Code.
+To keep working while Claude waits, press **Ctrl+B** in the terminal or click [**Run in background**](/docs/en/vs-code-guide#move-a-running-command-or-subagent-to-the-background) in VS Code.
 
 If you set the [`CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`](/docs/en/env-vars) environment variable to `1` instead of turning fork mode off, Claude waits for subagents to finish before it continues. Background commands are off too, and **Ctrl+B** doesn't move anything to the background.
 
@@ -1009,7 +1007,7 @@ In an interactive session with [agent teams](/docs/en/agent-teams) enabled, a su
 A subagent whose run ends on an API error, such as a usage limit or a repeated server error, reports that failure back to Claude. What Claude receives depends on where the subagent ran:
 
 * **Foreground**: if a rate limit, overload, or server error cuts off a subagent that already produced text output, the Agent tool returns that partial output with a note that the subagent was cut off and didn't finish its task. A subagent that produced nothing, or whose only output was tool calls, fails with [`Agent terminated early due to an API error`](/docs/en/errors#agent-terminated-early-due-to-an-api-error), followed by the error detail.
-* **Background**: the subagent is marked failed, and the message Claude receives when it ends names the API error and includes the subagent's last output.
+* **Background**: the subagent is marked failed, and when it ends, Claude receives a message that names the API error and includes the subagent's last output.
 
 If a subagent's report opens with the following line, the subagent finished on a fallback model:
 

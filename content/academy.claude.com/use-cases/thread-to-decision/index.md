@@ -557,3 +557,13 @@ You did this for one thread. The same approach covers meeting notes, incident re
 [Next: Prep call look-ahead](https://academy.claude.com/use-cases/week-ahead-prep)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-c17k7zsz.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hmn3kocy.png)
+
+  Prep call look-ahead
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/week-ahead-prep)[Start Prep call look-ahead](https://academy.claude.com/use-cases/week-ahead-prep)

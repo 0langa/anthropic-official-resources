@@ -48,4 +48,4 @@ What makes this repeatable is the skill. The team's PMM context travels with the
 
 > “I connected Claude Cowork to our homepage, a custom skill with our PMM guidelines, and our internal tools through MCP so it could pull from Slack threads, Glean searches, whatever context it needed. Now I give Claude new positioning and ask it to develop versions of our homepage with improved messaging. It looks at the page, works through its steps, and generates an HTML mockup. After 15 minutes I'm sharing it with our team to build on.”
 
-Joe StychHead of Product Marketing, Zapier
+Joe Stych Head of Product Marketing, Zapier

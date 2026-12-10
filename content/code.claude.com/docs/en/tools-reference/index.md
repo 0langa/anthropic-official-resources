@@ -131,7 +131,7 @@ To [limit what a subagent can reach](/docs/en/sub-agents#control-subagent-capabi
 
 ## AskUserQuestion tool behavior
 
-Claude uses `AskUserQuestion` to ask you multiple-choice questions when it needs a decision or a clarification. Answer by picking an option, or type your own text through the `Other` row or the notes field.
+Claude uses `AskUserQuestion` to ask you multiple-choice questions when it needs a decision or a clarification. Answer by picking an option, or type your own text through the `Other` row.
 
 ### Question auto-continue timeout
 
@@ -462,7 +462,7 @@ Permission rules use the `Edit(...)` path format. A rule like `Edit(notebooks/**
 
 ### Replacing a cell clears its saved outputs in the file
 
-When NotebookEdit replaces a code cell, its execution count and saved outputs are cleared. To get the output back, re-run the cell and any cells that use the functions or variables it defines. See [Work with Jupyter notebooks](/docs/en/vs-code#work-with-jupyter-notebooks) for the VS Code workflow.
+When NotebookEdit replaces a code cell, its execution count and saved outputs are cleared. To get the output back, re-run the cell and any cells that use the functions or variables it defines. See [Edit Jupyter notebooks](/docs/en/vs-code-guide#work-with-jupyter-notebooks) for the VS Code workflow.
 
 ## PowerShell tool
 

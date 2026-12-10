@@ -25,7 +25,7 @@ Claude starts, and steer it while it runs. Let's walk through both.
 
 ## Scope the work first with plan mode[](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 
-Before Claude writes a single line, get it to lay out a plan. In plan mode, Claude does its research without editing your source files. It reads the code, figures out what needs to change, and hands you a plan to review.
+Before Claude writes a single line, get it to lay out a plan. In plan mode, Claude is told to do its research without editing your source files. It reads the code, figures out what needs to change, and hands you a plan to review.
 
 When you get that plan, actually read it. Don't skim it. The more thorough the plan, the fewer surprises you'll hit once Claude starts executing. If something's off or missing, just ask Claude to add it where you want. Iterating on a plan is much faster than letting Claude run and hoping for the best, then cleaning up the mess.
 

@@ -19,7 +19,7 @@ Claude Cowork sits alongside Chat in [Claude.ai(opens in new tab)](https://claud
 ### Requirements[](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 
 - **Claude Desktop app:** Required for work on local files, desktop applications, or the browser. Available for macOS, Windows, and Linux (Debian and Ubuntu, in beta). Claude Cowork is also available on the web and in the Claude mobile app, subject to your organization’s settings.
-- **Claude subscription:** Claude Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, and Enterprise), with some features still in research preview. Learn more [here(opens in new tab)](https://claude.com/pricing).
+- **Claude subscription:** Claude Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, and Enterprise). [Computer use(opens in new tab)](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork) is in beta on Team and Enterprise plans and stays off until your organization turns it on. On those plans, it works in chats in the unified Claude experience and in Claude Code, not in tasks started with the “Cowork” option. [Some compliance settings(opens in new tab)](https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans) rule it out. See [plans and pricing(opens in new tab)](https://claude.com/pricing).
 - **Active internet connection:** Required throughout the session.
 - **Connectors:** Claude Cowork is most powerful when you connect it to your favorite apps, services, and data sources via connectors.
 

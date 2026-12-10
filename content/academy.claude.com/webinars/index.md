@@ -34,35 +34,7 @@ APSM
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 8, 9:00 AM PT
-
-### Best Practices for Government: IT Modernization with Claude 
-
-A government tech leader shares how to securely modernize legacy systems with Claude, where to start, and how to stay in control.
-
-CTCCMC
-
-·Upcoming·Dec 8·9:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Upcoming · Dec 9, 9:00 AM PT
-
-### Building Long-Running Agents for Finance with Rogo and Claude 
-
-How Rogo builds long-running, event-based agents on Claude for earnings season and manual finance workflows, plus triggers, state, and trust.
-
-NWSW
-
-·Upcoming·Dec 9·9:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Upcoming · Dec 9, 10:00 AM PT
-
-### How Anthropic secures its agents 
-
-How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
-
-·Upcoming·Dec 9·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Upcoming · Dec 14, 8:30 AM PT
+[Upcoming · Dec 14, 8:30 AM PT
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex 
 
@@ -90,13 +62,31 @@ LCRK
 
 ·Upcoming·Dec 17·10:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming · Jan 20, 11:00 AM PT
+
+### How Anthropic secures its agents 
+
+How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
+
+·Upcoming·Jan 20·11:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
 
 ## On demand
 
 [View all](https://academy.claude.com/all?status=on-demand)
 
-[Recording · Nov 19
+[Recording · Dec 8
+
+### Best Practices for Government: IT Modernization with Claude 
+
+A government tech leader shares how to securely modernize legacy systems with Claude, where to start, and how to stay in control.
+
+CTCCMC
+
+·Recording·Dec 8
+
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -176,14 +166,4 @@ SSIP
 
 ·Recording·Oct 22
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-october-2026)[Recording · Oct 21
-
-### Tokenomics on AWS: Control and optimize your Claude spend 
-
-Optimize your Claude spend on AWS with admin controls, default model settings, and measuring cost per task on Bedrock and the API.
-
-SMAR
-
-·Recording·Oct 21
-
- (opens in new tab)](https://claude.com/resources/webinars/tokenomics-on-aws-control-and-optimize-your-claude-spend)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-october-2026)

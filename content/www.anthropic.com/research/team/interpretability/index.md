@@ -11,7 +11,7 @@ It’s hard to reason about the safety of neural networks without understanding 
 
 Our early work focused on mapping the internal mechanisms of AI models. Today, we increasingly apply our methods to real models to understand how they think and why they behave the way they do. We’ve developed techniques that allow us to understand models’ inner workings in plain language, making it easier to detect unsafe behavior or dishonest reasoning and safeguard against it.
 
-- ![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Fj2knrqAzYVY%2Fsddefault.jpg&w=2560&q=75)
+- ![Video thumbnail](https://i.ytimg.com/vi/j2knrqAzYVY/sddefault.jpg)
 - [![A global workspace in language models](https://assets.claude.com/5e736fbed5b12b7d9c5918c6027ae18c3513349f.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/global-workspace)
 - [![Emotion concepts and their function in a large language model](https://assets.claude.com/2fd55d00a50cd98d77df81332fea683130848103.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/emotion-concepts-function)
 
@@ -177,13 +177,13 @@ Stress-tests AI systems to understand the full extent of their current capabilit
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-24 posts
+26 posts
 
 Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-21 posts
+22 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -219,13 +219,13 @@ Stress-tests AI systems to understand the full extent of their current capabilit
 
 [### Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-24 posts
+26 posts
 
 Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-21 posts
+22 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 

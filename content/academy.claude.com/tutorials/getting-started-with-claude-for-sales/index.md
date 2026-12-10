@@ -669,7 +669,7 @@ Save the way we built this deck as a skill named territory-review. It should ask
 
 ### Share the skill with your team[](https://academy.claude.com/tutorials/getting-started-with-claude-for-sales)
 
-A skill packages your process, so others can run it on their own territories and get decks in the same format. On Team and Enterprise plans, unless skill sharing is off for your organization, [share the skill(opens in new tab)](https://support.claude.com/en/articles/12512180) with your team. Each person turns it on before the first use.
+A skill packages your process, so others can run it on their own territories and get decks in the same format. On Team and Enterprise plans, unless skill sharing is off for your organization, [share the skill(opens in new tab)](https://support.claude.com/en/articles/12512180) with your team. If the skill is off for a teammate, they turn it on before the first use.
 
 ### Put call briefs on a schedule[](https://academy.claude.com/tutorials/getting-started-with-claude-for-sales)
 

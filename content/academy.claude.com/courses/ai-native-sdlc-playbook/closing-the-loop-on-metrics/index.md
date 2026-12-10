@@ -14,7 +14,7 @@ Where every earlier stage needs a person to start it, Stage 6 shifts the focus t
 
 <table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium" style="text-align:left">Traditional</th><th class="border-b border-strong p-sm text-left font-medium" style="text-align:left">AI-native</th></tr></thead><tbody><tr><td class="border-b p-sm" style="text-align:left">Maintenance is a reactive phase. All tickets or incidents wait on a person to act on them and restart the process. An alert fires at 3 a.m. and can be missed, a ticket can sit in the backlog until someone picks it up, and post-mortem actions may not reach the codebase at all if another fire starts first.</td><td class="border-b p-sm" style="text-align:left">A trigger such as a control-band breach, a ticket, a channel message, or a schedule invokes Claude without a person in the path. Claude diagnoses, acts only through gated routes, and writes what it finds as <code class="cds-inline-code">intent.md</code>, which then goes through the stages described above. People triage and review that work, and no longer have to start it.</td></tr></tbody></table>
 
-A deterministic script watches production and invokes Claude when a control band is breached. Monitoring of a breach is a helpful example of the pattern for the loop running autonomously, while the Claude Tag (public beta) section at the end of the stage covers work arriving through different channels.
+A deterministic script watches production and invokes Claude when a control band is breached. Monitoring of a breach is a helpful example of the pattern for the loop running autonomously, while the Claude Tag section at the end of the stage covers work arriving through different channels.
 
 ## What a control band is[](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics)
 
@@ -27,7 +27,7 @@ The Western Electric rules, from a 1956 quality control handbook, catch a slow d
 ## Getting started[](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics)
 
 - **Prerequisites**: `intent.md`, which gives the loop a structured output to restart. Claude-accelerated PR reviews, hooks as an action boundary, and a rollback path for CI/CD (which the highest autonomy tier invokes).
-- **Infrastructure**: A metrics store the detection script can query (Prometheus, the CI system's API, or equivalents), read access to the repository, a way to run Claude Code non-interactively in CI, or the [Agent SDK(opens in new tab)](https://code.claude.com/docs/en/agent-sdk/overview) for a service that receives webhooks.
+- **Infrastructure**: A metrics store the detection script can query (Prometheus, the CI system's API, or equivalents), read access to the repository for Claude, write access only for the step that pushes a branch and opens the pull request, a way to run Claude Code non-interactively in CI, or the [Agent SDK(opens in new tab)](https://code.claude.com/docs/en/agent-sdk/overview) for a service that receives webhooks.
 
 ## How to execute it[](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics)
 
@@ -62,6 +62,8 @@ The rest of this example applies the same file to a production metric, and only 
 Read more The detection script
 
 This script is 33 lines of Python that use only the standard library. It works out the mean and σ and prints the worst tier the newest reading lands in.
+
+Leave past outages out of the script's input. Otherwise, one very bad hour can widen the bands enough to hide the next incident.
 
 python
 
@@ -101,7 +103,9 @@ if __name__ == "__main__":
     print(json.dumps(tier(json.load(sys.stdin))))
 ```
 
-The scheduled job that runs the script each hour looks up the printed tier in `bands.yaml` and starts Claude with that tier's tools or routes. For the `propose` tier, that means an allowlist holding `gh pr create` and the one command that triggers the runbook.
+The scheduled job that runs the script each hour looks up the printed tier in `bands.yaml` and starts Claude with that tier's tools or routes. Claude runs in `dontAsk` mode, which denies calls that would otherwise prompt. For the `propose` tier, the allowlist holds only the command that triggers the runbook. Editing and pushing stay off the allowlist, because either could let Claude change what the runbook runs.
+
+Because Claude cannot edit files, the job's prompt asks for the diagnosis as Claude's final answer. If the run succeeds, the job saves that answer to the triage queue as `intent.md`. For the `propose` tier, the job also commits the file to a new branch and opens the pull request.
 
 Customers see claim status in a panel in the portal, and the panel caches each answer for 60 seconds. Suppose a release at 13:52 sets that cache to zero.
 
@@ -172,10 +176,10 @@ The tier boundaries are enforced from version-controlled config, with permission
 
 ## Claude on call with Claude Tag[](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics)
 
-Incidents can also arrive via other means such as workplace communication apps, like Slack or Microsoft Teams. Incidents can look like a 10 p.m. Slack message for an urgent fix on an incident channel and can now be actioned immediately. [Claude Tag(opens in new tab)](https://www.anthropic.com/news/introducing-claude-tag) (public beta currently available in Slack) makes Claude a member of those channels under its own identity, so each new incident gets a first responder and the response itself becomes part of the loop and memory for future incidents.
+Incidents can also arrive via other means such as workplace communication apps, like Slack or Microsoft Teams. Incidents can look like a 10 p.m. Slack message for an urgent fix on an incident channel and can now be actioned immediately. [Claude Tag(opens in new tab)](https://www.anthropic.com/news/introducing-claude-tag) (available in Slack) makes Claude a member of those channels under its own identity, so each new incident gets a first responder and the response itself becomes part of the loop and memory for future incidents.
 
 The conversation and institutional knowledge stay in the channel, with anyone in the channel able to guide and action the response. Any team member can test hypotheses, explore new options, and investigate in real time with the channel history adding to the auditability. Through access to MCP, Claude verifies the metric is back at baseline and confirms it in the thread, and writes the post-mortem to a version-controlled lessons file that future investigations can read.
 
-Incidents are not the only work Claude Tag picks up. Tagged on a ticket over MCP or asked in the channel, Claude triages the work the same way. A small, well-bounded fix arrives as a PR through the review gate, and anything larger is written up as `intent.md` for **Stage 1: Plan**, at which point the loop starts feeding itself.
+Incidents are not the only work Claude Tag picks up. People in the channel can ask it for help or point it at a ticket in a connected tracker. Claude triages that work the same way. A small, well-bounded fix arrives as a PR through the review gate, and anything larger is written up as `intent.md` for **Stage 1: Plan**, at which point the loop starts feeding itself.
 
 Was this helpful?

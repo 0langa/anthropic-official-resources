@@ -365,7 +365,7 @@ You can dispatch new background sessions from agent view, send or copy an existi
 
 Type a prompt in the input at the bottom of agent view and press `Enter` to start a new background session. The session is named automatically from the prompt; rename it later with `Ctrl+R`.
 
-The automatic name is a short label written by a [Haiku-class model](/docs/en/model-config). A name the session gets later also appears on its row, including the [generated title](/docs/en/sessions#name-your-sessions) the session gets when you [accept a plan](/docs/en/permission-modes#review-and-approve-a-plan) in that session.
+The automatic name is a short label written by a [Haiku-class model](/docs/en/model-config). If you [rename the session](/docs/en/sessions#name-your-sessions) later, the new name appears on its row.
 
 Paste an image into the prompt to include a screenshot or diagram with the task.
 

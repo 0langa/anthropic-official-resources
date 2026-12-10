@@ -8,7 +8,17 @@ Unsubscribe at any time.
 
 Watchable demos, talks, and tutorials from the teams building and using Claude.
 
-[Video9 min watch
+[Video 7 min watch
+
+### Claude Code Review, explained
+
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -16,7 +26,7 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video4 min watch
+[Video 4 min watch
 
 ### Five brand new ways to use Claude at work
 
@@ -25,7 +35,7 @@ Add Claude to your call with Claude Meetings, and ask it out loud to start a boa
 
 (opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
 
-[Video3 min watch
+[Video 3 min watch
 
 ### A season on the farm with AI
 
@@ -33,7 +43,7 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video15 min watch
+[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -43,32 +53,29 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[Video21 min watch
+[Video 7 min watch
 
-### How Ramp engineers work with AI agents at every step
+### Claude Code Review, explained
 
-Ramp runs AI agents across its entire engineering lifecycle: writing code, reviewing it, watching production, and root-causing incidents.
-Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how they got there. Building for the models that are coming rather than the ones that exist, giving every engineer uncapped access to intelligence, and the guardrails that make it work. They compare notes on Claude Code setups, loops versus dynamic workflows, and what Claude Fable 5 unlocked.
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
-[Video9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
-Featured resource 1 of 5: How AI is being used in medical research
+Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 59 resources
+Showing 12 of 60 resources
 
-[Video1 min watch
+[Video 1 min watch
+
+### Claude designs proteins that bind in the lab
+
+Claude designed new proteins from scratch, and the lab confirmed they work.
+
+(opens in new tab)](https://www.youtube.com/watch?v=Rfhb8EzILmM)[Video 1 min watch
 
 ### Claude Fable 5.1 runs the forecast overnight
 
@@ -76,19 +83,19 @@ Claude Fable 5.1 can build a forecast from raw data on its own, and it checks it
 
 Claude Platform
 
-(opens in new tab)](https://www.youtube.com/watch?v=S9IJ1GgAAxE)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=S9IJ1GgAAxE)[Video 1 min watch
 
 ### Claude turns calculus into combustion
 
 Claude built a working car engine from scratch, out of equations.
 
-(opens in new tab)](https://www.youtube.com/watch?v=h3410gcCp50)[Video2 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=h3410gcCp50)[Video 2 min watch
 
 ### Debugging across the whole stack with Claude Fable 5.1
 
 Claude Fable 5.1 works through vehicle data, support tickets, and several codebases to find the root cause of a bug.
 
-(opens in new tab)](https://www.youtube.com/watch?v=jwztQLH76is)[Video7 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=jwztQLH76is)[Video 7 min watch
 
 ### Claude for Word: Turn a draft into a finished document
 
@@ -96,13 +103,13 @@ See exactly how Claude works inside Microsoft Word.
 
 Claude apps
 
-(opens in new tab)](https://www.youtube.com/watch?v=x80HVKbZrno)[Video5 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=x80HVKbZrno)[Video 5 min watch
 
 ### What does AI actually know about you?
 
 The information you share with AI only travels as far as you let it.
 
-(opens in new tab)](https://www.youtube.com/watch?v=ANDl5Tkru7g)[Video1 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=ANDl5Tkru7g)[Video 1 min watch
 
 ### Claude Cowork is now your Chrome side panel
 
@@ -110,13 +117,13 @@ Claude sees the page you're already signed in to and works on it: it reads, clic
 
 Claude Cowork
 
-(opens in new tab)](https://www.youtube.com/watch?v=C-5wF6tkQ2Q)[Video5 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=C-5wF6tkQ2Q)[Video 5 min watch
 
 ### Can you trust what AI tells you?
 
 How much you can trust an AI depends on what you’re asking.
 
-(opens in new tab)](https://www.youtube.com/watch?v=cIMlBw2nqfA)[Video22 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=cIMlBw2nqfA)[Video 22 min watch
 
 ### How Ramp engineers work with AI agents at every step
 
@@ -124,13 +131,13 @@ Ramp runs AI agents across its engineering lifecycle: writing code, reviewing it
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video5 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video 5 min watch
 
 ### What happens when you talk to AI?
 
 An AI model writes one word at a time, but it doesn't think one word at a time.
 
-(opens in new tab)](https://www.youtube.com/watch?v=j1Vk6Y-23CY)[Video6 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=j1Vk6Y-23CY)[Video 6 min watch
 
 ### How auto mode works with Claude Code
 
@@ -138,20 +145,12 @@ Auto mode lets Claude Code finish long-running work with fewer interruptions, wi
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=b8SV4U6fEIc)[Video3 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=b8SV4U6fEIc)[Video 3 min watch
 
 ### Plan smarter with Claude for Teachers
 
 Elementary teacher Karina uses Claude for Teachers to get daily feedback and build that coaching into her lesson plans.
 
-(opens in new tab)](https://www.youtube.com/watch?v=V-OOEC5RNaQ)[Video2 min watch
-
-### The Briefing: AI for Science
-
-Some of the world's leading researchers and pharmaceutical companies are now using Claude to accelerate their science.
-
-Claude Science
-
-(opens in new tab)](https://www.youtube.com/watch?v=cd3PsBoGYkc)
+(opens in new tab)](https://www.youtube.com/watch?v=V-OOEC5RNaQ)
 
 [View more](https://claude.com/resources/videos?page=5)[View previous](https://claude.com/resources/videos?page=3)

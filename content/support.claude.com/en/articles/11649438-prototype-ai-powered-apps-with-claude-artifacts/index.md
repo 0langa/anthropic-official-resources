@@ -256,6 +256,9 @@ Once an artifact saves entries, you can ask Claude about them in the conversatio
 Share your artifact with your team, and you can all view and edit the same one.
 
 - Click **Share** and add your teammates by email, or share it with everyone in your organization and send them the link.
+- On Team and Enterprise plans, sharing with everyone in your organization lets anyone there open the artifact, even people you didn't send the link to. Check what's in the artifact first, including saved entries. If only a few people should see it, share it with just those people.
+- On Team and Enterprise plans, an artifact shared with everyone in your organization may also show on [Explore(opens in new tab)](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts) (in beta), a page on the web and in the desktop app where coworkers browse shared artifacts. To keep yours off that page, turn off **Show on Explore** in **Share**. Coworkers then need the link to find it.
+- People in your organization who can open the artifact can usually duplicate it too. Their copy includes the saved entries they could see when they made it, and they keep that copy if you stop sharing.
 - To let teammates in your organization add and change the shared entries alongside you, give them more access in **Share**. People you add can comment at first.
 - To see each other's changes as they happen, without reloading, ask Claude.
 - People you share with see the artifact and its comments, but not your conversation with Claude.
@@ -308,13 +311,13 @@ What changes: Your teammates open the tracker from its link and see the same che
 
 Read more Sharing outside your organization or by link
 
-People you invite need a Claude account. When you share an artifact with **Anyone with the link**, people outside your organization and people who aren't signed in to Claude can open it. Some parts, like the ones that use connected tools, don't work for them.
+People you invite need a Claude account. When you share an artifact with **Anyone with the link**, people outside your organization and people who aren't signed in to Claude can open it. Some parts, like the ones that use connected tools, don't work for them. On Team and Enterprise plans, everyone in your organization can usually change the saved entries in an artifact shared this way. It can also show on Explore for your coworkers.
 
 To learn more, see [Share artifacts(opens in new tab)](https://support.claude.com/en/articles/9547008-share-artifacts) in the Help Center.
 
 ## Inspiration for your first custom artifact[](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)
 
-These combine saved entries, files, and Claude in different ways.
+The examples below combine saved entries, files, and Claude in different ways. If [Explore(opens in new tab)](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts) is available in your region and organization, browse it for more ideas and make your own version of an artifact you like.
 
 **Reviewers and checkers:** Build a submission portal where Claude checks each draft against your voice and writing standards.
 
@@ -364,3 +367,11 @@ When the work has to leave Claude, export your artifact as a file, or build it a
 - Artifacts you made in a chat before September 16, 2026 still work, and their published links still open. The Help Center explains [how to share or unpublish one(opens in new tab)](https://support.claude.com/en/articles/9547008-share-artifacts).
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

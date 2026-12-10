@@ -217,7 +217,7 @@ json
 
 **Permissions:**
 
-- `permissions.deny` stops Claude's file tools, and by default sandboxed commands, from reading the project's `.env` files and its `./secrets` folder. It also blocks the WebFetch tool and the usual `curl` and `wget` commands.
+- `permissions.deny` stops Claude's file tools from reading the project's `.env` files and its `./secrets` folder. By default, it keeps sandboxed commands out of `./secrets` too. The sandbox hides `.env` files only in the top folder, so a sandboxed command can still read a `.env` file in a subfolder. `permissions.deny` also blocks the WebFetch tool and the usual `curl` and `wget` commands.
 - `permissions.allow` lets the listed `git` and `make` commands run without a prompt. The sample leaves out `Bash(git *)` because that rule allows every `git` command, even forms that run a program Claude names. Plain `git diff` and `git log` still run without a prompt, but `git push`, `git checkout`, and `git reset` prompt each time.
 - An unattended `claude -p` run has no one to ask. So this policy needs an allow rule for each `git` command in the run that would prompt. Keep each rule exact, such as `Bash(git push origin HEAD)`, because `Bash(git push *)` also allows a force push.
 - The allowed `make` commands run whatever the `Makefile` says. So an edited `Makefile` can still run a push or a reset without a prompt.
@@ -235,7 +235,7 @@ json
 - An engineer can still type a command at the `!` prompt and run it outside the sandbox, with the same access they have in any terminal outside Claude Code.
 - The [sandboxing docs(opens in new tab)](https://code.claude.com/docs/en/sandboxing) list the keys that an engineer's own settings could turn on to weaken the sandbox, such as `sandbox.network.allowAllUnixSockets`. The sample sets each of them to `false`, so an engineer's own settings can't turn any of them on.
 - Most of the other settings that loosen the sandbox have no managed-only lock, so an engineer's own settings can still change them. For example, `sandbox.excludedCommands` runs commands outside the sandbox, and `sandbox.filesystem.allowWrite` lets sandboxed commands write to more paths.
-- `credentials` covers credential files the deny rules don't name. By default the sandbox also keeps sandboxed commands away from the paths in `Read` deny rules. But the sample's deny rules name only `.env` files and `./secrets`, and by default a sandboxed command can read most of the machine, `~/.ssh` and `~/.aws/credentials` included. This block denies those reads and strips the listed secrets from the environment of sandboxed commands.
+- `credentials` covers credential files the deny rules don't name. The sample's deny rules name only `.env` files and `./secrets`, and by default a sandboxed command can read most of the machine, `~/.ssh` and `~/.aws/credentials` included. This block denies those reads and strips the listed secrets from the environment of sandboxed commands.
 - `allowManagedReadPathsOnly` stops an `allowRead` entry in an engineer's own settings from reopening the denied paths.
 
 **Hooks:**

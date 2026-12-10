@@ -178,6 +178,8 @@ Currently, you can provision these connectors through auto-connect:
 
 - Dropbox (see **[Dropbox’s documentation](https://help.dropbox.com/integrations/connect-dropbox-to-claude)**)
 
+- Exa (see **[Exa's documentation](https://exa.ai/docs/admin/mcp-enterprise-managed-auth)**)
+
 - Figma (see **[Figma’s documentation](https://help.figma.com/hc/articles/41992841175959)**)
 
 - Granola (see **[Granola’s documentation](https://docs.granola.ai/help-center/sharing/integrations/mcp#enterprise-managed-authorization)**)
@@ -202,6 +204,8 @@ Currently, you can provision these connectors through auto-connect:
 
 - PostHog (see **[PostHog’s documentation](https://posthog.com/docs/model-context-protocol/claude-managed-authorization)**)
 
+- Ramp (see **[Ramp's documentation](https://docs.ramp.com/developer-api/v1/claude-auto-connect)**)
+
 - Semrush (see **[Semrush’s documentation](https://developer.semrush.com/api/v4/introduction/semrush-mcp/#set-up-enterprise-managed-authorization-for-the-semrush-mcp-connector-in-claude)**)
 
 - Slack (see **[Slack’s documentation](https://slack.com/help/articles/54548358406419)**)
@@ -222,7 +226,7 @@ Currently, you can provision these connectors through auto-connect:
 
 - Zoom (see **[Zoom’s documentation](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089254)**)
 
-Claude-issued auto-connect works with connectors whose provider supports it. While we add more, these connectors currently support it: Amplitude, Apollo.io, Asana, Atlassian, AWS, ClickUp, Crossbeam, Datadog, Dropbox, Figma, Granola, HubSpot, Linear, Lucid, Mixpanel, Monday.com, Notion, PagerDuty (by request), Pendo, PostHog, Semrush, Smartsheet, Statsig, Supabase, Superhuman Mail, Vercel, Wispr Flow, and Zoom.
+Claude-issued auto-connect works with connectors whose provider supports it. These connectors currently support it: Amplitude, Apollo.io, Asana, Atlassian, AWS, ClickUp, Crossbeam, Datadog, Dropbox, Exa, Figma, Granola, HubSpot, Linear, Lucid, Mixpanel, Monday.com, Notion, PagerDuty (by request), Pendo, PostHog, Ramp, Semrush, Smartsheet, Statsig, Supabase, Superhuman Mail, Vercel, Wispr Flow, and Zoom.
 
 Any MCP provider can add support for auto-connect. See **[Enterprise-Managed Authorization](https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization)** for more details.
 

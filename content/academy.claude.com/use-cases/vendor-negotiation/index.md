@@ -422,3 +422,13 @@ You did this for one renewal. The same approach covers SOW reviews, contract ame
 [Next: Screen a vendor for risk](https://academy.claude.com/use-cases/vendor-risk-review)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-d3gaacpk.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ctfjf1cz.png)
+
+  Vendor risk review
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/vendor-risk-review)[Start Vendor risk review](https://academy.claude.com/use-cases/vendor-risk-review)

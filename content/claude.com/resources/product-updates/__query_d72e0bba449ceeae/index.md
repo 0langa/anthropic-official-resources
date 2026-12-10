@@ -8,69 +8,115 @@ Unsubscribe at any time.
 
 The latest news about Claude, including new products, features, and updates.
 
-[WebinarUpcoming | Multiple dates
+[Webinar Upcoming | Dec 17, 2026
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
+[Webinar Upcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[ArticleDec 2, 2026
+[Article Dec 10, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Work has a new rhythm with Claude Duet
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
+Claude Duet
 
-[ArticleDec 2, 2026
+![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 
-### Run Claude on premises via AWS AI Factories
+[Article Dec 9, 2026
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+### Keep agents working while they wait for tools
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
 
-[ArticleNov 30, 2026
+[Article Dec 9, 2026
 
-### Claude projects are now in beta on Team and Enterprise plans
+### Find and build on artifacts your coworkers share
 
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-[ArticleNov 30, 2026
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
+[Webinar Upcoming | Dec 17, 2026
 
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+### Meet Claude Duet: Your Proactive Agent for Work
 
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
-[WebinarUpcoming | Multiple dates
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
+Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 178 resources
+Showing 12 of 186 resources
 
-[ArticleOct 6, 2026
+[Article Oct 23, 2026
+
+### Claude Duet safety, privacy, and security
+
+Claude Duet is a proactive agent that works for you, even while you’re away. It builds on two layers of protection: safety training in the Claude model itself and the safeguards that exist in products like Claude Code and Claude Managed Agents. On top of those, we added new protections for working across your accounts and acting on your behalf.](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)[Article Oct 22, 2026
+
+### The full Claude Platform, available on Google Cloud
+
+Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.
+
+Claude Platform](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed)[Article Oct 21, 2026
+
+### Introducing Claude Duet
+
+Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)[Article Oct 21, 2026
+
+### Claude Security now scans continuously and tracks fixes
+
+Claude Security now keeps up with your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.
+
+Claude Security](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes)[Article Oct 15, 2026
+
+### Code Review is now generally available
+
+Catch more bugs before they reach production.
+
+Claude Code](https://claude.com/resources/articles/code-review-is-now-generally-available)[Article Oct 14, 2026
+
+### Agent observability on the Claude Platform
+
+Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Anthropic SDKs on the Claude Platform.](https://claude.com/resources/articles/agent-observability-on-the-claude-platform)[Article Oct 8, 2026
+
+### Build live dashboards and animate explainers with Claude
+
+Claude Dashboards and Claude Motion are now in beta. Docs, Slides, and Design are out of beta and on every Claude plan, including Free.
+
+Claude apps Claude Design 2 more: Claude Cowork and Claude CodeClaude CoworkClaude Code](https://claude.com/resources/articles/dashboards-and-motion)[Article Oct 7, 2026
+
+### Claude Haiku 5.5
+
+Introducing Claude Haiku 5.5: the cheapest, fastest, and most capable small model we’ve ever released.
+
+(opens in new tab)](https://www.anthropic.com/claude-haiku-5-5)[Article Oct 6, 2026
 
 ### Claude now works with Google Docs, Sheets, and Slides
 
 Teams that run on Google Workspace can now bring Claude into their files or work on their files directly from Claude, with our new add-on and Google Docs, Sheets, and Slides connectors (in beta).
 
-Claude Enterprise](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides)[ArticleOct 6, 2026
+Claude Enterprise](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides)[Article Oct 6, 2026
 
-### We’re expanding the Claude Startups program to help founders build](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)[ArticleOct 6, 2026
+### We’re expanding the Claude Startups program to help founders build](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)[Article Oct 6, 2026
 
 ### Expanding the Cyber Verification Program
 
 We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.
 
-(opens in new tab)](https://www.anthropic.com/news/cyber-verification-program)[Video2 min watch
+(opens in new tab)](https://www.anthropic.com/news/cyber-verification-program)[Video 2 min watch
 
 ### How an Anthropic designer uses Claude Slides
 
@@ -78,58 +124,6 @@ Make slides with Claude starting from a voice memo. Nate, a designer at Anthropi
 
 Claude Design
 
-(opens in new tab)](https://www.youtube.com/watch?v=bVXiNb9RyyI)[ArticleOct 1, 2026
-
-### Customize Claude Code with mods
-
-Change how Claude Code behaves and looks with a few lines of TypeScript.
-
-Claude Code](https://claude.com/resources/articles/claude-code-mods)[ArticleSep 30, 2026
-
-### Claude for Government is now generally available
-
-Claude Code CLI and Claude for Microsoft 365 also now available in early access.
-
-Claude Code](https://claude.com/resources/articles/claude-for-government-is-now-generally-available)[ArticleSep 28, 2026
-
-### Claude Sonnet 5.5
-
-Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
-
-Claude appsClaude Code
-
-(opens in new tab)](https://www.anthropic.com/claude-sonnet-5-5)[Video1 min watch
-
-### Introducing Claude Sonnet 5.5
-
-Claude Sonnet 5.5 runs more than 30% faster than Sonnet 5 and writes more clearly, so it’s well suited to quick back-and-forth on the things you do most.
-
-(opens in new tab)](https://www.youtube.com/watch?v=s5nkj-L2vAw)[ArticleSep 28, 2026
-
-### A new approach to agent security with Claude Managed Agents and NVIDIA
-
-Note: This blog has been updated from its original version to include additional technical details on Claude Managed Agents.
-
-Claude Platform](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia)[WebinarOn demand
-
-### Opus 5.5 for Work
-
-Claude Opus 5.5 is now available, and it’s our most capable Opus model for everyday work. It communicates more naturally and it…
-
-Claude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[ArticleSep 25, 2026
-
-### Build plugins for Claude
-
-You can now submit plugins to the Claude directory through a new developer portal, track them through review, and see usage analytics once they’re live.
-
-Claude apps](https://claude.com/resources/articles/build-plugins-for-claude)[ArticleSep 24, 2026
-
-### Claude Tag now supports personal connectors in channels
-
-Claude Tag can now use your connectors for requests you make in a channel. Nobody else can use them, and you're in control of how to present the output.
-
-Claude Tag](https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels)
+(opens in new tab)](https://www.youtube.com/watch?v=bVXiNb9RyyI)
 
 [View more](https://claude.com/resources/product-updates?page=5)[View previous](https://claude.com/resources/product-updates?page=3)

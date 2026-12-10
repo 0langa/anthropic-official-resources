@@ -625,7 +625,7 @@ Turn the process we followed for this design into a skill called launch-design-p
 
 ### Share the skill with your team[](https://academy.claude.com/tutorials/getting-started-with-claude-for-marketing)
 
-A skill packages your process, so others can run it on their own launch work and get results in the same format. A shared skill is view-only, so your team, such as the channel leads, runs the process as you wrote it. On Team and Enterprise plans, unless skill sharing is off for your organization, you can [share the skill(opens in new tab)](https://support.claude.com/en/articles/12512180) with specific people, or publish it to the organization if your admin allows it. Each person you share it with turns it on before the first use.
+A skill packages your process, so others can run it on their own launch work and get results in the same format. A shared skill is view-only, so your team, such as the channel leads, runs the process as you wrote it. On Team and Enterprise plans, unless skill sharing is off for your organization, you can [share the skill(opens in new tab)](https://support.claude.com/en/articles/12512180) with specific people, or publish it to the organization if your admin allows it. If the skill is off for someone you share it with, they turn it on before the first use.
 
 ### Put Monday’s channel readout on a schedule[](https://academy.claude.com/tutorials/getting-started-with-claude-for-marketing)
 
@@ -655,3 +655,11 @@ Add [Claude for PowerPoint(opens in new tab)](https://claude.com/docs/office-age
 - [**Set up a weekly marketing review on a schedule**(opens in new tab)](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review): the setup for a scheduled readout, shown on video.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

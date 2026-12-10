@@ -410,7 +410,7 @@ Turn this request into a skill called first-week-plan. It should ask for the new
 
 ### Share the skill with your team[](https://academy.claude.com/tutorials/getting-started-with-claude-for-hr)
 
-On Team and Enterprise plans, unless skill sharing is off for your organization, you can [share a skill(opens in new tab)](https://support.claude.com/en/articles/12512180) with others, such as your People partners, or publish it to your organization if your admin allows it. Once partners turn the skill on, they can produce the plan the same way.
+On Team and Enterprise plans, unless skill sharing is off for your organization, you can [share a skill(opens in new tab)](https://support.claude.com/en/articles/12512180) with others, such as your People partners, or publish it to your organization if your admin allows it. Partners who have the skill turned on can produce the plan the same way.
 
 ## 4. Where to go next[](https://academy.claude.com/tutorials/getting-started-with-claude-for-hr)
 

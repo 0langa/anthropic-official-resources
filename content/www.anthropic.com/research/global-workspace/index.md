@@ -4,7 +4,7 @@
 
 [Read the paper](http://transformer-circuits.pub/2026/workspace/index.html)
 
-![Collage combining a historic sailing ship with two flags on rough seas against cloudy skies, and text patterns reading "clouds," "boat," and "ocean" repeated throughout.](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FrKV5JcALQoQ%2Fsddefault.jpg&w=2560&q=75)
+![Collage combining a historic sailing ship with two flags on rough seas against cloudy skies, and text patterns reading "clouds," "boat," and "ocean" repeated throughout.](https://i.ytimg.com/vi/rKV5JcALQoQ/sddefault.jpg)
 
 Published
 :   Jul 6, 2026

@@ -50,7 +50,7 @@ Quick check
 
 Up front, you tell AI your students read below grade level and need key vocabulary defined in context. Which move is that?
 
-DescriptionDiscernment
+Description  Discernment
 
 ## Key takeaways[](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice)
 

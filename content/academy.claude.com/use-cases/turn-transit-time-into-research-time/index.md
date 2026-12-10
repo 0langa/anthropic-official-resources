@@ -186,3 +186,13 @@ Can you please look through the doc, do some competitor research on their onboar
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ll0wwlky.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mjll2bxc.png)
+
+  Verify statistics from raw data
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/verify-statistics-from-raw-data)[Start Verify statistics from raw data](https://academy.claude.com/use-cases/verify-statistics-from-raw-data)

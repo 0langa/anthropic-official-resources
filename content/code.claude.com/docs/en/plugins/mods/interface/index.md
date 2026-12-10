@@ -543,6 +543,10 @@ Move the pointer. A blue light follows it, and fades when you stop. If no light 
 
 Click the empty space beside the conversation, then move the pointer again. The light is now orange. If it's still blue, answer any permission prompt or question from Claude, then click once away from messages and buttons, without holding or dragging, and move the pointer.
 
+While you move the pointer, compare the orange light with this one:
+
+![A conversation in the Code tab on a blue backdrop that is darker behind the messages, with an orange light around the pointer in the empty space on the left.](https://mintcdn.com/claude-code/dPifexZooABIGKLL/images/mods-glow-orange.png?fit=max\&auto=format\&n=dPifexZooABIGKLL\&q=85\&s=94a1bfd2d6c7c11826996b6762c26557)
+
 To try a change, save `glow.ts` or `register.js`, and the mod reloads in the running session. If the change doesn't show within a few seconds, send a message to load it. To turn the mod off, move `glow` out of `~/.claude/skills/` and start a new session.
 
 Follow these rules for pointer input, the shader, and the `Svg` when you build on the example:
@@ -714,6 +718,10 @@ Each key in the `style` object you pass to `$.theme.set` names a part of the con
 
 Other parts keep the app's look, such as permission prompts, the questions Claude asks in a dialog, code blocks, and the prompt box.
 
+These labels show where each key applies in a conversation styled by the [`bubbles` example](#style-messages-in-the-desktop-app), which sets `Text`, `UserMessage`, and `AssistantMessage`:
+
+![A conversation in the Code tab with labels that point at its parts: UserMessage at a blue bubble, AssistantMessage at two light gray bubbles, ToolUse at a Read row, Heading at a heading, and Text at the words in both kinds of bubble.](https://mintcdn.com/claude-code/dPifexZooABIGKLL/images/mods-message-style-parts-light.png?fit=max\&auto=format\&n=dPifexZooABIGKLL\&q=85\&s=60af8bc72b3b56592bb57cf99e141f13)
+
 Write sizes as numbers of points, such as `lineHeight: 22`. For the format and range of every value, see `ThemeStyle` in [the types for your build](/docs/en/plugins/mods/create#get-the-types-for-your-build).
 
 * **Text properties**: `color`, `fontFamily`, `fontSize`, `fontWeight`, `italic`, `letterSpacing`, and `lineHeight`. Write `fontFamily` as a one-item list, such as `['serif']`. The item must be `sans`, `serif`, `mono`, `cursive`, or `code`, and `$.theme.set` rejects any other value. Use `code` for the app's code font.
@@ -801,7 +809,13 @@ Put the code in a [mod](/docs/en/plugins/mods/create#write-a-mod-yourself), and 
 
 **2. Turn on theme sound**
 
-If the speaker button is crossed out, select it. The three notes play once to confirm that sound is on, and the noise fades in. To change the volume or turn off the noise, open the menu beside the button.
+If the speaker button is crossed out, select it. The three notes play once to confirm that sound is on, and the noise fades in.
+
+With sound on, the speaker icon turns blue:
+
+![The speaker button with a blue icon, and a menu arrow to its right.](https://mintcdn.com/claude-code/dPifexZooABIGKLL/images/mods-theme-sound-button.png?fit=max\&auto=format\&n=dPifexZooABIGKLL\&q=85\&s=f2f508f9795418eb8b3831331ed9e83c)
+
+To change the volume or turn off the noise, open the menu beside the button.
 
 **3. Hear the cue**
 
@@ -1061,8 +1075,8 @@ How a hotkey shows depends on the button and the app:
 
 | Button | In the terminal | In the Desktop app | In the VS Code extension |
 | :- | :- | :- | :- |
-| With brackets, the default | `[ Add one ]`, with no hotkey shown | The label with a small key beside it | The label, and the hotkey does nothing |
-| With `plain: true` | `1: One` | The label with a small key beside it | The label, and the hotkey does nothing |
+| With brackets, the default | `[ Add one ]`, with no hotkey shown | A small key beside the label, or beside the [children](/docs/en/plugins/mods/reference#button-children) if the button has any | The label, and the hotkey does nothing |
+| With `plain: true` | `1: One` | A small key beside the label, or beside the children if the button has any | The label, and the hotkey does nothing |
 
 In the terminal, name the key in a bracketed button's label, or use `plain: true`, so the user can see what to press. The [type declarations](/docs/en/plugins/mods/reference#look-up) have the other `Button` rules: `action`, digit hotkeys on the band, and two buttons on one hotkey.
 

@@ -4,7 +4,7 @@ Custom roles are available for Enterprise plan organizations. Owners, Primary Ow
 
 ## What are custom roles?
 
-Custom roles let you define which features your members can access. Each custom role contains a set of permissions that grant or restrict access to specific capabilities like chat, Claude Cowork, Claude Code, and web search, plus the connectors your organization has added, such as Slack or Google Drive.
+Custom roles let you define which features your members can access. Each custom role contains a set of permissions that grant or restrict access to specific capabilities like chat, Claude Cowork, unified Claude, Claude Code, and web search, plus the connectors your organization has added, such as Slack or Google Drive.
 
 Custom roles can also grant admin permissions, which give members access to specific administrative areas like billing, identity, or privacy without making them Owners. A custom role can also grant all of an Owner's admin permissions with the **Owner access** permission.
 
@@ -62,6 +62,7 @@ Each custom role can grant or restrict access to the following capabilities:
 | Design                                    | Ability to create designs with Claude Design in conversations and the Artifacts tab. Users without it can still open, comment on, and use designs shared with them.                                                                                                                                                                                                  |
 | Docs                                      | Ability to create docs with Claude Docs. Users without it can still open docs shared with them.                                                                                                                                                                                                                                                                      |
 | Slides                                    | Ability to create slide decks with Claude Slides. Users without it can still open decks shared with them.                                                                                                                                                                                                                                                            |
+| Organization artifacts in Explore (beta)  | Ability to browse artifacts shared across your organization on Explore. Requires **Artifacts**. Users without this capability can still open artifacts shared with them by link.                                                                                                                                                                                     |
 | Design systems                            | Ability to create and edit design systems.                                                                                                                                                                                                                                                                                                                           |
 | Motion                                    | Ability to make short motion pieces that play in place and export as video.                                                                                                                                                                                                                                                                                          |
 | Claude Design [standalone]                | Access to standalone Claude Design at claude.ai/design. This doesn't control Claude Design in conversations and the Artifacts tab, which has its own capability, Design (under **Artifacts**).                                                                                                                                                                       |
@@ -80,6 +81,8 @@ Each custom role can grant or restrict access to the following capabilities:
 This can be disabled organization-wide via `managed-settings.json` by adding `"disableWorkflows": true` to your managed settings.
 
 An owner can turn it off across your entire organization by going to **[Organization settings > Claude Code](https://claude.ai/admin-settings/claude-code)** and toggling **Workflows** off.
+
+**Note:** If your organization has a deprecation date for the separate chat and Cowork experience, **Cowork**, **Cowork in the cloud**, and **Chat and Cowork unified** will no longer be separate role capabilities after that date. Custom role members with **Chat** in any of their roles will have unified Claude, including its agentic capabilities, even if **Chat and Cowork unified** or **Code execution and file creation** was turned off. To keep a member off unified Claude after that date, remove **Chat** from all their custom roles, which removes their chat access entirely. You can still use custom roles to limit connectors, scheduled tasks, Computer access, and Claude in Chrome. Find your date in the email sent to your organization's admins.
 
 Custom roles also govern admin permissions, connectors, and model access, which are configured on separate **Permissions**, **Connectors**, and **Models** tabs in the role editor. See **[Admin permissions](#h_fde60b08bd)**, **[Connector permissions](#h_979e558d00)**, and **[Model access](#h_fca0f9a6b5)** below.
 
@@ -115,7 +118,7 @@ Roles set to either option pick up new capabilities automatically as they launch
 
 6. Configure permissions. You can choose No access, Can view, and Can manage for each admin setting.
 
-7. Configure connectors. You can choose Always allow, Needs approval, or Blocked for all connectors, or customize per connector or connector tool.
+7. Configure connectors. You can choose Always allow, Always ask (previously Needs approval), or Blocked for all connectors, or customize per connector or connector tool.
 
 8. Configure models. Select which models this role can use, optionally set a maximum effort level per model, and optionally choose a default model and default effort level for the role.
 
@@ -201,7 +204,7 @@ On the **Permissions** tab, you set each permission area to one of three levels:
 
 - **No access:** The member doesn't see this area in their organization settings.
 
-- **Can view:** View grants read-only access. The member sees the same pages and settings as someone who can manage that area, but every control is disabled or shown as read-only. Use this permission level for compliance reviewers, finance auditors, security teams, or anyone who needs to see the configuration without changing it.
+- **Can view:** View grants read-only access. The member sees the same pages and settings as someone who can manage that area, but every control is disabled or shown as read-only. Use this permission level for compliance reviewers, finance auditors, security teams, or anyone who needs to see the configuration without changing it. Analytics is an exception: It has no "Can manage" level, and "Can view" isn't read-only. Where surveys are available, the member can create, close, and delete surveys, and export responses with each respondent's email. Where smart reports are turned on, the member can also create, share, and delete them.
 
 - **Can manage:** Manage grants full read and write access to the area and includes view access.
 
@@ -211,16 +214,16 @@ Within an area, you grant all of View or all of Manage. You can't grant or restr
 
 There are eight admin permission areas:
 
-| **Area**             | **View**                                                                                                                                                         | **Manage**                                                                                                                           |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Identity & Access    | SSO and SAML configuration, verified domains, domain memberships, IP allowlist, session settings, group definitions, role definitions, and provisioning settings | Edit SSO, manage domains, edit the IP allowlist, edit session settings, create and edit groups and roles, and configure provisioning |
-| Billing              | Plan details, seat counts, invoices, billing addresses, and usage spend                                                                                          | Change seats, update payment methods, edit billing addresses, and configure spend limits and extra usage                             |
-| Analytics            | Usage analytics, Claude Code analytics, feature adoption metrics, and surveys (create and view)                                                                  | Not available                                                                                                                        |
-| Privacy              | Data retention settings, export configuration, sharing settings, geolocation settings, US-only inference setting, and encryption-key status                      | Edit retention periods, run data exports, change sharing settings, and configure geolocation, US-only inference, and encryption      |
-| User Management      | Not available                                                                                                                                                    | Invite members, change member roles, remove members, and manage pending invitations                                                  |
-| Libraries            | Organization plugins and skills, marketplaces, publish requests, and connectors                                                                                  | Add, edit, and remove organization-shared skills, plugins, and connectors. Also includes directory management.                       |
-| Directory management | Not available                                                                                                                                                    | Submit and manage directory listings, and view observability for listings your organization has published                            |
-| Claude Design Admin  | Not available                                                                                                                                                    | Publish design systems, set the organization's default design system, and delete design systems                                      |
+| **Area**             | **View**                                                                                                                                                         | **Manage**                                                                                                                                                                                        |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Identity & Access    | SSO and SAML configuration, verified domains, domain memberships, IP allowlist, session settings, group definitions, role definitions, and provisioning settings | Edit SSO, manage domains, edit the IP allowlist, edit session settings, create and edit groups and roles, and configure provisioning                                                              |
+| Billing              | Plan details, seat counts, invoices, billing addresses, and usage spend                                                                                          | Change seats, update payment methods, edit billing addresses, and configure spend limits and extra usage                                                                                          |
+| Analytics            | Usage analytics, Claude Code analytics, feature adoption metrics, and surveys (create and view)                                                                  | Not available                                                                                                                                                                                     |
+| Privacy              | Data retention settings, export configuration, sharing settings, geolocation settings, and US-only inference setting                                             | Edit retention periods, run data exports, change sharing settings, and configure geolocation and US-only inference                                                                                |
+| User Management      | The Members page, read-only                                                                                                                                      | Invite members, change member roles, remove members, and manage pending invitations                                                                                                               |
+| Libraries            | Organization plugins and skills, marketplaces, publish requests, and connectors                                                                                  | Add, edit, and remove organization-shared skills, plugins, and connectors. Also includes directory management.                                                                                    |
+| Directory management | Not available                                                                                                                                                    | Submit and manage directory listings, and view observability for listings your organization has published                                                                                         |
+| Claude Design Admin  | Not available                                                                                                                                                    | Publish design systems, set the organization's default design system, and delete design systems. This applies only to the standalone version of Claude Design, which closes on December 14, 2026. |
 
 **Note:** A role with **Identity & Access** set to "Can manage" can create and edit groups and roles, including its own role definition, and can turn on Owner access. Members with this permission can expand their own access, so reserve it for trusted security and IT administrators.
 
@@ -248,7 +251,7 @@ Owner access applies only to users whose role is set to "Custom" and who are in 
 | --------------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Billing                           | Billing (View or Manage)           | Plan, seats, addresses, and invoices                                                                                                                                                                                                                                                                                                                                    |
 | Usage                             | Billing (View or Manage)           | Spend limits, credits, and extra usage                                                                                                                                                                                                                                                                                                                                  |
-| Members                           | User Management (Manage)           | No view-only mode                                                                                                                                                                                                                                                                                                                                                       |
+| Members                           | User Management (View or Manage)   | With View, the page is read-only: no adding, editing, or removing members                                                                                                                                                                                                                                                                                               |
 | Groups                            | Identity & Access (View or Manage) |                                                                                                                                                                                                                                                                                                                                                                         |
 | Roles                             | Identity & Access (View or Manage) |                                                                                                                                                                                                                                                                                                                                                                         |
 | Models                            | Identity & Access (View or Manage) | Default model and model access                                                                                                                                                                                                                                                                                                                                          |
@@ -263,9 +266,9 @@ Owner access applies only to users whose role is set to "Custom" and who are in 
 
 ### What admin permissions don't cover
 
-The following remain available only to Owners and Primary Owners, even for members with admin permissions:
+The following remain available only to Owners and Primary Owners, even for members with admin permissions, except where noted:
 
-- **Managing Owners and Admins.** Admin permissions can't grant or revoke the Owner, Admin, or Primary Owner built-in roles. Only Owners can manage other Owners.
+- **Managing Owners and Admins.** Admin permissions can't grant or revoke the Owner, Admin, or Primary Owner built-in roles. Owner access is an exception: it can grant or revoke the Owner and Admin roles. On the Members page, only Owners, Primary Owners, and members with Owner access can change another Owner's role or remove them.
 
 - **API keys and workspaces.** API key management, workspace settings, and Claude Console administration aren't covered by admin permissions.
 
@@ -293,7 +296,7 @@ On the **Connectors** tab, you set all connectors, each connector, or each tool 
 
 - **Always allow:** Every tool on the connector is available, and members can set their own approval to “Always allow” to skip the per-call confirmation.
 
-- **Needs approval:** Every tool is available, but members confirm each call. The “Always allow” option is removed from their personal approval menu for these tools. Scheduled tasks in the cloud may wait for approval or finish without tools on Needs approval. Scheduled tasks on a member's computer, other than Claude Code routines, do the same once Claude Desktop is up to date.
+- **Always ask:** Every tool is available, but members confirm each call. The "Always allow" option is removed from their personal approval menu for these tools. This level adds no confirmation in Claude Code sessions in Claude Desktop that run locally or over SSH. Unless your organization-wide tool policy is also "Always ask," Claude Code's own permission mode and saved rules decide, so a tool can run without asking. Scheduled tasks in the cloud may wait for approval or finish without tools on Always ask. Scheduled tasks on a member's computer, other than Claude Code routines, do the same once Claude Desktop is up to date.
 
 - **Blocked:** The connector or tool is hidden. Claude can’t see it or call it.
 
@@ -303,28 +306,28 @@ A connector can also be set to **Custom**, which lets you set each of its tools 
 
 A connector or tool passes through several layers before a member can use it, evaluated in this order:
 
-1. **Role grant.** Each connector or tool on a role is set to “Always allow,” “Needs approval,” or “Blocked.”
+1. **Role grant.** Each connector or tool on a role is set to “Always allow,” “Always ask,” or “Blocked.”
 
 2. **Across the member’s roles.** If a member’s groups give them more than one role, the most permissive grant for each tool applies. Connector permissions are additive across roles, the same as capabilities.
 
 3. **Organization-wide tool policy.** The per-tool policy you set under **[Organization settings > Connectors](https://claude.ai/admin-settings/connectors)** per connector is the ceiling. For each tool, Claude compares the member’s role grant to this policy and applies the stricter of the two. Role grants narrow access within the policy; they can’t widen past it. Learn more about setting tool access in **[Use connectors to extend Claude’s capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)**.
 
-4. **The member’s own setting.** The result of the steps above is the member’s effective ceiling. It limits the options in their personal per-tool approval menu (“Always allow,” “Ask,” or “Never”). A ceiling of “Needs approval” removes “Always allow.” A ceiling of “Blocked” grays the tool out.
+4. **The member’s own setting.** The result of the steps above is the member’s effective ceiling. It limits the options in their personal per-tool approval menu (“Always allow,” “Needs approval,” or “Blocked,” plus “Always ask” if that option is available). A ceiling of “Always ask” removes “Always allow” and that option. A ceiling of “Blocked” grays the tool out.
 
-For members using Claude Code, one more layer applies: Managed Settings policies and connector permissions compose by most-restrictive. A tool is callable without a prompt only when both allow it. For more information, see **[Claude Code settings](https://code.claude.com/docs/en/settings#settings-files)**.
+For members using Claude Code, one more layer applies: Managed Settings policies and connector permissions compose by most-restrictive. A tool is callable without a prompt only when both allow it. In Claude Code sessions in Claude Desktop that run locally or over SSH, a role's "Always ask" adds no confirmation, as described in **[Permission levels](#h_fb6a5a0907)**. For more information, see **[Claude Code settings](https://code.claude.com/docs/en/settings#settings-files)**.
 
 For members using Claude Cowork, write-capable connector tools pass through one more gate. See **[Cowork approval setting for write tools](#h_85bd7c30e9)** below.
 
 This table shows how the organization-wide tool policy and a member’s role grant combine:
 
-| **Organization-wide tool policy** | **Highest role grant across the member’s roles** | **Effective ceiling** | **Member’s personal options** |
-| --------------------------------- | ------------------------------------------------ | --------------------- | ----------------------------- |
-| Always allow                      | Always allow                                     | Always allow          | Always allow, Ask, Never      |
-| Always allow                      | Needs approval                                   | Needs approval        | Ask, Never                    |
-| Always allow                      | Blocked                                          | Blocked               | Tool grayed out               |
-| Needs approval                    | Always allow                                     | Needs approval        | Ask, Never                    |
-| Needs approval                    | Blocked                                          | Blocked               | Tool grayed out               |
-| Blocked                           | Any                                              | Blocked               | Tool grayed out               |
+| **Organization-wide tool policy** | **Highest role grant across the member’s roles** | **Effective ceiling** | **Member’s personal options**                                      |
+| --------------------------------- | ------------------------------------------------ | --------------------- | ------------------------------------------------------------------ |
+| Always allow                      | Always allow                                     | Always allow          | Always allow, Needs approval, Blocked, and Always ask if available |
+| Always allow                      | Always ask                                       | Always ask            | Needs approval, Blocked                                            |
+| Always allow                      | Blocked                                          | Blocked               | Tool grayed out                                                    |
+| Always ask                        | Always allow                                     | Always ask            | Needs approval, Blocked                                            |
+| Always ask                        | Blocked                                          | Blocked               | Tool grayed out                                                    |
+| Blocked                           | Any                                              | Blocked               | Tool grayed out                                                    |
 
 ### Cowork approval setting for write tools
 
@@ -345,13 +348,13 @@ Connector permissions govern connectors your organization has added under **[Org
 
 ### What members see when a connector is restricted
 
-| **Restriction**                                                      | **What the member sees**                                                                                                                                              |
-| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A connector is blocked for their role                                | The connector doesn’t appear in their connector menu.                                                                                                                 |
-| A tool is blocked on a visible connector                             | The tool is grayed out in their connector settings, with the message “This tool is not enabled for your role. Contact your administrator.”                            |
-| A tool is capped at “Needs approval”                                 | The tool works, but the personal approval menu offers only “Ask” and “Never,” and Claude asks before each call.                                                       |
-| The Cowork “Allow “Always allow” for connector tools” setting is off | In Cowork, write-capable tools work, but "Allow for all tasks" is grayed out and members approve each task.                                                           |
-| Connector permissions can’t load briefly                             | A banner reports that connectors couldn’t load, with a retry. No blocked tool ever reaches the connected service. Access fails toward denying, never toward granting. |
+| **Restriction**                                                      | **What the member sees**                                                                                                                                                               |
+| -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A connector is blocked for their role                                | The connector doesn’t appear in their connector menu.                                                                                                                                  |
+| A tool is blocked on a visible connector                             | The tool is grayed out in their connector settings, with the message “This tool is not enabled for your role. Contact your administrator.”                                             |
+| A tool is capped at “Always ask”                                     | The tool works and shows a lock icon. The personal approval menu offers only “Needs approval” and “Blocked,” and Claude asks before each call in chats and in tasks the member starts. |
+| The Cowork “Allow “Always allow” for connector tools” setting is off | In Cowork, write-capable tools work, but "Allow for all tasks" is grayed out and members approve each task.                                                                            |
+| Connector permissions can’t load briefly                             | A banner reports that connectors couldn’t load, with a retry. No blocked tool ever reaches the connected service. Access fails toward denying, never toward granting.                  |
 
 Members can’t tell which layer restricted a tool. The message is the same whether the limit comes from the organization-wide tool policy, a role grant, or both. To find the source, compare the organization-wide policy with the member’s role grants.
 

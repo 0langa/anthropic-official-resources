@@ -26,4 +26,4 @@ Thomson Reuters piloted Claude Cowork with Claude Enterprise across teams that d
 
 > “Claude Cowork helps teams do work at a scale that was hard to justify before. The human role becomes validation, refinement, and decision-making. Not repetitive rework.”
 
-Joel HronCTO, Thomson Reuters
+Joel Hron CTO, Thomson Reuters

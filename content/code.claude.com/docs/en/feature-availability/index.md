@@ -341,7 +341,6 @@ In Enterprise organizations with the [HIPAA configuration](/docs/en/hipaa-setup)
 | [Channels](/docs/en/channels) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Skills from MCP servers](/docs/en/mcp#requirements-for-skills-from-mcp-servers) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | Computer use ([CLI](/docs/en/computer-use)) | ✓ | ✓ | ✓ | Owner-enabled | Owner-enabled |
-| Dispatch ([Desktop](/docs/en/desktop#sessions-from-dispatch)) | Not available to new users | Not available to new users | Not available to new users | Not available to new users | Not available to new users |
 | [Code Review](/docs/en/code-review) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [PR Steward](/docs/en/pr-steward) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [Claude Approvals](/docs/en/approvals) | ✗ | ✗ | ✗ | ✓ | ✓ |

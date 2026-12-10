@@ -431,3 +431,13 @@ After every webinar, `/repurpose-webinar` writes a set of channel-specific draft
 [Next: Create on-brand content](https://academy.claude.com/use-cases/on-brand-content)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-nu0i2d0q.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mxhk1r1q.png)
+
+  Create on-brand content
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/on-brand-content)[Start Create on-brand content](https://academy.claude.com/use-cases/on-brand-content)

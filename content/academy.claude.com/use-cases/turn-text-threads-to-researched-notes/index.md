@@ -143,3 +143,13 @@ To ensure correct formatting in my notes, use HTML tags to create natural line b
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-1w9se75n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mcqayb1y.png)
+
+  Turn transit time into research time
+
+  ·Use case·20 min
+
+  ·Use case](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)[Start Turn transit time into research time](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)

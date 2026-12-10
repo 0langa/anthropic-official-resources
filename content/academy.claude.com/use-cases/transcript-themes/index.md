@@ -399,3 +399,13 @@ What customers are saying across your calls is organized into themes, each count
 [Next: Account research](https://academy.claude.com/use-cases/account-research-brief)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-mtc5a1pi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ha2dvss7.png)
+
+  Account research
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/account-research-brief)[Start Account research](https://academy.claude.com/use-cases/account-research-brief)

@@ -18,9 +18,9 @@ Choose a platform based on how you like to work and where your project lives.
 | [Web](/docs/en/claude-code-on-the-web) | Long-running tasks that don't need much steering, or work that should continue when you're offline | Cloud, Anthropic-managed by default; continues after you disconnect |
 | [Mobile](/docs/en/mobile) | Starting and monitoring tasks while away from your computer | Cloud sessions from the Claude app for iOS and Android, [Remote Control](/docs/en/remote-control) for local sessions |
 
-The CLI is the most complete surface for terminal-native work: scripting and the Agent SDK are CLI-only. Third-party providers also work in [VS Code](/docs/en/vs-code#use-third-party-providers) and in [JetBrains](/docs/en/feature-availability#features-available-on-every-provider), which runs the CLI in your IDE's terminal. Enterprise [Desktop](/docs/en/desktop) deployments support Google Cloud's Agent Platform, and Desktop supports [gateway providers](/docs/en/llm-gateway-connect#desktop-app); for Amazon Bedrock or Microsoft Foundry, use the CLI or an IDE extension, or [Claude Desktop on 3P](https://claude.com/docs/third-party/claude-desktop/overview), which runs the Code tab on those providers. Desktop and the IDE extensions trade some CLI-only features for visual review and tighter editor integration. The web runs in the cloud, so tasks keep going after you disconnect. Mobile is a thin client into those same cloud sessions or into a local session via Remote Control, and can send tasks to Desktop with Dispatch.
+The CLI is the most complete surface for terminal-native work: scripting and the Agent SDK are CLI-only. Desktop and the IDE extensions trade some CLI-only features for visual review and tighter editor integration. You can mix surfaces on the same project. Configuration, project memory, and MCP servers are shared across the local surfaces.
 
-You can mix surfaces on the same project. Configuration, project memory, and MCP servers are shared across the local surfaces.
+Third-party providers work in the CLI, [VS Code](/docs/en/vs-code#use-third-party-providers), and [JetBrains](/docs/en/feature-availability#features-available-on-every-provider), which runs the CLI in your IDE's terminal. [Desktop](/docs/en/desktop) can [connect through an LLM gateway](/docs/en/llm-gateway-connect#desktop-app). To run Desktop's Code tab on Amazon Bedrock, Google Cloud's Agent Platform, or Microsoft Foundry, use [Claude Desktop on 3P](https://claude.com/docs/third-party/claude-desktop/overview).
 
 ## Connect your tools
 
@@ -38,7 +38,7 @@ For integrations not listed here, [MCP servers](/docs/en/mcp) and [connectors](/
 
 ## Work when you are away from your terminal
 
-Claude Code offers several ways to work when you're not at your terminal. They differ in what triggers the work, where Claude runs, and how much you need to set up. [Dispatch](/docs/en/desktop#sessions-from-dispatch) is being retired and isn't available to new users.
+Claude Code offers several ways to work when you're not at your terminal. They differ in what triggers the work, where Claude runs, and how much you need to set up.
 
 | | Trigger | Claude runs on | Setup | Best for |
 | :- | :- | :- | :- | :- |
@@ -54,7 +54,7 @@ If you're not sure where to start, [install the CLI](/docs/en/quickstart) and ru
 ### Platforms
 
 * [CLI quickstart](/docs/en/quickstart): install and run your first command in the terminal
-* [Desktop](/docs/en/desktop): visual diff review, parallel sessions, computer use, and Dispatch
+* [Desktop](/docs/en/desktop): visual diff review, parallel sessions, and computer use
 * [VS Code](/docs/en/vs-code): the Claude Code extension inside your editor
 * [JetBrains](/docs/en/jetbrains): the extension for IntelliJ, PyCharm, and other JetBrains IDEs
 * [Web](/docs/en/claude-code-on-the-web): cloud sessions from your browser at claude.ai/code that keep running when you disconnect

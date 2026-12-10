@@ -152,3 +152,13 @@ Show me the flags before I touch anything.
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-n5jhkjz7.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nsl4c005.png)
+
+  Variance to exec slides
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/variance-exec-slides)[Start Variance to exec slides](https://academy.claude.com/use-cases/variance-exec-slides)

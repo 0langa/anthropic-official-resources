@@ -19,7 +19,7 @@ This guide consolidated many of the real best practices our Applied AI team exec
 The documentation below is what a platform team needs to set up the controls described in this guide, in roughly the order you would roll them out.
 
 - [Set up Claude Code for your organization(opens in new tab)](https://code.claude.com/docs/en/admin-setup) (the admin decision map; start here)
-- [Settings reference and precedence, including every managed-only key(opens in new tab)](https://code.claude.com/docs/en/settings)
+- [Settings files and precedence(opens in new tab)](https://code.claude.com/docs/en/settings), [all settings(opens in new tab)](https://code.claude.com/docs/en/settings-reference), and [keys only a managed source can set(opens in new tab)](https://code.claude.com/docs/en/managed-settings)
 - [Server-managed settings from the Claude admin console(opens in new tab)](https://code.claude.com/docs/en/server-managed-settings)
 - [Permissions(opens in new tab)](https://code.claude.com/docs/en/permissions)
 - [Sandboxing(opens in new tab)](https://code.claude.com/docs/en/sandboxing) (OS-level filesystem and network isolation)

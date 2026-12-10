@@ -64,38 +64,45 @@ This disclosure is made in the spirit of transparency advocated by the AI Fluenc
 
 ### Introduction and AI Fluency framework
 
-2 lessons
-
 Define AI Fluency and learn the four interconnected competencies—Delegation, Description, Discernment, and Diligence—that ground every productive AI collaboration in your business. You'll articulate your values, goals, and constraints so every future AI interaction starts from the right context.
+
+- [AI Fluency for small businesses](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)
+- [The 4D Framework](https://academy.claude.com/courses/ai-fluency-for-small-businesses/the-4d-framework)
 
 ![](https://academy.claude.com/assets/media/30dd0c08e7f443a099a8631e3601e68715c50f131eeb43deddaf874b322e2cdc.webp)![](https://academy.claude.com/assets/media/e91d00f36e409b6f674b10bc3c2b34f364e3fe59ec46d1e9917b3ba3e983019d.webp)
 
 ### How AI works
 
-1 lesson
-
 Build a working mental model of what today's AI can and can't do reliably, so you understand why those limits matter for how you put it to work in your business.
+
+- [AI capabilities and limitations](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-capabilities-and-limits)
 
 ![](https://academy.claude.com/assets/media/03fd7aea2a1e253a42f6e0cbbcba320e1a10fab54d509e58fd146eb2ab1ebe24.webp)![](https://academy.claude.com/assets/media/ae971c514e8ca20cee1c3e577c98a0d4c32d2dae28a9c2d0a47c5620131555d7.webp)
 
 ### The Description-Discernment loop
 
-1 lesson
-
 Apply the Description-Discernment loop to real research and the Delegation-Diligence loop to working with customer data—practicing context-rich prompting, critical evaluation, and responsible data handling on the kinds of tasks you face every day.
+
+- [Refining with AI](https://academy.claude.com/courses/ai-fluency-for-small-businesses/researching-with-ai)
 
 ![](https://academy.claude.com/assets/media/3c0b43d3e25f675d3269773f51d517ff2e1b6aa70f72c30e37f0ea017a743f96.webp)
 
 ### The Delegation-Diligence loop
 
-1 lesson
+- [Transparent AI use](https://academy.claude.com/courses/ai-fluency-for-small-businesses/using-data-with-ai)
 
 ![](https://academy.claude.com/assets/media/7940eabd235970ce9bb4d9f7a0202cd1669fff4054ace5b9d4290048f22e85cc.webp)
 
 ### Putting it all together
 
-2 lessons
-
 Bring all four dimensions of the 4D Framework together to build a repeatable AI-augmented workflow and a short, honest AI use policy that fits your business and your team—then plan your next steps and earn your completion badge.
 
+- [Tying it all together](https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together)
+- [Human in the loop](https://academy.claude.com/courses/ai-fluency-for-small-businesses/human-in-the-loop)
+
 ![](https://academy.claude.com/assets/media/0c4b52e94043e479b451ea1f94d2f6f6e6e45da17dda0467f02f05c8d66a11a9.webp)![](https://academy.claude.com/assets/media/c261cc8050c413f9733d90dbcf7a7c6bff4753ee50a0f966d18907c8a4c1d63c.webp)
+
+### Conclusion and badge
+
+- [Closure and looking forward](https://academy.claude.com/courses/ai-fluency-for-small-businesses/closure-and-looking-forward)
+- [Course quizQuiz](https://academy.claude.com/courses/ai-fluency-for-small-businesses/course-quiz)

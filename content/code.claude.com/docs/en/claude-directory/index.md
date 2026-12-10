@@ -412,7 +412,7 @@ Run `claude purge` to delete the state Claude Code holds for one project. It del
 * Matching prompt lines in `history.jsonl`
 * The project's entry in `~/.claude.json`
 
-Images you pasted or attached in the project's sessions and each session's [scratchpad](#session-scratchpad-directory) are stored under Claude Code's temp directory rather than `~/.claude`, so the purge doesn't remove them. The [retention sweep](#cleaned-up-automatically) still deletes the images once they're older than `cleanupPeriodDays`; a purged session's scratchpad stays until you delete it or your operating system clears the temp directory.
+Images you pasted or attached in the project's sessions and each session's [scratchpad](#session-scratchpad-directory) are in Claude Code's [temp directory](#session-scratchpad-directory), so the purge doesn't remove them. The [retention sweep](#cleaned-up-automatically) deletes the images once they're older than `cleanupPeriodDays`.
 
 The command prints the full deletion plan and asks for confirmation before removing anything.
 
@@ -491,6 +491,12 @@ You can also delete any of the application-data paths above yourself, apart from
 | `~/.claude/todos/`, `~/.claude/statsig/`, `~/.claude/logs/`, `~/.claude/image-cache/` | Nothing. Legacy directories not written by current versions. |
 
 Don't delete `~/.claude.json`, `~/.claude/settings.json`, or `~/.claude/plugins/`: those hold your account details, preferences, and installed plugins.
+
+#### Finish a failed `claude purge`
+
+If `claude purge` prints `Couldn't delete`, fix the cause or follow the instructions shown for each listed item. Then run the same command again, adding the project's path if you picked the project from the interactive list.
+
+If the failed purge ran on a version before v2.1.339, also manually delete any paths in its `Couldn't delete` list that are inside `~/.claude/projects/`, `~/.claude/tasks/`, `~/.claude/debug/`, or `~/.claude/file-history/`.
 
 ## Related resources
 

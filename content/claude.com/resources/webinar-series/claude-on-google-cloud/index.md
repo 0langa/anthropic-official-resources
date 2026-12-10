@@ -12,12 +12,12 @@ What each session covers
 
 ## Webinars
 
-- [On demandBuilding agents with Claude on Google Cloud’s Vertex AI](https://claude.com/resources/webinars/agents-with-claude-on-vertex)
-- [On demandDeploying multi-agent systems using MCP and A2A with Claude on Vertex AI](https://claude.com/resources/webinars/deploying-multi-agent-systems-using-mcp-and-a2a-with-claude-on-vertex-ai)
-- [On demandBuilding with Advanced Agent Capabilities for Claude on Vertex AI](https://claude.com/resources/webinars/claude-on-vertex-ai)
-- [On demandShip Code Faster with Claude Code on Vertex AI(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0e1d85b2-da2f-4607-a115-0e55b0a48d06)
-- [On demandClaude on Google Cloud: Monitoring and Securing Agents at Scale(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)
-- [On demandHow to control costs and show ROI for Claude Code on Google Cloud(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/a4617e0d-1c9f-4009-81be-5576fe7b013d)
+- [On demand Building agents with Claude on Google Cloud’s Vertex AI](https://claude.com/resources/webinars/agents-with-claude-on-vertex)
+- [On demand Deploying multi-agent systems using MCP and A2A with Claude on Vertex AI](https://claude.com/resources/webinars/deploying-multi-agent-systems-using-mcp-and-a2a-with-claude-on-vertex-ai)
+- [On demand Building with Advanced Agent Capabilities for Claude on Vertex AI](https://claude.com/resources/webinars/claude-on-vertex-ai)
+- [On demand Ship Code Faster with Claude Code on Vertex AI(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0e1d85b2-da2f-4607-a115-0e55b0a48d06)
+- [On demand Claude on Google Cloud: Monitoring and Securing Agents at Scale(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)
+- [On demand How to control costs and show ROI for Claude Code on Google Cloud(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/a4617e0d-1c9f-4009-81be-5576fe7b013d)
 
 Register now
 
@@ -27,15 +27,15 @@ Register once and we’ll send you the details for every session.
 
 More webinar series from Anthropic experts and the teams building with Claude in production.
 
-[Webinar series2 webinars
+[Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
-Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series3 webinars
+Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series 3 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series3 webinars
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 3 webinars
 
 ### From manual coding to multi-agent orchestration
 

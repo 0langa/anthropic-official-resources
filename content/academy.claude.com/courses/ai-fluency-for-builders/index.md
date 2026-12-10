@@ -49,48 +49,52 @@ This course was created in partnership between Anthropic and CodePath. Anthropic
 
 ### Introduction and AI Fluency framework
 
-2 lessons
-
 Define AI Fluency and meet the four interconnected competencies, Delegation, Description, Discernment, and Diligence, that ground every productive AI collaboration in a builder's work. You'll build a reusable brief that hands AI your values, constraints, and context, learn to tell the inner loop from the outer loop, and map your current work to the 4Ds to find your biggest opportunity.
+
+- [Welcome to AI Fluency for builders](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders)
+- [The 4D Framework](https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework)
 
 ![](https://academy.claude.com/assets/media/b97420beda78afa766a9fc8d027c8683e73575c978467936e38de465054c98ff.webp)![](https://academy.claude.com/assets/media/3ed07571b2efa84a172b4a4f539e245dd2ebaa14689f86adc8f301dbb3836c8e.webp)![](https://academy.claude.com/assets/media/3985578e48f64c22479a8c218b42b6cfdb5cb35b49699a11f37e9b078e2e7b48.webp)
 
 ### How AI works
 
-1 lesson
-
 Build a working mental model of what generative AI can and can't do reliably. You'll see how large language models like Claude are built, the developments that made them possible, and where they predictably fall short, so you understand why those limits matter for what you choose to build with AI.
+
+- [AI capabilities & limitations](https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations)
 
 ![](https://academy.claude.com/assets/media/03fd7aea2a1e253a42f6e0cbbcba320e1a10fab54d509e58fd146eb2ab1ebe24.webp)![](https://academy.claude.com/assets/media/ae971c514e8ca20cee1c3e577c98a0d4c32d2dae28a9c2d0a47c5620131555d7.webp)
 
 ### The 4D framework for builders
 
-2 lessons
-
 Put Delegation and Description to work on real builder tasks: decide what to hand to AI and what judgment to keep yours, write acceptance tests that define done before a single line of code exists, and follow the Description Chain from a messy user need to a precise instruction AI can act on.
+
+- [Delegation & the builder's toolkit](https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit)
+- [Description & building great things](https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things)
 
 ![](https://academy.claude.com/assets/media/d37d8a5e4a0f60c1f43883928415f068ba1961f75a341770b7c198329cf75eee.webp)![](https://academy.claude.com/assets/media/64ed079d59a6860caa696a03d9a3885da666a1d090547707435cb03ce323daf0.webp)![](https://academy.claude.com/assets/media/cfb79552a7c19e63aa16f0a890f1fe3c6fdc3e5b4fed131b6f2ace3d344e8db9.webp)
 
 ### Discernment for builders
 
-2 lessons
-
 Apply Discernment to everything AI produces. You'll evaluate AI-generated code across five lenses and critique AI-built user experiences with feedback specific enough to act on, so "it works" stops being the bar and your taste becomes the differentiator.
+
+- [Discernment for code](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code)
+- [Discernment for user experience](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience)
 
 ![](https://academy.claude.com/assets/media/52437a91ac0d109d81342cee8ff66f85ed38b6e197baf1dea2c6ac0064d98274.webp)![](https://academy.claude.com/assets/media/c9af911f88e15b10bd2c3648a16cabb47c4a2bde1a300f03edf47db52be50608.webp)
 
 ### Tying it all together
 
-1 lesson
-
 Bring Diligence full circle by owning what you ship, from whether it should exist to whether it's serving users after launch, and learn to make the call to ship it, fix it, or stop it with feedback loops and tests as your safety net.
+
+- [Stand behind what you build](https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build)
 
 ![](https://academy.claude.com/assets/media/a9b311ff5b730f9e154289d2b5b5f6a166490b20b10a18813d88fec4d4842e74.webp)
 
 ### Wrapping up
 
-2 lessons
-
 Bring all four dimensions of the 4D Framework together, gather resources to keep building your AI fluency after the course, share what you've learned with colleagues, and complete the final course quiz to earn your completion badge.
+
+- [Closure & looking forward](https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward)
+- [Course quizQuiz](https://academy.claude.com/courses/ai-fluency-for-builders/course-quiz)
 
 ![](https://academy.claude.com/assets/media/d14d13ed22cdd6897e551ffe0b64a72360ef11b147d87b1a4a095bab23b484b5.webp)

@@ -459,3 +459,11 @@ Every account in your book has a current health summary — scored the same way,
 [Next: Transcript theme extractor](https://academy.claude.com/use-cases/transcript-themes)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

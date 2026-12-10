@@ -12,7 +12,7 @@ Most requests sent to Opus 5 or Opus 5.5 won’t encounter fallback safety inter
 
 Claude Opus 5 and Opus 5.5 run automated safety checks, or classifiers, on every user request. The checks also review everything the model reads, not just your latest message. This includes memory, content from connectors, web search results, and files, so a fallback can be triggered by content you didn't type.
 
-Fallbacks and blocks work differently depending on the type of classifier triggered: cybersecurity, biology, frontier LLM development, or distillation.
+Fallbacks and blocks work differently depending on the type of classifier triggered: cybersecurity, biology, frontier LLM development, cryptanalysis, or distillation.
 
 ### Cybersecurity
 
@@ -38,6 +38,10 @@ Opus 5.5 has classifiers similar to Fable models for a small set of capabilities
 
 **Note:** These frontier LLM development classifiers apply only to Opus 5.5. Opus 5 doesn’t fall back on frontier LLM development questions.
 
+### Cryptanalysis
+
+Research aimed at finding new and improved ways to break widely used cryptography in real-world systems, such as attacks on today's standard algorithms, their post-quantum replacements, or secure communication protocols. The safeguards may sometimes block legitimate work, especially in mathematical domains of computational complexity theory, number theory, or other areas that sometimes intersect with cryptography, as well as the design of new cryptography (Opus 5.5 only, falls back to Opus 5).
+
 ### Distillation
 
 Opus 5 and Opus 5.5 have classifiers that detect and directly block attempts to extract the model's internal reasoning. Distillation blocks don't fall back to another model, and the request is blocked outright.
@@ -60,7 +64,7 @@ For cybersecurity specifically, if your use case has a legitimate defensive purp
 
 For biology, if your organization does legitimate life sciences research and is affected by these safeguards, you can apply for the Life Sciences Verification Program (LSVP). The LSVP gives verified life sciences organizations access to Claude's most capable models for internal research and development. Learn more in our blog: **[Introducing the Life Sciences Verification Program](https://www.anthropic.com/news/life-sciences-verification-program)**.
 
-**Note:** Opus 5.5 isn't currently available in the Cyber Verification Program. If your organization already uses Opus 4.8 through the Cyber Verification Program, access to Opus 5 with fewer cyber restrictions is available now. Opus 5 is also compatible with Zero Data Retention.
+**Note:** Claude Opus 5 is compatible with Zero Data Retention (ZDR).
 
 ## Manage automatic model switching
 

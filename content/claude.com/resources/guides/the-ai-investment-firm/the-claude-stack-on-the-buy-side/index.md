@@ -32,7 +32,7 @@ The Claude Agent SDK packages the agent loop behind Claude Code as a library, so
 
 ### Claude Tag: @Claude in Slack
 
-Claude Tag (beta) brings Claude into Slack threads, where several people can work with it at once. Engineers can tag in Claude and the principal engineers involved to triage a break, and an investment team can work through an idea together. Claude reads the thread, answers with the firm’s data, takes on longer tasks, and posts updates in the thread.
+Claude Tag brings Claude into Slack threads, where several people can work with it at once. Engineers can tag in Claude and the principal engineers involved to triage a break, and an investment team can work through an idea together. Claude reads the thread, answers with the firm’s data, takes on longer tasks, and posts updates in the thread.
 
 ### Open-source plugins
 

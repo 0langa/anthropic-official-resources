@@ -8,8 +8,8 @@ Four sessions are scheduled this fall, starting September 18. Each runs live wit
 
 ## Webinars
 
-- [On demandEnterprise Readiness: A CISO's Guide to Deploying Claude(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)
-- [On demandThe State of Cybersecurity: What Frontier AI Changes for Security Leaders](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+- [On demand Enterprise Readiness: A CISO's Guide to Deploying Claude(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)
+- [On demand The State of Cybersecurity: What Frontier AI Changes for Security Leaders](https://claude.com/resources/webinars/the-state-of-cybersecurity)
 
 Register now
 
@@ -19,15 +19,15 @@ Register once and we’ll send you the details for every session.
 
 More webinar series from Anthropic experts and the teams building with Claude in production.
 
-[Webinar series3 webinars
+[Webinar series 3 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series6 webinars
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 6 webinars
 
 ### Build faster with Claude on Google Cloud
 
-This technical webinar series from Anthropic and Google Cloud is built for developers who want to move from prototype to…](https://claude.com/resources/webinar-series/claude-on-google-cloud)[Webinar series3 webinars
+This technical webinar series from Anthropic and Google Cloud is built for developers who want to move from prototype to…](https://claude.com/resources/webinar-series/claude-on-google-cloud)[Webinar series 3 webinars
 
 ### From manual coding to multi-agent orchestration
 

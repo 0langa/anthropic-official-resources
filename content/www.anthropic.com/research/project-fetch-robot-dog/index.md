@@ -27,7 +27,7 @@ Related articles
 
 [View more](https://www.anthropic.com/search?topic=robotics)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FNGOAUJtdk-4%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/NGOAUJtdk-4/sddefault.jpg)
 
 *How could frontier AI models like Claude reach beyond computers and affect the physical world? One path is through robots. We ran an experiment to see how much Claude helped Anthropic staff perform complex tasks with a robot dog.*
 

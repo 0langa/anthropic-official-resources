@@ -64,6 +64,10 @@ You can share an artifact and edit it directly with your team, on a page that Cl
 
 Other people can't open an artifact until you share it. To share, click **Share** at the top right of the artifact and choose what each person can do. People you invite need a Claude account. For every sharing setting and the options on each plan, see [Share artifacts(opens in new tab)](https://support.claude.com/en/articles/9547008-share-artifacts) in the Help Center.
 
+On Team and Enterprise plans, you can also share with everyone in your organization. Anyone there can then open the artifact, even people you didn't send the link to, so check what's in it first. If only a few people should see it, share it with just those people.
+
+An artifact shared with everyone may also show on [Explore(opens in new tab)](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts) (in beta), a page on the web and in the desktop app where coworkers browse shared artifacts. To keep yours off that page, turn off **Show on Explore** in **Share**. Coworkers then need the link to find it.
+
 Loading
 
 When the work has to leave Claude, export a file in the format the destination needs, like PowerPoint or Google Slides for a deck, Word or Google Docs for a doc, Excel or CSV for a sheet, PNG for a whiteboard, or MP4 for an animation. Open **Share** or the artifact's title menu and choose **Export**.

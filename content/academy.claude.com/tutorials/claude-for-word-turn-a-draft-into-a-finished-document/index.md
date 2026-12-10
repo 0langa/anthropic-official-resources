@@ -50,6 +50,14 @@ Claude for Word is available now as part of Claude for Microsoft 365 on the Micr
 
 Was this helpful?
 
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)
+
 
 ## Video transcript
 

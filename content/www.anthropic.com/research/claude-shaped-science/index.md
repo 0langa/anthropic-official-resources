@@ -25,9 +25,9 @@ Related articles
 
 - Science
 
-  Oct 16, 2026
+  Dec 8, 2026
 
-  [Designing more efficient quantum circuits with Claude](https://www.anthropic.com/research/designing-efficient-quantum-circuits)
+  [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
 [View more](https://www.anthropic.com/search?topic=discovery)
 

@@ -61,34 +61,47 @@ This disclosure is made in the spirit of transparency advocated by the AI Fluenc
 
 ## Inside the course
 
+### How this course was made
+
+- [How this course was made](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/how-this-course-was-made)
+
 ### Introduction and AI Fluency framework
 
-3 lessons
-
 Define AI Fluency and learn the four interconnected competencies—Delegation, Description, Discernment, and Diligence—that ground every productive AI collaboration as an educator. You'll articulate your values, goals, and constraints so every future AI interaction starts from the right context.
+
+- [Welcome to AI Fluency for educators](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/welcome-to-ai-fluency-for-k-12-educators)
+- [The 4D Framework](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/the-4d-framework)
+- [Explore!](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/explore)
 
 ![](https://academy.claude.com/assets/media/46276614371a11859650d0aaa82cd39e2505a98e73dbb70b8aedaca9e2133e59.webp)![](https://academy.claude.com/assets/media/dd5fbbdcbd1f5dd1fd7860b1ad2cccbd3f93a4c131adaada33ffd5b256d763d9.webp)
 
 ### How AI works
 
-1 lesson
-
 Build a working mental model of what today's AI can and can't do reliably, and explore hands-on with an interactive next-token simulator so you understand why those limits matter for how you put it to work in teaching practice.
+
+- [AI capabilities and limitations](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations)
 
 ![](https://academy.claude.com/assets/media/82d61b31834c9da30dad3530793b4e6234193c27801750fc0c492bd201f27429.webp)![](https://academy.claude.com/assets/media/4359c05e6ad7c9d2b419e80aee26b0140d6c67477a45fe5a47a444843ff733e5.webp)
 
 ### Using AI responsibly
 
-3 lessons
-
 Apply the Description-Discernment loop to creating high quality outputs and the Delegation-Diligence loop to working ethically with AI—practicing context-rich prompting, critical evaluation, and responsible data handling on the kinds of tasks you face every day.
+
+- [Creating high quality AI outputs](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice)
+- [Ethics & responsible AI use](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ethics-responsible-use)
+- [AI's constitution, pedagogy, and you](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you)
 
 ![](https://academy.claude.com/assets/media/6171aafee9c0058fa669e209dc50eb432a395b033071d120f27c48fcc189a812.webp)![](https://academy.claude.com/assets/media/0bf8fdfc9b1ee42d4c9cabd0089b91f80ac2aa94e10e7c775786b305ca91e2e2.webp)![](https://academy.claude.com/assets/media/ed8c87ee8fbf686bed97b0416e2ba5d453ddff07331f42961e18f2098fcdcc76.webp)
 
 ### Putting it all together
 
-1 lesson
-
 Bring all four dimensions of the 4D Framework together and apply it to a real task from your own work—then plan your next steps and earn your completion badge.
 
+- [Tying it all together](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/tying-it-all-together)
+
 ![](https://academy.claude.com/assets/media/54f4fbb8d23d06e38e04c844be0ea5f2d94df55c1eab792ed3f343ca39b14c2f.webp)![](https://academy.claude.com/assets/media/2e733b0c726abca8ca5df742e89e077b09660fd88527a270aded4bf7accb6a9b.webp)
+
+### Conclusion and badge
+
+- [Closure and enrichment](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/closure-and-enrichment)
+- [Course QuizQuiz](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/course-quiz)

@@ -20,7 +20,7 @@ Accenture's Center for Advanced AI is building infrastructure based on Model Con
 
 > “2026 will separate enterprises that deployed AI agents from those that transformed around them. The ROI ceiling isn't set by the technology—it's set by the willingness to redistribute authority, redesign workflows, and trust intelligent systems with consequential decisions. Companies treating this as a technology implementation challenge will see incremental gains. Those recognizing it as a reinvention imperative will create compounding advantages that become impossible to replicate.”
 
-Alex HoltVice Chair and Global Strategy Leader, Tech, Media & Comms, Accenture
+Alex Holt Vice Chair and Global Strategy Leader, Tech, Media & Comms, Accenture
 
 ## Boston Consulting Group (BCG): 2026 will be the year agents drive real business impact
 
@@ -30,7 +30,7 @@ This requires multiple changes happening simultaneously. Workers at all levels w
 
 > “If 2025 was the 'year of agents', 2026 will be the year we start to put them to work. The underlying AI models are racing ahead, but in the enterprise—legacy technology and processes lag behind. We find clients succeed and realize P&L impact faster when they focus on transforming their systems end-to-end with agents at the center, rather than as a tack-on to legacy processes. AI transformation must serve a business strategy, with the business challenges to solve as a North Star.”
 
-Tom MartinDirector, AI Platforms, Boston Consulting Group
+Tom Martin Director, AI Platforms, Boston Consulting Group
 
 ## Deloitte: Workforce transformation will determine who wins
 
@@ -40,7 +40,7 @@ For enterprise AI programs to succeed, employees need to adopt new processes wit
 
 > “Even as organizations begin to unify their IT estate to capitalize on the capabilities agentic AI enables, they will also need to unify their workforce behind the transformation of work, generating buy-in and enthusiasm rather than skepticism and reluctance.”
 
-Jim RowanHead of AI, Deloitte US
+Jim Rowan Head of AI, Deloitte US
 
 ## Perspectives from Anthropic's 2025 Economic Index
 

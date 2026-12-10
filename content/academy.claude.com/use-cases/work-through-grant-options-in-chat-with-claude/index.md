@@ -95,3 +95,13 @@ I'm planning grant submissions for next year and there are a lot of funders to c
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-zernvaqe.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dwsv9rpk.png)
+
+  Workflow improvement planner
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/workflow-improvement-planner)[Start Workflow improvement planner](https://academy.claude.com/use-cases/workflow-improvement-planner)

@@ -4,7 +4,7 @@
 
 [Read the paper](https://transformer-circuits.pub/2026/nla/index.html)
 
-![Completed sudoku puzzle with a vertical column of cells highlighted in yellow containing the numbers 4, 9, 2, 1, 4, 2, 7, 4, 8, 8, 8, 9.](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Fj2knrqAzYVY%2Fsddefault.jpg&w=2560&q=75)
+![Completed sudoku puzzle with a vertical column of cells highlighted in yellow containing the numbers 4, 9, 2, 1, 4, 2, 7, 4, 8, 8, 8, 9.](https://i.ytimg.com/vi/j2knrqAzYVY/sddefault.jpg)
 
 Published
 :   May 7, 2026
@@ -81,7 +81,7 @@ For example, in the blackmail test discussed above, we used NLAs to understand w
 
 Claude does not say it thinks it’s being tested in this transcript from our blackmail evaluation, but the NLA explanation reveals its suspicions.
 
-Extending this analysis to other evaluations, NLAs suggest that Claude suspects it’s being tested more often than it lets on. For instance, in a test of whether Claude takes destructive actions while writing code—for example, deleting important files—NLA explanations show signs of evaluation awareness 16% of the time, even though Claude never explicitly verbalizes this. Similarly, on the popular coding benchmark SWE-bench Verified, which we use to determine how capable Claude is, NLAs indicate that Claude is aware it is being evaluated on 26% of problems. In contrast, NLA explanations indicate evaluation awareness on less than 1% of real [claude.ai](http://claude.ai/redirect/website.v1.215a5f19-7827-4ba3-bb97-c180761227cf) usage that opted in for training.
+Extending this analysis to other evaluations, NLAs suggest that Claude suspects it’s being tested more often than it lets on. For instance, in a test of whether Claude takes destructive actions while writing code—for example, deleting important files—NLA explanations show signs of evaluation awareness 16% of the time, even though Claude never explicitly verbalizes this. Similarly, on the popular coding benchmark SWE-bench Verified, which we use to determine how capable Claude is, NLAs indicate that Claude is aware it is being evaluated on 26% of problems. In contrast, NLA explanations indicate evaluation awareness on less than 1% of real [claude.ai](http://claude.ai/redirect/website.v1.b5b2b506-273f-454e-97f1-a3df8bb00f88) usage that opted in for training.
 
 ![](https://assets.claude.com/cc31d30908d42c677a7f3e91a32750169141c4e9.png?w=2560&q=70&fm=webp&fit=max)
 

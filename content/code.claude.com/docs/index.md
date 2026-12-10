@@ -87,7 +87,7 @@ A standalone app for running Claude Code outside your IDE or terminal. Review di
 - [Windows ARM64](https://claude.ai/api/desktop/win32/arm64/setup/latest/redirect)
 - On Ubuntu or Debian, where the app is in beta, install it with apt by following the [Linux install instructions](https://code.claude.com/docs/en/desktop-linux)
 
-After installing, launch Claude, sign in, and click the **Code** tab to start coding. The app includes Claude Code, so you don’t need to install the CLI separately. A [paid subscription](https://claude.com/pricing) is required.[Learn more about the desktop app →](https://code.claude.com/docs/en/desktop-quickstart)
+After installing, launch Claude, sign in, and click the **Code** tab to start coding. The app includes Claude Code. If you sign in with a claude.ai account, you need a [paid subscription](https://claude.com/pricing) to use the Code tab.[Learn more about the desktop app →](https://code.claude.com/docs/en/desktop-quickstart)
 
 Run Claude Code in your browser with no local setup. Kick off long-running tasks and check back when they’re done, work on repos you don’t have locally, or run multiple tasks in parallel. For a longer body of work, create a [project](https://code.claude.com/docs/en/claude-projects) and let Claude coordinate the parallel sessions for you. Available on desktop browsers and [the Claude app for iOS and Android](https://code.claude.com/docs/en/mobile).Start coding at [claude.ai/code](https://claude.ai/code).[Get started →](https://code.claude.com/docs/en/web-quickstart)
 
@@ -161,7 +161,6 @@ Work from anywhere
 Sessions aren’t tied to a single surface. Move work between them as your context changes:
 
 - Step away from your desk and keep working from your phone or any browser with [Remote Control](https://code.claude.com/docs/en/remote-control)
-- Message [Dispatch](https://code.claude.com/docs/en/desktop) a task from your phone and open the Desktop session it creates
 - Start a long-running task on the [web](https://code.claude.com/docs/en/claude-code-on-the-web) or the [Claude mobile app](https://code.claude.com/docs/en/mobile), then pull it into your terminal with `claude --teleport`. Teleport requires a claude.ai subscription.
 - Run `/desktop` to continue your current terminal session in the [Desktop app](https://code.claude.com/docs/en/desktop), where you can review diffs visually. The command requires a claude.ai subscription and a [supported platform](https://code.claude.com/docs/en/desktop).
 - Route tasks from team chat on Team and Enterprise plans: mention `@Claude` in [Slack](https://claude.com/docs/claude-tag/overview) with a bug report and get a pull request back

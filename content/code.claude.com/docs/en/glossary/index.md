@@ -140,7 +140,7 @@ Learn more: [Explore the context window](/docs/en/context-window)
 
 ### Dispatch
 
-A phone-initiated task router that spawns a Claude Code session in the Desktop app when you send a coding task from the Claude mobile app. Your prompt routes to the right tool automatically. Being retired and not available to new users.
+A retired feature that started Claude Code sessions in the Desktop app from tasks you sent from your phone.
 
 Learn more: [Sessions from Dispatch](/docs/en/desktop#sessions-from-dispatch)
 
@@ -240,7 +240,7 @@ Learn more: [Configure permissions](/docs/en/permissions)
 
 ### Plan mode
 
-A [permission mode](#permission-mode) where Claude researches and proposes changes without editing your source files. It can read, search, and run exploration commands, then presents a plan for approval before touching anything. Enter plan mode with `/plan` or by pressing `Shift+Tab`.
+A [permission mode](#permission-mode) where Claude researches and proposes changes. It can read, search, and run exploration commands, then presents a plan for approval before starting the work. Enter plan mode with `/plan` or by pressing `Shift+Tab`.
 
 Learn more: [Analyze before you edit with plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode)
 
