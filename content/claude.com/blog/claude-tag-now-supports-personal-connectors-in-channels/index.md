@@ -2,13 +2,13 @@
 
 Claude Tag can now use your connectors for requests you make in a channel. Nobody else can use them, and you're in control of how to present the output.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude Tag
-- DateSeptember 24, 2026
-- Reading time5 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude Tag
+- Date September 24, 2026
+- Reading time 5 min
 - ShareCopy link
 
-[Claude Tag (beta)](https://claude.com/product/tag) lets you add Claude to a Slack channel, where it [works alongside your team](https://claude.com/resources/articles/claude-tag-guide-for-startups). Until now, Claude could only use the connectors an [admin attached to the channel](https://claude.com/resources/articles/agent-identity-access-model), and most organizations keep that list short on purpose: they want access to follow the person, not the channel.
+[Claude Tag](https://claude.com/product/tag) lets you add Claude to a Slack channel, where it [works alongside your team](https://claude.com/resources/articles/claude-tag-guide-for-startups). Until now, Claude could only use the connectors an [admin attached to the channel](https://claude.com/resources/articles/agent-identity-access-model), and most organizations keep that list short on purpose: they want access to follow the person, not the channel.
 
 Now Claude can use your own [connectors](https://claude.com/docs/claude-tag/concepts/settings-map) for a request you make in a channel. For example, your calendar, your drive, your assigned accounts on the CRM, or your staging deploys. If you have [connected it to your Claude account,](http://claude.ai/customize) you can access it in the channel.
 
@@ -58,29 +58,27 @@ Ask @Claude in a channel for what only you can reach. Learn more about [Claude T
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 8, 2026
+[Article Dec 10, 2026
 
-### Bringing QuickBooks Financial Platform into Claude
+### Work has a new rhythm with Claude Duet
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Keep agents working while they wait for tools
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Find and build on artifacts your coworkers share
 
-### Run Claude on premises via AWS AI Factories
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
 
 ## Transform how your organization operates with Claude
 

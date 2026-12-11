@@ -2,10 +2,10 @@
 
 In this guide, we share how leading organizations are using agents to transform their work today, and how Claude Cowork brings these capabilities to every team.
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Cowork
-- DateApril 30, 2026
-- Reading time3 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Cowork
+- Date April 30, 2026
+- Reading time 3 min
 - ShareCopy link
 
 Our September 2025 [Anthropic Economic Index](https://www.anthropic.com/research/anthropic-economic-index-september-2025-report) found that in the U.S., 40 percent of employees report using AI at work, up from 20 percent in 2023. While these are significant gains, a looming question remains: will AI produce lasting advantages or incremental gains that plateau within a quarter?
@@ -35,35 +35,35 @@ The companies getting the biggest returns from AI are being deliberate about how
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 7, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
 ### How Anthropic's engineers turn ideas into AI agents
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleNov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

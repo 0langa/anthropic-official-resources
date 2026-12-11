@@ -2,7 +2,7 @@
 
 # Introducing Claude Opus 4.6
 
-![Video: Introducing Claude Opus 4.6](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FdPn3GBI8lII%2Fsddefault.jpg&w=2560&q=75)
+![Video: Introducing Claude Opus 4.6](https://i.ytimg.com/vi/dPn3GBI8lII/sddefault.jpg)
 
 Published
 :   Feb 5, 2026
@@ -62,9 +62,9 @@ In [Claude Code](https://claude.com/product/claude-code), you can now assemble [
 
 We’ve made substantial upgrades to [Claude in Excel](https://claude.com/claude-in-excel), and we’re releasing [Claude in PowerPoint](https://claude.com/claude-in-powerpoint) in a research preview. This makes Claude much more capable for everyday work.
 
-![Video: Claude for everyday work](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2ForTd3grSYsQ%2Fsddefault.jpg&w=2560&q=75)
+![Video: Claude for everyday work](https://i.ytimg.com/vi/orTd3grSYsQ/sddefault.jpg)
 
-Claude Opus 4.6 is available today on [claude.ai](https://claude.ai/redirect/website.v1.314408c3-3eb1-45ce-ad70-96749fe08c92), our API, and all major cloud platforms. If you’re a developer, use `claude-opus-4-6` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview). Pricing remains the same at $5/$25 per million tokens; for full details, see our [pricing page](https://claude.com/pricing).
+Claude Opus 4.6 is available today on [claude.ai](https://claude.ai/redirect/website.v1.5526c09d-835e-40ce-9fa2-3613f38cd77a), our API, and all major cloud platforms. If you’re a developer, use `claude-opus-4-6` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview). Pricing remains the same at $5/$25 per million tokens; for full details, see our [pricing page](https://claude.com/pricing).
 
 We cover the model, our new product updates, our evaluations, and our extensive safety testing in depth below.
 

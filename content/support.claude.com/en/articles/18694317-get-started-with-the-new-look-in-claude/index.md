@@ -26,7 +26,7 @@ The sidebar includes:
 
 - **Library:** Find your chats and artifacts, organized by day. To find a chat in a project, open the project.
 
-- **Explore:** Find plugins, connectors, and skills, plus scheduled tasks and other features on your plan.
+- **Explore:** Find plugins, connectors, and skills, plus scheduled tasks and other features on your plan. You can also find artifacts people made with Claude and make your own versions. Learn more in **[Use Explore to find and make your own artifacts](https://support.claude.com/en/articles/18944521)**.
 
 ## Where features moved
 
@@ -49,7 +49,7 @@ Learn more about **[using artifacts](https://support.claude.com/en/articles/1715
 
 ## On iPhone and iPad
 
-If you have the new look, the side menu in Claude for iOS may show your pins and sections in the same order. Pinned connector apps don't appear there, and if you unpin an older project, you may need to unpin it on the web too. This requires iOS 26 or later and the latest version of the app, and it's rolling out gradually.
+If you have the new look, the side menu in Claude for iOS may show your pins and sections in the same order. Pinned connector apps don't appear there, and if you unpin an older project, you may need to unpin it on the web too. This requires the latest version of the app, and it's rolling out gradually.
 
 Projects you've added to a section appear with your pins, and apps don't appear in sections. Touch and hold an item to move it up, down, or into a section. Tap "View all" or "Show more" to see older chats.
 

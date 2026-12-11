@@ -31,7 +31,7 @@ It's worth being clear on the difference, because the two solve different proble
 
 A simple way to remember it: tools are about **what** Claude can do, while Skills are about **how** you want it done.
 
-![Side-by-side comparison of tools and Skills: tools connect to data, take actions, and run code — what Claude can do; Skills teach a procedure with just instructions, no code runs — how you want it done](https://academy.claude.com/assets/media/fd2be0ac3b94e987b89d3865962a16834bd580142870e7eda1c0b608800f5a3d.png)
+![Side-by-side comparison. Tools are what Claude can do: they connect to data, take actions, and run code. Skills are how you want it done: they teach a procedure, give Claude instructions, and can include scripts that Claude runs.](https://academy.claude.com/assets/v1/9920e549358c-dmnz72x6.png)
 
 One more thing worth knowing: Skills don't load fully into context on startup. Only the name and description load at first. When your agent decides a Skill is relevant, it then loads the full Skill into context. That keeps your context lean even when many Skills are available.
 
@@ -145,7 +145,7 @@ In a production app, this is how a team standardizes output across an entire fea
 - **Tools vs. Skills:** tools are about what Claude can do; Skills are about how you want it done.
 - **Skills load progressively.** Only the name and description load at startup; the full Skill loads into context when the agent decides to use it.
 - **Upload once** with `client.skills.create`, then **attach** with `container.skills` on any `messages.create` call — a list, so you can layer multiple Skills.
-- **Pair with code execution** when the Skill's procedure needs to do real work.
+- **Turn on code execution** in every request that attaches a Skill, because Skills run inside that tool's container.
 - Reach for a Skill when the **how** matters as much as the **what**.
 
 Was this helpful?

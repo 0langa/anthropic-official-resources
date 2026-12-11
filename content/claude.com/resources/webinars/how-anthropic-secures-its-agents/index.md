@@ -1,4 +1,4 @@
-Dec 9, 2026 — 10:00 – 11:00 AM PT
+Jan 20, 2027 — 11:00 AM – 12:00 PM PT
 
 # How Anthropic secures its agents
 
@@ -10,7 +10,7 @@ Register for the webinar
 
 Fill out the form below to reserve your seat.
 
-By submitting, you acknowledge the Anthropic [Privacy Policy](https://www.anthropic.com/legal/privacy).
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 
 ## What you’ll learn
 

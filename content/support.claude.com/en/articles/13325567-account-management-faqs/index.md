@@ -26,13 +26,13 @@ If you're interested in purchasing multiple Enterprise plans, you can **[reach o
 
 ## How do I view a list of all members on a team?
 
-Admins and Owners can view a list of all members on a team by navigating to **[Organization settings > Organization](https://claude.ai/admin-settings/organization)**.
+Admins and Owners can view a list of all members on a team by navigating to **[Organization settings > Members](https://claude.ai/admin-settings/members)**.
 
 ## How can I view or add allowed email domains?
 
 The email domain that was used to create your Team or Enterprise plan organization is the allowed email domain for your team members. After the account is created, Owners of organizations that are not using domain capture can add additional domains by following these steps:
 
-1. Navigate to **[Organization](https://claude.ai/admin-settings/organization)[settings > Identity and access](https://claude.ai/admin-settings/identity).**
+1. Navigate to **[Organization settings > Organization and access](https://claude.ai/admin-settings/organization)**.
 
 2. Click "Add or edit domains" under **Domains**.
 
@@ -42,8 +42,8 @@ The email domain that was used to create your Team or Enterprise plan organizati
 
 5. Click the "Save" button.
 
-Owners can remove domains by opening up the same modal and clicking the trash can icon to the right of the domain:
-
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2053873852/1cbccea3b7067e03205f2ff8546b/CleanShot+2026-02-11+at+11_16_07%402x.png?expires=1796748300&amp;signature=19ed23d6db4fb6447c7e73b11e506460dab63ae0bceb686f4fc4ee3766882ccf&amp;req=diAiFcF5nolaW%2FMW1HO4zUrhF%2B2fbQAZkeFUnrkrQZiZNTp3KHsG5oZURsb1%0AzRhURr7HEuulAJhZddU%3D%0A)
+Owners can remove domains by opening up the same modal and clicking the trash can icon to the right of the domain.
 
 While the account creator must use a business email address, you can add public domains like @gmail.com, @yahoo.com, and @hotmail.com as allowed domains for other members of your organization.
+
+​**Note:** After you save a domain, you may see "Not allowed" under **Discoverable** or "Unverified" next to it. "Not allowed" means people who use that domain can't find your organization through organization discovery. Neither label blocks email invites to people who use that domain.

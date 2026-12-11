@@ -10,6 +10,8 @@ Fill out the form below to watch on demand.
 
 By submitting, you agree to receive updates from Anthropic and Google Cloud, and you acknowledge the Anthropic [Privacy Policy](https://www.anthropic.com/legal/privacy) and Google [Privacy Policy](https://policies.google.com/privacy).
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/477c489b599ac51bea7c7a1d7bb0b0eeb8a0eaa2.jpg?w=128&h=128&fit=crop)

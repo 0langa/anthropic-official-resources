@@ -1,3 +1,11 @@
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+  endpoint: https://code.claude.com/docs/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
 > ## Documentation Index
 > Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
@@ -271,7 +279,7 @@ If you run into problems installing on Windows, check these common issues:
 >    ```powershell theme={null}
 >    Get-Command git | Select-Object Source
 >    ```
->    Look for the `Git\bin` folder in that path and use it instead.
+>    Set the `CLAUDE_CODE_GIT_BASH_PATH` environment variable to the `bin\bash.exe` file in the same Git folder. For `D:\Git\cmd\git.exe`, use `D:\Git\bin\bash.exe`.
 >
 > To make this permanent so you don't have to set it every time, see [configure Git Bash path](https://code.claude.com/docs/en/troubleshoot-install.md#claude-code-on-windows-requires-either-git-for-windows-for-bash-or-powershell).
 

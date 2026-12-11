@@ -1,0 +1,30 @@
+import{n as e,r as t}from"../../../../react-ml7fx0sn.js";var n=t();function r(t){let r={h2:"h2",img:"img",li:"li",p:"p",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",ul:"ul",...e(),...t.components},{Callout:i,Video:o}=r;return i||a("Callout",!0),o||a("Video",!0),(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(o,{youtubeId:"ym7NvIIyzDI",title:"Overview of Claude Models"}),`
+`,(0,n.jsx)(r.p,{children:"This lesson compares three Claude model families, each optimized for different priorities. All three models share Claude's core capabilities - they can handle text generation, coding, image analysis, and other tasks. The key difference is how they balance intelligence, speed, and cost. The examples in this course use Claude Haiku 4.5."}),`
+`,(0,n.jsx)(i,{type:"note",children:(0,n.jsx)(r.p,{children:"This page is newer than the video. Where they differ, follow the page."})}),`
+`,(0,n.jsxs)(r.table,{children:[(0,n.jsx)(r.thead,{children:(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.th,{children:"Model"}),(0,n.jsx)(r.th,{children:"Cost"}),(0,n.jsx)(r.th,{children:"Latency"}),(0,n.jsx)(r.th,{children:"Best used for"})]})}),(0,n.jsxs)(r.tbody,{children:[(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:"Claude Opus"}),(0,n.jsx)(r.td,{children:"High"}),(0,n.jsx)(r.td,{children:"Moderate"}),(0,n.jsx)(r.td,{children:"Most workloads, including software development, long-running tasks, multi-step planning, and advanced reasoning"})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:"Claude Sonnet"}),(0,n.jsx)(r.td,{children:"Medium"}),(0,n.jsx)(r.td,{children:"Fast"}),(0,n.jsx)(r.td,{children:"Well-scoped tasks in coding, writing and editing, data analysis, image analysis, and process automation"})]}),(0,n.jsxs)(r.tr,{children:[(0,n.jsx)(r.td,{children:"Claude Haiku"}),(0,n.jsx)(r.td,{children:"Low"}),(0,n.jsx)(r.td,{children:"Fastest"}),(0,n.jsx)(r.td,{children:"High-volume tasks, such as code completion, content moderation, data extraction, translation, and Q&A"})]})]})]}),`
+`,(0,n.jsx)(r.h2,{id:"claude-opus",children:"Claude Opus"}),`
+`,(0,n.jsx)(r.p,{children:"Opus delivers the highest level of intelligence of the three. It's designed for complex scenarios that require sophisticated reasoning and planning capabilities."}),`
+`,(0,n.jsx)(r.p,{children:"Opus excels at working independently on complex projects for extended periods. It can manage multi-step processes and navigate different requirements without much human intervention. The model supports reasoning, meaning it can provide quick responses for simple tasks or spend time thinking through more complex problems."}),`
+`,(0,n.jsx)(r.p,{children:"The trade-off is moderate latency and higher cost. You're paying more and waiting longer for that extra intelligence."}),`
+`,(0,n.jsx)(r.h2,{id:"claude-sonnet",children:"Claude Sonnet"}),`
+`,(0,n.jsx)(r.p,{children:"Sonnet offers a balanced combination of intelligence, speed, and cost that suits well-scoped tasks."}),`
+`,(0,n.jsx)(r.p,{children:"What makes Sonnet particularly valuable is its strong coding ability combined with fast text generation. Many developers appreciate its ability to make precise edits to complex codebases without breaking existing functionality."}),`
+`,(0,n.jsx)(r.h2,{id:"claude-haiku",children:"Claude Haiku"}),`
+`,(0,n.jsx)(r.p,{children:"Haiku is Claude's fastest model, built specifically for applications where response time is critical. It's optimized for speed and cost efficiency rather than maximum intelligence."}),`
+`,(0,n.jsx)(r.p,{children:"Haiku does support reasoning: Claude Haiku 4.5 can think through harder problems when you enable extended thinking with a token budget. Most newer Claude models can decide on their own how much reasoning a request needs, but Haiku 4.5 doesn't. In practice, it's ideal for user-facing applications that need real-time interactions, with extended thinking in reserve for the occasional harder task."}),`
+`,(0,n.jsx)(r.h2,{id:"choosing-the-right-model",children:"Choosing the Right Model"}),`
+`,(0,n.jsx)(r.p,{children:(0,n.jsx)(r.img,{src:"./6aad8c72323f.png",alt:"Claude Opus, Sonnet and Haiku placed along an arrow running from intelligence on the left to cost and speed on the right."})}),`
+`,(0,n.jsx)(r.p,{children:"Model selection comes down to understanding the trade-offs between intelligence and cost/speed. Here's how to decide:"}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:"Choose Opus"})," as your starting point for most workloads, or whenever intelligence is your top priority. If you have complex tasks requiring strong reasoning capabilities, you're choosing quality over speed and cost."]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:"Choose Haiku"})," when speed matters most. For real-time user interactions or high-volume processing where you need the fastest possible responses."]}),`
+`,(0,n.jsxs)(r.li,{children:[(0,n.jsx)(r.strong,{children:"Choose Sonnet"})," when you need balance. Well-scoped tasks benefit from Sonnet's combination of intelligence, speed, and reasonable cost."]}),`
+`]}),`
+`,(0,n.jsx)(r.h2,{id:"using-multiple-models",children:"Using Multiple Models"}),`
+`,(0,n.jsx)(r.p,{children:"Many teams don't stick to just one model. Instead, they use different models for different parts of the same application:"}),`
+`,(0,n.jsxs)(r.ul,{children:[`
+`,(0,n.jsx)(r.li,{children:"Haiku for user-facing interactions where speed is crucial"}),`
+`,(0,n.jsx)(r.li,{children:"Sonnet for well-scoped tasks in the business logic"}),`
+`,(0,n.jsx)(r.li,{children:"Opus for complex tasks requiring deeper reasoning"}),`
+`]}),`
+`,(0,n.jsx)(r.p,{children:"This approach lets you optimize each part of your application for its specific requirements while managing overall costs and performance."})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}function a(e,t){throw Error("Expected "+(t?"component":"object")+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}i.uses=["Callout","Video"];export{i as default};

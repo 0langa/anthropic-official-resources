@@ -1,6 +1,6 @@
 # API FAQ
 
-4 articles
+5 articles
 
 [Can I have a Claude account and a Console account?](https://support.claude.com/en/articles/8987223-can-i-have-a-claude-account-and-a-console-account)
 
@@ -9,3 +9,5 @@
 [What is the External Researcher Access Program?](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program)
 
 [How can I delete my Claude Console account?](https://support.claude.com/en/articles/10366376-how-can-i-delete-my-claude-console-account)
+
+[User profiles for platforms FAQ](https://support.claude.com/en/articles/18938226-user-profiles-for-platforms-faq)

@@ -10,6 +10,8 @@ Register for the webinar
 
 Fill out the form below to reserve your seat.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## What you’ll learn
 
 - What Claude Code is and how to hand it your first task: installing the CLI, pointing it at a real repo, running the agentic loop (read, plan, act, observe) on a live bug, and using plan mode to review the strategy before it executes.

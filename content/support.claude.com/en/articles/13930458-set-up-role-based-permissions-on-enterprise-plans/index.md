@@ -116,7 +116,7 @@ The **Permissions** tab lists each admin area: Identity & Access, Billing, Analy
 
 - **No access:** The member doesn't see this area in their organization settings.
 
-- **Can view:** View grants read-only access. The member sees the same pages and settings as someone who can manage that area, but every control is disabled or shown as read-only. Use this permission level for compliance reviewers, finance auditors, security teams, or anyone who needs to see the configuration without changing it.
+- **Can view:** View grants read-only access. The member sees the same pages and settings as someone who can manage that area, but every control is disabled or shown as read-only. Use this permission level for compliance reviewers, finance auditors, security teams, or anyone who needs to see the configuration without changing it. Analytics is an exception: It has no "Can manage" level, and "Can view" isn't read-only. Where surveys are available, the member can create, close, and delete surveys, and export responses with each respondent's email. Where smart reports are turned on, the member can also create, share, and delete them.
 
 - **Can manage:** Manage grants full read and write access to the area and includes view access.
 
@@ -156,7 +156,7 @@ The **Connectors** tab lists an **All connectors** row at the top, followed by e
 
 - **Always allow:** Every tool on the connector is available, and members can set their own approval to “Always allow.”
 
-- **Always ask:** Every tool is available, but members confirm each call. Scheduled tasks in the cloud may wait for approval or finish without tools on Always ask. Scheduled tasks on a member's computer, other than Claude Code routines, do the same once Claude Desktop is up to date.
+- **Always ask:** Every tool is available, but members confirm each call. This level adds no confirmation in Claude Code sessions in Claude Desktop that run locally or over SSH. Unless your organization-wide tool policy is also "Always ask," Claude Code's own permission mode and saved rules decide, so a tool can run without asking. Scheduled tasks in the cloud may wait for approval or finish without tools on Always ask. Scheduled tasks on a member's computer, other than Claude Code routines, do the same once Claude Desktop is up to date.
 
 - **Blocked:** The connector is hidden from members with this role.
 
@@ -328,11 +328,11 @@ For any feature you want to control per-group:
 
 Enabling a feature at the organization level doesn't mean everyone gets it—custom role permissions are already in place to control who can use it. Think of the organization-level toggle as making the feature "available for role-based assignment" rather than "on for everyone."
 
-**Note:** This includes the Design, Slides, and Docs settings in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. Users without the **Artifacts** capability can still open artifacts shared with them, comment on them, and change their data, up to Contributor access. They can't create, edit, publish, or share artifacts.
+**Note:** This includes the Design, Slides, Docs, and Organization artifacts in Explore settings in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. Users without the **Artifacts** capability can still open artifacts shared with them, comment on them, and change their data, up to Contributor access. They can't create, edit, publish, or share artifacts.
 
 ---
 
-## Step 10: Apply a group spend limit (usage-based orgs only)
+## Step 10: Apply a group spend limit (optional)
 
 To assign a per-user monthly spend limit to a group:
 
@@ -354,7 +354,7 @@ Note the following precedence rules:
 
 - Org-wide limits remain the hard ceiling.
 
-Membership changes take effect automatically—users inherit or lose limits as soon as their group membership changes. Relevant only for usage-based billing orgs.
+Membership changes take effect automatically—users inherit or lose limits as soon as their group membership changes. Group spend limits are available on usage-based Enterprise plans and on seat-based Enterprise plans with **[usage credits](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans)** turned on.
 
 ---
 
@@ -398,15 +398,15 @@ Role changes may take up to 15 minutes to take effect across the platform. Membe
 
 SCIM connects to your role-based capabilities through two mechanisms that work together.
 
-**Important:** Set these up in this order. Members in groups mapped to “Custom” have no permissions until their groups are assigned to custom roles.
+**Important:** Set these up in this order. Members in groups mapped to "Custom" have no permissions until their groups are assigned to custom roles.
 
 1. Save SCIM directory sync with **Enable group mappings** off and let the initial sync finish.
 
-2. In **[Organization settings > Groups](https://claude.ai/admin-settings/groups)**, click “Check for updates” and sync Groups only.
+2. In **[Organization settings > Groups](https://claude.ai/admin-settings/groups)**, click "Check for updates" and confirm the sync.
 
 3. Assign the synced groups to your custom roles, and to group spend limits if you use them.
 
-4. Turn on **Enable group mappings** and map the groups to “Custom.”
+4. Turn on **Enable group mappings** and map the groups to "Custom."
 
 ### IdP group-to-role mapping
 
@@ -424,7 +424,7 @@ This pulls your IdP groups into Claude so they can be assigned to custom roles.
 
 2. Click “Check for updates” in the **SCIM sync** section.
 
-3. When prompted to sync Groups, Members, or Both, select Groups only. Syncing Members can affect provisioning and member access.
+3. In the dialog that opens, review the preview, which shows changes to members but not groups. Then click "Sync." The sync covers both, so it can affect provisioning and member access.
 
 4. Your IdP groups appear as SCIM-sourced groups in the list.
 
@@ -464,7 +464,7 @@ If you enabled group mappings during setup and lost admin access, follow the rec
 
 ### Do I need to enable a feature at the organization level if I only want some members to have it?
 
-Yes. The organization-level toggle must be on for custom roles to control per-member access. If a feature is off at the organization level, no one can access it regardless of their role. Think of it as a main switch—custom roles control who gets access underneath it. This includes the Design, Slides, and Docs settings in **Organization settings > Artifacts**.
+Yes. The organization-level toggle must be on for custom roles to control per-member access. If a feature is off at the organization level, no one can access it regardless of their role. Think of it as a main switch—custom roles control who gets access underneath it. This includes the Design, Slides, Docs, and Organization artifacts in Explore settings in **Organization settings > Artifacts**.
 
 ### What happens if a member whose role is set to "Custom" isn't in any groups?
 
@@ -524,7 +524,7 @@ No. The organization-wide policy is the ceiling. A tool blocked there is blocked
 
 ### A member's role and the organization-wide policy are both set to "Always allow," but "Allow for all tasks" is grayed out in Cowork. Why?
 
-Cowork has a separate organization setting, **Allow "Always allow" for connector tools**, that gates write-capable connector tools. It's off by default. Until it's turned on, "Allow for all tasks" stays grayed out regardless of role grants and tool policies, and previously saved always-allow preferences aren't honored. Read-only tools are exempt only when the connector annotates them as read-only, which most custom connectors don't. For more information, see **[Connector tool approvals](https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans#h_1bd1fa754d).**
+Cowork has a separate organization setting, **Allow "Always allow" for connector tools**, that gates write-capable connector tools. It's off by default. Until it's turned on, "Allow for all tasks" stays grayed out regardless of role grants and tool policies, and previously saved always-allow preferences aren't honored, except in scheduled tasks. Read-only tools are exempt only when the connector annotates them as read-only, which most custom connectors don't. For more information, see **[Connector tool approvals](https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans#h_1bd1fa754d).**
 
 ### Can a role grant a tool that the organization-wide policy sets to “Always ask”?
 

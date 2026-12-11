@@ -30,7 +30,7 @@ Related articles
 
 [View more](https://www.anthropic.com/search?topic=threat-intelligence)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FEsCNkDrIGCw%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/EsCNkDrIGCw/sddefault.jpg)
 
 We’ve [developed](https://www.anthropic.com/news/building-safeguards-for-claude) sophisticated safety and security measures to prevent the misuse of our AI models. But cybercriminals and other malicious actors are actively attempting to find ways around them. Today, we’re releasing a report that details how.
 

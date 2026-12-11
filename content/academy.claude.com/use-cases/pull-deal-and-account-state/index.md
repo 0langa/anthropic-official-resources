@@ -175,3 +175,11 @@ Claude sees only the CRM data that the login your admin connected can see. If a 
 - [Pull deal and account state(opens in new tab)](https://claude.com/docs/claude-tag/users/use-cases/pull-deal-state): the Claude Tag docs page this use case is based on.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

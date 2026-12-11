@@ -30,6 +30,16 @@ Harbor Road's AI policy sets the rules. Claude helps Iris follow them.
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
+
+  Choosing between Claude Cowork or Chat
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)[Start Choosing between Claude Cowork or Chat](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
+
 
 ## Video transcript
 

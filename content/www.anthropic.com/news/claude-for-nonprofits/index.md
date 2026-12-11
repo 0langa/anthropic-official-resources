@@ -53,7 +53,7 @@ We’re now adding three open-source connectors to nonprofit tools, and we expec
 - **[Blackbaud](https://www.blackbaud.com/),** which provides CRM and fundraising tools for donor management, campaign tracking, and giving optimization; and
 - **[Candid](https://candid.org/),** which provides data on nonprofits and funders for the discovery of organizations, grants, and philanthropic opportunities.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FptDCEHol0bA%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/ptDCEHol0bA/sddefault.jpg)
 
 This video shows how Claude uses the Benevity Connector to discover key information and search for specific nonprofits.
 

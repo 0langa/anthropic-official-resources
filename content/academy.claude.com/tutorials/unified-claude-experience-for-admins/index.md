@@ -105,7 +105,7 @@ The Compliance API, the Analytics API, including its cost and usage endpoints, a
 
 On Team plans, conversations are kept until the member deletes them. Custom data retention is on Enterprise plans.
 
-**Important exceptions.** Not yet available for organizations using zero data retention for Claude Code, the HIPAA-ready configuration, or customer-managed encryption keys. These organizations stay on their current configuration. Admins can restrict Claude's mobile apps for the whole organization in `Organization settings > Capabilities`, or for specific custom roles in `Organization settings > Roles`. This doesn't cover Claude in a phone's browser.
+**Important exceptions.** Not yet available for organizations using zero data retention for Claude Code, the HIPAA-ready configuration, or customer-managed encryption keys. These organizations stay on their current configuration. Admins can restrict Claude's mobile apps for the whole organization in `Organization settings > Capabilities`, or for specific custom roles in `Organization settings > Roles`. The restriction also covers Claude in mobile browsers. Some mobile browsers can't be detected and aren't blocked.
 
 ## Learn more[](https://academy.claude.com/tutorials/unified-claude-experience-for-admins)
 
@@ -114,3 +114,13 @@ On Team plans, conversations are kept until the member deletes them. Custom data
 - [Unified Claude security best practices (Trust Center)(opens in new tab)](https://trust.anthropic.com/resources?s=3puokpm2aa1nn24nbcp0l&name=unified-claude-security-best-practices)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-f8wvf37o.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ne65vz3t.png)
+
+  Unified Claude: end-user rollout kit
+
+  ·Tutorial·8 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-enterprise-end-user-rollout-kit)[Start Unified Claude: end-user rollout kit](https://academy.claude.com/tutorials/claude-enterprise-end-user-rollout-kit)

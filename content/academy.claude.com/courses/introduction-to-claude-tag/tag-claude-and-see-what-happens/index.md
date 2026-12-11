@@ -152,7 +152,7 @@ ClaudeDone. Support stays on the 20th; the plan and their ticket are updated.
 
 ## What Claude Tag can do, with and without tools[](https://academy.claude.com/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens)
 
-Claude Tag does more than reply in the thread. It can take action directly in [your team's tools(opens in new tab)](https://claude.com/docs/claude-tag/concepts/glossary) and in [your own(opens in new tab)](https://claude.ai/customize/connectors) (lessons [2(opens in new tab)](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-dm) and [3(opens in new tab)](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)). And even with no tools connected, Claude can already do useful work wherever it has been added:
+Claude Tag does more than reply in the thread. It can take action directly in [your team's tools(opens in new tab)](https://claude.com/docs/claude-tag/concepts/glossary) and in [your own(opens in new tab)](https://claude.ai/customize/connectors/yours) (lessons [2(opens in new tab)](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-dm) and [3(opens in new tab)](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)). And even with no tools connected, Claude can already do useful work wherever it has been added:
 
 Reference list: what Claude can already do wherever it is added, before tools are connected. It reads the channel and shared files, searches the workspace's other public channels and the web, and builds charts, documents, and pages that the channel can open at one link.
 

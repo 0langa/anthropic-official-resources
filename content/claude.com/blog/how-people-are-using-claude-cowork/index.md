@@ -2,10 +2,10 @@
 
 In a sample of Claude Cowork sessions, we found that roughly half of all usage comprises “the work around the work”—tasks that are part of a broad swath of jobs, but are rarely a person’s core responsibility.
 
-- Category[Perspectives](https://claude.com/resources/perspectives), [Insights](https://claude.com/resources/insights)
-- ProductClaude Cowork
-- DateJuly 7, 2026
-- Reading time9 min
+- Category [Perspectives](https://claude.com/resources/perspectives), [Insights](https://claude.com/resources/insights)
+- Product Claude Cowork
+- Date July 7, 2026
+- Reading time 9 min
 - ShareCopy link
 
 When we released [Claude Code](https://claude.com/product/claude-code) in 2025, we were surprised at how many non-technical users started playing around with it. People who had never opened the terminal before were using it to create agents that organized folders, deduplicated files, and wrote spreadsheet formulas.
@@ -72,7 +72,15 @@ The sample is collected at a capped rate—a fixed maximum number of sessions pe
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 3, 2026
+[Article Dec 9, 2026
+
+### The political economy of multi-agent governance
+
+Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/multi-agent-governance)[Article Dec 3, 2026
 
 ### Containing AI agents with honeytokens
 
@@ -80,13 +88,13 @@ We show how honeytokens, combined with inference hooks, can detect and stop agen
 
 Claude Enterprise
 
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleDec 3, 2026
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[Article Dec 3, 2026
 
 ### Understanding the business value of Claude Code
 
 We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
 
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[ArticleNov 25, 2026
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -94,13 +102,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

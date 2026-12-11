@@ -12,6 +12,8 @@ Register for the webinar
 
 Fill out the form below to watch on demand.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/c43269d11b1c1b6711fb6843bb99b138a6395117.png?w=128&h=128&fit=crop)

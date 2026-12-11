@@ -20,11 +20,11 @@ Topics
 
 Related articles
 
-- Alignment
+- Announcements
 
-  Oct 23, 2026
+  Dec 10, 2026
 
-  [An alignment assessment of the UK AISI cybertesting incident](https://www.anthropic.com/research/alignment-assessment-ukaisi)
+  [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
 
 [View more](https://www.anthropic.com/search?topic=alignment)
 

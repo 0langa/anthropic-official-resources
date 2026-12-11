@@ -66,9 +66,8 @@ Computer use runs in an isolated environment for security. The typical setup inv
 - A Docker container running a desktop environment
 - A browser instance that Claude can control
 - A chat interface where you give Claude instructions
-- Complete isolation from your main system
 
-This isolation is crucial because it means Claude can interact with applications and websites without any risk to your personal data or system security.
+The container lowers the risk to your data and system, but some risk remains. Claude sometimes follows instructions it finds in a webpage or image, so keep sensitive data out of the container. Read the [security considerations(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) before you start.
 
 ## Best Practices for Computer Use[](https://academy.claude.com/courses/claude-with-amazon-bedrock/computer-use)
 

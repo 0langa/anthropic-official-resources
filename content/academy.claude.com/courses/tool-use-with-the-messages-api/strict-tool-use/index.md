@@ -208,7 +208,9 @@ Was this helpful?
 
 # Strict tool use: Stop rejecting your own calls
 
-If your backend ever rejected a tool call the model itself produced, well, this is the fix. With strict: true on a tool, the API constrains sampling to your schema's grammar, so Claude cannot emit invalid input. Not "usually valid," just simply cannot. A string where an integer belongs is no longer in the space of things that the model can produce. The schema needs additionalProperties: false, and the cleanest way to keep the API and your backend agreeing is to generate the schema from the same source of truth that your validator uses.
+Correction: The video says strict tool input can never be invalid. It can still fail to match the schema in three cases. The words in brackets correct what the video says.
+
+If your backend ever rejected a tool call the model itself produced, well, this is the fix. With strict: true on a tool, the API constrains sampling to your schema's grammar, so Claude cannot emit invalid input. Not "usually valid," just simply cannot. [The exceptions are a refusal, a response cut off at max_tokens, and an enum or const string in different capitalization.] A string where an integer belongs is no longer in the space of things that the model can produce. The schema needs additionalProperties: false, and the cleanest way to keep the API and your backend agreeing is to generate the schema from the same source of truth that your validator uses.
 
 So this could be Pydantic in Python, Zod in TypeScript, etc. Structured outputs are generally available, so the standard path needs no beta header. A schema and a backend that drifts apart is exactly what you'll see in a minute.
 
@@ -222,7 +224,7 @@ So you can see right here "PE 46196" with the space right there. You have just t
 
 Okay, we have strict: true right here. And we can see that the license number here can be null. All right, so we have the same 100 requests, but this time with strict: true right here. Let's try it.
 
-And you can see right here that we got zero rejections. That's what grammar constraint means. Strict controls the shape, not the truth. So 28 requests had no license right here. And you can see that all 28 came back null. So none were invented. So that's the whole trick. The API now guarantees the shape of every single call. And the only thing that your validator still checks is the business rules.
+And you can see right here that we got zero rejections. That's what grammar constraint means. Strict controls the shape, not the truth. So 28 requests had no license right here. And you can see that all 28 came back null. So none were invented. So that's the whole trick. The API now guarantees the shape of every single call [outside those exceptions]. And the only thing that your validator still checks is the business rules [and those exceptions].
 
 Now, four things to know before you ship this. Compiled grammars sit on their own cache, separate from message content for about a day. So keep sensitive data like PHI out of property names, enums, and regex patterns. Numeric bounds like minimum and maximum aren't part of the grammar, so write them into the description yourself. That's why this schema stays simple and why you still validate client-side. Schema limits interact across tools. Four strict tools with six optional parameters each hits the 24-parameter ceiling even though no single tool looks complex.
 

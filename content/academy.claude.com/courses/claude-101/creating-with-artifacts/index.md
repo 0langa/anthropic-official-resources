@@ -76,10 +76,10 @@ Fixing a typo or nudging a logo yourself means you don't have to describe the ch
 
 ## Sharing your work[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
 
-Your artifacts are private until you share them. For designs, decks, and docs, add people by name or email and choose what each person can do — view, comment, or edit (docs offer view and edit) — or share a link with everyone in your organization. Anyone you share with needs a Claude account to open the artifact.
+Your artifacts are private until you share them. For designs, decks, and docs, add people by name or email and choose what each person can do — view, comment, or edit (docs offer view and edit) — or share a link with everyone in your organization. People you add and people in your organization need a Claude account to open the artifact. Most artifacts shared with anyone who has the link open without one.
 
 - **On Pro and Max plans**, you choose between keeping an artifact to yourself or sharing it with anyone who has the link. Only the artifact is shared — your conversation stays private.
-- **On Team and Enterprise plans**, links stay inside your organization by default. Sharing outside the organization ("anyone with the link") is available only after an Owner or Primary Owner turns on External sharing in Organization settings > Artifacts.
+- **On Team and Enterprise plans**, your admin decides whether you can share outside the organization, by link or by email invitation. Either one may already be on, so check who has access in **Share** before you send a link.
 
 When the work needs to leave Claude, export it. Artifacts export to files that match what you've made: a deck to .pptx, Google Slides, or .pdf, a design to .pptx, .pdf, or .html, a doc to Google Docs or .docx.
 
@@ -106,5 +106,14 @@ Before moving on, consider:
 ## What's next[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
 
 In the next lesson, you'll learn about Skills — reusable instruction sets that teach Claude specialized workflows.
+
+To do more with artifacts, try one of these tutorials:
+
+- **An overview of what you can make:** [Collaborate with your team in Claude artifacts(opens in new tab)](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts)
+- **A short video on editing together:** [Collaborate on artifacts in Claude(opens in new tab)](https://academy.claude.com/tutorials/collaborate-on-artifacts-in-claude)
+- **Decks:** [Making slides and presentations with Claude(opens in new tab)](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
+- **Prototypes:** [Using Claude for prototypes and UX(opens in new tab)](https://academy.claude.com/tutorials/using-claude-design-for-prototypes-and-ux)
+- **Decks and designs that match your brand:** [Setting up a design system in Claude(opens in new tab)](https://academy.claude.com/tutorials/create-a-design-system-with-claude)
+- **Quizzes, planners, and other tools:** [Build and share tools in Claude with custom artifacts(opens in new tab)](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)
 
 Was this helpful?

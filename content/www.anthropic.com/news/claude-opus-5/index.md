@@ -80,11 +80,11 @@ Finally, Opus 5 is capable of producing much stronger visual outputs:
 
 Wind tunnelCell artifact
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F4WQd-8d5j4k%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/4WQd-8d5j4k/maxresdefault.jpg)
 
 Opus 5 visualized the flow of air over aerodynamic (and non-aerodynamic) objects. Try different settings in the wind tunnel [here](https://assets.claude.ai/brand/artifacts/blog/opus/5-aeolus-demo.html).
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F2eiKnt9Hi6I%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/2eiKnt9Hi6I/maxresdefault.jpg)
 
 Opus 5 built a simplified, interactive illustration of a cell. Explore its elements [here](https://assets.claude.ai/brand/artifacts/blog/opus/5-sectio-demo.html).
 
@@ -320,7 +320,7 @@ Claude Opus 5’s safeguards are designed to allow beneficial uses of the model 
 
 *Cybersecurity.* Opus 5’s cyber classifiers are proportionally less restrictive than those on Fable 5. They allow Opus 5 to find vulnerabilities in source code, but block “binary-based” vulnerability scanning (a method more likely to be associated with malicious actors), penetration testing, and exploit generation.
 
-Based on our testing, we expect the classifiers to intervene around 85% less often than they do for Fable 5. In [Claude.ai](http://claude.ai/redirect/website.v1.cc9d5c48-7e8e-4f72-8b76-6e71b8e4195c), Claude Code, and Claude Cowork, any flagged requests will fall back to Opus 4.8 by default. Fallbacks to Opus 4.8 can also be enabled on the API.
+Based on our testing, we expect the classifiers to intervene around 85% less often than they do for Fable 5. In [Claude.ai](http://claude.ai/redirect/website.v1.26187a01-85e3-4d8b-8934-c97ebb244f86), Claude Code, and Claude Cowork, any flagged requests will fall back to Opus 4.8 by default. Fallbacks to Opus 4.8 can also be enabled on the API.
 
 Our [Cyber Verification Program](https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet) (CVP) facilitates cybersecurity work that would otherwise be impeded by the model’s safeguards. Enterprises and researchers who are already part of the CVP have immediate access to a version of Opus 5 with fewer security restrictions.
 
@@ -348,13 +348,13 @@ For more guidance on how to get the best out of Opus 5, see our [prompting guide
 
 ## Frontier-Bench v0.1
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F4WQd-8d5j4k%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/4WQd-8d5j4k/sddefault.jpg)
 
 Opus 5 visualized the flow of air over aerodynamic (and non-aerodynamic) objects. Try different settings in the wind tunnel [here](https://assets.claude.ai/brand/artifacts/blog/opus/5-aeolus-demo.html).
 
 
 ## Cell artifact
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F2eiKnt9Hi6I%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/2eiKnt9Hi6I/sddefault.jpg)
 
 Opus 5 built a simplified, interactive illustration of a cell. Explore its elements [here](https://assets.claude.ai/brand/artifacts/blog/opus/5-sectio-demo.html).

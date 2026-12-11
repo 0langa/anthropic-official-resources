@@ -47,7 +47,7 @@ To check your fix before you push, run `/code-review` in your own terminal. That
 
 When the job goes beyond review, use the action, `anthropics/claude-code-action@v1`. Run `/install-github-app` in Claude Code, which needs admin rights on the repo. It walks you through installing the GitHub app and saving your Anthropic API key as a repo secret. It can also add workflow files on a new branch, which turn on once you create and merge that pull request.
 
-**The `prompt` input decides when Claude runs.** Without one, the action waits for someone to mention `@claude`. With one, Claude runs as soon as the event fires. The next two workflows show one of each.
+**The `prompt` input decides when Claude runs.** Without one, the action waits for someone to mention `@claude`. With one, Claude runs as soon as the event fires. That event can be a schedule, which you set in the workflow's `on` block.
 
 ## Respond to @claude[](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
 
@@ -84,48 +84,17 @@ jobs:
 
 Suppose someone comments `@claude implement the spec in the linked GitHub issue` on a pull request. The action picks it up, and Claude pushes commits and comments with what it did.
 
-## Run on a schedule[](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
-
-This workflow has a `prompt`, so it runs on its own at 9:00 UTC every day. The `workflow_dispatch` line also lets you start it by hand from the Actions tab. The prompt names the repo, because this job has no checkout step:
-
-yaml
-
-```
-name: Daily report
-on:
-  schedule:
-    - cron: "0 9 * * *"
-  workflow_dispatch:
-jobs:
-  report:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      issues: read
-      id-token: write
-    steps:
-      - uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          prompt: "Generate a summary of yesterday's commits and open issues in ${{ github.repository }}"
-          claude_args: |
-            --permission-mode dontAsk
-            --allowedTools "mcp__github__list_commits,mcp__github__list_issues"
-```
-
-**A scheduled run doesn't post a comment on its own.** You read the result in the run's log, in the Actions tab.
-
 ## Limit what a run can do[](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
 
 No one is at the keyboard during a run, so **give each job only what it needs.** The `claude_args` input passes CLI arguments straight to Claude Code, and three of them set the limits:
 
 - `--max-turns` caps the agent loop, so it can't run forever. A run that goes over the cap fails. So leave room, because even a small `@claude` code change can take more than five turns.
-- `--allowedTools` lists the tools Claude can use without asking. For a report, list only read-only tools.
-- `--permission-mode dontAsk` denies anything else that needs approval. Use it on a job like the report, because it would also deny file edits you haven't listed. Without it, the action defaults to auto mode, where a safety review can let unlisted tools through.
+- `--allowedTools` lists the tools Claude can use without asking. For a job with a `prompt`, start with read-only tools. Then add only what the job needs, such as a tool to post its result.
+- `--permission-mode dontAsk` denies anything else that needs approval. That includes file edits you haven't listed. So use this mode on a job with a `prompt`, once your tool list is complete. Without it, the action defaults to auto mode, where a safety review can let unlisted tools through.
 
 ## Adapt it to your setup[](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
 
-Both workflows sign in with an API key and act as the Claude GitHub app. **If your setup differs, start from these inputs:**
+The `@claude` workflow signs in with an API key and acts as the Claude GitHub app. **If your setup differs, start from these inputs:**
 
 <table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">If you want to</th><th class="border-b border-strong p-sm text-left font-medium">Use</th></tr></thead><tbody><tr><td class="border-b p-sm">Sign in with a Claude subscription</td><td class="border-b p-sm"><code class="cds-inline-code">claude_code_oauth_token</code></td></tr><tr><td class="border-b p-sm">Store no secret</td><td class="border-b p-sm">Workload identity federation, set up through a Claude Console service account</td></tr><tr><td class="border-b p-sm">Run on Amazon Bedrock</td><td class="border-b p-sm"><code class="cds-inline-code">use_bedrock: "true"</code></td></tr><tr><td class="border-b p-sm">Run on Google Cloud's Agent Platform</td><td class="border-b p-sm"><code class="cds-inline-code">use_vertex: "true"</code></td></tr><tr><td class="border-b p-sm">Run on Microsoft Foundry</td><td class="border-b p-sm"><code class="cds-inline-code">use_foundry: "true"</code></td></tr><tr><td class="border-b p-sm">Act as something other than the app</td><td class="border-b p-sm"><code class="cds-inline-code">github_token</code></td></tr><tr><td class="border-b p-sm">Listen for a different phrase</td><td class="border-b p-sm"><code class="cds-inline-code">trigger_phrase</code></td></tr></tbody></table>
 

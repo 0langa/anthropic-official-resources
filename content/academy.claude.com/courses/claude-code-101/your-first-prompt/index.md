@@ -22,7 +22,7 @@ things easier.
 
 ## Choosing a Permission Mode[](https://academy.claude.com/courses/claude-code-101/your-first-prompt)
 
-You can choose how much oversight to keep while Claude works. Press `Shift + Tab` to cycle between modes.
+You can choose how much oversight to keep while Claude works. Terminal sessions [start in auto mode(opens in new tab)](https://code.claude.com/docs/en/permission-modes) by default. Press `Shift + Tab` to cycle between modes.
 
 - **Manual mode:** Claude asks permission before it edits a file or runs a command, apart from a built-in set of read-only commands like `ls` and `git status`.
 - **Accept edits mode:** File edits and common filesystem commands like `mkdir`, `mv`, and `rm` are automatically approved, but other commands ask as they do in manual mode.

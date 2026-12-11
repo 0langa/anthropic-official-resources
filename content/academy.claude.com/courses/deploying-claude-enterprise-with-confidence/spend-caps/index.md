@@ -92,6 +92,7 @@ When you’ve made the call, you’ll set the ceiling, group caps, and any overr
 - **[Manage groups and group spend limits on Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans)**: setting a cap on a group, and where that cap sits.
 - **[Manage usage credits for Team and seat-based Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans)**: the organization-wide credit pool your caps draw against if you prepay credits.
 - **[How usage and length limits work(opens in new tab)](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)**: the model- and plan-level limits that sit under any cap you set.
+- **[Ask your account advisor(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.spend_limits&source=academy)**: help with setting your limits from the AI assistant in your organization settings, if your organization has it.
 
 ## Lesson activity[](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/spend-caps)
 

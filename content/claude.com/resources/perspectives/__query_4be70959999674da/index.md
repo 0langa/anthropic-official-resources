@@ -8,7 +8,7 @@ Unsubscribe at any time.
 
 Ideas and points of view on where AI is headed, from builders and leaders thinking through what comes next.
 
-[ArticleApr 29, 2026
+[Article Apr 29, 2026
 
 ### Product development in the agentic era
 
@@ -16,7 +16,7 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
-[Video9 min watch
+[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -24,7 +24,7 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[ArticleNov 23, 2026
+[Article Nov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -32,7 +32,7 @@ Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on ado
 
 Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
 
-[Video3 min watch
+[Video 3 min watch
 
 ### A season on the farm with AI
 
@@ -40,7 +40,7 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video15 min watch
+[Video 15 min watch
 
 ### How Salesforce uses Claude Code
 
@@ -50,7 +50,7 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[ArticleApr 29, 2026
+[Article Apr 29, 2026
 
 ### Product development in the agentic era
 
@@ -64,7 +64,7 @@ Advanced filters
 
 Showing 12 of 69 resources
 
-[ArticleMar 25, 2026
+[Article Mar 25, 2026
 
 ### How we built Claude Code auto mode: a safer way to skip permissions
 
@@ -72,7 +72,7 @@ Claude Code users approve 93% of permission prompts. We built classifiers to aut
 
 Claude Code
 
-(opens in new tab)](https://www.anthropic.com/engineering/claude-code-auto-mode)[ArticleMar 24, 2026
+(opens in new tab)](https://www.anthropic.com/engineering/claude-code-auto-mode)[Article Mar 24, 2026
 
 ### Harness design for long-running application development
 
@@ -80,7 +80,7 @@ Harness design is key to performance at the frontier of agentic coding. Here's h
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/engineering/harness-design-long-running-apps)[WebinarOn demand
+(opens in new tab)](https://www.anthropic.com/engineering/harness-design-long-running-apps)[Webinar On demand
 
 ### From 0 to 1: How Zingage Built AI-Powered Home Care on Claude
 
@@ -88,13 +88,13 @@ Victor Hunt, Co-founder and CEO, built Zingage from a personal mission into an A
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/034e5271-8c4f-41f6-947d-0d3b18878425)[ArticleFeb 23, 2026
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/034e5271-8c4f-41f6-947d-0d3b18878425)[Article Feb 23, 2026
 
 ### COBOL Modernization with AI: Breaking the Cost Barrier
 
 Legacy code modernization stalled for years because understanding legacy code cost more than rewriting it. AI flips that equation.
 
-Claude Code](https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization)[WebinarOn demand
+Claude Code](https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization)[Webinar On demand
 
 ### Building Products on Claude Opus 4.6 — A Customer Success Story with Shortcut and Hex
 
@@ -102,17 +102,17 @@ See what's possible when world-class product teams build on Claude Opus 4.6. Opu
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/fd2a6fdb-4744-479d-838a-4c1665f9da7f)[ArticleFeb 9, 2026
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/fd2a6fdb-4744-479d-838a-4c1665f9da7f)[Article Feb 9, 2026
 
 ### Behind the model launch: What customers discovered testing Claude Opus 4.6 early
 
-Inside the tight window between pre-production access and public launch, when customers race to test what a new Claude model can really do.](https://claude.com/resources/articles/behind-model-launch-what-customers-discovered-testing-claude-opus-4-6-early)[ArticleJan 28, 2026
+Inside the tight window between pre-production access and public launch, when customers race to test what a new Claude model can really do.](https://claude.com/resources/articles/behind-model-launch-what-customers-discovered-testing-claude-opus-4-6-early)[Article Jan 28, 2026
 
 ### How leading retailers are turning AI pilots into enterprise-wide transformation
 
 Most enterprise AI initiatives start strong and stall fast. Our new guide documents what the organizations pulling ahead are doing differently.
 
-Claude Enterprise](https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation)[ArticleJan 9, 2026
+Claude Enterprise](https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation)[Article Jan 9, 2026
 
 ### Demystifying evals for AI agents
 
@@ -120,25 +120,25 @@ The capabilities that make agents useful also make them difficult to evaluate. T
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)[WebinarOn demand
+(opens in new tab)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)[Webinar On demand
 
 ### Building with Claude Code: Inside Notion's AI development workflow
 
 This webinar showcases Notion's partnership with Anthropic in shaping the future of AI-assisted development. We'll explore three…
 
-Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)[WebinarOn demand
+Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)[Webinar On demand
 
 ### Building with MCP and Claude Code: Sentry's 0 to 1 Story
 
 Discover how leading organizations are transforming their workflows with Model Context Protocol (MCP) and Claude Code. Join…
 
-MCPClaude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[ArticleDec 1, 2025
+MCP Claude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[Article Dec 1, 2025
 
 ### What are the key benefits of transitioning to agentic coding for software development?
 
 Agentic coding transforms how developers work—instead of suggesting code snippets, AI agents like Claude Code execute entire tasks autonomously. Discover the key benefits driving this shift and how to get started using Claude Code.
 
-Claude Code](https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding)[WebinarOn demand
+Claude Code](https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding)[Webinar On demand
 
 ### Scaling AI Agent Development at Netflix: Production Insights with Claude Sonnet 4.5
 

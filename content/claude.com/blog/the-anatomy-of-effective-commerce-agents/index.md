@@ -2,12 +2,14 @@
 
 The architecture, latency & cost techniques, and eval practices for agents that make it easier to buy and sell online.
 
-- Category[Best practices](https://claude.com/resources/best-practices), [Perspectives](https://claude.com/resources/perspectives)
-- ProductClaude Platform
-- AuthorsAli Shazal, Matthew Koen
-- DateSeptember 2, 2026
-- Reading time36 min
+- Category [Best practices](https://claude.com/resources/best-practices), [Perspectives](https://claude.com/resources/perspectives)
+- Product Claude Platform
+- Authors Ali Shazal, Matthew Koen
+- Date September 2, 2026
+- Reading time 37 min
 - ShareCopy link
+
+Agentic commerce involves an AI agent assisting with the transaction from both the buyer and seller side, including searching, comparing, and assembling the order, as well as executing some store operations. Commerce agents are the systems that make it work.
 
 Over the past year, we've worked with teams across the commerce industry — retailers, marketplaces, travel, entertainment, and telecom providers — to build commerce agents using Claude.
 
@@ -21,9 +23,9 @@ We've also provided a **blueprint** to help build commerce agents on Claude. It 
 
 [anthropics/commerce-agents](https://github.com/anthropics/commerce-agents)
 
-## 01 The architecture
+## 01 Commerce agent architecture
 
-One model in a standard agent loop, with skills for the long tail and tools that call the systems you already run. You decide this once.
+An effective commerce agent is one model in a standard agent loop, with skills for the long tail of tasks and tools that call the commerce systems you already run.
 
 ### **What is a commerce agent?**
 
@@ -33,7 +35,9 @@ Some agents face consumers: they search, compare, substitute, and assemble the o
 
 ![](https://assets.claude.com/47781bb901a117a56bcb301ad769a405a42dba62.png)
 
-The core architecture is a model in a [standard agent loop](https://www.anthropic.com/engineering/building-effective-agents): reasoning about a goal, exploring context, taking actions through tools, learning procedures through skills, asking clarifying questions, and observing the results until the goal is accomplished.
+### **How does agentic commerce work?**
+
+Agentic commerce works through an [agent loop](https://www.anthropic.com/research/building-effective-agents): the agent takes a goal, explores the catalog and the shopper's context, acts through tools that call the store's existing systems, asks when something is unclear, and stops at a step a person or policy approves.
 
 There is no intent router in front of it that segments the conversation and no set of domain specific agents behind it.
 
@@ -85,7 +89,7 @@ The merchant agent splits the same way, with performance-insights, catalog-listi
 
 ### **Engineering agent tooling**
 
-Our post on [writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) covers tool design in general. Two points have mattered most in commerce:
+Commerce agent tools should call the systems you already run, and return only the fields the model reasons with. Our post on [writing effective tools for agents](https://www.anthropic.com/research/writing-tools-for-agents) covers tool design in general. Two points have mattered most in commerce:
 
 **Build agent tools on top of your core systems and logic.**
 
@@ -131,7 +135,7 @@ For that to work, the arguments have to reflect the rendered layout, so structur
 
 ## 02 Making it fast and affordable
 
-Attack latency on two fronts, end-to-end and perceived, and let caching carry the cost. None of it should spend intelligence to get there.
+A commerce agent becomes fast and affordable when you cut end-to-end and perceived latency through engineering and let prompt caching carry the cost, without trading away intelligence.
 
 Latency matters in commerce, and consumer surfaces are the least forgiving. However, on agentic surfaces, what we have consistently seen move metrics like retention, engagement, and cart size is the quality of the outcome.
 
@@ -175,7 +179,7 @@ The two panels above run the same agent with the same tools and prompt; only the
 
 ### **Prompt caching**
 
-Prompt caching is your largest cost reduction candidate and commerce traffic is well-suited for it. Cached input token reads cost a tenth of fresh ones, and while cache-writes carry a premium of roughly 1.25x, a cached prefix pays for itself on its second use. In customer facing applications where volume is large, you have a unique opportunity to hit very high cache levels using the cheapest, default 5 minute cache expiration.
+[Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) is your largest cost reduction candidate and commerce traffic is well-suited for it. Cached input token reads cost a tenth of fresh ones, and while cache-writes carry a premium of roughly 1.25x, a cached prefix pays for itself on its second use. In customer facing applications where volume is large, you have a unique opportunity to hit very high cache levels using the cheapest, default 5 minute cache expiration.
 
 The best commerce deployments we've seen run at 90–99% cache hit rates, and that is the range to design for from the start. Our experience has shown cached token reads are also around 1.5 to 2x faster at ~100k tokens, with relatively linear scaling the more tokens there are.
 
@@ -198,14 +202,14 @@ Second, roll your breakpoints forward in each turn: a request allows a limited n
 [Model size and the effort setting](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code) are the same tradeoff – intelligence against latency and cost – and you should choose both by measurement:
 
 1. **Pick your metric and your floor.** Pick the quality metrics your business runs on (task completion, answer relevance, grounded accuracy), the eval score you won't go below, and your p50 and p99 latency and cost budgets.
-2. **Sweep.** Run your entire eval suite across *every* model and effort level you'd consider. We recommend starting at Opus for merchant agents, whose tasks are analysis-heavy, and Sonnet for consumer agents, where latency weighs more. If you have production traffic, weigh the results by your real query mix. Then let the numbers decide. Sometimes Opus 5's lift on cart-driving tasks justifies the cost difference over Sonnet, and sometimes it doesn't.**‍**
+2. **Sweep.** Run your entire eval suite across *every* model and effort level you'd consider. We recommend starting at Opus for merchant agents, whose tasks are analysis-heavy, and Sonnet for consumer agents, where latency weighs more. If you have production traffic, weigh the results by your real query mix. Then let the numbers decide. Sometimes Claude Opus' lift on cart-driving tasks justifies the cost difference over Sonnet, and sometimes it doesn't.**‍**
 3. **Read the results carefully.** Two things regularly surprise teams. The first is that a prompt is tuned to a model, so a sweep run with one prompt may underperform other models that it wasn't written for. A smaller model usually needs instructions the current model infers on its own, and a larger one will follow instructions to the letter that the smaller one was ignoring. A few rounds of iteration on each candidate's failing cases is a cheap step before ruling any of them out. The second is that a more intelligent configuration sometimes wins on latency (most commonly on p90 and p99) despite slower tokens, because it plans its tool calls better and needs fewer rounds on the most complex requests.
 
 Measure cost per completed task rather than per model call, since a cheaper model that needs more turns, or fails more often, is not cheaper. When the result is close, and the cost fits your per-task economics and latency, choose intelligence. Quality is what drives adoption and retention, and allows for room to build for the next 6 months as models become better.
 
 ## 03 Running it in production
 
-Memory, safety, evals, and scaling the work across an organization: what gets an agent through production and keeps it there.
+Running a commerce agent in production takes four things beyond the architecture: memory, safety enforced in code, evals, and a way to ship across many teams.
 
 Lastly, we talk about what gets an agent through production: memory, safety, evals, and scaling the work across an organization.
 
@@ -252,7 +256,9 @@ Since memory is per-user context, all of it goes in the session segment, below t
 
 ### **Safety: enforcement lives in the harness**
 
-The prompt is where safe behavior starts, but in commerce it can't be where safety is enforced. The failures are financial and often irreversible, and a prompt rule is one injection or one bad sample away from being skipped. Every rule below is enforced in code, on both the consumer and the merchant agent, and defined once so every runtime shares it.
+Some of the biggest risks in agentic commerce are financial and often irreversible: an agent that places the wrong order, moves a price, or follows an instruction planted in a product review. That is why safety in agentic commerce should be enforced in code, not only in the prompt.
+
+<table class="DataTable-module-scss-module__1wNx5a__table"><tbody><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Prompt rules</strong></span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Quick to write and change, but can get skipped.</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Harness-enforced rules in code</strong></span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Hold across every runtime, but have to be built and defined once on the server.</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Human or policy approval for money-moving actions</strong></span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">The model can only propose. This adds an approval step, but it routes through the maker-checker flow the business already uses.</span></td></tr></tbody></table>
 
 #### **The model stages; a person or a policy applies**
 
@@ -296,7 +302,7 @@ The prompt carries the other half of the contract: fenced text is material to re
 
 ### **Evals: shipping a non-deterministic system**
 
-Anything from a small prompt change to a new tool can change agent behavior in ways that are hard to predict, and the change you're shipping is often not the one that regresses. Evals are how you find that out before you deploy. Our earlier blog post on [evals for agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) covers the general practice. This section covers specifics for commerce agents.
+Anything from a small prompt change to a new tool can change agent behavior in ways that are hard to predict, and the change you're shipping is often not the one that regresses. Evals are how you find that out before you deploy. Our earlier blog post on [evals for agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) covers the general practice. This section covers specifics for commerce agents.
 
 **Evaluate snapshots, not conversations**
 
@@ -348,11 +354,11 @@ The tempting fix is to break the system into many subagents, one per business un
 
 For the human side of this arrangement, see [Building effective human-agent teams](https://claude.com/resources/articles/building-effective-human-agent-teams).
 
-## 04 Looking ahead
+## 04 What's next for agentic commerce?
 
 Most of what this post describes is not about the model. The tools call systems you already run, the skills encode procedures you already follow, the evals are your product requirements doc written as tests, and the harness enforces policy you would enforce for any client. Models will keep improving, and when a better one ships, the architecture we describe adopts it as a config change with an eval sweep. Everything else keeps working.
 
-It is also important to think about your roadmap for product surfaces. The architecture will outlast the chat panel. The same agent can work over voice, and it can proactively act on a fare drop before the user asks. For a team that already has the evals and the tools, those are presentation-layer projects. Further out, some of the traffic to your storefront will come from agents that shop on behalf of users. The same provenance, staging, and approval rules that keep your own agent in bounds are what will let you open your tools to those agents safely.
+It is also important to think about your roadmap for product surfaces. The architecture will outlast the chat panel. The same agent can work over voice, and it can proactively act on a fare drop before the user asks. For a team that already has the evals and the tools, those are presentation-layer projects. Further out, some of the traffic to your storefront will come from agents that shop on behalf of users. The same provenance, staging, and approval rules that keep your own agent in bounds are what will let you open your tools to those agents safely. Open standards are one route for calling tools. The [Model Context Protocol (MCP)](https://www.anthropic.com/news/model-context-protocol), which Anthropic open-sourced, is a standard for connecting AI assistants to the systems where data lives, and developers can expose their data through MCP servers.
 
 Commerce has always rewarded making the buying process as smooth as possible. Agents make that a lot easier. Check out the [complete reference implementation](https://github.com/anthropics/commerce-agents), with both the consumer and the merchant agent and runnable examples for retail, travel, telecom, and entertainment.
 
@@ -364,33 +370,35 @@ Commerce has always rewarded making the buying process as smooth as possible. Ag
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 7, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
 ### How Anthropic's engineers turn ideas into AI agents
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleNov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

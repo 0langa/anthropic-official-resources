@@ -65,18 +65,23 @@ The important thing to understand is that Claude isn't directly controlling a co
 
 You don't need to build this infrastructure from scratch. Anthropic provides a reference implementation that handles all the complex parts for you.
 
-![Install any Docker runtime, such as orbstack.dev, get your AWS profile name from the credentials file, then docker run.](https://academy.claude.com/assets/media/e8bf080606418b4207fb62709feecd446df055a93b12908794314c52df123bfc.png)
-
 To set up computer use, you need:
 
 1. A Docker runtime installed on your system
-2. An AWS profile configured locally (usually "default")
+2. An AWS access key that can only call Claude on Bedrock
 3. The reference implementation from the Anthropic quickstarts repository
+
+Set it up with the guide's [access key command(opens in new tab)](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo) and a Bedrock-only key, because Claude can read any key you pass in.
+
+Before you run the command:
+
+- If your key has no session token, delete both `AWS_SESSION_TOKEN` lines.
+- Add `127.0.0.1:` to all four ports to keep them local, as in `-p 127.0.0.1:5900:5900`.
 
 Once you have these prerequisites, you can start the Docker container with a single command. This gives you access to the same interface shown in the demonstrations - a chat interface on the left where you can talk to Claude, and a browser environment on the right where Claude can interact with web pages and applications.
 
 ![Claude Computer Use Demo: a chat panel warning never to give access to sensitive accounts or data, beside Firefox.](https://academy.claude.com/assets/media/95ea027141baec80d881a0cae3713ede1ad920c6a2dd8bdc65e1421b3f8e675c.png)
 
-The setup process is straightforward, and the full setup guide is available in the Anthropic quickstarts repository on GitHub. This reference implementation provides everything you need to start experimenting with Claude's computer use capabilities in a safe, contained environment.
+The setup process is straightforward, and the full setup guide is available in the Anthropic quickstarts repository on GitHub. This reference implementation provides everything you need to start experimenting with Claude's computer use capabilities.
 
 Was this helpful?

@@ -10,6 +10,8 @@ Register for the webinar
 
 Fill out the form below to reserve your seat.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## What you’ll learn
 
 - Context that compounds — CLAUDE.md done right (including nested, per-directory memory), Plan Mode for high-stakes changes, and skills that turn your team's tribal knowledge into something Claude just knows.

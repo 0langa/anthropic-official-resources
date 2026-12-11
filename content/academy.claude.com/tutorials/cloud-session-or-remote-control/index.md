@@ -108,18 +108,28 @@ Quick check
 
 Priya's last three commits are on her laptop, and she hasn't pushed them to her GitHub repo, which has the Claude GitHub App installed. She wants Claude to write tests for that work while she's at a conference. She starts a cloud session from her terminal and shuts the laptop. What will she run into?
 
-The session stops as soon as she shuts her laptopClaude works from a clone that doesn't have her three commitsNothing. A cloud session copies her local checkout as it is
+The session stops as soon as she shuts her laptop  Claude works from a clone that doesn't have her three commits  Nothing. A cloud session copies her local checkout as it is
 
 Quick check
 
 Claude is drafting release notes from 300 merged pull requests, in a terminal on Sam's desktop computer. Sam turns on Remote Control. Before he leaves, he quits the terminal app and leaves the computer on. On the train, he opens the Claude app to check on the work. What will he find?
 
-The session is offline, because he quit the terminalThe work carries on, because the computer is still onThe work has moved to a cloud VM and carries on there
+The session is offline, because he quit the terminal  The work carries on, because the computer is still on  The work has moved to a cloud VM and carries on there
 
 Quick check
 
 Nina's cloud session started a long test run in the background. Then the session stopped after a period of inactivity, with the test run still going. Later, Nina reopens the session. What will she find?
 
-Nothing is left, so she has to describe the task againThe test run has finished, because the VM kept goingHer conversation history is back, and the test run is gone
+Nothing is left, so she has to describe the task again  The test run has finished, because the VM kept going  Her conversation history is back, and the test run is gone
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)
+
+  Choosing the right effort level in Claude Code
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)[Start Choosing the right effort level in Claude Code](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)

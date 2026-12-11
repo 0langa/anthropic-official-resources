@@ -159,3 +159,13 @@ Next, take the course [Claude Platform 101(opens in new tab)](https://academy.cl
 **In those samples, use the import, the client line, and the model ID from `first_reply.py` instead.** Some of the course's samples use features that Claude in Amazon Bedrock does not support, which the [Claude in Amazon Bedrock docs page(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock) lists.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)
+
+  Set up Claude on Google Cloud (Anthropic managed)
+
+  ·Tutorial·30 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed)[Start Set up Claude on Google Cloud (Anthropic managed)](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed)

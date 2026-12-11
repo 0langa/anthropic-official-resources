@@ -126,7 +126,7 @@ In these tools Claude acts as itself, under its own account, with the access the
 
 ### Your own connectors, for your requests[](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)
 
-Claude can also use the [personal connectors(opens in new tab)](https://claude.ai/customize/connectors) you have set up in your own Claude account, like your calendar, inbox, or issue tracker, when a request you make in the channel needs them, where it's available to your organization. Ask `@Claude add Thursday's launch review to my calendar` in the team channel, and it can do that for you.
+Claude can also use the [personal connectors(opens in new tab)](https://claude.ai/customize/connectors/yours) you have set up in your own Claude account, like your calendar, inbox, or issue tracker, when a request you make in the channel needs them, where it's available to your organization. Ask `@Claude add Thursday's launch review to my calendar` in the team channel, and it can do that for you.
 
 In those tools Claude works under your name, the same as in a DM. Claude shows you a prompt that only you can see before it uses your personal connectors in a channel:
 

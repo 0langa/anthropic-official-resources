@@ -8,11 +8,11 @@ Owners and Primary Owners of Team plans with monthly subscriptions can switch fr
 
 3. Or from /upgrade, click the “Switch to Annual plan” button:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d06b8d1/image.png?expires=1796850000&amp;signature=6e59d750bbca0887bbf8ae952d1dad0175de2264b03470421c57f7e971614e57&amp;req=dSYuFsp8mIZcXfMW3Hu4gZzas%2FXsvzdXnWrRiVwqPzYnmIKKGJ7FaRwgna%2FA%0AdQ%3D%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d06b8d1/image.png?expires=1797120000&amp;signature=11b9370d94007578d5890f0a8a819aaa9fcbaf91606793150168804e9075a61d&amp;req=dSYuFsp8mIZcXfMW3Hu4gZzas%2FXsvj5QnWrRiVwqPzZCz9Lr7U%2BVzNLzNDOx%0APg%3D%3D%0A)
 
 4. The confirmation screen will display the total cost for your upgrade from monthly to annual billing:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1796850000&amp;signature=41b6d27395c11cf0386ba4c6f4890c68911fd22c2c931849cec829d612fb7056&amp;req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk79WgXki%2B5vzcg6znUs8Xv0SnPSWoyDSP8w%0A2A%3D%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1797120000&amp;signature=ac817d3dbc44e6aab0b3220fa3a5e04e34bc26d968017a32f487ea48e726173c&amp;req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk79Wwzji%2B5vzcg6znXSpAVKydO2BaaT1%2F6o%0A2g%3D%3D%0A)
 
 5. Click “Confirm subscription.”
 

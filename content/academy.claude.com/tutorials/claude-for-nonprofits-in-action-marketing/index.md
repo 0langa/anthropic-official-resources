@@ -34,6 +34,16 @@ Nadia ran the whole campaign without marketing support, and Claude helped at eve
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-dn7gj15c.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-htmc9ng5.png)
+
+  Hire and onboard a new team member with Claude
+
+  ·Tutorial
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-for-nonprofits-in-action-people)[Start Hire and onboard a new team member with Claude](https://academy.claude.com/tutorials/claude-for-nonprofits-in-action-people)
+
 
 ## Video transcript
 

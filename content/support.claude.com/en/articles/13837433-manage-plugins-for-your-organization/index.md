@@ -104,7 +104,7 @@ GitHub-synced marketplaces support a narrower set of `source` types in `marketpl
 
 A plugin source can be private in three cases:
 
-- A github.com source that shares your marketplace repository's owner, which organization sync fetches through the Claude GitHub App.
+- A github.com source that shares your marketplace repository's owner, which organization sync fetches through the Claude GitHub App. If that owner is a personal GitHub account and the marketplace was added on or after December 10, 2026, the source must also be in the marketplace repository itself.
 
 - A source on your organization's GitHub Enterprise host with your organization's GitHub Enterprise App installed on that repository.
 
@@ -150,7 +150,7 @@ The person turning automatic sync on or off must have admin-level access to that
 
 The Claude GitHub App's **Webhooks (Read & Write)** permission must also be approved on the installation. On installations created before this permission was introduced, GitHub shows a "Claude is requesting updated permissions" prompt that a repository or organization admin needs to approve.
 
-Once enabled, automatic sync for a GitHub repository runs when a pull request that includes a plugin version bump is merged to the repository's default branch. Direct pushes to the default branch don't trigger a sync. You can always trigger a sync manually by clicking "Re-sync" on the marketplace.
+Once enabled, automatic sync for a GitHub repository runs whenever a pull request is merged into the repository's default branch, with or without a plugin version bump. A direct push to the default branch also triggers a sync once the repository's webhook is set up. If the marketplace still offers "Configure webhook," the webhook isn't set up yet. Changes pushed to other branches don't trigger a sync. You can always trigger a sync manually by clicking "Re-sync" on the marketplace.
 
 During a sync, Cowork compares the latest commit in your repo against the last-synced commit. If nothing has changed, the sync is skipped. If there are changes, Cowork reads the manifest, validates each plugin, and updates the plugins in the marketplace to match the current state of the repo. Syncs can take up to 30 minutes depending on the number of plugins.
 
@@ -188,9 +188,9 @@ GitLab support is in beta and applies to plugin marketplace sync only. Claude Co
 
 To add a GitLab configuration:
 
-1. Go to **[Organization settings > Claude Code](https://claude.ai/admin-settings/claude-code)**.
+1. Go to **[Organization settings > Git providers](https://claude.ai/admin-settings/source-control)**.
 
-2. Under **Self-hosted infrastructure**, find **GitLab** and click "Add configuration."
+2. Find **GitLab** and click "Connect." If your organization already has a GitLab instance, click "Add instance."
 
 3. Enter a display name, the hostname (gitlab.com, or your instance's hostname such as gitlab.example.com), the access token, and, for a self-managed instance with a private CA, the CA certificate.
 
@@ -325,11 +325,11 @@ For example, if Group A sets a plugin to "Not available" and Group B sets it to 
 
 ### What happens when a group is deleted
 
-If a group is removed (for example, deleted from your identity provider), the override remains in the admin UI but is flagged as orphaned. It has no effect on members (since no one belongs to a deleted group) and doesn't count toward the custom access badge. You can clear orphaned overrides from the plugin's “Group access…” settings.
+If a group is removed (for example, deleted from your identity provider), its overrides are removed from every plugin. People who were in the group go back to the org-wide setting, unless another of their groups has its own.
 
 ### Do group settings persist across marketplace re-syncs?
 
-Yes. Group-level overrides persist when you re-sync a GitHub- or GitLab-connected marketplace. They're only removed if the plugin itself is deleted from the marketplace.
+Yes. Group-level overrides persist when you re-sync a GitHub- or GitLab-connected marketplace. They're kept even when a sync removes the plugin, and they apply again if a plugin with the same name is later added to that marketplace.
 
 ---
 
@@ -379,7 +379,7 @@ To remove a plugin, delete it from your marketplace in **[Organization settings 
 
 ### GitHub-synced marketplaces
 
-Push your changes to the connected repository, then go to **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** and click the “Marketplaces” tab, find your marketplace, and click "Update" to trigger a sync. Each sync updates the plugins to match the current state of the repo. A changed plugin is saved as a new version, and earlier versions stay in its version history. If an owner has enabled "Sync automatically" for the marketplace, a sync also runs whenever a pull request with a plugin version bump is merged to the repository's default branch.
+Push your changes to the connected repository, then go to **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** and click the “Marketplaces” tab, find your marketplace, and click "Update" to trigger a sync. Each sync updates the plugins to match the current state of the repo. A changed plugin is saved as a new version, and earlier versions stay in its version history. If an owner has enabled "Sync automatically" for the marketplace, a sync also runs whenever a pull request is merged into the repository's default branch. With "Sync automatically" on, a direct push to that branch also triggers a sync once the repository's webhook is set up.
 
 For GitLab-synced marketplaces, see **[Set up a GitLab-synced marketplace](#h_6be3dfbfbc)**.
 
@@ -413,14 +413,14 @@ If you can't delete it yet, set it to "Not available" for everyone, including gr
 
 ## Limits
 
-| **Limit**                                           | **Value**                                             | **Notes**                                                                                                                                                                                                                                                                                           |
-| --------------------------------------------------- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Max plugin ZIP size (upload)                        | 200 MB                                                | Enforced both client-side and server-side                                                                                                                                                                                                                                                           |
-| Max plugins per marketplace (manual)                | 1000                                                  | Per marketplace                                                                                                                                                                                                                                                                                     |
-| Max plugins per marketplace (GitHub or GitLab sync) | 1000                                                  | Per marketplace                                                                                                                                                                                                                                                                                     |
-| Max plugin name length                              | 64 characters                                         | Must use lowercase words separated by hyphens                                                                                                                                                                                                                                                       |
-| Sync timeout                                        | 30 minutes                                            | Per sync operation                                                                                                                                                                                                                                                                                  |
-| Synced repository visibility                        | Private or internal only on github.com and gitlab.com | Hosted on github.com, GitHub Enterprise Server, gitlab.com, or a self-managed GitLab instance. GitLab hosts (including gitlab.com) require a GitLab configuration in **[Organization settings > Claude Code](https://claude.ai/admin-settings/claude-code)**.
+| **Limit**                                           | **Value**                                             | **Notes**                                                                                                                                                                                                                                                                                               |
+| --------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Max plugin ZIP size (upload)                        | 200 MB                                                | Enforced both client-side and server-side                                                                                                                                                                                                                                                               |
+| Max plugins per marketplace (manual)                | 1000                                                  | Per marketplace                                                                                                                                                                                                                                                                                         |
+| Max plugins per marketplace (GitHub or GitLab sync) | 1000                                                  | Per marketplace                                                                                                                                                                                                                                                                                         |
+| Max plugin name length                              | 64 characters                                         | Must use lowercase words separated by hyphens                                                                                                                                                                                                                                                           |
+| Sync timeout                                        | 30 minutes                                            | Per sync operation                                                                                                                                                                                                                                                                                      |
+| Synced repository visibility                        | Private or internal only on github.com and gitlab.com | Hosted on github.com, GitHub Enterprise Server, gitlab.com, or a self-managed GitLab instance. GitLab hosts (including gitlab.com) require a GitLab configuration in **[Organization settings > Git providers](https://claude.ai/admin-settings/source-control)**.
 ​
 Public repos aren't supported. |
 
@@ -470,7 +470,7 @@ One or more plugins in your repo is likely formatted incorrectly. Fix the format
 
 ### Sync fails with "External plugin source type is not supported. Supported types: git-subdir, github, url" or plugins are skipped with "Repository not found on gitlab.com. Check the URL and make sure the repository is public."
 
-One or more plugin entries in your `marketplace.json` use a `source` that points outside the connected repository (a `github`, `url`, or `git-subdir` source), and organization sync can't fetch it. A private source only works in three cases: a github.com repository shares your marketplace repository's owner, a repository on your organization's GitHub Enterprise host with your GitHub Enterprise App installed on it, or a url or git-subdir source on the same GitLab host as your marketplace repository (on gitlab.com, also under the same top-level group or user namespace).
+One or more plugin entries in your `marketplace.json` use a `source` that points outside the connected repository (a `github`, `url`, or `git-subdir` source), and organization sync can't fetch it. A private source only works in three cases: a github.com repository shares your marketplace repository's owner, a repository on your organization's GitHub Enterprise host with your GitHub Enterprise App installed on it, or a url or git-subdir source on the same GitLab host as your marketplace repository (on gitlab.com, also under the same top-level group or user namespace). If your marketplace is on a personal GitHub account and was added on or after December 10, 2026, a private github.com source must also be in the marketplace repository itself. Otherwise, the plugin is skipped with an error that begins "This plugin is in a private repository of a personal GitHub account."
 
 For any other private source, move the plugin folders into the marketplace repository and change each entry's `source` to a relative path (for example, `"./plugins/my-plugin"`), then push and re-sync. Alternatively, upload the affected plugins individually via **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** Click “Add,” “Upload a plugin,” then select "Add to an existing marketplace." Plugins uploaded through a member's own Customize menu are installed only for that member and aren't distributed to your organization, although members can share plugins with specific colleagues or groups if sharing is turned on.
 
@@ -486,7 +486,7 @@ If manual updates work but turning on "Sync automatically" shows "Cannot access 
 
 - **The Claude GitHub App's Webhooks permission hasn't been approved.** On older installations, GitHub shows a "Claude is requesting updated permissions" prompt. A repository or organization admin needs to approve the **Webhooks (Read & Write)** permission on the installation.
 
-### "No GitLab instance is configured for your organization yet. Add one under Claude Code settings, then come back here" when adding a marketplace
+### "No GitLab instance is configured for your organization yet. Add one in Organization settings > Git providers, then come back here" when adding a marketplace
 
 If you see this message when adding a marketplace in GitLab, make sure you’ve added the GitLab configuration first. See **Step 1: Add a GitLab configuration** under **[Set up a GitLab-synced marketplace](#h_6be3dfbfbc)**.
 

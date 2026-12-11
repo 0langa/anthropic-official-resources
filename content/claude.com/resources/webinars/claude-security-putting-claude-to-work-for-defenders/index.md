@@ -10,6 +10,8 @@ Register for the webinar
 
 Fill out the form below to watch on demand.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## What you’ll learn
 
 - Why Anthropic built this: How Claude Security connects to our safety research and why we put these capabilities in defenders' hands first

@@ -37,7 +37,7 @@ Here's the full set. Each mode draws a different line between what runs freely a
 
 ## Cycling with shift-tab[](https://academy.claude.com/courses/claude-code-in-action/permission-modes)
 
-You don't need to memorize a command for each mode. Press shift-tab to cycle through the everyday ones: manual, accept edits, plan, and auto. The status bar at the bottom always shows which mode you're currently in, so you can glance down and know exactly what Claude is allowed to do.
+You don't need to memorize a command for each mode. Press shift-tab to cycle through the everyday ones: manual, accept edits, plan, and auto. An interactive terminal session starts in auto by default. The status bar at the bottom always shows which mode you're currently in, so you can glance down and check it. The mode sets the baseline, and [permission rules(opens in new tab)](https://code.claude.com/docs/en/permissions) in your settings still allow or block specific tools, even in manual.
 
 ## How auto mode works[](https://academy.claude.com/courses/claude-code-in-action/permission-modes)
 

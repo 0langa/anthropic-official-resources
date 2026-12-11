@@ -133,7 +133,7 @@ Scoped rules for `Read` and `Edit` take a path pattern. `Edit(path)` rules gover
 
 In `allowed_tools` and `disallowed_tools`, start a path pattern with `//` for an absolute path, or with a single `/` for a path inside the session's working directory:
 
-* **`//path`**: with a deny rule of `Edit(//secrets/**)`, Claude Code blocks writes under `/secrets` on disk from Claude's file tools and from [Bash commands such as `tee` and `> file` redirection](/docs/en/permissions#what-read-and-edit-rules-cover). A script that Claude runs and that opens files itself can still write under `/secrets`. For enforcement by the operating system, see [Configure the sandboxed Bash tool](/docs/en/sandboxing).
+* **`//path`**: with a deny rule of `Edit(//secrets/**)`, Claude Code blocks Claude's file tools from writing under `/secrets` on disk. A script that Claude runs and that opens files itself can still write under `/secrets`. To keep sandboxed commands from writing there, turn on [Bash sandboxing](/docs/en/sandboxing) and add the path to the [`denyWrite` setting](/docs/en/settings-reference#sandbox-filesystem-denywrite).
 * **`/path`**: `Edit(/secrets/**)` matches the `secrets` directory inside the working directory.
 
 For other ways to start a path pattern, see [Read and Edit rules](/docs/en/permissions#read-and-edit).

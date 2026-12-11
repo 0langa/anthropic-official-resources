@@ -481,7 +481,7 @@ Each lock makes Claude Code ignore the developer's own entries for that setting,
 
 * **Network domains**: locking with an empty managed domain list blocks all sandboxed outbound traffic.
 * **MCP servers**: the lock blocks servers only when a managed source or the parent-supplied settings include an `allowedMcpServers` list.
-* **Read paths**: `allowRead` entries only re-allow paths that are otherwise denied, such as by a managed `denyRead` or the list of [credentials hidden by default](/docs/en/sandboxing#credentials-hidden-by-default).
+* **Read paths**: `allowRead` entries only re-allow paths that are otherwise denied, such as by a managed `denyRead` or the list of [credentials hidden by default](/docs/en/sandbox-reference#credentials-hidden-by-default).
 
 #### Settings the locks don't cover
 
@@ -538,7 +538,7 @@ These guarantees apply to every session signed in through `/login`. The embedded
   * In the embedded sessions [Claude Desktop launches](#connect-claude-desktop), the CLI sends its exports to the configured `OTEL_EXPORTER_OTLP_ENDPOINT`. The CLI attaches the gateway session token to those exports only when that endpoint points at the gateway itself.
   * With no destination configured for a signal, the gateway accepts and discards it.
   * If you already collect Claude Code telemetry directly, add your collector as a `forward_to` destination, or name it in a policy to skip the relay.
-* **Credentials**: the gateway token is the session's only credential. [Anthropic profiles](/docs/en/authentication#anthropic-profiles-and-federation-credentials) and any earlier claude.ai login are ignored while signed in. For a configured `ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, or `apiKeyHelper` credential, or an API key saved by an earlier Claude Console login, see [Administrator policy requires a Cloud gateway sign-in](/docs/en/errors#administrator-policy-requires-a-cloud-gateway-sign-in).
+* **Credentials**: Claude Code authenticates model requests with the gateway token instead of [Anthropic profiles](/docs/en/authentication#anthropic-profiles-and-federation-credentials) or an earlier claude.ai login. For a configured `ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, or `apiKeyHelper` credential, or an API key saved by an earlier Claude Console login, see [Administrator policy requires a Cloud gateway sign-in](/docs/en/errors#administrator-policy-requires-a-cloud-gateway-sign-in).
 * **Managed settings**: locked keys can't be overridden locally. The CLI applies the policy at startup and applies changes on each hourly poll, apart from the [changes that apply only at the next launch](/docs/en/server-managed-settings#fetch-and-caching-behavior).
 * **Startup with the gateway unreachable**: signed-in sessions exit at startup with an error after about 10 seconds rather than starting without their settings.
 * **Startup after the gateway ends the session**: see [Enforce fail-closed startup](/docs/en/server-managed-settings#enforce-fail-closed-startup) for the launches that open signed out of the gateway and the ones that exit when the gateway answers with a `401`.

@@ -66,7 +66,9 @@ But listed isn't the same as trusted. So the rule stands: install plugins and ad
 
 A plugin doesn't overwrite your configuration. Its components run alongside your own. That's mostly good, but it has consequences you should understand.
 
-Hooks stack. A plugin's PreToolUse hook and your own PreToolUse hook both fire on every tool call. Neither replaces the other. This is exactly why you read the details first.
+Hooks stack. A plugin's PreToolUse hook and your own PreToolUse hook both fire on every matching tool call. Neither replaces the other.
+
+The exception is a [mod(opens in new tab)](https://code.claude.com/docs/en/plugins/mods/overview), a plugin whose code runs inside Claude Code. A mod can keep your hook from running. Depending on your setup, it can even approve a call your hook blocked. This is exactly why you read before you install.
 
 Skills, agents, and commands are namespaced under the plugin name, so they never clash with yours.
 

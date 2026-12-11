@@ -46,7 +46,7 @@ To set this up, see **[Manage plugins for your organization](https://support.cla
 
 ## Control whether users can create skills
 
-By default, users can create their own skills in Claude and upload skill files to their personal skills list. If you'd rather users only use skills you've provisioned, you can turn this off for your organization.
+By default, users can create their own skills in Claude and upload skill files to their personal skills list. If you'd rather users not create or upload their own skills, you can turn this off for your organization. Skills they already created or uploaded stay available to them and keep working, and they can still share them if skill sharing is on.
 
 To turn off skill creation for users:
 
@@ -164,9 +164,7 @@ When the Primary Owner applies the **[HIPAA configuration to Claude Code (local 
 
 - **User-created skills** turns off. Members can't create skills until an Owner turns on **User-created skills** in the "Policy" tab.
 
-- Members can't share skills with a group, and no setting turns that on.
-
-With **Skills** on, the skills a member turns on in Claude are also available in their Cowork and Code tab sessions. Skills are available but not covered under your BAA.
+With **Skills** on, the skills a member turns on in Claude are also available in their Cowork and Code tab sessions. Your BAA covers the storage of skill files (description and content), but not actions driven by skills, such as commands and outbound data. Don't include PHI in skill names.
 
 **Note:** Shared skills and plugins are view-only, and stay off until the recipient chooses to enable them. Recipients can enable and use a shared skill or plugin but can't edit its contents. When the owner saves a new version, everyone it's shared with gets the update automatically at next use. The owner can revoke someone's access at any time, and access is removed automatically if the recipient leaves the organization.
 
@@ -180,12 +178,12 @@ Once these settings are on, users can begin sharing skills with groups.
 
 ### How shared skills differ from provisioned skills
 
-|                               | **Owner-provisioned**  | **Shared peer-to-peer**               | **Published to the organization**                | **Shared with a group**               |
-| ----------------------------- | ---------------------- | ------------------------------------- | ------------------------------------------------ | ------------------------------------- |
-| **Who can share**             | Owners only            | Any user (if enabled)                 | Any user (if Publishing is on)                   | Any user (if enabled)                 |
-| **Where it appears**          | Everyone's skills list | Recipient's "Shared with you" section | Organization library                             | Recipient's "Shared with you" section |
-| **Can recipients remove it?** | Disable only           | Disable or delete                     | Depends on how an owner offers it                | Disable only                          |
-| **Requires owner approval?**  | Owner uploads directly | No                                    | Yes, when Publishing is set to “Requires review” | No                                    |
+|                               | **Owner-provisioned**                                                                | **Shared peer-to-peer**               | **Published to the organization**                | **Shared with a group**               |
+| ----------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------- | ------------------------------------------------ | ------------------------------------- |
+| **Who can share**             | Owners, and on Enterprise plans, anyone whose role has Libraries set to "Can manage" | Any user (if enabled)                 | Any user (if Publishing is on)                   | Any user (if enabled)                 |
+| **Where it appears**          | Everyone's skills list                                                               | Recipient's "Shared with you" section | Organization library                             | Recipient's "Shared with you" section |
+| **Can recipients remove it?** | Disable only                                                                         | Disable or delete                     | Depends on how an owner offers it                | Disable only                          |
+| **Requires owner approval?**  | Owner uploads directly                                                               | No                                    | Yes, when Publishing is set to “Requires review” | No                                    |
 
 **Important:** When Publishing is set to “Open,” anything a user publishes goes straight to the organization library without review and is available to everyone in your organization Choose “Requires review” if you want an owner to check each skill and plugin first.
 
@@ -215,9 +213,9 @@ For more on how users browse and install from the directory, see **[Browse skill
 
 ## Manage and remove provisioned skills
 
-The “Inventory” tab in **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** lists all skills provisioned for your organization. Set **Source** to “Your organization” and **Type** to “Skills,” or search by name. To remove a skill, click the menu button at the end of its row and select “Remove from library.” Once removed, the skill will no longer appear in users' skills lists in **[Customize > Skills](https://claude.ai/customize/skills).**
+The “Inventory” tab in **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** lists all skills provisioned for your organization. Set **Source** to “Your organization” and **Type** to “Skills,” or search by name. To remove a skill, click the menu button at the end of its row and select “Remove from library.” Once removed, the skill will no longer appear in users' skills lists in **[Customize > Skills](https://claude.ai/customize/skills)**.
 
-**Note:** Only owners can add or remove organization-wide skills. Individual users cannot delete provisioned skills, though they can toggle them off for their own use.
+**Note:** Owners, and on Enterprise plans, anyone whose role has Libraries set to "Can manage," can add or remove organization-wide skills. Individual users cannot delete provisioned skills, though they can toggle them off for their own use.
 
 ---
 

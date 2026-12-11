@@ -54,7 +54,7 @@ Claude Team users can also share snapshots of their best conversations with Clau
 
 Sharing work products that were co-created with Claude can improve innovation in areas like product development and research, where bringing together organizational knowledge from across the company can produce higher-quality outputs.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FnbG2DO6Xsek%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/nbG2DO6Xsek/maxresdefault.jpg)
 
 ### Customer spotlight: North Highland
 

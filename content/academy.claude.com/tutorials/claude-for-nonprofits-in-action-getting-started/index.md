@@ -30,6 +30,16 @@ She explained it once. Now every task gets a running start. Claude spends less t
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-kluegw5m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cwddvbaa.png)
+
+  Plan a year-end campaign with Claude
+
+  ·Tutorial
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-for-nonprofits-in-action-marketing)[Start Plan a year-end campaign with Claude](https://academy.claude.com/tutorials/claude-for-nonprofits-in-action-marketing)
+
 
 ## Video transcript
 

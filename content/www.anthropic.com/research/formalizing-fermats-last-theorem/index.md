@@ -23,9 +23,9 @@ Related articles
 
 - Science
 
-  Nov 17, 2026
+  Dec 8, 2026
 
-  [Claude solves two open problems in the physics of black holes](https://www.anthropic.com/research/claude-black-hole-physics)
+  [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
 [View more](https://www.anthropic.com/search?topic=discovery)
 

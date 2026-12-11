@@ -20,6 +20,8 @@ Register for the webinar
 
 Fill out the form below to reserve your seat.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## What you’ll learn
 
 - Where the frontier is. JJ Englert from Tenex walks through what changed this year: why an exploit that used to take weeks can now take an hour, why defense has to be a loop and not a queue, and where your team’s judgment still matters most.

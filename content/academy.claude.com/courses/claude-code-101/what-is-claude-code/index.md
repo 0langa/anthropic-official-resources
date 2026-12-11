@@ -46,7 +46,7 @@ To use Claude Code effectively, keep these three concepts in mind:
 
 **The context window.** Think of this as Claude's working memory. It can hold a lot, but not everything at once. This is where the "agentic" aspect comes in — Claude finds strategic ways to locate answers within your codebase without loading the entire thing into context.
 
-**You control its permissions.** Claude Code's permission modes let you choose how hands-on to be: it can ask you before running commands or making changes, or run in auto mode, where a background safety check screens most actions instead. You're always in control, whether you prefer a hands-on or hands-off approach.
+**You control its permissions.** Claude Code's permission modes let you choose how hands-on to be: it can ask you before running commands or making changes, or run in auto mode, where a background safety check screens most actions instead. Terminal and VS Code sessions [start in auto mode(opens in new tab)](https://code.claude.com/docs/en/permission-modes) by default. Cloud sessions, such as Claude Code on the web, [don't offer a mode that asks before each edit(opens in new tab)](https://code.claude.com/docs/en/desktop). On your computer, you pick the mode, whether you prefer a hands-on or hands-off approach.
 
 **It can make mistakes.** Just like any tool, Claude Code isn't perfect. It might misunderstand your intent, introduce a bug, or over-engineer a solution. Staying in the loop helps you catch these early.
 
@@ -60,6 +60,8 @@ Was this helpful?
 ## Video transcript
 
 # What is Claude Code?
+
+Correction: The video says Claude asks permission by default. New interactive terminal and VS Code sessions start in auto mode instead, unless a setting picks another mode or auto mode is unavailable.
 
 Claude Code is an agentic coding tool that understands your codebase, edits your files, runs commands, and integrates with your existing developer tools to help you get things done faster. It's available in your terminal, Visual Studio Code, the Claude Desktop app, on the web, and JetBrains IDEs. We'll be using it in the terminal for this video.
 

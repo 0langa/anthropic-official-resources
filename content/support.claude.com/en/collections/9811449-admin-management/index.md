@@ -1,6 +1,6 @@
 # Admin management
 
-37 articles
+38 articles
 
 [Set an internal help contact for your organization](https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization)
 
@@ -56,7 +56,7 @@
 
 [Set up and manage the new unified Claude experience for your Enterprise organization](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization)
 
-[Get started with centralized management](https://support.claude.com/en/articles/18232924-get-started-with-centralized-management)
+[Get started with Centralized Management](https://support.claude.com/en/articles/18232924-get-started-with-centralized-management)
 
 [Set up multiple identity providers and split domains](https://support.claude.com/en/articles/18246779-set-up-multiple-identity-providers-and-split-domains)
 
@@ -75,3 +75,5 @@
 [Manage Anthropic email updates for your organization members](https://support.claude.com/en/articles/18520573-manage-anthropic-email-updates-for-your-organization-members)
 
 [Manage Claude in Academy for your organization](https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization)
+
+[Find your way around Organization settings](https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings)

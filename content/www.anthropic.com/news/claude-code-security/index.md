@@ -36,7 +36,7 @@ Claude Code Security is intended to put this power squarely in the hands of defe
 
 ### How Claude Code Security works
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FsDpkV_iEnck%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/sDpkV_iEnck/maxresdefault.jpg)
 
 Static analysis—a widely deployed form of automated security testing—is typically rule-based, meaning it matches code against known vulnerability patterns. That catches common issues, like exposed passwords or outdated encryption, but often misses more complex vulnerabilities, like flaws in business logic or broken access control.
 

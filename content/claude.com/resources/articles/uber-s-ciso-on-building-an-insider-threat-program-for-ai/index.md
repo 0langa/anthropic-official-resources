@@ -2,9 +2,9 @@
 
 *Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.*
 
-- Category[Perspectives](https://claude.com/resources/perspectives)
-- DateOctober 13, 2026
-- Reading time7 min
+- Category [Perspectives](https://claude.com/resources/perspectives)
+- Date October 13, 2026
+- Reading time 7 min
 - ShareCopy link
 
 Uber runs one of the world's largest real-time marketplaces, with over 40 million trips and delivery orders a day. Philip Martin, Uber's Chief Information Security Officer (CISO), leads the team that protects Uber's data and the riders, drivers, and couriers who use the platform in the real world. His team started working with Claude on threat modeling before Claude Code existed, assembling context by hand. Now, with Claude Fable, Claude gathers that context itself from code, design docs, and ticket history.
@@ -55,25 +55,25 @@ Frontier models introduce the same risk. These models may be directed to act out
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleNov 23, 2026
+[Article Nov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
 Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
 
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[ArticleOct 22, 2026
+Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[Article Oct 22, 2026
 
 ### Building agents: When to fold subagents into your main agent loop
 
 When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
 
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[ArticleOct 8, 2026
+Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Article Oct 8, 2026
 
 ### How Block orchestrates Claude Fable across thousands of pull requests
 
 Bradley Axen, Head of AI Capabilities at Block, on how his team evaluates new large language models, how Claude Fable 5 orchestrates company-wide code migrations, and why safeguards are a critical part of deploying frontier intelligence responsibly, at scale.
 
-Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)[ArticleOct 6, 2026
+Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)[Article Oct 6, 2026
 
 ### How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases
 

@@ -1,9 +1,9 @@
 # Claude for the legal industry
 
-- Category[Product updates](https://claude.com/resources/product-updates), [Best practices](https://claude.com/resources/best-practices), [Insights](https://claude.com/resources/insights)
-- ProductClaude Cowork
-- DateMay 12, 2026
-- Reading time14 min
+- Category [Product updates](https://claude.com/resources/product-updates), [Best practices](https://claude.com/resources/best-practices), [Insights](https://claude.com/resources/insights)
+- Product Claude Cowork
+- Date May 12, 2026
+- Reading time 14 min
 - ShareCopy link
 
 ***Update:** Claude for Legal now includes [ready-to-use artifacts for legal work](https://claude.com/resources/articles/introducing-artifacts-for-legal-work).*
@@ -238,33 +238,29 @@ For legal aid and access-to-justice organizations who are interested in partneri
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 8, 2026
+[Article Dec 11, 2026
 
-### Bringing QuickBooks Financial Platform into Claude
+### Giving defenders the advantage in the AI transition
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
 
-Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 7, 2026
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 10, 2026
 
-### How Anthropic's engineers turn ideas into AI agents
+### Work has a new rhythm with Claude Duet
 
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleDec 3, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-### Containing AI agents with honeytokens
+### Keep agents working while they wait for tools
 
-We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Claude Enterprise
+### Find and build on artifacts your coworkers share
 
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)[ArticleDec 3, 2026
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-### Understanding the business value of Claude Code
-
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
-
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 ## Transform how your organization operates with Claude
 

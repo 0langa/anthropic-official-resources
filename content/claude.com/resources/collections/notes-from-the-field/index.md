@@ -10,19 +10,19 @@ The process our forward deployed engineers use to get agents through use case in
 
 [Read more](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
-[ArticleNov 13, 2026
+[Article Nov 13, 2026
 
 ### Building always-on agents
 
 Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
 
-Claude Platform](https://claude.com/resources/articles/building-always-on-agents)[ArticleOct 22, 2026
+Claude Platform](https://claude.com/resources/articles/building-always-on-agents)[Article Oct 22, 2026
 
 ### Building agents: When to fold subagents into your main agent loop
 
 When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
 
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[ArticleSep 23, 2026
+Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Article Sep 23, 2026
 
 ### How to prepare for AI-driven code modernization projects
 

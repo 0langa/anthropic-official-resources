@@ -30,7 +30,7 @@ With Cowork, you can describe an outcome, step away, and come back to finished w
 
 - Cowork respects your current network egress permissions.
 
-  - **Important:** Network egress permissions don't apply to the web fetch or **[web search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)** tools or MCPs, including Claude in Chrome. Web fetch runs server-side and is limited to search results and URLs you've shared.
+  - **Important:** Network egress permissions don't apply to the web fetch or **[web search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)** tools, artifacts, or MCPs, including Claude in Chrome. Web fetch runs server-side and is limited to search results and URLs you've shared.
 
   - Team or Enterprise plan owners can turn off web search for Cowork and Chat in **[Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities)**. They can also turn off Claude in Chrome in **[Organization settings](https://claude.ai/admin-settings/browser-extension)**.
 
@@ -164,7 +164,7 @@ Auto mode applies to all of your existing connectors, plugins, the built-in brow
 
 "Always ask" is rolling out gradually on Pro, Max, Ultra, Team, and Enterprise plans. On Team and Enterprise plans, your organization's settings come first, so you may not see this option.
 
-To approve a specific connector tool yourself, such as one that sends email, set it to "Always ask." Claude is built to ask before each use of that tool, in chat and Cowork, in every mode. It isn't fully supported in Dispatch or research yet.
+To approve a specific connector tool yourself, such as one that sends email, set it to "Always ask." Claude is built to ask before each use of that tool, in chat and Cowork, in every mode. It isn't fully supported in research yet.
 
 1. On the web or in Claude Desktop, navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
 
@@ -198,7 +198,7 @@ To set global instructions:
 
 3. Type your instructions in the text box and click "Save":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1796839200&amp;signature=b804272c6ff88219dad2b024f287b1a39d1ba9e7ceb71e78d7bef36cbb375bca&amp;req=diUlE8B8m4lYXfMW3nq%2BgcqgxG%2BC2r7fYlOMqW%2FkK1f503UrXf%2BP%2Ft87EtUc%0AYWmNT%2FBftefCyAY4QAn1KNP1QfI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1797163200&amp;signature=aef795e11295ed4cfcb5ec7699fbe0dfbdd3e4031fc00a9bb84434dd2451fefc&amp;req=diUlE8B8m4lYXfMW3nq%2BgcqgxG%2BC27faaFOMqW%2FkK1endaBKkBF2XotCZUH3%0ALBnHvGKVt7xg0hn385s7i9Oe3EE%3D%0A)
 
 ### Folder instructions
 

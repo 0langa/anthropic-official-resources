@@ -33,9 +33,11 @@ A useful way to picture the platform is as three layers stacked on top of each o
 
 1. **Primitives** — the API building blocks tuned to Claude. This is the Messages API, tool use, files, web search, code execution, MCP servers, and skills. These are the pieces you actually call from your code.
 2. **Infrastructure** — what you need to build and scale agentic systems past a prototype. Managed agents, retries, queues, observability — the plumbing that keeps things running when one Claude call becomes a thousand.
-3. **Controls** — the tools for running those systems in production, like dashboards and evals. These are the dials your team uses once it's live.
+3. **Controls** — the tools for running those systems in production, like dashboards and spend limits. These are the dials your team uses once it's live.
 
 ![Diagram of the Claude Platform's three layers: Primitives (Messages API, tool use, files, web search, code execution, MCP), Infrastructure (managed agents, retries, queues, observability, prompt caching, memory), and Controls (dashboards, evaluations, workspaces, usage and spend limits, request logs)](https://academy.claude.com/assets/media/c0b387c11cfeb9623b40a5f857693c4bf88212403b7307cba592b040a3d351a6.png)
+
+*The diagram lists evaluations. Those were part of the legacy Workbench, which closed on August 17, 2026.*
 
 The shorthand: **build with primitives, scale on infrastructure, run with control.**
 
@@ -95,7 +97,7 @@ And when your product needs agents, the platform doesn't just hand you the model
 ## Recap[](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)
 
 - The Claude Platform is Anthropic's infrastructure for building with Claude programmatically: a REST API, SDKs, CLIs, and a console for keys, usage, managed agents, and prompt testing.
-- Think of it as three layers: **primitives** (Messages API, tool use, files, web search, code execution, MCP servers, skills), **infrastructure** (managed agents, retries, queues, observability), and **controls** (dashboards, evals).
+- Think of it as three layers: **primitives** (Messages API, tool use, files, web search, code execution, MCP servers, skills), **infrastructure** (managed agents, retries, queues, observability), and **controls** (dashboards, spend limits).
 - The shorthand: build with primitives, scale on infrastructure, run with control.
 - A single `messages.create` call gives you full control over the model, response length, system prompt, and user input — enough to wire Claude into an existing feature like drafting help desk replies.
 - The platform takes you from asking Claude questions to making Claude part of your product — and with managed agents, it can run your agents for you.

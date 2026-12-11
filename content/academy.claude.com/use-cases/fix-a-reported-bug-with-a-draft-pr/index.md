@@ -208,3 +208,11 @@ Claude can follow conventions for a repository every time it works there, such a
 - [Fix bugs(opens in new tab)](https://claude.com/docs/claude-tag/users/use-cases/fix-bugs): the Claude Tag docs page this use case is based on.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

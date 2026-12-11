@@ -10,6 +10,8 @@ Register for the webinar
 
 Fill out the form below to watch on demand.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## What you’ll learn
 
 - What is Claude Corps: How the program embeds early-career, AI-trained fellows inside nonprofit organizations for 12 months of full-time, in-person work on real projects

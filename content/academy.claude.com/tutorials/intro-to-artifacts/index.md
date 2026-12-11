@@ -445,6 +445,10 @@ You can share an artifact and edit it directly with your team, on a page that Cl
 
 Other people can't open an artifact until you share it. To share, click **Share** at the top right of the artifact and choose what each person can do. People you invite need a Claude account. For every sharing setting and the options on each plan, see [Share artifacts(opens in new tab)](https://support.claude.com/en/articles/9547008-share-artifacts) in the Help Center.
 
+On Team and Enterprise plans, you can also share with everyone in your organization. Anyone there can then open the artifact, even people you didn't send the link to, so check what's in it first. If only a few people should see it, share it with just those people.
+
+An artifact shared with everyone may also show on [Explore(opens in new tab)](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts) (in beta), a page on the web and in the desktop app where coworkers browse shared artifacts. To keep yours off that page, turn off **Show on Explore** in **Share**. Coworkers then need the link to find it.
+
 Illustration: you open Share and add teammates, then they work on the same page with you and Claude. One teammate selects a heading, and another leaves Claude a comment.
 
 Click Share and add teammates
@@ -522,6 +526,16 @@ For more detail, see:
 - **Quizzes, planners, and other custom artifacts:** [Build and share tools in Claude with custom artifacts(opens in new tab)](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oi1gl21n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqg67vsk.png)
+
+  Build and share tools in Claude with custom artifacts
+
+  ·Tutorial·9 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)[Start Build and share tools in Claude with custom artifacts](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)
 
 
 ## Slides

@@ -35,7 +35,7 @@ To make Claude a more powerful study companion, we’re building toward a future
 
 Students and educators will be able to connect [Wiley](https://www.wiley.com/en-us) and [Panopto](https://www.panopto.com/) to Claude using pre-built MCP servers. With these integrations, users can reference lecture transcripts from Panopto and dive deep into their universities’ collections of authoritative, peer-reviewed content on Wiley—all within their Claude conversations.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FOl3hJ-taicM%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/Ol3hJ-taicM/maxresdefault.jpg)
 
 “The future of research depends on keeping high-quality, peer-reviewed content central to AI-powered discovery," says Josh Jarrett, Senior Vice President of AI Growth at Wiley. "This partnership sets the standard for integrating trusted scientific content with AI platforms while creating a scalable solution for other institutions. By adopting the Model Context Protocol, we're ensuring authoritative research remains discoverable in an AI-driven landscape.”
 

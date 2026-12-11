@@ -22,9 +22,9 @@ Related articles
 
 - Science
 
-  Nov 4, 2026
+  Dec 8, 2026
 
-  [Investigating vault particles with Claude](https://www.anthropic.com/research/investigating-vault-particles-with-claude)
+  [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
 [View more](https://www.anthropic.com/search?topic=discovery)
 

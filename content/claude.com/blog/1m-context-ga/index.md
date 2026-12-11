@@ -4,10 +4,10 @@ Standard pricing now applies across the full 1M window for both models, with no 
 
 ‍
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude Platform, Claude Code
-- DateMarch 13, 2026
-- Reading time3 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude Platform, Claude Code
+- Date March 13, 2026
+- Reading time 3 min
 - ShareCopy link
 
 Claude Opus 4.6 and Sonnet 4.6 now include the full 1M context window at standard pricing on the Claude Platform. Standard pricing applies across the full window — $5/$25 per million tokens for Opus 4.6 and $3/$15 for Sonnet 4.6. There's no multiplier: a 900K-token request is billed at the same per-token rate as a 9K one.
@@ -135,29 +135,27 @@ See our [documentation](https://platform.claude.com/docs/en/build-with-claude/co
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 8, 2026
+[Article Dec 10, 2026
 
-### Bringing QuickBooks Financial Platform into Claude
+### Work has a new rhythm with Claude Duet
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Keep agents working while they wait for tools
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Find and build on artifacts your coworkers share
 
-### Run Claude on premises via AWS AI Factories
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
 
 ## Transform how your organization operates with Claude
 

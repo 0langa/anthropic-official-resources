@@ -5,7 +5,7 @@ Name, resume, branch, and switch between Claude Code conversations. Covers `--co
 
 A [session](/docs/en/glossary#session) is a saved conversation tied to a project directory. Claude Code stores it locally as you work, so you can resume where you left off, branch to try a different approach, or switch between tasks.
 
-The [desktop app](/docs/en/desktop#work-in-parallel-with-sessions), [claude.ai/code](/docs/en/claude-code-on-the-web), and the [VS Code extension](/docs/en/vs-code-guide#resume-past-conversations) each keep their own session list, and the desktop app can also [resume a CLI session](/docs/en/desktop#coming-from-the-cli). This page covers the CLI.
+The VS Code extension [shares the CLI's conversation history](/docs/en/vs-code-settings#continue-a-conversation-in-the-cli), and the [desktop app](/docs/en/desktop#work-in-parallel-with-sessions) can [resume a CLI session](/docs/en/desktop#coming-from-the-cli). This page covers the CLI. For cloud sessions, see [Use Claude Code in the cloud](/docs/en/claude-code-on-the-web).
 
 ## Resume a session
 

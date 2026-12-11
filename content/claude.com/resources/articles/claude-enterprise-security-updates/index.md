@@ -1,9 +1,9 @@
 # More visibility and control over Claude Enterprise for security teams
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude Enterprise, Claude apps
-- DateNovember 5, 2026
-- Reading time9 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude Enterprise, Claude apps
+- Date November 5, 2026
+- Reading time 9 min
 - ShareCopy link
 
 [Claude Enterprise](https://claude.com/solutions/enterprise) has new security and admin features, including a security center, generally available [inference hooks](https://claude.com/resources/articles/claude-enterprise-inference-hooks), centralized management, and additional access controls.
@@ -69,7 +69,7 @@ These features are available for Claude Enterprise, with some exceptions during 
 
 The [security center](https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center) is in beta. [Inference hooks](https://support.claude.com/en/articles/16059458-inference-hooks-overview), including prompt hooks and pre-tool-call hooks, are generally available. Admins can manage both inference hooks and the security center in Organization settings.
 
-[Centralized management](https://support.claude.com/en/articles/18232924) is also in beta. To start setup, an admin of any organization under your parent goes to admin.claude.com and proposes the parent organization admins. Admins of the other organizations review and approve, and the last approval completes setup. Setup can't be undone, so identify your parent organization admins before you start.
+[Centralized management](https://support.claude.com/en/articles/18232924) is generally available. To start setup, an admin of any organization under your parent goes to admin.claude.com and proposes the parent organization admins. Admins of the other organizations review and approve, and the last approval completes setup. Setup can't be undone, so identify your parent organization admins before you start.
 
 [Signing members out](https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans) through the Admin API and the [self-serve IP allowlist](https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting) are in beta. Owners can manage [Claude Desktop settings](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop) in Organization settings, also in beta.
 
@@ -79,29 +79,27 @@ The [security center](https://support.claude.com/en/articles/18246629-review-you
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 8, 2026
+[Article Dec 10, 2026
 
-### Bringing QuickBooks Financial Platform into Claude
+### Work has a new rhythm with Claude Duet
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Keep agents working while they wait for tools
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Find and build on artifacts your coworkers share
 
-### Run Claude on premises via AWS AI Factories
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
 
 ## Transform how your organization operates with Claude
 

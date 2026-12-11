@@ -64,6 +64,8 @@ Both paths move the same content for each person. Before you confirm, the last s
 
 - Public links to artifacts you shared with anyone who has the link. These usually stop working. The artifact itself can still move, as a private copy.
 
+- Your Claude profile's list of artifacts. They come off your profile, and you can't add them back. You keep your username, and a public profile stays public. You can make it private, but making it public again requires a Pro, Max, or Ultra plan.
+
 - Pending share invites
 
 - Cowork tasks in the cloud, including scheduled tasks. On Pro, Max, and Ultra plans, tasks started since October 6, 2026 **[run in the cloud](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile#h_fd499216c4)**, even in Claude Desktop. They sit beside your chats, so they're easy to mistake for chats. Download any files or outputs you want to keep before you migrate.
@@ -80,7 +82,7 @@ Before you migrate, do the following in **[your personal account](#h_c20f7490d4)
 
 1. To keep a copy of your chats, **[export your data](https://support.claude.com/en/articles/9450526-export-your-claude-data)**. Download the file before you start the move: that export's link stops working once the account closes. The export doesn't include copies of your artifacts or the original files you uploaded.
 
-2. Export any Claude Docs or Claude Sheets you want to keep. You can **[export a doc](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs#h_9920271284)** as Word, PDF, Markdown, or Google Docs.
+2. Export any Claude Docs or Claude Sheets you want to keep. You can **[export a doc](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs#h_9920271284)** as Word, PDF, Markdown, HTML, plain text, or Google Docs.
 
 3. Download any custom skills you want to keep: go to **[Customize > Skills](https://claude.ai/customize/skills)**, click the skill to open it, then click "..." and select "Download."
 
@@ -210,7 +212,7 @@ For the full walkthrough of your options, deadlines, and what happens to your su
 
 You may have both a personal account and an organization account tied to the same email address. You can switch between them by clicking your initials or name in the lower left corner of the screen.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1796746500&amp;signature=292b6778aca6a819c4ad3612a870ebbb55d09d4dd671e339f45f1eaa78b3dbd3&amp;req=diMmFMh3noJbXvMW1HO4zXhPnNYxzBlkufhmlOXMdYYKcvRen7aVwRR%2BHCfl%0Aw%2F5nJCP4kRcHLByeT9E%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1797025500&amp;signature=2b034e13e3e0574761e49f22a4f4024a3f354900b17a1284b43d8f886d45b102&amp;req=diMmFMh3noJbXvMW1HO4zXhPnNc2yhpkufhmlOXMdYa6YeEIDJ337SX5BSbQ%0ACZoePpz71bkqveEbH14%3D%0A)
 
 A blue checkmark shows which account you're currently using. Click the other account to switch to it and access its separate chats and projects.
 

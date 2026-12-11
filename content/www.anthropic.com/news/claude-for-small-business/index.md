@@ -38,7 +38,7 @@ Claude for Small Business is a toggle install that puts Claude to work inside th
 
 ### How it works
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FlserpKbUDjc%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/lserpKbUDjc/maxresdefault.jpg)
 
 Toggle on Claude for Small Business inside Claude Cowork, connect the tools you already use, and pick the job. Claude does the work; you approve before anything sends, posts, or pays.
 

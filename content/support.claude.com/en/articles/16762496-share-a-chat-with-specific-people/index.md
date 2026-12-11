@@ -1,6 +1,6 @@
 # Share a chat with specific people
 
-You can share a chat with specific people by inviting them by email. This is the default way to share a chat and keeps it private to the people you choose. Invited people can view a snapshot of the chat but can't reply, copy it into their own account, or continue the conversation.
+You can share a chat with specific people by inviting them by email. This is the default way to share a chat and keeps it private to the people you choose. Invited people can view a snapshot of the chat but can't change it.
 
 Sharing with specific people is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise) on claude.ai. If you want anyone with the link to be able to view a chat instead, see **[Public links for shared chats](https://support.claude.com/en/articles/16762437)**.
 
@@ -30,9 +30,9 @@ They don't see:
 
 - Files you attached to the chat (unless sharing was done within your organization)
 
-- Raw data from connectors or MCP tool calls, only Claude's final responses
+- Raw data from connectors or MCP tool calls
 
-Shared chats are view only. Recipients can't continue the chat, copy it to their account, or download files from it.
+Recipients can't change a shared chat. They also can't continue it, copy it to their account, or download files from it, with one exception: on Team and Enterprise plans, members of your organization may be able to open the chat's files and continue the chat on their own. If they continue it, they keep a copy of its files.
 
 ## If the person doesn't have a Claude account
 
@@ -74,9 +74,9 @@ On Team and Enterprise plans, sharing stays inside your organization unless an a
 
 - A coworker who isn't a member of your organization yet counts as outside it, so you can invite them only if an admin has turned on **Share chats externally**.
 
-- On Enterprise plans, admins can export audit logs that include sharing activity.
+- On Enterprise plans, Owners and Primary Owners can export audit logs that include sharing activity.
 
-Admins control chat sharing in **[Organization settings > Data and privacy](https://claude.ai/admin-settings/data-privacy-controls)**, in the **Sharing** section:
+Owners and Primary Owners control chat sharing in **[Organization settings > Data and privacy](https://claude.ai/admin-settings/data-privacy-controls)**, in the **Sharing** section:
 
 - **Share chats:** Turns chat sharing on or off for your organization. The two settings below apply only while this is on. Turning it off also turns off **Share chats externally**, and people outside your organization don't get access back.
 
@@ -88,6 +88,8 @@ Admins control chat sharing in **[Organization settings > Data and privacy](http
 
 Click the link in the invite email and sign in with the email address the invite was sent to. If you see "You need access," check which account you're signed into. The page shows your current account so you can switch if needed.
 
+---
+
 ## Frequently asked questions
 
 ### Can people I invite forward the chat to someone else?
@@ -96,7 +98,7 @@ No. The link only opens for the invited email. They'd need to ask you to add the
 
 ### Can I give someone edit access or let them continue the chat?
 
-No. Shared chats are view only.
+No one else can edit your chat. On Team and Enterprise plans, members of your organization may be able to continue it on their own.
 
 ### Does the person I invite know I checked whether they have an account?
 

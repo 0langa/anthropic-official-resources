@@ -2,11 +2,11 @@
 
 We’re releasing new [Claude for Small Business](https://claude.com/solutions/small-business) workflows and integrations to help owners run and grow their business. We're also kicking off the next leg of our Claude SMB tour, with free partner webinars and community-run workshops.
 
-- Category[Product updates](https://claude.com/resources/product-updates)
-- ProductClaude for Small Business
-- AuthorMichael Segner
-- DateSeptember 15, 2026
-- Reading time6 min
+- Category [Product updates](https://claude.com/resources/product-updates)
+- Product Claude for Small Business
+- Author Michael Segner
+- Date September 15, 2026
+- Reading time 6 min
 - ShareCopy link
 
 [Claude for Small Business](http://claude.com/plugins/small-business) now includes 43 workflows and 27 new integrations with tools small businesses already use, including Shopify, Salesforce, TikTok, Atlassian, Zoom, Xero, Gusto, Square, Stripe, and Zapier. The new workflows extend Claude from running the back office to growing the business, and they arrive with a fall schedule of free in-person workshops and partner webinars for owners who want help getting started.
@@ -468,29 +468,27 @@ We're partnering with [Goldman Sachs 10,000 Small Businesses](https://www.goldma
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 8, 2026
+[Article Dec 10, 2026
 
-### Bringing QuickBooks Financial Platform into Claude
+### Work has a new rhythm with Claude Duet
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+### Keep agents working while they wait for tools
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Find and build on artifacts your coworkers share
 
-### Run Claude on premises via AWS AI Factories
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[ArticleNov 30, 2026
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
 
 ## Transform how your organization operates with Claude
 

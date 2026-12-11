@@ -362,7 +362,7 @@ Pressing Enter still submits your prompt in INSERT mode, unlike standard Vim. Us
 ## Related resources
 
 * [Interactive mode](/docs/en/interactive-mode): full keyboard shortcut reference and the Vim key table
-* [Keybindings](/docs/en/keybindings): remap any Claude Code shortcut, including Enter and Shift+Enter
+* [Keybindings](/docs/en/keybindings): remap Claude Code shortcuts, including Enter and Shift+Enter
 * [Fullscreen rendering](/docs/en/fullscreen): details on scrolling, search, and copy in fullscreen mode
 * [Hooks guide](/docs/en/hooks-guide): more Notification hook examples for Linux and Windows
 * [Troubleshooting](/docs/en/troubleshooting): fixes for issues outside terminal configuration

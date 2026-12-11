@@ -193,3 +193,11 @@ When Claude answers a request that should have gone to the owner, or sends the o
 - [Triage requests(opens in new tab)](https://claude.com/docs/claude-tag/users/use-cases/triage-requests): the Claude Tag docs on triaging a request channel.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

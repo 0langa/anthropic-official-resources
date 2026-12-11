@@ -22,7 +22,7 @@ These capabilities make it easy to produce professional documents by simply chat
 
 - Organization owners can disable it in organization settings
 
-- Network access is disabled by default; owners can enable it in organization settings
+- Network access is enabled by default, with access to package managers only; owners can change or disable it in organization settings
 
 **Enterprise plan:**
 
@@ -48,7 +48,7 @@ These capabilities make it easy to produce professional documents by simply chat
 
 To give Claude access to external data sources, toggle **Allow network egress** on:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c3f6d52/CleanShot+2026-02-11+at+16_34_47%402x.png?expires=1796748300&amp;signature=a5f3951215739f22072e3aef57f6c03dfc16db51866e982a38d72cf0d8d2ac89&amp;req=diAiEs55mYFfXPMW1HO4zYFJygtCCJHNPQVowIiib2mZI8KCdkjhe6f6xIVl%0ASCW8d4Qq710ZO%2BYlU2g%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c3f6d52/CleanShot+2026-02-11+at+16_34_47%402x.png?expires=1797163200&amp;signature=580b2e5639499776cfae75346751772e97ba5c79510f9860dcf7e04010e39349&amp;req=diAiEs55mYFfXPMW3nq%2BgWwhvHahSPEU6Op%2BPMWT8DgO%2BXXAVg0bczNkJfh9%0AvMr71LFAV0%2BWMbEEmwQhFt%2BQQ9w%3D%0A)
 
 ### Enabling on Claude Mobile
 
@@ -60,43 +60,45 @@ To enable or disable this feature on Claude for iOS or Android on Free, Pro, Max
 
 Team and Enterprise organization owners can control network access settings in **[Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities)**. After enabling code execution and file creation, choose from the following options to configure network access for your team:
 
-- **Allow network egress toggled off:** Claude operates with pre-installed packages only, with no internet access. This provides maximum security for sensitive environments.
+- **Allow network egress toggled off:** Claude operates with pre-installed packages only. Code in the sandbox has no internet access. Connectors and artifacts can still send data.
 
 - **Allow network egress to package managers only (default):** Claude can access approved package managers (npm, PyPI, GitHub, etc.) to install necessary software packages. This balances functionality with security, but some advanced features may be limited.
 
 - **Allow network egress to package managers and specific domains:** Claude can access package managers plus additional domains you specify. Add domains individually to whitelist specific resources your organization needs:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1789945362/ad72504d5429960f369b8b91b43c/86f06c0e-6eaa-4574-a4cb-2c38b273613a?expires=1796748300&amp;signature=2222c81ffca077bd2b5423983230f5d1562b8b26e506d76407c9701f84d05830&amp;req=dScvH8B6mIJZW%2FMW1HO4zXJcB2tEkSFIpMW6Iph6YZdpG9HagyZ91GjcALZQ%0AbMdHNMjbpb17fcmj5rg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1789945362/ad72504d5429960f369b8b91b43c/86f06c0e-6eaa-4574-a4cb-2c38b273613a?expires=1797163200&amp;signature=c109354e7116aa77d1dd2cd96e6c2ea7be86c57bafb11c5cec3a785d152f883a&amp;req=dScvH8B6mIJZW%2FMW3nq%2BgdQoTgnuU9ReC5zNBj0zeZRajyP9eXZvIlMq1pmP%0AhvidukauknuZRIerBJObI%2BJoHLE%3D%0A)
 
 **All domains:** Claude has full internet access except for domains on Anthropic's legal blocklist. While this provides maximum flexibility for file creation and analysis tasks, it’s also the riskiest option. Please review the **[security considerations below](#h_0ee9d698a1)** before enabling “All domains”:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1789945361/e3188cb8edb9ca7c303615da6378/f1c99a7d-5956-48d5-9ec7-b7ae6c8c3d28?expires=1796748300&amp;signature=9c298386de6623a8d699e8de52023ee3bad37d83703e0bb00b0102bc8cfb5046&amp;req=dScvH8B6mIJZWPMW1HO4zdnseRKV6jehqgKIA6CM1toPIuZa4EXpxU9mpWfd%0ASO7X7zjEQxWoaeIWMRo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1789945361/e3188cb8edb9ca7c303615da6378/f1c99a7d-5956-48d5-9ec7-b7ae6c8c3d28?expires=1797163200&amp;signature=b7ad0692b097f4ec782c2062c86b990f653df95dff6aba2cd336b5eb2c9b331a&amp;req=dScvH8B6mIJZWPMW3nq%2BgcDM0aePmJpLluWqj03ykB7vKkJZ7aTbTJ2PNoOy%0A428pBgPZvT4kbN7Gzgcuijtw5KE%3D%0A)
 
 ---
 
 ## How does disabling network access address security concerns with code execution and file creation?
 
-Disabling network access prevents code in Claude's sandboxed environment from sending data out. Connectors can still send data.
+Disabling network access prevents code in Claude's sandboxed environment from sending data out. Connectors and artifacts can still send data.
 
 ### How it works
 
 When Claude executes code or creates files, it operates within an isolated, sandboxed container. This means the work happens in a controlled environment separate from your systems. However, if network access is enabled, there's a potential risk: through prompt injection or other attacks, Claude could theoretically be tricked into sending data to external servers.
 
-Disabling network access reduces this risk. Your team still gets Claude's full code execution and file creation capabilities - building Excel models, creating presentations, analyzing data—and code in the sandbox can't send data out, but connectors still can.
+Disabling network access reduces this risk. Your team still gets Claude's full code execution and file creation capabilities—building Excel models, creating presentations, analyzing data—and code in the sandbox can't send data out, but connectors and artifacts still can.
 
 ### A phased approach to network access
 
 Claude is most powerful with network access enabled, allowing it to install new packages and dependencies, pull in real-time data, and interact with web services. For organizations comfortable with that risk profile, enabling access to vetted, trusted domains unlocks the full potential of code execution and file creation. For those taking a more cautious approach, we recommend starting with network access disabled and adjusting as your team builds confidence:
 
-1. **Start with network access off.** This is the most secure configuration. Claude can execute code and create files, but code in the sandbox can't communicate externally. Connectors still can.
+1. **Start with network access off.** This is the most secure configuration. Claude can execute code and create files, but code in the sandbox can't communicate externally. Connectors and artifacts still can.
 
 2. **Enable package managers.** Unlocks pip, npm, and other package managers to install dependencies - significantly expands what Claude can build.
 
 3. **Expand network access as needed.** Add specific domains to an allowlist based on business requirements, maintaining visibility into what's permitted.
 
-This approach gives you defense in depth—even if there were vulnerabilities in the sandbox or a successful prompt injection, disabled network access helps prevent code in the sandbox from sending data outside Anthropic's infrastructure. Connectors can still send data.
+This approach gives you defense in depth—even if there were vulnerabilities in the sandbox or a successful prompt injection, disabled network access helps prevent code in the sandbox from sending data outside Anthropic's infrastructure. Connectors and artifacts can still send data.
 
 **Note:** If MCP (Model Context Protocol) integrations are enabled, network communication remains possible through those connections regardless of the network egress setting. This includes file transfers with connectors. Organizations should evaluate MCP configurations separately.
+
+If artifacts are enabled, Claude can read the artifacts a user can open and save to many of them, including shared and public ones, regardless of the network egress setting. Claude could be tricked into saving data to an artifact that other people can open. Organizations should evaluate their **[artifact sharing settings](https://support.claude.com/en/articles/16994751)** separately.
 
 ---
 
@@ -182,8 +184,6 @@ In line with our **[safe and trustworthy agents framework](https://www.anthropic
 
 - Given you the ability to review and audit actions taken by Claude within the sandbox environment.
 
-- Disabled public sharing of conversations that include any file artifacts from the code execution and file creation feature for Free, Pro, Max, and Ultra users.
-
 - Limited the duration of tasks that can be completed by Claude and the length of time you can use a single sandbox container to avoid loops of malicious activity.
 
 - Implemented sandbox isolation such that no sandbox environments are ever shared between users.
@@ -204,7 +204,7 @@ Team and Enterprise owners have full control over this feature, including:
 
 - Configuring domain whitelisting to allow access only to specific approved domains
 
-**Note:** Claude can only be tricked into leaking data it has access to in a conversation via an individual user's prompt, project, or activated connections.
+**Note:** Claude can only be tricked into leaking data it has access to in a conversation via an individual user's prompt, project, artifacts, or activated connections.
 
 ---
 

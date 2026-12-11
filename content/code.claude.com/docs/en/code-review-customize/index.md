@@ -240,4 +240,5 @@ If the check run mentions `REVIEW.md`, see [The check run mentions REVIEW.md](/d
 * [Read and request reviews on a pull request](/docs/en/code-review-pull-requests#severity-levels): what each severity level means and how findings appear
 * [Set up Code Review](/docs/en/code-review-setup): the review level and when reviews run, which an Owner sets
 * [Review locally with `/code-review`](/docs/en/code-review-local): the `/code-review` command, its arguments, and effort levels
+* [Measure reviews with `/eval-builder`](/docs/en/eval-builder): score the local `/code-review` command on your past bugs, and compare scores after a root `REVIEW.md` change
 * [Memory](/docs/en/memory): how `CLAUDE.md` files work across Claude Code

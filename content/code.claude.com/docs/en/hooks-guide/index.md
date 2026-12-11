@@ -178,7 +178,7 @@ The empty `matcher` fires on all notification types. To fire only on specific ev
 
 | Matcher | Fires when |
 | :- | :- |
-| `permission_prompt` | Claude needs you to approve a tool use or a sandboxed command's [network request](/docs/en/sandboxing#network-isolation), and the prompt has waited about six seconds |
+| `permission_prompt` | Claude needs you to approve a tool use or a sandboxed command's [network request](/docs/en/sandbox-setup#network-isolation), and the prompt has waited about six seconds |
 | `idle_prompt` | Claude finished responding about 60 seconds ago and you haven't typed since |
 | `auth_success` | Authentication completes |
 | `auth_storage_failure` | Your sign-in completes, but Claude Code can't save the new credentials to its [credential storage](/docs/en/authentication#credential-management). Fires in place of `auth_success` |
@@ -308,7 +308,7 @@ Ask Claude to add a comment to your `.env` file. Claude Code blocks the edit bef
 
 Claude can still change the protected files with shell commands. To block some of those commands, add an [`Edit` deny rule](/docs/en/permissions#what-read-and-edit-rules-cover) per path under `permissions.deny` in `.claude/settings.json`, like `Edit(/.env)` for the project root's `.env`.
 
-Even with those rules, Claude can change `.env` in other ways. To limit which files commands can write to, see [Configure sandboxing](/docs/en/sandboxing#configure-sandboxing).
+Even with those rules, Claude can change `.env` in other ways. To limit which files commands can write to, [configure the sandbox](/docs/en/sandbox-setup#configure-sandboxing).
 
 ### Re-inject context after compaction
 
@@ -630,7 +630,7 @@ On `PreToolUse`, you can also return `"ask"` to show the user the normal permiss
 * Calls to [tools an Agent SDK app marks `always_ask`](/docs/en/agent-sdk/custom-tools#require-approval-for-specific-tools), unless the [permission mode approves the call](/docs/en/agent-sdk/typescript#permission-modes-that-can-approve-an-always_ask-call)
 * Connector tools [your organization set to `ask`](/docs/en/mcp#organization-controls-on-connector-tools) in sessions where that setting reaches Claude Code
 
-For what `"allow"` does in plan mode, see [Hook approvals in plan mode](/docs/en/permissions#hook-approvals-in-plan-mode).
+For what `"allow"` does in plan mode, see [Hook approvals in plan mode](/docs/en/permissions#hook-approvals-in-plan-mode). For auto mode, see [Hook approvals in auto mode](/docs/en/permissions#hook-approvals-in-auto-mode).
 
 A fourth value, `"defer"`, is available in [non-interactive mode](/docs/en/headless) with the `-p` flag. Returning it ends the turn with the tool call preserved, so an Agent SDK wrapper can collect input and resume. See [Defer a tool call for later](/docs/en/hooks#defer-a-tool-call-for-later) in the reference.
 
@@ -816,7 +816,7 @@ Whether your hook command runs depends on the shape of your `if` pattern and the
 | `Bash(git *)` | `echo $(date)` | no | no subcommand matches `git *` |
 | `Bash(git push *)` | `echo $(date)` | yes | patterns that specify more than the command name run the hook anyway on `$()`, backticks, or `$VAR` |
 
-When Claude Code can't split the Bash input into subcommands, it runs your hook regardless of the pattern. The [Bash matching table](/docs/en/hooks#bash-if-matching) covers the command shapes Claude Code can and can't narrow by subcommand. Because the filter is best-effort, use the [permission system](/docs/en/permissions) rather than a hook to enforce a hard allow or deny.
+When Claude Code can't split the Bash input into subcommands, it runs your hook without applying the pattern. The [Bash matching table](/docs/en/hooks#bash-if-matching) covers the command shapes Claude Code can and can't narrow by subcommand. Because the filter is best-effort, use the [permission system](/docs/en/permissions) rather than a hook to enforce an allow or deny.
 
 To match multiple tool names, use separate handlers each with its own `if` value, or match at the `matcher` level where pipe alternation is supported.
 
@@ -908,6 +908,10 @@ This example verifies that tests pass before allowing Claude to stop, and uses t
 }
 ```
 
+> [!NOTE]
+>
+> To let the hook run your tests, add an [allow rule](/docs/en/permissions#bash) such as `Bash(npm test *)`.
+
 Use prompt hooks when the hook input data alone is enough to make a decision. Use agent hooks when you need to verify something against the actual state of the codebase.
 
 For full configuration options, see [Agent-based hooks](/docs/en/hooks#agent-based-hooks) in the reference.
@@ -979,6 +983,8 @@ With a hook in a settings file or a plugin's `hooks/hooks.json` you can't loosen
   * Connector tools [your organization set to `ask`](/docs/en/mcp#organization-controls-on-connector-tools) in sessions where that setting reaches Claude Code
 
   In [plan mode](/docs/en/permissions#hook-approvals-in-plan-mode), if your `PreToolUse` hook returns `"allow"` for a file edit, you get the same prompt, block, or approval the edit would get with no hook. To lift this limit on hook approvals, [approve the plan](/docs/en/permission-modes#review-and-approve-a-plan) or switch to another permission mode.
+
+  If your hook is in a skill, command, or subagent, see [Hook approvals in auto mode](/docs/en/permissions#hook-approvals-in-auto-mode).
 * **`"deny"` in every permission mode**: a hook that returns `permissionDecision: "deny"` blocks the tool even in `bypassPermissions` mode or with `--dangerously-skip-permissions`. `PreToolUse` hooks fire before any permission-mode check, in every [permission mode](/docs/en/permission-modes), including `dontAsk`. This lets you enforce policy that users can't bypass by changing their permission mode.
 
 > [!NOTE]

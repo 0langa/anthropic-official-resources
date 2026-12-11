@@ -40,7 +40,7 @@ A DM is also the easiest place to find out what Claude knows and can do for your
 
 In a DM, Claude can draw on:
 
-- **Your daily tools:** your calendar, email, and files, through [your own connectors(opens in new tab)](https://claude.ai/customize/connectors).
+- **Your daily tools:** your calendar, email, and files, through [your own connectors(opens in new tab)](https://claude.ai/customize/connectors/yours).
 - **Information across your workspace:** any public channel in the workspace, by search, when you name it.
 - **Anything you bring to the conversation:** file attachments, images, or what you paste into the thread.
 
@@ -85,7 +85,7 @@ Reference list: three example use cases for messaging Claude in a DM, each with 
 In a DM, Claude can take action on your behalf. A few things to know before you let it:
 
 - **What Claude learns here stays separate:** what Claude learns here is [kept to this DM(opens in new tab)](https://claude.com/docs/claude-tag/users/memory), never added to the notes Claude shares across the workspace.
-- **Claude uses your connectors only for what you ask:** you can disconnect any of them from your [Claude account's connector settings(opens in new tab)](https://claude.ai/customize/connectors).
+- **Claude uses your connectors only for what you ask:** you can disconnect any of them from your [Claude account's connector settings(opens in new tab)](https://claude.ai/customize/connectors/yours).
 - **Anything Claude does in your tools is done under your name:** review before you let it send or change something.
 - **Your DM is not visible to any channel:** nothing you do here reaches the team's channels unless you ask Claude to post there, and a channel's connections stay with that channel.
 

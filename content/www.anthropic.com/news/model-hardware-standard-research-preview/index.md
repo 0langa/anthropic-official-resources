@@ -34,6 +34,36 @@ It typically takes a lab or manufacturing facility weeks, if not months, to set 
 
 We’re sharing an early version of MHS with partners across science, robotics, electronics, and manufacturing so we can collaborate to build safety evaluations and develop best practices for AI systems operating physical equipment, ahead of making the standard open source. MHS works with any device that has a programmable interface. It is also model-agnostic, and any agent harness can access it using standard protocols, such as the [Model Context Protocol](https://www.anthropic.com/news/model-context-protocol). To apply for access to the research preview, [head here](https://www.modelhardwarestandard.com/).
 
+## How our partners are using MHS
+
+Case study
+
+What they did with MHS
+
+[Genentech](https://www.anthropic.com/news/model-hardware-standard-research-preview)
+
+Tested automating a standard protein assay
+
+[University of Washington Baker and Pinglay labs](https://www.anthropic.com/news/model-hardware-standard-research-preview)
+
+Monitored instruments remotely and ran an agent-supervised qPCR
+
+[Carnegie Mellon University](https://www.anthropic.com/news/model-hardware-standard-research-preview)
+
+Ran dose-response experiments about three times faster
+
+[HHMI Janelia](https://www.anthropic.com/news/model-hardware-standard-research-preview)
+
+Unified a microscopy rig that had relied on seven vendor programs
+
+[QuEra Computing](https://www.anthropic.com/news/model-hardware-standard-research-preview)
+
+Stabilized lasers inside its quantum computers
+
+[Tetsuwan Scientific](https://www.anthropic.com/news/model-hardware-standard-research-preview)
+
+Ran qPCRs to profile pollution in a California creek
+
 ## How MHS works
 
 Embedded media: https://assets.claude.com/af63049620774e379536a9bb28df7304c62f86af.mp4

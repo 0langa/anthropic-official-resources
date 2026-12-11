@@ -75,6 +75,13 @@ def add_user_message(messages, message):
         "content": message.content if isinstance(message, Message) else message
     }
     messages.append(user_message)
+
+def add_assistant_message(messages, message):
+    assistant_message = {
+        "role": "assistant",
+        "content": message.content if isinstance(message, Message) else message
+    }
+    messages.append(assistant_message)
 ```
 
 This allows you to pass in either a string, a list of blocks, or a complete message object.

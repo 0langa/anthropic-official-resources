@@ -58,7 +58,7 @@ If your message box shows "Chat" and "Cowork" options and you want to use Cowork
 
 You can also upload a custom plugin file if you built one yourself. On Team and Enterprise plans, a colleague can share a plugin with you directly instead of sending you the file. See **[Use a plugin shared with you](#h_ef985546b4)** below. Plugins you add in Claude on the web or in Claude Desktop are saved to your account, not to your computer, so they follow you to chat, Cowork, and Claude Code.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2100409211/fc01614dde1a616fa31ffaa9cb04/47bacf5b-a810-45b5-a468-9769f1a58ef8?expires=1796839200&amp;signature=87c1f519c6ef89488504695373c7e052153082b5f5b7c084737997261693ce79&amp;req=diEnFs1%2BlINeWPMW3nq%2BgVBR61lOvJQQ0y9Cn8XYmtAdsGzSxOue6SalXhYf%0ATBiQ58%2BftMVpb4xvh%2FWOZuKUsUs%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2100409211/fc01614dde1a616fa31ffaa9cb04/47bacf5b-a810-45b5-a468-9769f1a58ef8?expires=1797027300&amp;signature=979d841f9732cef7c1f0692327baee80886cfbaf7ffd2bac48c6dbd8ef6db4cf&amp;req=diEnFs1%2BlINeWPMW1HO4zZF3IxLdMfJWxakFVfq5Wwztulm9hk6H1oLZVkCy%0A4ZWx%2BTeyWiqEjNa7Js0%3D%0A)
 
 If you're on the Enterprise plan and your organization has skill scanning turned on, plugins are checked for malicious content when they're installed or updated. A plugin with malicious content is blocked, and one that may carry risk shows a caution banner. Learn more about **[skill and plugin scanning](https://support.claude.com/en/articles/15927065)**.
 
@@ -68,7 +68,7 @@ If you're on the Enterprise plan and your organization has skill scanning turned
 
 Each plugin you add brings skills and commands you can use while working with Claude. Type "/" or click the "+" button to see the available skills from your plugins, in chat and in Cowork. In Cowork, you can also run a plugin's command by typing `/plugin-name:command`. Click any skill to see its details.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1796839200&amp;signature=2c124b21ccc31474a24fbc33214fb3c9309d42034fcc773d2376edbbee5d4977&amp;req=diEiEcp3m4lbXfMW3nq%2BgasPOp6KGwjpLOYpIe1p%2BLYhr5BFMUnQOLol%2Fsbf%0AThokcqA5FpZQnvBDtlqRwXn5BxM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797027300&amp;signature=77001c0bf0c11fca9b4750f35ccc0ebe7bd242b1f46c72a3a4a4e1f638b4a554&amp;req=diEiEcp3m4lbXfMW1HO4zf4NBfH8gUeXmKUxugP2BQtGnWt%2FDQ1YmpCF3Lh6%0AWRDA1qCesPs0ghA%2BBk4%3D%0A)
 
 ---
 
@@ -92,7 +92,7 @@ Want to create something from scratch? The "Plugin Create" plugin walks you thro
 
 ## Turn on plugin sharing for your organization
 
-Owners and Primary Owners of Team and Enterprise organizations can turn on skill and plugin sharing for members of the organization. Plugin sharing uses the same settings and toggles as skill sharing.
+Owners and Primary Owners of Team and Enterprise organizations can turn skill and plugin sharing on or off for members of the organization. Plugin sharing uses the same settings and toggles as skill sharing. Sharing with specific people is on by default for Team plans and for Enterprise organizations that haven't changed this setting. It's off by default for HIPAA-ready organizations. Sharing with groups (Enterprise plans) is off by default.
 
 To enable plugin sharing:
 
@@ -108,7 +108,7 @@ To let users publish plugins to the organization library, use the **Publishing**
 
 ## Share a plugin
 
-After an Owner or Primary Owner turns on plugin sharing, you can share a plugin you uploaded or created in Customize with specific colleagues (Team and Enterprise plans) or with a group (Enterprise plans). The people you share with get your current version, and you can stop sharing at any time. Plugins you added from a marketplace can't be shared.
+When plugin sharing is on for your organization, you can share a plugin you uploaded or created in Customize with specific colleagues (Team and Enterprise plans) or with a group (Enterprise plans). The people you share with get your current version, and you can stop sharing at any time. Plugins you added from a marketplace can't be shared.
 
 **Note:** If you don't see the option to share, check with your organization owner.
 

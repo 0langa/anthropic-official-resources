@@ -23,11 +23,11 @@ Topics
 
 Related articles
 
-- Economics
+- Societal Impacts
 
-  Jun 16, 2026
+  Dec 9, 2026
 
-  [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise)
+  [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 [View more](https://www.anthropic.com/search?topic=how-people-use-ai)
 

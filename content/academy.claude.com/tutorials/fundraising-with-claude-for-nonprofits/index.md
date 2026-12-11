@@ -89,13 +89,15 @@ After the last question I'll show you the whole map here in the chat, and I'll s
 
 Where do your official written documents live?Choose one of 2 options.Question 1 of 3
 
+AOn a computer
+
+BWe don't track this
+
+
+
 1 of 3
 
-1On a computer
-
-2We don't track this
-
-Skip
+Skip
 
 Claude asks where Maple Hollow keeps its records
 
@@ -107,13 +109,13 @@ Claude shows Kofi the map, in his words, before saving it
 
 Is this map right, and should I save it?Choose one of 3 options.
 
-1Yes, save it as it is
+AYes, save it as it is
 
-2Change something first
+BChange something first
 
-3Don't save it
+CDon't save it
 
-Skip
+
 
 Saved. In later chats I'll check this map first, so you won't need to explain where your records are.
 
@@ -211,13 +213,13 @@ Claude writes a sample in Maple Hollow's voice
 
 Does the sample sound like Maple Hollow?Choose one of 3 options.
 
-1Yes, that is us
+AYes, that is us
 
-2Close. I have a few fixes
+BClose. I have a few fixes
 
-3Not yet
+CNot yet
 
-Skip
+
 
 It is close. One line is off: "There is a small chair for you." Nobody does anything in that line. When we invite someone in, a person does something, the way the spring appeal does: "Pull up a chair. A student will be glad to read to you."
 
@@ -246,13 +248,13 @@ Claude rewrites the line that sounded off
 
 With that line fixed, does it sound like Maple Hollow?Choose one of 3 options.
 
-1Yes, save it
+AYes, save it
 
-2One more fix
+BOne more fix
 
-3Not yet
+CNot yet
 
-Skip
+
 
 Saved. The guide is in memory now, so later chats can find it and write in Maple Hollow's voice. I saved it because you said it sounds like you.
 
@@ -348,17 +350,19 @@ Three answers would settle the open points above.
 
 What is the organization's whole operating budget this year?Choose one of 4 options.Question 1 of 3
 
+AAbout $126,000. The Reading Room is all we do
+
+BMore than $126,000 but under $1 million
+
+C$1 million or more
+
+DNot sure
+
+
+
 1 of 3
 
-1About $126,000. The Reading Room is all we do
-
-2More than $126,000 but under $1 million
-
-3$1 million or more
-
-4Not sure
-
-Skip
+Skip
 
 Claude asks Kofi three questions that the documents don't answer
 
@@ -522,6 +526,16 @@ You can review a board update, a job posting, or any other draft the same way.
 - [Nonprofit solutions page(opens in new tab)](https://claude.com/solutions/nonprofits): plans and pricing for nonprofits.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-mql8m27m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hkk3syn7.png)
+
+  Getting started with Claude for nonprofits
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)[Start Getting started with Claude for nonprofits](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)
 
 
 ## Video transcript

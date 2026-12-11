@@ -1,20 +1,24 @@
-# Building agents with Skills: Equipping agents for specialized work
+# Building agents with Agent Skills: Equipping agents for specialized work
 
 Skills package domain expertise in files agents can access and apply—turning general-purpose agents into knowledgeable specialists for real work.
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Code
-- DateJanuary 22, 2026
-- Reading time12 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Code
+- Date January 22, 2026
+- Reading time 15 min
 - ShareCopy link
 
-A lot has changed in the past year. MCP became the standard for agent connectivity with rapid adoption from industry leaders and the developer community. [Claude Code launched](https://www.anthropic.com/news/claude-3-7-sonnet) as a general-purpose coding agent. And we launched the [Claude Agent SDK](https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk), which now provides a production-ready agent out of the box.
+*Agent Skills are organized folders of instructions, scripts, and resources, built around a SKILL.md file, that agents discover and load on demand to do specialized work.*
 
-But as we've built and deployed these agents, we keep running into the same gap: agents have intelligence and capabilities, but not always the expertise to effectively tackle real work. This led us to [create Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills). Skills are organized collections of files that package domain expertise - workflows, best practices, scripts - in a format agents can access and apply. They turn a capable generalist into a knowledgeable specialist.
+A lot has changed since late 2024. MCP became the standard for agent connectivity with rapid adoption from industry leaders and the developer community. [Claude Code launched](https://www.anthropic.com/news/claude-3-7-sonnet) as a general-purpose coding agent. And we launched the [Claude Agent SDK](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk), which now provides a production-ready agent out of the box.
+
+But as we've built and deployed these agents, we keep running into the same gap: agents have intelligence and capabilities, but not always the expertise to effectively tackle real work. This led us to [create Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills). Skills are organized collections of files that package domain expertise - workflows, best practices, scripts - in a format agents can access and apply. They turn a capable generalist into a knowledgeable specialist.
 
 In this post, we'll explain why we stopped building specialized agents and started building skills instead, and how this shift is changing how we think about extending agent capabilities.
 
 ## **The new paradigm: code is all you need**
+
+Code has become a general-purpose interface for agents, so instead of building a separate agent for every domain, we now build general agents that work through code.
 
 We used to think agents in different domains would look very different. A coding agent, a research agent, one for finance, one for marketing—each seemed to need its own tools and scaffolding. The industry initially embraced this model of domain-specific agents. But as models improved in intelligence and agent capabilities progressed, we converged on a different approach.
 
@@ -30,7 +34,9 @@ But general capability isn't the same as expertise. When we started using Claude
 
 ## **The missing piece: domain expertise**
 
-Who would you want filing your taxes: a math genius figuring it out from first principles, or an experienced tax professional who's filed thousands of returns? Most people would choose the tax professional. Not because they're smarter, but because they have the right expertise.
+General-purpose agents are missing domain expertise: they reason well through new problems, but they can lack the accumulated, organization-specific knowledge a seasoned professional brings to real work.
+
+Ask yourself, who would you want filing your taxes: a math genius figuring it out from first principles, or an experienced tax professional who's filed thousands of returns? Most people would choose the tax professional. Not because they're smarter, but because they have the right expertise.
 
 Agents today are like that math genius: brilliant at reasoning through novel situations, but often lacking the accumulated expertise of a seasoned professional. They can do amazing things with proper guidance. However, they're often missing important context, can't easily absorb your organization's expertise, and don't automatically learn from repeated tasks.
 
@@ -38,12 +44,12 @@ Skills bridge this gap by packaging domain expertise in a format that agents can
 
 ## **What are Agent Skills?**
 
-Skills package domain expertise and procedural knowledge for agents.
+Agent Skills are folders that package domain expertise and procedural knowledge (instructions, scripts, and reference files) in a format any compatible agent can discover and load when a task calls for it.
 
 Copy
 
 ```
-anthropic_brand/
+brand-style-guidelines/
 ├── SKILL.md
 ├── docs.md
 ├── slide-decks.md
@@ -52,7 +58,22 @@ anthropic_brand/
 
 The simplicity of skills is deliberate. Files are a universal primitive that works with what you already have. You can version them with Git, store them in Google Drive, and share them with your team. This simplicity also means skill creation isn't limited to engineers. Product managers, analysts, and domain experts are already building skills to codify their workflows.
 
-## **Progressive disclosure**
+For the full reference, see the [Agent Skills documentation](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).
+
+### **What is a SKILL.md file?**
+
+A SKILL.md file is the one required file in every skill: YAML frontmatter with a name and description, followed by Markdown instructions the agent follows.
+
+The frontmatter has two required fields, name and description:
+
+- **Name**: Maximum 64 characters, using lowercase letters, numbers, and hyphens only. It can't contain XML tags or the reserved words "Anthropic" or "Claude."
+- **Description**: Non-empty, with a maximum of 1,024 characters and no XML tags. It must say what the skill does and when to use it, because the agent matches requests against it.
+
+The next section shows a minimal frontmatter example.
+
+Beyond SKILL.md, the open specification defines three optional folders: scripts/ for executable code, references/ for documentation the agent loads on demand, and assets/ for templates and other resources. For the complete format, see the [Agent Skills specification](https://agentskills.io/specification).
+
+## **How do Agent Skills work? Progressive disclosure**
 
 Skills can contain extensive information. To protect the context window and make skills composable, they use progressive disclosure: at runtime, only the metadata (name and description from the YAML frontmatter) is shown to the model.
 
@@ -60,14 +81,16 @@ Copy
 
 ```
 ---
-name: Anthropic Brand Style Guidelines
+name: brand-style-guidelines
 description: Anthropic's official brand colors and typography…
 ---
 ```
 
 If Claude determines a skill is needed, it reads the full SKILL.md file. For additional detail, skills can include a references/ directory with supporting documentation loaded only on demand.
 
-This three-tier approach means you can equip an agent with hundreds of skills without overwhelming its context window—metadata uses ~50 tokens, full SKILL.md files ~500 tokens, and reference files 2,000+ tokens and only when specifically needed.
+This three-tier approach means you can equip an agent with hundreds of skills without overwhelming its context window:
+
+<table class="DataTable-module-scss-module__1wNx5a__table"><thead><tr><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Level</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>When it loads</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Approximate token cost</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>What it contains</strong></span></th></tr></thead><tbody><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Metadata</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">At startup</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">About 100 tokens per skill</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Name and description</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Instructions</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">When the skill is triggered</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Under 5k tokens</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">The SKILL.md body</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Resources and code</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">As needed</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">None until accessed; scripts return only their output</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Reference files, scripts, templates</span></td></tr></tbody></table>
 
 ## **Skills can include scripts as tools**
 
@@ -107,17 +130,25 @@ Copy
 Use the `./apply_template.py` script to update a pptx file in-place.
 ```
 
+## **Agent Skills vs. MCP: what's the difference?**
+
+Agent Skills and MCP solve different problems: MCP servers connect an agent to external tools and data, while skills give it the procedural knowledge to use those connections well.
+
+[Skills and MCP servers work together](https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers) naturally. A competitive analysis skill might coordinate web search, internal databases via MCP, Slack message history, and Notion pages to synthesize a comprehensive report.
+
+<table class="DataTable-module-scss-module__1wNx5a__table"><thead><tr><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Option</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>What it provides</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>When it loads</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Context cost</strong></span></th><th class="DataTable-module-scss-module__1wNx5a__cell DataTable-module-scss-module__1wNx5a__headerCell text-body-2-serif" scope="col"><span class="DataTable-module-scss-module__1wNx5a__cellBlock"><strong>Trade-off</strong></span></th></tr></thead><tbody><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Agent Skills</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Procedural knowledge and scripts</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">On demand</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">About 100 tokens per skill until triggered</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Depends on a well-written description to trigger</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">MCP servers</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Connections to external tools and data</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">When the agent calls them</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Varies</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Provide access, not know-how</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Prompts</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Conversation-level instructions for one-off tasks</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Every conversation they're included in</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Always in context</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">The same guidance gets repeated across conversations</span></td></tr><tr><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Traditional tools</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Fixed functions</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Always available</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">Descriptions in context</span></td><td class="DataTable-module-scss-module__1wNx5a__cell text-body-3"><span class="DataTable-module-scss-module__1wNx5a__cellBlock">The model can't always modify or extend them</span></td></tr></tbody></table>
+
 ## **The skills ecosystem**
 
 The skills ecosystem has emerged quickly, and so far we've seen three major types of skills being built:
 
 ### **Foundational skills**
 
-These provide core capabilities everyone needs: working with documents, spreadsheets, presentations, etc. They encode best practices for document generation and manipulation. You can see what this looks like in practice by exploring the [foundational skills in our public repository](https://github.com/anthropics/skills/tree/main/skills/public).
+These provide core capabilities everyone needs: working with documents, spreadsheets, presentations, etc. They encode best practices for document generation and manipulation. You can see what this looks like in practice by exploring the [foundational skills in our public repository](https://github.com/anthropics/skills/tree/main/skills).
 
 ### **Partner skills**
 
-As skills standardize how agents interact with specialized capabilities, companies are building skills to make their services agent-accessible. [K-Dense](https://github.com/K-Dense-AI/claude-scientific-skills), [Browserbase](https://github.com/browserbase/agent-browse), [Notion](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0), and [many others](https://claude.com/resources/articles/organization-skills-and-directory) are creating skills that integrate their services directly, extending Claude's capabilities in specific domains while maintaining the simplicity of the skills format.
+As skills standardize how agents interact with specialized capabilities, companies are building skills to make their services agent-accessible. [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills), [Browserbase](https://github.com/browserbase/skills), [Notion](https://app.notion.com/p/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0), and [many others](https://claude.com/resources/articles/organization-skills-and-directory) are creating skills that integrate their services directly, extending Claude's capabilities in specific domains while maintaining the simplicity of the skills format.
 
 ### **Enterprise skills**
 
@@ -125,7 +156,7 @@ Organizations build proprietary skills encoding their internal processes and dom
 
 ## **Trends we see**
 
-As skills adoption grows, several patterns are emerging that point to where this paradigm may be heading. These trends shape how we think about skill design and the tooling we're building to support skill developers.
+As skills adoption grows, three trends stand out: skills are getting more complex, they work alongside MCP, and non-developers are building them. These trends shape how we think about skill design and the tooling we're building to support skill developers.
 
 ### **Increasing complexity**
 
@@ -134,10 +165,6 @@ Early skills were simple documentation references. Now we're seeing sophisticate
 - **Simple**: "Status report writer" (~100 lines) - Templates and formatting
 - **Intermediate**: "Financial model builder" (~800 lines) - Data retrieval, Excel modeling with Python
 - **Complex**: "RNA sequencing pipeline" (2,500+ lines) - Coordinates HISAT2, StringTie, DESeq2 analysis
-
-### **Skills and MCP**
-
-[Skills and MCP servers work together](https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers) naturally. A competitive analysis skill might coordinate web search, internal databases via MCP, Slack message history, and Notion pages to synthesize a comprehensive report.
 
 ### **Non-developer adoption**
 
@@ -156,7 +183,7 @@ Putting it all together, the emerging agent architecture looks like a combinatio
 
 Each layer has a clear purpose: the loop reasons, the runtime executes, MCP connects, and skills guide. This separation makes the system comprehensible and allows each piece to evolve independently.
 
-Consider what happens when you add a single skill to this architecture. The [frontend design skill](https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design) transforms Claude's frontend capabilities instantly. It provides specialized guidance on typography, color theory, and animation, activating only when building web interfaces. Progressive disclosure means it loads only when relevant. Adding new capabilities is straightforward.
+Consider what happens when you add a single skill to this architecture. The [frontend design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) transforms Claude's frontend capabilities instantly. It provides specialized guidance on typography, color theory, and animation, activating only when building web interfaces. Progressive disclosure means it loads only when relevant. Adding new capabilities is straightforward.
 
 ## **Deploying skills to new verticals**
 
@@ -183,25 +210,43 @@ We've also enhanced our [healthcare and life sciences offerings](https://www.ant
 - **FHIR development**: Helps developers write more accurate code for health data interoperability, connecting healthcare systems faster with fewer errors
 - **Prior authorization review**: Cuts administrative burden and accelerates patient access to needed care by cross-referencing coverage requirements, clinical guidelines, and patient records
 
-## **Standardizing Agent Skills**
+## **Where can you use Agent Skills?**
 
-To enable this vision, we're publishing [Agent Skills](https://agentskills.io/) as an open standard. Like MCP, we believe skills should be portable across tools and platforms. The same skill should work whether you're using Claude or other AI platforms. We've been collaborating with members of the ecosystem on the standard, and we're excited to see early adoption.
+You can use Agent Skills in Claude and in any agent product that supports the open standard. More than 70 agent platforms have integrated it.
+
+In Claude, skills are available in claude.ai, Claude Code, the Claude API, and Claude Managed Agents.
+
+We published [Agent Skills](https://agentskills.io/home) as an open standard in December 2025, and on October 22, 2026, we [donated it to the Agentic AI Foundation](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) under the Linux Foundation, where MCP also sits. Like MCP, we believe skills should be portable across tools and platforms. The same skill should work whether you're using Claude or other AI platforms. As of September 2026, 1 million skills have been published and nearly 280 million installed.
 
 When someone starts using an AI agent for the first time, it should already know what you and your team care about because skills capture and transfer that expertise. As this ecosystem grows, a skill built by someone else in the community can make your agent more useful, reliable, and capable - regardless of which AI platform they're using.
 
+## **How to create an Agent Skill**
+
+To create an Agent Skill, write a SKILL.md file with a name, a description of what the skill does and when to use it, and step-by-step instructions, then add any scripts or reference files and install the folder where your agent can find it.
+
+1. **Identify a task you repeat.**
+2. **Write SKILL.md**, following the field rules in "What is a SKILL.md file?" above.
+3. **Add scripts and reference files** that the instructions point to.
+4. **Install it.** In Claude Code, place the folder in ~/.claude/skills/ (personal) or .claude/skills/ (project); see [Use Skills in Claude Code](https://code.claude.com/docs/en/skills). In claude.ai, upload it as a zip; see how to [create custom skills in claude.ai](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills). On the API, upload it through the Skills API.
+5. **Test it on real tasks**, and refine the description if it doesn't trigger.
+
+The [skill-creator skill](https://github.com/anthropics/skills/tree/main/skills/skill-creator) in our public repository can guide you through these steps, and [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) covers what makes a skill work well.
+
 ## **Getting started**
+
+To get started with Agent Skills, pick the surface you build on (claude.ai, the Claude API, or Claude Code) and start from the resources below.
 
 We're converging on an architecture for general agents, and skills provide a paradigm for shipping and sharing new capabilities. The real value emerges from the collective knowledge base we build together: capturing expertise, transferring it across teams, and making every agent more capable than the last.
 
 **Resources:**
 
-- [Don’t Build Agents, Build Skills Instead](https://youtu.be/CEvIs9y1uog?si=yhYQH-ZTX0DfNdtm) (YouTube Video)
+- [Don’t Build Agents, Build Skills Instead](https://www.youtube.com/watch?v=CEvIs9y1uog) (YouTube Video)
 - [Skills documentation](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
 - [GitHub repository](https://github.com/anthropics/skills)
 - [Skills cookbook](https://platform.claude.com/cookbook/skills-notebooks-01-skills-introduction)
-- [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)
+- [Using skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 - [Skills API quickstart](https://platform.claude.com/docs/en/build-with-claude/skills-guide)
-- [Skills best practices documentation](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
+- [Introduction to Agent Skills course](https://academy.claude.com/courses/introduction-to-agent-skills)
 
 ### **Acknowledgments:**
 
@@ -211,35 +256,35 @@ Barry Zhang, Mahesh Murag, Keith Lazuka, Ryan Whitehead
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 7, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
 ### How Anthropic's engineers turn ideas into AI agents
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleNov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

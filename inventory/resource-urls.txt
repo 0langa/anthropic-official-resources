@@ -1375,6 +1375,7 @@ https://claude.com/resources/articles/four-role-based-claude-certifications
 https://claude.com/resources/articles/getting-started-with-loops
 https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend
 https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia
+https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition
 https://claude.com/resources/articles/harnessing-claudes-intelligence
 https://claude.com/resources/articles/hcltech-joins-claude-partner-network
 https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks
@@ -1543,6 +1544,7 @@ https://claude.com/resources/articles?page=4
 https://claude.com/resources/articles?page=5
 https://claude.com/resources/articles?page=6
 https://claude.com/resources/articles?page=7
+https://claude.com/resources/articles?page=8
 https://claude.com/resources/articles?products=claude-code
 https://claude.com/resources/articles?products=claude-enterprise
 https://claude.com/resources/articles?use-cases=agents
@@ -1552,6 +1554,7 @@ https://claude.com/resources/best-practices?page=3
 https://claude.com/resources/best-practices?page=4
 https://claude.com/resources/best-practices?page=5
 https://claude.com/resources/best-practices?page=6
+https://claude.com/resources/best-practices?page=7
 https://claude.com/resources/collections/how-startups-build-with-claude
 https://claude.com/resources/collections/notes-from-the-field
 https://claude.com/resources/collections/top-claude-agents-articles
@@ -1730,6 +1733,7 @@ https://claude.com/resources/product-updates?page=5
 https://claude.com/resources/product-updates?page=6
 https://claude.com/resources/product-updates?page=7
 https://claude.com/resources/product-updates?page=8
+https://claude.com/resources/product-updates?page=9
 https://claude.com/resources/tutorials
 https://claude.com/resources/tutorials-category/healthcare
 https://claude.com/resources/tutorials-category/life-sciences
@@ -1849,6 +1853,7 @@ https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc
 https://claude.com/resources/webinars/future-of-ai-at-work-introducing-cowork
 https://claude.com/resources/webinars/future-of-ai-coding-mcp-vs-code
 https://claude.com/resources/webinars/getting-started-with-claude-design
+https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic
 https://claude.com/resources/webinars/how-anthropic-and-asana-transform-work-at-scale-with-ai-agents
 https://claude.com/resources/webinars/how-anthropic-secures-its-agents
 https://claude.com/resources/webinars/how-anthropic-works-with-claude-tag-in-slack
@@ -1903,6 +1908,7 @@ https://claude.com/resources/webinars?page=5
 https://claude.com/resources/webinars?page=6
 https://claude.com/resources/webinars?page=7
 https://claude.com/resources/webinars?page=8
+https://claude.com/resources/webinars?page=9
 https://code.claude.com/docs
 https://code.claude.com/docs/en
 https://code.claude.com/docs/en/accessibility
@@ -2014,6 +2020,7 @@ https://code.claude.com/docs/en/devcontainer
 https://code.claude.com/docs/en/discover-plugins
 https://code.claude.com/docs/en/env-vars
 https://code.claude.com/docs/en/errors
+https://code.claude.com/docs/en/eval-builder
 https://code.claude.com/docs/en/examples
 https://code.claude.com/docs/en/fast-mode
 https://code.claude.com/docs/en/feature-availability
@@ -2107,7 +2114,11 @@ https://code.claude.com/docs/en/quickstart
 https://code.claude.com/docs/en/reference
 https://code.claude.com/docs/en/remote-control
 https://code.claude.com/docs/en/routines
+https://code.claude.com/docs/en/sandbox-admin-config
 https://code.claude.com/docs/en/sandbox-environments
+https://code.claude.com/docs/en/sandbox-reference
+https://code.claude.com/docs/en/sandbox-setup
+https://code.claude.com/docs/en/sandbox-troubleshooting
 https://code.claude.com/docs/en/sandboxing
 https://code.claude.com/docs/en/scheduled-tasks
 https://code.claude.com/docs/en/security
@@ -2789,6 +2800,17 @@ https://platform.claude.com/docs/en/api/beta/organization/api_keys/list
 https://platform.claude.com/docs/en/api/beta/organization/api_keys/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/api_keys/retrieve
 https://platform.claude.com/docs/en/api/beta/organization/api_keys/update
+https://platform.claude.com/docs/en/api/beta/organization/apps
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/list
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/retrieve
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/create
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/list
+https://platform.claude.com/docs/en/api/beta/organization/apps/projects
+https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags
+https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags/retrieve
+https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags/update
 https://platform.claude.com/docs/en/api/beta/organization/claude_code
 https://platform.claude.com/docs/en/api/beta/organization/claude_code/managed_settings
 https://platform.claude.com/docs/en/api/beta/organization/claude_code/managed_settings/configuration
@@ -4474,6 +4496,11 @@ https://platform.claude.com/docs/en/manage-claude/organization-webhooks?sdk_lang
 https://platform.claude.com/docs/en/manage-claude/plugins-api
 https://platform.claude.com/docs/en/manage-claude/plugins-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/plugins-api?sdk_languages=http
+https://platform.claude.com/docs/en/manage-claude/project-tags
+https://platform.claude.com/docs/en/manage-claude/project-tags/project-ids
+https://platform.claude.com/docs/en/manage-claude/project-tags/rules-and-limits
+https://platform.claude.com/docs/en/manage-claude/project-tags/troubleshooting
+https://platform.claude.com/docs/en/manage-claude/project-tags?sdk_languages=http
 https://platform.claude.com/docs/en/manage-claude/rate-limits-api
 https://platform.claude.com/docs/en/manage-claude/rate-limits-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/spend-limits-api
@@ -5392,6 +5419,7 @@ https://support.claude.com/en/articles/18246779
 https://support.claude.com/en/articles/18246779-set-up-multiple-identity-providers-and-split-domains
 https://support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags
 https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags
+https://support.claude.com/en/articles/18324088-how-to-redeem-your-mac-mini-and-claude-team-offer-with-cdw
 https://support.claude.com/en/articles/18324088-redeem-the-mac-mini-and-claude-team-offer-through-cdw
 https://support.claude.com/en/articles/18324300
 https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets
@@ -5435,11 +5463,14 @@ https://support.claude.com/en/articles/18694317-get-started-with-the-new-look-in
 https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps
 https://support.claude.com/en/articles/18795823
 https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude
+https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings
 https://support.claude.com/en/articles/18927075-use-two-step-verification-by-text-message
 https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers
+https://support.claude.com/en/articles/18938226-user-profiles-for-platforms-faq
 https://support.claude.com/en/articles/18938497
 https://support.claude.com/en/articles/18938497-use-interactive-animations-in-chat
 https://support.claude.com/en/articles/18942477
+https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
 https://support.claude.com/en/articles/18944521
 https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts
 https://support.claude.com/en/articles/18944548
@@ -5982,6 +6013,7 @@ https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy
 https://www.anthropic.com/news/releasing-claude-instant-1-2
 https://www.anthropic.com/news/research
 https://www.anthropic.com/news/responsible-scaling-policy-v3
+https://www.anthropic.com/news/risk-report-updates
 https://www.anthropic.com/news/roadshow-launch
 https://www.anthropic.com/news/rwandan-government-partnership-ai-education
 https://www.anthropic.com/news/s1-sec
@@ -6055,6 +6087,7 @@ https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits
 https://www.anthropic.com/research/a-postmortem-of-three-recent-issues
 https://www.anthropic.com/research/accelerating-scientific-research
+https://www.anthropic.com/research/acceleration-in-ai-capabilities
 https://www.anthropic.com/research/advanced-tool-use
 https://www.anthropic.com/research/agentic-misalignment
 https://www.anthropic.com/research/agents-in-biology
@@ -6297,6 +6330,7 @@ https://www.anthropic.com/research/working-papers/2026-02
 https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
 https://www.anthropic.com/research/working-papers/2026-03
 https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.md
+https://www.anthropic.com/research/working-papers/2026-04
 https://www.anthropic.com/research/working-with-ai
 https://www.anthropic.com/research/writing-tools-for-agents
 https://www.anthropic.com/research/yes-claude-can-do-nine-loops

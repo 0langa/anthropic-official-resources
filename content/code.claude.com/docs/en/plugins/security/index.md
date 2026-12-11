@@ -140,7 +140,7 @@ With [managed settings](/docs/en/plugins/org), an administrator can enforce thes
 * Force-enable plugins
 * Turn off the `--plugin-dir` and `--plugin-url` flags and the `CLAUDE_CODE_PLUGIN_DIRS` variable
 * Limit hooks to those from managed settings and force-enabled plugins
-* Stop plugins from members' claude.ai accounts from loading in Claude Code, with [`syncClaudeAiPlugins`](/docs/en/plugins/org#control-matrix)
+* Stop plugins from members' claude.ai accounts from loading in terminal sessions, with [`syncClaudeAiPlugins`](/docs/en/plugins/org#control-matrix)
 
 The [control matrix](/docs/en/plugins/org#control-matrix) says what each key does and doesn't cover.
 

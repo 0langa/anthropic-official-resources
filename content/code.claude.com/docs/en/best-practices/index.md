@@ -45,7 +45,7 @@ Most things in Claude Code come in both forms:
 | | Non-deterministic (Claude decides) | Deterministic (Claude Code enforces) |
 | :- | :- | :- |
 | What to do | Your prompt, `CLAUDE.md`, skills Claude picks up itself | Hooks, and which skills only you can start |
-| What it can touch | Auto mode's classifier | Deny rules, the sandbox in [strict mode](/docs/en/sandboxing#turn-off-the-retry-with-strict-sandbox-mode), managed settings |
+| What it can touch | Auto mode's classifier | Deny rules, the sandbox in [strict mode](/docs/en/sandbox-setup#turn-off-the-retry-with-strict-sandbox-mode), managed settings |
 | When it's done | A request for evidence, `/goal`, `/code-review` | Tests, typecheck, a `Stop` hook, CI |
 | How much it spends | Effort level, Claude's own pace | `--max-turns` or [`--max-budget-usd`](/docs/en/cli-reference) with `-p`, a [spend limit](/docs/en/costs) you've set |
 | Who has the last word | Claude's summary of what it did | Branch protection, a person who approves the merge |
@@ -346,9 +346,9 @@ Rules match tool calls, not intent, so it's worth knowing where the edges are:
 * The rule doesn't apply to a script that opens the file.
 * A `WebFetch` deny rule for a domain does nothing about `curl` to that same domain, unless the sandbox is on.
 
-For an OS-level limit on filesystem or network access, turn on the [sandbox](/docs/en/sandboxing) with `/sandbox` in a session. It confines Claude's shell commands on macOS, Linux, and WSL2 and [picks up your `Read` deny rules and `WebFetch(domain:...)` rules](/docs/en/sandboxing#permission-rules) too, so for anything security-related you want both.
+For an OS-level limit on filesystem or network access, turn on the [sandbox](/docs/en/sandboxing) with `/sandbox` in a session. It limits Claude's shell commands on macOS, Linux, and WSL2 and [picks up your `Read` deny rules and `WebFetch(domain:...)` rules](/docs/en/sandboxing#permission-rules) too.
 
-By default Claude can still ask to retry a blocked command outside the sandbox, and that request goes through the normal permission flow. [Strict sandbox mode](/docs/en/sandboxing#turn-off-the-retry-with-strict-sandbox-mode), in the `/sandbox` **Overrides** tab, turns that retry off.
+By default Claude can still ask to retry a blocked command outside the sandbox, and that request goes through the normal permission flow. [Strict sandbox mode](/docs/en/sandbox-setup#turn-off-the-retry-with-strict-sandbox-mode), in the `/sandbox` **Overrides** tab, turns that retry off.
 
 > [!WARNING]
 >
@@ -394,9 +394,9 @@ Both ends of the permission range have a cost:
 * Sensitive data sent to external endpoints
 * Actions that look driven by content Claude read rather than by you
 
-When auto mode blocks an action, you get a notification and the action shows up under **Recently blocked** in `/permissions`, where you can [approve the action so Claude may retry](/docs/en/auto-mode-config#review-denials). After [three blocks in a row](/docs/en/permission-modes#when-auto-mode-falls-back) (or twenty in total), auto mode pauses and goes back to asking you.
+When auto mode blocks an action, the action shows up under **Recently blocked** in `/permissions`, where you can [approve the action so Claude may retry](/docs/en/auto-mode-config#review-denials). After [three blocks in a row](/docs/en/permission-modes#when-auto-mode-falls-back) (or twenty in total), auto mode pauses and goes back to asking you.
 
-The sandbox still confines the [shell commands it wraps](/docs/en/sandboxing#what-runs-outside-the-sandbox).
+The sandbox still confines the [shell commands it wraps](/docs/en/sandbox-reference#what-runs-outside-the-sandbox).
 
 > [!NOTE]
 >

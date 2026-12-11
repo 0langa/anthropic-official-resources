@@ -251,9 +251,9 @@ To stop the code at a prompt for one of its tool calls, answer **No** without a 
 
 ### Limit shell commands with the sandbox
 
-Your [sandbox](/docs/en/sandboxing) settings apply to the shell commands that code runs. The JavaScript itself and its file, web, and MCP tool calls run [outside the sandbox](/docs/en/sandboxing#what-runs-outside-the-sandbox). To isolate the JavaScript and those calls too, run Claude Code in a [container or virtual machine](/docs/en/sandbox-environments).
+Your [sandbox](/docs/en/sandboxing) settings apply to the shell commands that code runs. The JavaScript itself and its file, web, and MCP tool calls run [outside the sandbox](/docs/en/sandbox-reference#what-runs-outside-the-sandbox). To isolate the JavaScript and those calls too, run Claude Code in a [container or virtual machine](/docs/en/sandbox-environments).
 
-To keep commands in the sandbox when code requests to run them unsandboxed, turn on [strict sandbox mode](/docs/en/sandboxing#turn-off-the-retry-with-strict-sandbox-mode). In auto mode, the classifier reviews the code that makes the request, and the command has no separate review.
+To keep commands in the sandbox when code requests to run them unsandboxed, turn on [strict sandbox mode](/docs/en/sandbox-setup#turn-off-the-retry-with-strict-sandbox-mode). In auto mode, the classifier reviews the code that makes the request, and the command has no separate review.
 
 ### Long-running code
 

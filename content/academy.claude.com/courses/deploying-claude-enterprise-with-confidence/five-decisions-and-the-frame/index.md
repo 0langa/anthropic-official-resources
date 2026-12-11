@@ -18,7 +18,7 @@ If you’re here, you’re leading or assisting with the rollout of Claude Enter
 
 Rolling out Claude Enterprise across your company is much more than just putting a tool behind single sign-on. Done well, this rollout can transform how your teams work, and the decisions in this course will help you do so according to your company’s unique objectives.
 
-One note on scope: this course focuses on judgment, not mechanics. For step-by-step setup, each lesson links out to help center articles.
+One note on scope: this course focuses on judgment, not mechanics. For step-by-step setup, each lesson links out to help center articles. For questions about your own setup, ask [your account advisor(opens in new tab)](https://claude.ai/admin-settings/account-advisor?source=academy), the AI assistant in your organization settings, if your organization has it.
 
 ## The five decisions[](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)
 

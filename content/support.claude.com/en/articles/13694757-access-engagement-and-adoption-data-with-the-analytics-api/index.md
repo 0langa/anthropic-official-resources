@@ -21,7 +21,7 @@ The two APIs use different key types, created in different places by different r
 
 ## Which API do you need?
 
-<table><thead><tr><th>API</th><th>Key type</th><th>Created in</th><th>Who can create it</th><th>What it covers</th></tr></thead><tbody><tr><td><strong>Claude Code Analytics API</strong></td><td>Console Admin API key</td><td><a href="https://platform.claude.com/keys/admin-keys">Admin keys</a> page in the Claude Console</td><td class="docs-nowrap">Organization admin</td><td>Daily Claude Code metrics for each user: sessions, lines of code, commits, pull requests, tool acceptance, and estimated cost by model</td></tr><tr><td><strong>Claude Enterprise Analytics API</strong></td><td class="docs-nowrap">Analytics API key</td><td><a href="https://claude.ai/admin-settings/api-access" rel="noopener noreferrer" target="_blank">API settings</a> page in claude.ai (<strong>Organization settings</strong> &gt; <strong>API</strong>)</td><td class="docs-nowrap">Primary owner</td><td>Organization-wide engagement and adoption (user activity, active-user summaries, project, skill, and connector usage), plus cost and usage reports</td></tr></tbody></table>
+<table><thead><tr><th>API</th><th>Key type</th><th>Created in</th><th>Who can create it</th><th>What it covers</th></tr></thead><tbody><tr><td><strong>Claude Code Analytics API</strong></td><td>Console Admin API key</td><td><a href="https://platform.claude.com/keys/admin-keys">Admin keys</a> page in the Claude Console</td><td class="docs-nowrap">Organization admin</td><td>Daily Claude Code metrics for each user: sessions, lines of code, commits, pull requests, tool acceptance, and estimated cost by model</td></tr><tr><td><strong>Claude Enterprise Analytics API</strong></td><td class="docs-nowrap">Analytics API key</td><td><a href="https://claude.ai/admin-settings/api-access" rel="noopener noreferrer" target="_blank">API settings</a> page in claude.ai (<strong>API</strong> under <strong>Organization settings</strong>)</td><td class="docs-nowrap">Primary owner</td><td>Organization-wide engagement and adoption (user activity, active-user summaries, project, skill, and connector usage), plus cost and usage reports</td></tr></tbody></table>
 
 The two key types differ in what they can call:
 
@@ -74,7 +74,7 @@ The Claude Enterprise Analytics API is available to Claude Enterprise organizati
 
    ### Turn on the Analytics API and create a key
 
-   Go to the [API settings](https://claude.ai/admin-settings/api-access) page in claude.ai (**Organization settings** > **API**) and turn on the **Analytics API** toggle. Then, in the **Keys** section, click **Create key**, name the key, select the `read:analytics` scope, and click **Create**. Copy the displayed secret and store it in your secrets manager.
+   Go to the [API settings](https://claude.ai/admin-settings/api-access) page in claude.ai (**API** under **Organization settings**) and turn on the **Analytics API** toggle. Then, in the **Keys** section, click **Create key**, name the key, select the `read:analytics` scope, and click **Create**. Copy the displayed secret and store it in your secrets manager.
 3. 3
 
    ### Call the API

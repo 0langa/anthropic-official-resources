@@ -40,7 +40,7 @@ When you first open the updated version of Claude Desktop, you'll see a prompt t
 
 Once enabled, double-tapping Option will open a text box where you can type your message and start a new chat. You can also click "New chat" to see your five most recent conversations.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1796748300&amp;signature=471c79db10e8dd22eded3d662972b07044c30a838adfd77dfb6bd998f3da5c6f&amp;req=dSguFcl2lYJZXPMW1HO4zWggDthWopSZRC8c%2FcM5c2IwVKq1iXiKKACzwJo%2F%0AUK3euuQiG9yiu14sl40%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797027300&amp;signature=087601b24ca156cac83c95809c05a4a2494d5c3d3468db3dfe1e97fa725a0d39&amp;req=dSguFcl2lYJZXPMW1HO4zWggDtlRpJuZRC8c%2FcM5c2KoRoOYZKIdr9sXK8ga%0A8zCxwSqHdQmhtyTfCrg%3D%0A)
 
 ### Enable the voice shortcut (optional)
 

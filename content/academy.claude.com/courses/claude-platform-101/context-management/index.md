@@ -55,7 +55,7 @@ python
 response = client.beta.messages.create(
     betas=["compact-2026-01-12"],
     model="claude-opus-5",
-    max_tokens=1024,
+    max_tokens=16000,
     context_management={
         "edits": [
             {"type": "compact_20260112"}
@@ -66,6 +66,8 @@ response = client.beta.messages.create(
 ```
 
 The API auto-summarizes when the input crosses the trigger threshold. You don't have to track conversation length yourself.
+
+`max_tokens` limits the summary as well as the reply, so this sample sets it to 16,000. If the limit is too low, the summary can stop partway with no error. That partial summary still replaces the old turns, so Claude loses whatever was left out.
 
 ## Pattern 3: Prompt caching[](https://academy.claude.com/courses/claude-platform-101/context-management)
 

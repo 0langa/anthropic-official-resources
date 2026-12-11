@@ -2,13 +2,13 @@
 
 Latest news
 
-December 8, 2026
+December 11, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
 Nov 9, 2026
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F6a1QSJlsYpU%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/6a1QSJlsYpU/sddefault.jpg)
 
 [## Introducing Claude Fable 5.2 and Claude Mythos 5.2
 
@@ -102,7 +102,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-288
+289
 
 ARTICLES
 
@@ -118,6 +118,19 @@ Category
 
 Date
 
+- [### Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+
+  [We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  Dec 10, 2026
+
+  Dec 10, 2026
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  [### Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)[We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
 - [### Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
   [We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
@@ -415,19 +428,6 @@ Date
   [Announcements](https://www.anthropic.com/news/announcements)
 
   [### Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap](https://www.anthropic.com/news/claude-frontier-academy)[Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.](https://www.anthropic.com/news/claude-frontier-academy)
-- [### Barclays scales Claude to upgrade operations and improve client experience](https://www.anthropic.com/news/barclays-scales-claude)
-
-  [Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.](https://www.anthropic.com/news/barclays-scales-claude)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Oct 1, 2026
-
-  Oct 1, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Barclays scales Claude to upgrade operations and improve client experience](https://www.anthropic.com/news/barclays-scales-claude)[Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.](https://www.anthropic.com/news/barclays-scales-claude)
 
 See more
 

@@ -2,14 +2,14 @@
 
 How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.
 
-- Category[Best practices](https://claude.com/resources/best-practices)
-- ProductClaude Tag
-- AuthorsCamy Pearson, Maria Howe, Araba Koomson
-- DateSeptember 14, 2026
-- Reading time11 min
+- Category [Best practices](https://claude.com/resources/best-practices)
+- Product Claude Tag
+- Authors Camy Pearson, Maria Howe, Araba Koomson
+- Date September 14, 2026
+- Reading time 11 min
 - ShareCopy link
 
-Healthcare organizations are using [Claude Tag (beta)](https://support.claude.com/en/articles/15594475-what-is-claude-tag), which brings Claude into Slack as [a teammate](https://academy.claude.com/courses/building-effective-human-agent-teams), to help them triage production alerts, maintain internal tools, and answer questions about payer rules. While Claude Tag isn't yet covered by Anthropic's [Business Associate Agreement](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers), several healthcare organizations are using it today in channels and with connectors that never touch protected health information (PHI).  
+Healthcare organizations are using [Claude Tag](https://support.claude.com/en/articles/15594475-what-is-claude-tag), which brings Claude into Slack as [a teammate](https://academy.claude.com/courses/building-effective-human-agent-teams), to help them triage production alerts, maintain internal tools, and answer questions about payer rules. While Claude Tag isn't yet covered by Anthropic's [Business Associate Agreement](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers), several healthcare organizations are using it today in channels and with connectors that never touch protected health information (PHI).  
   
 Mention @Claude in a channel and it reads the thread, uses the tools you've connected, does the work, and reports back. It remembers what happens in each channel, so long-running work never needs re-explaining, and it can watch a channel and step in on its own when you let it.
 
@@ -23,7 +23,7 @@ Enterprise organizations that activate Claude Tag and link it to GitHub receive 
 
 Here’s how Insight Health, Tennr, and Medallion are using Claude Tag to build [human-agent teams](https://claude.com/resources/articles/building-effective-human-agent-teams) today.
 
-#### **Running incident response at Insight Health**
+## **Running incident response at Insight Health**
 
 Insight Health builds MagicDocs, an AI referral coordinator for specialty medical practices. MagicDocs reads inbound patient documents (faxes, referrals, prior-authorization requests, labs, and medical records), extracts the clinical details, matches each document to the right patient, and writes structured data into the EHR. The company serves 1,100+ practices across 56 specialties.
 
@@ -35,7 +35,7 @@ In their high-volume production alerts channel, they’ve paired Claude Tag with
 
 Beyond incidents, the Insight Health team uses Claude Tag for hiring, vendor negotiation prep, contract reviews (checking terms against call transcripts), and general business operations.
 
-#### **Maintaining internal tooling at Tennr**
+## **Maintaining internal tooling at Tennr**
 
 Tennr is a patient orchestration platform that helps providers get patients into the right care setting faster by automating the intake, documentation, authorization, and scheduling work that otherwise stalls care. Claude Tag lives in its internal tooling, and helps non-technical teams set up and maintain custom internal applications.
 
@@ -49,7 +49,7 @@ Rollout was quick because the groundwork existed. Tennr only allows PHI in a lim
 
 "In the offer tool channel, we want Claude to be proactive: fix problems, modify code, skip PR reviews, and ship," Griffiths said. "That posture would obviously be wrong for, say, a Product or Eng channel where Claude's role is closer to info gathering or keeping us organized. Being able to draw those lines channel by channel meant we could give Claude real autonomy where it's low risk without granting it everywhere."
 
-#### **Accumulating payer expertise at Medallion**
+## **Accumulating payer expertise at Medallion**
 
 Medallion automates provider credentialing, licensing, and payer enrollment for healthcare organizations. Much of that work depends on arcane, undocumented rules: which payers require a minimum number of credentialed providers before a group can enroll, state-specific regulations, and dozens of similar questions engineers need answered before they can codify a process into the product. Historically, those answers lived with a small group of in-house healthcare domain experts, creating an ongoing human bottleneck for core product development decisions.
 
@@ -59,7 +59,7 @@ Claude Tag now sits in that loop and breaks the knowledge silo. When an engineer
 
 What made them comfortable rolling out Claude Tag? Sarkar points to picking the right PHI-free workstreams, expert review, and automated validation. Claude Tag operates at the policy level: the questions are about payer rules and process, not individual patients or providers. It doesn't answer alone: experts provide oversight and corrections, and every exchange happens in a Slack channel anyone at the company can audit. And the outputs get checked downstream, since Medallion's systems use these policies to take actions that are audited and validated on their own.
 
-#### **Getting started**
+## **Getting started**
 
 The teams above all started in the same place: engineering, product, ops, or recruiting channels, with one or two connectors, working in open threads rather than DMs so the whole team could review and pick up context.
 
@@ -71,35 +71,35 @@ Review the Claude Tag best practices for healthcare organizations, [here](https:
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 7, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
 ### How Anthropic's engineers turn ideas into AI agents
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[ArticleNov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[ArticleNov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[ArticleNov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude CodeClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

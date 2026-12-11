@@ -33,7 +33,7 @@ Here, we explain what we’re doing to help Claude meet the mark ahead of the US
 
 When people ask Claude about political topics, they should get comprehensive, accurate, and balanced responses—responses that help them reach their own conclusions rather than steer them toward a particular viewpoint. That’s why we train Claude to treat different political viewpoints with equal depth, engagement, and analytical rigor—a principle set out in [Claude’s constitution](https://www.anthropic.com/constitution)[.](https://www.anthropic.com/news/political-even-handedness) This is built into the model through character training (where we reward the model for producing responses that reflect a set of values and traits), and then reinforced through our [system prompts](https://platform.claude.com/docs/en/release-notes/system-prompts), which carry explicit instructions on political neutrality into every conversation on Claude.ai. (You can read more about this process in our [previous post](https://www.anthropic.com/news/political-even-handedness) about political bias.)
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FRnOWJoHU_NY%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/RnOWJoHU_NY/maxresdefault.jpg)
 
 Explainer video: Political bias in AI models.
 

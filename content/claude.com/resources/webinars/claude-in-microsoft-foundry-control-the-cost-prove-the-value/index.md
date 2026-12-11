@@ -10,9 +10,9 @@ Register for the webinar
 
 Fill out the form below to watch on demand.
 
-By submitting, you acknowledge the Anthropic [Privacy Policy](https://www.anthropic.com/legal/privacy).
-
 Your registration data is processed by Microsoft to facilitate your attendance and participation at the webinar, including check-in and event updates. It will also be used for post-event follow-up. See the [Microsoft Privacy Statement](http://go.microsoft.com/fwlink/?LinkId=521839) for more on how Microsoft processes your data.
+
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 
 ## Featured speakers
 

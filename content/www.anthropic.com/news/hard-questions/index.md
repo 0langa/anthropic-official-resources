@@ -29,9 +29,9 @@ Related articles
 
 - Societal Impacts
 
-  Dec 2, 2026
+  Dec 10, 2026
 
-  [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
+  [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
 
 [View more](https://www.anthropic.com/search?topic=transparency)
 
@@ -43,7 +43,7 @@ But many also hold serious concerns. Some are worried about AI’s potential con
 
 In the film below, you can hear some of these hopes and concerns from people we’ve spoken with.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FjVbGX7zJHi8%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/jVbGX7zJHi8/maxresdefault.jpg)
 
 Anthropic is a [Public Benefit Corporation](https://www.anthropic.com/company)—it’s our mission to secure the benefits of advanced AI models and mitigate their risks. That public benefit mission has led us, for example, to invest in AI [safeguards](https://www.anthropic.com/news/building-safeguards-for-claude) to reduce the risk of misuse, to research the [behavior](https://www.anthropic.com/research/team/alignment) and [inner workings](https://www.anthropic.com/research/team/interpretability) of AI models to help us align them to beneficial goals, to give our AI models for free to [scientists](https://www.anthropic.com/news/ai-for-science-program), and to launch a fellowship program that [pairs early-career Claude users](https://www.anthropic.com/news/claude-corps) with nonprofits to help extend the benefits of AI.
 

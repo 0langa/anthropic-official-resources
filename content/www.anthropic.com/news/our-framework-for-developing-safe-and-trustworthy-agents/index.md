@@ -18,11 +18,11 @@ Topics
 
 Related articles
 
-- Alignment
+- Societal Impacts
 
-  Oct 27, 2026
+  Dec 9, 2026
 
-  [How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls)
+  [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 [View more](https://www.anthropic.com/search?topic=agents)
 

@@ -112,6 +112,8 @@ Here's the full function that processes tool requests and returns formatted resu
 python
 
 ```
+import json
+
 def run_tools(parts):
     tool_requests = [part for part in parts if "toolUse" in part]
     tool_result_parts = []

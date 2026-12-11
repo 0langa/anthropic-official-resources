@@ -57,12 +57,14 @@ There are many existing MCP servers that can enhance your development workflow:
 
 ![Extending Claude with MCP: a table of six MCP servers and what each one lets Claude do, listed below.](https://academy.claude.com/assets/media/e1fbfe9fdc0157c977156bc860ad86a16a82c1467c3135021efb0b90b9bff540.png)
 
-- **sentry-mcp** - Automatically discover and fix bugs logged in Sentry
-- **playwright-mcp** - Gives Claude browser automation capabilities for testing and troubleshooting
-- **figma-context-mcp** - Exposes Figma designs to Claude
-- **mcp-atlassian** - Allows Claude to access Confluence and Jira
-- **firecrawl-mcp-server** - Adds web scraping capabilities to Claude
-- **slack-mcp** - Allows Claude to post messages or reply to specific threads
+- **[sentry-mcp(opens in new tab)](https://mcp.sentry.dev/)** - Automatically discover and fix bugs logged in Sentry
+- **[playwright-mcp(opens in new tab)](https://github.com/microsoft/playwright-mcp)** - Gives Claude browser automation capabilities for testing and troubleshooting
+- **[figma-context-mcp(opens in new tab)](https://www.framelink.ai/)** - Exposes Figma designs to Claude
+- **[mcp-atlassian(opens in new tab)](https://github.com/sooperset/mcp-atlassian)** - Allows Claude to access Confluence and Jira
+- **[firecrawl-mcp-server(opens in new tab)](https://docs.firecrawl.dev/mcp-server)** - Adds web scraping capabilities to Claude
+- **[slack-mcp(opens in new tab)](https://docs.slack.dev/ai/slack-mcp-server/)** - Allows Claude to post messages or reply to specific threads
+
+These are project names. A package with the same name may be someone else's, so install each one only with the command on its maker's own page.
 
 ## Building Your Custom Workflow[](https://academy.claude.com/courses/claude-with-amazon-bedrock/enhancements-with-mcp-servers)
 

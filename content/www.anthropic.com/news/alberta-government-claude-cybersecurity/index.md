@@ -18,11 +18,11 @@ Topics
 
 Related articles
 
-- Frontier Red Team
+- Science
 
-  Dec 2, 2026
+  Dec 8, 2026
 
-  [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
+  [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

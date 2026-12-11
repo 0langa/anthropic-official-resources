@@ -79,7 +79,7 @@ These conversations come from older Claude models, which sometimes handled them 
 
 Reducing AI models’ sycophancy is important for conversations of all types. But it is an especially important concern in contexts where users might appear to be experiencing disconnection from reality. The following video explains why sycophancy matters, and how users can spot it.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Fnvbq39yVYRk%2Fmaxresdefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/nvbq39yVYRk/maxresdefault.jpg)
 
 #### Evaluating and reducing sycophancy
 

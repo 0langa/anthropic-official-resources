@@ -2,10 +2,10 @@
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-- Category[Product updates](https://claude.com/resources/product-updates), [Enterprise](https://claude.com/resources/enterprise-announcements)
-- ProductClaude Enterprise
-- DateSeptember 15, 2026
-- Reading time6 min
+- Category [Product updates](https://claude.com/resources/product-updates), [Enterprise](https://claude.com/resources/enterprise-announcements)
+- Product Claude Enterprise
+- Date September 15, 2026
+- Reading time 6 min
 - ShareCopy link
 
 Today we are releasing Salesforce in Claude in beta, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
@@ -39,11 +39,11 @@ Anthropic customers GitLab, Siemens, and Legora have deployed Salesforce in Clau
 
 > “With Salesforce in Claude, our sellers turn live data into meeting briefings in seconds instead of hours. As our sales team grows, every new rep starts with a full picture of the law firms we serve.”
 
-David EcksteinChief Financial Officer, Legora
+David Eckstein Chief Financial Officer, Legora
 
 > “With Salesforce in Claude, sellers can start the day with the pipeline review already done and the account history already there. That time goes straight back into customer conversations.”
 
-Alexa VignonePresident and Chief Revenue Officer, Salesforce
+Alexa Vignone President and Chief Revenue Officer, Salesforce
 
 ## **Getting started**
 
@@ -53,31 +53,27 @@ Salesforce in Claude is available in beta on all paid Claude plans. The [Salesfo
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleDec 8, 2026
+[Article Dec 10, 2026
 
-### Bringing QuickBooks Financial Platform into Claude
+### Work has a new rhythm with Claude Duet
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Enterprise](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[ArticleDec 2, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-### New ways to build with Claude on AWS
+### Keep agents working while they wait for tools
 
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[ArticleDec 2, 2026
+### Find and build on artifacts your coworkers share
 
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[ArticleDec 2, 2026
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-### Run Claude on premises via AWS AI Factories
-
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
-
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
 
 ## Transform how your organization operates with Claude
 

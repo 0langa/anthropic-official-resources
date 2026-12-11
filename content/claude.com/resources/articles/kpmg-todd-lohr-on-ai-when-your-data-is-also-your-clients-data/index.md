@@ -2,10 +2,10 @@
 
 *Todd Lohr,* KPMG US Vice Chair *and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.*
 
-- Category[Perspectives](https://claude.com/resources/perspectives)
-- ProductClaude Enterprise
-- DateNovember 23, 2026
-- Reading time9 min
+- Category [Perspectives](https://claude.com/resources/perspectives)
+- Product Claude Enterprise
+- Date November 23, 2026
+- Reading time 9 min
 - ShareCopy link
 
 KPMG is one of the world's largest professional services firms, with more than 276,000 employees providing audit, tax, and advisory services across 138 countries and territories. Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, focuses on bringing AI to clients through products and platforms. He has worked on KPMG's AI capabilities for more than a decade.
@@ -82,23 +82,23 @@ What you're going to see in the next several months is an acceleration effect. A
 
 Explore more product news and best practices for teams building with Claude.
 
-[ArticleOct 22, 2026
+[Article Oct 22, 2026
 
 ### Building agents: When to fold subagents into your main agent loop
 
 When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
 
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[ArticleOct 13, 2026
+Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Article Oct 13, 2026
 
 ### Uber's CISO on building an insider threat program for AI
 
-Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)[ArticleOct 8, 2026
+Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)[Article Oct 8, 2026
 
 ### How Block orchestrates Claude Fable across thousands of pull requests
 
 Bradley Axen, Head of AI Capabilities at Block, on how his team evaluates new large language models, how Claude Fable 5 orchestrates company-wide code migrations, and why safeguards are a critical part of deploying frontier intelligence responsibly, at scale.
 
-Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)[ArticleOct 6, 2026
+Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)[Article Oct 6, 2026
 
 ### How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases
 

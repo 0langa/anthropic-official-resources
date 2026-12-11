@@ -22,11 +22,11 @@ Topics
 
 Related articles
 
-- Alignment
+- Announcements
 
-  Oct 9, 2026
+  Dec 10, 2026
 
-  [Investigating unintended model actions in our evaluations and internal use](https://www.anthropic.com/research/investigating-unintended-model-actions)
+  [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
 
 [View more](https://www.anthropic.com/search?topic=alignment)
 
