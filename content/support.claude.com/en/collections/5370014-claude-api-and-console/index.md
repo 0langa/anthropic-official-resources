@@ -2,11 +2,11 @@
 
 Build with the Claude API and manage keys, usage, and billing in the Console.
 
-43 articles
+45 articles
 
 ## Collections
 
-[Use the Claude API and Console17 articles](https://support.claude.com/en/collections/9811457-use-the-claude-api-and-console)
+[Use the Claude API and Console18 articles](https://support.claude.com/en/collections/9811457-use-the-claude-api-and-console)
 
 [Claude API usage and best practices6 articles](https://support.claude.com/en/collections/9811458-claude-api-usage-and-best-practices)
 
@@ -14,7 +14,7 @@ Build with the Claude API and manage keys, usage, and billing in the Console.
 
 [API troubleshooting5 articles](https://support.claude.com/en/collections/9811460-api-troubleshooting)
 
-[API FAQ4 articles](https://support.claude.com/en/collections/9811463-api-faq)
+[API FAQ5 articles](https://support.claude.com/en/collections/9811463-api-faq)
 
 [API prompt design3 articles](https://support.claude.com/en/collections/4078533-api-prompt-design)
 

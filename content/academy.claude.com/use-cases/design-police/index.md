@@ -536,8 +536,18 @@ Claude Design
 
 Redraw the flagged screens with on-system components
 
-Open](https://claude.ai/design)
+Open](https://claude.ai/artifacts)
 
 [Next: Encode the brand as a skill](https://academy.claude.com/use-cases/brand-guidelines-skill)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-g1uo6xw3.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hq8pagpq.png)
+
+  Design spec from scattered threads
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/design-spec-from-threads)[Start Design spec from scattered threads](https://academy.claude.com/use-cases/design-spec-from-threads)

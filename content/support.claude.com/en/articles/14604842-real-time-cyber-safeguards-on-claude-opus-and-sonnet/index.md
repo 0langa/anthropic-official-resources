@@ -107,6 +107,8 @@ Ensure your organization can attest it has the following security controls in pl
 
 **Important:** Starting December 15, 2026, Defense Access also requires phishing-resistant MFA and no longer allows static or long-lived API keys. We recommend that you move to **[Workload Identity Federation](https://platform.claude.com/docs/en/manage-claude/workload-identity-federation)** now.
 
+**Action required**: Legacy Cyber Verification Program (CVP) participants must transition to the updated security requirements. We'll give 30 days notice before we make any changes that impact your account access due to incomplete requirements.
+
 You’ll complete identity verification (business verification for organizations), describe your security work, and accept the terms.
 
 **Red Team Access**
@@ -144,7 +146,7 @@ If you're applying for Specialized Access, ensure your organization can attest i
 
 ### External use: what to prepare
 
-Each service or product you offer needs its own approval. You can apply in the **[Verification Portal](https://portal.anthropic.com/programs)** once your organization is approved for a CVP tier.
+Each service or product you offer needs its own approval. You can apply in the **[Verification Portal](https://portal.anthropic.com/programs)** once your organization is approved for a CVP tier. Services and products approved under the Anthropic Cyber Defender Partner Addendum must meet the **[Anthropic Cyber Defender Program Requirements](https://support.claude.com/en/articles/18991323)**.
 
 | **Type**                                                    | **What it means**                                                                                                                                                                     | **Status**                                                             | **What to have ready**                                                                                                                                                                                                    |
 | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -232,11 +234,13 @@ Then, follow these steps with your cloud provider account:
 
 You must be an Owner or Primary Owner of a Claude account or an Admin of a Claude Console account that’s approved for CVP. Then you can:
 
-1. Open **[Cyber productization](https://portal.anthropic.com/programs/cyber-productization)** in the Verification Portal.
+1. Review the **[Anthropic Cyber Defender Program Requirements](https://support.claude.com/en/articles/18991323)** that apply to your offering and access tier.
 
-2. Select "Register an offering."
+2. Open Cyber Productization in the Verification Portal.
 
-3. Complete the form for your managed service or constrained product, confirm the terms, accept the Anthropic Cyber Defender Partner Addendum, and submit. Applications for unconstrained products aren’t available yet.
+3. Select "Register an offering."
+
+4. Complete the form for your managed service or constrained product, confirm the terms, accept the Anthropic Cyber Defender Partner Addendum, and submit. Applications for unconstrained products aren’t available yet.
 
 **Note:** You can’t edit or withdraw this application after you submit it. Repeat these steps for each additional service or product.
 
@@ -280,6 +284,8 @@ We may review, narrow, or withdraw program access at any time in our sole discre
 | Third-party platforms                                                          | Open the Cyber Verification Program page in the Verification Portal. Under **[Access on linked accounts](https://portal.anthropic.com/linked-accounts)**, turn on your tier for that platform.                                                                                                                                                                                                                                                          |
 
 #### Claude Console
+
+**Action required**: Legacy Cyber Verification Program (CVP) participants must transition to the updated security requirements. We'll give 30 days notice before we make any changes that impact your account access due to incomplete requirements.
 
 To turn on access to CVP in Claude Console:
 

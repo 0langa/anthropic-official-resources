@@ -136,3 +136,13 @@ I'm analyzing Spotify (SPOT) and need to understand their key business metrics b
 - Consider data freshness - Daloopa updates after earnings releases but may not have real-time intraday data
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-np12e57m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-90cwpf8h.png)
+
+  Claude for financial services overview
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-for-financial-services-overview)[Start Claude for financial services overview](https://academy.claude.com/tutorials/claude-for-financial-services-overview)

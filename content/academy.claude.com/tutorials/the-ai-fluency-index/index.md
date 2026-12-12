@@ -118,3 +118,13 @@ Kristen Swanson designed the research, led the analysis, and wrote this report. 
 2. Behavioral indicators were calculated across a one-week sample (January 20–26, 2026) and held stable day-to-day, with most behaviors varying by only 1–5 percentage points. Saturday rates were slightly lower for some behaviors (e.g., iteration and refinement was 81.4% for Saturday compared to a weekday peak of 87.9%), suggesting modest differences in casual versus purposeful use, but no day showed meaningful structural deviation. Rates were also consistent across six languages (English, French, Spanish, Chinese, Japanese, and German), with most behaviors varying by 3 percentage points or fewer across language groups. Together, these findings suggest that the behavioral patterns captured here reflect consistent habits in how people engage with AI, rather than being artifacts of timing, day of week, or linguistic and cultural context.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-peff89t8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lrenqyqv.png)
+
+  The 4 Ds of AI Fluency — Behavioral Indicators
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/the-4-ds-of-ai-fluency-behavioral-indicators)[Start The 4 Ds of AI Fluency — Behavioral Indicators](https://academy.claude.com/tutorials/the-4-ds-of-ai-fluency-behavioral-indicators)

@@ -74,3 +74,13 @@ Welcome to the Claude for nonprofits community. This guide is a pathway to help 
 For support, visit the [Claude help center(opens in new tab)](https://support.claude.com/en/), reach out to your internal Claude champions, or use your organization's support channels.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-rl6i10ki.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ir68uyt0.png)
+
+  Claude for nonprofits partnership success guide for admins
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-success-guide-for-admins)[Start Claude for nonprofits partnership success guide for admins](https://academy.claude.com/tutorials/claude-for-nonprofits-partnership-success-guide-for-admins)

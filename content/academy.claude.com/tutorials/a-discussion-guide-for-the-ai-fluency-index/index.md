@@ -103,3 +103,11 @@ These resources provide additional context for the findings in the AI Fluency In
 *This discussion guide is a companion to the* [*Anthropic Education Report: The AI Fluency Index (2026)*(opens in new tab)](https://www.anthropic.com/research/AI-fluency-index)*. It was created by the AI Fluency Program at Anthropic to support leaders, educators, and teams in making sense of the report's findings and cultivating stronger AI fluency across their organizations.*
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

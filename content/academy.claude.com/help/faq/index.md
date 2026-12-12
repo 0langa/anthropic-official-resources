@@ -6,7 +6,7 @@ Answers to common questions about Claude Academy: signing in, moving from Skillj
 
 ### Why can’t I sign in?
 
-Academy signs you in with your Claude account: click “Sign in”, authorize at claude.ai, and you’re back. Two common issues: (1) if you don’t have a Claude account yet, create one first at claude.ai; (2) if you have multiple Claude accounts or organizations, Academy connects to the one you’re signed in to at claude.ai when you authorize. Sign out of claude.ai, sign back in with the account you want, and try again.
+Academy signs you in with your Claude account: click “Sign in”, authorize at claude.ai, and you’re back. Two common issues: (1) if you don’t have a Claude account yet, create one first at claude.ai; (2) Academy uses the Claude account you’re signed in to at claude.ai and, if that account has more than one organization, the one you choose when you authorize. To change organizations, click your avatar in the top right and choose “Switch organization”. To change accounts, log out of both Academy and claude.ai, then sign in with the account you want.
 
 ### Why is Academy a separate site from Claude? Why do I have to sign in again?
 
@@ -14,15 +14,24 @@ Academy lives at its own address, so signing in is a quick one-time authorizatio
 
 ### I signed in with my company’s SSO, but Academy shows my personal account
 
-Academy links your learning to the Claude account, and the organization inside it, that was active when you authorized. If that was a personal account, your enrollments were recorded there. To get company-attributed learning going forward: sign out of claude.ai, sign back in through your company’s SSO, then re-authorize Academy. Enrollments and progress on the personal account stay there. If that personal account uses the same email address as your company sign-in, you can move those courses to your organization once you’re signed in with your organization, from Your journey or the course’s page. Courses can’t be moved between Claude accounts with different email addresses.
+Academy links your learning to the Claude account, and the organization inside it, that you authorized. If that was a personal account, your enrollments were recorded there. To get company-attributed learning going forward, click your avatar in the top right, choose “Switch organization”, and pick your company. If it isn’t offered, log out of both Academy and claude.ai, then sign in through your company’s SSO and choose your company if asked. Enrollments and progress on the personal account stay there. If that personal account uses the same email address as your company sign-in, you can move those courses to your organization once you’re signed in with your organization, from Your journey or the course’s page. Courses can’t be moved between Claude accounts with different email addresses.
 
 ### What is Claude Academy? Is it free? Do I need a paid plan or a work account?
 
-Claude Academy is Anthropic’s home for learning, with structured courses and tutorials on AI and Claude. It’s free: you can browse the catalog without signing in at all, and signing in with a free Claude account is what saves your progress and lets you earn completion badges. You don’t need a paid plan, and you don’t need a work account. A personal Claude account works.
+Claude Academy is Anthropic’s home for learning, with structured courses and tutorials on AI and Claude. It’s free: you can browse the catalog without signing in at all, and signing in with a free Claude account is what saves your progress and lets you earn completion badges. You don’t need a paid plan, and you don’t need a work account. A personal Claude account works. A few private courses open only when you’re signed in with an organization that has access to them.
 
 ### Academy says I haven’t been added to my organization yet
 
-That message means your Claude account isn’t attached to your organization’s Academy access yet. It isn’t something you can fix from Academy. Ask your organization’s Claude admin to add you. Once they have, sign out of claude.ai, sign back in, and re-authorize Academy.
+That message comes from claude.ai. Your company manages Claude accounts for your email domain and hasn’t added you to its Claude organization yet. It isn’t something you can fix from Academy. Ask your organization’s Claude admin to add you, then sign in again.
+
+### How do I contact support?
+
+Support helps with your account, badges, and problems with the site or a course. If you see “Chat with support” under an answer from Claude, select it. Otherwise, select the “Ask Claude” or support chat button in the bottom-right corner of this FAQ page or most other pages:  
+If it opens a chat with Claude, type “contact support”, then select “Chat with support”.  
+If it opens a menu, select “Get help”.  
+If it opens the support chat, describe the problem there.  
+  
+That button is hidden until you answer the cookie banner, and while search or an answer on the home page is open. Answers there don’t show “Chat with support”. If you still can’t reach the support chat, turn off any ad blocker and reload. Some organizations don’t have the support chat, so ask your Claude admin for help.
 
 ## Migrating from Skilljar
 
@@ -32,7 +41,7 @@ Our old course site, anthropic.skilljar.com, has moved to Claude Academy, so lin
 
 ### How do I bring my Skilljar progress over to Claude Academy?
 
-Sign in here with a Claude account that uses the same email you used on anthropic.skilljar.com (you can create a free one). Then use the “Import your Skilljar progress” banner on Your journey, or the same option in Settings.
+Sign in here with a Claude account that uses the same email you used on anthropic.skilljar.com. You can create a free one, unless your company restricts new accounts on its email domain. In that case, ask your admin for access. Once you’re signed in, use the “Import your Skilljar progress” banner on Your journey, or the same option in Settings.
 
 ### What carries over from Skilljar, and what doesn’t?
 
@@ -40,15 +49,15 @@ Nearly all your courses and all your certificates carry over, and certificates a
 
 ### I used anthropic.skilljar.com, but I don’t see the import banner
 
-The banner appears only when there’s course activity under your Claude account’s email. Activity on the old site can take up to two days to show up. If your emails match and it’s still missing from Your journey and Settings after that, use the support messenger in the corner of the page. If you’ve already imported, the banner doesn’t come back, and your courses are on Your journey.
+The banner appears only when there’s course activity under your Claude account’s email. Activity on the old site can take up to two days to show up. If your emails match and it’s still missing from Your journey and Settings after that, [contact support](https://academy.claude.com/help/faq). If you’ve already imported, the banner doesn’t come back, and your courses are on Your journey.
 
 ### My Skilljar email is different from my Claude account email. Can you move my history across?
 
-No. The import only works when the two emails match, and we can’t merge history across emails. You can create a free Claude account with your Skilljar email and import there, or pass the course quizzes here to earn the badges again.
+No. The import only works when the two emails match, and we can’t merge history across emails. You can create a free Claude account with your Skilljar email and import there, unless your company restricts new accounts on its email domain. You can also earn the badges again here in courses that have quizzes.
 
 ### I’m leaving my company. Can you transfer my learning to a new email address?
 
-Academy learning is attached to your Claude account rather than an email address, so there’s no transfer option today. If your history is on your personal Claude account, it stays with you when you change jobs. If it’s on a company-managed account you’re losing access to, we can’t move it, because account merging across different emails isn’t supported. We know that’s painful. Completion badges you’ve shared can still be verified at their public links.
+Academy learning is attached to your Claude account rather than an email address, so there’s no transfer option today. If your history is on a Claude account with your personal email address, it stays with you when you change jobs. If it’s on a company-managed account you’re losing access to, we can’t move it, because account merging across different emails isn’t supported. We know that’s painful. Completion badges you’ve shared can still be verified at their public links while that account exists. If the account is deleted, the links stop working, so download the badges you can before you leave.
 
 ### My company’s email domain was allowlisted for partner access on Skilljar. Is that automatically enabled on the new platform?
 
@@ -66,19 +75,19 @@ Once you import, each one appears on Your journey as a completion badge with its
 
 ### Can I change my name on my completion badge?
 
-Yes. Open the badge on Your journey and choose “Edit name”. Badges are issued automatically with your Claude account name when you pass the final required quiz. If we couldn’t fill it in, you’ll type it when you claim the badge. You can change the name any time, and a rename keeps the badge’s public verification link the same, so anywhere you’ve already shared it keeps working.
+Yes. Open the badge on Your journey and choose “Edit name”. Badges are issued automatically with your Claude account name when you pass the final required quiz. If your account has no name, open the badge and add one before you download or share it. You can change the name any time, and a rename keeps the badge’s public verification link the same, so anywhere you’ve already shared it keeps working.
 
 ### I finished every lesson. Where’s my completion badge?
 
-Completion badges are earned by passing the course’s quizzes (every lesson quiz, plus the final assessment where the course has one), rather than by finishing the lessons. Check the course page for any quiz you haven’t passed yet; once the last one is passed, your completion badge is issued immediately. Retakes are unlimited, so you can try again right away, unless you’ve reached the daily limit on completion badges. In that case the quiz opens again at midnight US Pacific time.
+Completion badges are earned by passing the course’s quizzes (every lesson quiz, plus the final assessment where the course has one), rather than by finishing the lessons. Courses with no quiz don’t award a completion badge. Check the course page for any quiz you haven’t passed yet; once the last one is passed, your completion badge is issued immediately. Retakes are unlimited, so you can try again right away, unless you’ve reached the daily limit on completion badges. In that case the quiz opens again at midnight US Pacific time.
 
 ### Can I delete a completion badge?
 
-You can’t delete a completion badge yourself yet. Message support through the support messenger in the corner of the page, and they’ll delete it for you. Deletion is permanent, and the badge’s shared link stops working. Your course progress stays, so you can claim a new badge later, with a new link.
+You can’t delete a completion badge yourself yet. [Contact support](https://academy.claude.com/help/faq), and they’ll delete it for you. Deletion is permanent, and the badge’s shared link stops working. Your course progress stays, so you can claim a new badge later, with a new link. To claim one, you need to have passed the course’s quizzes here, even if the deleted badge was imported.
 
 ### The course ended with a feedback form and I closed the tab without submitting. Did I lose my completion badge?
 
-No. Your completion badge isn’t tied to the feedback form. Completion badges are issued the moment you pass the final required quiz, before any feedback step. Check Your journey: it should already be there. If it isn’t (this can happen when we couldn’t pre-fill your name), open the course and claim it. Your quiz passes are stored, so nothing is lost.
+No. Your completion badge isn’t tied to the feedback form. Completion badges are issued the moment you pass the final required quiz, before any feedback step. Check Your journey: it should already be there. If it isn’t, open the course and claim it. Your quiz passes are stored, so nothing is lost.
 
 ### I didn’t pass the final quiz. Do I retake the whole course or just the quiz? Is there a retry limit or timeout?
 
@@ -86,7 +95,7 @@ Just the quiz. Your lesson progress and any quizzes you’ve already passed stay
 
 ### Does my completion badge expire? Do I need to re-certify when new Claude versions come out?
 
-Completion badges don’t expire. They record that you completed the course as it existed when you took it, with the issue date shown on the verification page. There’s no required re-certification when new Claude versions ship; if a course is substantially updated, you’re welcome to retake it.
+Completion badges don’t expire. They record that you completed the course as it existed when you took it, with the issue date shown on the verification page. There’s no required re-certification when new Claude versions ship; if a course is substantially updated, you’re welcome to go through it again, and your badge keeps its original date.
 
 ### This course updated while I was taking it. What does that mean for my completion badge?
 
@@ -94,7 +103,7 @@ Your work isn’t lost. When we update a course, quizzes you’ve already passed
 
 ### How do I download or share my completion badge?
 
-Every completion badge you’ve earned is listed on Your journey, at academy.claude.com. Open a badge there and choose Download PDF to save a copy, or Add to LinkedIn to put it on your profile. Each badge also has a public verification link you can share anywhere. Anyone with the link can confirm it’s genuine. There’s nothing to request from support: if you’ve earned it, it’s already on Your journey. A badge from a private course works differently: it has no PDF, LinkedIn button, or public link, and it shows only while you can open that course. If it’s missing, log out and sign in with the organization that has access to the course.
+Every completion badge you’ve earned is listed on Your journey, at academy.claude.com. Open a badge there and choose Download PDF to save a copy, or Add to LinkedIn to put it on your profile. Each badge also has a public verification link you can share anywhere. Anyone with the link can confirm it’s genuine. There’s nothing to request from support: if you’ve earned it, it’s already on Your journey. A badge from a private course works differently: it has no PDF, LinkedIn button, or public link, and it shows only while you can open that course. If it’s missing, click your avatar in the top right, choose “Switch organization”, and pick the organization that has access to the course.
 
 ### I’m registered for a Claude certification exam. Is that the same as an Academy completion badge?
 
@@ -104,7 +113,7 @@ No. They’re two different things. Academy completion badges are free and are e
 
 ### How do I withdraw from a course?
 
-On the course page, choose Withdraw from course. The course leaves your enrolled list, and your progress stays, so if you enroll again later you pick up where you left off.
+On the course page, choose Withdraw from course. The course leaves your enrolled list, and your progress stays, so if you enroll again later you pick up where you left off. You can’t withdraw from a course you’ve completed.
 
 ### How many times can I retake a quiz?
 
@@ -112,7 +121,7 @@ As many times as you like. There’s no retake limit. If you’ve reached the da
 
 ### The course is listed as 4 hours but it took me less. Do I still get the completion badge?
 
-Yes. Listed durations are estimates to help you plan. Completion is based on working through the lessons and passing the quizzes, not on time spent, so fast is fine.
+Yes, if the course awards one. Listed durations are estimates to help you plan. The badge comes from passing the course’s quizzes, not from time spent, so fast is fine.
 
 ### Can I change a video’s speed, or read it instead?
 
@@ -124,17 +133,17 @@ Most videos in Claude 101 and AI Fluency: Framework and foundations are dubbed i
 
 ### A code sample in a lesson doesn’t run (it uses a deprecated flag). Is this course out of date?
 
-Thanks for catching that. Send the course, lesson, and code sample through the support messenger in the corner of the page, and it goes to the content team. You don’t need to wait for a fix to finish the course.
+Thanks for catching that. [Contact support](https://academy.claude.com/help/faq) and send the course, lesson, and code sample in the support chat. It goes to the content team. You don’t need to wait for a fix to finish the course.
 
 ## Personal courses and your organization
 
 ### Why does a course say “Personal”?
 
-If you took a course while signed in with a personal Claude account, and you’re also a member of a Team or Enterprise organization, that course is marked “Personal”. Personal courses don’t count toward your organization.
+When you’re signed in to Academy with a Team or Enterprise organization, courses you started or imported with a personal account under the same email address say “Counts toward Personal” on Your journey. They don’t count toward your organization unless you move them.
 
 ### Can I move a course to my organization?
 
-Yes. On Your journey, a banner shows how many of your courses count elsewhere and offers to move them. Nothing moves until you confirm. The confirmation lists each course, and you choose which ones to move.
+Yes, from your personal account to a Team or Enterprise organization, if both use the same email address. Sign in to Academy with that organization first: click your avatar in the top right and choose “Switch organization”. A banner on Your journey and a button on the course’s page then offer the move. Nothing moves until you confirm, and you choose which courses to move. You can’t move a course back. You also can’t move a course that counts toward another organization or that you’ve withdrawn from.
 
 ### What does my organization see after a move?
 
@@ -150,7 +159,7 @@ Academy currently sends only one email: a completion notification when you earn 
 
 ### Will my employer see my progress?
 
-Your employer sees your Academy data only if you enrolled in a course or imported your Skilljar history while signed in with your company’s Claude organization, or later moved a course into it. If you did, your organization’s owners and admins, and members whose role includes the Analytics permission, can see those courses, your email address or Claude account ID, your status, and the dates you enrolled, finished, and earned a badge. They can also copy this information to systems outside Academy. They never see quiz scores, attempts, or time spent. Courses that count toward your personal account aren’t visible to any organization.
+Your employer sees your Academy progress only if you enrolled in a course (completing a lesson, taking a quiz, or signing in to save your progress can enroll you) or imported your history from a third-party course provider while signed in with your company’s Claude organization, or later moved a course into it. If you did, your organization’s owners and admins, and members whose role includes the Analytics permission, can see those courses, your email address or Claude account ID, your status, and the dates you enrolled, finished, and earned a badge. They can also copy this information to systems outside Academy. Their reports never include quiz scores, attempts, or time spent. Courses that arrive from that provider after your import can also count toward your company if any course you imported does. Courses that count toward your personal account aren’t visible to any organization. If your company uses inference hooks, the hooks receive the conversations you have with Claude in Academy while signed in with its organization, including knowledge checks.
 
 ### How do I delete my account? Does this delete my data in Skilljar also?
 
@@ -160,29 +169,29 @@ You can delete your Academy data without deleting your Claude account. Click you
 
 Academy’s search can match pages to the meaning of your search, not only its keywords. When it does, a line under the search box says “Search finds the most relevant pages for what you’re looking for.” Your search text is then sent as you type to Google Cloud, one of Anthropic’s service providers, and the result is used to rank pages. Anthropic doesn’t log your search text or save it to a database. The search service holds recent searches in memory to answer repeats faster. If you don’t see that line while you search, your search text isn’t sent to the search service or to Google Cloud, and search matches keywords only (for example, when you’re signed in, and semantic search isn’t available for your organization). Search also falls back to keywords when the service is unavailable.  
   
-Where the search\_academy MCP tool ranks by meaning, searches an AI client makes with it go to Google Cloud, regardless of your organization, as the MCP server is unauthenticated. When you ask Claude a question from either the search box or the Ask Claude button in the corner of the page, your question is matched to pages the same way, if semantic search is available for your organization. Anthropic’s service providers are listed at [trust.anthropic.com/subprocessors(opens in new tab)](https://trust.anthropic.com/subprocessors).
+Where the search\_academy MCP tool ranks by meaning, searches an AI client makes with it go to Google Cloud, regardless of your organization, as the MCP server is unauthenticated. When you ask Claude a question from either the search box or the Ask Claude button in the corner of the page, or use Chat with Claude in Academy, what you write is matched to pages the same way, if semantic search is available for your organization. Anthropic’s service providers are listed at [trust.anthropic.com/subprocessors(opens in new tab)](https://trust.anthropic.com/subprocessors).
 
 ## The “Claude in Academy” setting, for organization admins
 
 ### What does the “Claude in Academy” setting control?
 
-This setting decides whether members of your organization can use the Claude-powered features in Claude Academy (academy.claude.com): asking Claude questions about what they’re learning, and the lesson tools that turn a passage into a diagram or quiz them on it. When it’s off, members don’t see those features. They can still sign in, take courses, and earn badges. For Team and Enterprise plans, the organization’s Primary owner or an Owner can change the setting at any time in Admin settings > Claude Academy.
+This setting decides whether members of your organization can use Claude in Claude Academy (academy.claude.com). It covers asking Claude questions, chatting about what to learn next, turning a passage into a diagram or quiz, practice tasks, and having Claude check what they’ve understood. As of December 10, 2026, it’s on by default for most Team and Enterprise organizations that haven’t chosen a setting. When it’s off, members can still sign in, take courses, and earn course badges. The organization’s Primary owner or an Owner can change the setting in Organization settings > Products > Claude Academy.
 
 ### Does “Claude in Academy” cost extra or affect our usage?
 
-There’s no separate charge. A question asked in Academy counts toward that member’s normal Claude usage, the same as a chat message. If your organization has usage credits turned on, your existing monthly spend limits apply.
+There’s no separate charge. A question asked in Academy counts toward that member’s normal Claude usage, the same as a chat message. On usage-based Enterprise plans, questions are billed as usage, the same as chat. On Team and seat-based Enterprise plans, your existing monthly spend limits apply if your organization has usage credits turned on.
 
 ### Does “Claude in Academy” add or use up seats?
 
-It doesn’t add or use up seats. Members need to already have a seat in your organization to use these features.
+It doesn’t add or use up seats. Members need an eligible seat in your organization to use these features, and some Enterprise seat types aren’t eligible.
 
 ### Can admins see what members ask Claude in Academy?
 
-Org reports, including the CSV download, show which courses members enrolled in, their status, their email address or Claude account ID, and the dates they enrolled, finished, and earned a badge. They don’t show what members asked Claude.
+Org reports, including the CSV download, show which courses members enrolled in, their status, their email address or Claude account ID, and the dates they enrolled, finished, and earned a badge. They don’t show what members asked Claude. If your Enterprise organization uses inference hooks, the hooks receive members’ conversations with Claude in Academy.
 
 ### What happens to the questions members ask Claude in Academy?
 
-Questions and answers aren’t saved to chat history in Academy or Claude, aren’t added to memory, and aren’t used to train models. They’re retained under your organization’s existing data retention settings.
+Questions and answers aren’t saved to chat history in Academy or Claude, aren’t added to memory, and aren’t used to train models. They’re kept for safety.
 
 ## Org reports, for organization admins
 

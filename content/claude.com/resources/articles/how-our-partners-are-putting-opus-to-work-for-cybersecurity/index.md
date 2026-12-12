@@ -70,7 +70,13 @@ Every offering above runs on the same underlying Opus capability: reasoning abou
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 8, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
 
 ### Our PRs doubled every 45 days. Here's how code review kept up.
 
@@ -92,13 +98,7 @@ Claude Platform Claude Code
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Dec 2, 2026
-
-### New ways to build with Claude on AWS
-
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
-
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

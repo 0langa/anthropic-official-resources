@@ -1545,6 +1545,7 @@ https://claude.com/resources/articles?page=5
 https://claude.com/resources/articles?page=6
 https://claude.com/resources/articles?page=7
 https://claude.com/resources/articles?page=8
+https://claude.com/resources/articles?page=9
 https://claude.com/resources/articles?products=claude-code
 https://claude.com/resources/articles?products=claude-enterprise
 https://claude.com/resources/articles?use-cases=agents
@@ -1555,6 +1556,7 @@ https://claude.com/resources/best-practices?page=4
 https://claude.com/resources/best-practices?page=5
 https://claude.com/resources/best-practices?page=6
 https://claude.com/resources/best-practices?page=7
+https://claude.com/resources/best-practices?page=8
 https://claude.com/resources/collections/how-startups-build-with-claude
 https://claude.com/resources/collections/notes-from-the-field
 https://claude.com/resources/collections/top-claude-agents-articles
@@ -1726,6 +1728,7 @@ https://claude.com/resources/perspectives?page=5
 https://claude.com/resources/perspectives?page=6
 https://claude.com/resources/product-announcements
 https://claude.com/resources/product-updates
+https://claude.com/resources/product-updates?page=10
 https://claude.com/resources/product-updates?page=2
 https://claude.com/resources/product-updates?page=3
 https://claude.com/resources/product-updates?page=4
@@ -1775,7 +1778,9 @@ https://claude.com/resources/webinars/ai-agents-in-enterprise
 https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier
 https://claude.com/resources/webinars/bci-claude-financial-analysis
 https://claude.com/resources/webinars/best-practices-for-claude-in-excel-and-powerpoint
+https://claude.com/resources/webinars/best-practices-for-government-expanding-claude
 https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude
+https://claude.com/resources/webinars/best-practices-government-cyber-defense
 https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud
 https://claude.com/resources/webinars/building-agents-on-claude-opus-4-8-live-demos-with-letta-and-browserbase
 https://claude.com/resources/webinars/building-ai-infrastructure-for-healthcare-a-customer-success-story-zingages-0-to-1-story
@@ -1901,6 +1906,7 @@ https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a
 https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins
 https://claude.com/resources/webinars/voice-and-intelligence-building-the-human-interface-for-customer-experience
 https://claude.com/resources/webinars/what-we-shipped-feature-updates-tips-and-live-q-a-with-the-claude-code-team
+https://claude.com/resources/webinars?page=10
 https://claude.com/resources/webinars?page=2
 https://claude.com/resources/webinars?page=3
 https://claude.com/resources/webinars?page=4
@@ -2803,6 +2809,7 @@ https://platform.claude.com/docs/en/api/beta/organization/api_keys/update
 https://platform.claude.com/docs/en/api/beta/organization/apps
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/list
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/retrieve
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/create
@@ -4498,8 +4505,12 @@ https://platform.claude.com/docs/en/manage-claude/plugins-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/plugins-api?sdk_languages=http
 https://platform.claude.com/docs/en/manage-claude/project-tags
 https://platform.claude.com/docs/en/manage-claude/project-tags/project-ids
+https://platform.claude.com/docs/en/manage-claude/project-tags/project-ids?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/project-tags/rules-and-limits
+https://platform.claude.com/docs/en/manage-claude/project-tags/rules-and-limits?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/project-tags/troubleshooting
+https://platform.claude.com/docs/en/manage-claude/project-tags/troubleshooting?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/project-tags?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/project-tags?sdk_languages=http
 https://platform.claude.com/docs/en/manage-claude/rate-limits-api
 https://platform.claude.com/docs/en/manage-claude/rate-limits-api?sdk_languages=curl
@@ -4584,6 +4595,10 @@ https://platform.claude.com/docs/en/managed-agents/files
 https://platform.claude.com/docs/en/managed-agents/files?sdk_languages=curl
 https://platform.claude.com/docs/en/managed-agents/github
 https://platform.claude.com/docs/en/managed-agents/github?sdk_languages=curl
+https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls
+https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls/migration
+https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls/rejected-calls
+https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls/troubleshooting
 https://platform.claude.com/docs/en/managed-agents/mcp-connector
 https://platform.claude.com/docs/en/managed-agents/mcp-connector?sdk_languages=curl
 https://platform.claude.com/docs/en/managed-agents/memory
@@ -4828,6 +4843,7 @@ https://support.claude.com/en/articles/10167454-use-the-github-integration
 https://support.claude.com/en/articles/10167454-using-the-github-integration
 https://support.claude.com/en/articles/10185728
 https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features
+https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features
 https://support.claude.com/en/articles/10185996-how-to-change-your-pro-plan-from-monthly-to-annual-billing
 https://support.claude.com/en/articles/10186004-api-console-roles-and-permissions
 https://support.claude.com/en/articles/10186004-claude-console-roles-and-permissions
@@ -5311,6 +5327,7 @@ https://support.claude.com/en/articles/15937951-view-your-organization-s-support
 https://support.claude.com/en/articles/16049681
 https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5
 https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5
+https://support.claude.com/en/articles/16059458
 https://support.claude.com/en/articles/16059458-inference-hooks-overview
 https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content
 https://support.claude.com/en/articles/16559896
@@ -5475,6 +5492,8 @@ https://support.claude.com/en/articles/18944521
 https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts
 https://support.claude.com/en/articles/18944548
 https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enterprise-plans
+https://support.claude.com/en/articles/18991323
+https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer

@@ -34,6 +34,16 @@ Share skills through project directories for team access, plugins for cross-repo
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-k7saeu8d.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jqgq95g9.png)
+
+  Troubleshooting skills
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/troubleshooting-skills)[Start Troubleshooting skills](https://academy.claude.com/tutorials/troubleshooting-skills)
+
 
 ## Video transcript
 

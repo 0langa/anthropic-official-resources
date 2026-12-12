@@ -41,3 +41,13 @@ Learn about [provisioning and managing skills for your organization(opens in new
 3. Choose the upload option, then select the skill zip file
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oi1gl21n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqg67vsk.png)
+
+  Build and share tools in Claude with custom artifacts
+
+  ·Tutorial·9 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)[Start Build and share tools in Claude with custom artifacts](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)

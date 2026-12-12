@@ -41,3 +41,13 @@ Learn about [where Claude Code loads skills from(opens in new tab)](https://code
 3. Choose the upload option, then select the skill zip file
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-k7saeu8d.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jqgq95g9.png)
+
+  Troubleshooting skills
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/troubleshooting-skills)[Start Troubleshooting skills](https://academy.claude.com/tutorials/troubleshooting-skills)

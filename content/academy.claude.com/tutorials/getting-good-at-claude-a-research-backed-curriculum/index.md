@@ -77,3 +77,11 @@ The AI Fluency Index continues to track these patterns monthly, and we'll keep p
 We're particularly interested in hearing from teams experimenting with Discernment instruction on agentic surfaces, since that's where the data suggests the biggest gap between what users do naturally and what good practice requires. If you're running something along those lines, we'd love to learn from it.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

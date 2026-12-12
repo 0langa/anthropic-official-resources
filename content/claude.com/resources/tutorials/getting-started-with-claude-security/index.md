@@ -37,7 +37,7 @@ If your organization already uses Claude Code in the cloud, most of the setup is
 4. **Configure access and capabilities.** Admins can decide what RBAC roles can create projects and who can view, triage, or manage all projects by configuring the capabilities in custom roles.
 5. **Enable Claude Code in the cloud (optional).** This allows users to run fixes in the cloud. It is optional otherwise.
 
-Each person who uses Claude Security also connects their own GitHub account to Claude ([how to check(opens in new tab)](https://support.claude.com/en/articles/14661296-use-claude-security)).
+Each person who uses Claude Security also connects their own GitHub account to Claude.
 
 ## **Creating a Project**[](https://academy.claude.com/tutorials/getting-started-with-claude-security)
 

@@ -8,13 +8,13 @@ Using the ICD-10 Connector in Claude
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-g0jpy0zw.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dcnxll5n.png)
 
-The ICD-10 connector gives Claude access to ICD-10-CM diagnosis codes and ICD-10-PCS procedure codes (2026 edition), enabling healthcare organizations to search, validate, and explore medical coding hierarchies required for HIPAA-compliant billing and clinical documentation. This article explains how to set up and use the ICD-10 integration with Claude to streamline medical coding and billing compliance workflows.
+The ICD-10 connector gives Claude access to ICD-10-CM diagnosis codes and ICD-10-PCS procedure codes, enabling healthcare organizations to search, validate, and explore medical coding hierarchies required for HIPAA-compliant billing and clinical documentation. This article explains how to set up and use the ICD-10 integration with Claude to streamline medical coding and billing compliance workflows.
 
 The ICD-10 integration relies upon Claude's ability to [use remote connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 
 ## **What this integration provides**[](https://academy.claude.com/tutorials/using-the-icd-10-connector-in-claude)
 
-This integration provides access to the 2026 International Classification of Diseases, 10th Revision code sets used in the United States healthcare system. ICD-10 is based on the World Health Organization (WHO) classification system, with ICD-10-CM (Clinical Modification) authorized by WHO and developed by the CDC's National Center for Health Statistics (NCHS) for diagnosis coding, and ICD-10-PCS (Procedure Coding System) developed by CMS for inpatient procedure coding. Both code sets are HIPAA-mandated standards that became effective October 1, 2015, and are updated annually. The FY 2026 release includes over 550 diagnosis code changes (487 additions, 28 deletions, 38 revisions) and became effective October 1, 2025, for patient encounters and discharges through September 30, 2026.
+This integration provides access to the International Classification of Diseases, 10th Revision code sets used in the United States healthcare system. ICD-10 is based on the World Health Organization (WHO) classification system, with ICD-10-CM (Clinical Modification) authorized by WHO and developed by the CDC's National Center for Health Statistics (NCHS) for diagnosis coding, and ICD-10-PCS (Procedure Coding System) developed by CMS for inpatient procedure coding. Both code sets are HIPAA-mandated standards that became effective October 1, 2015, and are updated annually. Each fiscal year's release takes effect on October 1. The connector checks codes against the current fiscal year's code set unless you give Claude a date of service, so include one when you look up or validate a code for a past encounter. Search and browsing cover only the current code set, so they won't find retired codes. The connector's history goes back to fiscal year 2020 for diagnosis codes and 2021 for procedure codes. Some codes also change partway through a year, usually on April 1, so check recent changes against the CMS files.
 
 This connector provides tools that access ICD-10-CM and ICD-10-PCS codes.
 
@@ -25,12 +25,12 @@ This connector provides tools that access ICD-10-CM and ICD-10-PCS codes.
 - **get\_by\_category** navigates diagnosis codes by chapter (single letter like "E" for Endocrine diseases) or 3-character category (e.g., "E11" for Type 2 Diabetes).
 - **get\_by\_body\_system** retrieves ICD-10-PCS procedure codes for specific anatomical systems using the body system character, usually the second character of the code (e.g., "0" for Central Nervous System, "D" for Gastrointestinal).
 
-On the provider side, the connector accesses a locally stored database of the 2026 ICD-10-CM and ICD-10-PCS code sets published by CMS and CDC/NCHS. The database includes code structure (chapter, category, subcategory), short and long descriptions, and HIPAA transaction validity flags. ICD-10-CM codes are 3-7 alphanumeric characters documenting diagnoses; ICD-10-PCS codes are exactly 7 alphanumeric characters documenting inpatient procedures. Category header codes (shorter codes like "E11" or "E11.3") serve as organizational groupings and are NOT valid for billing—only fully specified codes with maximum detail are HIPAA-compliant.
+On the provider side, the connector accesses a locally stored database of the ICD-10-CM and ICD-10-PCS code sets published by CMS and CDC/NCHS. The database includes code structure (chapter and category for diagnoses, section and body system for procedures), short and long descriptions, and HIPAA transaction validity flags. ICD-10-CM codes are 3-7 alphanumeric characters documenting diagnoses; ICD-10-PCS codes are exactly 7 alphanumeric characters documenting inpatient procedures. Category header codes (like "E11" or "E11.3") serve as organizational groupings and are NOT valid for billing. Only fully specified codes are valid for HIPAA-covered transactions.
 
 ## **Who should use the ICD-10 integration**[](https://academy.claude.com/tutorials/using-the-icd-10-connector-in-claude)
 
 - **Medical Coders & Health Information Management Professionals:** Search and validate diagnosis and procedure codes for accurate medical record documentation, ensure code specificity meets billing requirements, verify HIPAA transaction validity, and explore code hierarchies to select the most appropriate codes.
-- **Revenue Cycle Management Teams & Billing Specialists:** Validate code accuracy before claim submission to reduce denials, verify codes are valid for the current fiscal year (FY 2026), identify codes requiring additional documentation specificity, and ensure compliance with payer coding requirements.
+- **Revenue Cycle Management Teams & Billing Specialists:** Validate code accuracy before claim submission to reduce denials, verify codes are valid for the current fiscal year, identify codes requiring additional documentation specificity, and check that codes exist and are billable.
 - **Clinical Documentation Improvement (CDI) Specialists:** Query physicians for more specific documentation when codes lack required detail, identify incomplete or non-specific codes that may result in claim denials, ensure documentation supports the most accurate and specific ICD-10 codes, and track code hierarchy relationships for comorbidity and complication coding.
 - **Healthcare IT & EHR Integration Teams:** Build and maintain code validation logic in electronic health record systems, implement automated code suggestion features based on clinical documentation, create coding reference tools integrated into clinical workflows, and ensure coding databases are updated with annual ICD-10 revisions.
 - **Medical Auditors & Compliance Officers:** Audit coded medical records for accuracy and specificity, identify patterns of coding errors or undercoding, verify compliance with CMS coding guidelines and HIPAA standards, and conduct retrospective reviews of diagnosis and procedure coding quality.
@@ -90,3 +90,13 @@ Learn about [finding and connecting tools(opens in new tab)](https://support.cla
 - “Find all gastrointestinal resection procedures by body system. Are we coding to the appropriate specificity level?”
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oyn2l3lg.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-miiqhla1.png)
+
+  How to use the Instrument Data to Allotrope Skill with Claude
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-the-instrument-data-to-allotrope-skill-with-claude)[Start How to use the Instrument Data to Allotrope Skill with Claude](https://academy.claude.com/tutorials/how-to-use-the-instrument-data-to-allotrope-skill-with-claude)

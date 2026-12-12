@@ -402,3 +402,13 @@ Polish the board pages
 [Next: Forecast and scenario modeling](https://academy.claude.com/use-cases/forecast-scenarios)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-mj684wnl.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqxicxm9.png)
+
+  Forecast & scenario modeling
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/forecast-scenarios)[Start Forecast & scenario modeling](https://academy.claude.com/use-cases/forecast-scenarios)

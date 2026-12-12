@@ -172,3 +172,11 @@ Kristen Swanson designed the research, led the analysis, and wrote this report w
 2. From the survey module (n=95): 63 of 95 respondents reported daily use, and 62 of 95 reported six or more months of experience with AI tools. Respondents' self-rated confidence was highest for knowing when to verify (mean 3.9 on a 5-point scale) and lowest for judging completeness (3.5), with judging correctness in between (3.7). This is consistent with the findings about discernment barriers: participants broadly know verification is called for and the hard part is doing it outside their expertise.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

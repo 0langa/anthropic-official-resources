@@ -14,7 +14,7 @@ Get Claude in ChromeCopy prompt
 
 Promotional emails accumulate faster than you can unsubscribe. Claude in Chrome can scan through your inbox, identify marketing emails, newsletters, and automated notifications, then present them as a list for you to review before deleting in bulk.
 
-Tell Claude what to look for and what to leave alone. It flags candidates for deletion and waits for your approval before deleting them.
+Tell Claude what to look for and what to leave alone. It flags candidates for deletion and is instructed to wait for your approval before deleting them.
 
 Find emails I likely don't need so I can review and bulk delete.
 
@@ -37,7 +37,7 @@ Find emails I likely don't need so I can review and bulk delete.
 
 ## 2. Give Claude context[](https://academy.claude.com/use-cases/clean-up-promotional-emails)
 
-Claude works within your Gmail session. It can read email content, see sender information, and check whether you've opened messages. It deletes emails only with your permission.
+Claude works within your Gmail session. It can read email content, see sender information, and check whether you've opened messages.
 
 ### Required context[](https://academy.claude.com/use-cases/clean-up-promotional-emails)
 
@@ -119,11 +119,9 @@ Whether Claude asks for approval before clicking "send," "publish," "post," "sub
 
 ### Save and schedule your cleanup[](https://academy.claude.com/use-cases/clean-up-promotional-emails)
 
-Once your cleanup prompt works well, ask Claude to save it as a [skill(opens in new tab)](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Next time, just type "/" to select it instead of rewriting the whole prompt.
+Once your cleanup prompt works well, ask Claude to save it as a [skill(opens in new tab)](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Next time, just type "/" to select it instead of rewriting the whole prompt. If you still have the classic side panel, click the shortcut icon below the prompt to save it as a shortcut.
 
 To run it on a schedule, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the same prompt, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open.
-
-If you still have the classic side panel, click the shortcut icon below the prompt to save it as a shortcut instead, which you can also schedule.
 
 ### Claude keeps working in the background[](https://academy.claude.com/use-cases/clean-up-promotional-emails)
 
@@ -138,3 +136,11 @@ Find emails I likely don't need so I can review and bulk delete.
 Get Claude in Chrome
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

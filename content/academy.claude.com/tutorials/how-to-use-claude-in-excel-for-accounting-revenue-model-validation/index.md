@@ -111,3 +111,13 @@ This tutorial shows one use case: validating an ASC 606 revenue model with recon
 - [What is the Max plan?(opens in new tab)](https://support.claude.com/en/articles/11049741-what-is-the-max-plan)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-ofw0higc.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ofw0higc.png)
+
+  How to use Claude in Excel for HR: Headcount planning
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-claude-in-excel-for-hr-headcount-planning)[Start How to use Claude in Excel for HR: Headcount planning](https://academy.claude.com/tutorials/how-to-use-claude-in-excel-for-hr-headcount-planning)

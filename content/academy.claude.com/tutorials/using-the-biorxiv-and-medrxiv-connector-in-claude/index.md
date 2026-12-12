@@ -149,3 +149,13 @@ Analyze preprint submission trends and usage statistics for platform growth over
 Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-l3fpuj7b.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k1zbkjix.png)
+
+  Using Research
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-research)[Start Using Research](https://academy.claude.com/tutorials/using-research)

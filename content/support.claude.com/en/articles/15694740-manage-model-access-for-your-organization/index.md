@@ -18,6 +18,8 @@ Model access and effort limits are determined at two levels:
 
 The organization setting is the ceiling. A role can't grant access to a model that's disabled for the organization, and a role can't allow an effort level higher than the organization's cap. When the feature first becomes available, every model is enabled and set to its highest effort level at both levels, so nothing changes for your members until you adjust these settings.
 
+The automated safety check that reviews Claude's actions before they run can use a model that Anthropic chooses, even if that model is disabled for your organization or a member's role. This doesn't make the model available to members. Claude Tag is an exception in some cases: if a model its safety check uses is disabled for your organization or a member's role, some tasks may not run.
+
 **Note:** Haiku models are always available to every member and can’t be disabled. This guarantees members always have at least one model to fall back to.
 
 ## Who each level affects
@@ -42,7 +44,7 @@ The organization setting is the ceiling. A role can't grant access to a model th
 
 If any custom role uses the model you’re disabling as its default, you’ll be prompted to change that role’s default before the change can be saved.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693922/bfc5de6626eb19dca1d7caf818ca/c3cd8bb6-f86c-4d01-92da-6ae4ca966662?expires=1796842800&amp;signature=b1566386545f8a344ea48d1bf677f9833042a42fed3470d102e0e5cee11770cc&amp;req=diUmEs93nohdW%2FMW1HO4zTqNsI%2FNQlpfAod9uc510lxHLg%2Fq0Bd3ap7HJVbi%0AyqJjqRimye2LUgxsaJw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693922/bfc5de6626eb19dca1d7caf818ca/c3cd8bb6-f86c-4d01-92da-6ae4ca966662?expires=1797163200&amp;signature=8d32585665620f774f0567e6466e2e75327b1a53896a153333995ed8603135e7&amp;req=diUmEs93nohdW%2FMW3nq%2BgdxbSC3F3vlM5HjNVA%2FChTTHDmHlhJkXxsWe8UGC%0A6svb3DlEZBqJvJOhujRuA%2FJ3pSU%3D%0A)
 
 ---
 
@@ -76,7 +78,7 @@ If any custom role has an effort cap higher than the new organization cap for th
 
 Only models the role grants access to can be selected as that role’s default model.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693923/880665a87dbd4776cf19d6063a37/29d30c6d-f9fc-408c-8c72-4320c6d88d14?expires=1796842800&amp;signature=dbed009c7e8940aadea6c590b718620a7582350df807b387117e7649fe4ae906&amp;req=diUmEs93nohdWvMW1HO4zYj9SPML6YO1XsqpNqvyFRInfw5IF4hhTOv86LPh%0A7BoLJL0InDWCqEoSlWQ%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693923/880665a87dbd4776cf19d6063a37/29d30c6d-f9fc-408c-8c72-4320c6d88d14?expires=1797163200&amp;signature=4be31c57759d23ca241523a67b34b5b9dd45fb8a82c83677713d59f6448f3bf8&amp;req=diUmEs93nohdWvMW3nq%2BgXC%2FpuFSWVwo%2F7njFSFH8bEapB%2FHmiySjsuIJLO%2F%0ALNC1dsaylDSNg8uLSLHRCxGHgSo%3D%0A)
 
 ---
 
@@ -94,7 +96,7 @@ Effort limits determine how much computation members on a role can apply per res
 
 5. Click "Save" to save your changes.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693927/7a25673b3b075d72adb3cdc371e3/d2d7cd8d-a713-4e91-a706-f589ac46a9fe?expires=1796842800&amp;signature=c0c15851a9a1e552b7c27f97c7a3020caba410e4f790d32eb77fd04d03bb472e&amp;req=diUmEs93nohdXvMW1HO4ze1xBzW0d7sRDeA1RkowXUGRRLUC8WwwllgZpZkI%0AFZmuTKtFZkEEXPrZ6Zw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2514693927/7a25673b3b075d72adb3cdc371e3/d2d7cd8d-a713-4e91-a706-f589ac46a9fe?expires=1797163200&amp;signature=9960ee5d06cea9fcdacad8278872bb2f2e61424fe71350cba1d6389b3266eace&amp;req=diUmEs93nohdXvMW3nq%2BgebDzDuQhfPR%2FHVtKcQFB8prnbjTdVz5%2FsClFJ1Y%0AGHbGWIV%2BiqSJnEtc23t5jtXBLzY%3D%0A)
 
 Members on the role see only effort levels at or below the cap in their model menu. Note that available effort levels differ depending on the model, and some models don’t support effort level settings at all. For an explanation of each level, see **[Change the model, effort, and thinking settings](https://support.claude.com/en/articles/8664678)**.
 
@@ -140,6 +142,8 @@ Model access settings are enforced across these products:
 | Claude Security                                 | Not yet supported               |
 
 **Note:** Members on Claude Code CLI versions earlier than 2.1.199 still see disabled models and effort levels in the picker, but requests using them are rejected.
+
+**Note:** When Claude Tag works in a Slack channel as your organization's agent, organization-level model access and effort limits apply, but custom role settings don't. A member whose custom roles don't grant a model can still get replies from that model in a channel. In one-to-one direct messages, the member's custom role applies too.
 
 ## Model access and Claude Code managed settings
 

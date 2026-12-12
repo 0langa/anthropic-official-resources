@@ -177,3 +177,13 @@ Can you provide an overview of Owkin’s Pathology Explorer model and its capabi
 Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ffzmjyg1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jhucdf8t.png)
+
+  Using the CMS Coverage Connector in Claude
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-cms-coverage-connector-in-claude)[Start Using the CMS Coverage Connector in Claude](https://academy.claude.com/tutorials/using-the-cms-coverage-connector-in-claude)

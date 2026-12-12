@@ -948,6 +948,14 @@ Opens a new Claude conversation with the prompt filled in. Works best with Claud
 
 Was this helpful?
 
+## Up next
+
+- [AI Fluency: Framework and foundations
+
+  ·Course·14 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-framework-foundations)[Start AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+
 
 ## 
 Description
@@ -1894,6 +1902,14 @@ Use this prompt to analyze your recent Claude conversations through the lens of 
 Opens a new Claude conversation with the prompt filled in. Works best with Claude’s [memory tools](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) enabled.
 
 Was this helpful?
+
+## Up next
+
+- [AI Fluency: Framework and foundations
+
+  ·Course·14 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-framework-foundations)[Start AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)
 
 
 ## 
@@ -2842,6 +2858,14 @@ Opens a new Claude conversation with the prompt filled in. Works best with Claud
 
 Was this helpful?
 
+## Up next
+
+- [AI Fluency: Framework and foundations
+
+  ·Course·14 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-framework-foundations)[Start AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+
 
 ## 
 Discernment
@@ -3789,6 +3813,14 @@ Opens a new Claude conversation with the prompt filled in. Works best with Claud
 
 Was this helpful?
 
+## Up next
+
+- [AI Fluency: Framework and foundations
+
+  ·Course·14 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-framework-foundations)[Start AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+
 
 ## 
 Diligence
@@ -4735,3 +4767,11 @@ Use this prompt to analyze your recent Claude conversations through the lens of 
 Opens a new Claude conversation with the prompt filled in. Works best with Claude’s [memory tools](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) enabled.
 
 Was this helpful?
+
+## Up next
+
+- [AI Fluency: Framework and foundations
+
+  ·Course·14 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-framework-foundations)[Start AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)

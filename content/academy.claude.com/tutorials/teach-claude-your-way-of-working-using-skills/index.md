@@ -87,7 +87,7 @@ Even occasional work might require gathering multiple files or tools, explaining
 
 ## Ready to create a skill?[](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills)
 
-Skills are available on Free, Pro, Max, Ultra, Team, and Enterprise plans. They also need **Create and edit files** (also called **Code execution and file creation**) turned on, since Skills run in Claude’s secure sandboxed computing environment. On Free, Pro, Max, and Ultra plans, check that this setting is enabled in [Settings(opens in new tab)](https://claude.ai/settings/capabilities). On Team and Enterprise plans, an organization Owner controls both this setting and Skills. To find the two switches, an Owner can open Organization settings, search for “Skills” and click the first result.
+Skills are available on Free, Pro, Max, Ultra, Team, and Enterprise plans. They also need **Create and edit files** (also called **Code execution and file creation**) turned on, since Skills run in Claude’s secure sandboxed computing environment. On Free, Pro, Max, and Ultra plans, check that this setting is enabled in [Settings(opens in new tab)](https://claude.ai/settings/capabilities). On Team and Enterprise plans, two organization settings need to be on: **Plugins and skills** and **Code execution and file creation** (the label may start with **Cloud**). An Owner of your organization can turn on both from the [Policy(opens in new tab)](https://claude.ai/admin-settings/skills?tab=policy) page for skills and plugins in Organization settings. On Enterprise, a member with a custom role also needs code execution and file creation in that role.
 
 To get started, [add a pre-built skill(opens in new tab)](https://claude.ai/customize/skills). From there, when you describe a task to Claude that references a skill’s name or description, Claude recognizes it and loads the skill automatically.
 
@@ -134,3 +134,11 @@ The habit worth keeping goes beyond skills themselves: whenever you hand Claude 
 - [Skill cookbooks(opens in new tab)](https://platform.claude.com/cookbook) - Working examples you can adapt
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

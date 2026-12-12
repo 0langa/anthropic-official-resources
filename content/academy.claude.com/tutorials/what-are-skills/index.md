@@ -30,6 +30,16 @@ Claude Code has several ways to customize behavior. Skills are unique because th
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-os6jojba.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o6rqr00h.png)
+
+  Creating your first skill
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/creating-your-first-skill)[Start Creating your first skill](https://academy.claude.com/tutorials/creating-your-first-skill)
+
 
 ## Video transcript
 

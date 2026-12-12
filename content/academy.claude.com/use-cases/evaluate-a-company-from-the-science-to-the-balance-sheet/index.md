@@ -155,3 +155,13 @@ Produce a research memo and a downloadable model. Tell me what I should be worri
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-gjth2a6j.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hpj6sgkj.png)
+
+  Organize your business finances
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/organize-your-business-finances)[Start Organize your business finances](https://academy.claude.com/use-cases/organize-your-business-finances)

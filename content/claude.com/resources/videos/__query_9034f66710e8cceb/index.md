@@ -8,6 +8,16 @@ Unsubscribe at any time.
 
 Watchable demos, talks, and tutorials from the teams building and using Claude.
 
+[Video 7 min watch
+
+### Claude Code Review, explained
+
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -43,32 +53,31 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
 
-[Video 21 min watch
+[Video 7 min watch
 
-### How Ramp engineers work with AI agents at every step
+### Claude Code Review, explained
 
-Ramp runs AI agents across its entire engineering lifecycle: writing code, reviewing it, watching production, and root-causing incidents.
-Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how they got there. Building for the models that are coming rather than the ones that exist, giving every engineer uncapped access to intelligence, and the guardrails that make it work. They compare notes on Claude Code setups, loops versus dynamic workflows, and what Claude Fable 5 unlocked.
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
-[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
-Featured resource 1 of 5: How AI is being used in medical research
+Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 59 resources
+Showing 12 of 60 resources
 
-[Video 2 min watch
+[Video 1 min watch
+
+### Claude Cowork and chat are now one Claude
+
+You don't have to choose between chat and Claude Cowork anymore.
+
+Claude Cowork Claude apps
+
+(opens in new tab)](https://www.youtube.com/watch?v=qMUf-jwSpMo)[Video 2 min watch
 
 ### Frontier Day | Claude for startups
 
@@ -146,12 +155,6 @@ Claude built a Mac app that tells you when to look up, and where.
 
 Claude built an interactive model of the human brain from scratch.
 
-(opens in new tab)](https://www.youtube.com/watch?v=PK_twqwWqp4)[Video 1 min watch
-
-### Claude designs proteins that bind in the lab
-
-Claude designed new proteins from scratch, and the lab confirmed they work.
-
-(opens in new tab)](https://www.youtube.com/watch?v=Rfhb8EzILmM)
+(opens in new tab)](https://www.youtube.com/watch?v=PK_twqwWqp4)
 
 [View more](https://claude.com/resources/videos?page=4)[View previous](https://claude.com/resources/videos?page=2)

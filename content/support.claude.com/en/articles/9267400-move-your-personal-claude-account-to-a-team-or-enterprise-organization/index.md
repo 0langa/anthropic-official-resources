@@ -64,6 +64,8 @@ Both paths move the same content for each person. Before you confirm, the last s
 
 - Public links to artifacts you shared with anyone who has the link. These usually stop working. The artifact itself can still move, as a private copy.
 
+- Your Claude profile's list of artifacts. They come off your profile, and you can't add them back. You keep your username, and a public profile stays public. You can make it private, but making it public again requires a Pro, Max, or Ultra plan.
+
 - Pending share invites
 
 - Cowork tasks in the cloud, including scheduled tasks. On Pro, Max, and Ultra plans, tasks started since October 6, 2026 **[run in the cloud](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile#h_fd499216c4)**, even in Claude Desktop. They sit beside your chats, so they're easy to mistake for chats. Download any files or outputs you want to keep before you migrate.
@@ -210,7 +212,7 @@ For the full walkthrough of your options, deadlines, and what happens to your su
 
 You may have both a personal account and an organization account tied to the same email address. You can switch between them by clicking your initials or name in the lower left corner of the screen.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1796904000&amp;signature=3f114f38fa5a3898871d41dcc410b0df79970da675891dfc7907af79ea3a7c0d&amp;req=diMmFMh3noJbXvMW3nq%2BgXydQ01V6k4OB%2Bxl6PawEbmT8TEymSFy7du%2BD5w9%0AWirJcoykqPbrQZN4wUB0Tn7MVvc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1797109200&amp;signature=ce6b157cd0cce4e3b59f7a2dfa3d2c8945dfc2560b55e49f99213f511cf945d7&amp;req=diMmFMh3noJbXvMW1HO4zXhPnNc3yBZjufhmlOXMdYYcckYcgmBS%2BBY4ZyUi%0Av68NkDIE0jiZm1co2mM%3D%0A)
 
 A blue checkmark shows which account you're currently using. Click the other account to switch to it and access its separate chats and projects.
 

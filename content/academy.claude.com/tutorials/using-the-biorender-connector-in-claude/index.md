@@ -84,3 +84,13 @@ I need to explain the experimental workflow for protein crystallization during a
 Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oo54igq8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dj768tsz.png)
+
+  Teach Claude your way of working using skills
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills)[Start Teach Claude your way of working using skills](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills)

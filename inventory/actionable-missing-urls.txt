@@ -1,6 +1,11 @@
-https://claude.com/resources/articles?page=8
-https://claude.com/resources/best-practices?page=7
-https://claude.com/resources/product-updates?page=9
-https://claude.com/resources/webinars?page=9
-https://platform.claude.com/docs/en/manage-claude/project-tags?sdk_languages=http
-https://support.claude.com/en/articles/18324088-how-to-redeem-your-mac-mini-and-claude-team-offer-with-cdw
+https://claude.com/resources/articles?page=9
+https://claude.com/resources/best-practices?page=8
+https://claude.com/resources/product-updates?page=10
+https://claude.com/resources/webinars?page=10
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/list?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/project-tags/project-ids?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/project-tags/rules-and-limits?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/project-tags/troubleshooting?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/project-tags?sdk_languages=curl
+https://support.claude.com/en/articles/16059458
+https://support.claude.com/en/articles/18991323

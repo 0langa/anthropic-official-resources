@@ -102,3 +102,13 @@ Discover unexpected connections between companies, investors, and professionals 
 If you are having trouble completing the PitchBook Premium integration, you can contact [support@pitchbook.com(opens in new tab)](mailto:support@pitchbook.com) for help.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-masuk8o7.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gfv3v8tj.png)
+
+  Using the ClinicalTrials.gov Connector in Claude
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-clinicaltrials-gov-connector-in-claude)[Start Using the ClinicalTrials.gov Connector in Claude](https://academy.claude.com/tutorials/using-the-clinicaltrials-gov-connector-in-claude)

@@ -39,7 +39,7 @@ Templates are the starting points users pick when they create an artifact.
 
 **Note:** Turning a template off doesn't impact artifacts users already made using that template.
 
-While the **Design systems** setting is off, no one can pick a design system for new decks, designs, or chats, and no default applies. Nothing is deleted, and existing design systems still open from their links. Custom roles control who can create and move design systems. Custom roles don't hide design systems that are shared with everyone in your organization.
+While the **Design systems** setting is off, no one can pick a design system for new decks, designs, or chats, and no default applies. Nothing is deleted, and existing design systems still open from their links. If your organization uses the HIPAA-ready configuration, existing design systems don't open until the setting is turned back on. Custom roles control who can create and move design systems. Custom roles don't hide design systems that are shared with everyone in your organization.
 
 **Defaults:**
 
@@ -86,7 +86,9 @@ Three separate settings control what users can share outside your organization. 
 
 2. Turn on **External sharing**.
 
-**Important:** Turning **External sharing** off also stops existing public links from working until you turn it back on, except for artifacts you allow individually.
+**Important:** Turning **External sharing** off also stops existing public links from working until you turn it back on, except for artifacts you allow individually. It doesn't close legacy artifacts (made in a chat) that someone published before your organization upgraded to the Team plan. Only the person who published one can unpublish it, from the chat where it was made. A copy made with "Make a copy to publish?" follows **External sharing**.
+
+If **External sharing** shows "Restricted," your organization's configuration doesn't allow it, and it can't be turned on. "Allow external sharing" isn't available for single artifacts either.
 
 ### Allow external sharing for a single artifact
 
@@ -206,13 +208,19 @@ Some artifacts can't leave your organization even with these settings on:
 
 Other artifacts, including docs and artifacts that use connected apps or ask Claude questions, can leave your organization when these settings allow it:
 
-- **By link:** When **External sharing** is on, or you've allowed it for that artifact, anyone with the link can open it. Most artifacts shared this way open without a Claude account or sign-in. Docs and sheets open only for people signed in to Claude, who can only view them. Legacy artifacts shared from a chat also need a Claude account, and some other artifacts show part or all of their content only after the visitor signs in. Connected apps and Claude features don't work for people who open the link from outside your organization or without signing in.
+- **By link:** When **External sharing** is on, or you've allowed it for that artifact, anyone with the link can open it. Most artifacts shared this way open without a Claude account or sign-in. Docs and sheets open only for people signed in to Claude, who can only view them. Some other artifacts show part or all of their content only after the visitor signs in. A link made with "Share & copy link" on a legacy artifact opens only for people signed in to your organization, even when **External sharing** is on. Connected apps and Claude features don't work for people who open the link from outside your organization or without signing in. Some organizations can't share by link outside the organization, including those with HIPAA-ready configurations.
 
 - **By email invitation:** When **Email invitations outside your organization** is on, people you invite sign in to Claude with the invited address. This setting is on by default on Team plans and off by default on Enterprise plans. Some organizations can't invite people outside the organization, including those with HIPAA-ready configurations, CMEK, education or K-12 terms, organization-wide zero data retention (ZDR), or a hybrid deployment. On Enterprise plans, **Email invitations within your parent organization** allows invitations to people in the other organizations under your parent organization while this setting is off. Organizations that can't invite people outside the organization can't use it either.
 
-To keep artifacts inside your organization, leave **External sharing**, **Email invitations outside your organization**, and **Email invitations within your parent organization** off. An artifact you've allowed individually can still be shared by link.
+To keep artifacts inside your organization, leave **External sharing**, **Email invitations outside your organization**, and **Email invitations within your parent organization** off. An artifact you've allowed individually can still be shared by link. Legacy artifacts that someone published before your organization upgraded to the Team plan also stay public.
 
 Learn more about **[sharing artifacts](https://support.claude.com/en/articles/9547008)**.
+
+---
+
+## Manage Explore (beta)
+
+Explore is where users find artifacts shared in your organization. It's on by default on Team plans and off by default on Enterprise plans. Learn more in **[Manage Explore on Team and Enterprise plans](https://support.claude.com/en/articles/18944548)**.
 
 ---
 
@@ -413,19 +421,19 @@ When an artifact is shared with a group, access follows current group membership
 
 ### Organizations with special configurations
 
-- **HIPAA-ready configurations:** An Owner can turn on Claude Docs, Slides, Design, Data, and Motion in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)** after accepting the terms. These aren't covered under your Business Associate Agreement (BAA), so keep protected health information (PHI) out of them.
+- **HIPAA-ready configurations:** An Owner or Primary Owner can turn on Claude Docs, Slides, Design, Data, and Motion in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)** after accepting the terms. These aren't covered under your Business Associate Agreement (BAA), so keep protected health information (PHI) out of them. Sheets and Whiteboards aren't available. Artifacts can't be shared outside your organization: **External sharing**, "Allow external sharing" for a single artifact, **Email invitations outside your organization**, and **Email invitations within your parent organization** are locked, and Owners and Primary Owners can't turn them on. Contributors can't upload files to artifacts.
 
-- **CMEK:** Artifacts are available.
+- **CMEK:** Artifacts are available. Labels and Claude's picks on Explore aren't available.
 
-- **Zero data retention (ZDR) for Claude Code:** Artifacts are available in chat and Cowork, and aren’t covered by ZDR. They aren’t available in Claude Code.
+- **Zero data retention (ZDR) for Claude Code:** Artifacts are available in chat and Cowork, and aren't covered by ZDR. They aren't available in Claude Code. Labels and Claude's picks on Explore aren't available.
 
-- **Education and K-12 organizations:** Email invitations aren't available.
+- **Education and K-12 organizations:** Email invitations aren't available. Labels and Claude's picks on Explore may not be available.
 
 ---
 
 ## Third-party platform availability
 
-Artifacts are available in Claude on web and desktop, in Claude Code, and at claude.ai/design for standalone Claude Design until it closes. In Claude for iOS and Claude for Android, users can ask for an artifact, view the result, and edit docs, decks, designs, and sheets. Artifacts aren't available through third-party cloud platforms.
+Artifacts are available in Claude on web and desktop, in Claude Code, and at claude.ai/design for standalone Claude Design until it closes. In Claude for iOS and Claude for Android, users can ask for an artifact, view the result, and edit docs, decks, designs, and sheets. Artifacts that you share by link aren't available through third-party cloud platforms. Claude Desktop on third-party platforms has live artifacts, and an admin can turn on Design and Slides, which are in beta.
 
 ---
 

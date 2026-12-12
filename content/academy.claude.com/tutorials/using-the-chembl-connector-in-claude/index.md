@@ -130,3 +130,13 @@ Search for approved oncology drugs that also show bioactivity against inflammato
 Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-kkunb8o6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ieduoh8o.png)
+
+  Using the ToolUniverse Extension in Claude
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-tooluniverse-extension-in-claude)[Start Using the ToolUniverse Extension in Claude](https://academy.claude.com/tutorials/using-the-tooluniverse-extension-in-claude)

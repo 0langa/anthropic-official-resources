@@ -30,6 +30,16 @@ If you want to pick up a session that you started on your desk, well, Remote Con
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
+
+  What is Claude Managed Agents?
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/what-is-claude-managed-agents)[Start What is Claude Managed Agents?](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
+
 
 ## Video transcript
 

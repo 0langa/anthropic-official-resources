@@ -121,3 +121,13 @@ Match my branding guidelines document I've uploaded. Follow the typography, colo
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-dhjvdu9r.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gwns9dwj.png)
+
+  Package your brand guidelines in a skill
+
+  ·Use case·20 min
+
+  ·Use case](https://academy.claude.com/use-cases/package-your-brand-guidelines-in-a-skill)[Start Package your brand guidelines in a skill](https://academy.claude.com/use-cases/package-your-brand-guidelines-in-a-skill)

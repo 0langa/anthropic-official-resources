@@ -4422,7 +4422,7 @@ type FileReadOutput =
         totalLines: number;
         /** True when a whole-file read was auto-paginated because it exceeded the token cap (the content is a partial first page). */
         truncatedByTokenCap?: boolean;
-        /** Why Edit and Write would refuse the file. */
+        /** Why the Edit tool would refuse the file. */
         notText?: "utf16be" | "utf32le" | "not_utf8" | "nul" | "utf16le_odd_length";
       };
     }

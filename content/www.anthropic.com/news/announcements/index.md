@@ -2,7 +2,7 @@
 
 # Announcements
 
-82
+83
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+
+  [We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
+
+  Dec 10, 2026
+
+  Dec 10, 2026
+
+  [### Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)[We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
 - [### Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
   [We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
@@ -221,15 +230,6 @@ Date
   Aug 4, 2026
 
   [### Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer](https://www.anthropic.com/news/tino-cuellar)[Mariano-Florentino (Tino) Cuéllar will join Anthropic as its first Chief Global Affairs Officer.](https://www.anthropic.com/news/tino-cuellar)
-- [### A research agenda for the Economic Futures Research Fund](https://www.anthropic.com/news/economic-futures-research-fund-agenda)
-
-  [We’re sharing the research agenda for the Anthropic Economic Futures Research Fund.](https://www.anthropic.com/news/economic-futures-research-fund-agenda)
-
-  Jul 22, 2026
-
-  Jul 22, 2026
-
-  [### A research agenda for the Economic Futures Research Fund](https://www.anthropic.com/news/economic-futures-research-fund-agenda)[We’re sharing the research agenda for the Anthropic Economic Futures Research Fund.](https://www.anthropic.com/news/economic-futures-research-fund-agenda)
 
 See more
 

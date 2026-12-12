@@ -269,3 +269,13 @@ If these four statements feel true, you've got what this lesson set out to teach
 *Learn more: [How AI works(opens in new tab)](https://academy.claude.com/collections/how-ai-works) · [AI capabilities and limitations(opens in new tab)](https://academy.claude.com/courses/ai-capabilities-and-limitations)*
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-hbwc6qac.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gxfjrbde.png)
+
+  How context affects Claude's performance and cost
+
+  ·Tutorial·20 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/parametric-memory-and-context)[Start How context affects Claude's performance and cost](https://academy.claude.com/tutorials/parametric-memory-and-context)

@@ -151,3 +151,13 @@ Claude would provide a comprehensive summary of all project deliverables with ke
 - When working with large document sets, use filters and metadata to narrow results before asking Claude to analyze or summarize content.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oeye0wql.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hftn7j5k.png)
+
+  Using FactSet for comprehensive financial research
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-factset-for-comprehensive-financial-research)[Start Using FactSet for comprehensive financial research](https://academy.claude.com/tutorials/using-factset-for-comprehensive-financial-research)

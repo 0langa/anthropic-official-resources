@@ -94,3 +94,13 @@ Simple file manipulation is just the beginning — the real power of file creati
 - **Graph with matplotlib —** Try asking for something like: Plot monthly revenue for Q3 2024 using matplotlib. add a trend line and highlight the highest month.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-lzrm3kfb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lzrm3kfb.png)
+
+  Getting started with Claude in Excel
+
+  ·Tutorial·7 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/getting-started-with-claude-in-excel)[Start Getting started with Claude in Excel](https://academy.claude.com/tutorials/getting-started-with-claude-in-excel)

@@ -268,3 +268,13 @@ All data comes from official NCBI sources, but may not reflect the most current/
 If you're experiencing issues with the PubMed integration or have questions not covered here, please [contact Claude support(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support) or visit our help center for additional troubleshooting guides.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-epuhar19.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iuebryx9.png)
+
+  Using the Scholar Gateway Connector in Claude
+
+  ·Tutorial·2 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-scholar-gateway-connector-in-claude)[Start Using the Scholar Gateway Connector in Claude](https://academy.claude.com/tutorials/using-the-scholar-gateway-connector-in-claude)

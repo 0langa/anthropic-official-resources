@@ -47,6 +47,7 @@ This example policy requires Bash sandboxing, sets a managed list of allowed hos
     "enableWeakerNetworkIsolation": false,
     "allowAppleEvents": false,
     "allowNestedUserNamespaces": false,
+    "allowNewRepositories": false,
     "filesystem": { "disabled": false },
     "network": {
       "allowManagedDomainsOnly": true,
@@ -114,7 +115,7 @@ This table lists settings you can lock against developer changes, with keys name
 | `network.allowedDomains`, `WebFetch(domain:...)` allow rules, [`network.httpProxyPort`](/docs/en/settings-reference#sandbox-network-httpproxyport), [`network.socksProxyPort`](/docs/en/settings-reference#sandbox-network-socksproxyport) | Set `network.allowManagedDomainsOnly` to `true`. Otherwise, traffic a developer sends through their own proxy port skips your managed allowed and denied domains. |
 | [`filesystem.allowRead`](/docs/en/settings-reference#sandbox-filesystem-allowread) | Set [`filesystem.allowManagedReadPathsOnly`](/docs/en/settings-reference#sandbox-filesystem-allowmanagedreadpathsonly) to `true` |
 | [`credentials.preset`](/docs/en/settings-reference#sandbox-credentials-preset) | Set the key to `"standard"`. Requires Claude Code v2.1.341 or later. Developers can still open a location that's [hidden by default](/docs/en/sandbox-reference#credentials-hidden-by-default), such as with a `filesystem.allowRead` entry. [Some Claude Desktop sessions](/docs/en/sandbox-reference#hidden-credentials-in-claude-desktop) ignore the key, so add managed `deny` entries for the locations to hide there. |
-| [`filesystem.disabled`](/docs/en/settings-reference#sandbox-filesystem-disabled), [`enableWeakerNestedSandbox`](/docs/en/settings-reference#sandbox-enableweakernestedsandbox), [`enableWeakerNetworkIsolation`](/docs/en/settings-reference#sandbox-enableweakernetworkisolation), [`allowAppleEvents`](/docs/en/settings-reference#sandbox-allowappleevents), [`allowNestedUserNamespaces`](/docs/en/settings-reference#sandbox-allownestedusernamespaces), [`network.allowAllUnixSockets`](/docs/en/settings-reference#sandbox-network-allowallunixsockets), [`network.allowLocalBinding`](/docs/en/settings-reference#sandbox-network-allowlocalbinding) | Set each key to `false` |
+| [`filesystem.disabled`](/docs/en/settings-reference#sandbox-filesystem-disabled), [`enableWeakerNestedSandbox`](/docs/en/settings-reference#sandbox-enableweakernestedsandbox), [`enableWeakerNetworkIsolation`](/docs/en/settings-reference#sandbox-enableweakernetworkisolation), [`allowAppleEvents`](/docs/en/settings-reference#sandbox-allowappleevents), [`allowNestedUserNamespaces`](/docs/en/settings-reference#sandbox-allownestedusernamespaces), [`allowNewRepositories`](/docs/en/settings-reference#sandbox-allownewrepositories), [`network.allowAllUnixSockets`](/docs/en/settings-reference#sandbox-network-allowallunixsockets), [`network.allowLocalBinding`](/docs/en/settings-reference#sandbox-network-allowlocalbinding) | Set each key to `false` |
 
 Developers can add entries to the following keys, on top of your managed entries:
 

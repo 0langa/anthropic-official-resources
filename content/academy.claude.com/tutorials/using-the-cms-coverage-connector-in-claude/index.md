@@ -149,3 +149,13 @@ Are there any proposed LCDs for laboratory testing that I should review?
 Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-j7c45hcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-e1td3tfk.png)
+
+  Using the Open Targets Connector in Claude
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-open-targets-connector-in-claude)[Start Using the Open Targets Connector in Claude](https://academy.claude.com/tutorials/using-the-open-targets-connector-in-claude)

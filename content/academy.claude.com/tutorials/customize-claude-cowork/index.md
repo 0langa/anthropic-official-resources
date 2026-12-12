@@ -95,3 +95,13 @@ For more on working with Claude:
 - [Building plugins from scratch(opens in new tab)](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork) — when the ready-made plugins don't have what you need.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-it98jcz1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nkhyzydu.png)
+
+  Get started in Claude Cowork in three steps
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)[Start Get started in Claude Cowork in three steps](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)

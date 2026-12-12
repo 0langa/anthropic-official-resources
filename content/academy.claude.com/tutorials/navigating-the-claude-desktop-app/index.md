@@ -249,3 +249,13 @@ Build a prompt for a real piece of your work. Fill the blanks for Fill the blank
 [Download the desktop app(opens in new tab)](https://claude.com/download) for Mac, Windows, or Linux (beta).
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-khg817wt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h1zlg9b3.png)
+
+  Getting started with Claude
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/getting-started-with-claude)[Start Getting started with Claude](https://academy.claude.com/tutorials/getting-started-with-claude)

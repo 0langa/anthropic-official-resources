@@ -2,7 +2,7 @@
 
 How Claude is built to be helpful, harmless, and honest.
 
-18 articles
+19 articles
 
 [Our Approach to User Safety](https://support.claude.com/en/articles/8106465-our-approach-to-user-safety)
 
@@ -20,7 +20,7 @@ How Claude is built to be helpful, harmless, and honest.
 
 [CSAM Detection and Reporting](https://support.claude.com/en/articles/9020328-csam-detection-and-reporting)
 
-[Public Vulnerability Reporting](https://support.claude.com/en/articles/11427875-public-vulnerability-reporting)
+[Public vulnerability reporting](https://support.claude.com/en/articles/11427875-public-vulnerability-reporting)
 
 [Using Agents According to Our Usage Policy](https://support.claude.com/en/articles/12005017-using-agents-according-to-our-usage-policy)
 
@@ -39,3 +39,5 @@ How Claude is built to be helpful, harmless, and honest.
 [Child safety guidance for developers](https://support.claude.com/en/articles/15591275-child-safety-guidance-for-developers)
 
 [Cyber Verification Program Security Requirements](https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements)
+
+[Anthropic Cyber Defender Program Requirements](https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements)

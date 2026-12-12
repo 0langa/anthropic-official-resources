@@ -32,6 +32,14 @@ Research and extended thinking work best when used together. This powerful combi
 
 Was this helpful?
 
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)
+
 
 ## Video transcript
 

@@ -66,7 +66,9 @@ Courses on working with AI, building with Claude, and the Model Context Protocol
 
 ·5 lessons · 1 quiz·45 min·Completion badge
 
-·5 lessons · 1 quiz·45 min](https://academy.claude.com/courses/building-effective-human-agent-teams)
+·5 lessons · 1 quiz·45 min](https://academy.claude.com/courses/building-effective-human-agent-teams)[### AI Fluency for Scientists (beta)
+
+·40 lessons·3 hr](https://academy.claude.com/courses/ai-fluency-for-scientists)
 
 ### AI Fluency, for your world
 

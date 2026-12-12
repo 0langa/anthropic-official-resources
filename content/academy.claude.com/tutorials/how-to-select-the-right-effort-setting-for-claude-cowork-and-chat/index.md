@@ -149,3 +149,13 @@ Once Claude responds, watch for signs that the effort setting does or doesn't ma
 - [**Claude models explained**(opens in new tab)](https://claude.com/blog/claude-models-explained): how the Claude models differ and how to choose one for your use case.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)
+
+  Choosing the right effort level in Claude Code
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)[Start Choosing the right effort level in Claude Code](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)

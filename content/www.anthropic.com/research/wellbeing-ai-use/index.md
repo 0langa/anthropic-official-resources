@@ -21,11 +21,11 @@ Topics
 
 Related articles
 
-- Product
+- Societal Impacts
 
-  Jul 9, 2026
+  Dec 10, 2026
 
-  [Introducing a way to reflect on how you use Claude](https://www.anthropic.com/news/reflect-with-claude)
+  [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
 
 [View more](https://www.anthropic.com/search?topic=wellbeing)
 

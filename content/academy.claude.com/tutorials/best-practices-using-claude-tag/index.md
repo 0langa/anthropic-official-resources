@@ -108,3 +108,13 @@ A few things run underneath all of the above, and they're worth knowing because 
 - [What is Claude Tag(opens in new tab)](https://support.claude.com/en/articles/15594475) in the Help Center: plan availability, billing, and who can set it up. For other account questions, see the [Help Center(opens in new tab)](https://support.claude.com/) home.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-fvmviaxt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fvmviaxt.png)
+
+  Tasks to try with Claude Tag in your workspace
+
+  ·Tutorial·9 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/tasks-to-try-with-claude-tag-in-your-workspace)[Start Tasks to try with Claude Tag in your workspace](https://academy.claude.com/tutorials/tasks-to-try-with-claude-tag-in-your-workspace)

@@ -300,7 +300,7 @@ Claude Design
 
 Mock up the reuse option with your design system
 
-Open](https://claude.ai/design)
+Open](https://claude.ai/artifacts)
 
 [Next: Heuristic audit a flow](https://academy.claude.com/use-cases/design-heuristic-audit)
 

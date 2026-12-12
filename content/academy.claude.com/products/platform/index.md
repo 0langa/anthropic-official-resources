@@ -8,19 +8,19 @@ Build Claude into your products. Go from first call to production with the API, 
 
 Build on the Claude Platform from your first API call, so Claude can become part of your product.
 
-·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
+·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
 
 [### Building with the Claude API
 
 The full spectrum of working with Anthropic models using the Claude API: prompting, tool use, RAG, agents, MCP, and production patterns.
 
-·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
+·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
 
 [### Introduction to Model Context Protocol
 
 Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
 
-·Course·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
+·Course·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
 
 ## Learn more
 

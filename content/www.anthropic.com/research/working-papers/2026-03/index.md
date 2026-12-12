@@ -1,6 +1,6 @@
 The Anthropic Institute Working Paper No. 2026-03
 
-# Coding Agents in the Social Sciences
+# Coding agents in the social sciences
 
 Thomas Lyttelton, Maxim Massenkoff, and Nathan Wilmers
 
@@ -33,7 +33,7 @@ Copy
 ```
 @techreport{lyttelton2026coding,
   author      = {Lyttelton, Thomas and Massenkoff, Maxim and Wilmers, Nathan},
-  title       = {{Coding Agents in the Social Sciences}},
+  title       = {{Coding agents in the social sciences}},
   institution = {The Anthropic Institute},
   type        = {Working Paper},
   number      = {2026-03},

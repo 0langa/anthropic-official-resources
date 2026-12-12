@@ -140,3 +140,13 @@ Try searching by EIN, alternate names or acronyms, or broadening your search ter
 For Candid-specific questions, email [partnerships@candid.org(opens in new tab)](mailto:partnerships@candid.org).
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ia3jvnl6.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dpc9wk92.png)
+
+  Using the Blackbaud connector in Claude
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-blackbaud-connector-in-claude)[Start Using the Blackbaud connector in Claude](https://academy.claude.com/tutorials/using-the-blackbaud-connector-in-claude)

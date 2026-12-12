@@ -8,53 +8,83 @@ Unsubscribe at any time.
 
 The latest news about Claude, including new products, features, and updates.
 
+[Webinar Upcoming | Dec 17, 2026
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
 [Webinar Upcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Article Dec 10, 2026
+
+### Work has a new rhythm with Claude Duet
+
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+
+Claude Duet
+
+![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 
 [Article Dec 9, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Keep agents working while they wait for tools
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
 
-[Article Dec 8, 2026
+[Article Dec 9, 2026
 
-### Claude Tag is now generally available in Slack
+### Find and build on artifacts your coworkers share
 
-Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Dec 8, 2026
+[Webinar Upcoming | Dec 17, 2026
 
-### Workload Authorization Grant: an open standard for secure agent access
+### Meet Claude Duet: Your Proactive Agent for Work
 
-Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
-[Article Dec 8, 2026
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-### Bringing QuickBooks Financial Platform into Claude
-
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
-
-Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
-
-[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
+Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 182 resources
+Showing 12 of 186 resources
 
-[Article Aug 26, 2026
+[Article Sep 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Sep 2, 2026
+
+### Building commerce agents with Claude
+
+Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
+
+Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)[Article Aug 28, 2026
+
+### Claude for Teachers, now available for U.S. K-12 schools and districts
+
+Starting today, Claude for Teachers is available for U.S. K-12 schools and districts as a free Enterprise offering. This includes premium Claude capabilities like teaching skills grounded in learning science and a direct connection to academic standards in all 50 states. Claude for Teachers is free for qualifying organizations through July 30, 2028.
+
+Claude apps](https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts)[Article Aug 26, 2026
+
+### Claude gets its own browser in Cowork
+
+Claude opens its own browser to navigate sites, read pages, and fill forms, inside the desktop app.
+
+Claude Cowork Claude apps](https://claude.com/resources/articles/cowork-built-in-browser)[Article Aug 26, 2026
 
 ### Claude in Chrome is generally available
 
@@ -90,24 +120,6 @@ Claude Cowork Claude apps](https://claude.com/resources/articles/cowork-chrome-s
 
 ### Compliance API coverage extends to Claude Cowork and Claude Code
 
-Claude Enterprise Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/compliance-api-cowork-and-claude-code)[Article Aug 7, 2026
-
-### Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans
-
-Claude Code will soon run auto mode by default for Pro, Max, Ultra, and Team plans, enabling longer-running autonomous work, and catching more dangerous commands than manual review in our testing.
-
-Claude Code](https://claude.com/resources/articles/auto-mode-default-in-claude-code)[Article Aug 6, 2026
-
-### Run Claude Code sessions on your own compute
-
-Claude Code](https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute)[Article Aug 5, 2026
-
-### Inference hooks: inline data loss prevention for Claude Enterprise
-
-Claude Enterprise Claude apps 2 more: Claude Cowork and Claude CodeClaude CoworkClaude Code](https://claude.com/resources/articles/claude-enterprise-inference-hooks)[Article Jul 28, 2026
-
-### Bringing MCP 2026-07-28 to Claude
-
-Claude apps Claude Platform](https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude)
+Claude Enterprise Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/compliance-api-cowork-and-claude-code)
 
 [View more](https://claude.com/resources/product-updates?page=7)[View previous](https://claude.com/resources/product-updates?page=5)

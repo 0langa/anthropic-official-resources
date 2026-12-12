@@ -61,7 +61,19 @@ How we decide which changes need a human reviewer: across the Claude Code CLI an
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 3, 2026
+
+### Understanding the business value of Claude Code
+
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Jun 30, 2026
+
+### Loop engineering: Getting started with loops
+
+Learn how the Claude Code team defines agentic loops, with practical guidance on progressing from turn-based to goal-based, time-based, and proactive loops—and when to use each.
+
+Claude Code](https://claude.com/resources/articles/getting-started-with-loops)
 
 Claude Academy
 

@@ -165,3 +165,11 @@ If a fault is still there, find the question the prompt still leaves open, and a
 Reading a few replies can't tell you how well the prompt works across all your app's inputs. For that, you need an eval, a test on your own cases that gives you a number to decide from. From here, take the Introduction to evals course.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

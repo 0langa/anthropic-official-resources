@@ -598,8 +598,16 @@ Claude Design
 
 Refine the screens with your design system
 
-Open](https://claude.ai/design)
+Open](https://claude.ai/artifacts)
 
 [Next: Competitive teardown and heuristic audit](https://academy.claude.com/use-cases/design-heuristic-audit)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

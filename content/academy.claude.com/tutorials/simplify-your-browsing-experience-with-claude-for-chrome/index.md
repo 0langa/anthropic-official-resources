@@ -82,8 +82,6 @@ If you've already sent a well-crafted prompt in chat, hover over it to reveal an
 
 Once a workflow runs reliably, schedule it to run automatically. To do this, open Claude Desktop and set up a [scheduled task(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) with the workflow's prompt, plus a line asking Claude to use Claude in Chrome. Set the task to require your computer. It works only while your computer is awake, with Claude Desktop and Chrome open.
 
-In the classic side panel, you can schedule a shortcut instead. When creating or editing a shortcut, toggle on `Schedule`. Choose the frequency, set the date and time, and select which model to use. Claude runs the workflow at the specified time and notifies you when it's done or needs input.
-
 **Good candidates for scheduling:**
 
 - [Email cleanup(opens in new tab)](https://academy.claude.com/use-cases/clean-up-promotional-emails) to archive promotional emails and flag items needing response
@@ -143,6 +141,16 @@ For safety, Claude cannot access certain types of high-risk websites. See [Use C
 Claude in your browser represents an early step in our work on AI that can handle increasingly complex workflows and work seamlessly where you do. Try our [interactive demo(opens in new tab)](https://claude.ai/chrome/installed) to build confidence before working with real tasks.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-cdigm2ac.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cdigm2ac.png)
+
+  Best practices for using Claude Tag
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/best-practices-using-claude-tag)[Start Best practices for using Claude Tag](https://academy.claude.com/tutorials/best-practices-using-claude-tag)
 
 
 ## Video transcript

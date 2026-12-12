@@ -1,10 +1,12 @@
 # Features and capabilities
 
-43 articles
+44 articles
 
 [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
 
 [Share artifacts](https://support.claude.com/en/articles/9547008-share-artifacts)
+
+[Use Explore to find and make your own artifacts](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts)
 
 [Install an artifact as an app](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)
 
@@ -86,4 +88,4 @@
 
 [Use Intuit QuickBooks in Claude](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)
 
-[Use Explore to find and make your own artifacts](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts)
+[Install and use Claude Duet for Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)

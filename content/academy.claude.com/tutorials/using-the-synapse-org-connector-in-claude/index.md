@@ -110,3 +110,13 @@ Technical details of the Synapse.org integration can be found in [Synapse’s MC
   Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-ofw0higc.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ofw0higc.png)
+
+  How to use Claude in Excel for HR: Headcount planning
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-claude-in-excel-for-hr-headcount-planning)[Start How to use Claude in Excel for HR: Headcount planning](https://academy.claude.com/tutorials/how-to-use-claude-in-excel-for-hr-headcount-planning)

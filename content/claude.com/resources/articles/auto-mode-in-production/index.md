@@ -17,7 +17,7 @@ Auto mode closes most of that gap. In internal evaluations, the classifier caugh
 
 To see how auto mode holds up in production, we spoke with teams at Nuro, Gusto, and Garner Health about how and why they use auto mode as their daily driver to balance speed with safety in their production environments.
 
-### Powering longer running autonomous agents at Nuro
+## Powering longer running autonomous agents at Nuro
 
 Nuro, the physical AI company developing universal Level 4 autonomous driving technology, adopted Claude Code in late 2025, and by March it was the most popular agentic coding tool at the company.
 
@@ -37,7 +37,7 @@ Overnight, an agent can study false negatives flagged by the evaluation suite, d
 
 "The other day, I kicked off an agent at 10 p.m. and it kept running until 5 a.m.—and it gave me three PRs in the morning," Kai said. "I think it's pretty impressive. Only auto mode enables this kind of workload."
 
-### Shipping PRs faster and safer at Gusto
+## Shipping PRs faster and safer at Gusto
 
 At Gusto, a leading SMB technology company, the move to auto mode started as a proactive security upgrade.
 
@@ -57,7 +57,7 @@ Chad still steps out of auto mode for his most sensitive work. When a session ha
 
 That judgment operates inside a broader defense-in-depth setup: Gusto routes its MCP traffic through a governed proxy layer with tool guards and prompt inspection, so agents work with tightly scoped permissions before auto mode ever weighs in.
 
-### Accelerating the software development lifecycle (SDLC) at Garner Health
+## Accelerating the software development lifecycle (SDLC) at Garner Health
 
 Garner Health, the healthcare technology company, rolled out Claude Code in February to all 550 employees across every function. The tool is wired into all the core systems including Salesforce, Zendesk, and Snowflake, and employees are encouraged to spend about two hours a week automating the most repeatable parts of their job.
 
@@ -81,7 +81,13 @@ His advice for other enterprises rolling it out? Lean in and build the right con
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 8, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
 
 ### Our PRs doubled every 45 days. Here's how code review kept up.
 
@@ -103,15 +109,7 @@ Claude Platform Claude Code
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

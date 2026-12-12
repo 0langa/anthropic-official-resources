@@ -443,3 +443,11 @@ You did this for one engagement survey. The same approach works for exit-intervi
 [Next: Performance review administrator](https://academy.claude.com/use-cases/performance-review-admin)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

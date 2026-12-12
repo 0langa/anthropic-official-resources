@@ -2,7 +2,7 @@
 
 
 
-13 courses
+14 courses
 
 [## AI capabilities and limitations
 
@@ -45,6 +45,12 @@ This course empowers pK–12 educators to lead AI fluency training for their col
 Helps pK-12 educators build practical AI fluency through the 4D Framework, supporting student learning while staying true to their mission and values. Created in partnership with Teach For America.
 
 ·10 lessons · 1 quiz·3 hr](https://academy.claude.com/courses/ai-fluency-for-k-12-educators)
+
+[## AI Fluency for Scientists (beta)
+
+A structured program that teaches you how to approach your work in an AI-fluent way.
+
+·40 lessons·3 hr](https://academy.claude.com/courses/ai-fluency-for-scientists)
 
 [## AI Fluency for small businesses
 

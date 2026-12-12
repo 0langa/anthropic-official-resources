@@ -19,7 +19,7 @@ Claude Cowork sits alongside Chat in [Claude.ai(opens in new tab)](https://claud
 ### Requirements[](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 
 - **Claude Desktop app:** Required for work on local files, desktop applications, or the browser. Available for macOS, Windows, and Linux (Debian and Ubuntu, in beta). Claude Cowork is also available on the web and in the Claude mobile app, subject to your organization’s settings.
-- **Claude subscription:** Claude Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, and Enterprise), with some features still in research preview. Learn more [here(opens in new tab)](https://claude.com/pricing).
+- **Claude subscription:** Claude Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, and Enterprise). [Computer use(opens in new tab)](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork) is in beta on Team and Enterprise plans and stays off until your organization turns it on. On those plans, it works in chats in the unified Claude experience and in Claude Code, not in tasks started with the “Cowork” option. [Some compliance settings(opens in new tab)](https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans) rule it out. See [plans and pricing(opens in new tab)](https://claude.com/pricing).
 - **Active internet connection:** Required throughout the session.
 - **Connectors:** Claude Cowork is most powerful when you connect it to your favorite apps, services, and data sources via connectors.
 
@@ -145,7 +145,7 @@ See [View usage analytics for Team and Enterprise plans(opens in new tab)](https
 
 The Analytics API (Enterprise plan only) provides programmatic access to Claude Cowork usage data, aggregated per day. Claude Cowork adds the following metrics:
 
-- **Per-user daily activity:** Distinct sessions started, tool actions completed, dispatch turns (autonomous background work — Claude Cowork-exclusive), messages sent, skill invocations (total and distinct), and connector invocations (total and distinct).
+- **Per-user daily activity:** Distinct sessions started, tool actions completed, dispatch turns (from [Dispatch(opens in new tab)](https://support.claude.com/en/articles/13947068), which has been retired), messages sent, skill invocations (total and distinct), and connector invocations (total and distinct).
 - **Org-wide summaries:** Claude Cowork DAU, WAU, and MAU counts alongside existing Chat and Claude Code figures, so you can compare adoption across products.
 - **Skill and connector rankings:** Each entry now shows how many Claude Cowork sessions invoked it, so you can see which tools your Claude Cowork users actually reach for.
 
@@ -318,3 +318,13 @@ Scaling Claude Cowork isn’t a launch, it’s an ongoing program. The organizat
 For the full operational playbook — program ownership models, champion councils, quarterly review cadences, and long-term sustaining frameworks — see [Scaling workflows with Claude Cowork at your organization(opens in new tab)](https://academy.claude.com/tutorials/scaling-workflows-with-claude-cowork-at-your-organization).
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+
+  Claude Enterprise Administrator Guide
+
+  ·Tutorial·20 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[Start Claude Enterprise Administrator Guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)

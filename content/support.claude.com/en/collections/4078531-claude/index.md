@@ -2,7 +2,7 @@
 
 Get started with Claude across everyday conversations, projects, and files.
 
-96 articles
+97 articles
 
 ## Collections
 
@@ -12,7 +12,7 @@ Get started with Claude across everyday conversations, projects, and files.
 
 [Conversation management12 articles](https://support.claude.com/en/collections/18031977-conversation-management)
 
-[Features and capabilities43 articles](https://support.claude.com/en/collections/18031719-features-and-capabilities)
+[Features and capabilities44 articles](https://support.claude.com/en/collections/18031719-features-and-capabilities)
 
 [Personalization and settings6 articles](https://support.claude.com/en/collections/18031818-personalization-and-settings)
 

@@ -103,3 +103,13 @@ Chats that use the Function integration are not used to train our models. We've 
 Claude is designed to help you better understand and take ownership of your healthcare journey — not to provide medical advice, diagnoses, or treatment recommendations. Always consult your physician for medical decisions.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ktkhmv15.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-op9cjc8j.png)
+
+  Using the HealthEx Connector in Claude
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-healthex-connector-in-claude)[Start Using the HealthEx Connector in Claude](https://academy.claude.com/tutorials/using-the-healthex-connector-in-claude)

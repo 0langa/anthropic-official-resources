@@ -511,6 +511,14 @@ Managing effort comes down to one habit: start at the default, watch what comes 
 
 Was this helpful?
 
+## Up next
+
+- [Claude Code in action
+
+  ·Course·9 lessons·1 quiz·1 hr
+
+  ·Course](https://academy.claude.com/courses/claude-code-in-action)[Start Claude Code in action](https://academy.claude.com/courses/claude-code-in-action)
+
 
 ## Too low
 

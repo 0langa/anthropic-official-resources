@@ -1,6 +1,6 @@
 # What are artifacts and how do I use them?
 
-Updated in the last 15 minutes
+Updated yesterday
 
 Copy for LLM
 
@@ -76,7 +76,7 @@ An artifact opens in its own window beside your conversation. Artifacts made fro
 - Ask Claude to change the artifact.
 - In an artifact made from a template, edit directly: type in a doc, edit a slide, or move elements on a design canvas.
 - In a doc or Markdown document, highlight the text you want changed, click "Edit with Claude," and type your request. Claude makes the edit where you marked it, so you don't have to describe which section you mean.
-- Edit an earlier message to create a different version of the chat, with its own artifacts, so you can explore another direction without losing previous work.
+- To try another direction and keep your work, send a new message and ask for a new artifact. Editing an earlier message can replace it and everything after it, and you may not be able to get the later messages back.
 
 **Note:** When Claude drafts content across multiple Markdown files, such as a skill or plugin, you can leave edit requests in several files before submitting. Each request is added to your next message, and the file list shows how many are waiting in each file. Send the message and Claude applies the whole batch in one pass.
 
@@ -102,7 +102,7 @@ Keep in mind:
 
 ## View and export
 
-- **Artifacts made from a template:** Click "Export." Docs export to Word, PDF, Markdown, and Google Docs. Decks export to PowerPoint and PDF, or go straight to Google Slides as editable files. Designs export as a .zip, PDF, PowerPoint, or standalone HTML, or go straight to another tool. Animations export as MP4 video.
+- **Artifacts made from a template:** Click "Export." Docs export to Word, PDF, Markdown, HTML, plain text, and Google Docs. Decks export to PowerPoint and PDF, or go straight to Google Slides as editable files. Designs export as a .zip, PDF, PowerPoint, or standalone HTML, or go straight to another tool. Animations export as MP4 video.
 - **Legacy artifacts:** Use the controls at the top of the artifact panel to view the code, copy the content, or download it.
 
 ## Build on a published artifact
@@ -203,7 +203,7 @@ Describe what you want, Claude writes the code, and the app runs on Anthropic's 
 
 No API keys are required, and there's no cost to you. Whether your artifact helps 10 people or 10,000, sharing is free, and usage counts against each person's own plan limits rather than yours. On Team and Enterprise plans, people in your organization can use what you share without adding cost for you.
 
-For legacy artifacts, you can turn this off with the **AI-powered artifacts** setting (called **Artifacts that use Claude** in the updated Settings layout) in **Settings > Capabilities**. New artifacts ask you for permission the first time they want to use Claude.
+Some artifacts ask you for permission the first time they want to use Claude. On Team and Enterprise plans, an owner can turn off Claude in artifacts for your whole organization with the **AI-powered artifacts** setting in **[Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities)**.
 
 ---
 
@@ -225,20 +225,20 @@ Available on Pro, Max, Ultra, Team, and Enterprise plans, on Claude on the web a
 
 Artifacts can store data between sessions, so you can build things like journals, trackers, and collaborative tools. Storage is either personal or shared:
 
-- **Personal storage:** Everyone keeps their own private data. In a journal artifact, your entries stay visible only to you.
+- **Personal storage:** Everyone's entries are kept separate. In a journal artifact, other people don't see yours, but the owner or an Editor could change the artifact to read what you've saved.
 - **Shared storage:** Everyone sees and works with the same data. In a game leaderboard, everyone sees the same scores.
 
-The first time you use an artifact with shared storage, Claude shows a confirmation explaining that your data will be visible to others using it.
+Legacy artifacts ask you before they change shared data.
 
 **Note:** In legacy artifacts, storage works only after you publish. While you're building and testing, storage operations won't succeed until you publish. New artifacts don't need to be published to store data.
 
 **Storage limits:** By default, an artifact can store up to 100 MB of data and 25,000 documents (saved records), whichever it reaches first.
 
-**Uploaded files:** An artifact can include a control for uploading files, such as images, PDFs, or spreadsheets saved as CSV. The artifact’s owner and people in your organization who can edit it can upload. Each file can be up to 20 MB (2 MB for SVG images), and an artifact can hold up to 5000 files and 1 GB in total.
+**Uploaded files:** An artifact can include a control for uploading files, such as images, PDFs, or spreadsheets saved as CSV. The artifact's owner and people in your organization who can edit it can upload. On Team and Enterprise plans, Contributors in your organization can also upload if the owner or an Editor asks Claude to allow it and publishes the change. This isn't available in organizations with HIPAA-ready configurations. Contributors can list and delete only their own uploads, while Editors in your organization can delete any file. Anyone in your organization who can open the artifact can open files that Contributors upload. People outside your organization can't. Each file can be up to 20 MB (2 MB for SVG images), and an artifact can hold up to 5000 files and 1 GB in total, shared by everyone who uploads.
 
 **Legacy artifacts:** Storage has a 20 MB limit per artifact and accepts text only, no images, files, or binary data. Unpublishing a legacy artifact permanently deletes all its stored data.
 
-**Warning:** Whoever builds an artifact decides which data uses personal storage and which uses shared. Before entering anything sensitive, check whether the artifact uses shared storage.
+**Warning:** Whoever builds an artifact decides which data uses personal storage and which uses shared. Before entering anything sensitive, check whether the artifact uses shared storage and who can edit it.
 
 ---
 

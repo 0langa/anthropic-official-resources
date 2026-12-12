@@ -71,3 +71,13 @@ Sample prompts and prompting best practices can be found in the [10x Genomics MC
 - [10x Genomics MCP Server Documentation(opens in new tab)](https://www.10xgenomics.com/support/software/cloud-analysis/latest/tutorials/cloud-mcp-server)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ef82lsm5.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-my0bjk2w.png)
+
+  Using the PubMed Connector in Claude
+
+  ·Tutorial·8 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-pubmed-connector-in-claude)[Start Using the PubMed Connector in Claude](https://academy.claude.com/tutorials/using-the-pubmed-connector-in-claude)

@@ -8,7 +8,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [## Economics](https://www.anthropic.com/research/team/economics)
 
-29 posts
+30 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -32,7 +32,7 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [## Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-25 posts
+26 posts
 
 Studies how AI affects people, both individually and collectively.
 
@@ -50,7 +50,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [## Economics](https://www.anthropic.com/research/team/economics)
 
-29 posts
+30 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -74,7 +74,7 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [## Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-25 posts
+26 posts
 
 Studies how AI affects people, both individually and collectively.
 
@@ -119,13 +119,29 @@ As AI does more of the hands-on work, the hope is that experts still make the ju
 
 04
 
-219
+221
 
 ARTICLES
 
 Filter
 
 Most recentGallery view
+
+[Economics](https://www.anthropic.com/research/team/economics)
+
+Dec 10, 2026![Collage of a black line looping across green and blue graph paper into the sky above snowcapped mountains.](https://assets.claude.com/41383b943ff7720f7ffbb7b030c313d4613de764.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
+
+Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+
+Dec 10, 2026![Rows of people drawn in small dots](https://assets.claude.com/cb526012e547831d1d39cf6313f4d7e51179f006.png?w=2560&q=70&fm=webp&fit=max)
+
+### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+
+In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.
 
 [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
@@ -137,7 +153,7 @@ How well-known problems in political economy map to the problems that arise when
 
 [Science](https://www.anthropic.com/science)
 
-Dec 8, 2026![Collage image of the night sky](https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg?w=2560&q=70&fm=webp&fit=max)
+Dec 8, 2026![Collage image of the night sky](https://assets.claude.com/866581b3684abe665f102df7ce43e73269acc469.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
@@ -151,7 +167,7 @@ Dec 7, 2026![](https://assets.claude.com/0f8ee5a000a068894b6fb3310821888f7681eca
 
 We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.
 
-Dec 4, 2026![](https://assets.claude.com/1755639b93c7cec99475de59cb9802d0e13e6207.png?w=2560&q=70&fm=webp&fit=max)
+Dec 4, 2026![](https://assets.claude.com/1879aff529b423d8e3a8a29640a64f5d63a42504.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
@@ -298,21 +314,5 @@ Oct 16, 2026![](https://assets.claude.com/90917c96aafe7e19409c3cbc1d2c29ad9f4404
 ### [Working at the frontier shapes expectations for the future](https://www.anthropic.com/research/expectations-for-the-future)
 
 We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Oct 16, 2026![](https://assets.claude.com/2eb110ff642ac9565ebd4ad69263157ad3240806.jpg?rect=438%2C0%2C1125%2C1125&w=2560&q=70&fm=webp&fit=max)
-
-### [How employment is changing at Anthropic](https://www.anthropic.com/research/employment-at-anthropic)
-
-How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Oct 16, 2026![](https://assets.claude.com/4cc04e1c467a2abc43bcbc47d9bfb1185d3e073e.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [The AI expectations gap](https://www.anthropic.com/research/ai-expectations-gap)
-
-How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions.
 
 See more

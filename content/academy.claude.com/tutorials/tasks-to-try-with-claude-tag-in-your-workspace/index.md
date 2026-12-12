@@ -123,3 +123,13 @@ List who is blocked and on what
 - [Help center(opens in new tab)](https://support.claude.com/): Troubleshooting and account questions.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-cdigm2ac.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cdigm2ac.png)
+
+  Best practices for using Claude Tag
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/best-practices-using-claude-tag)[Start Best practices for using Claude Tag](https://academy.claude.com/tutorials/best-practices-using-claude-tag)

@@ -131,3 +131,11 @@ When you arrive, the data is there and the candidates are named. The focus call 
 - [Use Claude Cowork safely(opens in new tab)](https://support.claude.com/en/articles/13364135-use-cowork-safely). Access, approvals, and what Claude can see.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

@@ -52,7 +52,19 @@ Claude Platform](https://claude.com/resources/articles/building-always-on-agents
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Apr 2, 2026
+
+### Agent Harness Design: 3 Patterns for Harnessing Claude's Intelligence
+
+Building applications that balance intelligence, latency, and cost.
+
+Claude Platform](https://claude.com/resources/articles/harnessing-claudes-intelligence)[Article Jan 23, 2026
+
+### Building multi-agent systems: When and how to use them
+
+While single-agent systems handle most enterprise workflows effectively, multi-agent architectures can unlock additional value for your organization. Learn when and how to use them.
+
+Claude Platform Claude Code](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them)
 
 Claude Academy
 

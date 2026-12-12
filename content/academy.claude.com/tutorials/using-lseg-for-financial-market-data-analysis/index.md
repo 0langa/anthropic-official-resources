@@ -143,3 +143,13 @@ I’m looking at pricing a currency swap. Get me the current EUR/USD spot rate a
 - Cross-reference data across tools to validate analysis
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-izv0ophh.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-npgzqcfj.png)
+
+  Using Moody's for financial analysis
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-moodys-for-financial-analysis)[Start Using Moody's for financial analysis](https://academy.claude.com/tutorials/using-moodys-for-financial-analysis)

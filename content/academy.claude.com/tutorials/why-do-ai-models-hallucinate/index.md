@@ -40,6 +40,16 @@ Reducing hallucinations is an important goal to make AIs more trustworthy and us
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-cnu2p8qc.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dhnab57m.png)
+
+  What is sycophancy in AI models?
+
+  ·Tutorial·6 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models)[Start What is sycophancy in AI models?](https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models)
+
 
 ## Video transcript
 

@@ -208,3 +208,13 @@ The specific criteria ensure Claude identifies companies that match your investm
 These strategies help you get the most value from Claude's financial analysis capabilities while avoiding common pitfalls. As you develop experience with the system, you'll identify prompt patterns that work well for your specific analytical needs.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-frqerjry.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-frqerjry.png)
+
+  Financial analysis workflows with Claude
+
+  ·Tutorial·7 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/financial-analysis-workflows-with-claude)[Start Financial analysis workflows with Claude](https://academy.claude.com/tutorials/financial-analysis-workflows-with-claude)

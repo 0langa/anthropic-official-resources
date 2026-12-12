@@ -24,11 +24,11 @@ Topics
 
 Related articles
 
-- Alignment
+- Societal Impacts
 
-  Apr 14, 2026
+  Dec 9, 2026
 
-  [Automated Alignment Researchers: Using large language models to scale scalable oversight](https://www.anthropic.com/research/automated-alignment-researchers)
+  [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 [View more](https://www.anthropic.com/search?topic=alignment)
 

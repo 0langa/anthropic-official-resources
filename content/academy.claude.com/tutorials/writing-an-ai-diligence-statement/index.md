@@ -99,3 +99,11 @@ Writing AI diligence statements and taking full responsibility for AI’s output
 *This tutorial is part of the AI Fluency effort at Anthropic. It was designed to help professionals develop practical, responsible approaches to AI collaboration. Learn more at* [*Claude Academy*(opens in new tab)](https://academy.claude.com/courses/ai-fluency-framework-foundations)*.*
 
 Was this helpful?
+
+## Up next
+
+- [AI Fluency: Framework and foundations
+
+  ·Course·14 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-framework-foundations)[Start AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)

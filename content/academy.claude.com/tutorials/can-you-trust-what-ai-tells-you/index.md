@@ -44,6 +44,16 @@ Ask an AI a question and the answer comes back confident, well-organized, maybe 
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-kx6glduy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iixfibz5.png)
+
+  What does AI know about me?
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/what-does-ai-know-about-me)[Start What does AI know about me?](https://academy.claude.com/tutorials/what-does-ai-know-about-me)
+
 
 ## Video transcript
 

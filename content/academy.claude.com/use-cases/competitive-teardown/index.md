@@ -513,3 +513,11 @@ Your position against named competitors is documented with each gap identified a
 [Next: Feedback synthesis to prioritized themes](https://academy.claude.com/use-cases/feedback-synthesis)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

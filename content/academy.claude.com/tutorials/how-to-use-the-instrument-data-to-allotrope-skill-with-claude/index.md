@@ -41,3 +41,13 @@ Learn about [provisioning and managing skills for your organization(opens in new
 Learn about [where Claude Code loads skills from(opens in new tab)](https://code.claude.com/docs/en/skills).
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-dg2mkjs5.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-tbneonl4.png)
+
+  How to use the Scientific Problem Selection Skill with Claude
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-the-scientific-problem-selection-skill-with-claude)[Start How to use the Scientific Problem Selection Skill with Claude](https://academy.claude.com/tutorials/how-to-use-the-scientific-problem-selection-skill-with-claude)

@@ -2,7 +2,7 @@
 
 6 articles
 
-[Understanding Claude's personalization features](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features)
+[Use Claude's personalization features](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
 
 [Customizing your appearance settings](https://support.claude.com/en/articles/8887527-customizing-your-appearance-settings)
 

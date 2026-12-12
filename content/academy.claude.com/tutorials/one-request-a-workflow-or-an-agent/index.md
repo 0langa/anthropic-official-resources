@@ -117,3 +117,13 @@ The test that tells you when to move up is an eval. Next, take [Introduction to 
 Two more pages help once you've chosen. If your feature gives Claude tools, [Tool use with the Messages API(opens in new tab)](https://academy.claude.com/courses/tool-use-with-the-messages-api) shows how to make tool use reliable, responsive, and cheaper to run. If you choose an agent, [What is Claude Managed Agents?(opens in new tab)](https://academy.claude.com/tutorials/what-is-claude-managed-agents) covers a managed environment that runs the agent and its tools, so you don't build that part yourself.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
+
+  What is Claude Managed Agents?
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/what-is-claude-managed-agents)[Start What is Claude Managed Agents?](https://academy.claude.com/tutorials/what-is-claude-managed-agents)

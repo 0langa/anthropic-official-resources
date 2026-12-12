@@ -7,21 +7,21 @@ Once a month, the Anthropic team and partners go deep on a topic startups are wo
 ## Webinars
 
 - [Nov 9, 2026 Evals for AI Agents: How to Get the Most Out of Every New Model(opens in new tab)](https://anthropic.swoogo.com/evals-for-ai-agents/details)
-- [Upcoming | Dec 10, 2026 Building an AGI-Pilled Company(opens in new tab)](https://anthropic.swoogo.com/building-agi-pilled-company/details)
+- [Dec 10, 2026 Building an AGI-Pilled Company(opens in new tab)](https://anthropic.swoogo.com/building-agi-pilled-company/details)
 
 ## Other series
 
 More webinar series from Anthropic experts and the teams building with Claude in production.
 
-[Webinar series 2 webinars
-
-### Claude in Production: Executive Briefings
-
-Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series 3 webinars
+[Webinar series 4 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 6 webinars
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 2 webinars
+
+### Claude in Production: Executive Briefings
+
+Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series 6 webinars
 
 ### Build faster with Claude on Google Cloud
 

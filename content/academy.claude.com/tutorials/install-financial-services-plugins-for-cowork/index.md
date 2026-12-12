@@ -83,3 +83,13 @@ When Claude makes the changes, it shows the result as a file card. Select **Save
 See our blog post for more information: [**Cowork and plugins for finance**(opens in new tab)](https://claude.com/blog/cowork-plugins-finance).
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-lp0d98fl.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lp0d98fl.png)
+
+  Prompting strategies for financial analysis
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/prompting-strategies-for-financial-analysis)[Start Prompting strategies for financial analysis](https://academy.claude.com/tutorials/prompting-strategies-for-financial-analysis)

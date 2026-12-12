@@ -185,7 +185,7 @@ Northwind Q3 business reviewNorthwind, page 6
 
 Claude can build your deck in your brand's fonts and colors when you have a design system set up in Claude. What to do depends on what you have:
 
-- **You have a design system:** Claude uses your own default if you've set one. Otherwise it uses your organization's, unless you've turned that off for yourself. If there's no default at all, it asks which design system to use. To use a different one for this deck, choose it in the message box under **+ > Design system** before you send the request.
+- **You have a design system:** Unless you pick a design system yourself, Claude uses your own default if you've set one. Otherwise it uses your organization's default, or none if you've turned that default off for yourself. If neither you nor your organization has set a default, Claude asks whether to use one of your design systems. To pick one, choose it in the message box under **+ > Design system** before you send the request. It stays selected on that device until you change it.
 - **Your design system is in standalone Claude Design (claude.ai/design):** it has to be migrated first. See [Migrate from standalone Claude Design(opens in new tab)](https://academy.claude.com/tutorials/create-a-design-system-with-claude) for who can do that.
 - **You don't have one yet:** attach a deck or brand file and ask Claude to match its look. To start every future deck on brand, see [Setting up a design system in Claude(opens in new tab)](https://academy.claude.com/tutorials/create-a-design-system-with-claude).
 
@@ -527,7 +527,7 @@ If your deck is already a PowerPoint file, Claude can work inside PowerPoint its
 
 ## If something looks off[](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">What you see</th><th class="border-b border-strong p-sm text-left font-medium">What to do</th></tr></thead><tbody><tr><td class="border-b p-sm">The deck is generic and misses your points</td><td class="border-b p-sm">Claude had little to work from. Give it your notes, the source file or the earlier conversation, and ask again.</td></tr><tr><td class="border-b p-sm">You wanted a deck you can edit in Claude and got a PowerPoint file</td><td class="border-b p-sm">Ask Claude: <em>"Make this a Slides deck."</em> If that doesn't work, check that you can start a deck under <strong>Artifacts &gt; Make something new</strong>.</td></tr><tr><td class="border-b p-sm">You wanted a PowerPoint file and got a deck in Claude</td><td class="border-b p-sm">Ask for "a .pptx" by name, or open the deck and use <strong>Download</strong>.</td></tr><tr><td class="border-b p-sm">Slides isn't offered anywhere</td><td class="border-b p-sm">On Team and Enterprise plans, an owner <a aria-describedby="_R_2kmaupj35mq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans" rel="noopener" target="_blank">turns it on<span class="sr-only" hidden="" id="_R_2kmaupj35mq_">(opens in new tab)</span></a> under <strong>Organization settings &gt; Artifacts</strong>.</td></tr><tr><td class="border-b p-sm">The deck doesn't look like your brand</td><td class="border-b p-sm">Check which design system is selected in the message box under <strong>+ &gt; Design system</strong>.</td></tr></tbody></table>
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">What you see</th><th class="border-b border-strong p-sm text-left font-medium">What to do</th></tr></thead><tbody><tr><td class="border-b p-sm">The deck is generic and misses your points</td><td class="border-b p-sm">Claude had little to work from. Give it your notes, the source file or the earlier conversation, and ask again.</td></tr><tr><td class="border-b p-sm">You wanted a deck you can edit in Claude and got a PowerPoint file</td><td class="border-b p-sm">Ask Claude: <em>"Make this a Slides deck."</em> If that doesn't work, check that you can start a deck under <strong>Artifacts &gt; Make something new</strong>.</td></tr><tr><td class="border-b p-sm">You wanted a PowerPoint file and got a deck in Claude</td><td class="border-b p-sm">Ask for "a .pptx" by name, or open the deck and use <strong>Download</strong>.</td></tr><tr><td class="border-b p-sm">Slides isn't offered anywhere</td><td class="border-b p-sm">On Team and Enterprise plans, an owner <a aria-describedby="_R_1ab5fcphiuq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans" rel="noopener" target="_blank">turns it on<span class="sr-only" hidden="" id="_R_1ab5fcphiuq_">(opens in new tab)</span></a> under <strong>Organization settings &gt; Artifacts</strong>.</td></tr><tr><td class="border-b p-sm">The deck doesn't look like your brand</td><td class="border-b p-sm">Check which design system is selected in the message box under <strong>+ &gt; Design system</strong>.</td></tr></tbody></table>
 
 ## More resources[](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
 
@@ -538,3 +538,13 @@ If your deck is already a PowerPoint file, Claude can work inside PowerPoint its
 - Visit the [Help Center(opens in new tab)](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) for more support and troubleshooting.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-hwgnqzc8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i04sxjy4.png)
+
+  Building a PowerPoint with Claude
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/building-a-powerpoint-with-claude)[Start Building a PowerPoint with Claude](https://academy.claude.com/tutorials/building-a-powerpoint-with-claude)

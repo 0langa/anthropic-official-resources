@@ -6,14 +6,16 @@ Artifacts start private to you. Nothing is shared until you share it.
 
 | **Sharing option**                                                 | **Free** | **Pro** | **Max** | **Ultra** | **Team** | **Enterprise** |
 | ------------------------------------------------------------------ | -------- | ------- | ------- | --------- | -------- | -------------- |
-| Share with anyone who has the link                                 |          | ✅       | ✅       | ✅         | ✅        | ✅              |
+| Share with anyone who has the link                                 | ✅\*      | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Share with everyone, or with specific people, in your organization |          |         |         |           | ✅        | ✅              |
 | Share with groups                                                  |          |         |         |           |          | ✅              |
 | Invite specific people by email (beta)                             |          | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Publish a legacy artifact (made in a chat)                         | ✅        | ✅       | ✅       | ✅         |          |                |
 | Share a legacy artifact with "Share & copy link"                   |          |         |         |           | ✅        | ✅              |
 
-On Team and Enterprise plans, artifacts stay inside your organization by default. An owner decides whether users can share outside it. Learn more in the **[Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans#h_fd0c095985)**.
+*For docs, slides, and sheets. Your account must be at least 30 days old.
+
+On Team and Enterprise plans, an owner decides whether users can share artifacts outside your organization. On Team plans, email invitations outside your organization start on. External sharing starts off, unless you created your Team by upgrading a Pro, Max, or Ultra account in place. Learn more in the **[Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans#h_fd0c095985)**.
 
 **Note:** Live artifacts, which are Cowork artifacts made before August 19, 2026, have their own sharing rules. Learn more about **[using live artifacts in Claude Cowork](https://support.claude.com/en/articles/14729249)**.
 
@@ -35,33 +37,42 @@ Legacy artifacts show "Publish" or "Share & copy link" instead of "Share." To sh
 
 ### Choose who has access
 
+- **Free plan:** "Only you" or "Anyone with the link," for docs, slides, and sheets.
+
 - **Pro, Max, and Ultra plans:** "Only you" or "Anyone with the link." To give specific people access, invite them by email.
 
-- **Team and Enterprise plans:** "Only people invited," "Anyone at [your organization's name]," or "Anyone with the link." "Only you" shows when you haven't added anyone. "Anyone with the link" is available only when an Owner has turned on **External sharing** or has allowed that artifact individually. If it's grayed out, ask an Owner or Primary Owner.
+- **Team and Enterprise plans:** "Only people invited," "Anyone at [your organization's name]," or "Anyone with the link." "Only you" shows when you haven't added anyone. "Anyone with the link" is available only when External sharing is on or an Owner has allowed that artifact individually. If it's grayed out, ask an Owner or Primary Owner. If your organization has a HIPAA-ready configuration, Owners and Primary Owners can't turn this on.
 
 ### Choose an access level
 
-| **Access**    | **What people can do**                                                                  |
-| ------------- | --------------------------------------------------------------------------------------- |
-| **Viewer**    | Open the artifact and read its comments.                                                |
-| **Commenter** | Everything in **Viewer**, plus add comments and download any files the artifact offers. |
-| **Editor**    | Everything in **Commenter**, plus make changes.                                         |
+| **Access**                                       | **What people can do**                                                                                                                                                                                     |
+| ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Viewer**                                       | Open the artifact and read its comments. People can also export most docs you share with them as Word, PDF, Markdown, HTML, or plain text. That includes people you invite from outside your organization. |
+| **Commenter**                                    | Everything in **Viewer**, plus add comments and download any files the artifact offers.                                                                                                                    |
+| **Contributor** (Team and Enterprise plans only) | Change the artifact's data, but not the artifact itself. Available only for artifacts that store shared data.                                                                                              |
+| **Editor**                                       | Everything in **Commenter**, plus make changes.                                                                                                                                                            |
 
----
+On Team and Enterprise plans, if an artifact allows Contributors to upload files and is shared with "Anyone with the link," almost anyone signed in to your organization who has the link can upload, including people you added as Viewer or Commenter. People outside your organization can't upload as Contributors or open files that Contributors upload.
 
 ## Invite people by email
 
 Available in beta on Pro, Max, Ultra, Team, and Enterprise plans.
 
-You can invite specific people by email to access an artifact. They sign in to Claude with the email address you used and open the artifact with the access you give them. Unlike "Anyone with the link," an invitation works only for the person you invite.
+You can invite specific people by email to access an artifact. They sign in to Claude and open the artifact with the access you give them. Unlike "Anyone with the link," each invitation can be accepted by only one person.
+
+**Important:** On Pro, Max, and Ultra plans, anyone with the link in an invitation email can accept it with their own Claude account, including someone it's forwarded to. On Team and Enterprise plans, only someone signed in with the invited address can accept it.
 
 ### Before you invite someone
 
 - **Who can invite:** The artifact's owner. On Team and Enterprise plans, anyone who can edit the artifact can also invite people, including people invited from outside your organization. The owner is notified when someone else invites a person or changes an invited person's access.
 
-- **Team and Enterprise plans:** **Email invitations outside your organization** needs to be on in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. It's on by default on Team plans and off on Enterprise plans. If you don't see the option, ask an Owner or Primary Owner. On Enterprise plans, an Owner can turn on **Email invitations within your parent organization** instead, to allow invitations only to colleagues in your company's other organizations.
+- **Team and Enterprise plans:** **Email invitations outside your organization** needs to be on in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. It's on by default on Team plans and off on Enterprise plans. If you don't see the option, ask an Owner or Primary Owner. On Enterprise plans, an Owner can turn on **Email invitations within your parent organization** instead, to allow invitations only to colleagues in your company's other organizations. If your organization has a HIPAA-ready configuration, Owners and Primary Owners can't turn on either setting.
 
-- **The invitee needs a Claude account** with the email address you invited. If they don't have one, they need to create one with that address before they can open the artifact. Claude doesn't tell you whether or not they have an account.
+- **The invitee needs a Claude account.** Which account they can use depends on the artifact owner's plan. Claude doesn't tell you whether or not they have an account.
+
+  - **Pro, Max, and Ultra plans:** They can accept with their existing Claude account, even if it uses a different email address.
+
+  - **Team and Enterprise plans:** They need an account with the email address you invited. If they don't have one, they need to create one before they can open the artifact.
 
 - **Some artifacts can't be shared this way.** The "Share" menu tells you when this applies:
 
@@ -111,7 +122,7 @@ People you invite with “Commenter” or "Editor" access can comment, but they 
 
 In the artifact's **Share** menu, people you've invited appear under **Invited from outside your organization**, and pending invitations show when they expire. From there, you can change someone's access or remove them. Removing someone takes away their access right away.
 
-If someone didn't get an invitation email because they didn't have a Claude account yet, ask them to create one with that address. Then remove the invitation and invite them again.
+People don't need a Claude account to get an invitation email. If someone didn't get one, they may have unsubscribed, an earlier email to their address may have bounced, or a daily sending limit may have been reached.
 
 ### When access changes
 
@@ -161,13 +172,13 @@ If someone didn't get an invitation email because they didn't have a Claude acco
 
 ## Stop sharing an artifact
 
-To stop sharing an artifact, open it, click "Share," and under **Who has access**, choose "Only you" (Pro, Max, and Ultra) or "Only people invited" (Team and Enterprise). To remove someone you added, open their access level and select "Remove."
+To stop sharing an artifact, open it, click "Share," and under **Who has access**, choose "Only you" (Pro, Max, and Ultra) or "Only people invited" (Team and Enterprise). To remove someone you added, open their access level and select "Remove." Deleting the chat where you made the artifact may not stop sharing it. To be sure, delete the artifact.
 
 On Team and Enterprise plans, owners can also remove outside access to individual artifacts. Learn more in the **[Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans#h_929aa51571)**.
 
 ### When an artifact's creator leaves your organization
 
-Artifacts shared with your organization stay shared after their creator leaves.
+Artifacts shared with your organization stay shared after their creator leaves. On Enterprise plans, they stay on Explore only if someone turned on "Show on Explore," an owner added them, or they're featured. On Team plans, they stay on Explore. An owner or Admin can remove them.
 
 To stop sharing an artifact, an Owner or Primary Owner can open **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**, find it by name under **Published artifacts**, and choose "Stop sharing with [organization name]" or "Delete" from its menu.
 
@@ -179,7 +190,11 @@ Legacy artifacts aren't listed there. Only the creator can unshare a legacy arti
 
 1. Open the email from Claude (<no-reply-claude@mail.anthropic.com>). It shows the email address of the person who invited you and what access you'll have.
 
-2. Click "View invitation" and sign in to Claude in a web browser with the address the invitation was sent to.
+2. Click "View invitation" and sign in to Claude in a web browser. If you're not sure which plan the artifact's owner has, ask the person who invited you.
+
+  - **If the owner is on a Pro, Max, or Ultra plan:** Sign in to your existing Claude account, even if it uses a different email address.
+
+  - **If the owner is on a Team or Enterprise plan:** Sign in with the address the invitation was sent to.
 
 3. Click "Accept and open."
 
@@ -211,6 +226,8 @@ Publishing adds the artifact to Artifacts (**[claude.ai/artifacts](https://claud
 
 - People signed in on Free, Pro, Max, or Ultra plans can also copy and save it. Features that use Claude count toward their own usage limits.
 
+- If you published it before upgrading to Team, its public link keeps working after the upgrade.
+
 ### Embed a published chat artifact
 
 After you publish, click "Get embed code" to get code you can paste into another website. In the **Allowed domains** field, enter the websites that can embed your artifact, separated by commas.
@@ -233,7 +250,7 @@ Click "Unpublish" to revoke access to a published artifact.
 
 - Users in your organization, signed in with their Team or Enterprise account.
 
-- Anyone with the link, if an owner has turned on **External sharing** and you chose "Anyone with the link." They need a Claude account.
+- People outside your organization can't open a link made with "Share & copy link," even when External sharing is on.
 
 - If the artifact was made in a project, viewers also need access to that project.
 

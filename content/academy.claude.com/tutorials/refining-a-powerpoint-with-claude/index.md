@@ -34,6 +34,16 @@ From adding sections, to reshaping slides, to building charts, Claude handles th
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-bf98084a.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bf98084a.png)
+
+  Working smarter with Claude in PowerPoint
+
+  ·Tutorial·2 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/working-smarter-with-claude-in-powerpoint)[Start Working smarter with Claude in PowerPoint](https://academy.claude.com/tutorials/working-smarter-with-claude-in-powerpoint)
+
 
 ## Video transcript
 

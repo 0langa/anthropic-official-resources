@@ -23,3 +23,13 @@ Command
 `/plugin install fhir-developer@healthcare`
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-m5s78v7v.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-m5s78v7v.png)
+
+  How to use the Nextflow Deployment agent skill with Claude Code
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-the-nextflow-deployment-agent-skill-with-claude-code)[Start How to use the Nextflow Deployment agent skill with Claude Code](https://academy.claude.com/tutorials/how-to-use-the-nextflow-deployment-agent-skill-with-claude-code)

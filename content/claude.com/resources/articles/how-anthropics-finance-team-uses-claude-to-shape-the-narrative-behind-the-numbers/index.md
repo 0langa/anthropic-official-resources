@@ -44,8 +44,8 @@ I also keep separate projects for separate audiences: one for the monthly review
 
 Across the financial organization, my colleagues use many of the [skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) that are now packaged into Claude [plugins for financial services (opens in new tab)](https://www.anthropic.com/news/finance-agents). Here are a few examples of how the CFO organization uses Claude today:
 
-- **Finance & strategy:** Interactive forecasting and cohort dashboards built from a prompt by analysts themselves: no SQL or engineering involvement needed. A daily revenue and metrics digest lands in leadership’s Slack at 7 am.
-- **Accounting:** GL-to-subledger and bank reconciliations, with breaks classified and reviewer commentary drafted as a first pass. Flux runs on all three financial statements. Anyone on the team can ask Claude a question in Slack and get a sourced answer.
+- **Finance & strategy:** Interactive forecasting and cohort dashboards [built from a prompt by analysts themselves (opens in new tab)](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude): no SQL or engineering involvement needed. A daily revenue and metrics digest lands in leadership’s Slack at 7 am.
+- **Accounting:** GL-to-subledger and bank reconciliations, with breaks classified and reviewer commentary drafted as a first pass. Flux runs on all three financial statements. Anyone on the team can [ask Claude a question in Slack (opens in new tab)](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions) and get a sourced answer.
 - **Corporate development and IR:** Screening reports for three to four acquisition targets a day, built from notes and public data, then rolled up into memos in minutes. The team spends their time on judgment and making the call, not on the first draft.
 - **Tax & treasury:** Transfer pricing, R&D credit, and nexus questions answered with primary-source citations. Indirect-tax and cash reconciliations run on the same skill pattern as accounting.
 
@@ -63,7 +63,13 @@ And if you don't know which Claude product to use, just ask Claude. With Claude 
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 8, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
 
 ### Our PRs doubled every 45 days. Here's how code review kept up.
 
@@ -85,15 +91,7 @@ Claude Platform Claude Code
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## Transform how your organization operates with Claude
 

@@ -66,7 +66,7 @@ The nonprofit discount remains active as long as your organization maintains its
 
 #### What if I already have a full-priced account?
 
-Go to [Admin settings > Billing(opens in new tab)](https://claude.ai/admin-settings/billing) to update your plan, or [reach out to our support team(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support).
+Approval alone doesn't lower your price. On a Team plan, an owner also needs to [apply nonprofit pricing(opens in new tab)](https://claude.ai/upgrade/nonprofit), signed in with the email address used for verification. If the person who verified isn't an owner, make them one first. For an Enterprise plan, or if you need help, [reach out to our support team(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support).
 
 #### Is my data used for training?
 
@@ -86,9 +86,17 @@ Visit the [use case library(opens in new tab)](https://academy.claude.com/all) a
 
 ## Troubleshooting[](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits)
 
-- **Discount link not working:** Clear your browser cache and try again in an incognito window. If the issue persists, [contact support(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support).
+- **Discount link not working:** Once you're approved, [apply nonprofit pricing(opens in new tab)](https://claude.ai/upgrade/nonprofit), signed in with the email address used for verification. If that doesn't work, clear your browser cache and try again in an incognito window, or [contact support(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support).
 - **Team plan option greyed out:** Make sure you're signed in to the correct account and have admin permissions
 - **Email domain questions:** All team members don't need the same domain. Learn about [allowed email domains(opens in new tab)](https://support.claude.com/en/articles/13325567-account-management-faqs).
 - **Connecting tools:** Learn how to [browse and connect tools from the directory(opens in new tab)](https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory).
 
 Was this helpful?
+
+## Up next
+
+- [AI Fluency for nonprofits
+
+  ·Course·9 lessons·1 quiz·4 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-for-nonprofits)[Start AI Fluency for nonprofits](https://academy.claude.com/courses/ai-fluency-for-nonprofits)

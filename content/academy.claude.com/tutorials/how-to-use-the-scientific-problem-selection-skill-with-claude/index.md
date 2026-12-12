@@ -41,3 +41,13 @@ Command
 `/plugin install scientific-problem-selection@life-sciences`
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-y7e38oni.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-pctg3iz9.png)
+
+  How to use the scVI-Tools bioinformatics skill bundle with Claude
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-the-scvi-tools-bioinformatics-skill-bundle-with-claude)[Start How to use the scVI-Tools bioinformatics skill bundle with Claude](https://academy.claude.com/tutorials/how-to-use-the-scvi-tools-bioinformatics-skill-bundle-with-claude)

@@ -32,6 +32,14 @@ Claude works until the job is done. This video demos a Kanban board that fires a
 
 Was this helpful?
 
+## Up next
+
+- [Building effective human-agent teams (beta)
+
+  ·Course·5 lessons·1 quiz·45 min
+
+  ·Course](https://academy.claude.com/courses/building-effective-human-agent-teams)[Start Building effective human-agent teams (beta)](https://academy.claude.com/courses/building-effective-human-agent-teams)
+
 
 ## Video transcript
 

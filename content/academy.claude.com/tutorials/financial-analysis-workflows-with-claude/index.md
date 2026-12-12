@@ -185,3 +185,13 @@ Create an interactive artifact showing: portfolio summary with weighted returns 
 - Save successful prompt sequences as templates for recurring analyses.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-np12e57m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-90cwpf8h.png)
+
+  Claude for financial services overview
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-for-financial-services-overview)[Start Claude for financial services overview](https://academy.claude.com/tutorials/claude-for-financial-services-overview)

@@ -14,6 +14,8 @@ Fill out the form below to reserve your seat.
 
 I acknowledge the [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy) and I understand my personal data will be processed by AWS in accordance with [AWS’s Privacy Policy](https://aws.amazon.com/privacy/).
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/1f43fa3e38cfb376cd1872a9fdfb189f1a326866.jpg?w=128&h=128&fit=crop)

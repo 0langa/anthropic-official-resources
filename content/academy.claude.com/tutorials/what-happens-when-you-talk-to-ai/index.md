@@ -46,6 +46,16 @@ When you send a message to an AI, there's a moment where it appears to be “thi
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-b4ynrsvg.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ngbl1ah4.png)
+
+  Can you trust what AI tells you?
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you)[Start Can you trust what AI tells you?](https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you)
+
 
 ## Video transcript
 

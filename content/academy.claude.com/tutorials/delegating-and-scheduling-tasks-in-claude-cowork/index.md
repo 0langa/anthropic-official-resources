@@ -48,6 +48,16 @@ That's how Claude Cowork fits into a real workday. Some tasks you'll steer while
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-gsf1x23c.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-eb5bteog.png)
+
+  How to customize plugins in Claude
+
+  ·Tutorial·6 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)[Start How to customize plugins in Claude](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+
 
 ## Video transcript
 

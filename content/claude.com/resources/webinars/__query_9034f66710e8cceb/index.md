@@ -8,6 +8,14 @@ Unsubscribe at any time.
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
+[Webinar Upcoming | Dec 17, 2026
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
 [Webinar Upcoming | Dec 15, 2026
 
 ### How legal teams can get started with Claude
@@ -34,23 +42,19 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
 
-[Webinar Upcoming | Jan 20, 2027
+[Webinar Upcoming | Dec 17, 2026
 
-### How Anthropic secures its agents
+### Meet Claude Duet: Your Proactive Agent for Work
 
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
-[Webinar Upcoming | Dec 15, 2026
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-### How legal teams can get started with Claude
-
-See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
-
-Featured resource 1 of 5: How legal teams can get started with Claude
+Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 127 resources
+Showing 12 of 131 resources
 
 [Webinar On demand
 
@@ -150,17 +154,17 @@ Claude Platform](https://claude.com/resources/webinars/building-claude-commerce-
 
 ## Webinar series
 
+[Webinar series 4 webinars
+
+### Guest Lecture Series: Leadership in Engineering
+
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
+
 [Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
 Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)
-
-[Webinar series 3 webinars
-
-### Guest Lecture Series: Leadership in Engineering
-
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 6 webinars
 

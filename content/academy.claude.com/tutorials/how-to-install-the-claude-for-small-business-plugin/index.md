@@ -125,3 +125,13 @@ The habit to keep: describe the job, let Claude pick the skill, and check the re
 - [What are skills(opens in new tab)](https://academy.claude.com/tutorials/what-are-skills) — how skills work in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ls1g400e.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-l14xsm61.png)
+
+  Using Claude for your small business
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-claude-for-your-small-business)[Start Using Claude for your small business](https://academy.claude.com/tutorials/using-claude-for-your-small-business)

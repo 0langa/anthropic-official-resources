@@ -2,7 +2,7 @@
 
 # Claude discovers a novel enzyme system with CRISPR-like repeats
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDdCEmlAydcw%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/DdCEmlAydcw/sddefault.jpg)
 
 Published
 :   Sep 23, 2026

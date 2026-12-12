@@ -40,6 +40,14 @@ Claude for Teachers is available now, free for verified US K-12 educators.
 
 Was this helpful?
 
+## Up next
+
+- [AI Fluency for pK–12 educators
+
+  ·Course·10 lessons·1 quiz·3 hr
+
+  ·Course](https://academy.claude.com/courses/ai-fluency-for-k-12-educators)[Start AI Fluency for pK–12 educators](https://academy.claude.com/courses/ai-fluency-for-k-12-educators)
+
 
 ## Video transcript
 

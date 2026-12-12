@@ -136,3 +136,13 @@ The customize session ends with a packaged `.plugin` file you can pass around.
 - [**Use plugins in Claude**(opens in new tab)](https://support.claude.com/en/articles/13837440-use-plugins-in-cowork) — add, turn on, and manage plugins.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-n72n3pr1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gj20jqdi.png)
+
+  How to install and use the Claude for Small Business plugin
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin)[Start How to install and use the Claude for Small Business plugin](https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin)

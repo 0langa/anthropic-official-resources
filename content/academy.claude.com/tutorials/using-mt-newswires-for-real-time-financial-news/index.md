@@ -127,3 +127,13 @@ Find the latest breaking news related to Federal Reserve policy announcements, i
 - Focus on material events and filter out noise by requesting curated, relevant news only
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-llc1fxyx.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lf7o5dl6.png)
+
+  Using S&P Global data for financial analysis
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-s-p-global-data-for-financial-analysis)[Start Using S&P Global data for financial analysis](https://academy.claude.com/tutorials/using-s-p-global-data-for-financial-analysis)

@@ -28,7 +28,7 @@ A plugin can include a few types of components. Claude builds the right combinat
 
 A skill might be a few lines describing a formatting preference, a detailed methodology covering your full review framework, or a structured workflow you trigger by typing `/` in your prompt. Claude reads each skill's description and draws on it when it matches what you're working on — or you invoke it directly from the slash menu.
 
-Skills can carry supporting reference documents — playbooks, compliance frameworks, pricing matrices — that Claude loads when relevant. They can accept inputs, so `/close-package North America` and `/close-package Europe` run the same process with different scope. Recurring skills can run as [scheduled tasks(opens in new tab)](https://support.claude.com/en/articles/13345190-get-started-with-cowork) with your criteria applied each time, and skills can chain to each other, where the output of one feeds the next.
+Skills can carry supporting reference documents — playbooks, compliance frameworks, pricing matrices — that Claude loads when relevant. They can accept inputs, so `/close-package North America` and `/close-package Europe` run the same process with different scope. Recurring skills can run as [scheduled tasks(opens in new tab)](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) with your criteria applied each time, and skills can chain to each other, where the output of one feeds the next.
 
 #### **Connectors** — link Claude to your tools
 
@@ -142,3 +142,13 @@ Review this vendor agreement. Our standard on indemnification is capped at 2x co
 - [Browse plugins(opens in new tab)](https://claude.com/plugins)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-elo1j6u1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bl2sp83f.png)
+
+  Customize Claude
+
+  ·Tutorial·7 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/customize-claude-cowork)[Start Customize Claude](https://academy.claude.com/tutorials/customize-claude-cowork)

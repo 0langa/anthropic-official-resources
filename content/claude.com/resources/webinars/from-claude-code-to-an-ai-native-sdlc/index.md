@@ -8,6 +8,8 @@ Register for the webinar
 
 Fill out the form below to reserve your seat.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/5fc3a2f357b521930a75ba7aec6d8dcd1aff4dd8.png?w=128&h=128&fit=crop)

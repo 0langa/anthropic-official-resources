@@ -131,3 +131,13 @@ Search Chronograph’s help center for articles about [topic] or How do I [perfo
 **Note:** Claude currently cannot access custom fields, or metrics that require a Primary Metric Type label.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-jxfunbwe.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gljlfdl8.png)
+
+  Using Daloopa for financial analysis
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-daloopa-for-financial-analysis)[Start Using Daloopa for financial analysis](https://academy.claude.com/tutorials/using-daloopa-for-financial-analysis)

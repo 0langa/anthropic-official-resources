@@ -18,7 +18,7 @@ Claude connects to your messaging, task tools, and dashboards at the same time, 
 
 In your prompt, describe how you want the briefing structured and what counts as urgent. Claude pulls together what matters into a single briefing.
 
-I need my morning briefing. Pull from Slack and Notion, and visit my team dashboard: `https://metrics.acme-corp.com/ops-team`
+I need my morning briefing. Pull from Slack and Notion, and visit my team dashboard: `https://metrics.acme-corp.example/ops-team`
 
 Structure it as:
 
@@ -120,7 +120,7 @@ A scheduled briefing that runs in the cloud is ready even while your laptop is c
 
 Connect your platforms to Claude and start your day knowing where your attention is needed most.
 
-I need my morning briefing. Pull from Slack and Notion, and visit my team dashboard: `https://metrics.acme-corp.com/ops-team`
+I need my morning briefing. Pull from Slack and Notion, and visit my team dashboard: `https://metrics.acme-corp.example/ops-team`
 
 Structure it as:
 
@@ -134,3 +134,11 @@ For urgent items, pull the deeper context: who's involved, what's been discussed
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

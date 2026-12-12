@@ -149,6 +149,16 @@ Claude for Excel is available on all paid plans.
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-lhuanpvf.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ml5qx2u7.png)
+
+  Using the ChEMBL Connector in Claude
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-chembl-connector-in-claude)[Start Using the ChEMBL Connector in Claude](https://academy.claude.com/tutorials/using-the-chembl-connector-in-claude)
+
 
 ## Video transcript
 

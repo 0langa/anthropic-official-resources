@@ -127,3 +127,13 @@ Create an interactive recipe artifact (for digital sharing). Include:
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-dqyhqc8w.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-naat4n0h.png)
+
+  Create health and exercise notes
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/create-health-and-exercise-notes)[Start Create health and exercise notes](https://academy.claude.com/use-cases/create-health-and-exercise-notes)

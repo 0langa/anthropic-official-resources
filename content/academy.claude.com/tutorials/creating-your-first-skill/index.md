@@ -32,6 +32,16 @@ Creating a skill means making a directory with a SKILL.md file containing metada
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ctra72zy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ktlv28wr.png)
+
+  Configuration and multi-file skills
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/configuration-and-multi-file-skills)[Start Configuration and multi-file skills](https://academy.claude.com/tutorials/configuration-and-multi-file-skills)
+
 
 ## Video transcript
 

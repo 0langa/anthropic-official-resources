@@ -8,6 +8,14 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 9, 2026
+
+### Find and build on artifacts your coworkers share
+
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
+
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
+
 [Article Nov 23, 2026
 
 ### Zero data retention with Enterprise Frontier Safeguards is now in beta
@@ -34,29 +42,41 @@ Claude Platform](https://claude.com/resources/articles/building-agents-when-to-f
 
 ### Introducing Claude Duet
 
-A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.
+Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
 [Article Dec 9, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Find and build on artifacts your coworkers share
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-[Article Nov 23, 2026
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
-
-Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
+Featured resource 1 of 5: Find and build on artifacts your coworkers share
 
 Advanced filters(1)
 
-Showing 12 of 170 resources
+Showing 12 of 173 resources
 
-[Article Dec 9, 2026
+[Article Dec 10, 2026
+
+### Work has a new rhythm with Claude Duet
+
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+
+### Keep agents working while they wait for tools
+
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+
+### Find and build on artifacts your coworkers share
+
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
+
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
 ### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
@@ -104,20 +124,6 @@ Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-
 
 Open the artifacts you use every day like any other app, and let them do more on your computer
 
-Claude apps](https://claude.com/resources/articles/install-as-app)[Article Nov 24, 2026
-
-### MCP servers can now ship skills, run tasks, and more with Claude
-
-Claude apps Claude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[Article Nov 23, 2026
-
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[Article Nov 23, 2026
-
-### Introducing Claude Ship
-
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
-
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
+Claude apps](https://claude.com/resources/articles/install-as-app)
 
 View more

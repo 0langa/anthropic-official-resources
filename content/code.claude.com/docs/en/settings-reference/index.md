@@ -181,6 +181,7 @@ Every key below links to its entry. Scope lists the [files](/docs/en/settings#se
 | [`sandbox`](#sandbox) | [Isolate Bash commands](/docs/en/sandboxing) from your filesystem and network on macOS, Linux, and WSL2 | Sandbox settings | Any file |
 | [`sandbox.allowAppleEvents`](#sandbox-allowappleevents) | Let [sandboxed](/docs/en/sandboxing) commands send Apple Events on macOS | Sandbox settings | User or managed |
 | [`sandbox.allowNestedUserNamespaces`](#sandbox-allownestedusernamespaces) | Let [sandboxed](/docs/en/sandbox-troubleshooting#chromium-or-rootless-podman-fails-inside-the-sandbox-on-linux) commands create user namespaces on Linux and WSL2 | Sandbox settings | User or managed |
+| [`sandbox.allowNewRepositories`](#sandbox-allownewrepositories) | Let [sandboxed](/docs/en/sandboxing) commands clone or create Git repositories in your working directory on macOS | Sandbox settings | User or managed |
 | [`sandbox.allowUnsandboxedCommands`](#sandbox-allowunsandboxedcommands) | Let Claude retry a blocked command outside the [sandbox](/docs/en/sandbox-setup#the-unsandboxed-retry-escape-hatch), or forbid it | Sandbox settings | Any file |
 | [`sandbox.autoAllowBashIfSandboxed`](#sandbox-autoallowbashifsandboxed) | Run [sandboxed](/docs/en/sandbox-setup#auto-allow-mode) commands without a permission prompt | Sandbox settings | Any file |
 | [`sandbox.bwrapPath`](#sandbox-bwrappath) | Point the [sandbox](/docs/en/sandboxing) at a bubblewrap binary outside `PATH` | Sandbox settings | Managed |
@@ -218,7 +219,6 @@ Every key below links to its entry. Scope lists the [files](/docs/en/settings#se
 | [`sandbox.network.tlsTerminate`](#sandbox-network-tlsterminate) | Have the [sandbox](/docs/en/sandbox-setup#network-isolation) proxy terminate TLS so it can read HTTPS requests | Sandbox settings | User or managed |
 | [`sandbox.ripgrep`](#sandbox-ripgrep) | Use your own ripgrep binary inside the [sandbox](/docs/en/sandboxing) | Sandbox settings | User or managed |
 | [`sandbox.socatPath`](#sandbox-socatpath) | Point the [sandbox](/docs/en/sandboxing) proxy at a `socat` binary outside `PATH` | Sandbox settings | Managed |
-| [`sandbox.allowNewRepositories`](#sandbox-allownewrepositories) | Let [sandboxed](/docs/en/sandboxing) commands clone or create Git repositories in the project on macOS | Sandbox settings | User or managed |
 | [`showClearContextOnPlanAccept`](#showclearcontextonplanaccept) | Show a "clear context" option on the [plan accept screen](/docs/en/permission-modes#review-and-approve-a-plan) | Interface and terminal | Any file |
 | [`showThinkingSummaries`](#showthinkingsummaries) | See summaries of Claude's [thinking](/docs/en/model-config#extended-thinking) instead of a collapsed stub | Model and responses | Any file |
 | [`showTurnDuration`](#showturnduration) | Hide the "Cooked for" duration after each response | Interface and terminal | Any file |
@@ -1794,7 +1794,7 @@ Let sandboxed commands on macOS clone or create a Git repository in a new folder
 * **Scope**: [`User or managed`](#scopes)
 * **Type**: Boolean
   * `true`: sandboxed commands on macOS can clone or create a repository in a new folder
-  * `false`: the sandbox's default applies
+  * `false`: on macOS, a sandboxed `git clone` into a new folder in your working directory can fail with `Operation not permitted`
 * **Default**: `false`
 
 ```json settings.json theme={null}

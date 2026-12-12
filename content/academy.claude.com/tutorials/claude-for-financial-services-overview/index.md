@@ -107,3 +107,11 @@ Be aware of these limitations when using Claude for Financial Services:
 - Large files or numerous documents may exceed the input limit of Claude
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

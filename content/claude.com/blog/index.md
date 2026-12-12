@@ -8,6 +8,14 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 9, 2026
+
+### Find and build on artifacts your coworkers share
+
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
+
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
+
 [Article Nov 23, 2026
 
 ### Zero data retention with Enterprise Frontier Safeguards is now in beta
@@ -34,33 +42,59 @@ Claude Platform](https://claude.com/resources/articles/building-agents-when-to-f
 
 ### Introducing Claude Duet
 
-A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.
+Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
 [Article Dec 9, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Find and build on artifacts your coworkers share
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-[Article Nov 23, 2026
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
-
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
-
-Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
+Featured resource 1 of 5: Find and build on artifacts your coworkers share
 
 Advanced filters
 
-Showing 11 of 345 resources
+Showing 11 of 350 resources
 
-[Article Dec 9, 2026
+[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 10, 2026
+
+### Work has a new rhythm with Claude Duet
+
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+
+### Keep agents working while they wait for tools
+
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+
+### Find and build on artifacts your coworkers share
+
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
+
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
 ### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 9, 2026
+
+### The political economy of multi-agent governance
+
+Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/multi-agent-governance)[Article Dec 8, 2026
 
 ### Claude Tag is now generally available in Slack
 
@@ -92,38 +126,6 @@ Common harness anti-patterns that hobble frontier models, and two commands in th
 
 Claude Platform Claude Code
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
-
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Dec 3, 2026
-
-### Containing AI agents with honeytokens
-
-We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
-
-Claude Enterprise
-
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)[Article Dec 3, 2026
-
-### Understanding the business value of Claude Code
-
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
-
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Dec 2, 2026
-
-### New ways to build with Claude on AWS
-
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
-
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Dec 2, 2026
-
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
-
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
-
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 [View more](https://claude.com/resources/articles?page=2)

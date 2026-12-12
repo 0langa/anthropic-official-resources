@@ -24,31 +24,25 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
+[Webinar Upcoming | Jan 27, 2027
+
+### Best Practices for Government: Cyber Defense and Incident Response with Claude
+
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)
+
+[Webinar Upcoming | Jan 20, 2027
+
+### Best Practices for Government: Expanding Claude Across Your Department
+
+You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
+
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
+
 [Webinar Upcoming | Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
 A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
-
-[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)
-
-[Article Dec 8, 2026
-
-### Unhobbling agent harnesses
-
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
-
-Claude Platform Claude Code
-
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 [Article Jul 16, 2026
 
@@ -62,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 241 resources
+Showing 12 of 245 resources
 
-[Article Sep 30, 2026
+[Article Oct 5, 2026
+
+### How Cresta turned CX expertise into an agent builder on the Claude Agent SDK
+
+See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.
+
+Claude Platform](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk)[Webinar On demand
+
+### How to control costs and show ROI for Claude Code on Google Cloud
+
+Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/235c7e08-cbdc-48f6-944b-af9bebfc80ac)[Article Oct 1, 2026
+
+### Getting started with Claude Code mods
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/getting-started-with-claude-code-mods/)[Webinar On demand
+
+### Enterprise Transformation with Claude on AWS: Paths to Production
+
+There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
+
+Claude Platform Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ceba8af9-f89f-4c14-bfda-7b2bf684e185)[Article Sep 30, 2026
 
 ### How Anthropic's sales team rebuilt inbound with Claude Managed Agents
 
@@ -125,34 +147,6 @@ Most modernization programs stall before the new system ships. Legacy code is po
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[Article Sep 24, 2026
-
-### Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind.
-
-Our latest Opus model is priced and trained to optimize costs for how developers code now.
-
-Claude Code Claude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
-
-### How we made claude.ai 3x faster in two weeks
-
-Inside our performance sprint: the benchmarks Claude built, the loop each Slack thread ran, and the guardrails that let us ship 3,000 changes safely.
-
-Claude apps
-
-(opens in new tab)](https://claude.dev/blog/how-we-made-claude-ai-faster/)[Article Sep 23, 2026
-
-### How to prepare for AI-driven code modernization projects
-
-How to organize AI-driven modernization projects for critical systems and regulated enterprises.
-
-Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 22, 2026
-
-### Getting the most out of Opus 5.5 in Claude and Claude Code
-
-How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
-
-Claude Code Claude apps
-
-(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)
 
 [View more](https://claude.com/resources/best-practices?page=5)[View previous](https://claude.com/resources/best-practices?page=3)

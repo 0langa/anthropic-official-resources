@@ -465,3 +465,11 @@ You start each campaign with a brief and kickoff deck already drafted in your te
 [Next: Create on-brand content](https://academy.claude.com/use-cases/on-brand-content)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

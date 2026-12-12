@@ -457,8 +457,18 @@ Claude Design
 
 Turn the teardown into the on-brand competitive deck
 
-Open](https://claude.ai/design)
+Open](https://claude.ai/artifacts)
 
 [Next: Synthesize user interviews into findings](https://academy.claude.com/use-cases/uxr-synthesis)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-i8lzizck.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-m3smq5zq.png)
+
+  Competitive teardown and positioning gaps
+
+  ·Use case·10 min
+
+  ·Use case](https://academy.claude.com/use-cases/competitive-teardown)[Start Competitive teardown and positioning gaps](https://academy.claude.com/use-cases/competitive-teardown)

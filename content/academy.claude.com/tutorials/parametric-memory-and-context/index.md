@@ -362,3 +362,13 @@ Reveal answers
 *Learn more: [How AI works(opens in new tab)](https://academy.claude.com/collections/how-ai-works) · [AI capabilities and limitations(opens in new tab)](https://academy.claude.com/courses/ai-capabilities-and-limitations)*
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-o6cqv60g.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dzby7rgv.png)
+
+  Tokens: why some inputs cost more than others
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/tokens-and-embeddings)[Start Tokens: why some inputs cost more than others](https://academy.claude.com/tutorials/tokens-and-embeddings)

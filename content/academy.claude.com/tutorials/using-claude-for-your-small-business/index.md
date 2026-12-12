@@ -157,3 +157,13 @@ A 30-day cash chart, a ranked overdue list with payment history, a reminder for 
 - [AI Fluency for Small Business(opens in new tab)](https://academy.claude.com/courses/ai-fluency-for-small-businesses) — a free course on running a small business with AI
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-n72n3pr1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gj20jqdi.png)
+
+  How to install and use the Claude for Small Business plugin
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin)[Start How to install and use the Claude for Small Business plugin](https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin)

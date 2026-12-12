@@ -8,7 +8,7 @@ Set up and use Claude's FactSet integration for institutional-grade financial an
 
 ![](https://academy.claude.com/assets/v1/thumbnail.light-oeye0wql.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hftn7j5k.png)
 
-The FactSet integration is currently in early access; contact the FactSet team for additional details.
+The FactSet integration requires you to sign in when you connect it. Contact the FactSet team for access details.
 
 The FactSet integration provides Claude with access to institutional-grade financial data and analytics used by investment professionals worldwide. This article explains how to set up and use FactSet data for financial analysis, including global pricing data, fundamental financials, analyst estimates, M&A transactions, ownership data, and executive information.
 
@@ -129,3 +129,13 @@ Supply chain analysis through FactSet can show dependencies that may not be appa
 - Be aware that relationship and ownership data reflects disclosed information and may not be complete
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+
+  Claude Enterprise Administrator Guide
+
+  ·Tutorial·20 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[Start Claude Enterprise Administrator Guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)

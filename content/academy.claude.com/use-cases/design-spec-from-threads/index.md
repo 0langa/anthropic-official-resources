@@ -472,8 +472,18 @@ Claude Design
 
 Lay the spec out as an on-brand one-pager
 
-Open](https://claude.ai/design)
+Open](https://claude.ai/artifacts)
 
 [Next: Clickable prototype from real components](https://academy.claude.com/use-cases/clickable-prototype)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-mliphhy1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hvy17a2s.png)
+
+  Design system drift review
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/design-police)[Start Design system drift review](https://academy.claude.com/use-cases/design-police)

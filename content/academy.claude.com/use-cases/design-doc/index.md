@@ -427,3 +427,11 @@ You did this for one proposal. The same approach covers API changes, schema migr
 [Next: Build an "Ask the Company" agent](https://academy.claude.com/use-cases/ask-the-company)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

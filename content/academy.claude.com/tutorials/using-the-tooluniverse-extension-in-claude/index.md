@@ -240,3 +240,13 @@ Documentation is available at [ToolUniverse Documentation(opens in new tab)](htt
 Access community resources through our [Slack Community(opens in new tab)](https://join.slack.com/t/tooluniversehq/shared_invite/zt-3dic3eoio-5xxoJch7TLNibNQn5_AREQ) for peer support and collaboration, and [GitHub Issues(opens in new tab)](https://github.com/mims-harvard/ToolUniverse) for reporting bugs and requesting features.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-nf3vvuq3.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cid82a2y.png)
+
+  Using the Owkin Connector in Claude
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-owkin-connector-in-claude)[Start Using the Owkin Connector in Claude](https://academy.claude.com/tutorials/using-the-owkin-connector-in-claude)

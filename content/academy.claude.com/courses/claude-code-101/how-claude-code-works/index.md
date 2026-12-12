@@ -46,7 +46,7 @@ Tools are the backbone of how agents work. Most AI assistants simply take text i
 Claude Code has several permission modes:
 
 - **Manual:** Claude asks for explicit permission before editing a file or running a shell command, apart from a built-in set of read-only commands like `ls` and `git status`.
-- **Accept edits:** Files are edited without asking, and common filesystem commands like `mkdir`, `mv`, and `rm` run without asking too. Other commands ask as they do in manual mode.
+- **Accept edits:** Files are edited without asking, and common filesystem commands like `mkdir`, `mv`, and `rm` run without asking too. On your computer, other commands ask as they do in manual mode. In most cloud sessions, such as Claude Code on the web, [most commands run without asking(opens in new tab)](https://code.claude.com/docs/en/desktop).
 - **Plan mode:** Claude reads files and runs shell commands to explore, without editing your source files, and compiles a plan of action before starting any work.
 - **Auto mode:** Claude works without routine permission prompts while a classifier checks most actions in the background, targeted at blocking actions that are irreversible, destructive, or aimed outside your environment. When something is blocked, Claude usually finds a safer approach or asks you for the go-ahead.
 
@@ -77,7 +77,7 @@ Claude has a context window, which determines how much of your conversation, fil
 
 Tools are the backbone of how agents work. Currently, most AI assistants are simply input text and output text. Nothing in between. Tools let Claude Code and other agents determine when to execute code to get closer to a task. This could be Read File Tool or Search Web Tool, for example. Claude Code uses semantic searching to determine when to call a tool and get the output of it.
 
-Claude Code also has permission modes. [In manual mode,] it has to ask explicit permission before editing a file or running a shell command[, apart from a built-in set of read-only commands like ls and git status]. You can use Shift and Tab to toggle between different modes. Auto Accept edits files without asking [and runs common filesystem commands like mkdir, mv, and rm, while other commands ask as they do in manual mode]. Plan Mode uses read-only tools to help compile a plan of action before starting. It's worth being cautious when skipping permissions. Giving Claude Code free rein to run commands means a mistake could be harder to catch before it even happens.
+Claude Code also has permission modes. [In manual mode,] it has to ask explicit permission before editing a file or running a shell command[, apart from a built-in set of read-only commands like ls and git status]. You can use Shift and Tab to toggle between different modes. Auto Accept edits files without asking [and runs common filesystem commands like mkdir, mv, and rm. On your computer, other commands ask as they do in manual mode]. Plan Mode uses read-only tools to help compile a plan of action before starting. It's worth being cautious when skipping permissions. Giving Claude Code free rein to run commands means a mistake could be harder to catch before it even happens.
 
 Claude Code works by combining different agentic concepts, an agentic loop, a managed context window, tools, and configurable permissions into your terminal. It can read your code base, take action, and verify its own work, and that makes it fundamentally different from a chat window.
 

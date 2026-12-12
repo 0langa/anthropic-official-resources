@@ -90,3 +90,13 @@ Aggregate results from our top five Benchling programs and highlight which ones 
 Open in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ksh9qz9l.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kzu1tvp5.png)
+
+  Using MT Newswires for real-Time financial news
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-mt-newswires-for-real-time-financial-news)[Start Using MT Newswires for real-Time financial news](https://academy.claude.com/tutorials/using-mt-newswires-for-real-time-financial-news)

@@ -52,27 +52,29 @@ Plugins are currently saved locally to your machine. Better support for [org-wid
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 9, 2026
+[Article Dec 11, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Giving defenders the advantage in the AI transition
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
 
-### Claude Tag is now generally available in Slack
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 10, 2026
 
-Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
+### Work has a new rhythm with Claude Duet
 
-Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-### Workload Authorization Grant: an open standard for secure agent access
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
 
-Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
+### Keep agents working while they wait for tools
 
-### Bringing QuickBooks Financial Platform into Claude
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
-Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+### Find and build on artifacts your coworkers share
 
-Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
+A new Explore page helps your team find what coworkers share, plus a public page for ideas
+
+Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 ## Transform how your organization operates with Claude
 

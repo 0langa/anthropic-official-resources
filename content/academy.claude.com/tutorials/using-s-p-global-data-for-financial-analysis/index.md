@@ -146,3 +146,13 @@ Business relationship mapping through Kensho provides insights into operational 
 - Remember that business relationship data comes from disclosed sources and may not capture all partnerships
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-jcrbg41p.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bkk644tw.png)
+
+  Using the 10x Genomics Extension in Claude
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-10x-genomics-extension-in-claude)[Start Using the 10x Genomics Extension in Claude](https://academy.claude.com/tutorials/using-the-10x-genomics-extension-in-claude)

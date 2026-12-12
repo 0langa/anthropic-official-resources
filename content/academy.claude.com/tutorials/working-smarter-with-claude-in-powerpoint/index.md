@@ -28,6 +28,16 @@ Whether you're building a board deck from scratch, adding a section to a client 
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-hiayfeao.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-edk10ftd.png)
+
+  Refining a PowerPoint with Claude
+
+  ·Tutorial·7 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/refining-a-powerpoint-with-claude)[Start Refining a PowerPoint with Claude](https://academy.claude.com/tutorials/refining-a-powerpoint-with-claude)
+
 
 ## Video transcript
 

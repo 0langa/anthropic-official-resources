@@ -2,7 +2,7 @@
 
 
 
-89 tutorials
+90 tutorials
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-oi1gl21n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqg67vsk.png)
 
@@ -65,6 +65,14 @@ A phased implementation framework to help nonprofit admins launch, scale, and su
 Get to a clear yes on AI use: answer "how does Claude handle our data?", write a one-page AI use policy leadership will sign, and invite your whole staff to the account you govern.
 
 ·25 min](https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-owzyjwk8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nrmmazqv.png)
+
+## Collaborate on artifacts in Claude
+
+Create and share artifacts in Claude so your team can edit docs, trackers, and dashboards together, right from a chat.
+
+·3 min](https://academy.claude.com/tutorials/collaborate-on-artifacts-in-claude)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-bbsyvsy0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cyg3k7ot.png)
 
@@ -185,13 +193,5 @@ Learn how to access Claude's nonprofit pricing, connect to fundraising and donor
 What Claude can do for sales teams, how to set it up with your CRM, email, and calendar, and how to try a first task with your team.
 
 ·15 min](https://academy.claude.com/tutorials/getting-started-with-claude-for-sales)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-dhh4ob67.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-zr9ufl29.png)
-
-## Getting started with connectors
-
-Learn how to supercharge Claude by connecting the tools you already use. This tutorial shows you how to set up connectors that give Claude access to your files, apps, and workflows.
-
-·4 min](https://academy.claude.com/tutorials/getting-started-with-connectors)
 
 Load more

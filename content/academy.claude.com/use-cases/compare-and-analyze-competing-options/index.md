@@ -121,3 +121,13 @@ This spreadsheet should be extremely well-designed. Think: professional not play
 Try in Claude
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-o7v3ovgz.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dqa49rlu.png)
+
+  Turn research into presentations
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/turn-research-into-presentations)[Start Turn research into presentations](https://academy.claude.com/use-cases/turn-research-into-presentations)

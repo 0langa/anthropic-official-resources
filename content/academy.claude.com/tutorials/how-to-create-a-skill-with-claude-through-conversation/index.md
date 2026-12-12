@@ -102,3 +102,13 @@ These are executable code files that Claude can run to handle complex operations
 - [Agent skills overview(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-oo54igq8.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dj768tsz.png)
+
+  Teach Claude your way of working using skills
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills)[Start Teach Claude your way of working using skills](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills)

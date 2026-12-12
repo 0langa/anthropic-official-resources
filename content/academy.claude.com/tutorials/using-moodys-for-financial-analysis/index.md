@@ -157,3 +157,13 @@ Claude would then provide a counterparty risk assessment including current credi
 - Rating scorecards provide methodology transparency: Review scorecards to understand how Moody’s weighs different factors in their rating assessment, which can inform your own credit analysis framework.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ja0squ8q.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hwlfwao5.png)
+
+  Using Morningstar for investment research
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-morningstar-for-investment-research)[Start Using Morningstar for investment research](https://academy.claude.com/tutorials/using-morningstar-for-investment-research)

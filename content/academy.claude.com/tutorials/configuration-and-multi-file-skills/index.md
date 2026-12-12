@@ -37,6 +37,16 @@ At 0:40, 1:20, and 3:35, the video says `allowed-tools` restricts which tools Cl
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ivqu4vft.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j4y0w23v.png)
+
+  Sharing skills
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/sharing-skills)[Start Sharing skills](https://academy.claude.com/tutorials/sharing-skills)
+
 
 ## Video transcript
 

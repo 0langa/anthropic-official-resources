@@ -61,6 +61,8 @@ Review security details at the [Anthropic Trust Center(opens in new tab)](https:
 
 ### Pre-Launch Checklist[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
+If your organization has it, [your account advisor(opens in new tab)](https://claude.ai/admin-settings/account-advisor?source=academy), the AI assistant in your organization settings, can help you work through this list.
+
 - Important considerations before setting up Identity Management — [Important Considerations(opens in new tab)](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
 - Domain verified, then SSO configured and tested — [Setting Up SSO(opens in new tab)](https://support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso)
 - User provisioning configured — [Provisioning Guide(opens in new tab)](https://support.claude.com/en/articles/13133195-setting-up-jit-or-scim-provisioning)
@@ -504,3 +506,11 @@ A comprehensive directory of support, training, and enablement resources for Cla
 - [Claude for Human Resources(opens in new tab)](https://academy.claude.com/all) — Policy drafting, interview prep, and employee communications
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

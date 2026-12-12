@@ -41,6 +41,16 @@ But this is an ongoing challenge for the entire field of AI development. As thes
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-m8f63l05.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bde8q7dn.png)
+
+  Why does bias exist in AI models?
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/why-does-bias-exist-in-ai-models)[Start Why does bias exist in AI models?](https://academy.claude.com/tutorials/why-does-bias-exist-in-ai-models)
+
 
 ## Video transcript
 

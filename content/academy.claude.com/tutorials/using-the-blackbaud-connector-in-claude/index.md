@@ -106,3 +106,13 @@ Find all constituents named Williams in our database.
 - Claude only accesses data your Blackbaud account authorizes
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-kopg2tc9.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kc4vrwmb.png)
+
+  Using the Benevity connector in Claude
+
+  ·Tutorial·9 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-benevity-connector-in-claude)[Start Using the Benevity connector in Claude](https://academy.claude.com/tutorials/using-the-benevity-connector-in-claude)

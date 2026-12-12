@@ -34,6 +34,16 @@ So here's a quick checklist. Not triggering? Well, improve your description and 
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)
+
+  Using Claude Code Remote Control
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-claude-code-remote-control)[Start Using Claude Code Remote Control](https://academy.claude.com/tutorials/using-claude-code-remote-control)
+
 
 ## Video transcript
 

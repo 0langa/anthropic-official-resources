@@ -158,3 +158,11 @@ Claude might then respond with a breach risk analysis, organized by company and 
 - Complex analyses may require multiple steps. Ask for a plan first and review Claude's proposed approach.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

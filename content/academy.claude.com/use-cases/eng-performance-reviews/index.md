@@ -496,3 +496,11 @@ You did this for one review cycle. The same approach covers promotion packets, c
 [Next: Draft the incident postmortem](https://academy.claude.com/use-cases/incident-postmortem)
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

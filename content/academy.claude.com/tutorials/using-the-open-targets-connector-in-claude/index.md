@@ -101,3 +101,13 @@ Are there known safety events associated with targeting PTGS2?
 - The Platform provides comprehensive safety information from multiple sources, which the user can explore in more detail, and compare information for different targets.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-c955jkkq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c1gj72ec.png)
+
+  Using the Medidata Connector in Claude
+
+  ·Tutorial·3 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-medidata-connector-in-claude)[Start Using the Medidata Connector in Claude](https://academy.claude.com/tutorials/using-the-medidata-connector-in-claude)

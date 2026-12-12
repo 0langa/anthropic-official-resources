@@ -138,3 +138,13 @@ Chats that use the HealthEx integration are never used to train our models. We�
 Claude is designed to help you better understand and take ownership of your healthcare journey — not to provide medical advice, diagnoses, or treatment recommendations. Always consult your physician for medical decisions.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-g0jpy0zw.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dcnxll5n.png)
+
+  Using the ICD-10 Connector in Claude
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-icd-10-connector-in-claude)[Start Using the ICD-10 Connector in Claude](https://academy.claude.com/tutorials/using-the-icd-10-connector-in-claude)

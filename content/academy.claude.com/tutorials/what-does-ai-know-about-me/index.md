@@ -48,6 +48,14 @@ People sometimes ask AI things they wouldn't broadcast, like medical questions, 
 
 Was this helpful?
 
+## Up next
+
+- [AI capabilities and limitations
+
+  ·Course·13 lessons·1 quiz·3.5 hr
+
+  ·Course](https://academy.claude.com/courses/ai-capabilities-and-limitations)[Start AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations)
+
 
 ## Video transcript
 

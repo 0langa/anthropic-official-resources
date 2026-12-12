@@ -55,3 +55,11 @@ You can add custom connectors to connect Claude directly to the tools and data s
 - **Figure interpretation and analysis:** Accelerate figure creation and analysis with automated visualization.
 
 Was this helpful?
+
+## Up next
+
+- [Claude 101
+
+  ·Course·13 lessons·1 quiz·2.5 hr
+
+  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

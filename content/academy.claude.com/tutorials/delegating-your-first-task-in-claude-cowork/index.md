@@ -48,6 +48,16 @@ Start with tasks that have clear boundaries, like this one, and always review wh
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-k4d623ry.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-llu6mang.png)
+
+  Build a daily briefing across your tools
+
+  ·Use case·15 min
+
+  ·Use case](https://academy.claude.com/use-cases/build-a-daily-briefing-across-your-tools)[Start Build a daily briefing across your tools](https://academy.claude.com/use-cases/build-a-daily-briefing-across-your-tools)
+
 
 ## Video transcript
 

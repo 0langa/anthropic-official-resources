@@ -49,7 +49,15 @@ We're also finding that while coding has been the proving ground for AI agents,
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 3, 2026
+[Article Dec 9, 2026
+
+### The political economy of multi-agent governance
+
+Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/multi-agent-governance)[Article Dec 3, 2026
 
 ### Containing AI agents with honeytokens
 
@@ -71,13 +79,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[Article Nov 13, 2026
-
-### Building strong safety evaluations
-
-Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
-
-(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
 ## Transform how your organization operates with Claude
 

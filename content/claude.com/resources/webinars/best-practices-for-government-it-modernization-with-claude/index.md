@@ -10,6 +10,8 @@ Fill out the form below to watch on demand.
 
 We'll send occasional emails on the topics you pick. You can unsubscribe at any time. [Privacy Policy](https://www.anthropic.com/legal/privacy).
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/f4d04afac556803d9417119eb2e916d8bd079ebb.png?w=128&h=128&fit=crop)

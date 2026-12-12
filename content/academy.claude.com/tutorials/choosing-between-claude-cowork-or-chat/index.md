@@ -89,3 +89,13 @@ In Cowork, you can **delegate, but stay in control**. Claude's actions show up i
 Open Claude and describe a task worth handing over. If you haven't tried Claude Cowork before, install a [plugin(opens in new tab)](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) for your role or pick an ambitious task that spans many steps, files, or sources to get started.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-it98jcz1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nkhyzydu.png)
+
+  Get started in Claude Cowork in three steps
+
+  ·Tutorial·4 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)[Start Get started in Claude Cowork in three steps](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)

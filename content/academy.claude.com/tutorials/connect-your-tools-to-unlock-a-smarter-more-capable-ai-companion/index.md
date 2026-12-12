@@ -76,3 +76,13 @@ When used well, Connectors can help Claude see what you see, know what you know,
 Visit [claude.ai/directory(opens in new tab)](https://claude.ai/directory) to browse available Connectors and get started.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-dq4h6kyz.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cs76e6dn.png)
+
+  Create and edit files with Claude to eliminate hours of busy work
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work)[Start Create and edit files with Claude to eliminate hours of busy work](https://academy.claude.com/tutorials/create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work)

@@ -63,3 +63,13 @@ More details on the Scholar Gateway integration can be found in [Wiley’s docum
 - Information on latest research in a certain field of medicine or pharmaceuticals.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-g0fheytz.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h5n19x7u.png)
+
+  Using the Synapse.org Connector in Claude
+
+  ·Tutorial·15 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-the-synapse-org-connector-in-claude)[Start Using the Synapse.org Connector in Claude](https://academy.claude.com/tutorials/using-the-synapse-org-connector-in-claude)

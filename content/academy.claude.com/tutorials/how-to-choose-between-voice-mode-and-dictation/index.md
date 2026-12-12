@@ -99,8 +99,8 @@ Start from where you are: if you already know what you want to say or do, use di
 
 If you tried voice mode early on, here's what's different:
 
-- **It keeps up with harder questions:** On paid plans, voice conversations can now run on more capable Claude models, Opus and Sonnet, in addition to our quicker model, Haiku. You can also switch models mid-conversation as things get more complex using the model picker. The model you already use for text carries over to voice.
-- **It can reach your daily tools, mid-conversation:** On paid plans, Claude can now pull from your connected apps (email, calendar, docs, Slack) without you leaving the conversation. (Searching the web is not new; voice could already do that.) Ask it to catch you up on today's email while you make coffee.
+- **It keeps up with harder questions:** Voice conversations can now run on more capable Claude models, depending on your plan and your organization's settings. You can also switch models mid-conversation as things get more complex using the model picker. The model you already use for text usually carries over to voice.
+- **It can reach your daily tools, mid-conversation:** Claude can now pull from your connected apps (email, calendar, docs, Slack) without you leaving the conversation. (Searching the web is not new; voice could already do that.) Ask it to catch you up on today's email while you make coffee.
 - **It speaks many more languages** (in beta for languages beyond English): Pick your language in settings, or prompt Claude to make the switch. Claude doesn't detect your language automatically.
 - **It remembers:** Voice conversations are saved like any other chat, and Claude can draw on memory and your past conversations, so you can pick up where you left off.
 
@@ -111,7 +111,7 @@ Voice mode has a few settings of its own:
 - **Select Claude's listening mode:** Go hands-free so Claude listens the whole time and you can speak whenever a thought arrives. Or, in the iOS and Android apps, select push-to-talk so Claude hears you only while you hold the button; letting go sends what you said.
 - **Change Claude's language:** Voice conversations work in many languages beyond English (in beta). Claude doesn't detect your language automatically, so choose it before you start.
 - **Pick the voice Claude speaks with:** Choose the one you like from several options.
-- **Choose the model behind the conversation** (paid plans): Your usual chat model carries over as the default, and you can switch to a more capable model when the conversation calls for it.
+- **Choose the model behind the conversation:** Your chat model usually carries over as the default, and you can switch to another model on your plan when the conversation calls for it.
 
 ## Using them together[](https://academy.claude.com/tutorials/how-to-choose-between-voice-mode-and-dictation)
 
@@ -120,7 +120,7 @@ You can start in one and finish in the other. Think something through in voice m
 ## A few things to know[](https://academy.claude.com/tutorials/how-to-choose-between-voice-mode-and-dictation)
 
 - Voice mode is available on every plan. It's built first for your phone (iOS and Android) and is also available on the web and in the desktop app.
-- In voice mode, paid plans include more capable models and tool connections.
+- In voice mode, the models you get follow your plan and your organization's settings, and Claude can use most of the apps you've connected.
 - In a voice mode conversation, you can mute the mic whenever you don't want Claude listening.
 - Dictation is available on the web, mobile, and desktop app. It understands many languages as well.
 
@@ -131,3 +131,13 @@ For more on voice mode, the [help center article(opens in new tab)](https://supp
 Next time you're about to type a long message to Claude, try using dictation to speak it instead. And next time you catch yourself wishing you could talk something through, open voice mode and think out loud. If you're unsure which one to use, think about what sort of output you want back. If it's text you can read and reuse, that's dictation. If it's a conversation, that's voice mode. Either way, Claude keeps up as you do your best thinking.
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-nwtcf705.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-icztef7c.png)
+
+  How to create a skill with Claude through conversation
+
+  ·Tutorial·6 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation)[Start How to create a skill with Claude through conversation](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation)

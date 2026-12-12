@@ -40,6 +40,16 @@ Whether you're in finance building valuation models, in accounting cleaning up G
 
 Was this helpful?
 
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-h7021hye.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ibapsq93.png)
+
+  Making slides and presentations with Claude
+
+  ·Tutorial·10 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)[Start Making slides and presentations with Claude](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
+
 
 ## Video transcript
 

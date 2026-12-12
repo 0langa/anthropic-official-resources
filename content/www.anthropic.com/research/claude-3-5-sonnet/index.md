@@ -2,7 +2,7 @@
 
 # Claude 3.5 Sonnet
 
-[Try on Claude.ai](https://claude.ai/redirect/website.v1.d0fdeded-99b5-487a-ab37-27dfae907f5f)
+[Try on Claude.ai](https://claude.ai/redirect/website.v1.e6aa5694-69ff-408f-9567-0e3094c3b7cc)
 
 Published
 :   Jun 21, 2024
@@ -53,7 +53,7 @@ In an [internal agentic coding evaluation](https://assets.claude.com/fed9cc193a1
 
 Claude 3.5 Sonnet is our strongest vision model yet, surpassing Claude 3 Opus on standard vision benchmarks. These step-change improvements are most noticeable for tasks that require visual reasoning, like interpreting charts and graphs. Claude 3.5 Sonnet can also accurately transcribe text from imperfect images—a core capability for retail, logistics, and financial services, where AI may glean more insights from an image, graphic or illustration than from text alone.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FdhxrHvgXpSM%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/dhxrHvgXpSM/sddefault.jpg)
 
 ![Claude 3.5 Sonnet vision evals](https://assets.claude.com/71630691c4bff2e7206110c2a63cd750d93a5de0.png?w=2560&q=70&fm=webp&fit=max)
 
@@ -63,7 +63,7 @@ Today, we’re also introducing Artifacts on Claude.ai, a new feature that expan
 
 This preview feature marks Claude’s evolution from a conversational AI to a collaborative work environment. It’s just the beginning of a broader vision for Claude.ai, which will soon expand to support team collaboration. In the near future, teams—and eventually entire organizations—will be able to securely centralize their knowledge, documents, and ongoing work in one shared space, with Claude serving as an on-demand teammate.
 
-![Video thumbnail](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FrHqk0ZGb6qo%2Fsddefault.jpg&w=2560&q=75)
+![Video thumbnail](https://i.ytimg.com/vi/rHqk0ZGb6qo/sddefault.jpg)
 
 ## Commitment to safety and privacy
 
