@@ -8,6 +8,14 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
 [Article Dec 9, 2026
 
 ### Find and build on artifacts your coworkers share
@@ -38,29 +46,43 @@ When building agents in Claude Platform, using fewer subagents in favor of progr
 
 Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)
 
-[Article Oct 21, 2026
+[Article Dec 14, 2026
 
-### Introducing Claude Duet
+### Make your own phone widgets with Claude
 
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
 
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
+Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
-
-Featured resource 1 of 5: Find and build on artifacts your coworkers share
+Featured resource 1 of 5: Make your own phone widgets with Claude
 
 Advanced filters
 
-Showing 12 of 349 resources
+Showing 12 of 353 resources
 
-[Article Oct 8, 2026
+[Article Oct 15, 2026
+
+### Code Review is now generally available
+
+Catch more bugs before they reach production.
+
+Claude Code](https://claude.com/resources/articles/code-review-is-now-generally-available)[Article Oct 14, 2026
+
+### Agent observability on the Claude Platform
+
+Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Anthropic SDKs on the Claude Platform.](https://claude.com/resources/articles/agent-observability-on-the-claude-platform)[Article Oct 13, 2026
+
+### Uber's CISO on building an insider threat program for AI
+
+Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)[Article Oct 8, 2026
+
+### Building effective agent automations
+
+A reference implementation walkthrough for a scheduled Claude Managed Agents automation, with the config files and six rules for avoiding common failure modes.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-effective-agent-automations/)[Article Oct 8, 2026
 
 ### How Block orchestrates Claude Fable across thousands of pull requests
 
@@ -104,32 +126,6 @@ Claude Enterprise](https://claude.com/resources/articles/claude-now-works-in-goo
 
 We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.
 
-(opens in new tab)](https://www.anthropic.com/news/cyber-verification-program)[Article Oct 6, 2026
-
-### Claude Code in the cloud: a field guide to cloud sessions
-
-What changes when Claude Code runs on its own machine, the workflows where that pays off, and how to connect GitHub on the first try.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/claude-code-in-the-cloud/)[Article Oct 5, 2026
-
-### How Cresta turned CX expertise into an agent builder on the Claude Agent SDK
-
-See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.
-
-Claude Platform](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk)[Article Oct 1, 2026
-
-### Getting started with Claude Code mods
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/getting-started-with-claude-code-mods/)[Article Oct 1, 2026
-
-### Customize Claude Code with mods
-
-Change how Claude Code behaves and looks with a few lines of TypeScript.
-
-Claude Code](https://claude.com/resources/articles/claude-code-mods)
+(opens in new tab)](https://www.anthropic.com/news/cyber-verification-program)
 
 [View more](https://claude.com/resources/articles?page=8)[View previous](https://claude.com/resources/articles?page=6)

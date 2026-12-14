@@ -2,7 +2,7 @@
 
 This article explains what the Life Sciences Verification Program (LSVP) is, supported use cases, and how to apply.
 
-This program is currently in beta. During the beta, LSVP runs on Anthropic's first-party products only: Claude Enterprise plans, Team plans, and the Claude Platform (API). This program doesn’t currently support Pro plans, Max plans, Ultra plans, or cloud providers. We’ll continue to improve the program and expand access over time. You can read more in our **[blog post announcement](https://www.anthropic.com/news/life-sciences-verification-program)**.
+This program is currently in beta. During the beta, LSVP runs on Anthropic's first-party products only: Claude Enterprise plans, Team plans, and the Claude Platform (API). This program doesn’t currently support Pro plans, Max plans, Ultra plans, or cloud providers. We’ll continue to improve the program and expand access over time. You can read more in our **[blog post announcement](https://www.anthropic.com/news/life-sciences-verification-program)**. Already have access? See **[Choose a use case in Claude](#h_c4e36b51c5)**.
 
 ---
 
@@ -133,6 +133,36 @@ After your application has been approved, the steps to provision access to your 
 | Google Cloud Agent Platform        | Not yet supported                                                                                                                      |
 | Microsoft Foundry                  | Not yet supported                                                                                                                      |
 | Third-party platform               | Not yet supported                                                                                                                      |
+
+---
+
+## Choose a use case in Claude
+
+LSVP lets you use Claude's most capable models with relaxed biology safeguards for approved kinds of work, called use cases. Your assigned use cases determine your access. On Enterprise plans, your admin assigns them. On Team plans, you get the ones approved for your organization. If your admin has assigned you one use case, your access applies automatically.
+
+If you have more than one assigned use case, including High-risk use cases, choose the one that matches your work in each chat. Only the use case you choose applies in that chat. Everyday tasks like writing or coding are allowed with any use case.
+
+- **In a new chat**: send your first message, select a use case when Claude asks, and click "Continue."
+
+- **During a chat**: open the model picker and select "Use case" to switch any time.
+
+- **To set a default**: go to **Settings > Capabilities** and choose one under **Default use case**.
+
+Team and Enterprise members with more than one assigned use case can choose one in each chat in Claude on the web and in the Claude desktop app, when **[Chat and Cowork unified](https://support.claude.com/en/articles/16761823)** is on. If you don't see the option or a use case is missing, ask your admin.
+
+You can't choose your use case in incognito chats, voice conversations, scheduled tasks, Cowork tasks, Claude Code, projects with **Project coordinator** on, or chats started in the Claude mobile apps. In these places, your access usually applies automatically. If you have more than one use case and your work is blocked there, start a regular chat on the web or in the desktop app and choose your use case.
+
+### Why did I get a pop-up called "Frontier model access for life sciences research"?
+
+Your organization gave you access to the Life Sciences Verification Program. The pop-up lists the use cases your admin assigned to you: the kinds of work you're approved to do with relaxed biology safeguards. Everyday tasks like writing or coding are allowed with any use case.
+
+### Why was my message still blocked?
+
+Depending on your assigned use case, some safeguards stay on. Check that the chat's use case matches your work and that the program covers your model (see "Models" above).
+
+### What if a chat's use case is "no longer approved"?
+
+That use case is no longer assigned to you. Choose another from the model picker, or ask your admin.
 
 ---
 

@@ -9,17 +9,19 @@ Four sessions are scheduled this fall, starting September 18. Each runs live wit
 ## Webinars
 
 - [On demand Enterprise Readiness: A CISO's Guide to Deploying Claude(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)
-- [On demand The State of Cybersecurity: What Frontier AI Changes for Security Leaders](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+- [On demand The State of Cybersecurity: What Frontier AI Changes for Security Leaders(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 Register now
 
 Register once and we’ll send you the details for every session.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Other series
 
 More webinar series from Anthropic experts and the teams building with Claude in production.
 
-[Webinar series 3 webinars
+[Webinar series 4 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 

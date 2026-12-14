@@ -1241,6 +1241,7 @@ https://claude.com/resources/articles/async-tools
 https://claude.com/resources/articles/auto-mode
 https://claude.com/resources/articles/auto-mode-default-in-claude-code
 https://claude.com/resources/articles/auto-mode-in-production
+https://claude.com/resources/articles/auto-model-router
 https://claude.com/resources/articles/automate-security-reviews-with-claude-code
 https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner
 https://claude.com/resources/articles/behind-model-launch-what-customers-discovered-testing-claude-opus-4-6-early
@@ -1361,6 +1362,7 @@ https://claude.com/resources/articles/deploying-claude-across-financial-services
 https://claude.com/resources/articles/deploying-claude-across-the-legal-industry
 https://claude.com/resources/articles/dispatch-and-computer-use
 https://claude.com/resources/articles/docx-js.md
+https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build
 https://claude.com/resources/articles/driving-ai-transformation-with-claude
 https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026
 https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents
@@ -1436,6 +1438,7 @@ https://claude.com/resources/articles/introducing-citations-api
 https://claude.com/resources/articles/introducing-claude-ship
 https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code
 https://claude.com/resources/articles/introducing-personal-finance-in-claude
+https://claude.com/resources/articles/introducing-reseller-program
 https://claude.com/resources/articles/introducing-routines-in-claude-code
 https://claude.com/resources/articles/introducing-the-claude-apps-gateway
 https://claude.com/resources/articles/introduction-to-agentic-coding
@@ -1445,6 +1448,7 @@ https://claude.com/resources/articles/jpmorganchase-expands-claude-code
 https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding
 https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data
 https://claude.com/resources/articles/linked-billing-on-claude-platform
+https://claude.com/resources/articles/make-widgets
 https://claude.com/resources/articles/making-claude-a-better-electrical-engineer
 https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions
 https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon
@@ -1538,6 +1542,7 @@ https://claude.com/resources/articles/zero-data-retention-with-enterprise-fronti
 https://claude.com/resources/articles/zero-trust-for-ai-agents
 https://claude.com/resources/articles?categories=product-announcements
 https://claude.com/resources/articles?categories=product-updates
+https://claude.com/resources/articles?page=10
 https://claude.com/resources/articles?page=2
 https://claude.com/resources/articles?page=3
 https://claude.com/resources/articles?page=4
@@ -1557,6 +1562,7 @@ https://claude.com/resources/best-practices?page=5
 https://claude.com/resources/best-practices?page=6
 https://claude.com/resources/best-practices?page=7
 https://claude.com/resources/best-practices?page=8
+https://claude.com/resources/best-practices?page=9
 https://claude.com/resources/collections/how-startups-build-with-claude
 https://claude.com/resources/collections/notes-from-the-field
 https://claude.com/resources/collections/top-claude-agents-articles
@@ -1729,6 +1735,7 @@ https://claude.com/resources/perspectives?page=6
 https://claude.com/resources/product-announcements
 https://claude.com/resources/product-updates
 https://claude.com/resources/product-updates?page=10
+https://claude.com/resources/product-updates?page=11
 https://claude.com/resources/product-updates?page=2
 https://claude.com/resources/product-updates?page=3
 https://claude.com/resources/product-updates?page=4
@@ -1840,6 +1847,7 @@ https://claude.com/resources/webinars/claude-science-ama-how-to-accelerate-scien
 https://claude.com/resources/webinars/claude-security-putting-claude-to-work-for-defenders
 https://claude.com/resources/webinars/claude-tag-on-call-a-new-teammate-in-your-incident-channel
 https://claude.com/resources/webinars/configuring-claude-guidance-for-enterprise-admins
+https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use
 https://claude.com/resources/webinars/controlling-cost-and-maximizing-value-guidance-for-enterprise-admins
 https://claude.com/resources/webinars/cooking-with-claude-how-to-build-an-sre-incident-response-agent
 https://claude.com/resources/webinars/cowork-for-nonprofits
@@ -1894,6 +1902,7 @@ https://claude.com/resources/webinars/scaling-ai-across-the-portfolio-anthropic-
 https://claude.com/resources/webinars/scaling-ai-agent-development-at-netflix
 https://claude.com/resources/webinars/scaling-claude-with-cost-controls-sept-2026
 https://claude.com/resources/webinars/scaling-development-with-remote-agents-augment-code
+https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat
 https://claude.com/resources/webinars/secure-the-advantage-a-cisos-guide-to-agentic-ai
 https://claude.com/resources/webinars/securing-governing-claude-the-compliance-api-and-security-integrations
 https://claude.com/resources/webinars/ship-code-faster-with-claude-code-on-vertex-ai
@@ -2762,6 +2771,7 @@ https://platform.claude.com/docs/en/api/beta/organization/analytics/apps
 https://platform.claude.com/docs/en/api/beta/organization/analytics/apps/chat
 https://platform.claude.com/docs/en/api/beta/organization/analytics/apps/chat/projects
 https://platform.claude.com/docs/en/api/beta/organization/analytics/apps/chat/projects/list
+https://platform.claude.com/docs/en/api/beta/organization/analytics/apps/chat/projects/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/analytics/artifacts
 https://platform.claude.com/docs/en/api/beta/organization/analytics/artifacts/list
 https://platform.claude.com/docs/en/api/beta/organization/analytics/chat_projects
@@ -2802,6 +2812,7 @@ https://platform.claude.com/docs/en/api/beta/organization/analytics/users
 https://platform.claude.com/docs/en/api/beta/organization/analytics/users/list
 https://platform.claude.com/docs/en/api/beta/organization/analytics?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/api_keys
+https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete
 https://platform.claude.com/docs/en/api/beta/organization/api_keys/list
 https://platform.claude.com/docs/en/api/beta/organization/api_keys/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/api_keys/retrieve
@@ -2811,13 +2822,18 @@ https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/list
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/retrieve
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/retrieve?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/create
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/create?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/list
+https://platform.claude.com/docs/en/api/beta/organization/apps/project_tag_keys/values/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/apps/projects
 https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags
 https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags/retrieve
+https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags/retrieve?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags/update
+https://platform.claude.com/docs/en/api/beta/organization/apps/projects/tags/update?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/organization/claude_code
 https://platform.claude.com/docs/en/api/beta/organization/claude_code/managed_settings
 https://platform.claude.com/docs/en/api/beta/organization/claude_code/managed_settings/configuration
@@ -3578,6 +3594,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/api_keys
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/list
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/retrieve
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/update
+https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/list
 https://platform.claude.com/docs/en/api/http/beta/organization/claude_code/managed_settings
 https://platform.claude.com/docs/en/api/http/beta/organization/compliance_settings
 https://platform.claude.com/docs/en/api/http/beta/organization/compliance_settings/retrieve
@@ -3951,6 +3968,7 @@ https://platform.claude.com/docs/en/api/organization/analytics/summaries/list
 https://platform.claude.com/docs/en/api/organization/analytics/users
 https://platform.claude.com/docs/en/api/organization/analytics/users/list
 https://platform.claude.com/docs/en/api/organization/api_keys
+https://platform.claude.com/docs/en/api/organization/api_keys/delete
 https://platform.claude.com/docs/en/api/organization/api_keys/list
 https://platform.claude.com/docs/en/api/organization/api_keys/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/organization/api_keys/retrieve
@@ -5446,6 +5464,8 @@ https://support.claude.com/en/articles/18325154
 https://support.claude.com/en/articles/18325154-use-claude-meetings
 https://support.claude.com/en/articles/18342806
 https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization
+https://support.claude.com/en/articles/18415222
+https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta
 https://support.claude.com/en/articles/18426225
 https://support.claude.com/en/articles/18426225-move-from-claude-enterprise-to-claude-desktop-on-a-cloud-provider
 https://support.claude.com/en/articles/18442783-use-the-cloud-browser-in-claude
@@ -5494,6 +5514,8 @@ https://support.claude.com/en/articles/18944548
 https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enterprise-plans
 https://support.claude.com/en/articles/18991323
 https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements
+https://support.claude.com/en/articles/18999073
+https://support.claude.com/en/articles/18999074
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer

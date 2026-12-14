@@ -2,7 +2,7 @@
 
 Latest news
 
-December 11, 2026
+December 14, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 

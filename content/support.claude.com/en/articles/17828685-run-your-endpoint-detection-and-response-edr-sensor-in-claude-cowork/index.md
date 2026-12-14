@@ -36,6 +36,8 @@ Approved vendors:
 
 - Tanium
 
+- Zscaler
+
 If your vendor isn't listed, ask them to apply using the form in **[For EDR vendors](#h_ae012dc926)** below. If you have an Anthropic account team, let them know you need it.
 
 ## Before you start

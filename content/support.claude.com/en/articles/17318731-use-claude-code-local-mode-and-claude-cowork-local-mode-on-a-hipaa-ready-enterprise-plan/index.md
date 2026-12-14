@@ -83,12 +83,12 @@ An organization that has enabled HIPAA has one of these configurations. "Covered
 
 What changes depends on where your organization starts:
 
-| **Where you start**                 | **What changes**                                                                                             |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Chat only                           | **Most changes.** Many settings turn off, and some features become unavailable.                              |
-| Claude Code and Cowork (local mode) | **Fewest changes.** Up to four kinds of settings turn off. No feature you can use today becomes unavailable. |
-| HIPAA not enabled                   | **Most changes.** Everything in the chat-only path, plus the limits that come with enabling HIPAA.           |
-| ZDR for Claude Code                 | **Extra steps.** Your account team helps you replace ZDR first. The chat-only changes then apply.            |
+| **Where you start**                 | **What changes**                                                                                                                             |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Chat only                           | **Most changes.** Many settings turn off, and some features become unavailable.                                                              |
+| Claude Code and Cowork (local mode) | **Fewest changes.** Some settings turn off. No feature you can use today becomes unavailable.                                                |
+| HIPAA not enabled                   | **Most changes.** Everything in the chat-only path, plus the limits that come with enabling HIPAA.                                           |
+| ZDR for Claude Code                 | **Extra step.** Contact your account team to enable **Apply**. The chat-only changes apply, and ZDR turns off automatically after you apply. |
 
 ---
 
@@ -171,7 +171,7 @@ Use this section if your organization already has the HIPAA configuration for Cl
 
 ### What turns off
 
-Only these settings turn off, and only if they're on today. An Owner can turn them back on in **Organization settings**. If none of them is on, nothing you use today turns off.
+These settings turn off if they're on today. An Owner can turn them back on in **Organization settings**.
 
 | **What turns off**                                                                         | **Where an Owner turns it back on**                                                        |
 | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
@@ -182,15 +182,15 @@ Only these settings turn off, and only if they're on today. An Owner can turn th
 
 ### What stays the same
 
-- Cowork (local mode), the Code tab, code execution, Skills, and Claude in Chrome stay as you've set them.
+- Cowork (local mode), code execution, Skills, and Claude in Chrome stay as you've set them. The Code tab in Claude Desktop can turn off when you apply, so have an Owner check the Desktop toggle in **Organization settings > Claude Code** afterward.
 
-- Features that are unavailable today stay unavailable, except the four newly covered features: unified Claude, cloud sessions, cloud scheduled tasks, and Remote Control. They start off until an Owner turns them on.
+- Features that are unavailable today stay unavailable, except the four newly covered features: unified Claude, cloud sessions, cloud scheduled tasks, and Remote Control. They start off until an Owner turns them on. Cloud session sharing also starts off until an Owner turns on **Share cloud sessions** in **Data and privacy**.
 
 - The move itself doesn't delete local work. The cleanup that already runs on members' computers continues.
 
 ### Do these first
 
-1. Record which of the four settings above are on, and each connector's tool permissions.
+1. Record which of the settings above are on, and each connector's tool permissions.
 
 2. Review your own network policy before you turn network egress or GitHub back on. Both can open an outbound path from cloud sessions.
 
@@ -222,7 +222,7 @@ Enabling HIPAA can't be undone from organization settings. Before you enable it,
 
 Use this section if your organization has ZDR for Claude Code. If you want to keep your existing access through ZDR, don't apply the configuration. With ZDR, your BAA covers Claude Code (local mode) through ZDR. It doesn't cover Cowork, unified Claude, cloud sessions, cloud scheduled tasks, or Remote Control.
 
-The configuration is meant to replace ZDR for Claude Code, but applying it doesn't remove ZDR. Contact your Anthropic account team before you change anything. They'll help you switch.
+The configuration replaces ZDR for Claude Code. "Apply" is grayed out until your Anthropic account team enables it, so contact them to get started. After you apply, Anthropic turns ZDR off automatically, usually about an hour later, and cloud features stay unavailable until then. You can't undo this.
 
 When you switch:
 
@@ -331,7 +331,7 @@ Turn on only what your policies allow. To restore a setting that turned off, use
 
 2. **Cloud sessions and Remote Control:** Go to **[Organization settings](https://claude.ai/admin-settings/claude-code)**[> **Claude Code**](https://claude.ai/admin-settings/claude-code). Turn on cloud sessions before Remote Control.
 
-3. **Scheduled tasks:** Go to **[Organization settings](https://claude.ai/admin-settings/capabilities)**[> **Capabilities**](https://claude.ai/admin-settings/capabilities) > **Remote sessions**. Turn on unified Claude first, or cloud tasks created in chat or Cowork fail. Existing Claude Code routines start running again by themselves when you turn scheduled tasks on, so review them first. Some organizations see **Routines** instead of **Scheduled tasks**.
+3. **Scheduled tasks:** Go to **[Organization settings](https://claude.ai/admin-settings/capabilities)**[> **Capabilities**](https://claude.ai/admin-settings/capabilities) > **Remote sessions**. Turn on unified Claude first, or cloud tasks created in chat or Cowork fail. Existing Claude Code routines start running again by themselves when you turn scheduled tasks on. Members can only see them once scheduled tasks is on, so review them right after you turn it on. Some organizations see **Routines** instead of **Scheduled tasks**.
 
 4. **Network access and GitHub:** Review your own network policy first. Both can open an outbound path from cloud sessions, and your BAA doesn't cover data that leaves through them.
 

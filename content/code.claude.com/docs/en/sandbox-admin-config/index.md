@@ -32,7 +32,7 @@ To require Bash sandboxing, [deliver a policy as managed settings](/docs/en/mana
 
 > [!WARNING]
 >
-> Some tools and commands [run unsandboxed](#plan-for-what-runs-outside-the-sandbox) under your policy, and developers can exclude more commands with the [`excludedCommands`](/docs/en/settings-reference#sandbox-excludedcommands) key. Bash sandboxing [isn't a security boundary](/docs/en/sandboxing#limitations).
+> Some tools and commands [run unsandboxed](#plan-for-what-runs-outside-the-sandbox) under your policy, and developers can exclude more commands with the [`excludedCommands`](/docs/en/settings-reference#sandbox-excludedcommands) key. Bash sandboxing [isn't a security boundary](/docs/en/sandboxing).
 
 This example policy requires Bash sandboxing, sets a managed list of allowed hosts, and denies two credential paths and one environment variable. Replace the hosts and credential entries with your own.
 

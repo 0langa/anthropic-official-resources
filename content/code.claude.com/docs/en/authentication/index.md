@@ -262,7 +262,7 @@ Renewing early matters most for sessions that run unattended. A [Remote Control]
 
 ### Authentication precedence
 
-When multiple credentials are present, Claude Code chooses one in this order:
+When multiple credentials are present, Claude Code chooses one in this order. If your organization has you [sign in to its LLM gateway with your company account](/docs/en/llm-gateway-rollout#set-up-sign-in-with-company-accounts), that sign-in replaces items 2 through 7:
 
 1. Cloud provider credentials, when `CLAUDE_CODE_USE_BEDROCK`, `CLAUDE_CODE_USE_VERTEX`, or `CLAUDE_CODE_USE_FOUNDRY` is set. See [third-party integrations](/docs/en/third-party-integrations) for setup.
 2. `ANTHROPIC_AUTH_TOKEN` environment variable. Sent as the `Authorization: Bearer` header. Use this when routing through an [LLM gateway or proxy](/docs/en/llm-gateway) that authenticates with bearer tokens rather than Anthropic API keys.

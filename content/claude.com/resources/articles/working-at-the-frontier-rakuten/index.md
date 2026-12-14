@@ -22,7 +22,7 @@ When he tested Claude Fable 5, he knew something felt different. The model could
 
 That extra autonomy is what lets Rakuten hand its agents bigger, longer-running jobs, and transform the way they work.
 
-### **Building an AI-native workforce**
+## **Building an AI-native workforce**
 
 Rakuten is remaking itself around AI, a project it calls AI-nization – their company-wide effort to infuse AI into everything they do for customers, business partners, and employees. When Claude Managed Agents arrived, Rakuten deployed agents across product, sales, marketing, and finance inside a week, plugged into Slack, Microsoft Teams, and the company's own task system.
 
@@ -32,7 +32,7 @@ For Kaji and his team, the constraint about building agents used to be who could
 
 But running agents in every function around the clock surfaces a new constraint: human judgment. While Rakuten's agents close issues roughly 10x faster across every domain, the number of tasks the organization takes on keeps rising. Adding more agents doesn't add judgment. So the faster the agents run, the more the organization's progress depends on a person closing the loop.
 
-### **Powering agents that run for hours, unattended**
+## **Powering agents that run for hours, unattended**
 
 For most builders, the hardest part of building long-running agents is setting them up to succeed with minimal oversight. Connecting it to the right tools and context is one thing, but in Kaji’s experience, there were always limits to how long an agent could go without needing a human in the loop to validate its work.
 
@@ -44,7 +44,7 @@ According to Kaji, Claude Fable 5 changes the calculus for days-long agentic run
 
 "We tested Fable, and we love its capability for self-reflection and self-verification," Kaji says. "Compared with previous models, it understands its mistake before I point it out at 2 a.m. or 3 a.m.—so that I can sleep."
 
-### **What sets Claude Fable 5 apart**
+## **What sets Claude Fable 5 apart**
 
 Kaji’s team cite three behaviors that distinguish Claude Fable 5 from its predecessors, and signal a step-change in frontier intelligence:
 
@@ -68,7 +68,7 @@ Frontier capability comes at a frontier price, and Kaji is direct that cost deci
 
 For Kaji, two things make the math work in Fable 5's favor: it gets more done with fewer tokens and fewer wrong turns, and it needs less hand-holding.
 
-### **What’s next**
+## **What’s next**
 
 The frontier Kaji is testing now isn't individual speed. It's getting agents to coordinate people. Claude Code has sped up his own work and his colleagues', but the hard part of any organization is the alignment between people, matching one person's context and taste to another's. He's exploring agents that "coordinate or organize, more like a manager," holding the nuance that usually gets lost between team members.
 
@@ -82,7 +82,19 @@ The frontier Kaji is testing now isn't individual speed. It's getting agents to 
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 8, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
 
 ### Our PRs doubled every 45 days. Here's how code review kept up.
 
@@ -98,21 +110,7 @@ Common harness anti-patterns that hobble frontier models, and two commands in th
 
 Claude Platform Claude Code
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
-
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Transform how your organization operates with Claude
 

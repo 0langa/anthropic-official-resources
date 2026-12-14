@@ -30,7 +30,7 @@ With Cowork, you can describe an outcome, step away, and come back to finished w
 
 - Cowork respects your current network egress permissions.
 
-  - **Important:** Network egress permissions don't apply to the web fetch or **[web search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)** tools or MCPs, including Claude in Chrome. Web fetch runs server-side and is limited to search results and URLs you've shared.
+  - **Important:** Network egress permissions don't apply to the web fetch or **[web search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)** tools, artifacts, or MCPs, including Claude in Chrome. Web fetch runs server-side and is limited to search results and URLs you've shared.
 
   - Team or Enterprise plan owners can turn off web search for Cowork and Chat in **[Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities)**. They can also turn off Claude in Chrome in **[Organization settings](https://claude.ai/admin-settings/browser-extension)**.
 
@@ -198,7 +198,7 @@ To set global instructions:
 
 3. Type your instructions in the text box and click "Save":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1797033600&amp;signature=aa3e0f7e89c937d7993b7ed8ba660296a48008b3803701f2bfcfeac15ac648f6&amp;req=diUlE8B8m4lYXfMW3nq%2BgcqgxG%2BC27bfaFeMqW%2FkK1d1GFqROgyp3cPgNOsY%0AS2ndExmYRdBSkUHBxfppNi5BDT4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1797285600&amp;signature=9c8b7cb0e541623a970ba61d822045d00c26594bfb8b74817c9ec9fdad6a0a67&amp;req=diUlE8B8m4lYXfMW1HO4zcDl69%2FuPlS28iWjaktE942pzSSY02ky7lhCY1A%2B%0At%2BbjIFj7Polavfzs%2Bd0%3D%0A)
 
 ### Folder instructions
 

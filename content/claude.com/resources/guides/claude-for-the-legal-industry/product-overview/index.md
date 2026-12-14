@@ -10,7 +10,7 @@ Claude shows up to work for lawyers in a few forms: Claude chat, Claude Cowork, 
 
 ### Claude Chat
 
-The Claude web and desktop app, at [Claude.ai (opens in new tab)](https://claude.ai/redirect/claude_com.v1.995687f5-1f35-4861-a24a-7fa0e562323b), is a chat interface for research and drafting. An associate might use it to summarize a deposition transcript or pressure-test an argument before pulling it into a brief. Use Chat when the work fits inside a single conversation: a question to the model, a research summary, an inline draft. Each conversation is its own session, so Chat is suited to one-off tasks rather than ongoing matters. It is often the first place a new user starts.
+The Claude web and desktop app, at [Claude.ai (opens in new tab)](https://claude.ai/redirect/claude_com.v1.45899a1e-2fc0-4fb9-b85f-10e70ac100ff), is a chat interface for research and drafting. An associate might use it to summarize a deposition transcript or pressure-test an argument before pulling it into a brief. Use Chat when the work fits inside a single conversation: a question to the model, a research summary, an inline draft. Each conversation is its own session, so Chat is suited to one-off tasks rather than ongoing matters. It is often the first place a new user starts.
 
 ### Claude Cowork
 

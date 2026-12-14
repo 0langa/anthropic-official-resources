@@ -18,7 +18,7 @@ The menu groups pages into sections: **Organization**, **Spend**, **People**, **
 
 - To find a setting by name, use **Search**. On most pages, Cmd+K (Ctrl+K on Windows) opens it.
 
-- To see notifications and requests, select the bell. If your organization has **Home**, they're on **Home** instead.
+- To see notifications and requests, select **Notifications** in the menu. If your organization has **Home**, they're on **Home** instead.
 
 - To invite members, select the plus button.
 

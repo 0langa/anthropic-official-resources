@@ -216,7 +216,17 @@ To plan a rollout for your organization, talk to our sales team or work with one
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
 
@@ -226,17 +236,7 @@ Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[
 
 ### Keep agents working while they wait for tools
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
-
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
 
 ## Transform how your organization operates with Claude
 

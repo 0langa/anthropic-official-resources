@@ -647,7 +647,7 @@ The following sections cover the order Claude Code evaluates an action in, how t
 >
 > [Claude Code's own classifier requests](#server-side-classifier-review) count toward your token usage on Enterprise plans. They also count on accounts that use the Claude API, [Claude Platform on AWS](/docs/en/claude-platform-on-aws), Amazon Bedrock, Google Cloud's Agent Platform, or Microsoft Foundry. Each request sends a portion of the transcript plus the pending action, adding a round-trip before execution.
 >
-> The classifier judges [the hosts a sandboxed command names](/docs/en/sandboxing#per-command-allowed-domains-in-auto-mode) together with the command in one review. Claude Code then checks that command's connections against the approved hosts without calling the classifier again.
+> The classifier judges [the hosts a sandboxed command names](/docs/en/sandbox-reference#per-command-allowed-domains-in-auto-mode) together with the command in one review. Claude Code then checks that command's connections against the approved hosts without calling the classifier again.
 
 ## Deny tool calls that need approval with dontAsk mode
 
@@ -901,7 +901,7 @@ This reason means the shell may read the command differently than Claude Code di
 This command could not be checked for dangerous rm operations: the shell may read it differently than it was parsed.
 ```
 
-Claude Code handles the command as a critical-path removal [in your permission mode](#critical-path-removals-in-each-permission-mode). You can't approve the command with a `Bash` or `Bash(*)` allow rule, sandbox [auto-allow mode](/docs/en/sandboxing#auto-allow-mode), or a `PreToolUse` hook returning `"allow"`. Read the command, then approve the prompt. After a denial, you can run it in your shell.
+Claude Code handles the command as a critical-path removal [in your permission mode](#critical-path-removals-in-each-permission-mode). You can't approve the command with a `Bash` or `Bash(*)` allow rule, sandbox [auto-allow mode](/docs/en/sandbox-setup#auto-allow-mode), or a `PreToolUse` hook returning `"allow"`. Read the command, then approve the prompt. After a denial, you can run it in your shell.
 
 ### The mounted drive prompt
 

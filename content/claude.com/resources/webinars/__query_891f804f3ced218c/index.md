@@ -22,7 +22,7 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -40,7 +40,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -54,9 +56,17 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 128 resources
+Showing 12 of 133 resources
 
 [Webinar On demand
+
+### Claude Code for Semiconductor Teams: Live AMA with Anthropic’s Applied AI Team
+
+Join Anthropic’s Applied AI team for a session built specifically for semiconductor engineers and leadership — whether you’re in…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/daa8fbf2-8275-4674-80dd-dd409bc30268)[Webinar On demand
 
 ### Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases
 
@@ -134,29 +144,23 @@ Claude Code](https://claude.com/resources/webinars/claude-code-for-financial-ser
 
 This webinar showcases Notion's partnership with Anthropic in shaping the future of AI-assisted development. We'll explore three…
 
-Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)[Webinar On demand
-
-### Building with MCP and Claude Code: Sentry's 0 to 1 Story
-
-Discover how leading organizations are transforming their workflows with Model Context Protocol (MCP) and Claude Code. Join…
-
-MCP Claude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)
+Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)
 
 [View more](https://claude.com/resources/webinars?page=9)[View previous](https://claude.com/resources/webinars?page=7)
 
 ## Webinar series
+
+[Webinar series 4 webinars
+
+### Guest Lecture Series: Leadership in Engineering
+
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
 Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)
-
-[Webinar series 3 webinars
-
-### Guest Lecture Series: Leadership in Engineering
-
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 6 webinars
 

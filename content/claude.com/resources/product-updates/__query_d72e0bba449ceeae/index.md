@@ -22,6 +22,20 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
+[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
+
+[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
 [Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
@@ -31,20 +45,6 @@ Claude Duet is now out of research preview and available in more than 150 countr
 Claude Duet
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
-
-[Article Dec 9, 2026
-
-### Keep agents working while they wait for tools
-
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -58,9 +58,17 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 186 resources
+Showing 12 of 188 resources
 
-[Article Oct 23, 2026
+[Article Oct 26, 2026
+
+### Expanding Claude for Nonprofits
+
+Our new Claude for Nonprofits plugin brings new skills to every verified nonprofit organization, taking on the operational work that stretches small teams across fundraising, marketing, and hiring.](https://claude.com/resources/articles/expanding-claude-for-nonprofits)[Article Oct 23, 2026
+
+### Claude Cowork and chat come together for Enterprise
+
+Claude Enterprise](https://claude.com/resources/articles/unified-claude-enterprise)[Article Oct 23, 2026
 
 ### Claude Duet safety, privacy, and security
 
@@ -110,20 +118,6 @@ Teams that run on Google Workspace can now bring Claude into their files or work
 
 Claude Enterprise](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides)[Article Oct 6, 2026
 
-### We’re expanding the Claude Startups program to help founders build](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)[Article Oct 6, 2026
-
-### Expanding the Cyber Verification Program
-
-We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.
-
-(opens in new tab)](https://www.anthropic.com/news/cyber-verification-program)[Video 2 min watch
-
-### How an Anthropic designer uses Claude Slides
-
-Make slides with Claude starting from a voice memo. Nate, a designer at Anthropic, talks through an idea on a walk and then turns it into a deck.
-
-Claude Design
-
-(opens in new tab)](https://www.youtube.com/watch?v=bVXiNb9RyyI)
+### We’re expanding the Claude Startups program to help founders build](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)
 
 [View more](https://claude.com/resources/product-updates?page=5)[View previous](https://claude.com/resources/product-updates?page=3)

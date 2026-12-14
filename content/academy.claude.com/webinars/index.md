@@ -34,15 +34,7 @@ APSM
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 14, 8:30 AM PT
-
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex 
-
-A hands-on 101 workshop on Claude Security: see how it finds and tracks vulnerabilities, then build a triage workflow you can use the next day.
-
-·Upcoming·Dec 14·8:30 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Upcoming · Dec 15, 11:00 AM PT
+[Upcoming · Dec 15, 11:00 AM PT
 
 ### How legal teams can get started with Claude 
 
@@ -62,7 +54,37 @@ LCRK
 
 ·Upcoming·Dec 17·10:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming · Jan 20, 11:00 AM PT
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming · Dec 17, 11:00 AM PT
+
+### Meet Claude Duet: Your Proactive Agent for Work 
+
+Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
+
+KAGMNZ
+
+·Upcoming·Dec 17·11:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming · Dec 17, 5:00 PM PT
+
+### Back to Individual Contributor (IC) 
+
+Ryan Law on moving from Head of Engineering at Grab back to IC, and what senior IC work looks like as AI agents reshape software.
+
+RL
+
+·Upcoming·Dec 17·5:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming · Jan 20, 3:00 PM GMT
+
+### Best Practices for Government: Expanding Claude Across Your Department 
+
+A practical path for government departments to roll out Claude Code and Claude desktop on Bedrock, Google Cloud, or Microsoft Foundry.
+
+JLAPNM
+
+·Upcoming·Jan 20·3:00 PM GMT
+
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)[Upcoming · Jan 20, 11:00 AM PT
 
 ### How Anthropic secures its agents 
 
@@ -70,7 +92,17 @@ How Anthropic stacks model safeguards, controls, and monitoring to secure agents
 
 ·Upcoming·Jan 20·11:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
+ (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Upcoming · Jan 27, 9:00 AM PT
+
+### Best Practices for Government: Cyber Defense and Incident Response with Claude 
+
+Build Claude into government security operations for malware analysis, incident triage, and faster defender investigations.
+
+MCOALF
+
+·Upcoming·Jan 27·9:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-government-cyber-defense)
 
 ## On demand
 

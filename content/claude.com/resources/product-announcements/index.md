@@ -14,6 +14,20 @@ The latest news about Claude, including new products, features, and updates.
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
+[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
+
+[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
 [Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
@@ -23,20 +37,6 @@ Claude Duet is now out of research preview and available in more than 150 countr
 Claude Duet
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
-
-[Article Dec 9, 2026
-
-### Keep agents working while they wait for tools
-
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -56,7 +56,7 @@ Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 11 of 186 resources
+Showing 11 of 188 resources
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -68,7 +68,17 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar Upc
 
 ### Unified Claude: Security and admins Q&A session
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 10, 2026
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
 
@@ -104,18 +114,6 @@ Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload
 
 Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Article Dec 2, 2026
-
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
-
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
-
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[Article Dec 2, 2026
-
-### Run Claude on premises via AWS AI Factories
-
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
-
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 [View more](https://claude.com/resources/product-updates?page=2)

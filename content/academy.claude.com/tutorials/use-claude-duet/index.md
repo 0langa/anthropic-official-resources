@@ -35,7 +35,7 @@ Claude Duet works from the context in your Claude account and the apps and tools
 
 ## 1. Set up Claude Duet[](https://academy.claude.com/tutorials/use-claude-duet)
 
-Claude Duet is included in Pro, Max, Ultra, and Team plans in [supported countries(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). On a Team plan, your admin controls whether it’s on, so ask them if you can’t open it. To get started:
+Claude Duet is included in Pro, Max, Ultra, and Team plans in [supported countries(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). On a Team plan, your admin controls whether it’s on, so ask them if you can’t open it. Some organizations can’t turn it on. To get started:
 
 1. **Get the app:** Claude Duet is a standalone app. Download it to your phone from the [Claude Duet page(opens in new tab)](https://claude.com/product/claude-duet), and sign in with the Claude account you already use. You can also use it on your computer, including on the web at [claude.ai/duet(opens in new tab)](https://claude.ai/duet).
 2. **Connect your tools:** Claude Duet can use the apps you’ve already connected in Claude. Start with your email and calendar. Then add the apps where your work is, such as Google Drive, HubSpot, QuickBooks, or Docusign. You can manage access in your Claude settings. It can do more for you once it knows your work, so start by connecting the tools it doesn’t have yet.
@@ -83,7 +83,7 @@ If you have something specific in mind, add a line to your message. You can:
 - **Put recurring work on a schedule:**
   - *“Do this every Friday afternoon.”*
 
-**Good to know:** Larger tasks, like building a financial model or a deck, require more model turns and background work. They use more of your plan’s limits than a quick request does.
+**Good to know:** Larger tasks, like building a financial model or a deck, take more steps. They use more of your plan’s limits than a quick request does.
 
 Screenshots: one phone screen shows a request to Claude Duet for a daily business-health page, and the other shows the resulting dashboard file with a chart, key numbers, and areas to check, illustrating how bigger requests come back as reviewable files.
 
@@ -96,7 +96,7 @@ Claude Duet messages you in your main thread. With notifications on, you also se
 - **A morning brief:** Each morning, it looks across your email and calendar, picks what most needs your attention, and can start the first steps, like drafting replies for you to review.
 - **Updates on your tasks:** Throughout the day, it sends updates on the work it’s doing and follows up on threads that have gone quiet.
 - **Something it noticed:** Between tasks, it checks your connected apps every few hours and messages you when something needs you.
-- **A request for your approval:** When Claude Duet checks with you before an important action, like sending an email or making a purchase, it shows you what it’s about to do and waits for your approval. If you can’t approve right away, Claude Duet finishes the rest of the task and brings the approval back to you later.
+- **A request for your approval:** When Claude Duet checks with you before an important action, like sending an email or making a purchase, it shows you what it’s about to do and waits for your approval. If you can’t approve right away, Claude Duet finishes other parts of the task and brings the approval back to you later.
 
 **Good to know:** It checks your accounts at set intervals, so something urgent can arrive between checks.
 
@@ -127,7 +127,7 @@ Diagram: A phone screen showing the message box and the Chat, Tasks, and Make ta
 
 ## 6. Pause it or delete its data[](https://academy.claude.com/tutorials/use-claude-duet)
 
-- **Take a break:** In Claude Duet’s settings (under **Account** on the web), find **Pause all scheduled tasks**. If you don’t see it, open **Turn off Claude Duet** first. Check-ins, the morning brief, and your scheduled tasks stop until you resume them. You can still message Claude Duet, work that’s already running keeps going, and one-time reminders still arrive.
+- **Take a break:** In Claude Duet’s settings (under **Account** on the web), find **Pause all scheduled tasks**. If you don’t see it, open **Turn off Claude Duet** first. Check-ins, the morning brief, and the tasks you scheduled in Claude Duet stop until you resume them. Routines in Claude projects and Claude Code keep running. You can still message Claude Duet, work that’s already running keeps going, and one-time reminders still arrive.
 - **Delete its data:** On the web or your phone, open **Turn off Claude Duet** in the same settings if you see it, then select **Delete data**. You can’t undo this, so read the confirmation first. It says what you lose and what stays. Your Claude account, the memory Claude saved to it, and most of your connectors stay, and some artifacts and files may be kept. If you use 1Password, Link, or Shop Pay, expect to connect them again. If you open Claude Duet again, it can set itself up again.
 
 ## Known limitations[](https://academy.claude.com/tutorials/use-claude-duet)

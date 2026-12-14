@@ -29,7 +29,9 @@ In this study, IDC shares:
 
 The organizations in the IDC study gave Claude Code more of the routine SDLC work and kept product direction, prioritization, compliance decisions, and other critical work with their employees. This study was written for technology, engineering, and finance leaders deciding where agentic coding fits in their organization and what to measure as they adopt it.
 
-Check out the full report, [here (opens in new tab)](http://claude.com/document/business-value-of-claude-code), and a report snapshot, [here. (opens in new tab)](http://claude.com/document/business-value-of-claude-code-snapshot)
+Fill out the form below to get the full report, or check out the [report snapshot (opens in new tab)](http://claude.com/document/business-value-of-claude-code-snapshot).
+
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 
 We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the [Claude Code analytics dashboard and its Value tab (opens in new tab)](https://support.claude.com/en/articles/12157520-claude-code-usage-analytics), [contribution metrics (opens in new tab)](https://claude.com/blog/contribution-metrics) (in beta), and, for eligible Claude Enterprise customers, [smart reports (opens in new tab)](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets).
 

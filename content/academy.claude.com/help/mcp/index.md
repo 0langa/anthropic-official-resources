@@ -12,7 +12,7 @@ Keyword search across courses, lessons, tutorials, and use cases, optionally lim
 
 ### Get a Claude Academy item `get_content`
 
-Reads one item by its Academy path or URL. Lessons, tutorials, and use cases come back in full; a course returns its summary, objectives, and ordered lesson list. A quiz or members-only lesson returns its summary, objectives, and outline — open it on the site. A page with video says how many.
+Reads one item by its Academy path or URL. Lessons, tutorials, and use cases come back in full; a course returns its summary, objectives, and ordered lesson list. A quiz or members-only lesson returns its title and a link to open it on the site. A page with video says how many.
 
 ### List Claude Academy content `list_content`
 
@@ -28,15 +28,15 @@ Content is English-language; Academy’s translated pages aren’t searched. You
 
 ### Claude on the web and desktop
 
-1. Open [Customize → Connectors(opens in new tab)](https://claude.ai/customize/connectors) and choose **Discover**.
-2. Find **Claude Academy** and click **Connect**. There is nothing to sign in to — it’s ready immediately.
-3. In a chat, open the tools menu and make sure Claude Academy is enabled.
+1. Open [Claude Academy in the connectors directory(opens in new tab)](https://claude.ai/directory/claude-academy).
+2. Connect it to Claude. There is nothing to sign in to, so it’s ready immediately.
+3. In a chat, click **+** in the message box and make sure Claude Academy is enabled. It’s listed under **Plugins** or **Connectors**, depending on your account.
 
-On Team and Enterprise plans an organization owner or admin may need to enable the connector for the organization first. If it is not in the directory yet, add it as a custom connector named “Claude Academy” with the URL `https://academy.claude.com/mcp`.
+On Team and Enterprise plans an organization owner may need to enable the connector for the organization first. If it is not in the directory yet, add it as a custom connector named “Claude Academy” with the URL `https://academy.claude.com/mcp`.
 
 ### Claude Cowork
 
-Cowork uses the same connectors as Claude on the web and desktop: connect it once under [Customize → Connectors(opens in new tab)](https://claude.ai/desktop/customize/connectors) and it is available in Cowork sessions.
+Cowork uses the same connectors as Claude on the web and desktop: connect it once with the steps above and it is available in Cowork.
 
 ### Claude Code
 
@@ -70,7 +70,7 @@ It’s a standard Streamable HTTP server. Opening [https://academy.claude.com/mc
 
 ### Claude Academy is not responding, or shows a connection error
 
-The endpoint is `https://academy.claude.com/mcp` exactly (a trailing slash is fine). Opening it in a browser should show a short JSON configuration — if that works, the server is up and the problem is on the client side: check that the connector is enabled in the chat’s tools menu or, in Claude Code, run `/mcp`. If your network blocks academy.claude.com, ask your IT team to allow it.
+The endpoint is `https://academy.claude.com/mcp` exactly (a trailing slash is fine). Opening it in a browser should show a short JSON configuration. If that works, the server is up and the problem is on the client side: check that the connector is enabled in the chat’s + menu or, in Claude Code, run `/mcp`. If your network blocks academy.claude.com, ask your IT team to allow it.
 
 ### Claude says it cannot find something that is on the site
 
@@ -78,7 +78,7 @@ Search covers English content only, and the index refreshes with each site relea
 
 ### A lesson came back as an outline only
 
-That lesson is a quiz, or is members-only on the site, so the connector carries its summary, objectives, and outline but no text. Follow the link to open it on academy.claude.com.
+That lesson is a quiz, or is members-only on the site, so the connector carries its title but no text. Follow the link to open it on academy.claude.com.
 
 ### Claude gave me text or a link instead of a card
 
@@ -86,7 +86,7 @@ Not every app can show the card. Claude usually shows it when you ask for the it
 
 ### “not\_found” or “invalid\_path” when opening a URL
 
-Reading an item uses the path of the link you give, for example `/tutorials/…`, `/courses/…`, or `/use-cases/…` on academy.claude.com, or the full URL starting with https://; a typo gives not\_found. Check the link, or search first and use a result’s URL.
+Reading an item uses the path of the link you give, for example `/tutorials/…`, `/courses/…`, or `/use-cases/…` on academy.claude.com, or the full URL starting with https://; a typo gives not\_found. Check the link, or search first and use a result’s URL. A course limited to certain organizations also gives not\_found, so open it on the site instead.
 
 ### My progress and completion badges are missing
 
@@ -102,7 +102,7 @@ Anthropic’s [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal
 
 ## Support
 
-Questions or problems with the connector: use the support messenger in the corner of any Academy page, or start with the [Claude Academy FAQ](https://academy.claude.com/help/faq). Found a mistake in a course or tutorial Claude read to you? Send us the page and the snippet through the messenger and we will route it to the content team.
+Questions or problems with the connector: [contact support](https://academy.claude.com/help/faq), or start with the [Claude Academy FAQ](https://academy.claude.com/help/faq). Found a mistake in a course or tutorial Claude read to you? Send us the page and the snippet in the support chat and we will route it to the content team.
 
 
 

@@ -24,31 +24,27 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Upcoming | Jan 27, 2027
 
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)
 
-[Video 7 min watch
+[Webinar Upcoming | Jan 20, 2027
 
-### Claude Code Review, explained
+### Best Practices for Government: Expanding Claude Across Your Department
 
-Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Code
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+[Webinar Upcoming | Dec 22, 2026
 
-[Article Dec 8, 2026
+### Scheduled tasks: hand Claude the work you repeat every week
 
-### Our PRs doubled every 45 days. Here's how code review kept up.
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 [Article Jul 16, 2026
 
@@ -62,9 +58,53 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 242 resources
+Showing 12 of 248 resources
 
-[Article Sep 22, 2026
+[Article Sep 25, 2026
+
+### Using Claude Code: Spending your effort
+
+What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/spending-your-effort/)[Article Sep 25, 2026
+
+### What a task costs on Opus 5.5
+
+The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)[Webinar On demand
+
+### Modernizing Legacy Code with Claude Code
+
+Most modernization programs stall before the new system ships. Legacy code is poorly documented, the people who wrote it have…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[Article Sep 24, 2026
+
+### Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind.
+
+Our latest Opus model is priced and trained to optimize costs for how developers code now.
+
+Claude Code Claude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
+
+### How we made claude.ai 3x faster in two weeks
+
+Inside our performance sprint: the benchmarks Claude built, the loop each Slack thread ran, and the guardrails that let us ship 3,000 changes safely.
+
+Claude apps
+
+(opens in new tab)](https://claude.dev/blog/how-we-made-claude-ai-faster/)[Article Sep 23, 2026
+
+### How to prepare for AI-driven code modernization projects
+
+How to organize AI-driven modernization projects for critical systems and regulated enterprises.
+
+Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 22, 2026
 
 ### Getting the most out of Opus 5.5 in Claude and Claude Code
 
@@ -109,44 +149,6 @@ Claude Enterprise
 
 In this guide, we share how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.
 
-Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)[Article Sep 14, 2026
-
-### How healthcare organizations use Claude Tag
-
-How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.
-
-Claude Tag](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)[Article Sep 14, 2026
-
-### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
-
-Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
-
-Claude Code Claude Enterprise 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Webinar On demand
-
-### Building Claude Commerce Agents
-
-AI is rapidly changing commerce, and consumer brands and platforms are on the move to respond. In today's webinar, Ali Shazal…
-
-Claude Platform](https://claude.com/resources/webinars/building-claude-commerce-agents)[Webinar On demand
-
-### Maximizing Value from Claude Code
-
-The same completed task can cost two very different amounts depending on how you are using Claude Code. In this session, we'll…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-maximizing-value)[Article Sep 8, 2026
-
-### Reducing cost and improving performance with Claude Platform
-
-Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
-
-Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)[Webinar On demand
-
-### Claude in Microsoft Foundry: Tool Integrations in Practice
-
-A single well-crafted prompt only gets an agent so far. This session shows how to take agents further with tool integrations…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4e017033-014c-4089-9b6c-64ff1af7005b)
+Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)
 
 [View more](https://claude.com/resources/best-practices?page=6)[View previous](https://claude.com/resources/best-practices?page=4)

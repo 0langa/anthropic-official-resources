@@ -622,7 +622,7 @@ With fetching off, you can't:
 * Send files to a connector with [file transfers](/docs/en/mcp#send-files-to-a-connector) in a local session
 * Use [the advisor tool](/docs/en/advisor#requirements), except with Claude Code v2.1.300 or later on Claude Platform on AWS or [Claude Models on Google Cloud (Anthropic managed)](/docs/en/feature-availability#availability-by-model-provider)
 * Use [MCP tasks](/docs/en/mcp#requirements-for-mcp-tasks) outside an interactive terminal session, or from a subagent
-* Use [skills from MCP servers](/docs/en/mcp#use-skills-from-mcp-servers)
+* Use [skills from MCP servers](/docs/en/mcp#use-skills-from-mcp-servers), except with Claude Code v2.1.347 or later on a cloud provider where an administrator [turned them on](/docs/en/mcp#mcp-skills-on-cloud-providers)
 * Run [`claude mcp add --web`](/docs/en/mcp#add-a-connector-from-your-terminal)
 * Have Claude read [another organization's public artifact](/docs/en/artifacts#read-an-artifact-shared-with-you)
 * Publish a design system as an artifact with `/design-sync`, unless you're on v2.1.334 or later and turned fetching off with `DISABLE_TELEMETRY`, `DO_NOT_TRACK`, or `CLAUDE_CODE_DISABLE_FEATURE_FLAGS`. In that case, check the other [`/design-sync` requirements](/docs/en/artifacts#design-sync-requirements)

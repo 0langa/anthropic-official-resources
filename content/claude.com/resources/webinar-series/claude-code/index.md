@@ -24,21 +24,21 @@ Register now
 
 Register once and we’ll send you the details for every session.
 
-**By submitting, you acknowledge the Anthropic [Privacy Policy](https://www.anthropic.com/legal/privacy).**
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 
 ## Other series
 
 More webinar series from Anthropic experts and the teams building with Claude in production.
 
-[Webinar series 2 webinars
-
-### Claude in Production: Executive Briefings
-
-Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series 3 webinars
+[Webinar series 4 webinars
 
 ### Guest Lecture Series: Leadership in Engineering
 
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 6 webinars
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)[Webinar series 2 webinars
+
+### Claude in Production: Executive Briefings
+
+Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)[Webinar series 6 webinars
 
 ### Build faster with Claude on Google Cloud
 

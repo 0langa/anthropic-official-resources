@@ -1,34 +1,34 @@
 {
-  "actionable_missing_pages": 11,
+  "actionable_missing_pages": 13,
   "actionable_population_complete": false,
-  "archived_pages": 6298,
+  "archived_pages": 6318,
   "by_host": {
     "academy.claude.com": {
       "archived_pages": 944,
       "discovered_pages": 949
     },
     "claude.com": {
-      "archived_pages": 955,
-      "discovered_pages": 968
+      "archived_pages": 964,
+      "discovered_pages": 977
     },
     "code.claude.com": {
       "archived_pages": 280,
       "discovered_pages": 282
     },
     "platform.claude.com": {
-      "archived_pages": 2590,
-      "discovered_pages": 2625
+      "archived_pages": 2597,
+      "discovered_pages": 2634
     },
     "support.claude.com": {
-      "archived_pages": 845,
-      "discovered_pages": 878
+      "archived_pages": 849,
+      "discovered_pages": 882
     },
     "www.anthropic.com": {
       "archived_pages": 684,
       "discovered_pages": 695
     }
   },
-  "discovered_pages": 6397,
+  "discovered_pages": 6419,
   "exact_website_replica": false,
   "limitations": [
     "Discovery is the union of public indexes and hyperlinks, not proof that unlinked pages do not exist.",
@@ -129,6 +129,7 @@
     "https://claude.com/resources/articles?page=6": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=7": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=8": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/articles?page=9": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?products=claude-code": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?products=claude-enterprise": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?use-cases=agents": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -139,6 +140,7 @@
     "https://claude.com/resources/best-practices?page=5": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=6": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=7": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/best-practices?page=8": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/collections/top-claude-cybersecurity-articles": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/enterprise-announcements": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/enterprise-announcements?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -299,6 +301,7 @@
     "https://claude.com/resources/perspectives?page=6": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-announcements": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/product-updates?page=10": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=3": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=4": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -315,6 +318,7 @@
     "https://claude.com/resources/videos?page=4": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/videos?page=5": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/webinars": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/webinars?page=10": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/webinars?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/webinars?page=3": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/webinars?page=4": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -727,10 +731,10 @@
     "https://www.anthropic.com/transparency/voluntary-commitments": "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html",
     "https://www.anthropic.com/webinars": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   },
-  "missing_pages": 99,
+  "missing_pages": 101,
   "page_inventory_complete": false,
-  "pages_with_content_notes": 4340,
-  "retained_partial_pages": 569,
+  "pages_with_content_notes": 4356,
+  "retained_partial_pages": 573,
   "terminal_pages": 88,
   "terminal_statuses": {
     "blocked": 27,

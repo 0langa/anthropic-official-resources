@@ -24,29 +24,27 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Upcoming | Jan 27, 2027
 
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)
 
-[Article Dec 11, 2026
+[Webinar Upcoming | Jan 20, 2027
 
-### Giving defenders the advantage in the AI transition
+### Best Practices for Government: Expanding Claude Across Your Department
 
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Video 7 min watch
+[Webinar Upcoming | Dec 22, 2026
 
-### Claude Code Review, explained
+### Scheduled tasks: hand Claude the work you repeat every week
 
-Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 [Article Jul 16, 2026
 
@@ -60,9 +58,43 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 243 resources
+Showing 12 of 248 resources
 
-[Webinar On demand
+[Article Sep 14, 2026
+
+### How healthcare organizations use Claude Tag
+
+How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.
+
+Claude Tag](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)[Article Sep 14, 2026
+
+### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
+
+Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
+
+Claude Code Claude Enterprise 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Webinar On demand
+
+### Building Claude Commerce Agents
+
+AI is rapidly changing commerce, and consumer brands and platforms are on the move to respond. In today's webinar, Ali Shazal…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47093b0c-19ae-4e10-855d-e549d6c88763)[Webinar On demand
+
+### Maximizing Value from Claude Code
+
+The same completed task can cost two very different amounts depending on how you are using Claude Code. In this session, we'll…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/5ca27c0b-2eab-45d5-bded-b18e6a2f0d7c)[Article Sep 8, 2026
+
+### Reducing cost and improving performance with Claude Platform
+
+Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
+
+Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)[Webinar On demand
 
 ### Claude in Microsoft Foundry: Tool Integrations in Practice
 
@@ -108,38 +140,6 @@ Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-impr
 
 Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.
 
-Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)[Article Aug 21, 2026
-
-### The AI-native SDLC playbook
-
-How to transform your software development lifecycle with AI—stage by stage.
-‍
-
-Claude Enterprise Claude Code 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Webinar On demand
-
-### Claude Science AMA: How to accelerate scientific discovery
-
-A scientist's work is scattered across dozens of disconnected tools, databases, and compute environments — every transition…
-
-Claude Science
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)[Article Aug 20, 2026
-
-### The Claude Code guide for startups
-
-How fast-growing startups use Claude Code to ship—five operating principles drawn from interviews with more than a dozen companies.
-
-Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[Article Aug 20, 2026
-
-### How monday.com transformed its platform into an agent-first product where humans and agents collaborate
-
-After it hit a ceiling with add-on AI features, monday rebuilt its platform around Claude. Two months and five million agent interactions later, its team shares five lessons from the transition to an agent-first product.
-
-Claude Enterprise](https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate)[Article Aug 19, 2026
-
-### Turning conversation into knowledge: how Slack builds human-agent teams
-
-A conversation with Jaime DeLanghe, Chief Product Officer at Slack.
-‍](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)
+Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)
 
 [View more](https://claude.com/resources/best-practices?page=7)[View previous](https://claude.com/resources/best-practices?page=5)

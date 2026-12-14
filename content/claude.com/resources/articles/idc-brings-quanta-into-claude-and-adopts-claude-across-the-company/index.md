@@ -47,7 +47,9 @@ IDC Quanta customers who use Claude can add the IDC Quanta connector from within
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 2, 2026
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
 
@@ -63,11 +65,7 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 21, 2026
-
-### HCLTech joins the Claude Partner Network as a Global Premier partner
-
-HCLTech will bring Claude into the solutions it provides for banks, hospitals, telecom companies, and manufacturers.](https://claude.com/resources/articles/hcltech-joins-claude-partner-network)
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
 
 ## Transform how your organization operates with Claude
 

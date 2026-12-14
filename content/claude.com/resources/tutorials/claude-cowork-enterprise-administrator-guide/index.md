@@ -145,7 +145,7 @@ See [View usage analytics for Team and Enterprise plans(opens in new tab)](https
 
 The Analytics API (Enterprise plan only) provides programmatic access to Claude Cowork usage data, aggregated per day. Claude Cowork adds the following metrics:
 
-- **Per-user daily activity:** Distinct sessions started, tool actions completed, dispatch turns (autonomous background work — Claude Cowork-exclusive), messages sent, skill invocations (total and distinct), and connector invocations (total and distinct).
+- **Per-user daily activity:** Distinct sessions started, tool actions completed, dispatch turns (from [Dispatch(opens in new tab)](https://support.claude.com/en/articles/13947068), which has been retired), messages sent, skill invocations (total and distinct), and connector invocations (total and distinct).
 - **Org-wide summaries:** Claude Cowork DAU, WAU, and MAU counts alongside existing Chat and Claude Code figures, so you can compare adoption across products.
 - **Skill and connector rankings:** Each entry now shows how many Claude Cowork sessions invoked it, so you can see which tools your Claude Cowork users actually reach for.
 

@@ -10,13 +10,15 @@ Register for the webinar
 
 Fill out the form below to watch on demand.
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/60dae224d71a10deb263a16ed9e3ddf8c5b0f014.jpg?w=128&h=128&fit=crop)
 
   Lizzie Alvarado Ford
 
-  Applied AI @ Anthropic
+  Technical Staff, Public Sector, Anthropic
 - ![](https://assets.claude.com/857375e83c28e4c7458fbbe12d458c1f15f2a049.jpg?w=128&h=128&fit=crop)
 
   Alon Krifcher

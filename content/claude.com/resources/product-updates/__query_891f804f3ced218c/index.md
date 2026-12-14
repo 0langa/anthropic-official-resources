@@ -22,6 +22,20 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
+[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
+
+[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
 [Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
@@ -31,20 +45,6 @@ Claude Duet is now out of research preview and available in more than 150 countr
 Claude Duet
 
 ![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
-
-[Article Dec 9, 2026
-
-### Keep agents working while they wait for tools
-
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -58,9 +58,19 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 186 resources
+Showing 12 of 188 resources
 
-[Article Jun 18, 2026
+[Article Jun 22, 2026
+
+### The full Claude Desktop experience on AWS, Google Cloud, and Microsoft Foundry
+
+Claude Enterprise](https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry)[Article Jun 18, 2026
+
+### Claude Code now supports artifacts
+
+Preview your in-progress work as a live, interactive web page—built from your full session context and shareable with your team.
+
+Claude Code](https://claude.com/resources/articles/artifacts-in-claude-code)[Article Jun 18, 2026
 
 ### Centrally manage authorization for MCP connectors
 
@@ -110,16 +120,6 @@ Claude Platform Claude apps](https://claude.com/resources/articles/claude-for-fo
 
 ### Introducing dynamic workflows in Claude Code
 
-Claude Code](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code)[Article May 26, 2026
-
-### Code w/ Claude London 2026: Rethinking how we build
-
-Couldn't make it to London? Keynotes and breakout sessions are now live.
-
-Claude Code Claude Platform](https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build)[Article May 21, 2026
-
-### Claude now works with more security and compliance tools
-
-Claude Enterprise Claude Platform](https://claude.com/resources/articles/compliance-api-security-partners)
+Claude Code](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code)
 
 [View more](https://claude.com/resources/product-updates?page=9)[View previous](https://claude.com/resources/product-updates?page=7)

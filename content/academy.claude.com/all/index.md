@@ -10,7 +10,7 @@ ProductAll
 
 RoleAll
 
-444 resources
+447 resources
 
 [## AI capabilities and limitations
 
@@ -754,19 +754,9 @@ ProductAll
 
 StatusAll
 
-114 webinars
+117 webinars
 
 [Upcoming
-
-## Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex 
-
-A hands-on 101 workshop on Claude Security: see how it finds and tracks vulnerabilities, then build a triage workflow you can use the next day.
-
-·Dec 14·8:30 AM PT
-
-·Upcoming·Dec 14·8:30 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Upcoming
 
 ## How legal teams can get started with Claude 
 
@@ -792,6 +782,42 @@ LCRK
 
  (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming
 
+## Meet Claude Duet: Your Proactive Agent for Work 
+
+Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
+
+KAGMNZ
+
+·Dec 17·11:00 AM PT
+
+·Upcoming·Dec 17·11:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming
+
+## Back to Individual Contributor (IC) 
+
+Ryan Law on moving from Head of Engineering at Grab back to IC, and what senior IC work looks like as AI agents reshape software.
+
+RL
+
+·Dec 17·5:00 PM PT
+
+·Upcoming·Dec 17·5:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming
+
+## Best Practices for Government: Expanding Claude Across Your Department 
+
+A practical path for government departments to roll out Claude Code and Claude desktop on Bedrock, Google Cloud, or Microsoft Foundry.
+
+JLAPNM
+
+·Jan 20·3:00 PM GMT
+
+·Upcoming·Jan 20·3:00 PM GMT
+
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)[Upcoming
+
 ## How Anthropic secures its agents 
 
 How Anthropic stacks model safeguards, controls, and monitoring to secure agents, and concrete steps to protect your own.
@@ -800,7 +826,19 @@ How Anthropic stacks model safeguards, controls, and monitoring to secure agents
 
 ·Upcoming·Jan 20·11:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Recording
+ (opens in new tab)](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Upcoming
+
+## Best Practices for Government: Cyber Defense and Incident Response with Claude 
+
+Build Claude into government security operations for malware analysis, incident triage, and faster defender investigations.
+
+MCOALF
+
+·Jan 27·9:00 AM PT
+
+·Upcoming·Jan 27·9:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-government-cyber-defense)[Recording
 
 ## Best Practices for Government: IT Modernization with Claude 
 
@@ -1000,40 +1038,4 @@ LGBL
 
 ·Recording·Oct 1
 
- (opens in new tab)](https://claude.com/resources/webinars/building-with-the-claude-5-5-family-choosing-the-right-model-and-getting-more-from-every-token)[Recording
-
-## How to control costs and show ROI for Claude Code on Google Cloud 
-
-Configure the Claude apps gateway on Google Cloud to govern Claude Code spend and access, then turn usage data into a solid ROI case.
-
-RAIN
-
-·Oct 1
-
-·Recording·Oct 1
-
- (opens in new tab)](https://claude.com/resources/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud-emea-rebroadcast)[Recording
-
-## Enterprise Transformation with Claude on AWS: Paths to Production 
-
-Walk through the paths to running Claude on AWS, from the Platform API and Bedrock to Claude Enterprise and Desktop, with live Claude Code.
-
-JAAR
-
-·Sep 30
-
-·Recording·Sep 30
-
- (opens in new tab)](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-emea-rebroadcast)[Recording
-
-## Claude in Microsoft Foundry: Tool Integrations in Practice 
-
-Build agents with Claude in Microsoft Foundry on Azure using tool search, the MCP connector, web search, web fetch, and structured outputs.
-
-AWHC
-
-·Sep 30
-
-·Recording·Sep 30
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-tool-integrations-in-practice-emea-rebroadcast)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/building-with-the-claude-5-5-family-choosing-the-right-model-and-getting-more-from-every-token)Load more

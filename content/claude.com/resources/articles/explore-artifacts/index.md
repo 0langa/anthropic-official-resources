@@ -64,7 +64,17 @@ Go to claude.ai/explore and try an artifact. On Team and Enterprise, select Expl
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
 
@@ -74,17 +84,7 @@ Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[
 
 ### Keep agents working while they wait for tools
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
-
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
-
-### Claude Tag is now generally available in Slack
-
-Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
-
-Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
 
 ## Transform how your organization operates with Claude
 

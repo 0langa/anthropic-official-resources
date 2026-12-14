@@ -3,7 +3,7 @@ Source: https://code.claude.com/docs/en/sandbox-setup
 
 Choose a sandbox mode, turn on Bash sandboxing, check that it works, and change which folders, hosts, and credentials sandboxed commands can reach.
 
-[Bash sandboxing](/docs/en/sandboxing) limits where Claude's shell commands can write and which websites and servers they can connect to. Use this page to turn it on and change those limits. Bash sandboxing [isn't a security boundary](/docs/en/sandboxing#limitations).
+[Bash sandboxing](/docs/en/sandboxing) limits where Claude's shell commands can write and which websites and servers they can connect to. Use this page to turn it on and change those limits. Bash sandboxing [isn't a security boundary](/docs/en/sandboxing).
 
 ## Prerequisites
 

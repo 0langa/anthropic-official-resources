@@ -400,7 +400,7 @@ Claude Design
 
 Turn the findings into the on-brand readout deck
 
-Open](https://claude.ai/design)
+Open](https://claude.ai/artifacts)
 
 [Next: Design spec from scattered threads](https://academy.claude.com/use-cases/design-spec-from-threads)
 

@@ -1,0 +1,142 @@
+[
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "stylesheet",
+    "url": "https://static.intercomassets.com/_next/static/css/2ecee1fadec6ae84.css"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "stylesheet",
+    "url": "https://static.intercomassets.com/_next/static/css/aca6b59773c71079.css"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "stylesheet",
+    "url": "https://static.intercomassets.com/_next/static/css/a36d49340c3b5f22.css"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "stylesheet",
+    "url": "https://static.intercomassets.com/_next/static/css/12939794ad7a996f.css"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "stylesheet",
+    "url": "https://static.intercomassets.com/_next/static/css/c3ba261aae91eb22.css"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "stylesheet",
+    "url": "https://static.intercomassets.com/_next/static/css/b116545afd082284.css"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/b263e433-6b82905720ee1de5.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/7858-99cee1b4400ab9c4.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/4625-b6a10e2949bbf863.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/9059-053d20b04d63d006.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/3665-90e0e04fe7f9dc83.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/4610-28ba988c08998ed6.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/3388.5825f4ce43ae65dd.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/webpack-685877d173646958.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/framework-d245c28d873e5003.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/main-210792784751604d.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/pages/_app-dd39e0545e017dd8.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/c9067e17-61b8db21e1915a57.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/5006-b3a11c4a2a1c7766.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/9375-d086e9fc94b23e6f.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/4125-7599a7f0e8036d6a.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/3795-5993f978f2349f2b.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/8079-f86d039600beb45f.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/5156-3a207a6845df37be.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/6761-4ec6aeb2a2cffd4a.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/chunks/pages/%5BhelpCenterIdentifier%5D/%5Blocale%5D/articles/%5BarticleSlug%5D-af258904463210dc.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/v-i5a1-Ov3YIAMi9WRhng/_buildManifest.js"
+  },
+  {
+    "reason": "optional_media_widget_or_analytics",
+    "type": "script",
+    "url": "https://static.intercomassets.com/_next/static/v-i5a1-Ov3YIAMi9WRhng/_ssgManifest.js"
+  }
+]

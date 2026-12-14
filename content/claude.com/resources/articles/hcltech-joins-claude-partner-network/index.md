@@ -29,7 +29,9 @@ To learn more about working with Anthropic partners, visit the [Claude Partner N
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 2, 2026
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
 
@@ -45,13 +47,7 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
-
-### IDC brings Quanta into Claude and adopts Claude across the company
-
-IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
-
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
 
 ## Transform how your organization operates with Claude
 

@@ -7,23 +7,23 @@ Claude runs shell commands on your computer to do things like install packages a
 
 Bash sandboxing runs Claude's shell commands in a sandbox. A sandbox is a set of limits that your operating system puts on a running program. Sandboxing is off until you [turn it on](/docs/en/sandbox-setup).
 
+> [!WARNING]
+>
+> Bash sandboxing isn't a security boundary. Anyone who can choose the commands Claude runs, for example through a malicious repository, can get around it. One way is to have Claude rerun a command outside the sandbox. To limit what Claude Code itself can reach, run it in a [container or virtual machine](/docs/en/sandbox-environments).
+
 With sandboxing on, Claude's shell commands have the following access by default:
 
 * **Writing files**: commands can write to the folder you started Claude Code in and to a temporary folder that Claude Code creates. Writes anywhere else, such as directly in your home folder, can fail.
 * **Connecting to the network**: Claude Code can ask you before a command connects to a website or server you haven't allowed, such as a package registry.
 * **Reading files**: commands can read most of your files, including many credentials. You can [deny access](/docs/en/sandbox-setup#protect-credentials) to specific files.
 
+Bash sandboxing runs on macOS, Linux, and WSL2. On Windows, run Claude Code in [WSL2](/docs/en/setup#install-in-wsl) to use it. To require sandboxing for a team, see [Require Bash sandboxing for your organization](/docs/en/sandbox-admin-config).
+
 ## When to use Bash sandboxing
 
 A command that Claude runs can inadvertently do something you didn't intend, such as deleting files in the wrong folder or downloading a script from an unfamiliar website.
 
 Bash sandboxing can catch these mistakes. With sandboxing on, such a command can fail instead of changing files outside the folder you started Claude Code in or connecting to a website you haven't allowed. The limits apply to sandboxed commands whether you approve them yourself or use [auto mode](/docs/en/permission-modes#eliminate-prompts-with-auto-mode).
-
-> [!WARNING]
->
-> Bash sandboxing isn't a security boundary. Anyone who can choose the commands Claude runs, for example through a malicious repository, can get around it. One way is to have Claude rerun a command outside the sandbox. To limit what Claude Code itself can reach, run it in a [container or virtual machine](/docs/en/sandbox-environments).
-
-Bash sandboxing runs on macOS, Linux, and WSL2. On Windows, run Claude Code in [WSL2](/docs/en/setup#install-in-wsl) to use it. To require sandboxing for a team, see [Require Bash sandboxing for your organization](/docs/en/sandbox-admin-config).
 
 ## Commands that Bash sandboxing covers
 

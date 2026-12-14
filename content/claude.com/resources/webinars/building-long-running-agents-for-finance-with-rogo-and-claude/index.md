@@ -12,6 +12,8 @@ Fill out the form below to watch on demand.
 
 By registering, you agree that Anthropic will share your details with our co-host Rogo, who may contact you about its products. You can unsubscribe from either at any time. See [Anthropic’s Privacy Policy (opens in new tab)](https://www.anthropic.com/legal/privacy) and [Rogo’s Privacy Policy (opens in new tab)](https://rogo.com/legal/privacy-policy).
 
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
+
 ## Featured speakers
 
 - ![](https://assets.claude.com/e01384fbefaa71ce763c45c7f536ba21354adaff.png?w=128&h=128&fit=crop)

@@ -30,7 +30,7 @@ In "Manually approve," Claude checks with you before it acts. What that looks li
 
 Claude creates a plan from your prompt, which you can approve before Claude starts. The plan specifies which websites you're allowing Claude to access, as well as the approach it will follow:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1796935500&amp;signature=c9b468251235752383dc524ca7f2b9766b88f5d7c344a3e2d90ff65e773cc279&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMRE%2F4eygN0ADj5oqFB9nT7AvhnCbQVpvKqY%0ASiJNOUJUyXqnD8Ivsts%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1797285600&amp;signature=f06423e9eb760f24e3b5457b4b20f7f0fe23959dfe29ba434f8cd22f484d0a07&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMVP9IexgN0ADj5oqFCSRyxiPp9gqyYyg%2Bym%0AYjgvgw8GDs8rXu6u4gE%3D%0A)
 
 Note that Claude will only use the websites listed in the plan, so you’ll need to manually approve any additional access requests.
 
@@ -66,7 +66,7 @@ Only use Skip when you completely trust every action, connector, file, app, etc.
 
 There are some websites on which Claude requires approval for every action. If you navigate to one of these sites, a **New permissions required** prompt will appear in the extension side panel, Claude Cowork, or Claude Code where Claude will ask for permission before accessing the page or taking any action.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1796935500&amp;signature=0d35df1f1edcd3a10cc4c7d827d5dfe482bd74873bfb01f9b3cdc4e3a0d3e105&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2B5iynp7A4lHPBihAXfmZrv0QT64U7SR7B5%0ASVNSbMXa%2FB%2FqdbRwkYE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1797285600&amp;signature=bd9ec2cdf597fb385e1b0816d8d9880f36ef19a27b66451ac68c0e652cf4d390&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2FygCnq7A4lHPBihAUcTVN2jnoqrxMOEVa0%0A2Gpthpw3eqUDRkMbVPk%3D%0A)
 
 ### Permission options
 

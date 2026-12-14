@@ -31,7 +31,7 @@ We spent a lot of time calibrating how often Claude Duet asks for approval. Appr
 
 For purchases, Claude Duet pays with a one-time card from a wallet like Link from Stripe, limited to that merchant and amount. You see the item and the total, and you approve the purchase in your Link app. When you pay this way, your real card number isn't shared.
 
-![chart showing approval flow](https://assets.claude.com/45eff23b993c919b077fb5c7f366c78bcfb7c06d.png)
+![a graphic showing the approval flow for Claude Duet](https://assets.claude.com/45eff23b993c919b077fb5c7f366c78bcfb7c06d.png)
 
 Figure 1. Approval flow: the approval card and the separate check sit outside the model, so nothing the agent reads can answer the card.
 
@@ -39,9 +39,9 @@ Figure 1. Approval flow: the approval card and the separate check sit outside th
 
 An agent that reads your email and sends messages for you is constantly deciding where different types of information should go. If you ask Claude Duet to send your team a weekly recap, it should include only things everyone on the team already has access to and never private details, like your performance review conversations.
 
-To address this, we built a new safety classifier that runs separately from the main model and checks whether each message Claude Duet is about to send contains potentially sensitive information. We categorize this information into two tiers:
+To address this, automated checks look for sensitive information in messages. We categorize this information into two tiers:
 
-- **Never share:** We give the most sensitive protection to information like sign-in credentials, full card and bank account numbers, and government ID numbers. Claude Duet is instructed never to share these with anyone, even if you ask.
+- **Never share:** We give the most sensitive protection to information like sign-in credentials, full card and bank account numbers, and government ID numbers. Claude Duet is designed not to see passwords you enter in its sign-in form, but it can come across this kind of information in other places, such as an email or a message you send it. It’s instructed never to share it with anyone, even if you ask.
 - **Needs consent to share:** Claude Duet will share other private information, such as health or finances, only if you’ve explicitly approved it. Your own request counts as consent, so “send a note to my dentist about my tooth pain” generally won’t need additional approval.
 
 ![A graphic that shows where your information can go with Claude Duet](https://assets.claude.com/6cf6546eabf0f7bdccd66fa93e407941f9e50947.png)
@@ -52,13 +52,13 @@ If Claude Duet is blocked for either reason, it can decide to rewrite the messag
 
 These safeguards will occasionally miss something or flag a harmless message. That’s why they work alongside the approval mechanisms above, which are designed to keep you in control of what Claude Duet sends on your behalf. We expect to continue iterating on our classifier as we learn more about how people use Claude Duet.
 
-## You have visibility into tasks and connected apps
+## You have visibility into tasks and connectors
 
-You can see what Claude Duet has done and is doing in its task list, where each task has its own page, and steer it mid-task. Claude Duet keeps your conversation history and its memory so it can carry context between tasks, until you delete your history or reset it. Deleting your account wipes everything Claude Duet has stored.
+You can see what Claude Duet has done and is doing in its task list, where each task has its own page, and steer it mid-task. Claude Duet keeps your conversation history and its memory so it can carry context between tasks, until you delete your Claude Duet data. Disconnecting an app stops new access from that moment and deletes Claude’s copy of its sign-in token. To cancel that access at the source as well, remove Claude in the service’s own settings for connected apps.
 
 ![A screengrab of what a Claude Duet task list looks like](https://assets.claude.com/2ea9a7ae6dfe5a96c7e3e0fb759df5a0703704b1.png)
 
-The apps you have connected to Claude carry over to Claude Duet, and switching an app off in one place switches it off in both. Disconnecting an app stops new access from that moment, but what Claude Duet already learned from it stays until you reset its memory, which you can do anytime from the app’s settings. Claude Duet also uses the memory from your Claude account, so details Claude remembered from your earlier chats are visible.
+The apps you have connected to Claude carry over to Claude Duet, and switching an app off in one place switches it off in both. Disconnecting an app stops new access from that moment, but what Claude Duet already learned from it stays until you delete your Claude Duet data, which you can do anytime from the app’s settings. Claude Duet also uses the memory from your Claude account, so details Claude remembered from your earlier chats are visible.
 
 ## Credentials and the browser are isolated from the model
 
@@ -115,7 +115,17 @@ We want to learn what you value in a personal agent, including the protections a
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
 
 ### Work has a new rhythm with Claude Duet
 
@@ -125,17 +135,7 @@ Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[
 
 ### Keep agents working while they wait for tools
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
-
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
 
 ## Transform how your organization operates with Claude
 
