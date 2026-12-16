@@ -16,7 +16,7 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
   Louis Claxton
 
-  Frontier Deployed Engineer, Anthropic
+  Forward Deployed Engineer, Anthropic
 - ![](https://assets.claude.com/7f689a89ca390e9da63a1e029f55ad0daf80054e.png?w=128&h=128&fit=crop)
 
   Reshmi Krishna

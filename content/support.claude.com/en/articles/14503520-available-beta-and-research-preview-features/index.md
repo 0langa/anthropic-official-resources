@@ -42,6 +42,8 @@ This table below lists the beta and research preview features currently availabl
 | **[Explore](https://support.claude.com/en/articles/18944521)**                                                                                                   | Artifacts         | Beta       |
 | **[Claude profiles](https://support.claude.com/en/articles/18519800)**                                                                                           | Artifacts         | Beta       |
 | **[Install artifacts as apps](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)**                                                   | Artifacts         | Beta       |
+| **[Widgets on Android](https://support.claude.com/en/articles/18999073)**                                                                                        | Artifacts         | Beta       |
+| **[Widgets on iPhone and iPad](https://support.claude.com/en/articles/18999074)**                                                                                | Artifacts         | Beta       |
 | **[File upload checks in inference hooks](https://support.claude.com/en/articles/16059458)**                                                                     | Enterprise admin  | Beta       |
 | **[Sensitivity labels in the Compliance API](https://platform.claude.com/docs/en/manage-claude/compliance-content-data#sensitivity-labels)**                     | Enterprise admin  | Beta       |
 | **[Sign members out through the Admin API](https://platform.claude.com/docs/en/manage-claude/user-management#sign-a-member-out-everywhere)**                     | Enterprise admin  | Beta       |

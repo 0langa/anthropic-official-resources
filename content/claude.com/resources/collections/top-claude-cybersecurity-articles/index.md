@@ -142,7 +142,9 @@ How security and technical leaders can understand and bound risk as they scale C
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)[Article Sep 1, 2026
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)[Article Sep 1, 2026
 
 ### Developing Enterprise Frontier Safeguards with our customers
 
@@ -194,7 +196,13 @@ Claude Enterprise](https://claude.com/resources/articles/preparing-your-security
 
 Build an agent that autonomously investigates IOCs by querying multiple threat intel sources, cross-referencing findings, mapping to MITRE ATT&CK, and producing structured reports for SIEM and SOAR integration.
 
-(opens in new tab)](https://platform.claude.com/cookbook/tool-use-threat-intel-enrichment-agent)
+(opens in new tab)](https://platform.claude.com/cookbook/tool-use-threat-intel-enrichment-agent)[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
 
 ## 03In the field
 

@@ -84,7 +84,7 @@ This debugging process is iterative and can be tedious. Each fix requires re-tes
 
 You can integrate AI into your responsive design workflow for immediate layout generation and systematic refactoring. Claude works in two ways depending on your needs:
 
-- ‍**[Claude.ai](http://claude.ai/redirect/claude_com.v1.11d7813e-652b-4ce0-a495-d8c136c1d87b):** Browser-based interface where you paste layout requirements and receive complete responsive HTML/CSS with proper viewport configuration and media queries. Accessible from any browser, no installation required. Good for learning responsive patterns and generating boilerplate.[**‍**](https://claude.com/product/claude-code)
+- ‍**[Claude.ai](http://claude.ai/redirect/claude_com.v1.4dfb219d-2784-458c-b6d3-1e3cc559fb43):** Browser-based interface where you paste layout requirements and receive complete responsive HTML/CSS with proper viewport configuration and media queries. Accessible from any browser, no installation required. Good for learning responsive patterns and generating boilerplate.[**‍**](https://claude.com/product/claude-code)
 - **[Claude Code](https://claude.com/product/claude-code):** Command-line tool that analyzes existing stylesheets across your codebase, identifies viewport-specific issues, and implements fixes directly in your files. Requires npm installation and API access. Built for refactoring responsive layouts in large codebases.
 
 ### **Start with Claude.ai**
@@ -208,7 +208,7 @@ Finally, Claude Code generates a comprehensive Playwright test suite that valida
 
 ## ‍**Get started**
 
-**Quick prototyping:** Visit [**Claude.ai**](https://claude.ai/redirect/claude_com.v1.11d7813e-652b-4ce0-a495-d8c136c1d87b) to generate responsive layouts and learn design patterns without any setup. Describe your layout requirements—like a three-column card grid that stacks on mobile—and receive complete HTML and CSS with proper viewport configuration and media queries. It's ideal for understanding responsive techniques and creating boilerplate code you can adapt to your projects.
+**Quick prototyping:** Visit [**Claude.ai**](https://claude.ai/redirect/claude_com.v1.4dfb219d-2784-458c-b6d3-1e3cc559fb43) to generate responsive layouts and learn design patterns without any setup. Describe your layout requirements—like a three-column card grid that stacks on mobile—and receive complete HTML and CSS with proper viewport configuration and media queries. It's ideal for understanding responsive techniques and creating boilerplate code you can adapt to your projects.
 
 **Codebase refactoring:** When responsive issues span multiple stylesheets or affect your entire application, install [**Claude Code**](https://claude.com/product/claude-code) to systematically analyze and fix layout problems across your project:
 
@@ -244,7 +244,13 @@ Start by auditing your breakpoints to ensure they align with your content needs 
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 11, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
 
 ### Giving defenders the advantage in the AI transition
 
@@ -266,13 +272,7 @@ Common harness anti-patterns that hobble frontier models, and two commands in th
 
 Claude Platform Claude Code
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
-
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Transform how your organization operates with Claude
 

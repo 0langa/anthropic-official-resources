@@ -19,10 +19,17 @@ We build the foundation for understanding AI’s economic impact. The Anthropic 
 
 The speed of AI development means the stakes are unusually high. We need reliable data to inform the decisions that workers, employers, and policymakers make about the future. Our research provides evidence to address uncertainty and help society navigate this transition.
 
+- [![Anthropic Economic Index report: Undercurrents](https://assets.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/economic-index-december-2026-report)
 - [![Working with AI](https://assets.claude.com/e5ae04d4082be467dedfa891c3d38fd352904771.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/working-with-ai)
 - [![AI for scientific discovery: How researchers use Claude](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/how-researchers-use-claude)
 - [![Working at the frontier shapes expectations for the future](https://assets.claude.com/73214b2cdec72a18b4015fceed9f66fc4703c2cd.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/expectations-for-the-future)
 - [![Scenarios for our economic future](https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/institute/econ-scenarios)
+
+[Economics](https://www.anthropic.com/research/team/economics)
+
+Dec 15, 2026[## Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
@@ -54,17 +61,25 @@ Anthropic’s Economics team is sharing a new model of how AI may affect economi
 
 /
 
-04
+05
 
 ## Reports
 
 ReportsWorking Papers
 
-30
+32
 
 REPORTS
 
 Most recentGrid view
+
+Dec 15, 2026![](https://assets.claude.com/1ea8b007b3f5b91edbc6e65cdf46192563c560b4.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)
+
+Dec 15, 2026![](https://assets.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 
 Dec 10, 2026![Collage of a black line looping across green and blue graph paper into the sky above snowcapped mountains.](https://assets.claude.com/41383b943ff7720f7ffbb7b030c313d4613de764.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -154,14 +169,6 @@ Jan 15, 2026![](https://assets.claude.com/d4a9c63ef5776bd29142df36a1c755d2eef56d
 
 ### [Anthropic Economic Index report: Economic primitives](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)
 
-Jan 15, 2026![](https://assets.claude.com/d730406ab8d93c3a3289a4398d1e9c44c52e12ce.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Anthropic Economic Index: New building blocks for understanding AI use](https://www.anthropic.com/research/economic-index-primitives)
-
-Nov 25, 2025![](https://assets.claude.com/66de806f4e7bc7cb975a2e7c096d0a51afc866d2.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Estimating AI productivity gains from Claude conversations](https://www.anthropic.com/research/estimating-productivity-gains)
-
 See more
 
 ## Explore work from other teams
@@ -204,7 +211,7 @@ Explores how AI can increase the pace of scientific progress through both resear
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-30 posts
+32 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -246,6 +253,6 @@ Explores how AI can increase the pace of scientific progress through both resear
 
 [### Economics](https://www.anthropic.com/research/team/economics)
 
-30 posts
+32 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.

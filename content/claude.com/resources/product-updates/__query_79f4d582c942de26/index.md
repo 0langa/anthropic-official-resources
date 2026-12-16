@@ -10,6 +10,12 @@ The latest news about Claude, including new products, features, and updates.
 
 [Webinar Upcoming | Dec 17, 2026
 
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
+
+[Webinar Upcoming | Dec 17, 2026
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
@@ -22,45 +28,53 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
 
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+[Article Dec 15, 2026
 
-[Article Dec 9, 2026
+### Bringing Salesforce into Claude
 
-### Keep agents working while they wait for tools
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 [Webinar Upcoming | Dec 17, 2026
 
-### Meet Claude Duet: Your Proactive Agent for Work
+### Claude Rearview Roadmap Review: December 2026
 
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
-
-Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
+Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
 
 Advanced filters
 
-Showing 12 of 186 resources
+Showing 12 of 190 resources
 
-[Article May 19, 2026
+[Article Jun 8, 2026
+
+### Building intelligent apps for Apple platforms with Claude in the Foundation Models framework
+
+Claude Platform Claude apps](https://claude.com/resources/articles/claude-for-foundation-models)[Article May 28, 2026
+
+### Introducing dynamic workflows in Claude Code
+
+Claude Code](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code)[Article May 26, 2026
+
+### Code w/ Claude London 2026: Rethinking how we build
+
+Couldn't make it to London? Keynotes and breakout sessions are now live.
+
+Claude Code Claude Platform](https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build)[Article May 21, 2026
+
+### Claude now works with more security and compliance tools
+
+Claude Enterprise Claude Platform](https://claude.com/resources/articles/compliance-api-security-partners)[Article May 19, 2026
 
 ### New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration
 
@@ -99,24 +113,6 @@ Claude Enterprise](https://claude.com/resources/articles/collaborate-with-claude
 Claude Security is now in public beta for Claude Enterprise customers. Scan code for vulnerabilities and generate proposed fixes with Opus 4.7, on the Claude Platform, or through technology and services partners building with Claude.
 ‍
 
-Claude Security](https://claude.com/resources/articles/claude-security-public-beta)[Article Apr 29, 2026
-
-### Claude API skill now in CodeRabbit, JetBrains, Resolve AI, and Warp
-
-Claude Enterprise Claude Code](https://claude.com/resources/articles/claude-api-skill)[Article Apr 23, 2026
-
-### Built-in memory for Claude Managed Agents
-
-Claude Platform](https://claude.com/resources/articles/claude-managed-agents-memory)[Article Apr 23, 2026
-
-### New connectors in Claude for everyday life
-
-Claude apps](https://claude.com/resources/articles/connectors-for-everyday-life)[Article Apr 20, 2026
-
-### Meet the winners of our Built with Opus 4.6 Claude Code hackathon
-
-From a cardiologist to an electronic musician, get to the know the winners of our Built with Opus 4.6 hackathon.
-
-Claude Code](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon)
+Claude Security](https://claude.com/resources/articles/claude-security-public-beta)
 
 [View more](https://claude.com/resources/product-updates?page=10)[View previous](https://claude.com/resources/product-updates?page=8)

@@ -1,4 +1,4 @@
-Dec 15, 2026 — 11:00 – 11:45 AM PT
+On demand
 
 # How legal teams can get started with Claude
 
@@ -6,7 +6,7 @@ In 45 minutes, Robert Mahari will show you how Claude supports legal work, from 
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

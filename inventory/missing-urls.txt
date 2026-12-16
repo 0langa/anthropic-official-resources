@@ -10,9 +10,9 @@ https://claude.com/blog/prompt-engineering-best-practices
 https://claude.com/resources/articles/docx-js.md
 https://claude.com/resources/articles/ooxml.md
 https://claude.com/resources/articles/seeing-like-an-agent
-https://claude.com/resources/articles?page=11
-https://claude.com/resources/best-practices?page=10
-https://claude.com/resources/product-updates?page=12
+https://claude.com/resources/articles?page=12
+https://claude.com/resources/best-practices?page=11
+https://claude.com/resources/product-updates?page=13
 https://claude.com/resources/tutorials/getting-started-with-claude-science
 https://claude.com/resources/tutorials/using-research-and-google-workspace
 https://code.claude.com/docs/en/examples
@@ -34,11 +34,6 @@ https://platform.claude.com/docs/en/agents-and-tools/agent-skills/reference/fina
 https://platform.claude.com/docs/en/agents-and-tools/agent-skills/reference/marketing
 https://platform.claude.com/docs/en/agents-and-tools/agent-skills/reference/product
 https://platform.claude.com/docs/en/agents-and-tools/agent-skills/reference/sales
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/retrieve
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/values/create
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/values/list
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/projects/tags/retrieve
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/projects/tags/update
 https://platform.claude.com/docs/en/api/sessions-retrieve
 https://platform.claude.com/docs/en/build-with-claude/err
 https://platform.claude.com/docs/en/build-with-claude/watermark-detection
@@ -70,7 +65,6 @@ https://support.claude.com/en/articles/13892150-work-across-excel-powerpoint-and
 https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps
 https://support.claude.com/en/articles/13945233-use-claude-for-microsoft-365-with-third-party-platforms
 https://support.claude.com/en/articles/13945233-use-claude-in-excel-and-powerpoint-with-an-llm-gateway
-https://support.claude.com/en/articles/14290952-mcp-tunnels
 https://support.claude.com/en/articles/14465370-use-claude-for-word
 https://support.claude.com/en/articles/14479591-use-dictation-in-office-agents
 https://support.claude.com/en/articles/14855664-use-claude-for-outlook
@@ -89,6 +83,7 @@ https://www.anthropic.com/engineering/building-effective-mcp-servers
 https://www.anthropic.com/engineering/prompt-engineering-overview
 https://www.anthropic.com/news/claude-for-powerpoint
 https://www.anthropic.com/news/max-plan
+https://www.anthropic.com/news/model-hardware-standard-arm
 https://www.anthropic.com/news/project-glasswing
 https://www.anthropic.com/research/2
 https://www.anthropic.com/research/anthropic.com/research/anthropic-economic-index-january-2026-report

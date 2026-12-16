@@ -2,8 +2,6 @@
 
 Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
 
-- Category [Product updates](https://claude.com/resources/product-updates)
-- Product Claude Ship
 - Date November 23, 2026
 - Reading time 6 min
 - ShareCopy link
@@ -54,7 +52,7 @@ Teams set the pace. They can start with one repository, choose a review level an
 
 ### How the Claude Code team ships
 
-We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback. For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with [Claude Tag](https://claude.com/product/tag), have it open a PR, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
+We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback. For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with Claude Tag, have it open a PR, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
 
 Recently, a customer was confused because our Analytics API documentation implied an Admin key could pull Pro and Team usage. The PM asked Claude Tag whether a fix was in flight, and it opened one. Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and the fix merged that same evening.
 
@@ -94,27 +92,25 @@ Learn more in [documentation](https://code.claude.com/docs/en/claude-ship).
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
 
-### Keep agents working while they wait for tools
+### Bringing Salesforce into Claude
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-### Find and build on artifacts your coworkers share
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+### Introducing a model router for Claude Enterprise
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
 
 ## Transform how your organization operates with Claude
 

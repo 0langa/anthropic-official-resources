@@ -76,7 +76,17 @@ Build MCP servers and clients from scratch with the Python SDK, covering the thr
 
 [View all webinars](https://academy.claude.com/all)
 
-[Upcoming · Jan 20, 11:00 AM PT
+[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Upcoming · Jan 20, 11:00 AM PT
 
 ### How Anthropic secures its agents 
 
@@ -94,17 +104,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 12
-
-### Claude in Microsoft Foundry: control the cost, prove the value 
-
-Lower the cost of your Claude workloads in Microsoft Foundry, keep spend visible with gateways and controls, and prove ROI.
-
-AWASAV
-
-·Recording·Nov 12
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 

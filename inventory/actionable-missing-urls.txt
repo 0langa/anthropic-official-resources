@@ -1,9 +1,4 @@
-https://claude.com/resources/articles?page=11
-https://claude.com/resources/best-practices?page=10
-https://claude.com/resources/product-updates?page=12
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/retrieve
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/values/create
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/values/list
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/projects/tags/retrieve
-https://platform.claude.com/docs/en/api/http/beta/organization/apps/projects/tags/update
-https://support.claude.com/en/articles/14290952-mcp-tunnels
+https://claude.com/resources/articles?page=12
+https://claude.com/resources/best-practices?page=11
+https://claude.com/resources/product-updates?page=13
+https://www.anthropic.com/news/model-hardware-standard-arm

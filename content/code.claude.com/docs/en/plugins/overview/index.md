@@ -95,7 +95,7 @@ Through [managed settings](/docs/en/settings#settings-files), an organization ca
 
 ## Understand install scopes
 
-When you install a plugin, you pick a scope, and the scope decides who the plugin is enabled for:
+A plugin's install scope decides who the plugin is enabled for:
 
 * **User scope**: enabled for you in every project on this computer
 * **Project scope**: enabled for everyone who works in this repository, through the committed `.claude/settings.json`. Each collaborator still [installs it on their own machine](/docs/en/plugins/loading#enabled-in-project-settings-but-not-installed)

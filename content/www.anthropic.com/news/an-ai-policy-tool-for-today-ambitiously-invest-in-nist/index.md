@@ -19,9 +19,9 @@ Related articles
 
 - Policy
 
-  Jul 7, 2025
+  Dec 15, 2026
 
-  [The need for transparency in Frontier AI](https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai)
+  [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 
 [View more](https://www.anthropic.com/search?topic=government-capacity)
 

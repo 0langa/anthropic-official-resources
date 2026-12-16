@@ -28,7 +28,7 @@ But when Schmidt was using the model on his own engineering workflows and person
 
 "I don't feel like I have to bootstrap Claude Fable 5 to understand the world I exist in and the problem I'm trying to solve," Schmidt says. "The model just has a sense of it out-of-the-box."
 
-### **Reasoning about the entire mission**
+## **Reasoning about the entire mission**
 
 When Schmidt's team runs a new model through CursorBench, the right answer is table stakes. What they're scoring is whether the model understood what it was being asked.
 
@@ -54,7 +54,7 @@ He re-ran the experiment with the same blank-slate prompt, this time using Claud
 
 Cursor runs all models through CursorBench, their internal benchmark for evaluating models on tasks that simulate real developer work.
 
-### **When to reach for the global optimum**
+## **When to reach for the global optimum**
 
 Schmidt has settled on a simple rule for when to use Claude Fable 5 over cheaper, less intelligent models.
 
@@ -72,7 +72,7 @@ To balance cost and performance, his team pairs Claude Fable 5 with faster, ligh
 
 Nate Schmidt tests new models across various evaluations, including putting it through the paces in a space-flight simulator.
 
-### **What's next**
+## **What's next**
 
 Despite putting the model through its paces on CursorBench and sending it to the moon, Schmidt is still looking for Claude Fable 5’s limits. Next, he wants to see how long the model can manage a back-end system unattended; days-to-weeks runs are his next experiment. Inside Cursor, the team is using the model to hunt performance bottlenecks and user pain points proactively rather than waiting for reports, and to build the more sophisticated, closer-to-reality eval environments that will measure whatever comes next.
 
@@ -84,7 +84,13 @@ Despite putting the model through its paces on CursorBench and sending it to the
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 11, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
 
 ### Giving defenders the advantage in the AI transition
 
@@ -106,13 +112,7 @@ Common harness anti-patterns that hobble frontier models, and two commands in th
 
 Claude Platform Claude Code
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
-
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Transform how your organization operates with Claude
 

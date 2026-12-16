@@ -8,6 +8,18 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+
+[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
 [Article Dec 9, 2026
 
 ### Find and build on artifacts your coworkers share
@@ -30,31 +42,11 @@ Now you can brainstorm on whiteboards, build sheets, and share data directly in 
 
 Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
 
-[Article Oct 22, 2026
+[Article Dec 14, 2026
 
-### Building agents: When to fold subagents into your main agent loop
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
 
-When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
-
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)
-
-[Article Oct 21, 2026
-
-### Introducing Claude Duet
-
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
-
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
-
-Featured resource 1 of 5: Find and build on artifacts your coworkers share
+Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
 
 Advanced filters(1)
 

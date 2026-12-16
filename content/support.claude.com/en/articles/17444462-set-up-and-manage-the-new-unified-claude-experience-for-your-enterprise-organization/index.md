@@ -44,7 +44,9 @@ Earlier cloud tasks don't need **Cowork** or **Cowork in the cloud**. They keep 
 | Cowork only, or Cowork and Cowork in the cloud | Turn on the Chat capability, then turn on **Chat and Cowork unified**. Make sure **Cloud code execution and file creation** is on.                                   |
 | Chat and Cowork                                | Make sure **Cloud code execution and file creation** is on, then turn on **Chat and Cowork unified**.                                                                |
 
-The new unified Claude experience isn't available yet for organizations that use zero data retention (ZDR) or the HIPAA-ready configuration. See **[Current limitations](#h_8b973139dd)** below.
+Enterprise organizations using the HIPAA-ready configuration can use the new unified Claude experience once their Primary Owner applies the unified HIPAA configuration and an Owner turns on **Chat and Cowork unified**. See **[Unified Claude Coverage for HIPAA customers](https://support.claude.com/en/articles/17318731)**.
+
+The new unified Claude experience isn't available yet for organizations that use zero data retention (ZDR). See **[Current limitations](#h_8b973139dd)** below.
 
 ---
 
@@ -205,11 +207,11 @@ The new unified Claude experience gets its own line in your reports. When a memb
 
 **A page of its own.** Admins who can view analytics will find a Chat and Cowork unified page under Apps. It shows daily active users.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719814921/59cd7abb6c99192d741223dd2016/f2fadd45-8cb0-49db-a9a2-c8f367f29c91?expires=1797107400&amp;signature=1b8ed762de7db93d5d4bc97113a6c0a7506b0aea34f115db8af86d220575674e&amp;req=dicmH8F%2FmYhdWPMW1HO4zdLa5QhpYKmEf83E7E4Kt4UYDLM5%2F42UiI2dMG5e%0Altkmy1PI9CuJ%2Bz%2FLV8A%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719814921/59cd7abb6c99192d741223dd2016/f2fadd45-8cb0-49db-a9a2-c8f367f29c91?expires=1797487200&amp;signature=ab90446cb4e8d10708b210224c47bd3c2ed5de44b2ca32cd8b3bb4bef3f44266&amp;req=dicmH8F%2FmYhdWPMW3nq%2BgbJHOpVrmtPTHrqgL%2F%2BcHiMK2nS1JGUQMdkpjL8h%0A1CMWGtZmxX9UDvoyvfjOjdtErac%3D%0A)
 
 **Across the dashboard.** You can pick "Chat and Cowork unified" in the Active users, Active members, Total spend, and Spend by model charts. The See all members table on the Overview page has a "Messages in Chat and Cowork unified" column. The Top connectors and Top skills cards don't include it yet.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719816289/17e3ba22d470c32e8df9b3c20251/385c6be9-7019-451d-85f8-025a6e12a34c?expires=1797107400&amp;signature=5b537e8c47c36d175c96f497fd8a9c8e2910b31a402c9ee365eaaae11f1cfa22&amp;req=dicmH8F%2Fm4NXUPMW1HO4zRXO8AgQQIK9JG9o4WcdeVBk4LjdkBUsvWkEVZnC%0AFgvvmo5PcDAGuA2SfmI%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2719816289/17e3ba22d470c32e8df9b3c20251/385c6be9-7019-451d-85f8-025a6e12a34c?expires=1797487200&amp;signature=ad56962e072455ab3a74c8778266710dfa57dba4c18840f3302e087103d20888&amp;req=dicmH8F%2Fm4NXUPMW3nq%2BgTeAtlvnJ6S%2BbeDv3uEHtAUTw%2BekqBX3GyeS15gI%0ADPKkDoDqcVIB%2F53jJy4CF3dOP4g%3D%0A)
 
 **Who sees it.** The page appears for every organization that can turn on the new unified Claude experience, whether or not it is on yet.
 
@@ -243,6 +245,6 @@ When on, org members can use only Sonnet and Haiku models in the new unified Cla
 
 ## Current limitations
 
-1. **ZDR and HIPAA.** The new unified Claude experience isn't available to organizations with zero data retention or the HIPAA-ready configuration. These organizations keep using chat and Cowork as they do today, and admins can't turn on Chat and Cowork unified. HIPAA support is expected after general availability.
+1. **ZDR.** The new unified Claude experience isn't available to organizations with zero data retention. These organizations keep using chat and Cowork as they do today, and admins can't turn on **Chat and Cowork unified**.
 
 2. **CMEK.** If your organization uses customer-managed encryption keys (CMEK), the new unified Claude experience is off until an Owner or Primary Owner turns it on. Some features are off or work differently. Learn more in **[What CMEK covers on Claude Enterprise](https://platform.claude.com/docs/en/manage-claude/cmek-coverage-claude-enterprise)**.

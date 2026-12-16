@@ -16,13 +16,13 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -40,7 +40,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -54,9 +56,21 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 128 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Building with Claude Code: Inside Notion's AI development workflow
+
+This webinar showcases Notion's partnership with Anthropic in shaping the future of AI-assisted development. We'll explore three…
+
+Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)[Webinar On demand
+
+### Building with MCP and Claude Code: Sentry's 0 to 1 Story
+
+Discover how leading organizations are transforming their workflows with Model Context Protocol (MCP) and Claude Code. Join…
+
+MCP Claude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[Webinar On demand
 
 ### Building with Claude in Europe: Agent Fundamentals
 
@@ -116,35 +130,23 @@ Claude Platform](https://claude.com/resources/webinars/production-ready-use-case
 
 Explore how to build and connect AI agents that collaborate together to create high-performing, multi-agent systems. This…
 
-MCP Claude Platform](https://claude.com/resources/webinars/deploying-multi-agent-systems-using-mcp-and-a2a-with-claude-on-vertex-ai)[Webinar On demand
-
-### Claude Code in Financial Services: From Analyzing Data to Modernizing Legacy Systems
-
-Join Anthropic's technical leaders and our internal finance team for an exclusive deep dive into how Claude Code transforms…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-financial-services)[Webinar On demand
-
-### How Anthropic and Asana transform work at scale with AI agents
-
-Discover how to transform work with Claude-powered AI agents at scale. Tony Chang, AI Studio Product Lead at Asana, will share…
-
-Claude Platform](https://claude.com/resources/webinars/how-anthropic-and-asana-transform-work-at-scale-with-ai-agents)
+MCP Claude Platform](https://claude.com/resources/webinars/deploying-multi-agent-systems-using-mcp-and-a2a-with-claude-on-vertex-ai)
 
 [View more](https://claude.com/resources/webinars?page=10)[View previous](https://claude.com/resources/webinars?page=8)
 
 ## Webinar series
+
+[Webinar series 4 webinars
+
+### Guest Lecture Series: Leadership in Engineering
+
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
 Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)
-
-[Webinar series 3 webinars
-
-### Guest Lecture Series: Leadership in Engineering
-
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 6 webinars
 

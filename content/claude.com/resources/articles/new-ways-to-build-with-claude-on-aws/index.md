@@ -49,7 +49,15 @@ To get started, contact your AWS or Anthropic account team.
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Nov 12, 2026
+[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Nov 12, 2026
 
 ### J. Crew brings its signature approach to styling to life with Claude
 
@@ -59,17 +67,7 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
-
-### IDC brings Quanta into Claude and adopts Claude across the company
-
-IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
-
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 21, 2026
-
-### HCLTech joins the Claude Partner Network as a Global Premier partner
-
-HCLTech will bring Claude into the solutions it provides for banks, hospitals, telecom companies, and manufacturers.](https://claude.com/resources/articles/hcltech-joins-claude-partner-network)
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
 
 ## Transform how your organization operates with Claude
 

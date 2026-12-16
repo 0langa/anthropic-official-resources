@@ -8,6 +8,18 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+
+[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
 [Article Dec 9, 2026
 
 ### Find and build on artifacts your coworkers share
@@ -30,37 +42,57 @@ Now you can brainstorm on whiteboards, build sheets, and share data directly in 
 
 Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
 
-[Article Oct 22, 2026
+[Article Dec 14, 2026
 
-### Building agents: When to fold subagents into your main agent loop
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
 
-When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
-
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)
-
-[Article Oct 21, 2026
-
-### Introducing Claude Duet
-
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
-
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
-
-Featured resource 1 of 5: Find and build on artifacts your coworkers share
+Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
 
 Advanced filters
 
-Showing 12 of 350 resources
+Showing 12 of 355 resources
 
-[Article Dec 7, 2026
+[Article Dec 9, 2026
+
+### The political economy of multi-agent governance
+
+Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/multi-agent-governance)[Article Dec 8, 2026
+
+### Claude Tag is now generally available in Slack
+
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
+
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
+
+### Workload Authorization Grant: an open standard for secure agent access
+
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
 ### How Anthropic's engineers turn ideas into AI agents
 
@@ -98,40 +130,6 @@ Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agen
 
 Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
 
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[Article Nov 30, 2026
-
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)[Article Nov 30, 2026
-
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)[Article Nov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[Article Nov 24, 2026
-
-### Turn artifacts into Mac and Windows apps
-
-Open the artifacts you use every day like any other app, and let them do more on your computer
-
-Claude apps](https://claude.com/resources/articles/install-as-app)[Article Nov 24, 2026
-
-### MCP servers can now ship skills, run tasks, and more with Claude
-
-Claude apps Claude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[Article Nov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
 
 [View more](https://claude.com/resources/articles?page=3)[View previous](https://claude.com/resources/articles)

@@ -21,11 +21,11 @@ Topics
 
 Related articles
 
-- Announcements
+- Physical AI
 
-  Dec 9, 2025
+  Aug 27, 2026
 
-  [Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+  [QuEra Computing: Using MHS in quantum laser stabilization](https://www.anthropic.com/physical-ai/quera-computing)
 
 [View more](https://www.anthropic.com/search?topic=agents)
 

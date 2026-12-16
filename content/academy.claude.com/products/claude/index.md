@@ -111,37 +111,37 @@ Turn sales losses and competitive data into ready-to-use battlecards with winnin
 
 [View all webinars](https://academy.claude.com/all)
 
-[Upcoming · Dec 15, 11:00 AM PT
+[Upcoming · Dec 17, 1:00 PM PT
 
-### How legal teams can get started with Claude 
+### Claude Rearview Roadmap Review: December 2026 
 
-See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
-
-RM
-
-·Upcoming·Dec 15·11:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Recording · Dec 8
-
-### Best Practices for Government: IT Modernization with Claude 
-
-A government tech leader shares how to securely modernize legacy systems with Claude, where to start, and how to stay in control.
-
-CTCCMC
-
-·Recording·Dec 8
-
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Recording · Nov 19
-
-### Claude Rearview Roadmap Review: November 2026 
-
-A live look back at what shipped across Claude chat, Cowork, Claude Code and the Platform, what it means for your admins and users, plus a demo and Q&A.
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
 
 SS
 
-·Recording·Nov 19
+·Upcoming·Dec 17·1:00 PM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Upcoming · Dec 18, 10:00 AM PT
+
+### Connectors: put Claude to work in the tools you use every day 
+
+See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
+
+CHEA
+
+·Upcoming·Dec 18·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Upcoming · Dec 22, 10:00 AM PT
+
+### Scheduled tasks: hand Claude the work you repeat every week 
+
+See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
+
+CHEA
+
+·Upcoming·Dec 22·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 ## Browse it all
 

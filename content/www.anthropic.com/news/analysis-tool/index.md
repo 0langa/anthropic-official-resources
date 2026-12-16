@@ -42,7 +42,19 @@ You can turn on the analysis tool [feature preview](https://claude.ai/new?fp=1) 
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 14, 2026
+[Article Dec 15, 2026
+
+### Making Claude Science easier to use and share
+
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
+
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
 
 ### Introducing a model router for Claude Enterprise
 
@@ -52,17 +64,7 @@ Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-
 
 You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
 
-Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
-
-### Work has a new rhythm with Claude Duet
-
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
-
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
-
-### Keep agents working while they wait for tools
-
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
+Claude apps](https://claude.com/resources/articles/make-widgets)
 
 ## Transform how your organization operates with Claude
 

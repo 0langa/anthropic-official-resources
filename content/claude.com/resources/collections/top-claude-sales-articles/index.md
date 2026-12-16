@@ -8,7 +8,7 @@ In this guide, we share how revenue leaders can roll out Claude across a sales o
 
 [Read more](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)
 
-[Article Sep 15, 2026
+[Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
 

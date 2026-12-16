@@ -10,6 +10,12 @@ The latest news about Claude, including new products, features, and updates.
 
 [Webinar Upcoming | Dec 17, 2026
 
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
+
+[Webinar Upcoming | Dec 17, 2026
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
@@ -22,45 +28,59 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
 
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+[Article Dec 15, 2026
 
-[Article Dec 9, 2026
+### Bringing Salesforce into Claude
 
-### Keep agents working while they wait for tools
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 [Webinar Upcoming | Dec 17, 2026
 
-### Meet Claude Duet: Your Proactive Agent for Work
+### Claude Rearview Roadmap Review: December 2026
 
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
-
-Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
+Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
 
 Advanced filters
 
-Showing 12 of 186 resources
+Showing 12 of 190 resources
 
-[Article Nov 10, 2026
+[Article Nov 17, 2026
+
+### Linked billing on the Claude Platform
+
+Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-platform)[Article Nov 12, 2026
+
+### Operate Claude Managed Agents inside your security perimeter
+
+Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.
+
+Claude Platform Claude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)[Article Nov 12, 2026
+
+### Introducing Claude for Manufacturing
+
+A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.](https://claude.com/resources/articles/claude-for-manufacturing)[Article Nov 12, 2026
+
+### Introducing Claude Meetings
+
+Add Claude to your video call and get the work started while you talk](https://claude.com/resources/articles/claude-meetings)[Article Nov 10, 2026
+
+### Your apps can now open in Claude, and Claude can work in them
+
+Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
+
+Claude apps MCP](https://claude.com/resources/articles/interactive-connectors-full-tool)[Article Nov 10, 2026
 
 ### More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors
 
@@ -96,30 +116,6 @@ Claude Enterprise Claude apps](https://claude.com/resources/articles/claude-ente
 
 New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.
 
-Claude Platform](https://claude.com/resources/articles/message-threads)[Article Oct 28, 2026
-
-### Smart reports, surveys, and pooled group budgets for Claude Enterprise
-
-In many organizations, members have identified the unique work that Claude can unlock. The next step is expanding that work to every team.
-
-Claude Enterprise](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets)[Article Oct 28, 2026
-
-### Introducing artifacts for legal work
-
-Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.
-
-Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)[Article Oct 27, 2026
-
-### Claude for Financial Advisors
-
-Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.](https://claude.com/resources/articles/claude-for-financial-advisors)[Article Oct 26, 2026
-
-### Expanding Claude for Nonprofits
-
-Our new Claude for Nonprofits plugin brings new skills to every verified nonprofit organization, taking on the operational work that stretches small teams across fundraising, marketing, and hiring.](https://claude.com/resources/articles/expanding-claude-for-nonprofits)[Article Oct 23, 2026
-
-### Claude Cowork and chat come together for Enterprise
-
-Claude Enterprise](https://claude.com/resources/articles/unified-claude-enterprise)
+Claude Platform](https://claude.com/resources/articles/message-threads)
 
 [View more](https://claude.com/resources/product-updates?page=4)[View previous](https://claude.com/resources/product-updates?page=2)

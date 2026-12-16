@@ -16,13 +16,13 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -40,7 +40,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -54,9 +56,25 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 131 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Claude on Google Cloud: Monitoring and Securing Agents at Scale
+
+Autonomous agents can now take actions across systems, make decisions without manual human review, and operate at scale. That…
+
+Claude Agent SDK
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)[Webinar On demand
+
+### Claude Corps: How to Become a Host Organization
+
+Many nonprofits want to do more with AI, but not all have the resources or support to realize its benefits on their own. Claude…
+
+Claude for Nonprofits
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecdf6d50-231a-4874-9294-d9b40a5a1160)[Webinar On demand
 
 ### Cowork Workshop: Foundations
 
@@ -136,23 +154,7 @@ Most teams deploy an agent, watch it work, and move on. Warp built something dif
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63497838-a5c5-4daa-897b-f646174d573e)[Webinar On demand
-
-### Secure the Advantage: A CISO’s Guide to Agentic AI
-
-CISOs are being asked to approve agentic AI use cases that didn't exist six months ago, often without a governance playbook, a…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/32154c89-1c24-419e-95ed-0bafc8cd5d05)[Webinar On demand
-
-### Claude for Financial Services: Putting agents to work
-
-A practitioner’s session on Claude capabilities specifically for financial services. We’ll show Claude taking on the analyst-…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/74ae0fc7-f591-442f-8fe1-244f409c1fb5)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63497838-a5c5-4daa-897b-f646174d573e)
 
 [View more](https://claude.com/resources/webinars?page=7)[View previous](https://claude.com/resources/webinars?page=5)
 

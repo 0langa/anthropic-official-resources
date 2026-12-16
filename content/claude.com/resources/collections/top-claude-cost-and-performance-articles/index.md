@@ -54,7 +54,11 @@ Claude Code](https://claude.com/resources/articles/how-to-manage-costs-and-demon
 
 New analytics and cost controls are available for Claude Enterprise.
 
-Claude Enterprise](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)
+Claude Enterprise](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)[Article Dec 14, 2026
+
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
 
 Claude Academy
 

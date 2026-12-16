@@ -16,13 +16,13 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -40,7 +40,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -54,9 +56,23 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 131 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### How to control costs and show ROI for Claude Code on Google Cloud
+
+Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/235c7e08-cbdc-48f6-944b-af9bebfc80ac)[Webinar Oct 1, 2026
+
+### Enterprise Transformation with Claude on AWS: Paths to Production
+
+There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
+
+Claude Platform Claude Enterprise](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-apac-rebroadcast)[Webinar On demand
 
 ### Enterprise Transformation with Claude on AWS: Paths to Production
 
@@ -134,21 +150,7 @@ There's no single path to running Claude on AWS. What you build depends on what 
 
 Claude Platform Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/13647298-532d-4383-8615-cc332a560936)[Webinar On demand
-
-### Scaling Claude with Cost Controls
-
-Join Anthropic for a practical session on Claude Enterprise cost controls. In 45 minutes, we'll make consumption-pricing spend…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Webinar On demand
-
-### Building Claude Commerce Agents
-
-AI is rapidly changing commerce, and consumer brands and platforms are on the move to respond. In today's webinar, Ali Shazal…
-
-Claude Platform](https://claude.com/resources/webinars/building-claude-commerce-agents)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/13647298-532d-4383-8615-cc332a560936)
 
 [View more](https://claude.com/resources/webinars?page=4)[View previous](https://claude.com/resources/webinars?page=2)
 

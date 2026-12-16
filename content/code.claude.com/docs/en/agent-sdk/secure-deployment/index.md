@@ -21,6 +21,7 @@ Claude Code includes several security features that address common concerns. See
 
 * **Permissions system**: Permission rules decide whether a tool call runs, is blocked, or asks for approval first. For the forms a Bash rule misses and how rules combine with permission modes, see [What a Bash rule doesn't match](/docs/en/permissions#bash-rule-limits) and [Configure permissions](/docs/en/agent-sdk/permissions). Administrators can also set rules in [managed settings](/docs/en/permissions#managed-settings).
 * **Critical-path removals**: With the permission mode set to `default`, an `rm` or `rmdir` command recognized as removing your working directory or another [critical path](/docs/en/permission-modes#critical-paths) needs approval. A matching allow rule doesn't skip that approval. This is a permission gate, not a sandbox. To control what the agent can write, use [filesystem controls](#filesystem-configuration).
+  * Under the sandbox's [auto-allow mode](/docs/en/sandbox-setup#auto-allow-mode), some critical-path removals in [inline scripts](/docs/en/permission-modes#removals-inside-nested-commands-and-inline-scripts) run without that approval.
 * **Web search summarization**: Search results are summarized rather than passing raw content directly into the context, reducing the risk of prompt injection from malicious web content.
 * **Sandbox mode**: Bash commands can run in a sandboxed environment that restricts filesystem and network access. See the [sandboxing documentation](/docs/en/sandboxing) for details.
 
@@ -79,9 +80,9 @@ The main advantage is simplicity: no Docker configuration, container images, or 
 
 **How it works:**
 
-* **Filesystem**: Uses OS primitives (`bubblewrap` on Linux, `sandbox-exec` on macOS) to block writes outside allowed paths and reads of denied paths
+* **Filesystem**: Uses OS primitives (`bubblewrap` on Linux, `sandbox-exec` on macOS) to apply your write allowlist and read deny list by path
 * **Network**: Runs commands in their own network namespace (Linux) or under a Seatbelt profile (macOS) and routes their traffic through a built-in proxy that allows the configured domains. A connection to an outside host that skips the proxy fails.
-* **Configuration**: JSON-based allowlists for domains and filesystem paths
+* **Configuration**: JSON-based lists of domains and filesystem paths
 
 **Setup:**
 

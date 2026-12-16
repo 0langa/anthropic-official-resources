@@ -24,7 +24,7 @@ Before anyone in your organization can connect, an admin needs to set up Microso
 
 Once your admin has finished setup:
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[the connectors page](https://claude.ai/customize/connectors)**.
 
 2. Find **Microsoft 365** in the list and click “Add.”
 
@@ -96,7 +96,7 @@ For the full list of permissions the integration requests, see **[Set up the Mic
 
 Disconnecting removes Claude's access to your Microsoft 365 data. Reconnecting later doesn't require admin reapproval as long as your admin's consent is still active.
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
 2. Find Microsoft 365 in your connected services.
 
@@ -168,7 +168,7 @@ On Free, Pro, Max, and Ultra plans, you can connect a personal Microsoft account
 
 ### Connect your account
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[the connectors page](https://claude.ai/customize/connectors)**.
 
 2. Find **Microsoft 365** in the list and click “Connect.”
 
@@ -222,7 +222,7 @@ For the full list of permissions a personal account requests, see **[Personal Mi
 
 ### Disconnect your account
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
 2. Find Microsoft 365 in your connected services.
 
@@ -300,7 +300,7 @@ Files in any other format can't be read. They still appear in search results bec
 
 You can selectively turn off specific tools within Microsoft 365. For example, you might keep document search on but turn off email access. To do this:
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
 2. Click on “Microsoft 365.”
 

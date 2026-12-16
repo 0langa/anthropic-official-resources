@@ -18,6 +18,16 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 3 min watch
+
+### How to get the most out of Claude Duet
+
+Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
+
+Claude Duet
+
+(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -43,16 +53,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,9 +67,17 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 60 resources
+Showing 12 of 61 resources
 
-[Video 1 min watch
+[Video 2 min watch
+
+### Meet Claude Slides, Claude Design and Claude Docs
+
+A deck, a set of social images and a field one-pager from one launch brief, without leaving the conversation.
+
+Claude Design Claude apps
+
+(opens in new tab)](https://www.youtube.com/watch?v=To5nrYqvR44)[Video 1 min watch
 
 ### Claude Cowork and chat are now one Claude
 
@@ -149,12 +157,6 @@ Claude built a working navigation app for the Moon from scratch.
 
 Claude built a Mac app that tells you when to look up, and where.
 
-(opens in new tab)](https://www.youtube.com/watch?v=NkJPtSLLDLs)[Video 1 min watch
-
-### Claude codes a sentence traveling through a brain
-
-Claude built an interactive model of the human brain from scratch.
-
-(opens in new tab)](https://www.youtube.com/watch?v=PK_twqwWqp4)
+(opens in new tab)](https://www.youtube.com/watch?v=NkJPtSLLDLs)
 
 [View more](https://claude.com/resources/videos?page=4)[View previous](https://claude.com/resources/videos?page=2)

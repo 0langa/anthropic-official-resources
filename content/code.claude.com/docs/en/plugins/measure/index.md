@@ -96,6 +96,7 @@ The **Not used recently** header never appears for:
 * Plugins loaded with `--plugin-dir` or from a skills directory
 * Plugins enabled through managed settings, or mounted from a [seed directory](/docs/en/plugins/org#seed-containers-and-ci)
 * Plugins that include a theme, output style, monitor, or workflow, because those are in use without a tracked invocation
+* Plugins the user marked as favorites
 
 A plugin's [language server](/docs/en/plugins/components#lsp-servers) counts as used when it delivers diagnostics or answers a code navigation request, so an LSP plugin whose server is active in your sessions isn't listed as unused.
 

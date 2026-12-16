@@ -2,7 +2,7 @@
 
 Latest news
 
-December 14, 2026
+December 16, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
@@ -28,6 +28,12 @@ We're publishing a joint statement with OpenAI on recent advances in cryptograph
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
+Dec 10, 2026[### Updating the alignment and AI R&D risk assessments from our August Risk Report
+
+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
+
+[Announcements](https://www.anthropic.com/news/announcements)
+
 Oct 7, 2026[### Introducing Claude Haiku 5.5
 
 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.](https://www.anthropic.com/claude-haiku-5-5)
@@ -37,12 +43,6 @@ Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume
 Sep 22, 2026[### Introducing Claude Opus 5.5
 
 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.](https://www.anthropic.com/claude-opus-5-5)
-
-[Science](https://www.anthropic.com/science)
-
-Oct 27, 2026[### Early progress on accelerating drug development with Claude
-
-We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.](https://www.anthropic.com/research/early-progress-drug-development)
 
 Features
 
@@ -102,7 +102,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-289
+292
 
 ARTICLES
 
@@ -118,6 +118,45 @@ Category
 
 Date
 
+- [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+  [We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  Dec 16, 2026
+
+  Dec 16, 2026
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)[We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
+- [### Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+
+  [Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+
+  [Security](https://www.anthropic.com/news/security)
+
+  Dec 15, 2026
+
+  Dec 15, 2026
+
+  [Security](https://www.anthropic.com/news/security)
+
+  [### Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)[Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- [### Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+
+  [Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+
+  [Policy](https://www.anthropic.com/news/policy)
+
+  Dec 15, 2026
+
+  Dec 15, 2026
+
+  [Policy](https://www.anthropic.com/news/policy)
+
+  [### Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)[Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 - [### Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
 
   [We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
@@ -389,45 +428,6 @@ Date
   [Partnerships](https://www.anthropic.com/news/partnerships)
 
   [### Building on our commitment to American scientific discovery](https://www.anthropic.com/news/genesis-mission-commitment)[Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.](https://www.anthropic.com/news/genesis-mission-commitment)
-- [### Introducing Claude Haiku 5.5](https://www.anthropic.com/claude-haiku-5-5)
-
-  [Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.](https://www.anthropic.com/claude-haiku-5-5)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Oct 7, 2026
-
-  Oct 7, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Introducing Claude Haiku 5.5](https://www.anthropic.com/claude-haiku-5-5)[Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.](https://www.anthropic.com/claude-haiku-5-5)
-- [### Expanding the Cyber Verification Program](https://www.anthropic.com/news/cyber-verification-program)
-
-  [We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.](https://www.anthropic.com/news/cyber-verification-program)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Oct 6, 2026
-
-  Oct 6, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Expanding the Cyber Verification Program](https://www.anthropic.com/news/cyber-verification-program)[We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.](https://www.anthropic.com/news/cyber-verification-program)
-- [### Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap](https://www.anthropic.com/news/claude-frontier-academy)
-
-  [Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.](https://www.anthropic.com/news/claude-frontier-academy)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Oct 2, 2026
-
-  Oct 2, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap](https://www.anthropic.com/news/claude-frontier-academy)[Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.](https://www.anthropic.com/news/claude-frontier-academy)
 
 See more
 

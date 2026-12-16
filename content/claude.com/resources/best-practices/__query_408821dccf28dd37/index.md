@@ -24,29 +24,27 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Upcoming | Jan 27, 2027
 
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)
 
-[Article Dec 11, 2026
+[Webinar Upcoming | Jan 20, 2027
 
-### Giving defenders the advantage in the AI transition
+### Best Practices for Government: Expanding Claude Across Your Department
 
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Video 7 min watch
+[Webinar Upcoming | Dec 22, 2026
 
-### Claude Code Review, explained
+### Scheduled tasks: hand Claude the work you repeat every week
 
-Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 [Article Jul 16, 2026
 
@@ -60,9 +58,41 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 243 resources
+Showing 12 of 248 resources
 
-[Article Aug 18, 2026
+[Article Aug 21, 2026
+
+### The AI-native SDLC playbook
+
+How to transform your software development lifecycle with AI—stage by stage.
+‍
+
+Claude Enterprise Claude Code 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Webinar On demand
+
+### Claude Science AMA: How to accelerate scientific discovery
+
+A scientist's work is scattered across dozens of disconnected tools, databases, and compute environments — every transition…
+
+Claude Science
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)[Article Aug 20, 2026
+
+### The Claude Code guide for startups
+
+How fast-growing startups use Claude Code to ship—five operating principles drawn from interviews with more than a dozen companies.
+
+Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[Article Aug 20, 2026
+
+### How monday.com transformed its platform into an agent-first product where humans and agents collaborate
+
+After it hit a ceiling with add-on AI features, monday rebuilt its platform around Claude. Two months and five million agent interactions later, its team shares five lessons from the transition to an agent-first product.
+
+Claude Enterprise](https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate)[Article Aug 19, 2026
+
+### Turning conversation into knowledge: how Slack builds human-agent teams
+
+A conversation with Jaime DeLanghe, Chief Product Officer at Slack.
+‍](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)[Article Aug 18, 2026
 
 ### Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures
 
@@ -105,40 +135,6 @@ Data engineers are well acquainted with fire drills. A pipeline breaks, but no o
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)[Article Aug 7, 2026
-
-### Running auto mode in production
-
-How the teams at Nuro, Gusto, and Garner Health use auto mode to balance speed and safety at production scale.
-
-Claude Code](https://claude.com/resources/articles/auto-mode-in-production)[Article Aug 7, 2026
-
-### How Anthropic's business development team uses Claude to run inbound and outbound at scale
-
-John Albert, a business development rep at Anthropic, shares how his team uses Claude to research account books, draft customer replies, and address the ad-hoc requests that used to queue behind data teams.
-
-Claude Cowork](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale)[Webinar On demand
-
-### Claude for Marketing Ops and Analytics
-
-Two members of Anthropic's marketing team, Ian Chan and Annabel Custer, will show the Claude Cowork workflows they run every…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)[Article Aug 4, 2026
-
-### A guide to cost visibility and control in Claude
-
-Learn how to optimize costs on Claude Enterprise with cost controls for IT admins.
-
-Claude Enterprise](https://claude.com/resources/articles/a-guide-to-cost-visibility-and-control-in-claude)[Webinar On demand
-
-### Startup Builds: Getting Started with Loops
-
-Join Mark Nowicki from Anthropic’s Applied AI team for a live session on the four loop patterns in Claude Code, and which one to…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)
 
 [View more](https://claude.com/resources/best-practices?page=8)[View previous](https://claude.com/resources/best-practices?page=6)

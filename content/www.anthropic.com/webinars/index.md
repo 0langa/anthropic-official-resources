@@ -16,7 +16,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
@@ -56,17 +56,13 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 28 of 133 resources
+Showing 28 of 134 resources
 
 ## Upcoming webinars
 
 Register for the live sessions with Anthropic and partner teams — bring your questions and get answers in real time.
 
-[Webinar Upcoming | Dec 15, 2026
-
-### How legal teams can get started with Claude
-
-See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Webinar Upcoming | Dec 17, 2026
+[Webinar Upcoming | Dec 17, 2026
 
 ### From Claude Code to an AI-native SDLC
 
@@ -79,6 +75,10 @@ Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-nat
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar Upcoming | Dec 17, 2026
+
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Webinar Upcoming | Dec 17, 2026
 
 ### Back to Individual Contributor (IC)
 
@@ -166,7 +166,11 @@ Claude Code](https://claude.com/resources/webinars/claude-code-foundations-serie
 
 Missed the session? Stream past sessions anytime and catch up at your own pace.
 
-[Webinar Dec 14, 2026
+[Webinar Dec 15, 2026
+
+### How legal teams can get started with Claude
+
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -222,13 +226,7 @@ For the admin in charge of your nonprofit's Claude settings: the data answers in
 
 Claude for Nonprofits Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)[Webinar On demand
-
-### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
-
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)
 
 [View more](https://claude.com/resources/webinars?page=2)
 

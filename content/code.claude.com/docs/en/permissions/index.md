@@ -742,7 +742,8 @@ As soon as you move, Claude Code applies the new directory's project configurati
 
 * Its project settings, including their permission rules and [hooks](/docs/en/hooks)
 * Its [`.mcp.json` servers](/docs/en/mcp#project-scope), subject to the same [server approval](/docs/en/mcp#project-server-approvals-and-workspace-trust) as at startup, and the [local-scope](/docs/en/mcp#local-scope) MCP servers you registered in it
-* The [plugins](/docs/en/plugins/overview) its settings enable, its [skills](/docs/en/skills#discovery-from-parent-and-nested-directories), and its [subagents](/docs/en/sub-agents)
+* The [plugins](/docs/en/plugins/overview) its settings enable, apart from [ones that need an install](/docs/en/plugins/loading#enabled-in-project-settings-but-not-installed)
+* Its [skills](/docs/en/skills#discovery-from-parent-and-nested-directories) and [subagents](/docs/en/sub-agents)
 * Its [`env`](/docs/en/settings-reference#env) values, applied on top of the environment variables from the previous directory's settings, which stay in effect
 
 Claude Code also disconnects the previous directory's project and [local-scope](/docs/en/mcp#local-scope) MCP servers, and the servers of [plugins](/docs/en/mcp#plugin-provided-mcp-servers) that are no longer enabled after the move. It replaces the previous directory's [additional directories](#working-directories) with the new directory's, and keeps the directories you added for this session with `--add-dir` or `/add-dir`.

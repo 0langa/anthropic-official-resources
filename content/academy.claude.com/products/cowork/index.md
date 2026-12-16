@@ -12,6 +12,193 @@ Claude Cowork is now just Claude. If you have the new Claude experience, there�
 
 Delegate multi-step work to Claude in Cowork: set up workspaces, give context, run task loops, and use plugins for research, documents, and browser tasks.
 
+·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-cowork)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-it98jcz1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nkhyzydu.png)
+
+### Get started in Claude Cowork in three steps
+
+The three setup steps before your first task: open Claude, run the guided setup, and point Cowork at where the work lives.
+
+·Tutorial·4 min](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-m7h6cx31.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bp8m6m89.png)
+
+### Choosing between Claude Cowork or Chat
+
+Same Claude, two ways of working. Chat is a conversation you steer turn by turn. Cowork is a delegation: you describe the goal, Claude works across your files and tools, and you come back to a finished result.
+
+·Tutorial·5 min](https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat)
+
+[## For admins and IT
+
+Rolling Cowork out to your org? Start with the enterprise admin guide and the rollout playbook.
+
+Admin setup](https://academy.claude.com/products/cowork/setup)
+
+## Learn more
+
+[View all](https://academy.claude.com/all)
+
+- [Delegating your first task in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork)
+- [Delegating and scheduling tasks in Claude CoworkTutorial4 min
+
+  ·Tutorial·4 min](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork)
+- [Claude Cowork Enterprise Admin GuideTutorial20 min
+
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
+- [Using Claude for sales: research any account before the first callTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-sales-account-research)
+- [Using Claude for marketing ops: run a weekly review that preps itselfTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-marketing-ops-review)
+- [Using Claude for legal: answer fast questions on past decisionsTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/using-claude-cowork-for-legal-question-briefing)
+- [How to customize plugins in ClaudeTutorial6 min
+
+  ·Tutorial·6 min](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork)
+- [How to build a plugin from scratch in ClaudeTutorial15 min
+
+  ·Tutorial·15 min](https://academy.claude.com/tutorials/how-to-build-a-plugin-from-scratch-in-cowork)
+- [Customize ClaudeTutorial7 min
+
+  ·Tutorial·7 min](https://academy.claude.com/tutorials/customize-claude-cowork)
+- [Working with Claude Fable 5 in Claude Cowork claude.com—
+
+  ·claude.com
+
+   (opens in new tab)](https://claude.com/blog/working-with-claude-fable-5-in-claude-cowork)
+- [Use Claude Cowork safely support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)
+- [Schedule recurring tasks support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
+- [Use live artifacts support.claude.com—
+
+  ·support.claude.com
+
+   (opens in new tab)](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+
+## Try a task
+
+[View all](https://academy.claude.com/all)
+
+GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearchEducationPersonal
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-mtc5a1pi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ha2dvss7.png)
+
+## Account research
+
+A one-page brief on what changed and where you fit.
+
+·Use case·Sales·10 min](https://academy.claude.com/use-cases/account-research-brief)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-kb8jxxpj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lt8ltc3p.png)
+
+## Account tracking
+
+Account health in green/yellow/red with this week's two moves.
+
+·Use case·Sales·10 min](https://academy.claude.com/use-cases/account-tracking)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-nij2xg3n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ipcuvz2b.png)
+
+## Adapt a standard textbook page to every reading level
+
+Claude Opus 5.5 reads a single source page in detail and returns a finished file for each audience that needs it. Here, one textbook spread becomes a slide deck and reading handouts at three levels.
+
+·Use case·Education·15 min](https://academy.claude.com/use-cases/adapt-a-standard-textbook-page-to-every-reading-level)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-f72xos2e.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j0qghno4.png)
+
+## Answer the ad-hoc data question
+
+The query, the chart, and the plain-English answer.
+
+·Use case·Data·10 min](https://academy.claude.com/use-cases/answer-the-adhoc)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-dk9zo6ae.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-e548vu0j.png)
+
+## Audit a folder of visual assets against your guidelines
+
+Claude Opus 5.5 can read a large folder of image exports at high resolution to spot off-brand colors, outdated logos, and missing legal copy. Point Claude at your assets folder and your brand guidelines, and get back a categorized list of violations with a confidence rating on each one.
+
+·Use case·Marketing·15 min](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.light-f1fouzqt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iw1rj94h.png)
+
+## Build a campaign brief
+
+A formatted campaign brief from rough notes.
+
+·Use case·Marketing·10 min](https://academy.claude.com/use-cases/campaign-brief)
+
+## Webinars
+
+[View all webinars](https://academy.claude.com/all)
+
+[Recurring
+
+### Building your first workflow with Cowork 
+
+A hands-on build-along launching your first Cowork workflow, covering connectors, skills, permissions, and a scheduled weekly digest.
+
+APSM
+
+·Recurring
+
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+
+### Claude Rearview Roadmap Review: November 2026 
+
+A live look back at what shipped across Claude chat, Cowork, Claude Code and the Platform, what it means for your admins and users, plus a demo and Q&A.
+
+SS
+
+·Recording·Nov 19
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+
+## Browse it all
+
+[Use cases71 use cases](https://academy.claude.com/all)[Tutorials23 tutorials](https://academy.claude.com/all)[Courses2 courses](https://academy.claude.com/all)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+
+
+## General
+
+# Claude Cowork for Enterprise
+
+For organizations that still have separate Chat and Cowork.
+
+## Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there.
+
+## Start here
+
+[### Introduction to Claude Cowork
+
+Delegate multi-step work to Claude in Cowork: set up workspaces, give context, run task loops, and use plugins for research, documents, and browser tasks.
+
 ·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-cowork)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-it98jcz1.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nkhyzydu.png)
@@ -156,7 +343,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -166,17 +363,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -343,7 +530,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -353,17 +550,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -530,7 +717,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -540,17 +737,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -717,7 +904,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -727,17 +924,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -896,7 +1083,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -906,17 +1103,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -1083,7 +1270,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1093,17 +1290,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -1262,7 +1449,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1272,17 +1469,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -1409,7 +1596,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1419,17 +1616,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -1596,7 +1783,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1606,17 +1803,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -1783,7 +1970,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1793,17 +1990,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -1970,7 +2157,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1980,17 +2177,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -2117,7 +2304,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2127,17 +2324,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -2264,7 +2451,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2274,17 +2471,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 
@@ -2411,7 +2598,17 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2421,17 +2618,7 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
 
 ## Browse it all
 

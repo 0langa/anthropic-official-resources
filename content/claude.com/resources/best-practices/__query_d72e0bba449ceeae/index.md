@@ -38,11 +38,13 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Upcoming | Dec 22, 2026
 
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+### Scheduled tasks: hand Claude the work you repeat every week
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
+
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 [Article Jul 16, 2026
 
@@ -56,9 +58,29 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 245 resources
+Showing 12 of 248 resources
 
-[Article Oct 5, 2026
+[Guide 49 min read
+
+### The AI investment firm
+
+We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)[Article Oct 7, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Oct 6, 2026
+
+### Claude Code in the cloud: a field guide to cloud sessions
+
+What changes when Claude Code runs on its own machine, the workflows where that pays off, and how to connect GitHub on the first try.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/claude-code-in-the-cloud/)[Article Oct 5, 2026
 
 ### How Cresta turned CX expertise into an agent builder on the Claude Agent SDK
 
@@ -123,30 +145,6 @@ Claude Opus 5.5 is now available, and it’s our most capable Opus model for eve
 
 Claude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Article Sep 25, 2026
-
-### Using Claude Code: Spending your effort
-
-What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/spending-your-effort/)[Article Sep 25, 2026
-
-### What a task costs on Opus 5.5
-
-The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)[Webinar On demand
-
-### Modernizing Legacy Code with Claude Code
-
-Most modernization programs stall before the new system ships. Legacy code is poorly documented, the people who wrote it have…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)
 
 [View more](https://claude.com/resources/best-practices?page=5)[View previous](https://claude.com/resources/best-practices?page=3)

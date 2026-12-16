@@ -22,6 +22,8 @@ Claude Desktop only installs a sensor package signed with the key of an approved
 
 Approved vendors:
 
+- AIR
+
 - CrowdStrike
 
 - Evoke Security

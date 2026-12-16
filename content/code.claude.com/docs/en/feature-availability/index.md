@@ -339,7 +339,7 @@ In Enterprise organizations with the [HIPAA configuration](/docs/en/hipaa-setup)
 | :- | :- | :- | :- | :- | :- |
 | [Cloud sessions](/docs/en/claude-code-on-the-web) | ✓ | ✓ | ✓ | ✓ | ✓ <sup>[6](#fn6)</sup> |
 | [Cloud scheduled tasks](/docs/en/routines) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [Remote Control](/docs/en/remote-control) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
+| [Remote Control](/docs/en/remote-control) | ✓ | ✓ | ✓ | Owner-enabled | Owner-enabled |
 | Voice calls ([Desktop and claude.ai/code](/docs/en/desktop#talk-to-claude-in-a-voice-call)) | ✓ | ✓ | ✓ | ✓ | ✗ |
 | [Channels](/docs/en/channels) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Skills from MCP servers](/docs/en/mcp#requirements-for-skills-from-mcp-servers) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |

@@ -38,7 +38,7 @@ Once the requirements are in place, you can set up 1Password from a few places i
 
 - An in-chat prompt that appears when a task needs a login
 
-- By navigating to **Settings > Connectors** (under **Customize**) in Claude Desktop and clicking “Connect” next to 1Password.
+- By going to the connectors page in Claude Desktop and clicking “Connect” next to 1Password.
 
 ## Enable 1Password for Claude for your organization
 
