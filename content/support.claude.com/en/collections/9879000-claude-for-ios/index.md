@@ -1,6 +1,6 @@
 # Claude for iOS
 
-7 articles
+8 articles
 
 [Install Claude for iOS](https://support.claude.com/en/articles/9266462-install-claude-for-ios)
 
@@ -15,3 +15,5 @@
 [Use Claude with iOS apps](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps)
 
 [Use Claude for Apple Watch](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+
+[Make your own Home Screen widgets with Claude for iOS](https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios)

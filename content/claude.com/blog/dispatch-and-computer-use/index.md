@@ -5,8 +5,10 @@ In Claude Cowork and Claude Code, Claude can use your computer to point, click, 
 - Category [Product updates](https://claude.com/resources/product-updates)
 - Product Claude apps, Claude Code
 - Date March 23, 2026
-- Reading time 4 min
+- Reading time 5 min
 - ShareCopy link
+
+***Update, December 11, 2026:** Dispatch in Claude Cowork is now retired. Claude Cowork can now run in the cloud, so you can start and check on tasks from web, desktop, or mobile. [Learn more](https://claude.com/changelog/dispatch-is-now-retired).*
 
 In [Claude Cowork](https://claude.com/product/cowork) and [Claude Code](https://claude.com/product/claude-code), you can now enable Claude to use your computer to complete tasks. When Claude doesn’t have access to the tools it needs, it will point, click, and navigate what’s on your screen to perform the task itself. It can open files, use the browser, and run dev tools automatically — with no setup required.
 
@@ -38,33 +40,35 @@ Claude’s new computer use capability makes Dispatch even more helpful. Now, Cl
 
 Claude’s computer use capability in Claude Cowork and Claude Code is in research preview. It won’t always work perfectly: complex tasks sometimes need a second try, and working through your screen is slower than using a direct integration. We're sharing it early because we want to learn where it works and where it falls short—just like we did with Claude Cowork.
 
-It is available now for Claude Pro, Claude Max, and Claude Ultra subscribers. Computer use is supported on macOS and Windows, and you'll need to enable it in the desktop app settings. You’ll also need to make sure your desktop app is awake and running. From there, you can pair it with the mobile app and try handing off a task from your phone.
+It is available now for Claude Pro, Claude Max, and Claude Ultra subscribers, and computer use in Claude Code is in beta on Team and Enterprise plans. Computer use is supported on macOS and Windows, and you'll need to enable it in the desktop app settings. You’ll also need to make sure your desktop app is awake and running. From there, you can pair it with the mobile app and try handing off a task from your phone.
 
 ## Related articles
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
 
-### Keep agents working while they wait for tools
+### Bringing Salesforce into Claude
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-### Find and build on artifacts your coworkers share
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+### Introducing a model router for Claude Enterprise
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Make your own phone widgets with Claude
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
 
 ## Transform how your organization operates with Claude
 

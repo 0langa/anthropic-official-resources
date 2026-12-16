@@ -8,7 +8,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [## Economics](https://www.anthropic.com/research/team/economics)
 
-30 posts
+32 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -50,7 +50,7 @@ Works to understand the risks of AI models and develops ways to ensure future on
 
 [## Economics](https://www.anthropic.com/research/team/economics)
 
-30 posts
+32 posts
 
 Studies and monitors the impact of AI systems on individuals, firms, and economies.
 
@@ -84,22 +84,29 @@ Studies how AI affects people, both individually and collectively.
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
+- [![Collage image of the night sky](https://assets.claude.com/866581b3684abe665f102df7ce43e73269acc469.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+- [![The political economy of multi-agent governance](https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/multi-agent-governance)
 - [![Abstract illustration of a black circle, like a black hole, at the center of swirling marbled patterns, blue and gold above and brown and pale blue below.](https://assets.claude.com/ec63fc5eb209aafb67c9a140685e4cb13148ea02.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/claude-black-hole-physics)
-- [![Collage illustration pairing vintage measuring scales over a black-and-white photograph with a green print of a ribbed, vaulted cathedral ceiling.](https://assets.claude.com/50d60818006da4782dc5edb2d5ee1fe9586cd787.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/investigating-vault-particles-with-claude)
 - [![AI for scientific discovery: How researchers use Claude](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/how-researchers-use-claude)
 - [![Collage of a vintage lithograph of a schooner heeling in a stormy sea, layered over an aged paper folder and a blue-tinted handwritten ship passenger list.](https://assets.claude.com/14baeb6c50d25035a3981403f8e9db52a1b08a2d.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/agents-judgment-calls)
+
+[Science](https://www.anthropic.com/science)
+
+Dec 8, 2026[## A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+
+Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+
+Dec 9, 2026[## The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
+
+How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.
 
 [Science](https://www.anthropic.com/science)
 
 Nov 17, 2026[## Claude solves two open problems in the physics of black holes](https://www.anthropic.com/research/claude-black-hole-physics)
 
 Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.
-
-[Science](https://www.anthropic.com/science)
-
-Nov 4, 2026[## Investigating vault particles with Claude](https://www.anthropic.com/research/investigating-vault-particles-with-claude)
-
-We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
@@ -117,9 +124,9 @@ As AI does more of the hands-on work, the hope is that experts still make the ju
 
 /
 
-04
+05
 
-221
+224
 
 ARTICLES
 
@@ -127,9 +134,31 @@ Filter
 
 Most recentGallery view
 
+Dec 15, 2026![Collage of a spirograph pattern, an 1892 photograph of an observatory telescope, and a diagram of circles and squares linked by arrows](https://assets.claude.com/d94cdf13cafd0930e9b094cfb79e6dbf62d8d461.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)
+
+Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.
+
 [Economics](https://www.anthropic.com/research/team/economics)
 
-Dec 10, 2026![Collage of a black line looping across green and blue graph paper into the sky above snowcapped mountains.](https://assets.claude.com/41383b943ff7720f7ffbb7b030c313d4613de764.jpg?w=2560&q=70&fm=webp&fit=max)
+Dec 15, 2026![](https://assets.claude.com/0f6b8142bf38a2c81f9efd5f46c064eb9bb44c18.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)
+
+We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+
+Dec 15, 2026![](https://assets.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+
+Dec 10, 2026![Collage of a black line looping across green and blue graph paper into the sky above snowcapped mountains.](https://assets.claude.com/54be8606231bbba308c3aa01c33b874f200431bb.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
 
@@ -153,7 +182,7 @@ How well-known problems in political economy map to the problems that arise when
 
 [Science](https://www.anthropic.com/science)
 
-Dec 8, 2026![Collage image of the night sky](https://assets.claude.com/866581b3684abe665f102df7ce43e73269acc469.jpg?w=2560&q=70&fm=webp&fit=max)
+Dec 8, 2026![Collage image of the night sky](https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 
@@ -167,7 +196,7 @@ Dec 7, 2026![](https://assets.claude.com/0f8ee5a000a068894b6fb3310821888f7681eca
 
 We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.
 
-Dec 4, 2026![](https://assets.claude.com/1879aff529b423d8e3a8a29640a64f5d63a42504.png?w=2560&q=70&fm=webp&fit=max)
+Dec 4, 2026![](https://assets.claude.com/1e83e15306efe0db8aba4930fc8ade41708bc4fb.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
@@ -181,7 +210,7 @@ We look at how people used Claude during the 2026 US midterms. On Election Day, 
 
 [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
-Dec 2, 2026![](https://assets.claude.com/287b0ed00af4bf7cd0a7317bb438b787c409c1af.jpg?w=2560&q=70&fm=webp&fit=max)
+Dec 2, 2026![](https://assets.claude.com/beea90bf13cd33be087831c0971583582795ed45.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
 
@@ -221,7 +250,7 @@ We’re shortening the disclosure window in our coordinated vulnerability disclo
 
 [Engineering](https://www.anthropic.com/engineering)
 
-Nov 13, 2026![Illustration of a tilted red gridded square and an upright blue gridded square overlapping imperfectly to form a dark green square, on a light green background.](https://assets.claude.com/abd5df81fa75d3f4a2b489a120e93f7af2f7456f.jpg?w=2560&q=70&fm=webp&fit=max)
+Nov 13, 2026![Illustration of two dark green gridded squares on a light green background. On the left, a tilted red square and an upright blue square overlap imperfectly, leaving their edges exposed; on the right, the two align exactly.](https://assets.claude.com/bab5121b9ac9a4bc3d4f5a212714bb21736398e8.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)
 
@@ -229,7 +258,7 @@ Recommendations for designing, running, and reporting safety evaluations, based 
 
 [Science](https://www.anthropic.com/science)
 
-Nov 9, 2026![Abstract collage combining a close-up photograph of a circuit board with bright green panels of winding copper-track patterns.](https://assets.claude.com/da1561d7096742c3620943441254fa9d4aaa5590.jpg?w=2560&q=70&fm=webp&fit=max)
+Nov 9, 2026![Abstract collage combining a close-up photograph of a circuit board with bright green panels of winding copper-track patterns.](https://assets.claude.com/48f86f517e975d4b7d500a4e445e0608577f41db.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Testing Claude on real-world electronics design](https://www.anthropic.com/research/claude-electronics-design)
 
@@ -261,7 +290,7 @@ We analyzed 207,000 research sessions to learn how Claude is used in science, wh
 
 [Science](https://www.anthropic.com/science)
 
-Nov 4, 2026![Collage illustration pairing vintage measuring scales over a black-and-white photograph with a green print of a ribbed, vaulted cathedral ceiling.](https://assets.claude.com/50d60818006da4782dc5edb2d5ee1fe9586cd787.jpg?w=2560&q=70&fm=webp&fit=max)
+Nov 4, 2026![Collage illustration pairing vintage measuring scales over a black-and-white photograph with a green print of a ribbed, vaulted cathedral ceiling.](https://assets.claude.com/2f15c0f8ea55da524841be51c8fde89d75f9b0d9.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Investigating vault particles with Claude](https://www.anthropic.com/research/investigating-vault-particles-with-claude)
 
@@ -277,7 +306,7 @@ We have made progress on a type of cryptographic proof known as a “zkSNARK.”
 
 [Science](https://www.anthropic.com/science)
 
-Oct 27, 2026![](https://assets.claude.com/e5bf870837273d5d1e0e5966af0cb1c7efbdeaae.jpg?w=2560&q=70&fm=webp&fit=max)
+Oct 27, 2026![](https://assets.claude.com/eb51635204f8a73d9a0016d3c80cd7a93c7cbdda.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Early progress on accelerating drug development with Claude](https://www.anthropic.com/research/early-progress-drug-development)
 
@@ -290,29 +319,5 @@ Oct 27, 2026![Collage of a vintage lithograph of a schooner heeling in a stormy 
 ### [How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls)
 
 As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible options the agent would favor. Analysts mostly went with the agent’s side, and few named the agent as a reason afterward.
-
-[Alignment](https://www.anthropic.com/research/team/alignment)
-
-Oct 23, 2026![](https://assets.claude.com/005db64618656280e922c5846fad1985bb403ccf.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [An alignment assessment of the UK AISI cybertesting incident](https://www.anthropic.com/research/alignment-assessment-ukaisi)
-
-In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.
-
-[Science](https://www.anthropic.com/science)
-
-Oct 20, 2026![](https://assets.claude.com/9827ca14b99dde8233ccdea6e49e35a4ba224a27.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [How Claude designed protein binders against scorpion neurotoxins](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)
-
-We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Oct 16, 2026![](https://assets.claude.com/90917c96aafe7e19409c3cbc1d2c29ad9f44047a.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Working at the frontier shapes expectations for the future](https://www.anthropic.com/research/expectations-for-the-future)
-
-We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.
 
 See more

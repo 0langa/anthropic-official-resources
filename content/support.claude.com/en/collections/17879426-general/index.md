@@ -1,6 +1,6 @@
 # General
 
-9 articles
+10 articles
 
 [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
 
@@ -19,3 +19,5 @@
 [Auto-connect your organization’s apps to Claude](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude)
 
 [Send files to connected apps and save files from them](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)
+
+[MCP tunnels](https://support.claude.com/en/articles/14290952-mcp-tunnels)

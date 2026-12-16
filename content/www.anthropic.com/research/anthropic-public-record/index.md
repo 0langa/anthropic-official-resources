@@ -18,11 +18,11 @@ Topics
 
 Related articles
 
-- Societal Impacts
+- Economics
 
-  Aug 26, 2026
+  Dec 15, 2026
 
-  [Enabling independent research on how people use Claude](https://www.anthropic.com/research/enabling-independent-research)
+  [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)
 
 [View more](https://www.anthropic.com/search?topic=how-people-use-ai)
 

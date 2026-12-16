@@ -8,6 +8,18 @@ Unsubscribe at any time.
 
 The latest on how enterprises and partners are adopting and building with Claude and other enterprise announcements.
 
+[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
+
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+
 [Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
@@ -30,35 +42,25 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
 
-[Article Oct 28, 2026
+[Article Dec 15, 2026
 
-### IDC brings Quanta into Claude and adopts Claude across the company
+### Bringing Salesforce into Claude
 
-IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
-[Article Oct 21, 2026
-
-### HCLTech joins the Claude Partner Network as a Global Premier partner
-
-HCLTech will bring Claude into the solutions it provides for banks, hospitals, telecom companies, and manufacturers.](https://claude.com/resources/articles/hcltech-joins-claude-partner-network)
-
-[Article Dec 2, 2026
-
-### New ways to build with Claude on AWS
-
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
-
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
-
-Featured resource 1 of 5: New ways to build with Claude on AWS
+Featured resource 1 of 5: Bringing Salesforce into Claude
 
 Advanced filters
 
-Showing 3 of 14 resources
+Showing 4 of 15 resources
 
-[Article Jul 23, 2026
+[Article Aug 6, 2026
+
+### Millennium and Anthropic are building a digital risk analyst with Claude
+
+Claude Enterprise](https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude)[Article Jul 23, 2026
 
 ### Four role-based certifications for the people who put Claude to work for customers
 
@@ -74,6 +76,6 @@ Claude Security Claude Platform](https://claude.com/resources/articles/how-our-p
 
 Claude apps](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)
 
-Showing 3 of 14 resources
+Showing 4 of 15 resources
 
 [View previous](https://claude.com/resources/enterprise-announcements)

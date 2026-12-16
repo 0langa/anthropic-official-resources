@@ -74,7 +74,7 @@ Before members of Team and Enterprise plans can configure custom connectors, an 
 
 **Steps for members after connector is configured:**
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[the connectors page](https://claude.ai/customize/connectors)**.
 
 2. Find the custom connector your Owner added in the list. It usually has a "Custom" label.
 
@@ -86,7 +86,7 @@ Before members of Team and Enterprise plans can configure custom connectors, an 
 
 If you are using an individual Pro or Max plan, follow these steps to add a custom connector:
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[the connectors page](https://claude.ai/customize/connectors)**.
 
 2. Click "+ Add" then “Add custom connector.”
 
@@ -114,7 +114,7 @@ You can enable connectors for individual conversations via the “+” button on
 
 You can remove a custom connector by following these steps:
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
   1. Team and Enterprise Owners and Primary Owners can do this on their organization's behalf in **[Organization settings > Connectors](https://claude.ai/admin-settings/connectors)**. On Enterprise plans, people with a custom role that includes Manage access to Libraries can too.
 

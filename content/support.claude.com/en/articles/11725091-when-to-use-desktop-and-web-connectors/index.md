@@ -39,7 +39,7 @@ A plugin can bundle either remote or local MCP servers (or both). Adding a plugi
 
 ## Get started
 
-- Browse and add remote connectors: **Customize → Connectors** or the **Connectors Directory**
+- Browse and add remote connectors: Go to **[the connectors page](https://claude.ai/customize/connectors)** or the Connectors Directory
 
 - Install a desktop extension: Open Claude Desktop → Settings → Desktop app → "Manage" next to Extensions (or Settings → Extensions in the older Settings layout)
 

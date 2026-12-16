@@ -44,7 +44,7 @@ Data exports don't include the new version of projects (beta) yet.
 
 ## Will a user's skills still be accessible after removing them?
 
-Removing a user from your Team or Enterprise organization doesn't delete the skills they uploaded to their own account. Skills the user uploaded and never shared stay on their account and remain recoverable. If the user is later added back to the organization with the same email address, those skills will reappear under **[Customize > Skills](https://claude.ai/new#settings/customize-skills)**, where they can download them.
+Removing a user from your Team or Enterprise organization doesn't delete the skills they uploaded to their own account. Skills the user uploaded and never shared stay on their account and remain recoverable. If the user is later added back to the organization with the same email address, those skills will reappear in **[their skills list](https://claude.ai/customize/skills/yours)**, where they can download them.
 
 ## Will a user’s artifacts still be accessible after removing them?
 

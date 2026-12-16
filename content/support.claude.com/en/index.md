@@ -36,7 +36,7 @@ Compare paid plans, manage your subscription, and understand usage limits.
 
 Set up your workspace, add seats, and administer Claude across your organization.
 
-96 articles
+97 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938304/5ffb4feea1e2b255910fc58e99d4/141413.svg)
 
@@ -76,7 +76,7 @@ Install and use the Claude desktop app on macOS and Windows.
 
 Take Claude with you on iOS and Android.
 
-17 articles
+19 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938309/4becad479ed9755dc0a561a64e19/141413.svg)
 
@@ -92,7 +92,7 @@ Build with the Claude API and manage keys, usage, and billing in the Console.
 
 Connect Claude to the tools and data sources your team already uses.
 
-19 articles
+20 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938311/0ed8318ca7ceb7754cad55808a88/141413.svg)
 
@@ -124,7 +124,7 @@ How we handle your data, plus terms, policies, and compliance.
 
 How Claude is built to be helpful, harmless, and honest.
 
-18 articles
+19 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938316/868fe8577ba4ba9e65d00791433e/141413.svg)
 

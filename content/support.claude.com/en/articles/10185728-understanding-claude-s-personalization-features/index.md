@@ -1,4 +1,4 @@
-# Understanding Claude's personalization features
+# Use Claude's personalization features
 
 Claude offers several ways to personalize your experience. Each serves a different purpose in helping Claude better understand and meet your needs.
 
@@ -66,11 +66,11 @@ For more information, see **[What are skills?](https://support.claude.com/en/art
 
 ---
 
-## Choosing the right feature
+## Choose the right feature
 
 - Use profile instructions for account-wide settings that affect all your interactions with Claude.
 
-- Use project instructions when you need specific guidance or context for a particular project (paid plans only).
+- Use project instructions when you need specific guidance or context for a particular project.
 
 - Use skills when you want to customize how Claude formats and delivers its responses.
 

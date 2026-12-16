@@ -256,7 +256,13 @@ Barry Zhang, Mahesh Murag, Keith Lazuka, Ryan Whitehead
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 11, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
 
 ### Giving defenders the advantage in the AI transition
 
@@ -278,13 +284,7 @@ Common harness anti-patterns that hobble frontier models, and two commands in th
 
 Claude Platform Claude Code
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
-
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Transform how your organization operates with Claude
 

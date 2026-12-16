@@ -6,11 +6,11 @@ Skills are available for users on Free, Pro, Max, Ultra, Team, and Enterprise pl
 
 ## Prerequisites
 
-**For Enterprise plans:** Owners must check that both **Code execution and file creation** and **Skills** are enabled in **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** in the “Policy” tab. Owners can also upload skills to provision them organization-wide—these skills automatically appear for all users. Once skills are enabled at the organization level, individual members can toggle on example skills, access provisioned skills, and upload their own personal skills in **[Customize > Skills](https://claude.ai/customize/skills)**.
+**For Enterprise plans:** Owners must check that both **Code execution and file creation** and **Skills** are enabled in **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** in the “Policy” tab. Owners can also upload skills to provision them organization-wide—these skills automatically appear for all users. Once skills are enabled at the organization level, individual members can toggle on example skills, access provisioned skills, and upload their own personal skills from **[their skills list](https://claude.ai/customize/skills/yours)**.
 
-**For Team plans:** This feature is enabled by default at the organization level. Once enabled, individual members can toggle on example skills and upload their own in **[Customize > Skills](https://claude.ai/customize/skills)**.
+**For Team plans:** This feature is enabled by default at the organization level. Once enabled, individual members can toggle on example skills and upload their own from **[their skills list](https://claude.ai/customize/skills/yours)**.
 
-**For Free, Pro, Max, and Ultra plans:** You can enable example skills and upload your own in **[Customize > Skills](https://claude.ai/customize/skills)**.
+**For Free, Pro, Max, and Ultra plans:** You can enable example skills and upload your own from **[your skills list](https://claude.ai/customize/skills/yours)**.
 
 ---
 
@@ -20,7 +20,7 @@ Skills are available for users on Free, Pro, Max, Ultra, Team, and Enterprise pl
 
 2. For individual Free, Pro, Max, and Ultra plans: Navigate to **Settings > Capabilities** and ensure that **Code execution and file creation** (called **Create and edit files** in the updated Settings layout) is enabled.
 
-3. Go to **[Customize > Skills](https://claude.ai/customize/skills)**.
+3. Go to **[your skills](https://claude.ai/customize/skills/yours)**.
 
 4. Toggle individual skills on or off as needed.
 
@@ -74,7 +74,7 @@ On Team and Enterprise plans, you can share skills you've created with specific 
 
 To share a skill:
 
-1. Navigate to **[Customize > Skills](https://claude.ai/customize/skills)**.
+1. Go to **[your skills](https://claude.ai/customize/skills/yours)**.
 
 2. Find the skill you created.
 
@@ -98,7 +98,7 @@ On Team and Enterprise plans, you can submit a skill you've created to your orga
 
 To publish a skill:
 
-1. Navigate to **[Customize > Skills](https://claude.ai/customize/skills)**.
+1. Go to **[your skills](https://claude.ai/customize/skills/yours)**.
 
 2. Open the skill you want to publish.
 
@@ -114,7 +114,7 @@ Once published, the skill is managed by your organization. To update it, publish
 
 ## Use skills shared with you
 
-On Team and Enterprise plans, your skills list in **[Customize > Skills](https://claude.ai/customize/skills)** is organized into three sections:
+On Team and Enterprise plans, **[your skills list](https://claude.ai/customize/skills/yours)** is organized into three sections:
 
 - **Personal skills:** Skills you've created or uploaded yourself.
 
@@ -176,7 +176,7 @@ To stop skills from syncing, set `syncClaudeAiSkills` to `false` in your Claude 
 
 ### View your skills
 
-All your skills are listed in **[Customize > Skills](https://claude.ai/customize/skills)**. You can see:
+All your skills are in **[your skills list](https://claude.ai/customize/skills/yours)**. You can see:
 
 - Anthropic skills (created, tested, and maintained by Anthropic)
 
@@ -194,7 +194,7 @@ Toggle any skill on or off using the switch next to it. Disabled skills won't be
 
 To save a copy of a custom skill you've created or uploaded:
 
-1. Navigate to **[Customize > Skills](https://claude.ai/customize/skills)**.
+1. Go to **[your skills](https://claude.ai/customize/skills/yours)**.
 
 2. Find the skill in your skills list and click on it to view the details.
 
@@ -206,7 +206,7 @@ Custom skills don't move when you migrate a personal account to a Team or Enterp
 
 To remove a custom skill you've uploaded:
 
-1. Navigate to **[Customize > Skills](https://claude.ai/customize/skills)**.
+1. Go to **[your skills](https://claude.ai/customize/skills/yours)**.
 
 2. Find the skill in your skills list and click on it to view the details.
 
@@ -214,7 +214,7 @@ To remove a custom skill you've uploaded:
 
 4. To delete the custom skill entirely, click the "..." button next to the toggle, then select "Delete":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797027300&amp;signature=530c0e69e492bb8268314cc9f7acd69fbe975bc560465b3e020fc612e4df5927&amp;req=diEnE8p3nINYWvMW1HO4zSOgDiwowOGuH%2BdCnFXB0uibXEeiMXaHPAXG8pP0%0AQf8E%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797422400&amp;signature=3ebc9d98bb3035abffd102226d8fa4a7fc617679b4436cf246022313757f757a&amp;req=diEnE8p3nINYWvMW3nq%2BgQ%2B4%2F5boh2VOxlUT2ztkCRj4lxzt1BmB06zZU2%2F6%0ALVPCfh4nGgn%2Fqob00uDgLQIA848%3D%0A)
 
 5. Click "Delete" in the confirmation prompt.
 
@@ -244,11 +244,11 @@ When installing a skill from a less-trusted source—including one shared by a c
 
 ### Skills section not visible
 
-Ensure code execution is enabled in **[Settings > Capabilities](https://claude.ai/settings/capabilities)** (Free, Pro, Max, Ultra) or **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** in the “Policy” tab (Team, Enterprise). Then navigate to **[Customize > Skills](https://claude.ai/customize/skills)** to access your skills. Skills require the code execution environment to function.
+Ensure code execution is enabled in **[Settings > Capabilities](https://claude.ai/settings/capabilities)** (Free, Pro, Max, Ultra) or **[Organization settings > Plugins & skills](https://claude.ai/admin-settings/skills)** in the “Policy” tab (Team, Enterprise). Then go to **[your skills](https://claude.ai/customize/skills/yours)**. Skills require the code execution environment to function.
 
 ### Claude isn’t using a skill
 
-- Verify the skill is toggled on in **[Customize > Skills](https://claude.ai/customize/skills)**.
+- Verify the skill is toggled on in **[your skills list](https://claude.ai/customize/skills/yours)**.
 
 - Check that the skill's description field clearly explains when it should be used.
 

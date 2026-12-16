@@ -24,31 +24,27 @@ Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team 
 
 Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Upcoming | Jan 27, 2027
 
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)
 
-[Video 7 min watch
+[Webinar Upcoming | Jan 20, 2027
 
-### Claude Code Review, explained
+### Best Practices for Government: Expanding Claude Across Your Department
 
-Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Code
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+[Webinar Upcoming | Dec 22, 2026
 
-[Article Dec 8, 2026
+### Scheduled tasks: hand Claude the work you repeat every week
 
-### Our PRs doubled every 45 days. Here's how code review kept up.
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 [Article Jul 16, 2026
 
@@ -62,9 +58,53 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 242 resources
+Showing 12 of 248 resources
 
-[Article Oct 19, 2026
+[Article Nov 9, 2026
+
+### Which Claude model should you build with?
+
+How to choose between Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 by task, cost, and effort level.
+
+Claude Platform Claude Code
+
+(opens in new tab)](https://claude.dev/blog/which-claude-model-should-you-build-with/)[Webinar On demand
+
+### Unified Claude: What it means for admins
+
+Chat and Cowork are coming together into a single, simpler Claude experience across web, desktop, and mobile.
+
+Claude Enterprise Claude Cowork 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)[Article Oct 27, 2026
+
+### Manage costs and demonstrate ROI for Claude Code on Google Cloud
+
+Best practices for managing costs and measuring return on investment for Claude Code on Google Cloud.
+
+Claude Code](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud)[Webinar On demand
+
+### Claude Rearview Roadmap Review: October 2026
+
+Your rollout plan depends on knowing what's changed and what matters the most.
+
+Claude Code Claude Platform 3 more: Claude Cowork, Claude apps, and Claude EnterpriseClaude CoworkClaude appsClaude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/93382d9c-795b-4053-9e0f-bcf3e2765258)[Article Oct 22, 2026
+
+### Building agents: When to fold subagents into your main agent loop
+
+When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
+
+Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Webinar On demand
+
+### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered
+
+Your advisors want to use Claude for Financial Advisors. Before you turn on Cowork, you need to know how client data is handled.
+
+Claude Cowork Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)[Article Oct 19, 2026
 
 ### Redesigning source control at Anthropic
 
@@ -108,46 +148,6 @@ A reference implementation walkthrough for a scheduled Claude Managed Agents aut
 
 Claude Platform
 
-(opens in new tab)](https://claude.dev/blog/building-effective-agent-automations/)[Guide 49 min read
-
-### The AI investment firm
-
-We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)[Article Oct 7, 2026
-
-### Automating eval design and hillclimbing with Claude
-
-Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
-
-Claude Platform
-
-(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Oct 6, 2026
-
-### Claude Code in the cloud: a field guide to cloud sessions
-
-What changes when Claude Code runs on its own machine, the workflows where that pays off, and how to connect GitHub on the first try.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/claude-code-in-the-cloud/)[Article Oct 5, 2026
-
-### How Cresta turned CX expertise into an agent builder on the Claude Agent SDK
-
-See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.
-
-Claude Platform](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk)[Webinar On demand
-
-### How to control costs and show ROI for Claude Code on Google Cloud
-
-Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/235c7e08-cbdc-48f6-944b-af9bebfc80ac)[Article Oct 1, 2026
-
-### Getting started with Claude Code mods
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/getting-started-with-claude-code-mods/)
+(opens in new tab)](https://claude.dev/blog/building-effective-agent-automations/)
 
 [View more](https://claude.com/resources/best-practices?page=4)[View previous](https://claude.com/resources/best-practices?page=2)

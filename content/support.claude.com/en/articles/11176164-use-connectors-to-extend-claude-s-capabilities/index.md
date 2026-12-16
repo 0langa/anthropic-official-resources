@@ -38,7 +38,7 @@ You can browse the directory from two areas:
 
 **From settings**
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[the connectors page](https://claude.ai/customize/connectors)**.
 
 2. Click the “+” button next to **Connectors**.
 
@@ -176,7 +176,7 @@ Learn more about tool access modes: **[Manage Claude's tool access](https://supp
 
 To manage your connected services:
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
 2. View all your connected services in the **Connectors** section.
 
@@ -192,7 +192,7 @@ Custom connectors using remote MCP are available on Claude, Cowork, and Claude D
 
 In addition to directory connectors, you can add custom connectors:
 
-1. Navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. Go to **[the connectors page](https://claude.ai/customize/connectors)**.
 
 2. Click “Add.”
 

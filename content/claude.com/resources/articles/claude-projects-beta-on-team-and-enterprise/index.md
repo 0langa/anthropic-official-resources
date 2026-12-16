@@ -50,27 +50,29 @@ Once an Owner [turns projects on (opens in new tab)](https://claude.ai/admin-set
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
 
-### Keep agents working while they wait for tools
+### Bringing Salesforce into Claude
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-### Find and build on artifacts your coworkers share
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+### Introducing a model router for Claude Enterprise
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Make your own phone widgets with Claude
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
 
 ## Transform how your organization operates with Claude
 

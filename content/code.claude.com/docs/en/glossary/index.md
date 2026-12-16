@@ -63,7 +63,7 @@ Learn more: [Auto memory](/docs/en/memory#auto-memory)
 
 ### Auto mode
 
-A [permission mode](#permission-mode) where a separate classifier model reviews actions instead of you, so Claude Code runs most of them without asking you. Claude Code still asks you before actions your explicit ask rules match. The classifier blocks scope escalation, untrusted infrastructure, and [prompt injection](#prompt-injection).
+A [permission mode](#permission-mode) where a classifier model reviews actions instead of you, so Claude Code runs most of them without asking you. Claude Code still asks you before actions your explicit ask rules match. The classifier looks for scope escalation, untrusted infrastructure, and [prompt injection](#prompt-injection), and blocks the actions it judges risky.
 
 * **Claude Code v2.1.283 or later**: auto mode is the [built-in starting permission mode](/docs/en/permission-modes#which-mode-a-session-starts-in) for interactive terminal and VS Code sessions
 * **Earlier versions**: auto mode is the built-in starting permission mode only on Pro, Max, Ultra, and Team plans
@@ -288,7 +288,7 @@ Learn more: [Configure permissions](/docs/en/permissions)
 
 ### Plan mode
 
-A [permission mode](#permission-mode) where Claude researches and proposes changes. It can read, search, and run exploration commands, then presents a plan for approval before starting the work. Enter plan mode with `/plan` or by pressing `Shift+Tab`.
+A [permission mode](#permission-mode) where Claude researches and proposes changes. It can read, search, and run exploration commands, then presents a plan for approval before starting the work.
 
 Learn more: [Analyze before you edit with plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode)
 

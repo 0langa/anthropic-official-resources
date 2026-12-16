@@ -1,6 +1,6 @@
 ![Anthropic x Tenex](https://assets.claude.com/b2457b8378771910ed5e25c50ff2d8217feb75fc.png)
 
-Dec 14, 2026 — 8:30 – 10:00 AM PT
+On demand
 
 # Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -18,7 +18,7 @@ Security leaders and practitioners who are new to using Claude for security work
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

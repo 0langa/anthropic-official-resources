@@ -54,7 +54,7 @@ Three kinds of agent state live on the container's filesystem by default. None o
 | State | Default location |
 | - | - |
 | Session transcripts | `~/.claude/projects/`, or the `projects/` directory under `CLAUDE_CONFIG_DIR` if set |
-| `CLAUDE.md` memory files | `~/.claude/CLAUDE.md` for the user tier and the session's working directory for the project tier |
+| `CLAUDE.md` memory files | User tier: `~/.claude/CLAUDE.md`, or `CLAUDE.md` under `CLAUDE_CONFIG_DIR` if set. Project tier: the session's working directory |
 | Working-directory artifacts | The session's working directory |
 
 To persist transcripts across hosts, configure a [`SessionStore` adapter](/docs/en/agent-sdk/session-storage). Memory files and other working-directory artifacts need their own storage strategy, such as a mounted volume or an object-store sync.
@@ -192,7 +192,7 @@ The container needs your SDK's language runtime:
 * Python 3.10+ for the Python SDK, or Node.js 18.14+ for the TypeScript SDK
 * Both the TypeScript and Python SDKs bundle a native Claude Code binary for most installs, and the spawned CLI needs no separate Node.js install. See the [quickstart's install note](/docs/en/agent-sdk/quickstart) for the installs that need a separate native Claude Code install.
 
-The bundled binary is pinned to the SDK package version, so updating the SDK is how you update the CLI. The SDK follows semver: take patch releases continuously and review the [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md) or [Python](https://github.com/anthropics/claude-agent-sdk-python/blob/main/CHANGELOG.md) changelog before taking a minor.
+The bundled binary is pinned to the SDK package version, so updating the SDK is how you update the CLI. Patch releases can include breaking changes, so review the [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md) or [Python](https://github.com/anthropics/claude-agent-sdk-python/blob/main/CHANGELOG.md) changelog before each update.
 
 ### Resources
 

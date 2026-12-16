@@ -22,9 +22,9 @@ Related articles
 
 - Security
 
-  Sep 10, 2026
+  Dec 15, 2026
 
-  [Detecting and countering misuse of AI: September 2026](https://www.anthropic.com/threat-intelligence-report-september-2026)
+  [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
 
 [View more](https://www.anthropic.com/search?topic=safeguards)
 

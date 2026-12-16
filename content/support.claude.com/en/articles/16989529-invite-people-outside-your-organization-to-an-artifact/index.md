@@ -1,12 +1,12 @@
 # Share artifacts
 
-Updated today
+Updated yesterday
 
 Copy for LLM
 
 This article explains how to share an artifact, who can open it, and what people see when they do. It covers every plan and every place you make artifacts: in a chat, from a template, and in Claude Code.
 
-Artifacts start private to you. Nothing is shared until you share it.
+Artifacts start private to you, and nothing is shared until you share it. You can't share home screen widgets (beta).
 
 <table style="min-width:797px"><tbody><tr><td data-colwidth="197" style="background-color:#e8e8e880;width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Sharing option</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Free</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Pro</b></p></div></td><td data-colwidth="100" style="background-color:#e8e8e880;width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Max</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Ultra</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Team</b></p></div></td><td style="background-color:#e8e8e880"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p><b>Enterprise</b></p></div></td></tr><tr><td data-colwidth="197" style="width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Share with anyone who has the link</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅*</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td data-colwidth="100" style="width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td></tr><tr><td data-colwidth="197" style="width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Share with everyone, or with specific people, in your organization</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td data-colwidth="100" style="width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td></tr><tr><td data-colwidth="197" style="width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Share with groups</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td data-colwidth="100" style="width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td></tr><tr><td data-colwidth="197" style="width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Invite specific people by email (beta)</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td data-colwidth="100" style="width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td></tr><tr><td data-colwidth="197" style="width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Publish a legacy artifact (made in a chat)</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td data-colwidth="100" style="width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td></tr><tr><td data-colwidth="197" style="width:197px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>Share a legacy artifact with "Share &amp; copy link"</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td data-colwidth="100" style="width:100px"><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p> </p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td><td><div class="intercom-interblocks-paragraph no-margin intercom-interblocks-align-left"><p>✅</p></div></td></tr></tbody></table>
 
@@ -45,13 +45,18 @@ On Team and Enterprise plans, if an artifact allows Contributors to upload files
 
 Available in beta on Pro, Max, Ultra, Team, and Enterprise plans.
 
-You can invite specific people by email to access an artifact. They sign in to Claude with the email address you used and open the artifact with the access you give them. Unlike "Anyone with the link," an invitation works only for the person you invite.
+You can invite specific people by email to access an artifact. They sign in to Claude and open the artifact with the access you give them. Unlike "Anyone with the link," each invitation can be accepted by only one person.
+
+**Important:** On Pro, Max, and Ultra plans, anyone with the link in an invitation email can accept it with their own Claude account, including someone it's forwarded to. On Team and Enterprise plans, only someone signed in with the invited address can accept it.
 
 ### Before you invite someone
 
 - **Who can invite:** The artifact's owner. On Team and Enterprise plans, anyone who can edit the artifact can also invite people, including people invited from outside your organization. The owner is notified when someone else invites a person or changes an invited person's access.
 - **Team and Enterprise plans:** **Email invitations outside your organization** needs to be on in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**. It's on by default on Team plans and off on Enterprise plans. If you don't see the option, ask an Owner or Primary Owner. On Enterprise plans, an Owner can turn on **Email invitations within your parent organization** instead, to allow invitations only to colleagues in your company's other organizations. If your organization has a HIPAA-ready configuration, Owners and Primary Owners can't turn on either setting.
-- **The invitee needs a Claude account** with the email address you invited. If they don't have one, they need to create one with that address before they can open the artifact. Claude doesn't tell you whether or not they have an account.
+- **The invitee needs a Claude account.** Which account they can use depends on the artifact owner's plan. Claude doesn't tell you whether or not they have an account.
+
+  - **Pro, Max, and Ultra plans:** They can accept with their existing Claude account, even if it uses a different email address.
+  - **Team and Enterprise plans:** They need an account with the email address you invited. If they don't have one, they need to create one before they can open the artifact.
 - **Some artifacts can't be shared this way.** The "Share" menu tells you when this applies:
 
   - Artifacts that connect to other websites
@@ -94,7 +99,7 @@ People you invite with “Commenter” or "Editor" access can comment, but they 
 
 In the artifact's **Share** menu, people you've invited appear under **Invited from outside your organization**, and pending invitations show when they expire. From there, you can change someone's access or remove them. Removing someone takes away their access right away.
 
-If someone didn't get an invitation email because they didn't have a Claude account yet, ask them to create one with that address. Then remove the invitation and invite them again.
+People don't need a Claude account to get an invitation email. If someone didn't get one, they may have unsubscribed, an earlier email to their address may have bounced, or a daily sending limit may have been reached.
 
 ### When access changes
 
@@ -113,7 +118,7 @@ If someone didn't get an invitation email because they didn't have a Claude acco
 
 ## Who can open a shared artifact
 
-- **Who needs a Claude account:** To open an artifact shared with them or with your organization, people sign in to Claude. Most artifacts shared with "Anyone with the link" open without a Claude account or sign-in. Docs and sheets open only for people signed in to Claude, who can only view them. Some other artifacts show part or all of their content only after the visitor signs in. Legacy artifacts have their own rules, described in **[Publish or share a legacy artifact](https://support.claude.com/en/articles/9547008-share-artifacts)**.
+- **Who needs a Claude account:** To open an artifact shared with them or with your organization, people sign in to Claude. Most artifacts shared with "Anyone with the link" open without a Claude account or sign-in. Most docs created after 4 PM PT on December 14, 2026 do too. Older docs and all sheets open only for people signed in to Claude. Anyone with the link can only view a doc or sheet, and people who aren't signed in won't see comments, charts, diagrams, or some other parts. Some other artifacts show part or all of their content only after the visitor signs in. Legacy artifacts have their own rules, described in **[Publish or share a legacy artifact](https://support.claude.com/en/articles/9547008-share-artifacts)**.
 - **Everyone in your organization:** Only people signed in to your organization can open it.
 - **Anyone with the link:** Anyone who has the link can open it, including people outside your organization and, for most artifacts shared this way, people who aren't signed in to Claude. On Team and Enterprise plans, if an owner turns off **External sharing**, these links stop working until it's turned back on, unless an owner has allowed that artifact individually.
 
@@ -140,7 +145,7 @@ On Team and Enterprise plans, owners can also remove outside access to individua
 
 ### When an artifact's creator leaves your organization
 
-Artifacts shared with your organization stay shared after their creator leaves. On Enterprise plans, they stay on Explore only if someone turned on "Show on Explore," an owner added them, or they're featured. On Team plans, they stay on Explore. An owner or Admin can remove them.
+Artifacts shared with your organization stay shared after their creator leaves. On Enterprise plans, they stay on Explore only if someone turned on "Show on Explore," an owner added them, or they're featured. On Team plans, any that were showing stay on Explore. An owner or Admin can remove them.
 
 To stop sharing an artifact, an Owner or Primary Owner can open **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**, find it by name under **Published artifacts**, and choose "Stop sharing with [organization name]" or "Delete" from its menu.
 
@@ -151,7 +156,10 @@ Legacy artifacts aren't listed there. Only the creator can unshare a legacy arti
 ## Open an artifact you were invited to
 
 1. Open the email from Claude ([no-reply-claude@mail.anthropic.com](mailto:no-reply-claude@mail.anthropic.com)). It shows the email address of the person who invited you and what access you'll have.
-2. Click "View invitation" and sign in to Claude in a web browser with the address the invitation was sent to.
+2. Click "View invitation" and sign in to Claude in a web browser. If you're not sure which plan the artifact's owner has, ask the person who invited you.
+
+   - **If the owner is on a Pro, Max, or Ultra plan:** Sign in to your existing Claude account, even if it uses a different email address.
+   - **If the owner is on a Team or Enterprise plan:** Sign in with the address the invitation was sent to.
 3. Click "Accept and open."
 
 To come back to the artifact later, open the link in the invitation email again or bookmark the artifact. If you were invited to a doc made with Claude Docs, you can ask Claude to work on it with you. Click "Start chat" at the top of the doc (the button reads "Chat" once you’ve started one). Claude can do some of what your access allows. What it reads becomes part of a chat in your account.
@@ -172,7 +180,7 @@ Legacy artifacts show "Publish" (Free, Pro, Max, and Ultra plans) or "Share & co
 2. Click "Publish."
 3. Copy the public link and send it.
 
-Publishing adds the artifact to Artifacts (**[claude.ai/artifacts](https://claude.ai/artifacts)**), so you can find it again outside the original chat.
+Publishing adds the artifact to Artifacts or your library (**[claude.ai/artifacts](https://claude.ai/artifacts)**), so you can find it again outside the original chat.
 
 **Who can open a published chat artifact:**
 

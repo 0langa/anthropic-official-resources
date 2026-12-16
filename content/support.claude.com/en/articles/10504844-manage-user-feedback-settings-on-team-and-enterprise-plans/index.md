@@ -6,7 +6,7 @@ As a Primary Owner or Owner of a Team or Enterprise plan, you can manage the abi
 
 2. Use the toggle to change the **Rate chats** setting for your organization:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1797026400&amp;signature=e96edebb768adf2c66a4954c6e89cded84a51047120d019f97964c72e8995522&amp;req=diAiHst3n4dfWvMW1HO4zYGm8yAcEq7I085gFtEpvcQ1W5xY134oV3i%2B9lzn%0AXtTx0N1fjE%2BSi8SldJo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1797384600&amp;signature=2e19e05a94283b718ff22c90c9bdabe4950ae604c80f384bb43ba3518fd384f3&amp;req=diAiHst3n4dfWvMW1HO4zYGm8yAfGKzK085gFtEpvcQlPYw6%2F2TbQK4agdjW%0AYvDPVbAQ6TyrZcTctBs%3D%0A)
 
 This setting also covers ratings on picks in Explore. When it's off, users can still hide a pick, but their ratings aren't sent to Anthropic.
 

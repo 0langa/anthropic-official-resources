@@ -183,7 +183,7 @@ On a first build, we typically design these platform components alongside the us
 
 Pro tip
 
-Designing a centralized agent platform, such as a shared agent runtime and MCP gateway, lets agent-building teams significantly reduce the time they spend on this step. In our experience, one platform per enterprise or business unit works well; a new platform for each use case does not.
+Designing a centralized agent platform, such as a [shared agent runtime and MCP gateway](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build), lets agent-building teams significantly reduce the time they spend on this step. In our experience, one platform per enterprise or business unit works well; a new platform for each use case does not.
 
 **MCP servers.** We decide how each tool in the architecture connects to the company's systems, which in practice means [designing the MCP servers](https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp). List the reads and writes each step needs, group them into servers (usually one per source system), and design tools around the agent's tasks rather than mirroring every API endpoint. [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) goes deeper on tool design.
 
@@ -388,7 +388,13 @@ Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Ga
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 11, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
 
 ### Giving defenders the advantage in the AI transition
 
@@ -410,15 +416,7 @@ Common harness anti-patterns that hobble frontier models, and two commands in th
 
 Claude Platform Claude Code
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Nov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ## Transform how your organization operates with Claude
 

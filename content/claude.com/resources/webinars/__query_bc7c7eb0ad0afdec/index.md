@@ -16,13 +16,13 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -40,7 +40,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -54,9 +56,23 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 128 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
+
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)[Webinar On demand
+
+### Unified Claude: What it means for admins
+
+Chat and Cowork are coming together into a single, simpler Claude experience across web, desktop, and mobile.
+
+Claude Enterprise Claude Cowork 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)[Webinar On demand
 
 ### Claude Rearview Roadmap Review: October 2026
 
@@ -126,37 +142,23 @@ A lot has changed since you applied to host Claude Corps fellows, and we want yo
 
 Claude Sonnet 5.5 joins Opus 5.5 on the Claude Platform as a faster, lower-cost complement. In this session, Anthropic’s…
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/feb0f842-19cc-48a2-9b52-ad5ad3b75f20)[Webinar On demand
-
-### How to control costs and show ROI for Claude Code on Google Cloud
-
-Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/235c7e08-cbdc-48f6-944b-af9bebfc80ac)[Webinar Oct 1, 2026
-
-### Enterprise Transformation with Claude on AWS: Paths to Production
-
-There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
-
-Claude Platform Claude Enterprise](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-apac-rebroadcast)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/feb0f842-19cc-48a2-9b52-ad5ad3b75f20)
 
 [View more](https://claude.com/resources/webinars?page=3)[View previous](https://claude.com/resources/webinars)
 
 ## Webinar series
+
+[Webinar series 4 webinars
+
+### Guest Lecture Series: Leadership in Engineering
+
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
 Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)
-
-[Webinar series 3 webinars
-
-### Guest Lecture Series: Leadership in Engineering
-
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 6 webinars
 

@@ -165,7 +165,7 @@ The VS Code extension registers its own handler at `vscode://anthropic.claude-co
 
 ## Open a Claude Desktop session on an SSH connection
 
-Claude Desktop handles its own `claude://` links. To open a Desktop session on a remote machine over SSH, see [Open an SSH session from a link](/docs/en/desktop#open-an-ssh-session-from-a-link).
+Claude Desktop handles its own `claude://` links. To open a Desktop session on a remote machine over SSH, see [Share links that open an SSH session](/docs/en/desktop-ssh-admin#open-an-ssh-session-from-a-link).
 
 ## Open a session in the Claude mobile app
 

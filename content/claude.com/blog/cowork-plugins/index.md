@@ -52,29 +52,29 @@ Plugins are currently saved locally to your machine. Better support for [org-wid
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 11, 2026
+[Article Dec 15, 2026
 
-### Giving defenders the advantage in the AI transition
+### Making Claude Science easier to use and share
 
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 10, 2026
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Bringing Salesforce into Claude
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
 
-### Keep agents working while they wait for tools
+### Introducing a model router for Claude Enterprise
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
 
-### Find and build on artifacts your coworkers share
+### Don't let infrastructure slow down your agent build
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
 
 ## Transform how your organization operates with Claude
 

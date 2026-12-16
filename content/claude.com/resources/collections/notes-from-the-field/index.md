@@ -10,7 +10,13 @@ The process our forward deployed engineers use to get agents through use case in
 
 [Read more](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
-[Article Nov 13, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Nov 13, 2026
 
 ### Building always-on agents
 

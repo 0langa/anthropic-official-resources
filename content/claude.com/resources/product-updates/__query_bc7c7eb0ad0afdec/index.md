@@ -10,6 +10,12 @@ The latest news about Claude, including new products, features, and updates.
 
 [Webinar Upcoming | Dec 17, 2026
 
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
+
+[Webinar Upcoming | Dec 17, 2026
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
@@ -22,45 +28,67 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
 
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+[Article Dec 15, 2026
 
-[Article Dec 9, 2026
+### Bringing Salesforce into Claude
 
-### Keep agents working while they wait for tools
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
-
-[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 [Webinar Upcoming | Dec 17, 2026
 
-### Meet Claude Duet: Your Proactive Agent for Work
+### Claude Rearview Roadmap Review: December 2026
 
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
-
-Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
+Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
 
 Advanced filters
 
-Showing 12 of 186 resources
+Showing 12 of 191 resources
 
-[Article Nov 30, 2026
+[Article Dec 9, 2026
+
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+
+Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
+
+### Claude Tag is now generally available in Slack
+
+Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
+
+Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026
+
+### Workload Authorization Grant: an open standard for secure agent access
+
+Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
+
+### Bringing QuickBooks Financial Platform into Claude
+
+Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
+
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Article Dec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[Article Dec 2, 2026
+
+### Run Claude on premises via AWS AI Factories
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)[Article Nov 30, 2026
 
 ### Claude projects are now in beta on Team and Enterprise plans
 
@@ -90,37 +118,6 @@ Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-
 
 Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
 
-Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)[Video 4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)[Article Nov 17, 2026
-
-### Linked billing on the Claude Platform
-
-Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-platform)[Article Nov 12, 2026
-
-### Operate Claude Managed Agents inside your security perimeter
-
-Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.
-
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)[Article Nov 12, 2026
-
-### Introducing Claude for Manufacturing
-
-A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.](https://claude.com/resources/articles/claude-for-manufacturing)[Article Nov 12, 2026
-
-### Introducing Claude Meetings
-
-Add Claude to your video call and get the work started while you talk](https://claude.com/resources/articles/claude-meetings)[Article Nov 10, 2026
-
-### Your apps can now open in Claude, and Claude can work in them
-
-Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
-
-Claude apps MCP](https://claude.com/resources/articles/interactive-connectors-full-tool)
+Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
 
 [View more](https://claude.com/resources/product-updates?page=3)[View previous](https://claude.com/resources/product-updates)

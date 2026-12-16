@@ -4,7 +4,7 @@ The Anthropic Institute Working Paper No. 2026-03
 
 Thomas Lyttelton, Maxim Massenkoff, and Nathan Wilmers
 
-[Download PDF](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf)
+[Download PDF](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf)[Read report](https://www.anthropic.com/research/social-science-rct)
 
 Published
 :   Dec 7, 2026

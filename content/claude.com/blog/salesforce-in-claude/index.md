@@ -4,11 +4,11 @@ Sellers can now research companies, prep for calls, review pipeline, and draft C
 
 - Category [Product updates](https://claude.com/resources/product-updates), [Enterprise](https://claude.com/resources/enterprise-announcements)
 - Product Claude Enterprise
-- Date September 15, 2026
+- Date December 15, 2026
 - Reading time 6 min
 - ShareCopy link
 
-Today we are releasing Salesforce in Claude in beta, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
+Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
 
 Embedded media: https://www.youtube-nocookie.com/embed/t6z0Ea0GwSk?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 
@@ -47,33 +47,33 @@ Alexa Vignone President and Chief Revenue Officer, Salesforce
 
 ## **Getting started**
 
-Salesforce in Claude is available in beta on all paid Claude plans. The [Salesforce MCP](https://claude.ai/directory/bundles/salesforce) is available to install directly through the marketplace today. To install the plugin, admins can request access through [AgentExchange](https://agentexchange.salesforce.com/sales-cloud-in-claude-beta-access) and connect Salesforce once for their entire organization. For admins, we have a [setup guide](https://support.claude.com/en/articles/16952184) with instructions on how to turn this on for your org. For sales leaders, we have a [guide on running an effective sales organization with Claude](https://claude.com/resources/articles/building-an-ai-native-revenue-organization).
+Salesforce in Claude is generally available on Team and Enterprise plans. The [Salesforce MCP](https://claude.ai/directory/bundles/salesforce) is available to install directly through the marketplace today. To install the plugin, admins can request access through [AgentExchange](https://agentexchange.salesforce.com/sales-cloud-in-claude-beta-access) and connect Salesforce once for their entire organization. For admins, we have a [setup guide](https://support.claude.com/en/articles/16952184) with instructions on how to turn this on for your org. For sales leaders, we have a [guide on running an effective sales organization with Claude](https://claude.com/resources/articles/building-an-ai-native-revenue-organization).
+
+*This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.*
 
 ## Related articles
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Article Dec 15, 2026
 
-### Work has a new rhythm with Claude Duet
+### Making Claude Science easier to use and share
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 14, 2026
 
-### Keep agents working while they wait for tools
+### Introducing a model router for Claude Enterprise
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
 
-### Find and build on artifacts your coworkers share
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 14, 2026
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+### Make your own phone widgets with Claude
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+Claude apps](https://claude.com/resources/articles/make-widgets)
 
 ## Transform how your organization operates with Claude
 

@@ -2,7 +2,7 @@
 
 # Security
 
-16
+17
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+
+  [Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+
+  Dec 15, 2026
+
+  Dec 15, 2026
+
+  [### Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)[Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
 - [### Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
   Dec 2, 2026

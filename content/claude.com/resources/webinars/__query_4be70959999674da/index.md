@@ -16,13 +16,13 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
 See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -40,7 +40,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -54,9 +56,25 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 128 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Claude for Investing Teams
+
+Investing runs on documents: CIMs, data rooms, filings, models, memos, LP letters. This session shows investment professionals…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)[Webinar On demand
+
+### Voice and Intelligence: Building the Human Interface for Customer Experience
+
+Scripted phone systems only handle what the script anticipated. Most callers want something it didn't. Voice agents that reason…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)[Webinar On demand
 
 ### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
 
@@ -136,39 +154,23 @@ Join Gagan Bhat from Anthropic's Applied AI team for a live session on how to bu
 
 Claude Managed Agents
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)[Webinar On demand
-
-### Claude on Google Cloud: Monitoring and Securing Agents at Scale
-
-Autonomous agents can now take actions across systems, make decisions without manual human review, and operate at scale. That…
-
-Claude Agent SDK
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)[Webinar On demand
-
-### Claude Corps: How to Become a Host Organization
-
-Many nonprofits want to do more with AI, but not all have the resources or support to realize its benefits on their own. Claude…
-
-Claude for Nonprofits
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecdf6d50-231a-4874-9294-d9b40a5a1160)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)
 
 [View more](https://claude.com/resources/webinars?page=6)[View previous](https://claude.com/resources/webinars?page=4)
 
 ## Webinar series
+
+[Webinar series 4 webinars
+
+### Guest Lecture Series: Leadership in Engineering
+
+Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 2 webinars
 
 ### Claude in Production: Executive Briefings
 
 Live briefings for technology and security leaders on what it takes to run Claude safely at enterprise scale.](https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings)
-
-[Webinar series 3 webinars
-
-### Guest Lecture Series: Leadership in Engineering
-
-Lessons on leading engineering teams, roadmap decisions, and career paths in the AI era.](https://claude.com/resources/webinar-series/guest-lecture-series-leadership-in-engineering)
 
 [Webinar series 6 webinars
 

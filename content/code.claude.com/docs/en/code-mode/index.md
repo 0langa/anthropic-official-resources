@@ -41,7 +41,7 @@ Before you turn on Code Mode, check that you can accept these limits:
 * **Long-running code**: unless [code can run in the background](#long-running-code), you wait for it to finish, and it stops after ten minutes
 * **Connectors**: you can't use [file transfers](/docs/en/mcp#send-files-to-a-connector) to send files
 * **Hooks**: by default, expect a [refused tool call](#tool-call-refused-by-a-hook) when a `PreToolUse` hook doesn't finish, and a [call that can still run](#tool-call-ran-after-a-hook-failed) when the hook fails another way
-* **Unavailable features**: you can't use [Remote Control](/docs/en/remote-control), [Claude in Chrome](/docs/en/chrome), or [computer use](/docs/en/computer-use)
+* **Unavailable features**: you can't use [Remote Control](/docs/en/remote-control), [Claude in Chrome](/docs/en/chrome), [computer use](/docs/en/computer-use), or [MCP events](/docs/en/mcp#mcp-events)
 * **Moving the session**: you can't move the session to the Desktop app or turn it into a [background session](/docs/en/agent-view), and `/fork` can't start a background copy
 
 ## Requirements

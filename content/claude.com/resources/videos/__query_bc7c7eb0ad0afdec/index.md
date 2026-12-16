@@ -18,6 +18,16 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 3 min watch
+
+### How to get the most out of Claude Duet
+
+Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
+
+Claude Duet
+
+(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -43,16 +53,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,9 +67,17 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 60 resources
+Showing 12 of 61 resources
 
-[Video 1 min watch
+[Video 3 min watch
+
+### Getting started with Claude Tag
+
+Add Claude to a channel in a team workspace like Slack and it can keep up with your whole team in real time.
+
+Claude Tag
+
+(opens in new tab)](https://www.youtube.com/watch?v=_f_rtbW_uFM)[Video 1 min watch
 
 ### Introducing Claude Sonnet 5.5
 
@@ -145,14 +153,6 @@ Projects in Claude used to be a folder of chats.
 
 Claude apps
 
-(opens in new tab)](https://www.youtube.com/watch?v=5qt_aGyAsKk)[Video 2 min watch
-
-### Meet Claude Slides, Claude Design and Claude Docs
-
-A deck, a set of social images and a field one-pager from one launch brief, without leaving the conversation.
-
-Claude Design Claude apps
-
-(opens in new tab)](https://www.youtube.com/watch?v=To5nrYqvR44)
+(opens in new tab)](https://www.youtube.com/watch?v=5qt_aGyAsKk)
 
 [View more](https://claude.com/resources/videos?page=3)[View previous](https://claude.com/resources/videos)

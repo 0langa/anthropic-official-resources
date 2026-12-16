@@ -1,6 +1,6 @@
 # Admin management
 
-38 articles
+39 articles
 
 [Set an internal help contact for your organization](https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization)
 
@@ -77,3 +77,5 @@
 [Manage Claude in Academy for your organization](https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization)
 
 [Find your way around Organization settings](https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings)
+
+[Model router in unified Claude (beta)](https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta)

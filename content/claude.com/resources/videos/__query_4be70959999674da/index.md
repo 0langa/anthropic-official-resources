@@ -18,6 +18,16 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 3 min watch
+
+### How to get the most out of Claude Duet
+
+Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
+
+Claude Duet
+
+(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -43,16 +53,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,9 +67,15 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 13 of 60 resources
+Showing 14 of 61 resources
 
-[Video 2 min watch
+[Video 3 min watch
+
+### Plan smarter with Claude for Teachers
+
+Elementary teacher Karina uses Claude for Teachers to get daily feedback and build that coaching into her lesson plans.
+
+(opens in new tab)](https://www.youtube.com/watch?v=V-OOEC5RNaQ)[Video 2 min watch
 
 ### The Briefing: AI for Science
 
@@ -163,6 +169,6 @@ Claude Code Claude Cowork
 
 (opens in new tab)](https://www.youtube.com/watch?v=9DHZLw5653E)
 
-Showing 13 of 60 resources
+Showing 14 of 61 resources
 
 [View previous](https://claude.com/resources/videos?page=4)

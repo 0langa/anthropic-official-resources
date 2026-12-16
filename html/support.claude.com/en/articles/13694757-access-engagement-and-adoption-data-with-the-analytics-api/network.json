@@ -1,7 +1,7 @@
 [
   {
-    "reason": "optional_media_widget_or_analytics",
+    "reason": "outside_scope",
     "type": "script",
-    "url": "https://s-cdn.anthropic.com/s.js"
+    "url": "https://s-cdn.anthropic.com/js/s-122.js"
   }
 ]

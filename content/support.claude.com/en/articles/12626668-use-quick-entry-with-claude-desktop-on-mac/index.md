@@ -40,9 +40,9 @@ When you first open the updated version of Claude Desktop, you'll see a prompt t
 
 Once enabled, double-tapping Option will open a text box where you can type your message and start a new chat. You can also click "New chat" to see your five most recent conversations.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797027300&amp;signature=087601b24ca156cac83c95809c05a4a2494d5c3d3468db3dfe1e97fa725a0d39&amp;req=dSguFcl2lYJZXPMW1HO4zWggDtlRpJuZRC8c%2FcM5c2KoRoOYZKIdr9sXK8ga%0A8zCxwSqHdQmhtyTfCrg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797422400&amp;signature=758814015791320353ffb0ab8c5d3da25ec18decc12572f8c2ccbd0c72ca73ca&amp;req=dSguFcl2lYJZXPMW3nq%2BgSB7eY9Fu%2BdIj%2FnZdG996ePEdyVo9jmk3LjKlhuP%0AV%2FCT0q2fIo1CFriAHsFpyFEUQtw%3D%0A)
 
-### Enable the voice shortcut (optional)
+### Enable the Dictate a new chat message shortcut (optional)
 
 The voice dictation shortcut is disabled by default because it takes over your Caps Lock key.
 
@@ -118,7 +118,7 @@ You can customize quick entry shortcuts in your Claude Desktop settings.
 
   - Custom keyboard shortcut
 
-4. Click the dropdown next to **Voice shortcut** to:
+4. Click the dropdown next to **Dictate a new chat message** to:
 
   - Enable Caps Lock for voice input
 
@@ -166,8 +166,8 @@ Voice dictation transcribes your speech to text in real-time. The transcribed te
 
 ### Can I disable quick entry after enabling it?
 
-Yes. You can disable quick entry shortcuts at any time in **Settings > Desktop app** (or **Settings > System**, under **This computer**, in the older Settings layout). You can turn off the quick access shortcut, voice shortcut, or both.
+Yes. You can disable quick entry shortcuts at any time in **Settings > Desktop app** (or **Settings > System**, under **This computer**, in the older Settings layout). You can turn off the quick access shortcut, the **Dictate a new chat message** shortcut, or both.
 
 ### What if the shortcuts conflict with other apps?
 
-You can customize the quick access shortcut to use Option + Space or create a custom keyboard shortcut that doesn't conflict with your other applications. The voice shortcut can use Caps Lock or a custom keyboard shortcut, or be disabled.
+You can customize the quick access shortcut to use Option + Space or create a custom keyboard shortcut that doesn't conflict with your other applications. The **Dictate a new chat message** shortcut can use Caps Lock or a custom keyboard shortcut, or be disabled.

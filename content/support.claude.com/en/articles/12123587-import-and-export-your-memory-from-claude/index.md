@@ -1,10 +1,10 @@
 # Import and export your memory from Claude
 
-Memory imports are available for Free, Pro, Max, Ultra, Team, and Enterprise plans on the web and Claude Desktop.
+Memory imports are available for Free, Pro, Max, Ultra, Team, and Enterprise plans on the web and Claude Desktop. They aren't currently available for Enterprise organizations that use the legacy memory experience.
 
 You can transfer your memory between Claude and other AI providers. This lets you import memories from other AI providers into Claude, or export your Claude memory for backup or migration.
 
-**Important:** We've introduced an improved experience for memory from chats. The new experience is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). A small number of Team and Enterprise organizations still use the legacy experience.
+**Important:** We've introduced an improved experience for memory from chats. The new experience is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). A small number of users on these plans still use the legacy experience.
 
 - If you see **Settings > Memory**, or a **Memory from chats** setting in **Settings > Your Claude** in the updated Settings layout, you're using the new memory experience, and the main sections that follow apply to you.
 
@@ -26,7 +26,7 @@ You can customize this prompt to exclude any sensitive information before import
 
 To start the import:
 
-- Go to **Settings > Your Claude** (or **Settings > Memory** in the older Settings layout) and select "Start import."
+- Go to **Settings > Your Claude** (or **Settings > Memory** in the older Settings layout) and select "Import."
 
 The import flow will display the prompt shown above, along with a text box where you can paste the results.
 
@@ -52,6 +52,8 @@ To view your memory exactly how Claude sees it, go to **Settings > Your Claude**
 
 ### Import memory into Claude
 
+Memory imports aren't currently available for Enterprise plans on the legacy memory experience.
+
 You can bring your memory over from other AI providers using Claude's built-in import flow.
 
 **Step 1: Export your memory from your current AI service**
@@ -66,7 +68,7 @@ You can customize this prompt to exclude any sensitive information before import
 
 There are two ways to start the import:
 
-- Go to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout), find the **Memory** section, and select "Start import."
+- Go to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout), find the **Memory** section, and select "Import."
 
 - From the home screen, click “Get started” on the "Import memory to Claude" card.
 

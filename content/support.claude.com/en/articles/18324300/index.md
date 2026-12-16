@@ -32,7 +32,7 @@ Ask Claude for a sheet in any chat. For example:
 
 ### From the Artifacts tab
 
-1. Go to the **Artifacts** tab. If you have the new look, open "Library" and click "New" instead.
+1. Go to the **Artifacts** tab. If you see your library instead, open it and select "Artifacts" if you see tabs. If there are no templates on the page, click "New" in the top right.
 
 2. Select the “Sheets” tile.
 

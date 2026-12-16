@@ -6,11 +6,11 @@ Before setting up SSO for your Claude or Claude Console organization, review thi
 
 Our single sign-on feature uses the concept of a "parent organization." This is an entity that stores SSO settings that can be shared across multiple Claude or Console organizations. Your plan type determines whether or not you have a parent organization by default:
 
-| **Plan type**   | **Parent organization**                                |
-| --------------- | ------------------------------------------------------ |
-| Enterprise plan | Created automatically when the organization is set up  |
-| Team plan       | Created when SSO is enabled for the first time         |
-| Claude Console  | Not created automatically; requires action (see below) |
+| **Plan type**   | **Parent organization**                                                                   |
+| --------------- | ----------------------------------------------------------------------------------------- |
+| Enterprise plan | Created automatically when the organization is set up                                     |
+| Team plan       | Created automatically the first time you start domain setup, even if you never enable SSO |
+| Claude Console  | Not created automatically; requires action (see below)                                    |
 
 ### Key things to know
 
@@ -28,7 +28,7 @@ Our single sign-on feature uses the concept of a "parent organization." This is 
 
 You'll need to check the parent organization dynamic depending on your plan:
 
-- **If you have a Team or Enterprise plan:** You can proceed directly to the **[Setting up single sign-on (SSO)](https://support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso)** guide. Your parent organization is already in place (or will be created when you enable SSO for Team plans).
+- **If you have a Team or Enterprise plan:** You can proceed directly to the **[Setting up single sign-on (SSO)](https://support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso)** guide. Your parent organization is already in place (or, for Team plans, will be created the first time you start domain setup).
 
 - **If you have a Claude Console organization and an existing Team or Enterprise plan:** Your Console organization may already be linked to your Team or Enterprise parent organization. Check if you can access **[platform.claude.com/settings/identity](https://platform.claude.com/settings/identity)**. If so, this indicates that the org is linked to the parent organization and SSO is already configured. If not, an Owner on your Team or Enterprise plan can initiate a merge to link your Console organization (see **[Merge organizations](#h_3bad8701c8)** below) to their parent organization and the existing SSO configuration.
 

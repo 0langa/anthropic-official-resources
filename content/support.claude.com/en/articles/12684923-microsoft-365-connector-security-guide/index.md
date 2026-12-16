@@ -419,7 +419,7 @@ Yes. All Graph API calls made by the connector are logged in your organization's
 
 There are multiple revocation methods:
 
-- **Individual:** Users disconnect via **Customize > Connectors**
+- **Individual:** Users disconnect from their connectors
 
 - **Admin-level**: On Team and Enterprise plans, Owners disable the connector in Claude organization settings (all team members affected).
 
@@ -445,7 +445,7 @@ On Free, Pro, Max, and Ultra plans, people can connect a personal Microsoft acco
 
 - **Terms:** On Free, Pro, Max, and Ultra plans, this connection falls under Anthropic's **[Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms)** and **[Privacy Policy](https://www.anthropic.com/legal/privacy)**.
 
-- **Access removal:** People disconnect in Customize > Connectors and can remove the permission in their Microsoft account.
+- **Access removal:** People disconnect from their connectors and can remove the permission in their Microsoft account.
 
 - **Data handling:** The connector retrieves data on demand and doesn't cache file content. For some files and email attachments, Claude can request the original through the connector and save a copy outside Microsoft 365, in the cloud environment or on the computer where Claude is running. This is rolling out gradually and isn't available to everyone. Your original email and files stay in your Microsoft account, but content Claude retrieves becomes part of your chat. Credentials are encrypted and managed by Anthropic's backend infrastructure, and the connector doesn’t see or store passwords. Tool call results in stored chats are retained.
 

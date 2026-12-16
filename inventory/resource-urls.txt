@@ -1324,6 +1324,7 @@ https://claude.com/resources/articles/claude-platform-compliance-api
 https://claude.com/resources/articles/claude-platform-on-aws
 https://claude.com/resources/articles/claude-powered-artifacts
 https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
+https://claude.com/resources/articles/claude-science-easier-to-use-and-share
 https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes
 https://claude.com/resources/articles/claude-security-public-beta
 https://claude.com/resources/articles/claude-tag-generally-available-in-slack
@@ -1543,6 +1544,7 @@ https://claude.com/resources/articles/zero-trust-for-ai-agents
 https://claude.com/resources/articles?categories=product-announcements
 https://claude.com/resources/articles?categories=product-updates
 https://claude.com/resources/articles?page=10
+https://claude.com/resources/articles?page=11
 https://claude.com/resources/articles?page=2
 https://claude.com/resources/articles?page=3
 https://claude.com/resources/articles?page=4
@@ -1555,6 +1557,7 @@ https://claude.com/resources/articles?products=claude-code
 https://claude.com/resources/articles?products=claude-enterprise
 https://claude.com/resources/articles?use-cases=agents
 https://claude.com/resources/best-practices
+https://claude.com/resources/best-practices?page=10
 https://claude.com/resources/best-practices?page=2
 https://claude.com/resources/best-practices?page=3
 https://claude.com/resources/best-practices?page=4
@@ -1736,6 +1739,7 @@ https://claude.com/resources/product-announcements
 https://claude.com/resources/product-updates
 https://claude.com/resources/product-updates?page=10
 https://claude.com/resources/product-updates?page=11
+https://claude.com/resources/product-updates?page=12
 https://claude.com/resources/product-updates?page=2
 https://claude.com/resources/product-updates?page=3
 https://claude.com/resources/product-updates?page=4
@@ -1841,6 +1845,7 @@ https://claude.com/resources/webinars/claude-in-microsoft-foundry-tool-integrati
 https://claude.com/resources/webinars/claude-it-setup-for-nonprofits
 https://claude.com/resources/webinars/claude-on-google-cloud-monitoring-and-securing-agents-at-scale
 https://claude.com/resources/webinars/claude-on-vertex-ai
+https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026
 https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026
 https://claude.com/resources/webinars/claude-rearview-roadmap-review-october-2026
 https://claude.com/resources/webinars/claude-science-ama-how-to-accelerate-scientific-discovery
@@ -1982,6 +1987,7 @@ https://code.claude.com/docs/en/azure-ai-foundry
 https://code.claude.com/docs/en/bedrock-vertex
 https://code.claude.com/docs/en/bedrock-vertex-proxies
 https://code.claude.com/docs/en/best-practices
+https://code.claude.com/docs/en/buddy
 https://code.claude.com/docs/en/champion-kit
 https://code.claude.com/docs/en/changelog
 https://code.claude.com/docs/en/channels
@@ -2030,6 +2036,9 @@ https://code.claude.com/docs/en/desktop-ios-simulator
 https://code.claude.com/docs/en/desktop-linux
 https://code.claude.com/docs/en/desktop-quickstart
 https://code.claude.com/docs/en/desktop-scheduled-tasks
+https://code.claude.com/docs/en/desktop-ssh
+https://code.claude.com/docs/en/desktop-ssh-admin
+https://code.claude.com/docs/en/desktop-ssh-troubleshooting
 https://code.claude.com/docs/en/desktop-wsl
 https://code.claude.com/docs/en/devcontainer
 https://code.claude.com/docs/en/discover-plugins
@@ -2961,6 +2970,7 @@ https://platform.claude.com/docs/en/api/beta/organization/plugins/installation_s
 https://platform.claude.com/docs/en/api/beta/organization/plugins/installation_settings/list
 https://platform.claude.com/docs/en/api/beta/organization/plugins/installation_settings/remove
 https://platform.claude.com/docs/en/api/beta/organization/plugins/installation_settings/set
+https://platform.claude.com/docs/en/api/beta/organization/plugins/installation_settings/update
 https://platform.claude.com/docs/en/api/beta/organization/plugins/list
 https://platform.claude.com/docs/en/api/beta/organization/plugins/retrieve
 https://platform.claude.com/docs/en/api/beta/organization/plugins/shares
@@ -3595,6 +3605,11 @@ https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/list
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/retrieve
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/update
 https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/list
+https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/retrieve
+https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/values/create
+https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/values/list
+https://platform.claude.com/docs/en/api/http/beta/organization/apps/projects/tags/retrieve
+https://platform.claude.com/docs/en/api/http/beta/organization/apps/projects/tags/update
 https://platform.claude.com/docs/en/api/http/beta/organization/claude_code/managed_settings
 https://platform.claude.com/docs/en/api/http/beta/organization/compliance_settings
 https://platform.claude.com/docs/en/api/http/beta/organization/compliance_settings/retrieve
@@ -4015,6 +4030,29 @@ https://platform.claude.com/docs/en/api/organization/invites/list
 https://platform.claude.com/docs/en/api/organization/invites/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/organization/invites/retrieve
 https://platform.claude.com/docs/en/api/organization/invites/retrieve?sdk_languages=curl
+https://platform.claude.com/docs/en/api/organization/plugin_marketplaces
+https://platform.claude.com/docs/en/api/organization/plugin_marketplaces/list
+https://platform.claude.com/docs/en/api/organization/plugin_marketplaces/retrieve
+https://platform.claude.com/docs/en/api/organization/plugin_marketplaces/update
+https://platform.claude.com/docs/en/api/organization/plugin_marketplaces/validate_archive
+https://platform.claude.com/docs/en/api/organization/plugin_marketplaces/validate_repository
+https://platform.claude.com/docs/en/api/organization/plugins
+https://platform.claude.com/docs/en/api/organization/plugins/create
+https://platform.claude.com/docs/en/api/organization/plugins/delete
+https://platform.claude.com/docs/en/api/organization/plugins/installation_settings
+https://platform.claude.com/docs/en/api/organization/plugins/installation_settings/list
+https://platform.claude.com/docs/en/api/organization/plugins/installation_settings/remove
+https://platform.claude.com/docs/en/api/organization/plugins/installation_settings/update
+https://platform.claude.com/docs/en/api/organization/plugins/list
+https://platform.claude.com/docs/en/api/organization/plugins/retrieve
+https://platform.claude.com/docs/en/api/organization/plugins/shares
+https://platform.claude.com/docs/en/api/organization/plugins/shares/list
+https://platform.claude.com/docs/en/api/organization/plugins/update
+https://platform.claude.com/docs/en/api/organization/plugins/versions
+https://platform.claude.com/docs/en/api/organization/plugins/versions/create
+https://platform.claude.com/docs/en/api/organization/plugins/versions/download
+https://platform.claude.com/docs/en/api/organization/plugins/versions/list
+https://platform.claude.com/docs/en/api/organization/plugins/versions/retrieve
 https://platform.claude.com/docs/en/api/organization/rate_limits
 https://platform.claude.com/docs/en/api/organization/rate_limits/list
 https://platform.claude.com/docs/en/api/organization/rate_limits/list?sdk_languages=curl
@@ -4434,6 +4472,7 @@ https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage?cloud=aws
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage?cloud=aws\&sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?cloud=aws
@@ -4485,6 +4524,7 @@ https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api
 https://platform.claude.com/docs/en/manage-claude/ip-allowlist?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/app-review
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/branding-samples
+https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/endpoints-and-parameters
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/endpoints-and-parameters?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing
@@ -4519,6 +4559,7 @@ https://platform.claude.com/docs/en/manage-claude/opentelemetry?sdk_languages=ht
 https://platform.claude.com/docs/en/manage-claude/organization-webhooks
 https://platform.claude.com/docs/en/manage-claude/organization-webhooks?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/plugins-api
+https://platform.claude.com/docs/en/manage-claude/plugins-api/troubleshooting
 https://platform.claude.com/docs/en/manage-claude/plugins-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/plugins-api?sdk_languages=http
 https://platform.claude.com/docs/en/manage-claude/project-tags
@@ -4535,6 +4576,9 @@ https://platform.claude.com/docs/en/manage-claude/rate-limits-api?sdk_languages=
 https://platform.claude.com/docs/en/manage-claude/spend-limits-api
 https://platform.claude.com/docs/en/manage-claude/spend-limits-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api
+https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags
+https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/rules-and-limits
+https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/troubleshooting
 https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api?sdk_languages=http
 https://platform.claude.com/docs/en/manage-claude/usage-cost-api
@@ -5220,6 +5264,7 @@ https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-
 https://support.claude.com/en/articles/14128775-claude-code-on-console-to-enterprise-migration
 https://support.claude.com/en/articles/14233555-set-up-code-review-for-claude-code
 https://support.claude.com/en/articles/14246112-buy-usage-bundles
+https://support.claude.com/en/articles/14290952-mcp-tunnels
 https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory
 https://support.claude.com/en/articles/14328960-identity-verification-on-claude
 https://support.claude.com/en/articles/14447276-configure-a-custom-opentelemetry-collector-for-office-agents
@@ -5515,7 +5560,9 @@ https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enter
 https://support.claude.com/en/articles/18991323
 https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements
 https://support.claude.com/en/articles/18999073
+https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android
 https://support.claude.com/en/articles/18999074
+https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer
@@ -5924,6 +5971,7 @@ https://www.anthropic.com/news/developing-computer-use
 https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership
 https://www.anthropic.com/news/discovering-language-model-behaviors-with-model-written-evaluations
 https://www.anthropic.com/news/disrupting-AI-espionage
+https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
 https://www.anthropic.com/news/distillation-defenses
 https://www.anthropic.com/news/donate-public-first-action
 https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
@@ -6027,7 +6075,9 @@ https://www.anthropic.com/news/paris-ai-summit
 https://www.anthropic.com/news/partnering-with-scale
 https://www.anthropic.com/news/partnerships
 https://www.anthropic.com/news/paul-smith-to-join-anthropic
+https://www.anthropic.com/news/physical-ai
 https://www.anthropic.com/news/policy
+https://www.anthropic.com/news/policy-principles-embedded-evaluators
 https://www.anthropic.com/news/policy-recap-q4-2023
 https://www.anthropic.com/news/political-even-handedness
 https://www.anthropic.com/news/position-open-weights-models
@@ -6222,6 +6272,8 @@ https://www.anthropic.com/research/distributed-representations-composition-super
 https://www.anthropic.com/research/donating-open-source-petri
 https://www.anthropic.com/research/early-progress-drug-development
 https://www.anthropic.com/research/ecdsa-curve-origins
+https://www.anthropic.com/research/economic-index-data-release-december-2026
+https://www.anthropic.com/research/economic-index-december-2026-report
 https://www.anthropic.com/research/economic-index-geography
 https://www.anthropic.com/research/economic-index-june-2026-report
 https://www.anthropic.com/research/economic-index-march-2026-report

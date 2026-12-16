@@ -2,7 +2,7 @@
 
 # Policy
 
-51
+52
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+
+  [Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+
+  Dec 15, 2026
+
+  Dec 15, 2026
+
+  [### Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)[Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 - [### An update on independent evaluators](https://www.anthropic.com/news/an-update-on-independent-evaluators)
 
   [To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.](https://www.anthropic.com/news/an-update-on-independent-evaluators)
@@ -219,15 +228,6 @@ Date
   Aug 28, 2025
 
   [### Updates to Consumer Terms and Privacy Policy](https://www.anthropic.com/news/updates-to-our-consumer-terms)[Claude Free, Pro, and Max users can now opt in to having conversations used to improve models, with a five-year retention period for participants.](https://www.anthropic.com/news/updates-to-our-consumer-terms)
-- [### Introducing the Anthropic National Security and Public Sector Advisory Council](https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council)
-
-  [We are announcing the formation of the Anthropic National Security and Public Sector Advisory Council, a group of leading bipartisan national security and public policy practitioners who will help Anthropic support the U.S. government and closely allied democracies in building and maintaining enduring technological advantages in an era of strategic competition.](https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council)
-
-  Aug 27, 2025
-
-  Aug 27, 2025
-
-  [### Introducing the Anthropic National Security and Public Sector Advisory Council](https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council)[We are announcing the formation of the Anthropic National Security and Public Sector Advisory Council, a group of leading bipartisan national security and public policy practitioners who will help Anthropic support the U.S. government and closely allied democracies in building and maintaining enduring technological advantages in an era of strategic competition.](https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council)
 
 See more
 

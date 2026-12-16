@@ -17,11 +17,11 @@ Search AI agents`⌘K`
 - [Article Nov 12, 2026
 
   ### Using Claude Opus 5.5 as your daily driver for knowledge work](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)
-- [Article May 27, 2026
+- [Article Nov 13, 2026
 
-  ### Zero Trust for AI agents
+  ### Building always-on agents
 
-  Claude Security](https://claude.com/resources/articles/zero-trust-for-ai-agents)
+  Claude Platform](https://claude.com/resources/articles/building-always-on-agents)
 - [Article Sep 23, 2026
 
   ### How to prepare for AI-driven code modernization projects
@@ -32,13 +32,11 @@ Search AI agents`⌘K`
   ### How Anthropic enables self-service data analytics with Claude
 
   Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)
-- [Article Oct 16, 2026
+- [Article Dec 7, 2026
 
-  ### How the Claude Code team does code review
+  ### How Anthropic's engineers turn ideas into AI agents
 
-  Claude Code
-
-  (opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)
+  Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 By topicBy type
 
@@ -70,7 +68,13 @@ Open a pull request and get back to building. Claude can now review pull request
 
 Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 9, 2026
 
 ### Find and build on artifacts your coworkers share
 
@@ -78,25 +82,21 @@ A new Explore page helps your team find what coworkers share, plus a public page
 
 Claude apps](https://claude.com/resources/articles/explore-artifacts)[Webinar Upcoming | Dec 17, 2026
 
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Webinar Upcoming | Dec 17, 2026
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Article Dec 9, 2026
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Article Dec 15, 2026
 
-### Keep agents working while they wait for tools
+### Making Claude Science easier to use and share
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
-
-### Claude Tag is now generally available in Slack
-
-Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.
-
-Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
 
 ## Best practices
 
@@ -114,27 +114,23 @@ Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take 
 
 [Learn more](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
 
-[Webinar Upcoming | Dec 14, 2026
+[Webinar Upcoming | Jan 27, 2027
 
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Video 7 min watch
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)[Webinar Upcoming | Jan 20, 2027
 
-### Claude Code Review, explained
+### Best Practices for Government: Expanding Claude Across Your Department
 
-Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Code
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)[Webinar Upcoming | Dec 22, 2026
 
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)[Article Dec 8, 2026
+### Scheduled tasks: hand Claude the work you repeat every week
 
-### Our PRs doubled every 45 days. Here's how code review kept up.
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
 
 Recurring webinars
 
@@ -144,21 +140,17 @@ Recurring webinars
 - [Building your first workflow with Cowork Webinar](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
 - [Claude Code: Foundations Webinar](https://claude.com/resources/webinars/claude-code-foundations-series)
 
-[Article Dec 8, 2026
+[Webinar Upcoming | Dec 18, 2026
 
-### Unhobbling agent harnesses
+### Connectors: put Claude to work in the tools you use every day
 
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
 
-Claude Platform Claude Code
+Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Webinar Dec 14, 2026
 
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
 
 ## Perspectives
 
@@ -240,9 +232,19 @@ The latest on how enterprises and partners are adopting and building with Claude
 
 [See more](https://claude.com/resources/enterprise-announcements)
 
-[Article Dec 2, 2026
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 2, 2026
 
 ### New ways to build with Claude on AWS
+
+Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
@@ -250,17 +252,7 @@ Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-w
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 9, 2026
-
-### JPMorganChase expands Claude Code to more employees across the firm
-
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
-
-### IDC brings Quanta into Claude and adopts Claude across the company
-
-IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
-
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
 
 ## Articles
 
@@ -268,7 +260,15 @@ News, announcements, and stories from Anthropic about Claude and the people buil
 
 [See more](https://claude.com/resources/articles)
 
-[Article Dec 9, 2026
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 9, 2026
 
 ### Find and build on artifacts your coworkers share
 
@@ -284,17 +284,7 @@ Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-
 
 Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
 
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)[Article Oct 22, 2026
-
-### Building agents: When to fold subagents into your main agent loop
-
-When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
-
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Article Oct 21, 2026
-
-### Introducing Claude Duet
-
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
+Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
 
 ## Guides
 
@@ -344,11 +334,11 @@ Live and recorded sessions with Anthropic and customer teams — demos, deep div
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar Upcoming | Dec 15, 2026
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
-See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Webinar Upcoming | Dec 14, 2026
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -362,7 +352,9 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.](https://claude.com/resources/webinars/the-state-of-cybersecurity)
+A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 ## Videos
 
@@ -378,7 +370,15 @@ Agents now write more code than any of us can read line by line. We asked Morgan
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)[Video 9 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)[Video 3 min watch
+
+### How to get the most out of Claude Duet
+
+Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
+
+Claude Duet
+
+(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -397,12 +397,4 @@ Add Claude to your call with Claude Meetings, and ask it out loud to start a boa
 
 Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
 
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
+(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
