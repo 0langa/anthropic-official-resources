@@ -216,11 +216,25 @@ To learn more, we recommend you:
 
 *Written by Alexander Bricken. I'm grateful for contributions from Alex Paris, Mikaela Grace, Tobias Harrison-Noonan, Michael Segner, and Willem Pienaar. This work reflects the collective efforts of our Applied AI and Forward Deployed Engineering teams at Anthropic.*
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 11, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 11, 2026
 
 ### Giving defenders the advantage in the AI transition
 
@@ -240,7 +254,7 @@ Claude Code
 
 Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
 
-Claude Platform Claude Code
+Claude Platform 1 more: Claude CodeClaude Code
 
 (opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
@@ -250,6 +264,8 @@ The process our forward deployed engineers use to get agents through use case in
 
 Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
+View more
+
 ## Transform how your organization operates with Claude
 
 [See pricing](https://claude.com/pricing)[Contact sales](https://claude.com/contact-sales)
@@ -258,4 +274,4 @@ Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

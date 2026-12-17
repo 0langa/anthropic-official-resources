@@ -2,11 +2,21 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/articles/rss.xml)
+
+Get new articles in your feed reader.
+
+Copy feed link
 
 # Articles
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
+
+[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
 
 [Article Dec 14, 2026
 
@@ -38,29 +48,68 @@ Now you can brainstorm on whiteboards, build sheets, and share data directly in 
 
 Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
 
-[Article Oct 22, 2026
-
-### Building agents: When to fold subagents into your main agent loop
-
-When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
-
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)
-
 [Article Dec 14, 2026
 
-### Make your own phone widgets with Claude
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
 
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)
-
-Featured resource 1 of 5: Make your own phone widgets with Claude
+Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
 
 Advanced filters
 
-Showing 12 of 353 resources
+Showing 12 of 359 resources
 
-[Article Sep 25, 2026
+[Article Sep 30, 2026
+
+### Claude for Government is now generally available
+
+Claude Code CLI and Claude for Microsoft 365 also now available in early access.
+
+Claude Code](https://claude.com/resources/articles/claude-for-government-is-now-generally-available)[Article Sep 29, 2026
+
+### Agents you can coach: how Asana builds human-agent teams with Claude
+
+Arnab Bose, Chief Product Officer at Asana, on how Asana runs AI agents as teammates with scoped roles, shared memory, and work that everyone can see.
+‍
+
+Claude Platform](https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude)[Article Sep 28, 2026
+
+### Claude Sonnet 5.5
+
+Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
+
+Claude apps 1 more: Claude CodeClaude Code
+
+(opens in new tab)](https://www.anthropic.com/claude-sonnet-5-5)[Article Sep 28, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Sep 28, 2026
+
+### Building with Claude Sonnet 5.5
+
+When to choose Sonnet over Opus, what it costs, and how to tune it.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-with-claude-sonnet-5-5/)[Article Sep 28, 2026
+
+### A new approach to agent security with Claude Managed Agents and NVIDIA
+
+Note: This blog has been updated from its original version to include additional technical details on Claude Managed Agents.
+
+Claude Platform](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia)[Article Sep 25, 2026
+
+### Using Claude Code: Spending your effort
+
+What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/spending-your-effort/)[Article Sep 25, 2026
 
 ### What a task costs on Opus 5.5
 
@@ -80,7 +129,7 @@ Claude apps](https://claude.com/resources/articles/build-plugins-for-claude)[Art
 
 Our latest Opus model is priced and trained to optimize costs for how developers code now.
 
-Claude Code Claude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 24, 2026
+Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 24, 2026
 
 ### Claude Tag now supports personal connectors in channels
 
@@ -94,51 +143,6 @@ Inside our performance sprint: the benchmarks Claude built, the loop each Slack 
 
 Claude apps
 
-(opens in new tab)](https://claude.dev/blog/how-we-made-claude-ai-faster/)[Article Sep 23, 2026
-
-### Claude Marketplace: one place to discover plugins, agents, and services from our partners
-
-Find the tools and services to do more with Claude, or list what you've built to grow alongside Claude customers.
-
-Claude Platform](https://claude.com/resources/articles/claude-marketplace)[Article Sep 23, 2026
-
-### How to prepare for AI-driven code modernization projects
-
-How to organize AI-driven modernization projects for critical systems and regulated enterprises.
-
-Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 23, 2026
-
-### How CodeRabbit, Power Digital, and ThoughtSpot scale with Snowflake and Vercel on Claude Marketplace
-
-CodeRabbit expanded its Vercel plan through Claude Marketplace, and Power Digital and ThoughtSpot expanded their Snowflake capacity using their existing Anthropic commitment.
-
-Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace)[Article Sep 22, 2026
-
-### Getting the most out of Opus 5.5 in Claude and Claude Code
-
-How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
-
-Claude Code Claude apps
-
-(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Article Sep 17, 2026
-
-### Projects redesigned: from folder to conversation
-
-A new experience for Claude projects, now available in beta in Claude Code
-
-Claude Code](https://claude.com/resources/articles/projects-redesigned)[Article Sep 17, 2026
-
-### Working at the frontier: How Balyasny Asset Management evaluates and governs Claude Fable 5
-
-Balyasny Asset Management (BAM) Chief AI Officer Charlie Flanagan on why the firm uses Claude Fable 5 and the role of safeguards in deploying frontier intelligence safely and reliably across the organization.
-‍
-
-Claude Platform Claude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Article Sep 16, 2026
-
-### Claude Cowork and chat are now one Claude
-
-You don’t have to choose where a task goes. Claude does more of the work.
-
-Claude apps Claude Cowork](https://claude.com/resources/articles/cowork-is-now-claude)
+(opens in new tab)](https://claude.dev/blog/how-we-made-claude-ai-faster/)
 
 [View more](https://claude.com/resources/articles?page=10)[View previous](https://claude.com/resources/articles?page=8)

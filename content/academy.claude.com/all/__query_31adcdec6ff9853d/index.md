@@ -6,11 +6,11 @@ AllCoursesTutorialsUse casesWebinars
 
 
 
-ProductAll
+ProductAll
 
-RoleAll
+RoleAll
 
-447 resources
+450 resources
 
 [## AI capabilities and limitations
 
@@ -169,9 +169,9 @@ AllCoursesTutorialsUse casesWebinars
 
 
 
-ProductAll
+ProductAll
 
-RoleAll
+RoleAll
 
 30 courses
 
@@ -332,9 +332,9 @@ AllCoursesTutorialsUse casesWebinars
 
 
 
-ProductAll
+ProductAll
 
-RoleAll
+RoleAll
 
 146 tutorials
 
@@ -539,11 +539,11 @@ AllCoursesTutorialsUse casesWebinars
 
 
 
-ProductAll
+ProductAll
 
-RoleAll
+RoleAll
 
-154 use cases
+155 use cases
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-mtc5a1pi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ha2dvss7.png)
 
@@ -750,25 +750,13 @@ AllCoursesTutorialsUse casesWebinars
 
 
 
-ProductAll
+ProductAll
 
-StatusAll
+StatusAll
 
-117 webinars
+119 webinars
 
 [Upcoming
-
-## How legal teams can get started with Claude 
-
-See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
-
-RM
-
-·Dec 15·11:00 AM PT
-
-·Upcoming·Dec 15·11:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Upcoming
 
 ## From Claude Code to an AI-native SDLC 
 
@@ -794,6 +782,18 @@ KAGMNZ
 
  (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming
 
+## Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Dec 17·1:00 PM PT
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Upcoming
+
 ## Back to Individual Contributor (IC) 
 
 Ryan Law on moving from Head of Engineering at Grab back to IC, and what senior IC work looks like as AI agents reshape software.
@@ -805,6 +805,30 @@ RL
 ·Upcoming·Dec 17·5:00 PM PT
 
  (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming
+
+## Connectors: put Claude to work in the tools you use every day 
+
+See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
+
+CHEA
+
+·Dec 18·10:00 AM PT
+
+·Upcoming·Dec 18·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Upcoming
+
+## Scheduled tasks: hand Claude the work you repeat every week 
+
+See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
+
+CHEA
+
+·Dec 22·10:00 AM PT
+
+·Upcoming·Dec 22·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Upcoming
 
 ## Best Practices for Government: Expanding Claude Across Your Department 
 
@@ -1014,28 +1038,4 @@ SA
 
 ·Recording·Oct 8
 
- (opens in new tab)](https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier)[Recording
-
-## Claude Corps Cohort 2: How to Become a Host Organization 
-
-A walkthrough of the Claude Corps Cohort 2 timeline, revised intake interview, selection and matching, and host organization grants and contracts.
-
-CMCCJE
-
-·Oct 8
-
-·Recording·Oct 8
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-corps-cohort-2-how-to-become-a-host-organization)[Recording
-
-## Building with the Claude 5.5 Family: Choosing the Right Model and Getting More from Every Token 
-
-How the Claude 5.5 models were built, how to pick the right one with evals, and cut cost per task with caching and orchestration.
-
-LGBL
-
-·Oct 1
-
-·Recording·Oct 1
-
- (opens in new tab)](https://claude.com/resources/webinars/building-with-the-claude-5-5-family-choosing-the-right-model-and-getting-more-from-every-token)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier)Load more

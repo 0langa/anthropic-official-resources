@@ -19,11 +19,11 @@ Topics
 
 Related articles
 
-- Product
+- Announcements
 
-  Oct 22, 2026
+  Dec 16, 2026
 
-  [Donating Agent Skills to the Agentic AI Foundation](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation)
+  [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
 
 [View more](https://www.anthropic.com/search?topic=model-context-protocol)
 

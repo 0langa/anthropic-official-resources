@@ -12,7 +12,7 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 ## Featured speakers
 
-- ![](https://assets.claude.com/26f1294c84343f1b24c890599a9da235d3993711.png?w=128&h=128&fit=crop)
+- ![](https://assets.claude.com/dffcd55559c262a57e891a09a233392df68e22af.png?w=128&h=128&fit=crop)
 
   Cory Hymel
 

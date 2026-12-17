@@ -302,7 +302,7 @@ When Claude searches your previous chats, you will see this reflected in your cu
 
 Yes, navigate to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout) and find the **Memory** section. Switch the toggle next to “Search and reference chats” off:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1797284700&amp;signature=4e9bc643e2d134586e392167056153d8ca5c03a3ee10f698133cbbfe53fb033e&amp;req=dScmH859nYlXUPMW1HO4zRzXHlgyKzXFJG68qZhl780KpaYQSeeOjCFS8sYd%0AVGzYch6EJdwa0ERJja4%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1797508800&amp;signature=fca2b7717205ff39396512b880a5aca56245d170e9dfa82502ab35e166e9acde&amp;req=dScmH859nYlXUPMW1HO4zRzXHlg1IznKJG68qZhl781SEjGfhI2QheVn7tGh%0AUcY%2F%2Bib9ettzeQt6PLw%3D%0A)
 
 ### Can I exclude a specific past chat from searches?
 
@@ -310,7 +310,7 @@ Incognito chats are available to all Claude users (Free, Pro, Max, Ultra, Team, 
 
 When starting a new chat with Claude outside of a project, you'll see a ghost icon in the upper right corner of your screen:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1797284700&amp;signature=304c241c2b537acaa13ff8b35a0bbe748df978cb969bcbe3208f9317cd33fccd&amp;req=dScmH859nYlWWvMW1HO4za54saRuNIK8XDpzhlKsgjNn0mBvamNvuaYeNs%2Br%0ACdKU2%2FlbVzSPtbQ8hJM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1797508800&amp;signature=7a25d5eb8c436a19828d920c1cfb6dd54bd2077c04103a1558eea99a808986b1&amp;req=dScmH859nYlWWvMW1HO4za54saRpPI6zXDpzhlKsgjP%2B0oB28Lf7tXh5EVME%0A%2Fd9TK6oAz9u0i3ynlrk%3D%0A)
 
 Clicking the ghost icon will open an incognito chat, creating a temporary conversation that isn’t saved to your chat history. Claude won’t pull information from incognito chats when searching previous conversations.
 
@@ -320,7 +320,7 @@ Clicking the ghost icon will open an incognito chat, creating a temporary conver
 
 ### What is Claude's memory?
 
-A small number of Team and Enterprise organizations still use the legacy memory from chats experience. Memory applies to chats on the web, Claude Desktop, and Claude Mobile, and is not currently available for Cowork.
+A small number of Free, Pro, Max, Ultra, Team, and Enterprise users still use the legacy memory from chats experience. Memory applies to chats on the web, Claude Desktop, and Claude Mobile, and is not currently available for Cowork.
 
 Claude can now generate memory based on your chat history. With the addition of memory, Claude transforms from a stateless chat interface into a knowledgeable collaborator that builds understanding over time.
 
@@ -342,7 +342,7 @@ Each project has its own separate memory space and dedicated project summary, so
 
 You can toggle Claude's memory on by navigating to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout):
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1797284700&amp;signature=f6688292ef16607e6aaff1184df621d0f8127bf8aba14cca57c65d43882495ea&amp;req=dScmH859nYlWW%2FMW1HO4zTD5Mcbkf%2BBCBq9N9dRTKYfhHovxwCKeEFhLR4UJ%0AX4StL97alVbqjzKSv3Q%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1797508800&amp;signature=20cdda86a13142137d03c989df9d787c721b7665aff9d9fa4f6ce50c9694554f&amp;req=dScmH859nYlWW%2FMW1HO4zTD5Mcbjd%2BxNBq9N9dRTKYeaoKTO5PL11JQC5AOB%0As3iz5g8cu5ohuTCLboA%3D%0A)
 
 If you want to disable Claude’s memory, click the toggle to see two options:
 
@@ -408,7 +408,7 @@ You maintain control over Claude’s ability to search past chats and use memory
 
 **Importing your memory from other AI tools**
 
-You can now transfer your memory between Claude and other AI services. This feature lets you import memories from other AI assistants or export your Claude memory for backup or migration. This feature is experimental and still in active development, but for best practices, see this article: **[Importing and exporting your memory from Claude](https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude)**.
+You can now transfer your memory between Claude and other AI services. This feature lets you import memories from other AI assistants or export your Claude memory for backup or migration. This feature is experimental and still in active development, but for best practices, see this article: **[Importing and exporting your memory from Claude](https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude)**. Memory imports aren't currently available for Enterprise plans on the legacy memory experience.
 
 ---
 

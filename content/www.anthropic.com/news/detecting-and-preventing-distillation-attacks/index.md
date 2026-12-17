@@ -19,11 +19,11 @@ Topics
 
 Related articles
 
-- Safeguards
+- Security
 
-  Oct 12, 2026
+  Dec 15, 2026
 
-  [Strengthening our defenses against distillation attacks](https://www.anthropic.com/news/distillation-defenses)
+  [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
 
 [View more](https://www.anthropic.com/search?topic=threat-intelligence)
 

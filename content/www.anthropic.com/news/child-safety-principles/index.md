@@ -17,11 +17,11 @@ Topics
 
 Related articles
 
-- Frontier Red Team
+- Security
 
-  Aug 21, 2025
+  Dec 15, 2026
 
-  [Developing nuclear safeguards for AI](https://www.anthropic.com/research/nuclear-safeguards-for-ai)
+  [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
 
 [View more](https://www.anthropic.com/search?topic=limits-on-abuse)
 

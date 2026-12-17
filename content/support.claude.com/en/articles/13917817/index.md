@@ -53,14 +53,6 @@ The most common mismatch: SCIM is configured to send an alias address while SAML
 
 - If only **one or two people** are affected, the issue is likely specific to those accounts. Check their profile directly.
 
-### Step 3 — Check Name ID in SAML configuration
-
-1. In the app settings, go to **SAML → Service provider details**.
-
-2. Confirm that the **Name ID** is set to **Basic Information → Primary email**.
-
-3. If Name ID is set to a custom schema field or alias, it may send a different value than SCIM.
-
 ---
 
 ## Resolution
@@ -71,11 +63,9 @@ Google Workspace's primaryEmail is the most reliable source for both SCIM and SA
 
 1. **Update SCIM provisioning:** In **Apps → Web and mobile apps → [Claude app] → Auto-provisioning → Attribute mapping**, ensure the email attribute maps to primaryEmail.
 
-2. **Update SAML Name ID:** In **SAML → Service provider details**, set **Name ID** to **Basic Information → Primary email**.
+2. **Update SAML attribute mapping:** In the **Attribute mapping** step, ensure the email attribute is mapped to **Basic Information → Primary email**.
 
-3. **Update SAML attribute mapping:** In the **Attribute mapping** step, ensure the email attribute is mapped to **Basic Information → Primary email**.
-
-4. Save all changes.
+3. Save all changes.
 
 ### Trigger a full re-sync
 
@@ -85,7 +75,7 @@ Google Workspace's primaryEmail is the most reliable source for both SCIM and SA
 
 2. Temporarily suspend provisioning, then re-enable it. This triggers a full sync of everyone assigned.
 
-3. Alternatively, remove and re-add affected people from the app assignment to force their individual records to re-provision.
+3. If a full sync doesn't fix specific people, remove them from the app assignment and add them back to force their individual records to re-provision. This signs them out and can permanently revoke their Claude Code keys.
 
 4. Monitor the provisioning logs for errors and confirm emails updated to match the SAML format before asking people to retry.
 
@@ -124,7 +114,6 @@ After correcting the attribute mapping and completing the full sync:
 | **Issue**                                                                 | **Solution**                                                                                                                                                                                             |
 | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | SCIM sends an alias while SAML sends the primary email                    | Always use `primaryEmail` for both.                                                                                                                                                                      |
-| Name ID in SAML settings was not checked                                  | The email attribute in the attribute mapping section determines which Claude account someone signs in to, not Name ID. Make sure the email attribute is mapped to **Primary email**.                     |
 | Custom schema field is blank for some people                              | Stick to standard Google attributes like `primaryEmail`.                                                                                                                                                 |
 | Reprovisioning doesn't trigger automatically after mapping change         | You may need to manually suspend and re-enable provisioning to force a full sync.                                                                                                                        |
 | Someone's primary email changed but the old email still appears in Claude | Don't re-sync. Change the primary email back to the old address, and add the new address as an alias. Syncing while Google sends the new address can remove the original account from your organization. |

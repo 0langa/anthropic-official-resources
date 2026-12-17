@@ -84,11 +84,17 @@ Studies how AI affects people, both individually and collectively.
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
+- [![Collage of a spirograph pattern, an 1892 photograph of an observatory telescope, and a diagram of circles and squares linked by arrows](https://assets.claude.com/e9ead1165af7b4d4cb6dd0cd62660521f0e0866d.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/institute/scaling-agents)
 - [![Collage image of the night sky](https://assets.claude.com/866581b3684abe665f102df7ce43e73269acc469.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+- [![Anthropic Economic Index report: Undercurrents](https://assets.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/economic-index-december-2026-report)
+- [![Rows of people drawn in small dots](https://assets.claude.com/1211d662149b46031ea20952ceb4e9c818e7206d.jpg?w=2560&q=70&fm=webp&fit=max)](https://institute.anthropic.com/your-thoughts-on-ai)
 - [![The political economy of multi-agent governance](https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/multi-agent-governance)
-- [![Abstract illustration of a black circle, like a black hole, at the center of swirling marbled patterns, blue and gold above and brown and pale blue below.](https://assets.claude.com/ec63fc5eb209aafb67c9a140685e4cb13148ea02.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/claude-black-hole-physics)
-- [![AI for scientific discovery: How researchers use Claude](https://assets.claude.com/85655fc29093e4a794f17c32de30480ef38db782.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/how-researchers-use-claude)
-- [![Collage of a vintage lithograph of a schooner heeling in a stormy sea, layered over an aged paper folder and a blue-tinted handwritten ship passenger list.](https://assets.claude.com/14baeb6c50d25035a3981403f8e9db52a1b08a2d.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/agents-judgment-calls)
+
+[Agents](https://www.anthropic.com/search?topic=agents)
+
+Dec 15, 2026[## Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)
+
+Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.
 
 [Science](https://www.anthropic.com/science)
 
@@ -96,29 +102,23 @@ Dec 8, 2026[## A new dwarf planet, hidden in public data](https://www.anthropic.
 
 Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.
 
+[Economics](https://www.anthropic.com/research/team/economics)
+
+Dec 15, 2026[## Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+
+Dec 10, 2026[## Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+
+In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.
+
 [Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
 
 Dec 9, 2026[## The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.
-
-[Science](https://www.anthropic.com/science)
-
-Nov 17, 2026[## Claude solves two open problems in the physics of black holes](https://www.anthropic.com/research/claude-black-hole-physics)
-
-Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Nov 5, 2026[## AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude)
-
-We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.
-
-[Alignment](https://www.anthropic.com/research/team/alignment)
-
-Oct 27, 2026[## How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls)
-
-As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible options the agent would favor. Analysts mostly went with the agent’s side, and few named the agent as a reason afterward.
 
 01
 

@@ -53,9 +53,11 @@ As models with the capabilities of Claude Mythos become part of everyday securit
 
 [Learn more about the Cyber Verification Program (CVP).](https://www.anthropic.com/news/cyber-verification-program)
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
+
+[Explore all resources](https://claude.com/resources)
 
 [Article Nov 23, 2026
 
@@ -79,7 +81,24 @@ Uber's CISO, Philip Martin, on the importance of monitoring and observability fo
 
 Bradley Axen, Head of AI Capabilities at Block, on how his team evaluates new large language models, how Claude Fable 5 orchestrates company-wide code migrations, and why safeguards are a critical part of deploying frontier intelligence responsibly, at scale.
 
-Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)
+Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)[Article Sep 29, 2026
+
+### Agents you can coach: how Asana builds human-agent teams with Claude
+
+Arnab Bose, Chief Product Officer at Asana, on how Asana runs AI agents as teammates with scoped roles, shared memory, and work that everyone can see.
+‍
+
+Claude Platform](https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude)[Article Sep 28, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -89,4 +108,4 @@ Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

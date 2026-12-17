@@ -89,6 +89,7 @@ Actions available in the `Global` context:
 | `app:redraw` | (unbound) | Force terminal redraw |
 | `app:toggleTodos` | Ctrl+T | Toggle visibility of Claude's to-do checklist. This is not the [`/tasks`](/docs/en/commands) background-task view |
 | `app:toggleTranscript` | Ctrl+O | Toggle verbose transcript |
+| `app:openArtifact` | Ctrl+] | Reopen the session's most recent [artifact](/docs/en/artifacts#create-an-artifact) |
 
 ### History actions
 
@@ -114,6 +115,7 @@ Actions available in the `Chat` context:
 | `chat:modelPicker` | Meta+P | Open model picker |
 | `chat:fastMode` | Meta+O | Toggle fast mode |
 | `chat:thinkingToggle` | Meta+T | Toggle extended thinking |
+| `chat:workflowKeywordToggle` | Meta+W | Dismiss or restore the [`ultracode` keyword](/docs/en/workflows#dismiss-or-turn-off-the-keyword) in the current prompt |
 | `chat:submit` | Enter | Submit message |
 | `chat:queueSubmit` | Ctrl+X Enter | Submit the message, marked to wait its turn: while Claude is working, Claude Code [queues it](/docs/en/interactive-mode#queue-messages-while-claude-works) and never interrupts the turn. Unlike `chat:submit`, it submits the draft even while an autocomplete suggestion is highlighted. Requires v2.1.247 or later |
 | `chat:sendNow` | Ctrl+Enter, Ctrl+X Ctrl+S | Send your [queued messages](/docs/en/interactive-mode#queue-messages-while-claude-works), and your draft with them, right away. [When Claude Code sends what you queued](/docs/en/interactive-mode#when-claude-code-sends-what-you-queued) covers what happens to the turn Claude is working on. When nothing is running, the key submits the draft, and in [shell mode](/docs/en/interactive-mode#shell-mode-with-prefix) it only queues the command. Terminals that don't report extended keys deliver `Ctrl+Enter` as plain `Enter`, so `Ctrl+X Ctrl+S` is the binding that works in any terminal. Requires v2.1.275 or later |
@@ -231,6 +233,7 @@ Actions available in the `ThemePicker` context:
 | Action | Default | Description |
 | :- | :- | :- |
 | `theme:toggleSyntaxHighlighting` | Ctrl+T | Toggle syntax highlighting |
+| `theme:editCustom` | Ctrl+E | Edit the highlighted [custom theme](/docs/en/terminal-config#create-a-custom-theme) |
 
 ### Help actions
 
@@ -385,7 +388,7 @@ Actions available in the `Select` context:
 | `select:accept` | Enter | Accept selection |
 | `select:cancel` | Escape | Cancel selection |
 
-In list panels such as `/skills`, `/mcp`, and `/tasks`, Claude Code applies your `select:pageUp`, `select:pageDown`, `select:first`, and `select:last` bindings. In most other lists, such as the `/model` picker, your `select:first` and `select:last` bindings apply. PageUp and PageDown page through the options in those lists regardless of your bindings.
+In list panels such as `/skills`, `/mcp`, and `/tasks`, Claude Code applies your `select:pageUp`, `select:pageDown`, `select:first`, and `select:last` bindings. In most other lists, your `select:first` and `select:last` bindings apply, and the PageUp and PageDown keys page through the options.
 
 Before v2.1.280, those other lists ignored Home, End, and your `select:first` and `select:last` bindings.
 
@@ -447,6 +450,9 @@ Actions available in the `Settings` context. The `select:accept` and `confirm:no
 | Action | Default | Description |
 | :- | :- | :- |
 | `settings:search` | / | Enter search mode |
+| `settings:periodDay` | D | Show the last 24 hours in the [`/usage` plan breakdown](/docs/en/costs#plan-usage-breakdown) |
+| `settings:periodWeek` | W | Show the last 7 days in the `/usage` plan breakdown |
+| `settings:sortByTokens` | T | Toggle sorting the `/skills` list by token count |
 | `settings:retry` | R | Retry loading usage data on error |
 | `settings:fixUsage` | F | Send your session the [`/usage` recommendations](/docs/en/costs#apply-recommendations-with-the-fix-shortcut) Claude Code can apply, when the `/usage` footer offers a fix. Requires v2.1.305 or later |
 | `select:accept` | Enter, Space | Change the selected setting or open its submenu |

@@ -2,7 +2,7 @@
 
 # Physical AI
 
-7
+8
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+  [We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+  Dec 16, 2026
+
+  Dec 16, 2026
+
+  [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)[We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
 - [### University of Washington: Bringing AI agents to the bench](https://www.anthropic.com/physical-ai/university-of-washington)
 
   [Monitored instruments remotely and ran an agent-supervised qPCR.](https://www.anthropic.com/physical-ai/university-of-washington)

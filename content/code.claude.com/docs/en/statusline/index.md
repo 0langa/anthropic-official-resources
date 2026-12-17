@@ -135,7 +135,7 @@ Claude Code runs your script with [JSON session data](#available-data) on stdin 
 
 ### When the status line updates
 
-Your script runs once when a session starts, including when you resume one. After that, it runs again when:
+Your script runs once when a session starts, including when you resume one. After that, Claude Code runs it again on update triggers such as these:
 
 * A new assistant message arrives
 * `/compact` finishes
@@ -1174,6 +1174,7 @@ Claude Code displays your script's output only after the script exits with code 
 
 Outside [fullscreen rendering](/docs/en/fullscreen), Claude Code shows notifications on the same row as your status line. In fullscreen rendering, Claude Code gives notifications a row of their own.
 
-* System notifications like MCP server errors and auto-updates display on the right side of the row. Transient notifications such as the context-low warning also cycle through this area.
+* If you can run the [`/notifications`](/docs/en/commands#all-commands) command, new notifications appear below your status line
+* System notifications like auto-updates display on the right side of the row. Transient notifications such as the context-low warning also cycle through this area.
 * Enabling verbose mode adds a token counter to this area, showing the size of your context as the last API response reported it, not the [per-turn count beside the spinner](/docs/en/costs#read-the-token-count-beside-the-spinner)
 * When a notification doesn't fit beside your status line, the notification moves to a row below

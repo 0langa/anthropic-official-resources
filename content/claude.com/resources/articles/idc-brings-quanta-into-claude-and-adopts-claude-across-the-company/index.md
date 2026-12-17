@@ -43,11 +43,19 @@ Engineering was the first team to adopt Claude, and the rest of the company has 
 
 IDC Quanta customers who use Claude can add the IDC Quanta connector from within Claude. Others can contact IDC or [book a demo](https://idc.com/quanta/book-a-demo). To learn more about Claude for Enterprise, visit anthropic.com/enterprise.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 14, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
 
 ### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 2, 2026
 
@@ -57,7 +65,7 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give cu
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
@@ -65,7 +73,13 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 21, 2026
+
+### HCLTech joins the Claude Partner Network as a Global Premier partner
+
+HCLTech will bring Claude into the solutions it provides for banks, hospitals, telecom companies, and manufacturers.](https://claude.com/resources/articles/hcltech-joins-claude-partner-network)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -75,4 +89,4 @@ Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

@@ -20,11 +20,11 @@ Topics
 
 Related articles
 
-- Partnerships
+- Policy
 
-  Sep 18, 2026
+  Dec 15, 2026
 
-  [Partnering with Accenture on embedded evaluation](https://www.anthropic.com/news/accenture-embedded-evaluation)
+  [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 
 [View more](https://www.anthropic.com/search?topic=safety-evaluations)
 

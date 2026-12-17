@@ -1,8 +1,10 @@
 # Move from standalone Claude Design to Claude
 
-Claude Design is now built into Claude. You can start a design in any conversation, in Claude Code, or from the **Artifacts** page (called **Library** for some accounts). You no longer have to go to a separate site to design, so we closed claude.ai/design on December 14, 2026. If you still have projects from that site, this article explains how to move or download them.
+Claude Design is now built into Claude. You can start a design in any conversation, in Claude Code, or from the **Artifacts** page (called "Your library" on Free, Pro, Max, and Ultra plans). You no longer have to go to a separate site to design, so we closed claude.ai/design on December 14, 2026. If you still have projects from that site, this article explains how to move or download them.
 
 Claude Design is available on Free, Pro, Max, Ultra, Team, and Enterprise plans.
+
+**Important:** The standalone version closed on December 14, 2026. You can no longer open your projects there, fix their files, or read their chats and comments. To move or download a project, open the **Artifacts** page in Claude (called "Your library" on Free, Pro, Max, and Ultra plans), open the "…" menu on the project's row, and choose "Move to Claude" or "Download project."
 
 ## What changed
 
@@ -42,7 +44,7 @@ If a design system isn't shared with everyone after the move, an Owner or Primar
 
 ## After the move
 
-Your moved design systems appear in the design system menu when you make designs and slide decks in Claude. To see them all, choose "View design systems" from the Claude Design menu on the **Artifacts** page.
+Your moved design systems appear in the design system menu when you make designs and slide decks in Claude. To see them all, choose "View design systems" from the Claude Design menu on the **Artifacts** page or your library.
 
 Owners can set your organization's default design system here. Open a design system's menu and choose "Set as default." Click a design system's name to open it.
 
@@ -82,7 +84,7 @@ If you're not sure, contact us before you delete anything.
 
 ## What happens to your projects
 
-The **Artifacts** page in Claude lists up to 300 of your most recent projects from the standalone version.
+The **Artifacts** page or your library in Claude lists up to 300 of your most recent projects from the standalone version.
 
 When you move a project to Claude, it becomes an artifact.
 
@@ -96,7 +98,7 @@ When you move a project to Claude, it becomes an artifact.
 
 To move a project you own:
 
-1. Open the **Artifacts** page in Claude on the web.
+1. Open the **Artifacts** page in Claude on the web. If you see your library instead, open it, and select "Artifacts" if you see tabs.
 
 2. Open the "…" menu on the project's row.
 
@@ -112,11 +114,13 @@ A move can't be undone. Chats and comments don't move, and you can no longer rea
 
 To move several projects at once:
 
-1. Open the **Artifacts** page in Claude on the web. If you belong to more than one Claude organization, make sure the right one is selected first.
+1. Open the **Artifacts** page in Claude on the web. If you see your library instead, open it, and select "Artifacts" if you see tabs.
 
-2. Click "Move" in the **Claude Design lives here now** banner, or "Move your projects" above your list.
+2. If you belong to more than one Claude organization, make sure the right one is selected first.
 
-3. If you see neither, open the Claude Design menu and choose "Move from standalone…" or "Move." To open the menu, click the "…" button on the **Design** tile. If there's no Design tile, click the "…" button at the top right of the page.
+3. Click "Move" in the **Claude Design lives here now** banner, or "Move your projects" above your list.
+
+4. If you see neither, open the Claude Design menu and choose "Move from standalone…" or "Move." To open the menu, click the "…" button on the **Design** tile. If there's no Design tile, click the "…" button at the top right of the page.
 
 Most people get a list of their own projects, templates, and design systems to choose from.
 
@@ -162,7 +166,7 @@ If the project can't move, choose "Download project" from the "…" menu on its 
 
 Projects with files in the way don't move, and the rest do. The results list them under **Can move without some files**. To move them without those files, check which projects are selected, then click "Move without those files."
 
-If you've closed the results, look for the notice about projects that didn't move. You'll find it on the **Artifacts** page in Claude, with a button such as "Review 3 projects."
+If you've closed the results, look for the notice about projects that didn't move. You'll find it on the **Artifacts** page or your library in Claude, with a button such as "Review 3 projects."
 
 After "Move everything," an Owner or the Primary Owner can move everyone's projects without those files. Use this last.
 
@@ -325,7 +329,7 @@ Not in the move results. In the results of a move, work you can't open shows as 
 
 ### Can I download all my projects?
 
-Not all at once. You can download them one at a time from the **Artifacts** page in Claude:
+Not all at once. You can download them one at a time from the **Artifacts** page or your library in Claude:
 
 1. Open the "…" menu on the project's row.
 
@@ -341,7 +345,7 @@ People who don't own a project can also download it from its row if it hasn't mo
 
 Yes, if you own it. This can't be undone.
 
-1. Open the **Artifacts** page in Claude.
+1. Open the **Artifacts** page in Claude. If you see your library instead, open it, and select "Artifacts" if you see tabs.
 
 2. Open the "…" menu on the project's row.
 

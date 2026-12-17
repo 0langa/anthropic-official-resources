@@ -27,11 +27,11 @@ Topics
 
 Related articles
 
-- Societal Impacts
+- Economics
 
-  Dec 10, 2026
+  Dec 15, 2026
 
-  [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+  [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)
 
 [View more](https://www.anthropic.com/search?topic=transparency)
 

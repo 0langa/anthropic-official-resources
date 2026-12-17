@@ -2,6 +2,8 @@
 
 # Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
 
+[Read the PDF](https://www.anthropic.com/document/disrupting-deceptive-recruitment-russia)
+
 ![Collage of a blue weather map, a photo of people lined up with suitcases, and a handwritten ledger page, overlaid with seismograph-style lines.](https://assets.claude.com/a8a4a9c0f511950f85d7929afb4687c35a04555b.webp?w=2560&q=70&fm=webp&fit=max)
 
 Published

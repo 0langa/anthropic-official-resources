@@ -24,7 +24,10 @@ On Windows, Bash sandboxing runs only in WSL2. If your policy sets the `sandbox.
 * **Move developers to WSL2**: have them [install Claude Code in WSL2](/docs/en/setup#install-in-wsl), then [prepare their WSL2 setup](#prepare-linux-and-windows-machines). If you use [server-managed settings](/docs/en/server-managed-settings), pick this option, because those settings reach native Windows computers too.
 * **Skip Windows computers**: deliver the policy through MDM or a `managed-settings.json` file to macOS and Linux computers only
 
-If you set the `enabled` key and omit the `failIfUnavailable` key, Bash commands run unsandboxed on native Windows. If the `allowUnsandboxedCommands` key is also `false`, Claude Code refuses PowerShell commands on native Windows, other than some [excluded commands](/docs/en/sandbox-setup#run-commands-outside-the-sandbox-with-excludedcommands).
+If you change the `failIfUnavailable` key to `false` or remove it, Claude Code starts on native Windows but can't sandbox commands:
+
+* **Bash tool**: commands run unsandboxed
+* **PowerShell tool**: if you also set the [`sandbox.allowUnsandboxedCommands`](/docs/en/settings-reference#sandbox-allowunsandboxedcommands) key to `false`, commands don't run, except for some [excluded commands](/docs/en/sandbox-setup#run-commands-outside-the-sandbox-with-excludedcommands). On most computers without [Git for Windows](/docs/en/setup#install-on-native-windows), PowerShell is Claude's only shell.
 
 ## Deploy a Bash sandboxing policy
 
@@ -75,7 +78,7 @@ The following table shows what each key in the example policy does once you depl
 | [`allowUnsandboxedCommands`](/docs/en/settings-reference#sandbox-allowunsandboxedcommands) | Claude Code ignores Claude's requests to [run a command unsandboxed](/docs/en/sandbox-setup#the-unsandboxed-retry-escape-hatch) |
 | [`autoAllowBashIfSandboxed`](/docs/en/settings-reference#sandbox-autoallowbashifsandboxed) | Sandboxed commands follow permission rules and the permission mode. Set the key to `true` to turn on [auto-allow](/docs/en/sandbox-setup#auto-allow-mode), which approves most sandboxed Bash commands with no prompt. |
 | [`network.allowManagedDomainsOnly`](/docs/en/settings-reference#sandbox-network-allowmanageddomainsonly), [`network.allowedDomains`](/docs/en/settings-reference#sandbox-network-alloweddomains) | The [sandbox network proxy](/docs/en/sandbox-reference#sandbox-network-proxy) refuses hosts you haven't allowed in managed settings, including [hosts Claude names for a command in auto mode](/docs/en/sandbox-reference#per-command-allowed-domains-in-auto-mode) |
-| [`credentials`](/docs/en/settings-reference#sandbox-credentials) | The sandbox hides the contents of the listed files, and Claude Code removes the listed variables from the environment it starts sandboxed commands with. If you deny `~/.ssh`, [git over SSH can fail](/docs/en/sandbox-troubleshooting#git-over-ssh-fails) in sandboxed commands. |
+| [`credentials`](/docs/en/settings-reference#sandbox-credentials) | The sandbox blocks reads of the listed paths, and Claude Code removes the listed variables from the environment it starts sandboxed commands with. If you deny `~/.ssh`, [git over SSH can fail](/docs/en/sandbox-troubleshooting#git-over-ssh-fails) in sandboxed commands. |
 | The other keys set to `false` | [Settings that loosen sandboxing](#keep-developers-from-widening-the-policy) stay off |
 
 If you remove the `failIfUnavailable` key from the example, Claude Code runs Bash commands unsandboxed when sandboxing fails its startup check.

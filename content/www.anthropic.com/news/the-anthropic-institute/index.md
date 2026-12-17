@@ -20,11 +20,11 @@ Topics
 
 Related articles
 
-- Announcements
+- Policy
 
-  Jul 9, 2026
+  Dec 15, 2026
 
-  [Ben Bernanke appointed to Anthropic’s Long-Term Benefit Trust](https://www.anthropic.com/news/ben-bernanke)
+  [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 
 [View more](https://www.anthropic.com/search?topic=institute)
 

@@ -68,10 +68,6 @@ Setting any Claude Desktop policy key hides the **Release channel** setting, and
 
 On the Enterprise plan, owners can set these Claude Desktop controls in Organization settings (beta), with no MDM tool needed, unless you need what an MDM key adds.
 
-- **Turn on “Limit Claude Desktop to allowed organizations (shadow IT)” under “Security” in [Organization settings > Organization and access](https://claude.ai/admin-settings/organization):** After a member signs in to your organization in Claude Desktop on a computer, the app on that computer blocks personal accounts and other organizations you haven't allowed, starting the next time it opens. To block them before anyone signs in, set `forceLoginOrgUUID` through MDM.
-
-  - **Limitations:** This block isn’t permanent. It ends if a member doesn’t use your organization on that computer for 30 days, and anyone using the computer can remove it. If you allow more than one organization, set the same list of allowed organizations in each organization.
-
 - **Turn off “Auto-updates” in [Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities):** Claude Desktop stops checking for and downloading updates. Users can still update from the app menu, and a downloaded update still installs.
 
 - **Allow workspace folders in [Organization settings > Capabilities](https://claude.ai/admin-settings/capabilities):** Choose “Allow only the folders on the list,” or turn it off to allow none. Mark a folder “Read only” and Claude’s file tools can’t change files there.
@@ -83,6 +79,8 @@ On the Enterprise plan, owners can set these Claude Desktop controls in Organiza
 - **Choose “Block all desktop extensions” ([Organization settings > Plugins > Connectors](https://claude.ai/admin-settings/connectors)):** Installed extensions stop working and none can be installed.
 
 If a policy on the computer sets the matching key, the policy wins on that computer, even if it’s less strict. For Auto-updates, `autoUpdaterEnforcementHours` counts too. These settings follow the account, so they don’t apply to a personal account. These settings need Claude Desktop 4.29.0 or later.
+
+To limit Claude Desktop to accounts in your organization, set `forceLoginOrgUUID` through MDM or use tenant restrictions. Learn more about **[tenant restrictions](https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions)**.
 
 ---
 

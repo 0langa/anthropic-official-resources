@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Videos
 
@@ -17,6 +17,26 @@ Agents now write more code than any of us can read line by line. We asked Morgan
 Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+
+[Video 6 min watch
+
+### Hill climbing with Claude Code
+
+An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
+
+[Video 3 min watch
+
+### How to get the most out of Claude Duet
+
+Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
+
+Claude Duet
+
+(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
 
 [Video 9 min watch
 
@@ -35,24 +55,6 @@ Add Claude to your call with Claude Meetings, and ask it out loud to start a boa
 
 (opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
 
-[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
-
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,9 +69,21 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 60 resources
+Showing 12 of 62 resources
 
 [Video 1 min watch
+
+### Claude turns flight data into "look behind you"
+
+Claude built a Mac app that tells you when to look up, and where.
+
+(opens in new tab)](https://www.youtube.com/watch?v=NkJPtSLLDLs)[Video 1 min watch
+
+### Claude codes a sentence traveling through a brain
+
+Claude built an interactive model of the human brain from scratch.
+
+(opens in new tab)](https://www.youtube.com/watch?v=PK_twqwWqp4)[Video 1 min watch
 
 ### Claude designs proteins that bind in the lab
 
@@ -137,20 +151,6 @@ Claude Code
 
 An AI model writes one word at a time, but it doesn't think one word at a time.
 
-(opens in new tab)](https://www.youtube.com/watch?v=j1Vk6Y-23CY)[Video 6 min watch
-
-### How auto mode works with Claude Code
-
-Auto mode lets Claude Code finish long-running work with fewer interruptions, with a separate classifier screening each action.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=b8SV4U6fEIc)[Video 3 min watch
-
-### Plan smarter with Claude for Teachers
-
-Elementary teacher Karina uses Claude for Teachers to get daily feedback and build that coaching into her lesson plans.
-
-(opens in new tab)](https://www.youtube.com/watch?v=V-OOEC5RNaQ)
+(opens in new tab)](https://www.youtube.com/watch?v=j1Vk6Y-23CY)
 
 [View more](https://claude.com/resources/videos?page=5)[View previous](https://claude.com/resources/videos?page=3)

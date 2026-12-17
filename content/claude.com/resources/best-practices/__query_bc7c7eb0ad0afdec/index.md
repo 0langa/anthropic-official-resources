@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Best practices
 
@@ -22,7 +22,7 @@ Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -58,9 +58,31 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 248 resources
+Showing 12 of 251 resources
 
-[Article Nov 25, 2026
+[Article Dec 8, 2026
+
+### Our PRs doubled every 45 days. Here's how code review kept up.
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
+
+### Unhobbling agent harnesses
+
+Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
+
+Claude Platform 1 more: Claude CodeClaude Code
+
+(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
+
+### How Anthropic's engineers turn ideas into AI agents
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -88,13 +110,13 @@ Claude Code
 
 The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
 
-Claude Platform Claude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[Article Nov 17, 2026
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[Article Nov 17, 2026
 
 ### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
 
 How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
 
-Claude Code Claude apps
+Claude Code 1 more: Claude appsClaude apps
 
 (opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[Article Nov 16, 2026
 
@@ -124,22 +146,6 @@ Most nonprofit staff on Claude open a chat, get a decent but generic answer, and
 
 Claude for Nonprofits
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6f40c8ed-a9d9-46cd-8749-62b21d35e1a4)[Article Nov 12, 2026
-
-### Using Claude Opus 5.5 as your daily driver for knowledge work
-
-Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)[Article Nov 10, 2026
-
-### How Curative is building a national provider network with agents on Claude
-
-Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
-
-Claude Platform Claude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article Nov 9, 2026
-
-### Safely scaling multi-agent teams with Claude Fable 5.2
-
-How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.
-
-(opens in new tab)](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6f40c8ed-a9d9-46cd-8749-62b21d35e1a4)
 
 [View more](https://claude.com/resources/best-practices?page=3)[View previous](https://claude.com/resources/best-practices)

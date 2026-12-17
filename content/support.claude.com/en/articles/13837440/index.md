@@ -12,7 +12,7 @@ You can add and use plugins in chat on the web, the Chat tab in Claude Desktop, 
 
 Plugins can also bundle connectors, so the right services are set up for a workflow without you connecting each one. Claude connects to services like Google Drive, Gmail, Slack, DocuSign, and many more.
 
-**Note:** In Cowork, connectors reach external services through Anthropic's cloud, not through your local network. A custom connector must point to a server that's reachable over the public internet from Anthropic's IP ranges. If your organization's servers are behind a firewall or on a private network, see **[Network requirements for custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp#h_b66e88c454)**.
+**Note:** In Cowork, connectors reach external services through Anthropic's cloud, not through your local network. A custom connector must point to a server that's reachable over the public internet from Anthropic's IP ranges, or that your organization connects through an MCP tunnel. If your organization's servers are behind a firewall or on a private network, see **[Network requirements for custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp#h_b66e88c454)**.
 
 ### Use plugins in Claude Code
 
@@ -58,7 +58,7 @@ If your message box shows "Chat" and "Cowork" options and you want to use Cowork
 
 You can also upload a custom plugin file if you built one yourself. On Team and Enterprise plans, a colleague can share a plugin with you directly instead of sending you the file. See **[Use a plugin shared with you](#h_ef985546b4)** below. Plugins you add in Claude on the web or in Claude Desktop are saved to your account, not to your computer, so they follow you to chat, Cowork, and Claude Code.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2100409211/fc01614dde1a616fa31ffaa9cb04/47bacf5b-a810-45b5-a468-9769f1a58ef8?expires=1797286500&amp;signature=63c261316e13785720bdb0ea115b76d2ec11120f7f6a0efa59c4fc1fea4f41d6&amp;req=diEnFs1%2BlINeWPMW1HO4zZF3IxLfO%2FNQxakFVfq5WwytrXhCO%2BA0zF5fXRFM%0AUDhQqNc2MCJdvxxzXGk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2100409211/fc01614dde1a616fa31ffaa9cb04/47bacf5b-a810-45b5-a468-9769f1a58ef8?expires=1797552000&amp;signature=96d344d4f6dc6969f4ba9bfb31a1d67b8bb61214e8d458f43eeae459dda44c94&amp;req=diEnFs1%2BlINeWPMW3nq%2BgVBR61lOvZkW2C1Cn8XYmtAqudeBbwB8cMc0IgLj%0AaFb71tYYBo0moIO8Ul%2FSyBVt2HE%3D%0A)
 
 If you're on the Enterprise plan and your organization has skill scanning turned on, plugins are checked for malicious content when they're installed or updated. A plugin with malicious content is blocked, and one that may carry risk shows a caution banner. Learn more about **[skill and plugin scanning](https://support.claude.com/en/articles/15927065)**.
 
@@ -68,7 +68,7 @@ If you're on the Enterprise plan and your organization has skill scanning turned
 
 Each plugin you add brings skills and commands you can use while working with Claude. Type "/" or click the "+" button to see the available skills from your plugins, in chat and in Cowork. In Cowork, you can also run a plugin's command by typing `/plugin-name:command`. Click any skill to see its details.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797286500&amp;signature=8a18b402b9dce4b479acee314cb1cadb313cd1fbfc9b2e21f1583891a9fc65d1&amp;req=diEiEcp3m4lbXfMW1HO4zf4NBfH%2Bi0aRmKUxugP2BQuMNwe778UII2wnaFsB%0AWhgeL2F7S750ETJMdsk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797552000&amp;signature=987b6f183bdb877a05e0a57e8dc4920e6324b3302718a2591df290580bfdd849&amp;req=diEiEcp3m4lbXfMW3nq%2BgasPOp6KGgXvJ%2BQpIe1p%2BLZXb%2Bs5DLJSWg8gXQD9%0AciolLRjubS25FoMTjt9Yzj%2BUUxU%3D%0A)
 
 ---
 

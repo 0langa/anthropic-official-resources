@@ -16,25 +16,25 @@ The new Claude experience, which combines chat and Cowork, is available on Pro, 
 
 ## Create a project
 
-Find **Projects** in the left navigation panel and click the “+” button (or "New," if you see it) to see the three different ways to create a project:
+Find **Projects** in the left navigation panel. If you have the new look and don't see it, open your library and select the "Projects" tab. Then click the "+" button (or "New," if you see it) to see the three different ways to create a project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183720240/6f6ef438913391703598d86d606c/CleanShot+2026-03-20+at+09_11_43.png?expires=1797286500&amp;signature=7e1a6ddfeb2c66bdbd98b6af6c78def8aa6d18538a34de7294861c2299e3ee6e&amp;req=diEvFc58nYNbWfMW1HO4zcOgigK42S5wZwSvwegvtgxIU22gaMvUF0a19U%2Fm%0A31WpHbVWCAXwh5uTr1I%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183720240/6f6ef438913391703598d86d606c/CleanShot+2026-03-20+at+09_11_43.png?expires=1797509700&amp;signature=91809cef0ae1f6a89f0ac2a75808d960c3710953c44cf4367b74c41af78e0487&amp;req=diEvFc58nYNbWfMW1HO4zcOgigK%2F0SFyZwSvwegvtgyUz7xbitFWJoic2ygp%0AvtawNb%2FIKQ9m%2Fe8hNdQ%3D%0A)
 
 ### Start from scratch
 
 Selecting “Start from scratch” allows you to set up a new folder with instructions and files:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177090014/07832b50003cf7fd3b4e9c7c448b/3385d9b8-c3e7-42b9-ae3f-4d213baa53a7?expires=1797286500&amp;signature=7053c35981b0898e13b74bbfdf0043541024597b91579ac12653d461addc347e&amp;req=diEgEcl3nYFeXfMW1HO4zZCoQopHRnOTvb0suCMAnj3cgMHub1VRjE0u7783%0AW3qOzqkw%2BKjXYFx%2F%2Fng%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177090014/07832b50003cf7fd3b4e9c7c448b/3385d9b8-c3e7-42b9-ae3f-4d213baa53a7?expires=1797509700&amp;signature=4bfb93f974d69097cb7997a0fdff7027000f6428eadedad7c03a69c6d066d070&amp;req=diEgEcl3nYFeXfMW1HO4zZCoQopATnyRvb0suCMAnj16fSqBIIHT%2FpMiy1gZ%0AF2SHnF%2F7xSXupcS5geY%3D%0A)
 
 ### Import from a Claude project
 
 After selecting “Import from project,” you’ll see a “Search projects in Chat…” field:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1797286500&amp;signature=57bfa62a0797469ea03dff2130b49fc8e3ac90a7dec0fb38800ae12d0705391d&amp;req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UWRfwp4ajggUT7FIJz%2B1%2FKOvQDkHvOHYBBK4%0A1dLhr6mLdDoSkDbxmm0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1797509700&amp;signature=aeaf67b1b8e422582ca168d10b40d674bb6d206f8594c461a1f4e4670979ea0e&amp;req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UWRYypEYjggUT7FIJz8vpm%2BMaduOWG5Ozjou%0AMjmUNzKqKRgYxZ5AQ3k%3D%0A)
 
 Clicking into the field will display a drop-down showing your recent projects, but you can also use it to search all your projects. After you select a chat project (bulk upload is not supported), you can name the new Cowork project and choose where to save it on your computer:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183727973/7a25430123d9e13e7c3cdd411f70/CleanShot+2026-03-20+at+09_13_41.png?expires=1797286500&amp;signature=d6cd0a081787a131cbee031ec7fd0549d6f527066ebc0713e6737c98d9fb75f7&amp;req=diEvFc58mohYWvMW1HO4zU%2FKAyRE9CXJI7f%2FdY0VL6hu4srMHEhVliXNh0h7%0A6qeIAj0FS4SzhNz1KaM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2183727973/7a25430123d9e13e7c3cdd411f70/CleanShot+2026-03-20+at+09_13_41.png?expires=1797509700&amp;signature=64f38bc60a15c03f3100b4e59c90d243bff8a2dcc1ef45fe175c02795e5be0e7&amp;req=diEvFc58mohYWvMW1HO4zU%2FKAyRD%2FCrLI7f%2FdY0VL6jsOczu7Nq97rcGchb4%0AmCyF9Izuo4QXn5G918A%3D%0A)
 
 Clicking “Create” will transfer the files and instructions from your existing Claude project and create a new Cowork project.
 
@@ -42,11 +42,11 @@ Clicking “Create” will transfer the files and instructions from your existin
 
 If you select “Use an existing folder,” you’ll be prompted to pick a file to use as context for the new Cowork project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087935/2f0052dae601d0b7fecdc029e1c3/2e3ca9e7-23b1-436e-bbdb-edcd31c41f15?expires=1797286500&amp;signature=bd4d1aa00278a5ee5b5a47340bd3b01db80c99fab02ec0ffa1c73129ada2fab0&amp;req=diEgEcl2mohcXPMW1HO4zejrnjHUHSVauv8e2Xj2xOXY2pf48PCu8SW%2Fx4Fg%0A5TvAk8SzY%2Fb4rpfqKcM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087935/2f0052dae601d0b7fecdc029e1c3/2e3ca9e7-23b1-436e-bbdb-edcd31c41f15?expires=1797509700&amp;signature=91c25037d7a0f3c137bc5d0dff016382e91149d5f3fca298699aef2a030020e3&amp;req=diEgEcl2mohcXPMW1HO4zejrnjHTFSpYuv8e2Xj2xOXhu3RwqyGK5%2F%2BQBr06%0A9LEjg4oTg4zgbY1s5q8%3D%0A)
 
 After selecting a folder, you can name the new Cowork project, choose where to save it on your computer, add instructions, and attach any additional files. Click “Create” to start using your new project:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087937/f59dbe3fc28448a9597ea097cb4d/96a59acb-4054-4b4b-a208-751f9711f535?expires=1797286500&amp;signature=0fc379ce5021f38e18326622b74e090992974ce63230db7b8ca7c827b52e0e0c&amp;req=diEgEcl2mohcXvMW1HO4zUq4VuS2i6Q%2FMfnqHouW6MJ%2BFH8kE%2Bou1eSfmMVe%0AQ4Lv0iAVKpiObIN1sQ0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2177087937/f59dbe3fc28448a9597ea097cb4d/96a59acb-4054-4b4b-a208-751f9711f535?expires=1797509700&amp;signature=6717b565f872ececa1e746cffb91f07a9374cd95ca9e3a22fee891d189a1cfb9&amp;req=diEgEcl2mohcXvMW1HO4zUq4VuSxg6s9MfnqHouW6MIbKrc3mnanSO5wJa6K%0A%2F%2FCR1qu7vxXfR3Wt%2Bn0%3D%0A)
 
 ---
 

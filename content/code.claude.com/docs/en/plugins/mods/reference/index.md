@@ -53,7 +53,7 @@ To change the main conversation's tool list, call `$.ui.invalidate('tool.offer')
 
 ## Subagent starts
 
-`agent.spawn` fires when a subagent or an [agent team](/docs/en/agent-teams) teammate is about to start. To choose the model of one that is starting, call `next({ ...e, model })`.
+The `agent.spawn` event fires before an [agent team](/docs/en/agent-teams) teammate starts and before most subagents start. To choose a starting agent's model, call `next({ ...e, model })`. A [fork](/docs/en/sub-agents#fork-the-current-conversation) keeps its parent's model.
 
 ### Resumed subagent runs
 
@@ -67,9 +67,9 @@ Return `{ deny: reason }` to refuse a resumed run. The run doesn't start, and th
 
 ## Mods API calls
 
-Every [mods API method](#mods-api-methods) is also an event, named for its namespace and method, such as `fs.read`, `model.complete`, or `ui.open`. A hook on one can return `next(e)`, `{ deny: reason }`, or `{ value }`.
+Most [mods API methods](#mods-api-methods) are also events named for their namespace and method, such as `fs.read`, `model.complete`, or `ui.open`. For an event listed in the `OpEventOf` type in [the types for your build](/docs/en/plugins/mods/create#get-the-types-for-your-build), your hook can return `next(e)`, `{ deny: reason }`, or `{ value }`.
 
-Some of these events also fire for Claude Code's own actions, so check whether `next.origin.plugin` is `engine` before you refuse one.
+Some of these events also fire for Claude Code's own actions, where `next.origin.plugin` is `engine` and `next.origin.tier` is `core`. Built-in mods' own calls fire them too, so read `next.origin` before you refuse one.
 
 ### Fields on Claude Code's own `http.fetch` requests
 
@@ -109,7 +109,7 @@ A render site is an extension point in Claude Code's interface. Each row is a va
 | `Underlay`, a layer visible only where the interface is blank | Terminal in fullscreen rendering. Requires Claude Code v2.1.331 or later. |
 | `BesidePromptList` and `UnderlayList`, the order of the `BesidePrompt` cells and `Underlay` layers | The same apps as the site it orders. Requires Claude Code v2.1.331 or later. |
 | [`Placed`](/docs/en/plugins/mods/interface#place-a-row-in-the-transcript) | Terminal |
-| [`Backdrop`](/docs/en/plugins/mods/interface#put-a-backdrop-behind-the-conversation) | `desktop` and `mobile` surfaces. Your hook runs when the Desktop or mobile app asks to draw a backdrop. |
+| [`Backdrop`](/docs/en/plugins/mods/interface#put-a-backdrop-behind-the-conversation) | Desktop |
 | `UserMessage` | Terminal, Desktop, VS Code |
 | `AssistantMessage` | Terminal, Desktop, VS Code |
 | `ToolUse`, `ToolResult`, `ToolGroup` | Terminal, Desktop, VS Code |

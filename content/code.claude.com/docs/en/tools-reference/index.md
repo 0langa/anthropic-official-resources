@@ -14,9 +14,10 @@ The following table lists the built-in tools and what each one does:
 | Tool | Description |
 | :- | :- |
 | `Agent` | Spawns a [subagent](/docs/en/sub-agents) with its own context window to handle a task. With [agent teams](/docs/en/agent-teams) enabled, a call that carries a `name` can launch a [teammate](/docs/en/agent-teams#how-claude-starts-agent-teams) instead. See [Agent tool behavior](#agent-tool-behavior) |
-| `Artifact` | Publishes an HTML or Markdown file to claude.ai as an [artifact](/docs/en/artifacts): a private, interactive page. You can share it with a public link, or inside your organization on Team and Enterprise plans, where public sharing requires an Owner to [enable it](/docs/en/artifacts#control-public-sharing). Requires a Pro, Max, Ultra, Team, or Enterprise plan and `/login` authentication; see [Availability](/docs/en/artifacts#availability) |
+| `Artifact` | Publishes an HTML file to claude.ai as an [artifact](/docs/en/artifacts): a private, interactive page. You can share it with a public link, or inside your organization on Team and Enterprise plans, where public sharing requires an Owner to [enable it](/docs/en/artifacts#control-public-sharing). Requires a Pro, Max, Ultra, Team, or Enterprise plan and `/login` authentication; see [Availability](/docs/en/artifacts#availability) |
 | `AskUserQuestion` | Asks multiple-choice questions to gather requirements or clarify ambiguity. Questions stay open until you answer them by default. See [AskUserQuestion tool behavior](#askuserquestion-tool-behavior) |
 | `Bash` | Executes shell commands in your environment. See [Bash tool behavior](#bash-tool-behavior) |
+| `CodeHost` | Posts a comment, resolves a thread, or re-runs a failed GitLab or Azure DevOps check, under your name. Available during a [`/ship` or `/steward` watch](/docs/en/ship-command#what-claude-does-during-a-watch) on GitLab, Bitbucket, or Azure DevOps, except a [limited watch](/docs/en/ship-command-troubleshooting#your-session-has-a-limited-watch). Requires Claude Code v2.1.348 or later |
 | `CronCreate` | Schedules a recurring or one-shot prompt within the current session. See [session-scoped scheduled tasks](/docs/en/scheduled-tasks) |
 | `CronDelete` | Cancels a session-scoped scheduled task by ID |
 | `CronList` | Lists all session-scoped scheduled tasks |
@@ -47,7 +48,7 @@ The following table lists the built-in tools and what each one does:
 | `ScheduleWakeup` | Reschedules the next iteration of a [self-paced `/loop`](/docs/en/scheduled-tasks#let-claude-choose-the-interval). Claude calls this at the end of each iteration to pick when the next one runs, between one minute and one hour out. To end the loop instead, Claude calls it with `stop: true`, which cancels the pending wakeup. The pending wakeup appears in `session_crons` in [Stop hook input](/docs/en/hooks#stop-input) |
 | `SearchPlugins` | Searches your claude.ai plugin catalog. Available in the same sessions as `ListPlugins` |
 | `SearchSkills` | Searches claude.ai skills. Available in the same sessions as `ListPlugins` |
-| `SendFeedback` | Drafts a feedback report about Claude Code, covering a product problem or Claude's own behavior in the session, and queues it on your machine for you to review. Claude Code sends nothing until you choose to send the draft. See [SendFeedback tool behavior](#sendfeedback-tool-behavior). Requires Claude Code v2.1.238 or later |
+| `SendFeedback` | Removed on December 7, 2026. Previously drafted feedback reports for you to review and send. See [SendFeedback tool behavior](#sendfeedback-tool-behavior) |
 | `SendMessage` | Sends a message to an [agent team](/docs/en/agent-teams) teammate, a [subagent that Claude resumes](/docs/en/sub-agents#resume-subagents) by agent ID or name, or one of your other Claude Code sessions. See [cross-session messaging](/docs/en/cross-session-messaging) for which sessions Claude can reach |
 | `SendUserFile` | Delivers files from the session, such as a generated report, diagram, or screenshot, to the Claude app with an optional caption. Requires the [desktop app](/docs/en/desktop), [Remote Control](/docs/en/remote-control), or a [cloud session](/docs/en/claude-code-on-the-web). With Remote Control or in a cloud session, files pass through Anthropic-hosted infrastructure. Off in most sessions on [third-party providers](/docs/en/third-party-integrations) |
 | `ShareOnboardingGuide` | Uploads `ONBOARDING.md` and returns a share link teammates can open in Claude Code. Called from `/team-onboarding` after the guide is written. Available to claude.ai subscribers on Team and Enterprise plans |
@@ -173,11 +174,11 @@ Claude Code streams a command's output to a working file as the command runs; a 
 | Result | What Claude gets |
 | :- | :- |
 | Valid | Inline up to roughly 30,000 characters by default. Past that, the path of a file saved to the session directory and truncated past 64 MiB, plus a preview of up to 2,000 characters. The preview shows the start of the output, or its start and end in some [cloud sessions](/docs/en/claude-code-on-the-web). Claude reads or searches the file when it needs the rest |
-| Failure | Inline up to roughly 10,000 characters; past that, a head-and-tail excerpt of that size cut from the read-back window, with no file path |
+| Failure | Inline up to roughly 10,000 characters. Past that, a head-and-tail excerpt of that size, with no file path |
 
 A command that exits 1 counts as a valid result for the Bash tool only when Claude Code recognizes exit code 1 as a benign outcome for that command: `grep`, `rg`, `egrep`, `fgrep`, `find`, `diff`, `test`, and `[`, plus `git diff` and `git grep`. Every other command that exits 1 counts as a failure, even when exit 1 is a benign informational outcome: no matches for `pgrep` and `jq -e`, files that differ for `cmp`.
 
-[`BASH_MAX_OUTPUT_LENGTH`](/docs/en/env-vars) sets how many characters of output Claude Code reads back from the working file into a command's result: 30,000 by default, up to a hard ceiling of 150,000. Raise it when your commands routinely overflow that window, such as a verbose build or a full test-suite log. Raising it enlarges the read-back window, which is also the window a failing command's excerpt is cut from. It doesn't raise the inline ceilings: a valid result over the inline ceiling arrives as a file path plus preview regardless of this variable.
+Set the [`BASH_MAX_OUTPUT_LENGTH`](/docs/en/env-vars) variable to change how many characters Claude Code reads back from the start of the working file: 30,000 by default, up to 150,000. Outside [cloud sessions](/docs/en/claude-code-on-the-web), Claude Code takes a failing command's excerpt from this read-back window. To have that excerpt reach further into a verbose build or a full test-suite log, raise the variable.
 
 To change how much of a valid result Claude receives inline, set the [`bashOutputMaxChars`](/docs/en/settings-reference#bashoutputmaxchars) setting instead, up to 128,000 characters. It sizes the inline ceiling and the read-back window together, and Claude Code then ignores `BASH_MAX_OUTPUT_LENGTH`. Requires Claude Code v2.1.261 or later.
 
@@ -215,7 +216,7 @@ Two [environment variables](/docs/en/env-vars) raise these limits, for Bash and 
 
 #### Foreground commands that move to the background
 
-When a foreground command reaches its timeout without finishing, Claude Code moves it to the background instead of stopping it, unless the command starts with `sleep`.
+When a foreground command reaches its timeout, Claude Code can move it to the background.
 
 Setting [`CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1`](/docs/en/env-vars#variables) or running in [bare mode](/docs/en/headless#start-faster-with-bare-mode) disables auto-backgrounding, so a command that reaches its timeout stops instead.
 
@@ -310,7 +311,7 @@ The tool appears only when all of the following are true:
 The EnterWorktree tool creates an isolated [git worktree](/docs/en/worktrees) and switches into it. Given a `path`, it switches into an existing worktree instead of creating a new one.
 
 * **Which worktrees `path` can name**: on first entry the target may be a worktree of the current repository. In a repository that holds other repositories, it may also be a worktree of a repository nested inside it.
-* **When you're prompted**: a `path` outside `.claude/worktrees/` prompts for your approval before entering, since it moves the session's working directory and write access to that location. New-worktree creation and paths under `.claude/worktrees/` don't prompt. Before v2.1.206, Claude entered paths outside `.claude/worktrees/` without a prompt.
+* **Paths outside `.claude/worktrees/`**: Claude Code asks for your approval before Claude enters a worktree there, since the session's working directory and write access move to that location.
 * **From inside a worktree**: from within a worktree session, only the `path` form is available and the target must be under `.claude/worktrees/` of the session's repository. The same holds for a subagent with a pinned working directory, such as [`isolation: worktree`](/docs/en/sub-agents#supported-frontmatter-fields).
 * **When the tool is missing**: once [`permissions.blockWritesOutsideWorkingDirectories`](/docs/en/settings-reference#permissions-blockwritesoutsideworkingdirectories) is on, Claude Code removes `EnterWorktree` and `ExitWorktree` or refuses calls to them. To keep working in worktrees, see [Claude has no `EnterWorktree` tool](/docs/en/worktrees#claude-has-no-enterworktree-tool).
 
@@ -558,7 +559,9 @@ Read refuses a file whose extension it treats as binary, such as `.xlsx`, `.parq
 
 ### Large files
 
-Claude can read a text file larger than a single Read call returns. By default one call returns at most 25,000 tokens, or the value you set in [`CLAUDE_CODE_FILE_READ_MAX_OUTPUT_TOKENS`](/docs/en/env-vars), and refuses a whole file over 256 KB, so Claude reads a larger file in pages with `offset` and `limit`. On Claude Code v2.1.296 or later it can instead read the whole file, or a long line range, in one call by setting `allow_large: true` when it needs to, for example because you asked for the entire file. That read is sized against the room left in the session's [context window](/docs/en/context-window) instead of the default limits. Images, PDFs, and notebooks keep their limits.
+One Read call returns up to a token limit. To change the limit, set the [`CLAUDE_CODE_FILE_READ_MAX_OUTPUT_TOKENS`](/docs/en/env-vars) variable. Claude reads a larger text file in pages with the `offset` and `limit` parameters.
+
+On Claude Code v2.1.296 or later, Claude can instead set `allow_large: true` to read the whole file, or a long line range, in one call. It does this when it needs to, for example because you asked for the entire file. That read is sized against the room left in the session's [context window](/docs/en/context-window) instead of the default limits. Images, PDFs, and notebooks keep their limits.
 
 What Claude receives when a read goes over the default limits:
 
@@ -567,63 +570,9 @@ What Claude receives when a read goes over the default limits:
 
 ## SendFeedback tool behavior
 
-Claude-drafted feedback is a feedback report about Claude Code that Claude writes for you. It requires Claude Code v2.1.238 or later. Claude Code saves each draft on your machine under `~/.claude/feedback/drafts/`, and nothing reaches Anthropic until you send it. Claude drafts one with the SendFeedback tool when:
+Claude-drafted feedback was removed on December 7, 2026, along with its SendFeedback tool, draft cards, and `/feedback` queue. To send feedback, run [`/feedback`](/docs/en/commands#all-commands) at the Claude Code prompt and write the report yourself.
 
-* A tool or command keeps failing
-* It can't help with something you asked for
-* You point out a mistake it made, or it notices one
-* You ask it to file feedback
-
-### What you see when Claude drafts
-
-After Claude queues a draft, you see a card above your prompt with the draft's title. Press `1` to review the draft, press `2` twice to send it as written, or press `0` to dismiss it. A dismissed draft stays in your queue. After you dismiss a card, Claude Code asks whether to turn Claude-drafted feedback off. It stops asking once you've declined twice.
-
-By default, you see at most three cards in a session; Anthropic can adjust that limit from the server without a release. After the limit, and whenever you set [`feedbackDrafts`](/docs/en/settings-reference#feedbackdrafts) to `quiet`, you see only a count of queued drafts in the prompt footer.
-
-### Review and edit a draft
-
-Run `/feedback` with no argument to open your queue. It lists every queued draft from all your sessions, including drafts whose cards you dismissed or never saw. Select a draft to open it for review, where you can:
-
-* Edit the title, area, and details
-* Choose **Send feedback, report only** to omit the conversation in which Claude queued the draft. If you see the **Send feedback with transcript** option, you can choose it to send Anthropic as much of that conversation as Claude Code can attach. On versions before v2.1.332, change **Send transcript** from `yes` to `no` to omit the conversation
-* Discard the draft or leave it in the queue for later
-
-To write a report yourself instead, press `w` for the standard feedback dialog. `/feedback` with text after it, and `/bug`, open that dialog directly.
-
-### Send a draft
-
-When you send a draft, Claude Code submits it the same way as a `/feedback` report, with the same [retention](/docs/en/data-usage#feedback-using-the-%2Ffeedback-command), and deletes the draft from your machine. When you send from the card, it shows `✓ Sent`; when you send from the queue, it closes with a receipt ID.
-
-The report includes the following:
-
-* Your title, area, and details
-* Environment info, such as your Claude Code version, operating system, and model
-* Metadata, such as the draft's session ID and the IDs of recent API requests
-* The conversation transcript, if you include it in the review screen and Claude Code can attach it. Sending from the card doesn't include the transcript
-
-Claude Code keeps your working directory in the local draft so it can find the transcript, and doesn't send the directory.
-
-In [organizations with Zero Data Retention](/docs/en/zero-data-retention#features-disabled-under-zdr), and in organizations with the [HIPAA configuration](/docs/en/hipaa-setup) applied, Claude Code leaves the SendFeedback tool out of your sessions. If a session in an organization with Zero Data Retention still offers the tool, drafts stay on your machine, and sending fails with `Feedback collection is not available for organizations with custom data retention policies.`
-
-### Discard or keep a draft
-
-When you discard a draft, Claude Code deletes it from your machine. A draft you leave in the queue expires after 30 days, or after [`cleanupPeriodDays`](/docs/en/settings-reference#cleanupperioddays) when that's shorter. The queue holds 10 drafts across all your sessions, and when Claude queues an eleventh, Claude Code deletes the oldest. When you run `/exit` with drafts from the session still in the queue, Claude Code asks whether to review them or discard them before exiting.
-
-### Turn Claude-drafted feedback off
-
-Set **Claude-drafted feedback** to `off` in `/config`, which writes the [`feedbackDrafts`](/docs/en/settings-reference#feedbackdrafts) setting, or set [`CLAUDE_CODE_SEND_FEEDBACK=0`](/docs/en/env-vars) for one session. With either, Claude can't queue drafts. To keep drafting on without cards, set `feedbackDrafts` to `quiet` instead. Administrators can set `feedbackDrafts` in [managed settings](/docs/en/managed-settings), which takes precedence over your own setting.
-
-### Sessions without Claude-drafted feedback
-
-Claude Code includes the tool in interactive terminal sessions on your own machine that use the Claude API rather than a cloud provider. It leaves the tool out of:
-
-* Non-interactive `-p` runs and [Agent SDK](/docs/en/agent-sdk/overview) sessions, which have no screen to review the queue on
-* [Cloud sessions](/docs/en/claude-code-on-the-web), which can't write to the queue on your machine
-* Sessions on [Amazon Bedrock](/docs/en/amazon-bedrock), [Claude Platform on AWS](/docs/en/claude-platform-on-aws), [Google Cloud's Agent Platform](/docs/en/google-vertex-ai), or [Microsoft Foundry](/docs/en/microsoft-foundry)
-* Sessions that reach Claude through an [LLM gateway](/docs/en/llm-gateway) with the gateway's own key or token
-* Sessions where you set [`CLAUDE_CODE_SEND_FEEDBACK=0`](/docs/en/env-vars) or [`DISABLE_FEEDBACK_COMMAND=1`](/docs/en/env-vars), set `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC` to any non-empty value, or turned off [feature-flag fetching](/docs/en/env-vars#features-that-need-feature-flag-fetching)
-* Organizations that have turned off product feedback, [organizations with Zero Data Retention](/docs/en/zero-data-retention#features-disabled-under-zdr), and organizations with the [HIPAA configuration](/docs/en/hipaa-setup) applied
-* Sessions where Claude Code has [stopped offering feedback after a refused report](/docs/en/errors#feedback-is-disabled-by-your-organizations-policy)
+Your unsent drafts stay in `~/.claude/feedback/drafts/` as JSON files. [Automatic cleanup](/docs/en/claude-directory#cleaned-up-automatically) can delete a draft once 30 days have passed since it was last saved, or sooner if your [`cleanupPeriodDays`](/docs/en/settings-reference#cleanupperioddays) setting is shorter.
 
 ## Task tool availability
 

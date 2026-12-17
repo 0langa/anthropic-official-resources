@@ -552,11 +552,13 @@ https://www.youtube-nocookie.com/embed/BbcjcnQwseo?enablejsapi=1&origin=https%3A
 https://www.youtube-nocookie.com/embed/Bx4-UAgVS9E?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/C-5wF6tkQ2Q?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/C0O7l-UnYC0?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/D
 https://www.youtube-nocookie.com/embed/D2FcNf2v9KY
 https://www.youtube-nocookie.com/embed/D2FcNf2v9KY?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/DJNaTOFIQPs?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/DW1beSndnQA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/DWSMrpw4YBw?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/D_XDZAfQHkg?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/DmgujoZ1mmk?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/DneX8qtqO
 https://www.youtube-nocookie.com/embed/DneX8qtqO_I?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
@@ -1174,6 +1176,7 @@ https://www.youtube.com/watch?v=DAQJvGjlgVM
 https://www.youtube.com/watch?v=DJNaTOFIQPs
 https://www.youtube.com/watch?v=DW1beSndnQA
 https://www.youtube.com/watch?v=DWSMrpw4YBw
+https://www.youtube.com/watch?v=D_XDZAfQHkg
 https://www.youtube.com/watch?v=DlTCu_pNDHE&list=PLmWCw1CzcFim2obQ-w3ohbULOfwp5lApR&index=5
 https://www.youtube.com/watch?v=DmgujoZ1mmk
 https://www.youtube.com/watch?v=DneX8qtqO_I
@@ -1458,6 +1461,7 @@ https://www.youtube.com/watch?v=rJOmCMeYTuo
 https://www.youtube.com/watch?v=rPBbrFJLDR4
 https://www.youtube.com/watch?v=rTgwSrcrTZQ
 https://www.youtube.com/watch?v=ra1sFJBqYl4
+https://www.youtube.com/watch?v=rjI-Xieb9v8
 https://www.youtube.com/watch?v=rkH4AjoTL5Q
 https://www.youtube.com/watch?v=rl8lEM-uyrQ
 https://www.youtube.com/watch?v=rnEPe8VKvgg

@@ -40,7 +40,7 @@ Claude shows up to work in two forms: **products** your teams use directly such 
 
 ### Claude Chat
 
-The Claude web and desktop app, at [Claude.ai (opens in new tab)](https://claude.ai/redirect/claude_com.v1.bd25757d-8abe-4eb4-bea1-a7cd436ab7ea), is a chat interface for research and drafting. An analyst might use it, for example, to summarize an earnings transcript or pressure-test a thesis before a memo goes to the committee. It is often the first place a new user starts.
+The Claude web and desktop app, at [Claude.ai (opens in new tab)](https://claude.ai/redirect/claude_com.v1.ce20df54-0bdd-4f3b-b26b-5eb06415a109), is a chat interface for research and drafting. An analyst might use it, for example, to summarize an earnings transcript or pressure-test a thesis before a memo goes to the committee. It is often the first place a new user starts.
 
 ### Claude Cowork
 

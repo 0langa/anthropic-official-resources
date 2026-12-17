@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Best practices
 
@@ -22,7 +22,7 @@ Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -58,9 +58,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 248 resources
+Showing 12 of 251 resources
 
-[Article Sep 25, 2026
+[Article Sep 28, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Sep 28, 2026
+
+### Building with Claude Sonnet 5.5
+
+When to choose Sonnet over Opus, what it costs, and how to tune it.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-with-claude-sonnet-5-5/)[Webinar On demand
+
+### Opus 5.5 for Work
+
+Claude Opus 5.5 is now available, and it’s our most capable Opus model for everyday work. It communicates more naturally and it…
+
+Claude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Article Sep 25, 2026
 
 ### Using Claude Code: Spending your effort
 
@@ -90,7 +114,7 @@ Claude Code
 
 Our latest Opus model is priced and trained to optimize costs for how developers code now.
 
-Claude Code Claude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
+Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
 
 ### How we made claude.ai 3x faster in two weeks
 
@@ -110,7 +134,7 @@ Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-
 
 How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
 
-Claude Code Claude apps
+Claude Code 1 more: Claude appsClaude apps
 
 (opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Webinar On demand
 
@@ -128,27 +152,6 @@ Most advisors spend more of their week getting ready for client meetings and fol
 
 Claude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)[Article Sep 17, 2026
-
-### Working at the frontier: How Balyasny Asset Management evaluates and governs Claude Fable 5
-
-Balyasny Asset Management (BAM) Chief AI Officer Charlie Flanagan on why the firm uses Claude Fable 5 and the role of safeguards in deploying frontier intelligence safely and reliably across the organization.
-‍
-
-Claude Platform Claude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Webinar On demand
-
-### Scaling Claude with Cost Controls
-
-Join Anthropic for a practical session on Claude Enterprise cost controls. In 45 minutes, we'll make consumption-pricing spend…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Article Sep 15, 2026
-
-### Building an AI-native revenue organization
-
-In this guide, we share how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.
-
-Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)
 
 [View more](https://claude.com/resources/best-practices?page=6)[View previous](https://claude.com/resources/best-practices?page=4)

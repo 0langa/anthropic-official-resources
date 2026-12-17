@@ -2,11 +2,17 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Product updates
 
 The latest news about Claude, including new products, features, and updates.
+
+[Webinar Upcoming | Dec 17, 2026
+
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -22,45 +28,57 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 14, 2026
+[Article Dec 16, 2026
 
-### Introducing a model router for Claude Enterprise
+### Let users sign up and connect to your plugin with their Claude account
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-[Article Dec 14, 2026
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
 
-### Make your own phone widgets with Claude
+[Article Dec 16, 2026
 
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+### Advancing Claude for Microsoft 365
 
-Claude apps](https://claude.com/resources/articles/make-widgets)
-
-[Article Dec 10, 2026
-
-### Work has a new rhythm with Claude Duet
-
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
-
-Claude Duet
-
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
 
 [Webinar Upcoming | Dec 17, 2026
 
-### Meet Claude Duet: Your Proactive Agent for Work
+### Claude Rearview Roadmap Review: December 2026
 
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
-
-Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
+Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
 
 Advanced filters
 
-Showing 12 of 188 resources
+Showing 12 of 192 resources
 
-[Article Oct 26, 2026
+[Article Nov 4, 2026
+
+### New agents and products for security, productivity, and creative work on Claude Marketplace](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace)[Article Nov 2, 2026
+
+### Make long-running agents faster with message threads
+
+New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.
+
+Claude Platform](https://claude.com/resources/articles/message-threads)[Article Oct 28, 2026
+
+### Smart reports, surveys, and pooled group budgets for Claude Enterprise
+
+In many organizations, members have identified the unique work that Claude can unlock. The next step is expanding that work to every team.
+
+Claude Enterprise](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets)[Article Oct 28, 2026
+
+### Introducing artifacts for legal work
+
+Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.
+
+Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)[Article Oct 27, 2026
+
+### Claude for Financial Advisors
+
+Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.](https://claude.com/resources/articles/claude-for-financial-advisors)[Article Oct 26, 2026
 
 ### Expanding Claude for Nonprofits
 
@@ -82,7 +100,9 @@ Claude Platform](https://claude.com/resources/articles/claude-models-on-google-c
 
 ### Introducing Claude Duet
 
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)[Article Oct 21, 2026
+Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
+
+![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)[Article Oct 21, 2026
 
 ### Claude Security now scans continuously and tracks fixes
 
@@ -94,30 +114,6 @@ Claude Security](https://claude.com/resources/articles/claude-security-now-scans
 
 Catch more bugs before they reach production.
 
-Claude Code](https://claude.com/resources/articles/code-review-is-now-generally-available)[Article Oct 14, 2026
-
-### Agent observability on the Claude Platform
-
-Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Anthropic SDKs on the Claude Platform.](https://claude.com/resources/articles/agent-observability-on-the-claude-platform)[Article Oct 8, 2026
-
-### Build live dashboards and animate explainers with Claude
-
-Claude Dashboards and Claude Motion are now in beta. Docs, Slides, and Design are out of beta and on every Claude plan, including Free.
-
-Claude apps Claude Design 2 more: Claude Cowork and Claude CodeClaude CoworkClaude Code](https://claude.com/resources/articles/dashboards-and-motion)[Article Oct 7, 2026
-
-### Claude Haiku 5.5
-
-Introducing Claude Haiku 5.5: the cheapest, fastest, and most capable small model we’ve ever released.
-
-(opens in new tab)](https://www.anthropic.com/claude-haiku-5-5)[Article Oct 6, 2026
-
-### Claude now works with Google Docs, Sheets, and Slides
-
-Teams that run on Google Workspace can now bring Claude into their files or work on their files directly from Claude, with our new add-on and Google Docs, Sheets, and Slides connectors (in beta).
-
-Claude Enterprise](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides)[Article Oct 6, 2026
-
-### We’re expanding the Claude Startups program to help founders build](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)
+Claude Code](https://claude.com/resources/articles/code-review-is-now-generally-available)
 
 [View more](https://claude.com/resources/product-updates?page=5)[View previous](https://claude.com/resources/product-updates?page=3)

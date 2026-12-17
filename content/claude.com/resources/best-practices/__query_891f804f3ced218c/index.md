@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Best practices
 
@@ -22,7 +22,7 @@ Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -58,9 +58,26 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 248 resources
+Showing 12 of 251 resources
 
-[Article Aug 7, 2026
+[Article Aug 13, 2026
+
+### Securing the frontier: How JetBrains evaluates and deploys Claude Fable 5
+
+JetBrains Agent Systems CTO Vladislav Tankov on how the company evaluates frontier models against its private repositories, when his team reaches for Claude Fable 5, and why he treats safeguards and data retention as central to working with them.
+‍](https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5)[Article Aug 13, 2026
+
+### Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
+
+Claude Tag](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)[Webinar On demand
+
+### Claude Code for Data Engineering
+
+Data engineers are well acquainted with fire drills. A pipeline breaks, but no one knows why or what's impacted downstream. A…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)[Article Aug 7, 2026
 
 ### Running auto mode in production
 
@@ -106,13 +123,13 @@ Claude Cowork
 
 ### Claude models explained: choosing the best model for your use case
 
-Claude Code Claude Cowork 3 more: Claude Design, Claude Enterprise, and Claude PlatformClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Article Jul 24, 2026
+Claude Code 4 more: Claude Cowork, Claude Design, Claude Enterprise, and Claude PlatformClaude CoworkClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Article Jul 24, 2026
 
 ### The new rules of context engineering for Claude 5 generation models
 
 We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
 
-Claude Code Claude Platform
+Claude Code 1 more: Claude PlatformClaude Platform
 
 (opens in new tab)](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)[Article Jul 24, 2026
 
@@ -120,28 +137,6 @@ Claude Code Claude Platform
 
 Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.
 
-Claude Design](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them)[Webinar On demand
-
-### Voice and Intelligence: Building the Human Interface for Customer Experience
-
-Scripted phone systems only handle what the script anticipated. Most callers want something it didn't. Voice agents that reason…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)[Webinar On demand
-
-### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
-
-The Claude lineup is wider than it has ever been: Fable 5 for frontier reasoning and long-horizon agentic work, Opus 4.8 for…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c32e19a5-c4d7-432d-b83c-ec12c4222ab6)[Article Jul 22, 2026
-
-### How Outtake built a cyber investigator on Claude
-
-How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations
-
-Claude Code Claude Platform](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)
+Claude Design](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them)
 
 [View more](https://claude.com/resources/best-practices?page=9)[View previous](https://claude.com/resources/best-practices?page=7)

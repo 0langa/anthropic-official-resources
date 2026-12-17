@@ -146,7 +146,7 @@ Cowork has three modes that control when Claude asks your permission before taki
 | **"Auto" mode**   | Runs without asking you and without the automated check. The exception is a tool its connector marks as destructive, such as one that deletes data: that tool is still checked, or Claude asks you first. | Runs without asking you, unless an automated check flags the action as risky. | Asks for permission (**see below**)         | Denied                                   |
 | **"Skip" mode**   | Approved                                                                                                                                                                                                  | Approved                                                                      | Asks for permission (**see below**)         | Denied                                   |
 
-In Auto mode, an automated check reviews actions before they run, except as noted in the table. It can miss risky actions. To approve every "Needs approval" action yourself, use Manual. As a reminder, you control which connectors Claude can use via the "+" menu in the chat box or the **[Customize > Connectors](https://claude.ai/customize/connectors)** page.
+In Auto mode, an automated check reviews actions before they run, except as noted in the table. It can miss risky actions. To approve every "Needs approval" action yourself, use Manual. As a reminder, you control which connectors Claude can use via the "+" menu in the chat box or from **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
 **Note:** On Team and Enterprise plans, your admin controls whether "Automatically approve" is available to your organization and whether new tasks start in it. If your admin turns it off, the mode doesn't appear in your mode selector. Your organization may also require per-task approval for write-capable connector tools, so "Always allow" preferences may not apply. See **[Use Claude Cowork on Team and Enterprise plans](https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans#h_1bd1fa754d)**.
 
@@ -166,7 +166,7 @@ Auto mode applies to all of your existing connectors, plugins, the built-in brow
 
 To approve a specific connector tool yourself, such as one that sends email, set it to "Always ask." Claude is built to ask before each use of that tool, in chat and Cowork, in every mode. It isn't fully supported in research yet.
 
-1. On the web or in Claude Desktop, navigate to **[Customize > Connectors](https://claude.ai/customize/connectors)**.
+1. On the web or in Claude Desktop, go to **[your connectors](https://claude.ai/customize/connectors/yours)**.
 
 2. Select the connector.
 
@@ -198,7 +198,7 @@ To set global instructions:
 
 3. Type your instructions in the text box and click "Save":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1797285600&amp;signature=9c8b7cb0e541623a970ba61d822045d00c26594bfb8b74817c9ec9fdad6a0a67&amp;req=diUlE8B8m4lYXfMW1HO4zcDl69%2FuPlS28iWjaktE942pzSSY02ky7lhCY1A%2B%0At%2BbjIFj7Polavfzs%2Bd0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2525926874/15324ac4155d7802272e8bdef04b/ec66cd09-a4db-4f1d-8f30-226c9d126333?expires=1797509700&amp;signature=1b4b784fe7dbfa22aeb97bc4f80fc76b582ef42dd1e75594bb30a337990cc076&amp;req=diUlE8B8m4lYXfMW1HO4zcDl69%2FpNli38iWjaktE9402fIBRIJbkSjdg7%2FU%2F%0AG8x%2BlKoj8r2uUw0zWos%3D%0A)
 
 ### Folder instructions
 

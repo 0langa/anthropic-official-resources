@@ -1,6 +1,6 @@
 # Account management
 
-17 articles
+18 articles
 
 [Log in to your Claude account](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
@@ -35,3 +35,5 @@
 [Use two-step verification by text message](https://support.claude.com/en/articles/18927075-use-two-step-verification-by-text-message)
 
 [Create a Claude profile and choose a username](https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username)
+
+[Use your Claude account to sign in to other apps](https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps)

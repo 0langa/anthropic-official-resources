@@ -4,11 +4,11 @@ Sellers can now research companies, prep for calls, review pipeline, and draft C
 
 - Category [Product updates](https://claude.com/resources/product-updates), [Enterprise](https://claude.com/resources/enterprise-announcements)
 - Product Claude Enterprise
-- Date September 15, 2026
+- Date December 15, 2026
 - Reading time 6 min
 - ShareCopy link
 
-Today we are releasing Salesforce in Claude in beta, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
+Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
 
 Embedded media: https://www.youtube-nocookie.com/embed/t6z0Ea0GwSk?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 
@@ -47,33 +47,47 @@ Alexa Vignone President and Chief Revenue Officer, Salesforce
 
 ## **Getting started**
 
-Salesforce in Claude is available in beta on all paid Claude plans. The [Salesforce MCP](https://claude.ai/directory/bundles/salesforce) is available to install directly through the marketplace today. To install the plugin, admins can request access through [AgentExchange](https://agentexchange.salesforce.com/sales-cloud-in-claude-beta-access) and connect Salesforce once for their entire organization. For admins, we have a [setup guide](https://support.claude.com/en/articles/16952184) with instructions on how to turn this on for your org. For sales leaders, we have a [guide on running an effective sales organization with Claude](https://claude.com/resources/articles/building-an-ai-native-revenue-organization).
+Salesforce in Claude is generally available on Team and Enterprise plans. The [Salesforce MCP](https://claude.ai/directory/bundles/salesforce) is available to install directly through the marketplace today. To install the plugin, admins can request access through [AgentExchange](https://agentexchange.salesforce.com/sales-cloud-in-claude-beta-access) and connect Salesforce once for their entire organization. For admins, we have a [setup guide](https://support.claude.com/en/articles/16952184) with instructions on how to turn this on for your org. For sales leaders, we have a [guide on running an effective sales organization with Claude](https://claude.com/resources/articles/building-an-ai-native-revenue-organization).
 
-## Related articles
+*This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.*
+
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 10, 2026
+[Explore all resources](https://claude.com/resources)
 
-### Work has a new rhythm with Claude Duet
+[Article Dec 16, 2026
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+### Let users sign up and connect to your plugin with their Claude account
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-### Keep agents working while they wait for tools
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+### Advancing Claude for Microsoft 365
 
-### Find and build on artifacts your coworkers share
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+### Making Claude Science easier to use and share
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 14, 2026
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+### Introducing a model router for Claude Enterprise
+
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 14, 2026
+
+### Make your own phone widgets with Claude
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+
+Claude apps](https://claude.com/resources/articles/make-widgets)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -83,4 +97,4 @@ Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-p
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

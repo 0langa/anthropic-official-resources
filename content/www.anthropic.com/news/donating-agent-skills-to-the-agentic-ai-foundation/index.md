@@ -16,11 +16,11 @@ Topics
 
 Related articles
 
-- Product
+- Announcements
 
-  Jul 14, 2026
+  Dec 16, 2026
 
-  [Introducing Claude for Teachers](https://www.anthropic.com/news/claude-for-teachers)
+  [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
 
 [View more](https://www.anthropic.com/search?topic=agent-skills)
 

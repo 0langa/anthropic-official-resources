@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Guides
 
@@ -38,7 +38,7 @@ Claude Cowork](https://claude.com/resources/guides/claude-cowork-product-guide)
 
 Apply Zero Trust to AI agents: the threat landscape, tiered security controls, and a workflow for deploying agents securely.
 
-Claude Code MCP](https://claude.com/resources/guides/zero-trust-for-ai-agents)
+Claude Code 1 more: MCPMCP](https://claude.com/resources/guides/zero-trust-for-ai-agents)
 
 [Guide 49 min read
 
@@ -88,7 +88,7 @@ Claude Cowork](https://claude.com/resources/guides/claude-cowork-product-guide)[
 
 Apply Zero Trust to AI agents: the threat landscape, tiered security controls, and a workflow for deploying agents securely.
 
-Claude Code MCP](https://claude.com/resources/guides/zero-trust-for-ai-agents)[Guide 32 min read
+Claude Code 1 more: MCPMCP](https://claude.com/resources/guides/zero-trust-for-ai-agents)[Guide 32 min read
 
 ### Claude for the legal industry
 
@@ -106,7 +106,7 @@ Claude Enterprise](https://claude.com/resources/guides/claude-for-the-financial-
 
 Map the shortest path from idea to exit — how founders use AI at every stage to validate, build, launch, and scale.
 
-Claude Platform Claude Code](https://claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup)[Guide 35 min read
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup)[Guide 35 min read
 
 ### Deploying Claude across your organization: How Anthropic uses Cowork
 

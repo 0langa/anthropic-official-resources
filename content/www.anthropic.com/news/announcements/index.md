@@ -2,7 +2,7 @@
 
 # Announcements
 
-83
+84
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+  [We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+  Dec 16, 2026
+
+  Dec 16, 2026
+
+  [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)[We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
 - [### Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
 
   [We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
@@ -221,15 +230,6 @@ Date
   Aug 25, 2026
 
   [### Funding better evaluations of AI’s impact on wellbeing](https://www.anthropic.com/news/wellbeing-research-grants)[We’re launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.](https://www.anthropic.com/news/wellbeing-research-grants)
-- [### Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer](https://www.anthropic.com/news/tino-cuellar)
-
-  [Mariano-Florentino (Tino) Cuéllar will join Anthropic as its first Chief Global Affairs Officer.](https://www.anthropic.com/news/tino-cuellar)
-
-  Aug 4, 2026
-
-  Aug 4, 2026
-
-  [### Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer](https://www.anthropic.com/news/tino-cuellar)[Mariano-Florentino (Tino) Cuéllar will join Anthropic as its first Chief Global Affairs Officer.](https://www.anthropic.com/news/tino-cuellar)
 
 See more
 

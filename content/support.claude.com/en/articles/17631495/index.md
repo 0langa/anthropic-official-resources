@@ -1,10 +1,8 @@
 # Get started with Claude Duet
 
-# Get started with Claude Duet
-
 **[Claude Duet](https://claude.com/product/claude-duet)** is an app where you message Claude the way you'd message a person, and Claude can start work before you ask. Type or say what you need, and it gets to work in your connected apps. It lets you know when it needs something from you, and it's designed to ask before important actions, like sending an email or making a payment. This article explains what Claude Duet does, who can get access, how to get the app, and what it can't do yet.
 
-Claude Duet is available on Pro, Max, Ultra, and Team plans in supported countries. Enterprise plans can request private beta access by either reaching out to their account team or contacting **[our sales team](https://claude.com/contact-sales)**. Claude Duet uses your Claude account settings and your plan usage limits.
+Claude Duet is available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Enterprise plans can request private beta access by either reaching out to their account team or contacting **[our sales team](https://claude.com/contact-sales)**. Claude Duet uses your Claude account settings and your plan usage limits.
 
 ---
 
@@ -20,7 +18,7 @@ To use Claude Duet, you need:
 
 - You're on the Free plan. Claude Duet needs a paid plan.
 
-- Your paid plan is billed in the UK, Switzerland, or the EEA. We're working to bring Claude Duet to these regions.
+- Your paid plan is billed in the UK, Switzerland, or the EEA. We're working to bring Claude Duet to these regions. If you're currently in one of these regions, you can **[join the waitlist](https://claude.com/product/claude-duet)** in the meantime.
 
 - You're on an Enterprise plan. Your organization can request private beta access from **[our sales team](https://claude.com/contact-sales)**.
 

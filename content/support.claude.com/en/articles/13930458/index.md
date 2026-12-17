@@ -342,13 +342,13 @@ To assign a per-user monthly spend limit to a group:
 
 3. Click "+."
 
-4. Select a group then add a custom limit.
+4. Select a group, then add a custom limit. If you see "Add individual limit," click it to set the group's limit for each member, and clear the suggested pooled budget if you don't want one.
 
-5. When you’re done, click "Add spend limit."
+5. When you're done, click "Add spend limit" or "Add pooled budget," whichever you see.
 
 Note the following precedence rules:
 
-- Individual limits always override group limits, regardless of which is higher.
+- A member's own limit always overrides group limits, regardless of which is higher.
 
 - If a user belongs to multiple groups with different limits, the **When members have more than one limit** setting (previously **Member limit from groups**) under **Spending defaults** controls whether the highest or lowest limit applies.
 
@@ -422,7 +422,7 @@ This pulls your IdP groups into Claude so they can be assigned to custom roles.
 
 1. Navigate to **[Organization settings > Groups](https://claude.ai/admin-settings/groups)**
 
-2. Click “Check for updates” in the **SCIM sync** section.
+2. Click "Check for updates" in the **SCIM sync** section.
 
 3. In the dialog that opens, review the preview, which shows changes to members but not groups. Then click "Sync." The sync covers both, so it can affect provisioning and member access.
 
@@ -440,7 +440,7 @@ This pulls your IdP groups into Claude so they can be assigned to custom roles.
 
 - To revoke access, remove them from the IdP group. On the next sync, the permission is removed.
 
-- Click “SCIM sync” in the Groups section to force an immediate sync rather than waiting for the next scheduled sync.
+- Click "SCIM sync" in the Groups section to force an immediate sync rather than waiting for the next scheduled sync.
 
 ---
 

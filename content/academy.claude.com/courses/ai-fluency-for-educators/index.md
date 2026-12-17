@@ -1,23 +1,38 @@
+[All courses](https://academy.claude.com/courses)
+
 # AI Fluency for educators
 
-Helps faculty, instructional designers, and education leaders apply the 4D AI Fluency framework to course design, learning materials, and teaching practice.
+Design courses and learning materials with AI, guided by your teaching expertise and the 4D AI Fluency Framework.
 
-4 lessons1.5 hr1 quizCompletion badge
+Free course4 lessons · 1.5 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-educators)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-jz02ndah.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gzpg2ube.png)
+[![](https://academy.claude.com/assets/v1/hero-n7g30hrj.png)Lesson 1 · Introduction to AI Fluency for Educators17 min](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
 
-4 lessons · 1 quizAI Fluency for educators
+## What you’ll be able to do
 
-What you’ll learnBy the end of this course, you’ll be able to
+[01Tell AI how you teachCapture your values and your students’ needs in a document you can reuse.Lesson 1Start at lesson 1](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[02Explain the 4DsSee how Delegation, Description, Discernment, and Diligence work together.Lesson 2Start at lesson 2](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review)[03Design a course with AIChoose the content, put it in order, and write measurable objectives.Lesson 3Start at lesson 3](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)[04Create materials for your classDraft slides, a study guide, an exercise, or a quiz, then check its accuracy.Lesson 4Start at lesson 4](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
 
-- Explain how the 4Ds of the AI Fluency Framework (Delegation, Description, Discernment, Diligence) apply to teaching practice
-- Build a reusable teaching context document that captures your pedagogical values, constraints, and student profile
-- Apply the 4Ds to identify essential course content, map the learning journey, and articulate measurable learning objectives
-- Create lecture slides, study guides, in-class exercises, and assessments through AI collaboration grounded in your established context
-- Use the Description-Discernment loop to evaluate and refine AI-generated materials against your students' needs
-- Practice Diligence by verifying accuracy, documenting AI's role, and maintaining academic integrity in AI-assisted course development
+LessonsLessonsAbout this courseAbout this course
+
+## Lessons
+
+Go in order, or jump to the one you need.
+
+### Introduction and AI Fluency Framework
+
+[![](https://academy.claude.com/assets/v1/introduction-to-ai-fluency-for-educators-ipdy4cav.png)3:50Introduction to AI Fluency for EducatorsLesson 1 · Read and watch · 17 minStart](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[![](https://academy.claude.com/assets/v1/ai-fluency-framework-review-j9miqj3k.png)9:09AI Fluency Framework reviewLesson 2 · Read and watch · 10 min](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review)
+
+### AI Fluency applications for educators
+
+[![](https://academy.claude.com/assets/v1/applying-ai-fluency-to-course-design-and-learning-outcomes-iwcfdss5.png)9:12Applying AI Fluency to course design and learning outcomesLesson 3 · Read and watch · 22 min](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)[![](https://academy.claude.com/assets/v1/applying-ai-fluency-to-learning-materials-and-assignments-ln3s690j.png)9:58Applying AI Fluency to learning materials and assignmentsLesson 4 · Read and watch · 24 min](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
+
+### Finish
+
+[![](https://academy.claude.com/assets/v1/t13-obiuwd2d.png)Course quizQuiz · 5 min](https://academy.claude.com/courses/ai-fluency-for-educators/certificate-of-completion)
+
+## About this course
 
 At Anthropic, we believe that empowering people with AI, and ensuring that AI makes safe contributions to society, requires engaging with a wide range of human perspectives and experiences. Responsible AI development and engagement isn't something any single discipline or viewpoint can fully address. It demands collaborative approaches that span a wide range of technical, creative, business, scientific, and educational domains. That's why we partnered with educators who bring complementary expertise to create this course on AI collaboration for educators.
 
@@ -27,7 +42,7 @@ This course is the result of a long partnership between Anthropic and professors
 
 The work was supported in part by the Higher Education Authority (Ireland) through the National Forum for the Enhancement of Teaching and Learning.
 
-## Recommended prerequisites[](https://academy.claude.com/courses/ai-fluency-for-educators)
+## Recommended prerequisites
 
 This course lightly covers the foundational AI Fluency concepts. However, for deeper understanding, participants should complete AI Fluency: Framework & Foundations before beginning this educator-focused curriculum.
 
@@ -43,30 +58,33 @@ About this course
 
 *Copyright 2025 Rick Dakan, Joseph Feller, and Anthropic. Released under the CC BY-NC-SA 4.0 license. This course is based on The AI Fluency Framework by Dakan and Feller. Supported in part by the Higher Education Authority, Ireland, through the National Forum for the Enhancement of Teaching and Learning.*
 
-### Completion badge[](https://academy.claude.com/courses/ai-fluency-for-educators)
+### Completion badge
 
 After finishing the course, you will have the opportunity to take a final assessment and earn a completion badge.
 
-## Inside the course
+## What you’ll learn
 
-### Introduction and AI Fluency Framework
+By the end of this course, you’ll be able to
 
-A summary of Delegation, Description, Discernment, and Diligence applied to teaching
+- Explain how the 4Ds of the AI Fluency Framework (Delegation, Description, Discernment, Diligence) apply to teaching practice
+- Build a reusable teaching context document that captures your pedagogical values, constraints, and student profile
+- Apply the 4Ds to identify essential course content, map the learning journey, and articulate measurable learning objectives
+- Create lecture slides, study guides, in-class exercises, and assessments through AI collaboration grounded in your established context
+- Use the Description-Discernment loop to evaluate and refine AI-generated materials against your students' needs
+- Practice Diligence by verifying accuracy, documenting AI's role, and maintaining academic integrity in AI-assisted course development
 
-- [Introduction to AI Fluency for Educators](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
-- [AI Fluency Framework review](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review)
+## Who this is for
 
-![](https://academy.claude.com/assets/media/71d8c60b856f92ca8d6a3b7e647e6d71edbb442380ce95aa12f55c788089c45b.webp)![](https://academy.claude.com/assets/media/1c80240f9e872d32e188e76a67c612b984e57aca90bcab8adb9e07ca000aa256.webp)![](https://academy.claude.com/assets/media/afd02c327dfc297f6a76ba2c58ace91e1c70ae7ec82763c3c55e349872ae15a4.webp)
+Faculty, instructional designers, and education leaders who want to use AI in their own teaching. You’ll get the most from the exercises if you have a course to teach or design.
 
-### AI Fluency applications for educators
+## Before you start
 
-Applying the 4D framework to course design and learning materials.
+For the exercises, use Claude or any other AI assistant. This course covers the basics. For more depth, we recommend taking “AI Fluency: Framework and foundations” first.
 
-- [Applying AI Fluency to course design and learning outcomes](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)
-- [Applying AI Fluency to learning materials and assignments](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
+## Who this is for
 
-![](https://academy.claude.com/assets/media/24eac18c37b93452f6218d47c314f400b1d9d9fb905df9d7ab5a7ffaf9ef24a3.webp)![](https://academy.claude.com/assets/media/59c69fd995e020bf589474631c9c9e46bfcc12770fb2c1f54e4055564e3bcbf6.webp)![](https://academy.claude.com/assets/media/19f4fe9750ebd2d8ecc763d546ec917e8c16c3c44d9644d243bcb1b2d0703e82.webp)
+Faculty, instructional designers, and education leaders who want to use AI in their own teaching. You’ll get the most from the exercises if you have a course to teach or design.
 
-### Conclusion & badge
+## Before you start
 
-- [Course quizQuiz](https://academy.claude.com/courses/ai-fluency-for-educators/certificate-of-completion)
+For the exercises, use Claude or any other AI assistant. This course covers the basics. For more depth, we recommend taking “AI Fluency: Framework and foundations” first.

@@ -2,7 +2,13 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
@@ -56,9 +62,15 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 9 of 133 resources
+Showing 10 of 134 resources
 
 [Webinar On demand
+
+### Claude Code in Financial Services: From Analyzing Data to Modernizing Legacy Systems
+
+Join Anthropic's technical leaders and our internal finance team for an exclusive deep dive into how Claude Code transforms…
+
+Claude Code](https://claude.com/resources/webinars/claude-code-financial-services)[Webinar On demand
 
 ### How Anthropic and Asana transform work at scale with AI agents
 
@@ -114,7 +126,7 @@ Join us for an exclusive look at Claude’s newest capabilities: Research and Go
 
 Claude apps](https://claude.com/resources/webinars/claude-for-work-research-google-integration)
 
-Showing 9 of 133 resources
+Showing 10 of 134 resources
 
 [View previous](https://claude.com/resources/webinars?page=9)
 

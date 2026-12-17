@@ -2,13 +2,13 @@
 
 Get started with Claude across everyday conversations, projects, and files.
 
-97 articles
+98 articles
 
 ## Collections
 
 [Get started with Claude8 articles](https://support.claude.com/en/collections/9811058-get-started-with-claude)
 
-[Account management17 articles](https://support.claude.com/en/collections/9811145-account-management)
+[Account management18 articles](https://support.claude.com/en/collections/9811145-account-management)
 
 [Conversation management12 articles](https://support.claude.com/en/collections/18031977-conversation-management)
 

@@ -18,11 +18,9 @@ Topics
 
 Related articles
 
-- Science
+- Dec 15, 2026
 
-  Dec 8, 2026
-
-  [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+  [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)
 
 [View more](https://www.anthropic.com/search?topic=discovery)
 

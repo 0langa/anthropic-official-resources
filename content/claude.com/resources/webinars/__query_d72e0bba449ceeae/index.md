@@ -2,7 +2,13 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
@@ -56,9 +62,17 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 133 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Scaling Claude with Cost Controls
+
+Join Anthropic for a practical session on Claude Enterprise cost controls. In 45 minutes, we'll make consumption-pricing spend…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Webinar On demand
 
 ### Building Claude Commerce Agents
 
@@ -146,15 +160,7 @@ Join Mark Nowicki from Anthropic’s Applied AI team for a live session on the f
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)[Webinar On demand
-
-### Claude for Investing Teams
-
-Investing runs on documents: CIMs, data rooms, filings, models, memos, LP letters. This session shows investment professionals…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)
 
 [View more](https://claude.com/resources/webinars?page=5)[View previous](https://claude.com/resources/webinars?page=3)
 

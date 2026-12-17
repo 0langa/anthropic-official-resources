@@ -26,6 +26,8 @@ First, grab an **API key** from platform.claude.com. Before your first API call,
 
 In your project folder, create a file named `.env.local` with one line: `ANTHROPIC_API_KEY=` followed by your key. Add the file to `.gitignore` so it stays out of version control. Hardcoding keys in source files is how they end up leaked on GitHub, so keep them in environment files instead.
 
+Your API key works like a password: anyone who has it can send Claude requests that you pay for. An environment file can't protect the key if your code sends it to a browser, because anyone who uses a webpage can read that page's code. So keep the key in your app's [back end(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/authentication), the code that runs on your server, and call Claude only from there.
+
 Next, install the SDK:
 
 `npm install @anthropic-ai/sdk`

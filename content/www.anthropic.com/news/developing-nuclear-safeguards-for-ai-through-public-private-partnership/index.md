@@ -19,11 +19,11 @@ Topics
 
 Related articles
 
-- Announcements
+- Security
 
-  Dec 5, 2026
+  Dec 15, 2026
 
-  [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+  [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
 
 [View more](https://www.anthropic.com/search?topic=cbrn-risks)
 

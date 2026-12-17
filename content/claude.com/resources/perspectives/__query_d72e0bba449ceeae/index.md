@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Perspectives
 
@@ -120,7 +120,7 @@ Claude Code](https://claude.com/resources/articles/how-anthropic-uses-claude-cyb
 
 We share best practices for optimizing prompt caching in Claude Code, including how to most effectively structure your prompt, use tools, and layer on compaction.
 
-Claude Code Claude Platform
+Claude Code 1 more: Claude PlatformClaude Platform
 
 (opens in new tab)](https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/)[Article Apr 29, 2026
 
@@ -146,7 +146,7 @@ Claude Enterprise](https://claude.com/resources/articles/preparing-your-security
 
 Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.
 
-Claude Managed Agents Claude Platform
+Claude Managed Agents 1 more: Claude PlatformClaude Platform
 
 (opens in new tab)](https://www.anthropic.com/engineering/managed-agents)
 

@@ -2,7 +2,13 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar Dec 15, 2026
 
 ### How legal teams can get started with Claude
 
@@ -56,9 +62,17 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 133 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Secure the Advantage: A CISO’s Guide to Agentic AI
+
+CISOs are being asked to approve agentic AI use cases that didn't exist six months ago, often without a governance playbook, a…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/32154c89-1c24-419e-95ed-0bafc8cd5d05)[Webinar On demand
 
 ### Claude for Financial Services: Putting agents to work
 
@@ -72,7 +86,7 @@ Claude Cowork
 
 A live, hands-on session on what comes after chat — Projects, Skills, and Connectors — shown on real nonprofit workflows so you…
 
-Claude for Nonprofits Claude apps
+Claude for Nonprofits 1 more: Claude appsClaude apps
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a2d218a-afb7-4dc2-bc0a-57064e74bc57)[Webinar On demand
 
@@ -120,7 +134,7 @@ Claude Cowork
 
 Rolling Claude Cowork out to a handful of early adopters is one thing. Rolling it out to an entire organization is another. This…
 
-Claude Cowork Claude Enterprise
+Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8c9b1a0b-1455-4b63-8a72-ec7ca117423b)[Webinar On demand
 
@@ -146,15 +160,7 @@ Explore how to build and access Claude Code on Vertex AI to accelerate your deve
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0e1d85b2-da2f-4607-a115-0e55b0a48d06)[Webinar On demand
-
-### Claude Cowork in an Hour: Where do I start?
-
-You've heard what Claude Cowork can do. You've maybe even opened it. And then, nothing. Not because it's hard to use, but…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36bd8160-a713-4bfe-9fb0-f9df696a3835)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0e1d85b2-da2f-4607-a115-0e55b0a48d06)
 
 [View more](https://claude.com/resources/webinars?page=8)[View previous](https://claude.com/resources/webinars?page=6)
 

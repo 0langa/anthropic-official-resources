@@ -34,17 +34,7 @@ APSM
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 15, 11:00 AM PT
-
-### How legal teams can get started with Claude 
-
-See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
-
-RM
-
-·Upcoming·Dec 15·11:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Upcoming · Dec 17, 10:00 AM PT
+[Upcoming · Dec 17, 10:00 AM PT
 
 ### From Claude Code to an AI-native SDLC 
 
@@ -64,7 +54,17 @@ KAGMNZ
 
 ·Upcoming·Dec 17·11:00 AM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming · Dec 17, 5:00 PM PT
+ (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming · Dec 17, 1:00 PM PT
+
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Upcoming·Dec 17·1:00 PM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Upcoming · Dec 17, 5:00 PM PT
 
 ### Back to Individual Contributor (IC) 
 
@@ -74,7 +74,27 @@ RL
 
 ·Upcoming·Dec 17·5:00 PM PT
 
- (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming · Jan 20, 3:00 PM GMT
+ (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming · Dec 18, 10:00 AM PT
+
+### Connectors: put Claude to work in the tools you use every day 
+
+See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
+
+CHEA
+
+·Upcoming·Dec 18·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Upcoming · Dec 22, 10:00 AM PT
+
+### Scheduled tasks: hand Claude the work you repeat every week 
+
+See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
+
+CHEA
+
+·Upcoming·Dec 22·10:00 AM PT
+
+ (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Upcoming · Jan 20, 3:00 PM GMT
 
 ### Best Practices for Government: Expanding Claude Across Your Department 
 

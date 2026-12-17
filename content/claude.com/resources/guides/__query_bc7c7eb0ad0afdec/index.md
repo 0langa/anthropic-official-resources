@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Guides
 
@@ -44,7 +44,7 @@ Claude Cowork](https://claude.com/resources/guides/claude-cowork-product-guide)
 
 Apply Zero Trust to AI agents: the threat landscape, tiered security controls, and a workflow for deploying agents securely.
 
-Claude Code MCP](https://claude.com/resources/guides/zero-trust-for-ai-agents)
+Claude Code 1 more: MCPMCP](https://claude.com/resources/guides/zero-trust-for-ai-agents)
 
 [Guide 49 min read
 

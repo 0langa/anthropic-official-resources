@@ -19,9 +19,9 @@ Related articles
 
 - Policy
 
-  Jul 21, 2026
+  Dec 15, 2026
 
-  [Anthropic is donating another $20 million to Public First Action](https://www.anthropic.com/news/donation-public-first-action)
+  [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 
 [View more](https://www.anthropic.com/search?topic=funding)
 

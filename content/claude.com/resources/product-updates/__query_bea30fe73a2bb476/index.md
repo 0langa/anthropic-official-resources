@@ -2,11 +2,17 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Product updates
 
 The latest news about Claude, including new products, features, and updates.
+
+[Webinar Upcoming | Dec 17, 2026
+
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
 [Webinar Upcoming | Dec 17, 2026
 
@@ -22,45 +28,54 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 14, 2026
+[Article Dec 16, 2026
 
-### Introducing a model router for Claude Enterprise
+### Let users sign up and connect to your plugin with their Claude account
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-[Article Dec 14, 2026
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
 
-### Make your own phone widgets with Claude
+[Article Dec 16, 2026
 
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+### Advancing Claude for Microsoft 365
 
-Claude apps](https://claude.com/resources/articles/make-widgets)
-
-[Article Dec 10, 2026
-
-### Work has a new rhythm with Claude Duet
-
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
-
-Claude Duet
-
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
 
 [Webinar Upcoming | Dec 17, 2026
 
-### Meet Claude Duet: Your Proactive Agent for Work
+### Claude Rearview Roadmap Review: December 2026
 
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
-
-Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
+Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
 
 Advanced filters
 
-Showing 12 of 188 resources
+Showing 12 of 192 resources
 
-[Article Apr 23, 2026
+[Article May 7, 2026
+
+### Collaborate with Claude across Excel, PowerPoint, Word and Outlook
+
+One conversation that carries context across all four apps
+
+Claude Enterprise](https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook)[Article Apr 30, 2026
+
+### Claude Security is now in public beta
+
+Claude Security is now in public beta for Claude Enterprise customers. Scan code for vulnerabilities and generate proposed fixes with Opus 4.7, on the Claude Platform, or through technology and services partners building with Claude.
+‍
+
+Claude Security](https://claude.com/resources/articles/claude-security-public-beta)[Article Apr 29, 2026
+
+### Claude API skill now in CodeRabbit, JetBrains, Resolve AI, and Warp
+
+Claude Enterprise 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/claude-api-skill)[Article Apr 23, 2026
+
+### Built-in memory for Claude Managed Agents
+
+Claude Platform](https://claude.com/resources/articles/claude-managed-agents-memory)[Article Apr 23, 2026
 
 ### New connectors in Claude for everyday life
 
@@ -106,30 +121,6 @@ Join the team for a monthly look at what we’ve shipped and how to get the most
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9e373c2d-26b9-4a37-917d-c355df38c6a1)[Article Mar 30, 2026
-
-### Audit Claude Platform activity with the Compliance API
-
-The Compliance API gives admins programmatic access to audit logs across their Claude Platform organization.
-
-Claude Platform](https://claude.com/resources/articles/claude-platform-compliance-api)[Article Mar 24, 2026
-
-### Auto mode for Claude Code
-
-Auto mode provides a safer long-running alternative to --dangerously-skip-permissions.
-
-Claude Code](https://claude.com/resources/articles/auto-mode)[Article Mar 23, 2026
-
-### Put Claude to work on your computer
-
-In Claude Cowork and Claude Code, Claude can use your computer to point, click, and complete tasks. Dispatch lets you assign them from your phone.
-
-Claude apps Claude Code](https://claude.com/resources/articles/dispatch-and-computer-use)[Article Mar 18, 2026
-
-### Code with Claude comes to San Francisco, London, and Tokyo
-
-Technical sessions, live demos of new capabilities, and office hours with Anthropic engineers—watch live or apply to attend.
-
-Claude Code](https://claude.com/resources/articles/code-with-claude-san-francisco-london-tokyo)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9e373c2d-26b9-4a37-917d-c355df38c6a1)
 
 [View more](https://claude.com/resources/product-updates?page=11)[View previous](https://claude.com/resources/product-updates?page=9)

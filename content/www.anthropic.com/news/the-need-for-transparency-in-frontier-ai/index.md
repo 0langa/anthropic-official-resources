@@ -21,9 +21,9 @@ Related articles
 
 - Policy
 
-  Dec 19, 2025
+  Dec 15, 2026
 
-  [Sharing our compliance framework for California's Transparency in Frontier AI Act](https://www.anthropic.com/news/compliance-framework-SB53)
+  [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 
 [View more](https://www.anthropic.com/search?topic=transparency)
 

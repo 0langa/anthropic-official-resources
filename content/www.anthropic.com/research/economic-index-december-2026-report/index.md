@@ -2,7 +2,7 @@
 
 # **Anthropic Economic Index report:**Undercurrents
 
-[Read in PDF](https://www.anthropic.com/document/economic-index-december-2026-report)
+[Read the PDF](https://www.anthropic.com/document/economic-index-december-2026-report)
 
 ![Anthropic Economic Index report: Undercurrents](https://assets.claude.com/aba3a1fa6d71feae0d191da19ea6cc51a2205cb2.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -542,7 +542,7 @@ University of North Carolina System. Enrollment by Major [dashboard], fall 2017-
 
 ### Acknowledgments
 
-Tamara Alrwais, Keir Bradwell, Tess Cotter, Adam Farina, Rina Friedberg, Lindsay Harris, Johannes Hermle, Rebecca Hiscott, Hanah Ho, Mo Julapalli, Aisling Keenan, Devin Kuokka, Nathan Louie, Kerry Persen, Ashesh Rambachan, Ankur Rathi, Szymon Sacher, Nate Sann, David Saunders, Jerome Swannack, Nadav Tadelis, Heather Whitney, Nathan Wilmers, Kim Withee, Jack Clark.
+Tamara Alrwais, Fayaz Ashraf, Mike Birkey, Keir Bradwell, Tess Cotter, Adam Farina, Rina Friedberg, Lindsay Harris, Johannes Hermle, Rebecca Hiscott, Hanah Ho, Mo Julapalli, Aisling Keenan, Devin Kuokka, Nathan Louie, Kelsey Nanan, Kerry Persen, Ashesh Rambachan, Ankur Rathi, Szymon Sacher, Nate Sann, David Saunders, Rita Sokolova, Jerome Swannack, Nadav Tadelis, Heather Whitney, Nathan Wilmers, Kim Withee, Jack Clark.
 
 ### Citation
 
