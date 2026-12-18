@@ -18,9 +18,9 @@ Related articles
 
 - Frontier Red Team
 
-  Nov 2, 2026
+  Oct 22, 2026
 
-  [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference)
+  [LLMs are making formal software verification feasible at a much larger scale](https://www.anthropic.com/research/formal-verification)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

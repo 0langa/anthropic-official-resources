@@ -88,7 +88,7 @@ A policy is a file in your repository, so your GitHub permissions decide who can
 | :- | :- |
 | Anyone who can merge into the default branch | Change a policy file. A policy file is a [protected file](/docs/en/approvals-policy#protected-files): a pull request that changes it can need a person with write access, who can be the pull request's author. A [machine user](/docs/en/approvals-policy#whether-a-pull-request’s-author-counts) counts as a person |
 | Anyone who can create a `claude-config` repository in your GitHub organization, or push to the default branch of your [config repository](/docs/en/approvals-policy#organization-policy) | Set the organization's rules, or bypass your repository's rules with `nested: bypass` |
-| An Admin or Owner role in the Claude organization | Pick another config repository, or turn off the organization policy |
+| An Owner role in the Claude organization | Pick another config repository, or turn off the organization policy |
 | A GitHub repository admin | Stop requiring the **Claude Approvals** check in the repository's own branch rules |
 | Anyone who can bypass every rule that requires the check | Merge past the check |
 | An [Owner role](/docs/en/server-managed-settings#access-control) in the Claude organization | [Turn off Approvals](/docs/en/approvals-setup#turn-off-approvals) for a GitHub organization, a repository whose **Edit** dialog shows **Claude Approvals**, or the whole Claude organization |

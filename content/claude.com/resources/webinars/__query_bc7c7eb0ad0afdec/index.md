@@ -2,13 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -44,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -58,7 +64,35 @@ Advanced filters
 
 Showing 12 of 134 resources
 
-[Webinar On demand
+[Webinar Nov 17, 2026
+
+### Build Agents with Claude Models on Google Cloud
+
+The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
+
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[Webinar On demand
+
+### Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One
+
+Most nonprofit staff on Claude open a chat, get a decent but generic answer, and go back to doing it by hand.
+
+Claude for Nonprofits
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6f40c8ed-a9d9-46cd-8749-62b21d35e1a4)[Webinar On demand
+
+### Claude in Microsoft Foundry: control the cost, prove the value
+
+See how to cut Claude costs in Microsoft Foundry, track who’s spending what, and prove the ROI.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/7511e584-1e78-4609-88be-f17e2a0b30fc)[Webinar On demand
+
+### Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy
+
+For the admin in charge of your nonprofit's Claude settings: the data answers in writing, plus a one-page AI use policy.
+
+Claude for Nonprofits 1 more: Claude EnterpriseClaude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)[Webinar On demand
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
@@ -70,7 +104,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 Chat and Cowork are coming together into a single, simpler Claude experience across web, desktop, and mobile.
 
-Claude Enterprise Claude Cowork 1 more: Claude appsClaude apps
+Claude Enterprise 2 more: Claude Cowork and Claude appsClaude CoworkClaude apps
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)[Webinar On demand
 
@@ -78,7 +112,7 @@ Claude Enterprise Claude Cowork 1 more: Claude appsClaude apps
 
 Your rollout plan depends on knowing what's changed and what matters the most.
 
-Claude Code Claude Platform 3 more: Claude Cowork, Claude apps, and Claude EnterpriseClaude CoworkClaude appsClaude Enterprise
+Claude Code 4 more: Claude Platform, Claude Cowork, Claude apps, and Claude EnterpriseClaude PlatformClaude CoworkClaude appsClaude Enterprise
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/93382d9c-795b-4053-9e0f-bcf3e2765258)[Webinar On demand
 
@@ -92,7 +126,7 @@ Learn how to control and optimize Claude spend on AWS, from admin controls and d
 
 Your advisors want to use Claude for Financial Advisors. Before you turn on Cowork, you need to know how client data is handled.
 
-Claude Cowork Claude Enterprise
+Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)[Webinar On demand
 
@@ -114,35 +148,7 @@ Join the teams behind the program for a walkthrough of the Cyber Verification Pr
 
 Seat counts don't show if AI is working. Kristen Swanson shares how to measure AI Fluency beyond usage, without a huge lift.
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d12c8ff1-867e-445a-bcf7-60f95aeca348)[Webinar Oct 13, 2026
-
-### DRI-ing Your Career
-
-Your career is yours. It always was - but when the market was hot, it didn't seem like you needed to think about it.
-
-Claude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)[Webinar On demand
-
-### AI as an Engineering Leadership Multiplier
-
-Most conversations about AI in engineering focus on how the IC role is changing, but the engineering leadership role is adapting…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/06a83b50-384f-4fa6-ae86-66c7f05c9e16)[Webinar On demand
-
-### Claude Corps Cohort 2: How to Become a Host Organization
-
-A lot has changed since you applied to host Claude Corps fellows, and we want you to have what you need for what comes next.…
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/78ccb4a0-5d54-411f-b26c-55fcdd47b06c)[Webinar On demand
-
-### Building with the Claude 5.5 Family: Choosing the Right Model and Getting More from Every Token
-
-Claude Sonnet 5.5 joins Opus 5.5 on the Claude Platform as a faster, lower-cost complement. In this session, Anthropic’s…
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/feb0f842-19cc-48a2-9b52-ad5ad3b75f20)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d12c8ff1-867e-445a-bcf7-60f95aeca348)
 
 [View more](https://claude.com/resources/webinars?page=3)[View previous](https://claude.com/resources/webinars)
 

@@ -43,7 +43,7 @@ When writing your prompt, be very explicit about the structure you want. Here's 
 Analyze the article below and extract key data. Then call the to_json tool.
 
 <article_text>
-{result["text"]}
+{article_text}
 </article_text>
 
 When you call to_json, pass in the following structure:

@@ -32,11 +32,19 @@ This work fits into T. Rowe Price’s broader AI efforts, which include training
 
 ***Get started with [Claude Enterprise](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan) today.***
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
 
@@ -52,11 +60,17 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give cu
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 9, 2026
+
+### JPMorganChase expands Claude Code to more employees across the firm
+
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -66,4 +80,4 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

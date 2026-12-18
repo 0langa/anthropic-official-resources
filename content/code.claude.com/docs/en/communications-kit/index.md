@@ -2,7 +2,7 @@
 
 Ready-to-send messages for Slack, Teams, and email — Enterprise admin enablement
 
-Updated this week
+Updated over a week ago
 
 Copy for LLM
 

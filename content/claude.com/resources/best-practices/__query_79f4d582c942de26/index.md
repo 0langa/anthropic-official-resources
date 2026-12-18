@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Best practices
 
@@ -22,7 +22,7 @@ Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -58,9 +58,45 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 248 resources
+Showing 12 of 253 resources
 
-[Article Jul 22, 2026
+[Article Jul 24, 2026
+
+### The new rules of context engineering for Claude 5 generation models
+
+We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)[Article Jul 24, 2026
+
+### How the product designer who built Claude Design uses it to explore ideas before building them
+
+Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.
+
+Claude Design](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them)[Webinar On demand
+
+### Voice and Intelligence: Building the Human Interface for Customer Experience
+
+Scripted phone systems only handle what the script anticipated. Most callers want something it didn't. Voice agents that reason…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)[Webinar On demand
+
+### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
+
+The Claude lineup is wider than it has ever been: Fable 5 for frontier reasoning and long-horizon agentic work, Opus 4.8 for…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c32e19a5-c4d7-432d-b83c-ec12c4222ab6)[Article Jul 22, 2026
+
+### How Outtake built a cyber investigator on Claude
+
+How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations
+
+Claude Code 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)[Article Jul 22, 2026
 
 ### Building verification loops in Claude Code with skills
 
@@ -87,13 +123,13 @@ Claude Code](https://claude.com/resources/articles/how-datadog-built-a-universal
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 20, 2026
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 20, 2026
 
 ### Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5
 
 Yusuke Kaji, General Manager of AI for Business at Rakuten, has been testing Claude models since Sep 2024. Here’s why he thinks Claude Fable 5 is a step change for long-running enterprise agents.
 
-Claude Code Claude Cowork 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/working-at-the-frontier-rakuten)[Article Jul 17, 2026
+Claude Code 2 more: Claude Cowork and Claude PlatformClaude CoworkClaude Platform](https://claude.com/resources/articles/working-at-the-frontier-rakuten)[Article Jul 17, 2026
 
 ### Zero risk isn't the job: a CISO's guide to agentic AI
 
@@ -103,40 +139,6 @@ Anthropic's Deputy CISO, Jason Clinton, shares his team's lessons learned adopti
 
 Nate Schmidt's job at Cursor is to evaluate frontier models against their ability to tackle long-running, real-world engineering problems. Here’s why–and how–Claude Fable 5 changed the calculus on what coding agents are capable of.
 
-Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-cursor)[Webinar On demand
-
-### Claude IT Setup for Nonprofits
-
-A working session for the person who administers Claude at your nonprofit, whether that's an IT lead, Security, or the staffer…
-
-Claude for Nonprofits
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/085e21f7-e307-48b7-80ae-1161b00e8960)[Webinar On demand
-
-### How to ship and scale agents with Claude Managed Agents
-
-Build and ship a working incident-investigator agent on Anthropic's Managed Agents platform: define an Agent, Environment, and…
-
-Claude Managed Agents
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b984ba77-76c8-41b5-a527-0d6da8a7b2dd)[Article Jul 16, 2026
-
-### Working with Claude Fable 5 in Claude Cowork
-
-Claude Fable 5 can carry long, complex work on its own. Here’s how to get the most out of it in Claude Cowork, starting with as little as an idea and getting to finished work.
-
-Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)[Article Jul 16, 2026
-
-### How Anthropic runs large-scale code migrations with Claude Code
-
-A step-by-step guide to running large code migrations with AI agents — including Bun's million-line Zig-to-Rust port.
-
-Claude Code](https://claude.com/resources/articles/ai-code-migration)[Article Jul 15, 2026
-
-### Working at the frontier: Why Base44 trusts Claude Fable 5 with their most challenging engineering work
-
-Yoav Orlev, Head of Product at Base44, joined the vibe coding platform as its first employee and has seen his team build on every Claude model since Sonnet 4. Here's why he thinks Claude Fable 5 is the first model that reasons about software the way a senior engineer would, and what that frees the rest of his team to build.
-
-Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work)
+Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-cursor)
 
 [View more](https://claude.com/resources/best-practices?page=10)[View previous](https://claude.com/resources/best-practices?page=8)

@@ -10,7 +10,7 @@ Chat and Cowork merge together into one Claude experience on web, desktop, and m
 
 **Availability.** Available on Team and Enterprise plans. Owners and Primary Owners can turn it on for the whole organization. Or, to start with selected roles, first move other members to a custom role with it turned off and add some members to a role with `Chat and Cowork unified` turned on. When you turn it on, clear any role in the list that shouldn't have it.
 
-On Enterprise plans, if no admin had turned it on or off for your organization, it turned on by default on November 16, 2026. Where `Chat` or `Cloud code execution and file creation` was off, it turns on as soon as both are on. Role settings didn't change on November 16, so members on a custom role get it only if that role includes `Chat and Cowork unified`. To keep it off until your deprecation date, turn off `Chat and Cowork unified` in `Organization settings > Capabilities`.
+On Enterprise plans, if no admin had turned it on or off for your organization, it turned on by default on November 16, 2026, except in the organizations listed under Important exceptions at the end of this page. Where `Chat` or `Cloud code execution and file creation` was off, it turns on as soon as both are on. Role settings didn't change on November 16, so members on a custom role get it only if that role includes `Chat and Cowork unified`. To keep it off until your deprecation date, turn off `Chat and Cowork unified` in `Organization settings > Capabilities`.
 
 
 
@@ -105,7 +105,9 @@ The Compliance API, the Analytics API, including its cost and usage endpoints, a
 
 On Team plans, conversations are kept until the member deletes them. Custom data retention is on Enterprise plans.
 
-**Important exceptions.** Not yet available for organizations using zero data retention for Claude Code, the HIPAA-ready configuration, or customer-managed encryption keys. These organizations stay on their current configuration. Admins can restrict Claude's mobile apps for the whole organization in `Organization settings > Capabilities`, or for specific custom roles in `Organization settings > Roles`. The restriction also covers Claude in mobile browsers. Some mobile browsers can't be detected and aren't blocked.
+
+
+**Important exceptions.** Not yet available for organizations using zero data retention for Claude Code. These organizations stay on their current configuration. Enterprise organizations using the HIPAA-ready configuration can use it once their Primary Owner applies the [unified HIPAA configuration(opens in new tab)](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers). With [customer-managed encryption keys(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/cmek-coverage-claude-enterprise), check whether unified Claude is on. If it's off, an Owner or Primary Owner can turn it on in most organizations. Some features are off or work differently. Admins can restrict Claude's mobile apps for the whole organization in `Organization settings > Capabilities`, or for specific custom roles in `Organization settings > Roles`. The restriction also covers Claude in mobile browsers. Some mobile browsers can't be detected and aren't blocked.
 
 ## Learn more[](https://academy.claude.com/tutorials/unified-claude-experience-for-admins)
 

@@ -40,11 +40,33 @@ Claude Science is in beta and included in paid plans, with no change to pricing.
 
 Add the [life sciences plugins (opens in new tab)](https://claude.com/docs/claude-science-in-claude/connectors-and-skills) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also [apply (opens in new tab)](https://claude.com/form/life-sciences-verification-program) to our [Life Sciences Verification Program (opens in new tab)](https://www.anthropic.com/news/life-sciences-verification-program), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
+
+### Let users sign up and connect to your plugin with their Claude account
+
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
+
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
+
+### Advancing Claude for Microsoft 365
+
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
 
@@ -54,19 +76,9 @@ Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[A
 
 ### Introducing a model router for Claude Enterprise
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)
 
-### Make your own phone widgets with Claude
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
-
-### Work has a new rhythm with Claude Duet
-
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
-
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -76,4 +88,4 @@ Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

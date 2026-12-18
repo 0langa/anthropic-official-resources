@@ -71,7 +71,16 @@ article_summary_schema = {
 }
 ```
 
-Then you'd call Claude with the tool and force its use:
+Next, give your `chat` function a `tool_choice=None` argument. Add this block inside the function, just before the `client.messages.create` call:
+
+python
+
+```
+if tool_choice:
+    params["tool_choice"] = tool_choice
+```
+
+Then call Claude with the tool and force its use:
 
 python
 

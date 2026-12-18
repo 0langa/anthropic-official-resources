@@ -2,13 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Upcoming | Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -44,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -56,33 +62,13 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 28 of 133 resources
+Showing 24 of 134 resources
 
 ## Upcoming webinars
 
 Register for the live sessions with Anthropic and partner teams — bring your questions and get answers in real time.
 
-[Webinar Upcoming | Dec 15, 2026
-
-### How legal teams can get started with Claude
-
-See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Webinar Upcoming | Dec 17, 2026
-
-### From Claude Code to an AI-native SDLC
-
-In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
-
-Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Webinar Upcoming | Dec 17, 2026
-
-### Meet Claude Duet: Your Proactive Agent for Work
-
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
-
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar Upcoming | Dec 17, 2026
-
-### Back to Individual Contributor (IC)
-
-Ryan Law went from Head of Engineering at Grab back to an IC role. Hear why, and what leading as a senior IC looks like in the AI era.](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Webinar Upcoming | Dec 18, 2026
+[Webinar Upcoming | Dec 18, 2026
 
 ### Connectors: put Claude to work in the tools you use every day
 
@@ -166,7 +152,31 @@ Claude Code](https://claude.com/resources/webinars/claude-code-foundations-serie
 
 Missed the session? Stream past sessions anytime and catch up at your own pace.
 
-[Webinar Dec 14, 2026
+[Webinar Dec 17, 2026
+
+### Back to Individual Contributor (IC)
+
+Ryan Law went from Head of Engineering at Grab back to an IC role. Hear why, and what leading as a senior IC looks like in the AI era.](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Webinar Dec 17, 2026
+
+### Claude Rearview Roadmap Review: December 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Webinar On demand
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar On demand
+
+### From Claude Code to an AI-native SDLC
+
+In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
+
+Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Webinar On demand
+
+### How legal teams can get started with Claude
+
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -194,41 +204,7 @@ When agents write the code, pull requests pile up faster than anyone can read th
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469060fe-0d95-4f43-8c9d-789fd12392c9)[Webinar Nov 17, 2026
-
-### Build Agents with Claude Models on Google Cloud
-
-The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
-
-Claude Platform Claude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[Webinar On demand
-
-### Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One
-
-Most nonprofit staff on Claude open a chat, get a decent but generic answer, and go back to doing it by hand.
-
-Claude for Nonprofits
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6f40c8ed-a9d9-46cd-8749-62b21d35e1a4)[Webinar On demand
-
-### Claude in Microsoft Foundry: control the cost, prove the value
-
-See how to cut Claude costs in Microsoft Foundry, track who’s spending what, and prove the ROI.
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/7511e584-1e78-4609-88be-f17e2a0b30fc)[Webinar On demand
-
-### Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy
-
-For the admin in charge of your nonprofit's Claude settings: the data answers in writing, plus a one-page AI use policy.
-
-Claude for Nonprofits Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)[Webinar On demand
-
-### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
-
-A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469060fe-0d95-4f43-8c9d-789fd12392c9)
 
 [View more](https://claude.com/resources/webinars?page=2)
 

@@ -62,6 +62,8 @@ To connect a service from the directory:
 
 5. Configure any specific settings or permissions as needed.
 
+If you see **No account needed**, you can create an account with the service as you connect it. Learn more about **[using your Claude account to sign in to other apps](https://support.claude.com/en/articles/19079089)**.
+
 **Important:** When connecting to a service, you're granting Claude permission to access and potentially modify data within that service based on your account permissions. Only connect services you trust and need for your workflows.
 
 ---
@@ -104,7 +106,7 @@ Requests appear on the **Requests** tab of **[Notifications](https://claude.ai/a
 
 - Decline it and block the connector, so no one else can request it until an owner adds it
 
-A member usually can’t request a connector your organization has already added. They see a message saying it’s been added and that they can connect it themselves. If such a request does reach you, decline it: approving fails with “That connector is already installed.”
+A member usually can’t request a connector your organization has already added. They see a message saying it’s been added and that they can connect it themselves. If such a request does reach you, decline it: approving fails with "That connector is already installed."
 
 ### Restrict actions within connected services
 
@@ -130,7 +132,7 @@ To configure action restrictions:
 
 **Note:** Action restrictions work alongside source-system permissions. Even when you allow a write action in Claude, a person still needs the underlying permission in the source system to make that change. Restricting actions in Claude never grants more access than the source system permits—it only narrows it.
 
-**Note:** On Enterprise plans, a member's custom role can also limit connector permissions. Claude applies the stricter of the role's permission and the setting you choose here, so Always allow doesn't raise members above a role set to Always ask. Role limits apply only to members whose role is set to “Custom,” so an Owner or Admin testing with their own account may not see what those members see. Learn more about **[connector permissions in custom roles](https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_979e558d00)**.
+**Note:** On Enterprise plans, a member's custom role can also limit connector permissions. Claude applies the stricter of the role's permission and the setting you choose here, so "Always allow" doesn't raise members above a role set to "Always ask". Role limits apply only to members whose role is set to “Custom,” so an Owner or Admin testing with their own account may not see what those members see. Learn more about **[connector permissions in custom roles](https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_979e558d00)**.
 
 ### Turn on file transfers
 
@@ -182,6 +184,8 @@ To manage your connected services:
 
 3. Select a service to review its permissions or disconnect it. “Disconnect” is on the connector’s page or in its three-dot menu.
 
+Disconnecting a service doesn't delete your account with it.
+
 To have Claude ask before each use of a specific connector tool in chat and Cowork, see **[Have Claude always ask before using a connector tool](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork#h_b24dec5b5a)**.
 
 ---
@@ -212,7 +216,7 @@ In addition to directory connectors, you can add custom connectors:
 
 10. Click “Add,” then follow the same connection process as directory connectors.
 
-Custom connectors connect to your MCP server from Anthropic's cloud, not from your local device. Your server must be reachable over the public internet. If it's behind a firewall or on a private network, see **[Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166)** for network requirements and private network options.
+Custom connectors connect to your MCP server from Anthropic's cloud, not from your local device. Your server must be reachable over the public internet, unless your organization connects it through an MCP tunnel. If it's behind a firewall or on a private network, see **[Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166)** for network requirements and private network options.
 
 **Important:** Custom connectors allow you to connect Claude to services that haven't been verified by Anthropic. Only connect to servers from trusted organizations and review authentication permissions carefully.
 
@@ -258,6 +262,6 @@ Admins can learn more about **[restricting verified-domain connectors to your En
 
 ### Custom connector not connecting or timing out?
 
-Custom connectors (remote MCP servers) are reached from Anthropic's cloud infrastructure, not from your local machine. This is true even if you're using Cowork or Claude Desktop, which run locally on your computer. If your MCP server is behind a corporate firewall, on a private network, or not reachable over the public internet, the connection will fail.
+Custom connectors (remote MCP servers) are reached from Anthropic's cloud infrastructure, not from your local machine. This is true even if you're using Cowork or Claude Desktop, which run locally on your computer. If your MCP server is behind a corporate firewall, on a private network, or not reachable over the public internet, the connection will fail unless it uses an MCP tunnel.
 
-To resolve this, you can allowlist Anthropic's IP ranges in your firewall to create a secure outbound-only connection from your network. For detailed guidance, see the network requirements section in **[Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166)**.
+To resolve this, you can allowlist Anthropic's IP ranges in your firewall. On Enterprise plans, you can use an MCP tunnel instead. Learn more about **[MCP tunnels](https://support.claude.com/en/articles/14290952)**. For detailed guidance, see the network requirements section in **[Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166)**.

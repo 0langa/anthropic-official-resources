@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Perspectives
 
@@ -119,7 +119,7 @@ Claude Code
 
 Our latest Opus model is priced and trained to optimize costs for how developers code now.
 
-Claude Code Claude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
+Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
 
 ### How to prepare for AI-driven code modernization projects
 

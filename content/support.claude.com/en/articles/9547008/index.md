@@ -45,12 +45,12 @@ Legacy artifacts show "Publish" or "Share & copy link" instead of "Share." To sh
 
 ### Choose an access level
 
-| **Access**                                       | **What people can do**                                                                                                                                                                                     |
-| ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Viewer**                                       | Open the artifact and read its comments. People can also export most docs you share with them as Word, PDF, Markdown, HTML, or plain text. That includes people you invite from outside your organization. |
-| **Commenter**                                    | Everything in **Viewer**, plus add comments and download any files the artifact offers.                                                                                                                    |
-| **Contributor** (Team and Enterprise plans only) | Change the artifact's data, but not the artifact itself. Available only for artifacts that store shared data.                                                                                              |
-| **Editor**                                       | Everything in **Commenter**, plus make changes.                                                                                                                                                            |
+| **Access**                                       | **What people can do**                                                                                                                                                                                                                                                                                     |
+| ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Viewer**                                       | Open the artifact and read its comments. On most artifacts, people in your organization can also download any files the artifact offers. People can also export most docs you share with them as Word, PDF, Markdown, HTML, or plain text. That includes people you invite from outside your organization. |
+| **Commenter**                                    | Everything in **Viewer**, plus add comments and download any files the artifact offers.                                                                                                                                                                                                                    |
+| **Contributor** (Team and Enterprise plans only) | Change the artifact's data, but not the artifact itself. Available only for artifacts that store shared data.                                                                                                                                                                                              |
+| **Editor**                                       | Everything in **Commenter**, plus make changes.                                                                                                                                                                                                                                                            |
 
 On Team and Enterprise plans, if an artifact allows Contributors to upload files and is shared with "Anyone with the link," almost anyone signed in to your organization who has the link can upload, including people you added as Viewer or Commenter. People outside your organization can't upload as Contributors or open files that Contributors upload.
 
@@ -114,7 +114,7 @@ Your colleague counts as someone invited from outside your organization in every
 
 ### What people you invite can do
 
-People you invite from outside your organization with "Editor" access can invite others, the same as people in your organization who can edit the artifact. The artifact’s owner is notified when someone else invites a person or changes an invited person's access. Parts of the artifact that use Claude or your connectors don't work for them. Docs are different: people you invite to a doc can ask their own Claude to work on it. Learn more about **[how people you invite can use Claude in a doc](https://support.claude.com/en/articles/16923645)**. People with "Editor" access can't delete the artifact, and they can upload only images and videos to it.
+People you invite from outside your organization with "Editor" access can invite others, the same as people in your organization who can edit the artifact. The artifact’s owner is notified when someone else invites a person or changes an invited person's access. Parts of the artifact that use Claude or your connectors don't work for them. Docs and sheets are different: people you invite to a doc or sheet can ask their own Claude to work on it, within the access you gave them. Learn more about **[how people you invite can use Claude in a doc](https://support.claude.com/en/articles/16923645)**. People with "Editor" access can't delete the artifact, and they can upload only images and videos to it.
 
 People you invite with “Commenter” or "Editor" access can comment, but they can't mention people, and they don’t get email notifications about comments. They can’t ask Claude in a comment, except in a doc, where people with "Editor" access can. They can't comment on a sheet, or on any artifact that's also shared with "Anyone with the link."
 
@@ -160,7 +160,7 @@ People don't need a Claude account to get an invitation email. If someone didn't
 
 ### What people see when they open your artifact
 
-- **Viewers use their own access.** An **[artifact that pulls from connected apps](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them#h_1a161da210)** uses the viewer's connections, not yours. If a viewer can't access a data source, that part of the artifact shows an error instead of your data. The exception is a Claude Data dashboard shared with live sharing (beta), which shows people in your organization results from your connection. Learn more in **[Get started with Claude Data](https://support.claude.com/en/articles/17454700)**[.](https://support.claude.com/en/articles/17454700)
+- **Viewers use their own access.** An **[artifact that pulls from connected apps](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them#h_1a161da210)** uses the viewer's connections, not yours. If a viewer can't access a data source, that part of the artifact shows an error instead of your data. The exception is a Claude Data dashboard shared with live sharing, which shows people in your organization results from your connection. Learn more in **[Get started with Claude Data](https://support.claude.com/en/articles/17454700)**[.](https://support.claude.com/en/articles/17454700)
 
 - **Stored information can be shared.** Some artifacts save information that everyone who opens them can see, like items in a shared tracker. Before you enter sensitive information, check whether the **[artifact uses shared storage](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them#h_135477d2e6)**.
 
@@ -198,7 +198,7 @@ Legacy artifacts aren't listed there. Only the creator can unshare a legacy arti
 
 3. Click "Accept and open."
 
-To come back to the artifact later, open the link in the invitation email again or bookmark the artifact. If you were invited to a doc made with Claude Docs, you can ask Claude to work on it with you. Click "Start chat" at the top of the doc (the button reads "Chat" once you’ve started one). Claude can do some of what your access allows. What it reads becomes part of a chat in your account.
+To come back to the artifact later, open the link in the invitation email again or bookmark the artifact. If you were invited to a doc made with Claude Docs or a sheet made with Claude Sheets, you can ask Claude to work on it with you. Click "Start chat" at the top of the doc or sheet (the button reads "Chat" once you've started one). Claude can do some of what your access allows. What it reads becomes part of a chat in your account. For a sheet, the button isn't in Claude Mobile, so open the sheet in a browser.
 
 ### Report an invitation you didn't expect
 

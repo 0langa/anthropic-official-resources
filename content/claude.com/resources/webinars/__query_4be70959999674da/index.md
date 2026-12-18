@@ -2,13 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -44,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -59,6 +65,38 @@ Advanced filters
 Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Claude for Business Development Representatives
+
+See the Claude Cowork workflows Anthropic's business development team runs every week. John Albert and Taylre Duarte will walk…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/effc10d6-6e7b-43d8-8d3d-a275599cd06f)[Webinar On demand
+
+### Claude Code for Data Engineering
+
+Data engineers are well acquainted with fire drills. A pipeline breaks, but no one knows why or what's impacted downstream. A…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)[Webinar On demand
+
+### Claude for Marketing Ops and Analytics
+
+Two members of Anthropic's marketing team, Ian Chan and Annabel Custer, will show the Claude Cowork workflows they run every…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)[Webinar On demand
+
+### Startup Builds: Getting Started with Loops
+
+Join Mark Nowicki from Anthropic’s Applied AI team for a live session on the four loop patterns in Claude Code, and which one to…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)[Webinar On demand
 
 ### Claude for Investing Teams
 
@@ -122,39 +160,7 @@ Join Neel at Zed, and Ryadh at ClickHouse, alongside Musa, a member of Anthropic
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)[Webinar On demand
-
-### Cowork for Nonprofits
-
-Cowork is Claude you can hand off work to, not just chat with: you describe what you need, point it at the source material, and…
-
-Claude for Nonprofits Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)[Webinar On demand
-
-### How Anthropic works with Claude Tag in Slack
-
-Anthropic has run on @Claude in Slack for the past year. It now opens roughly 65% of our pull requests and sits in channels…
-
-Claude Tag
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/529a2144-e333-47a2-8a9e-d10693853ba6)[Webinar On demand
-
-### Claude Code: Foundations
-
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c435c2ff-014c-4868-a7c9-51300bdb0d14)[Webinar On demand
-
-### Cooking with Claude: Building an SRE Incident Response Agent
-
-Join Gagan Bhat from Anthropic's Applied AI team for a live session on how to build an SRE incident response agent with Claude…
-
-Claude Managed Agents
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)
 
 [View more](https://claude.com/resources/webinars?page=6)[View previous](https://claude.com/resources/webinars?page=4)
 

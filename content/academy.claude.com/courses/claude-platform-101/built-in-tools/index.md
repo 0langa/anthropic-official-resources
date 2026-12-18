@@ -24,7 +24,7 @@ Anthropic provides **server tools** that run on their infrastructure. You don't 
 
 The main ones are:
 
-- **Web search** — searches the internet and returns results with citations
+- **Web search** — searches the internet and returns results
 - **Code execution** — writes and runs Python in a sandbox
 - **Web fetch** — retrieves full content from URLs
 
@@ -81,7 +81,7 @@ Two things to notice:
 
 ## Running it[](https://academy.claude.com/courses/claude-platform-101/built-in-tools)
 
-For web search, you'll see Claude's tool call printed, then a one-sentence answer about the latest model release with the search citations folded in.
+For web search, you'll see Claude's tool call printed, then a one-sentence answer about the latest model release.
 
 For code execution, you'll see the actual Python Claude wrote, the stdout from the sandbox running it, and a final text answer.
 

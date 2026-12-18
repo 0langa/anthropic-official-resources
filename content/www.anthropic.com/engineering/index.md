@@ -150,7 +150,7 @@ Studies and monitors the impact of AI systems on individuals, firms, and economi
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-41 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -168,7 +168,7 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-22 posts
+23 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -192,7 +192,7 @@ Studies and monitors the impact of AI systems on individuals, firms, and economi
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-41 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -210,7 +210,7 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-22 posts
+23 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 

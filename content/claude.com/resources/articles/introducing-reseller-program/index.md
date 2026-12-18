@@ -128,11 +128,19 @@ We built the Claude Partner Network to help any partner build a Claude practice 
 
 Anthropic has committed $100 million to support partner training, dedicated technical support, and shared marketing.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
 
@@ -146,7 +154,7 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give cu
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
@@ -154,7 +162,15 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 28, 2026
+
+### IDC brings Quanta into Claude and adopts Claude across the company
+
+IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
+
+Claude Cowork 2 more: Claude Code and Claude EnterpriseClaude CodeClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -164,4 +180,4 @@ Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

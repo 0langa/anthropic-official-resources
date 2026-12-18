@@ -1,6 +1,6 @@
-Lesson 3 of 13 · Claude Platform 101Choosing the right model
+Lesson 3 of 13 · Claude Platform 101Choose the right Claude model for each task
 
-# Choosing the right model
+# Choose the right Claude model for each task
 
 Lesson 35 min
 
@@ -8,104 +8,76 @@ Sign in to save your progressYou can keep reading without an account, but comple
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-platform-101%2Fchoosing-the-right-model)
 
-Embedded media: https://www.youtube-nocookie.com/embed/UAeTSBsK71A?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+When you add Claude to your app, you choose which Claude model to use. For most tasks, start with Claude Opus, which does well even on complex tasks. For some tasks, start with a faster, less expensive model or a more capable model.
 
-Choosing the right model
+For example, a software company has a help desk app, where customers ask for help with the company's software. Each customer's message is called a ticket. The company wants Claude to do two tasks in the app:
 
-You're shipping an app with Claude. Which model do you pick? If you default
-to the smartest one, your API bill will surprise you. Pick the cheapest one,
-and the output might not hold up. Each model has different trade-offs, and
-picking the right one affects both **quality** and **cost**.
+- **Find the cause of each bug** that a customer reports. Claude has to read the ticket and then find the problem in the software's code. The task is complex, so the company starts with Opus.
+- **Label each ticket** as billing, bug, or how-to. The task is simple, and the app gets thousands of tickets a day, so the company starts with Haiku.
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=UAeTSBsK71A)
+Here's a ticket in the app, after Claude has done both tasks:
 
-## The model tiers[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+![A ticket in a help desk app. Hana, in Tokyo, writes that the dates in an exported report are all one day early. Below the message is the likely cause, which Opus found: the export changes each date to UTC, so customers in Tokyo see the day before. At the bottom is the ticket's label, Bug, which Haiku chose.](https://academy.claude.com/assets/v1/help-desk-ticket-o2ccz8ok.png)
 
-Anthropic currently offers four model tiers, and you choose between them with the `model` parameter in your API call. The [models overview(opens in new tab)](https://platform.claude.com/docs/en/models/overview) lists the current model and ID for each tier.
+**If you're not sure which Claude model to use, start with Opus.**
 
-
+## Compare the Claude models[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
 
-*The video and terminal screenshot in this lesson were recorded with earlier models (Claude
-Opus 4.7 and Claude Sonnet 4.6), so your latency and token numbers will differ. The video
-also leaves out Claude Fable. Where the video and this page differ on which model to use,
-follow the page.*
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Model</th><th class="border-b border-strong p-sm text-left font-medium">Description</th><th class="border-b border-strong p-sm text-left font-medium">Comparative latency</th></tr></thead><tbody><tr><td class="border-b p-sm">Claude Fable</td><td class="border-b p-sm">For demanding reasoning and long-horizon agentic work</td><td class="border-b p-sm">Moderate</td></tr><tr><td class="border-b p-sm"><strong>Claude Opus</strong></td><td class="border-b p-sm">For long-running agentic coding and knowledge work</td><td class="border-b p-sm">Moderate</td></tr><tr><td class="border-b p-sm">Claude Sonnet</td><td class="border-b p-sm">The best combination of speed and intelligence</td><td class="border-b p-sm">Fast</td></tr><tr><td class="border-b p-sm">Claude Haiku</td><td class="border-b p-sm">For high-volume, latency-sensitive tasks such as classification, extraction, and routing</td><td class="border-b p-sm">Fastest</td></tr></tbody></table>
 
-- **Claude Fable** is the tier above Opus, built for your toughest challenges. It comes at a higher cost than Opus, so reserve it for work where that extra capability is worth paying for.
-- **Claude Opus** is the most capable of the three core model families, but also the slowest and highest cost of the three. Start with it for most coding, and use it for deep reasoning, complex analysis, and nuanced writing.
-- **Claude Haiku** is the fastest and lowest cost, optimized for speed and cost efficiency rather than maximum intelligence. Use it for high-volume, low-complexity work like classification, extraction, and routing.
-- **Claude Sonnet** offers a balanced combination of intelligence, speed, and cost that suits well-scoped tasks.
+Latency is how long you wait for an answer.
 
-## Start with a simple evaluation[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+## Start with Opus for most tasks[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
 
-Before you write production code, set up a simple **evaluation**: a set of example inputs that you run through each model and score against what good output means for your use case. You don't need anything fancy — 20 or 30 representative examples from your actual workload is enough to start.
+Opus makes fewer mistakes on complex tasks than faster, less expensive models do. For example, to find the cause of a bug, Claude has to understand what went wrong for the customer and then find the problem in the software's code. If Claude finds the wrong cause, a developer might spend hours changing the wrong code. So on a complex task, a less expensive model might end up costing you more.
 
-Opus is the starting point for most coding. For a task your app runs many times, find the lowest-cost model that's good enough by working your way up the tiers:
+Starting with Opus also shows you what good answers look like. Later, you can try a less expensive model and see whether the answers are just as good.
 
-1. Run your examples through **Haiku** first. If the quality holds, you're done — and you just saved a lot of money.
-2. If it doesn't, step up to **Sonnet**.
-3. If Sonnet falls short, use **Opus**.
+## Start with a different model for some tasks[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
 
-## Comparing the tiers side by side[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+Some tasks are a better fit for one of the other models:
 
-Let's see the difference between the tiers, not just talk about it. We'll send the same prompt through all three models and watch the latency and token counts:
+- **Haiku, for simple tasks that your app does often or needs done quickly.** Simple tasks include classification (such as labeling a ticket), extraction (such as finding a date in an email), and routing (such as sending a question to the right team). Haiku costs less than Opus for each task, so the savings add up when your app does a task thousands of times a day.
+- **Sonnet, for well-scoped tasks.** A well-scoped task is small and clearly defined. For example, after Opus finds the cause of a bug, the company starts with Sonnet to fix the bug. Sonnet is faster and less expensive than Opus.
+- **Fable, for the most demanding tasks.** These tasks need a lot of reasoning, and Claude might work on them for hours. For example, the company starts with Fable to study a year of tickets and write a report on which problems to fix first.
+
+If you're not sure which model fits your task, start with Opus.
+
+Quick check
+
+In a travel app, customers describe the vacation they want. Claude then plans each trip, including flights, hotels, and activities that fit the customer's dates and budget. The app plans thousands of trips a day. Which model should the app's developers start with?
+
+Haiku, because the app plans so many trips  Opus, because the task is complex  Fable, because Fable is the most capable model
+
+## Try the model on real examples[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+
+After you choose a model, try the model on real examples from your app, and check Claude's answers. For example, the company asks Opus to find the cause of some bugs that the company has already fixed. Then a developer checks whether Claude found the right cause.
+
+If you want Claude's answers to be more accurate, faster, or less expensive, make changes in this order. After each change, try the same examples again.
+
+1. **Change the effort.** [Effort(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/effort) is a setting that controls how much work Claude does on each answer. More effort can make Claude's answers more accurate, and less effort usually makes the answers faster and less expensive.
+2. **Change the model.** If changing the effort isn't enough, try a different model. For example, if you started with Opus, try Fable for more accurate answers, or try Sonnet for faster, less expensive answers.
+
+You change the effort and the model in your request. For example, here's how the help desk app asks Opus to find the cause of a bug:
 
 typescript
 
 ```
-import Anthropic from "@anthropic-ai/sdk";
-
-const client = new Anthropic();
-const models = ["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"];
-const prompt = "Define prompt caching in two sentences.";
-
-for (const model of models) {
-  const start = Date.now();
-  const response = await client.messages.create({
-    model,
-    max_tokens: 1024,
-    messages: [{ role: "user", content: prompt }],
-  });
-  const { input_tokens, output_tokens } = response.usage;
-  console.log(`\n[${model}] ${Date.now() - start}ms in=${input_tokens} out=${output_tokens}`);
-  for (const block of response.content) {
-    if (block.type === "text") console.log(block.text);
-  }
-}
+const response = await client.messages.create({
+  model: "claude-opus-5-5", // change the model here
+  output_config: { effort: "medium" }, // try "low" or "high"
+  max_tokens: 16000,
+  system: "Find the most likely cause of the bug in the customer's ticket.",
+  messages: [{ role: "user", content: ticket + "\n\n" + code }],
+});
 ```
 
-The model IDs in this sample were the latest in November 2026, so copy today's IDs from the [models overview(opens in new tab)](https://platform.claude.com/docs/en/models/overview) before you run it. Recent models think by default, and their thinking tokens count toward `max_tokens`, so set it high enough to leave room for both the thinking and the response text.
+Copy each model's ID from the [models overview(opens in new tab)](https://platform.claude.com/docs/en/models/overview), which lists the current models.
 
-Two things are going on here:
+## Key takeaways[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
 
-- The loop swaps the `model` field on each request. Same prompt, same max tokens — only the model changes.
-- `response.usage` gives you the input and output tokens straight back from the API, which is what your bill is calculated on.
-
-Save the script as `compare.mts` in your project folder from "Your first API call." That folder already has the SDK and your `.env.local` file. Run the script with Node.js 24 or later:
-
-`node --env-file=.env.local compare.mts`
-
-![Terminal output from running the same prompt through Opus, Sonnet, and Haiku, showing each model's latency and input/output token counts](https://academy.claude.com/assets/media/f2fcad36116d737b93f677526df1b0af5c4be6477b87b4797e8700751c97ac56.png)
-
-Run it and you'll see three models and three sets of numbers. **Opus** usually takes the longest and reads the most polished — but for a two-sentence definition, that polish is wasted. **Sonnet** tightens the writing up a little. And **Haiku** comes back, often in under a second, with a very competent two-sentence answer. It's honestly perfect for this kind of scenario.
-
-And that's the whole point: **the right model is the cheapest one whose output you'd actually ship.** For a definition, Haiku is plenty. For drafting a regulatory response, you'd run the same comparison and probably end up on Opus. The eval is the same shape every single time.
-
-## Routing different work to different models[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
-
-In a real app, you'd route different kinds of work to different models inside the same endpoint. Take an operations dashboard with a document processing route:
-
-- Every incoming file gets **classified with Haiku**.
-- Client updates get **drafted with Sonnet**.
-- Only RFP responses **reach for Opus**.
-
-One queue, three models, picked per task.
-
-## Recap[](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
-
-- Anthropic offers four model tiers: **Fable** for the highest available capability, **Opus** for most coding and other complex work, **Sonnet** for well-scoped tasks, and **Haiku** for volume.
-- Set up a simple evaluation — 20 or 30 representative examples from your real workload — before writing production code.
-- To keep costs down, run the eval from Haiku upward and stop at the cheapest model whose output you'd ship.
-- `response.usage` reports input and output tokens, which is what your bill is based on.
-- In production, route different tasks to different models inside the same endpoint instead of picking one model for everything.
+- Start with Opus for most tasks, or whenever you're not sure which model to use.
+- Start with Haiku for simple tasks that your app does often, Sonnet for well-scoped tasks, and Fable for the most demanding tasks.
+- Try the model on real examples. If you need to make a change, change the effort before the model.
 
 Was this helpful?

@@ -97,7 +97,7 @@ These features work in the local CLI but depend on a server-side capability that
       <td>✓ (Opus 5 needs provisioning)</td>
       <td>✗</td>
       <td>✗</td>
-      <td>✗</td>
+      <td>✓ ([With conditions](/docs/en/fast-mode#use-fast-mode-on-claude-models-on-google-cloud-anthropic-managed))</td>
       <td>✓ ([Fable 5.2, with conditions](/docs/en/fast-mode#use-fast-mode-on-agent-platform))</td>
       <td>✗</td>
     </tr>
@@ -278,12 +278,14 @@ Each tab lists what is unavailable or partially supported on that provider, with
 
 > [tab] Google Cloud (Anthropic managed)
 >
-> **Not available:** all [features that require a Claude subscription](#features-that-require-a-claude-subscription), plus [fast mode](/docs/en/fast-mode), [Channels](/docs/en/channels), [GitHub Actions](/docs/en/github-actions), the [analytics dashboard](/docs/en/analytics), [server-managed settings](/docs/en/server-managed-settings), and the [`/design-sync` and `/import` commands](/docs/en/commands#all-commands).
+> **Not available:** all [features that require a Claude subscription](#features-that-require-a-claude-subscription), plus [Channels](/docs/en/channels), [GitHub Actions](/docs/en/github-actions), the [analytics dashboard](/docs/en/analytics), [server-managed settings](/docs/en/server-managed-settings), and the [`/design-sync` and `/import` commands](/docs/en/commands#all-commands).
 >
 > **Available here, not on Google Cloud (Google managed):** the [Advisor](/docs/en/advisor) in Claude Code v2.1.300 or later.
 >
 > **Partial support:**
 >
+> * [Desktop](/docs/en/desktop): via [Claude Desktop on 3P](https://claude.com/docs/third-party/claude-desktop/configuration)
+> * [Fast mode](/docs/en/fast-mode#use-fast-mode-on-claude-models-on-google-cloud-anthropic-managed): Opus 5.5 and Fable 5.2 in Claude Code v2.1.352 or later
 > * [Cross-session messaging](/docs/en/cross-session-messaging): between your sessions on this machine only <sup>[5](#fn5)</sup>
 > * [Zero Data Retention](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed#data-retention): available on request. Contact your Anthropic account representative
 >

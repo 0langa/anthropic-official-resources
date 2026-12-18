@@ -1,34 +1,34 @@
 {
-  "actionable_missing_pages": 16,
+  "actionable_missing_pages": 18,
   "actionable_population_complete": false,
-  "archived_pages": 6479,
+  "archived_pages": 6529,
   "by_host": {
     "academy.claude.com": {
-      "archived_pages": 945,
+      "archived_pages": 946,
       "discovered_pages": 950
     },
     "claude.com": {
-      "archived_pages": 996,
-      "discovered_pages": 1016
+      "archived_pages": 1012,
+      "discovered_pages": 1029
     },
     "code.claude.com": {
       "archived_pages": 284,
       "discovered_pages": 286
     },
     "platform.claude.com": {
-      "archived_pages": 2707,
-      "discovered_pages": 2738
+      "archived_pages": 2731,
+      "discovered_pages": 2768
     },
     "support.claude.com": {
-      "archived_pages": 857,
-      "discovered_pages": 892
+      "archived_pages": 866,
+      "discovered_pages": 900
     },
     "www.anthropic.com": {
       "archived_pages": 690,
       "discovered_pages": 701
     }
   },
-  "discovered_pages": 6583,
+  "discovered_pages": 6634,
   "exact_website_replica": false,
   "limitations": [
     "Discovery is the union of public indexes and hyperlinks, not proof that unlinked pages do not exist.",
@@ -53,7 +53,6 @@
     "https://academy.claude.com/courses/ai-fluency-for-nonprofits/course-quiz": "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete.",
     "https://academy.claude.com/courses/ai-fluency-for-small-businesses/course-quiz": "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete.",
     "https://academy.claude.com/courses/building-effective-human-agent-teams/course-quiz": "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete.",
-    "https://academy.claude.com/courses/building-with-the-claude-api/multi-turn-conversations-with-tools": "Network did not become idle within 8 seconds; content may still be loading.",
     "https://academy.claude.com/courses/building-with-the-claude-api/quiz-on-accessing-claude-with-the-api": "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete.",
     "https://academy.claude.com/courses/building-with-the-claude-api/quiz-on-agents-and-workflows": "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete.",
     "https://academy.claude.com/courses/building-with-the-claude-api/quiz-on-features-of-claude": "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete.",
@@ -90,8 +89,6 @@
     "https://academy.claude.com/dashboard": "Disallowed by robots.txt",
     "https://academy.claude.com/mcp": "Disallowed by robots.txt",
     "https://academy.claude.com/products/code/webinars": "HTTP 404: https://academy.claude.com/products/code/webinars",
-    "https://academy.claude.com/start": "Disallowed by robots.txt",
-    "https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed": "Network did not become idle within 8 seconds; content may still be loading.",
     "https://claude.com/blog": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/blog/": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code": "Request or redirect outside configured hosts",
@@ -119,6 +116,7 @@
     "https://claude.com/blog/what-is-model-context-protocol": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/agents": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/agents?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles/build-responsive-web-layouts": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -137,6 +135,7 @@
     "https://claude.com/resources/articles?page=10": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=11": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=12": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/articles?page=13": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=3": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/articles?page=4": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -151,6 +150,7 @@
     "https://claude.com/resources/best-practices": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=10": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=11": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/best-practices?page=12": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=3": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=4": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -160,14 +160,18 @@
     "https://claude.com/resources/best-practices?page=8": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/best-practices?page=9": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/coding": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/coding?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/collections/top-claude-cybersecurity-articles": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/cost-and-roi": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/cost-and-roi?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/cybersecurity": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/cybersecurity?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/data-and-analytics": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/education": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/enterprise-announcements": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/enterprise-announcements?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/financial-services": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/financial-services?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/government": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/guides": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/guides/2026-agentic-coding-trends-report": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -320,6 +324,7 @@
     "https://claude.com/resources/insights": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/insights?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/knowledge-work": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/knowledge-work?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/law": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/nonprofit": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/perspectives": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -334,6 +339,7 @@
     "https://claude.com/resources/product-updates?page=11": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=12": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=13": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/product-updates?page=14": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=3": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/product-updates?page=4": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
@@ -344,7 +350,9 @@
     "https://claude.com/resources/product-updates?page=9": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/retail-and-consumer-goods": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/sales-and-gtm": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/sales-and-gtm?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/security-and-compliance": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
+    "https://claude.com/resources/security-and-compliance?page=2": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/small-business": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/startups": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html",
     "https://claude.com/resources/tutorials/getting-started-with-claude-science": "HTTP 404: https://academy.claude.com/tutorials/getting-started-with-claude-science",
@@ -417,9 +425,6 @@
     "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint": "Redirect outside resource scope: https://claude.com/docs/office-agents/powerpoint.md",
     "https://support.claude.com/en/articles/13521390-use-claude-in-powerpoint": "Redirect outside resource scope: https://claude.com/docs/office-agents/powerpoint.md",
     "https://support.claude.com/en/articles/13521390-using-claude-in-powerpoint": "Redirect outside resource scope: https://claude.com/docs/office-agents/powerpoint.md",
-    "https://support.claude.com/en/articles/13694757-access-engagement-and-adoption-data-with-the-analytics-api": "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js",
-    "https://support.claude.com/en/articles/13694757-claude-enterprise-analytics-api-access-engagement-and-adoption-data": "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js",
-    "https://support.claude.com/en/articles/13694757-get-started-with-the-claude-enterprise-analytics-api": "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js",
     "https://support.claude.com/en/articles/13703965-claude-enterprise-analytics-api-reference-guide": "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js",
     "https://support.claude.com/en/articles/13756069-public-sector-faqs": "Redirect outside resource scope: https://claude.com/solutions/government",
     "https://support.claude.com/en/articles/13892150-work-across-apps-with-cowork": "Redirect outside resource scope: https://claude.com/docs/office-agents/work-across-apps.md",
@@ -778,13 +783,13 @@
     "https://www.anthropic.com/transparency/voluntary-commitments": "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html",
     "https://www.anthropic.com/webinars": "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   },
-  "missing_pages": 104,
+  "missing_pages": 105,
   "page_inventory_complete": false,
-  "pages_with_content_notes": 4510,
-  "retained_partial_pages": 620,
-  "terminal_pages": 88,
+  "pages_with_content_notes": 4554,
+  "retained_partial_pages": 626,
+  "terminal_pages": 87,
   "terminal_statuses": {
-    "blocked": 27,
+    "blocked": 26,
     "gone": 38,
     "out_of_scope": 23
   }

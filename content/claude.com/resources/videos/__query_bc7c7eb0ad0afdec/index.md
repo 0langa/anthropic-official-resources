@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Videos
 
@@ -17,6 +17,26 @@ Agents now write more code than any of us can read line by line. We asked Morgan
 Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+
+[Video 14 min watch
+
+### Migrating the Messages API from Python to Rust
+
+Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=fTWF6Z_CdyA)
+
+[Video 6 min watch
+
+### Hill climbing with Claude Code
+
+An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
 [Video 3 min watch
 
@@ -36,23 +56,6 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video 4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
-
-[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,9 +70,25 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 61 resources
+Showing 12 of 63 resources
 
-[Video 3 min watch
+[Video 33 min watch
+
+### Building secure agents for knowledge work
+
+Katelyn Lesse sat down with Dan Shipper and Willie William at Every to talk about the AI coworker they built.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=z7cNbsr3b5s)[Video 2 min watch
+
+### How an Anthropic designer uses Claude Slides
+
+Make slides with Claude starting from a voice memo. Nate, a designer at Anthropic, talks through an idea on a walk and then turns it into a deck.
+
+Claude Design
+
+(opens in new tab)](https://www.youtube.com/watch?v=bVXiNb9RyyI)[Video 3 min watch
 
 ### Getting started with Claude Tag
 
@@ -137,22 +156,6 @@ Describe a model or drop in a photo, and Claude designs it in bricks where every
 
 Claude read a hand-drawn catapult part by part and stood the sketch up as a wooden model, where every throw is simulated physics.
 
-(opens in new tab)](https://www.youtube.com/watch?v=uMsZ21ubIMM)[Video 4 min watch
-
-### Which Claude model should you use?
-
-Picking the cheapest Claude model at the lowest effort looks like the obvious way to save money.
-
-Claude Enterprise
-
-(opens in new tab)](https://www.youtube.com/watch?v=71-8fJIGi34)[Video 1 min watch
-
-### Projects are now a conversation with Claude
-
-Projects in Claude used to be a folder of chats.
-
-Claude apps
-
-(opens in new tab)](https://www.youtube.com/watch?v=5qt_aGyAsKk)
+(opens in new tab)](https://www.youtube.com/watch?v=uMsZ21ubIMM)
 
 [View more](https://claude.com/resources/videos?page=3)[View previous](https://claude.com/resources/videos)

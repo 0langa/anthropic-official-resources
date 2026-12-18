@@ -20,7 +20,13 @@ The process is straightforward: take all the tool result parts we generated, pac
 
 ## Adding the Assistant Message[](https://academy.claude.com/courses/claude-with-amazon-bedrock/sending-tool-results)
 
-First, we need to make sure our conversation history is complete. After Claude's initial response with the tool use request, we need to add that response to our message history using `add_assistant_message()`.
+First, we need to make sure our conversation history is complete. After Claude's initial response with the tool use request, we need to add that response to our message history using `add_assistant_message()`:
+
+python
+
+```
+add_assistant_message(messages, parts)
+```
 
 ![The assistant message, holding a text part and a toolUse part, highlighted in the history our server sends to Claude.](https://academy.claude.com/assets/media/324a7d4f8396892078a136b4c7f5c825e71bcf103f221e99931f8fd7d08ddae7.png)
 

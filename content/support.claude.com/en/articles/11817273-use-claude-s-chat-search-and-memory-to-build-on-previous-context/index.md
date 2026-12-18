@@ -216,7 +216,7 @@ You have several mechanisms for managing and overseeing Claude's memory.
 
 ### View and manage your memory
 
-See exactly what Claude remembers about you in **Settings > Your Claude** by selecting "Manage" next to **Your memory** (or in **Settings > Memory** in the older Settings layout). Everything Claude remembers is listed under **Topics**. Select any topic to read it, then use the edit icon to change it or select "Delete" to remove it. Fix something in one topic and the change applies to every conversation from then on.
+See exactly what Claude remembers about you in **Settings > Your Claude** by selecting "Open" next to **Claude's memory** (or in **Settings > Memory** in the older Settings layout). Everything Claude remembers is listed under **Topics**. Select any topic to read it, then use the edit icon to change it or select "Delete" to remove it. Fix something in one topic and the change applies to every conversation from then on.
 
 You can also update memory directly from a chat. Tell Claude what you'd like it to remember, change, or forget, and the update applies to your next conversation. Text already used in a chat stays in that chat.
 
@@ -302,7 +302,7 @@ When Claude searches your previous chats, you will see this reflected in your cu
 
 Yes, navigate to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout) and find the **Memory** section. Switch the toggle next to “Search and reference chats” off:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1797487200&amp;signature=a1c02953020b64575ef7dc8824c53ed3b18472bcae4e4ce1ddcc092957e29bf9&amp;req=dScmH859nYlXUPMW3nq%2BgZWAenTxzHu0QBKiEHajSEREh8SW9czmPeFMmFFV%0AmvdYOD%2Buo7k7Tiqh5dJ%2FjeNljqQ%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730889/3fafbf5ecaa0ae31d7d84a66229b/c25536c1-7433-4b94-a5e9-cd5acf97a4fd?expires=1797681600&amp;signature=1c30098783aaa91171ea290b971d29c46a31053864aaf909a3422466b5d5db2e&amp;req=dScmH859nYlXUPMW3nq%2BgZWAenTxzHm0RhaiEHajSERXprb7EYeKUvIq77mF%0AipXDYOT3pSFPzA3yDUMM8T%2F7wds%3D%0A)
 
 ### Can I exclude a specific past chat from searches?
 
@@ -310,7 +310,7 @@ Incognito chats are available to all Claude users (Free, Pro, Max, Ultra, Team, 
 
 When starting a new chat with Claude outside of a project, you'll see a ghost icon in the upper right corner of your screen:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1797487200&amp;signature=19b60be77413056c68ee0d52d2c11bb45d4d9c7ffb02e175794706a9886eaff0&amp;req=dScmH859nYlWWvMW3nq%2Bgf44pcp8ren6M291mzkyUm0Yz9LjuU3kf0gVKMSq%0A0KH1NFr2YuC%2FXqe5CMbO%2Flhqt%2FM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730893/9549b21954e0070ceb6b85231fd5/88e59234-6fc2-4229-84fe-733b33efff26?expires=1797681600&amp;signature=18add97edc4b4c6945af5a2c85c68eae66d9f924ea49f0220cab6b61361781fc&amp;req=dScmH859nYlWWvMW3nq%2Bgf44pcp8rev6NWt1mzkyUm16hLOQ1eDUTeV0PL1u%0AsltjK7LRRiAnEwQOfMMxS%2FVH53E%3D%0A)
 
 Clicking the ghost icon will open an incognito chat, creating a temporary conversation that isn’t saved to your chat history. Claude won’t pull information from incognito chats when searching previous conversations.
 
@@ -342,7 +342,7 @@ Each project has its own separate memory space and dedicated project summary, so
 
 You can toggle Claude's memory on by navigating to **Settings > Your Claude** (or **Settings > Capabilities** in the older Settings layout):
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1797487200&amp;signature=658b6f639901ba68910262ffeb420b22bd70d0fd23f55d8f6cfa3e73d74ca8f1&amp;req=dScmH859nYlWW%2FMW3nq%2BgRexfslT03YwUW3BdWCMNKN8Z%2FHWATDefIyV%2BFQp%0AwYH1l7FV4JmXVsqng4v94U5M7ns%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719730892/62f9f2b68d675a8e33393f06024f/89198978-192f-4c52-915d-5294b16f3fe1?expires=1797681600&amp;signature=74e81061951314551affef7d63b194af8fd1f8a560991e7521067247f5e1d465&amp;req=dScmH859nYlWW%2FMW3nq%2BgRexfslT03QwV2nBdWCMNKPPaWRpO40oF622UJqp%0AWs3Tb4fzpp1lEp1DaajdHj2xXFQ%3D%0A)
 
 If you want to disable Claude’s memory, click the toggle to see two options:
 
@@ -394,7 +394,7 @@ You have several mechanisms for managing and overseeing Claude's memory.
 
 **View and manage your memory summary**
 
-See exactly what Claude remembers about you by navigating to **Settings > Your Claude** and selecting "Manage" next to **Your memory** (or, in the older Settings layout, **Settings > Capabilities** and clicking "View and manage memory"). The **Manage memory** modal displays everything Claude remembers about you. In addition to asking Claude to edit the existing summary, you can also tell Claude what you want it to remember. To add custom instructions to Claude’s memory, click the pencil icon in the lower left corner of the summary.
+See exactly what Claude remembers about you by navigating to **Settings > Your Claude** and selecting "Open" or "Manage" next to **Claude's memory** (or, in the older Settings layout, **Settings > Capabilities** and clicking "View and manage memory"). The **Manage memory** modal displays everything Claude remembers about you. In addition to asking Claude to edit the existing summary, you can also tell Claude what you want it to remember. To add custom instructions to Claude’s memory, click the pencil icon in the lower left corner of the summary.
 
 You can also update your memory summary directly from your chats. Simply tell Claude what you'd like it to remember, and it will update your memory summary without needing to leave the conversation. Any edits made in this way will immediately apply to your next conversation, so you don’t need to wait for the daily synthesis to run.
 

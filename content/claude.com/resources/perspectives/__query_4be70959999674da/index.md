@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Perspectives
 
@@ -132,7 +132,7 @@ Claude Code](https://claude.com/resources/webinars/building-with-claude-code-ins
 
 Discover how leading organizations are transforming their workflows with Model Context Protocol (MCP) and Claude Code. Join…
 
-MCP Claude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[Article Dec 1, 2025
+MCP 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[Article Dec 1, 2025
 
 ### What are the key benefits of transitioning to agentic coding for software development?
 

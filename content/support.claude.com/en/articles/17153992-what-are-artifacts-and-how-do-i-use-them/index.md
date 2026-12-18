@@ -2,20 +2,18 @@
 
 An **[artifact](https://claude.com/features/artifacts)** is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool. It opens beside your conversation, and you can edit it, come back to it, and share it with others. Ask for one in any conversation with Claude, including in Claude Code, or start from a template in the “Artifacts” tab.
 
-Artifacts are available on Free, Pro, Max, Ultra, Team, and Enterprise plans, and in Claude Code on every plan that includes Claude Code. The Docs, Slides, and Design templates are available on all plans and are on by default. On Enterprise plans, they turn on by default on October 15, 2026, and owners can turn them on before then.
+Artifacts are available on Free, Pro, Max, Ultra, Team, and Enterprise plans, and in Claude Code on every plan that includes Claude Code. The Docs, Slides, Design, Sheets, and Whiteboards templates are available on all plans. Sheets and Whiteboards are rolling out now, so you may not see them yet. The Data template is available on Pro, Max, Ultra, Team, and Enterprise plans. The Motion template is available on Team and Enterprise plans.
 
-The Data template is available on Pro, Max, Ultra, Team, and Enterprise plans. On Enterprise plans, it turns on by default on November 20, 2026, unless an owner has already saved a setting.
-
-The Sheets and Whiteboards templates are in beta on Pro, Max, Ultra, Team, and Enterprise plans. They’re on by default on Team plans and off on Enterprise plans until an owner turns them on. The Motion template is in beta on Team and Enterprise plans. It's on by default on Team plans and off on Enterprise plans until an owner turns it on.
+On Team plans, all templates are on by default. For most Enterprise organizations, Docs, Slides, Design, and Data are on by default, and Sheets, Whiteboards, and Motion turn on by default on January 6, 2027, unless an owner has already saved a setting. On Team and Enterprise plans, an owner can turn artifacts or any template on or off in **[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)**.
 
 | **Feature**                                   | **Free** | **Pro** | **Max** | **Ultra** | **Team** | **Enterprise** |
 | --------------------------------------------- | -------- | ------- | ------- | --------- | -------- | -------------- |
 | Create artifacts in a chat                    | ✅        | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Start from a Docs, Slides, or Design template | ✅        | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Start from a Data template                    |          | ✅       | ✅       | ✅         | ✅        | ✅              |
-| Start from a Claude Motion template (beta)    |          |         |         |           | ✅        | ✅              |
-| Start from a Sheets template (beta)           |          | ✅       | ✅       | ✅         | ✅        | ✅              |
-| Start from a Whiteboards template (beta)      |          | ✅       | ✅       | ✅         | ✅        | ✅              |
+| Start from a Claude Motion template           |          |         |         |           | ✅        | ✅              |
+| Start from a Sheets template                  | ✅        | ✅       | ✅       | ✅         | ✅        | ✅              |
+| Start from a Whiteboards template             | ✅        | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Connect your apps to an artifact              |          | ✅       | ✅       | ✅         | ✅        | ✅              |
 | Store data in an artifact                     |          | ✅       | ✅       | ✅         | ✅        | ✅              |
 
@@ -59,11 +57,11 @@ Templates are starting points for work you'll share with others. Ask for one in 
 
 - **Data:** Dashboards, data stories, narrated short videos, and letters built from your data platforms or connected apps, like Salesforce. Claude writes the queries, and each chart shows its query and when it was last refreshed. Learn more in **[Get started with Claude Data](https://support.claude.com/en/articles/17454700)**.
 
-- **Sheets (beta):** Spreadsheets Claude builds with you, with formulas across tabs, that you and Claude edit in the same cells. Learn more in **[Get started with Claude Sheets](https://support.claude.com/en/articles/18324300)**.
+- **Sheets:** Spreadsheets Claude builds with you, with formulas across tabs, that you and Claude edit in the same cells. Learn more in **[Get started with Claude Sheets](https://support.claude.com/en/articles/18324300)**.
 
-- **Whiteboards (beta):** A shared board for thinking through ideas with Claude and your team. Learn more in **[Get started with Claude Whiteboards](https://support.claude.com/en/articles/18324319)**.
+- **Whiteboards:** A shared board for thinking through ideas with Claude and your team. Learn more in **[Get started with Claude Whiteboards](https://support.claude.com/en/articles/18324319)**.
 
-- **Motion (beta):** Animated explainers, charts, and walkthroughs built from your content. Ask Claude to change any detail, like a word, a number, or the timing, and the rest stays as it was. Export the result as an MP4 video. Available on Team and Enterprise plans. Learn more in **Get started with Claude Motion**.
+- **Motion:** Animated explainers, charts, and walkthroughs built from your content. Ask Claude to change any detail, like a word, a number, or the timing, and the rest stays as it was. Export the result as an MP4 video or a GIF. Available on Team and Enterprise plans. Learn more in **[Get started with Claude Motion](https://support.claude.com/en/articles/17454997)**.
 
 Whichever template you start from, the artifact works the same way: edit it by talking to Claude or directly in the artifact, and it updates live as you work. When it's ready, share it or export it.
 
@@ -127,7 +125,7 @@ Keep in mind:
 
 ## View and export
 
-- **Artifacts made from a template:** Click "Export." Docs export to Word, PDF, Markdown, HTML, plain text, and Google Docs. Decks export to PowerPoint and PDF, or go straight to Google Slides as editable files. Designs export as a .zip, PDF, PowerPoint, or standalone HTML, or go straight to another tool. Animations export as MP4 video.
+- **Artifacts made from a template:** Click "Export." Docs export to Word, PDF, Markdown, HTML, plain text, and Google Docs. Decks export to PowerPoint and PDF, or go straight to Google Slides as editable files. Designs export as a .zip, PDF, PowerPoint, or standalone HTML, or go straight to another tool. Animations export as MP4 video or GIF.
 
 - **Legacy artifacts:** Use the controls at the top of the artifact panel to view the code, copy the content, or download it.
 
@@ -234,7 +232,7 @@ Available on Pro, Max, Ultra, Team, and Enterprise plans, on Claude on web and d
 
 Artifacts can connect to the apps you've connected to Claude, so they can read from and write to tools like Asana, Google Calendar, and Slack. They can also connect to any **[custom connectors](https://support.claude.com/en/articles/11175166)** you've set up.
 
-The first time an artifact needs a connected app, Claude shows which apps and tools it will use and asks you to approve them. You can turn individual tools off, and your choice carries over to later uses of that artifact. If your organization requires approval for a tool, you're asked each time an artifact uses it, unless "Always allow" is offered and you choose it.
+The first time an artifact needs a connected app, Claude shows which apps and tools it will use and asks you to approve them. You can turn individual tools off, and your choice carries over to later uses of that artifact. If your organization requires approval for a tool, you're asked each time an artifact uses it, unless "Always allow" is offered and you choose it. With live sharing, the sharer approves the queries up front instead of each time they run.
 
 **Important:** Everyone connects their own apps, even when using a shared or published artifact. The exception is live sharing, which shows results from the connection of the editor who shared it. On Team and Enterprise plans, an owner can turn this off for your whole organization. Learn more in the **[Artifacts admin guide for Team and Enterprise plans](https://support.claude.com/en/articles/16994751)**.
 

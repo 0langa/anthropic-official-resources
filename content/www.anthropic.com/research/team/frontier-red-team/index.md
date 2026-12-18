@@ -51,7 +51,7 @@ We identify a few examples of behavioral tendencies in current frontier models a
 
 04
 
-41
+40
 
 ARTICLES
 
@@ -77,11 +77,7 @@ Nov 6, 2026![](https://assets.claude.com/18636e2f18982e3166a613b3f028e27b196bfe2
 
 ### [Project EVE: Claude plays MMORPGs](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs)
 
-Nov 2, 2026![](https://assets.claude.com/1879aff529b423d8e3a8a29640a64f5d63a42504.png?w=2560&q=70&fm=webp&fit=max)
-
-### [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference)
-
-Oct 27, 2026![](https://assets.claude.com/1b4d87d01867d24567662c6b34f53768edb54e79.png?w=2560&q=70&fm=webp&fit=max)
+Oct 27, 2026![](https://assets.claude.com/1879aff529b423d8e3a8a29640a64f5d63a42504.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Discovering and exploiting vulnerabilities in critical, real-world software with Claude](https://www.anthropic.com/research/discovering-vulnerabilities-with-claude)
 
@@ -89,7 +85,7 @@ Oct 22, 2026![](https://assets.claude.com/0527d779c530eef166457ec5145f51395af53f
 
 ### [LLMs are making formal software verification feasible at a much larger scale](https://www.anthropic.com/research/formal-verification)
 
-Oct 20, 2026![](https://assets.claude.com/1e83e15306efe0db8aba4930fc8ade41708bc4fb.png?w=2560&q=70&fm=webp&fit=max)
+Oct 20, 2026![](https://assets.claude.com/1d9f3784dcadcfc2cec58f73b98e2a91e8431974.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Using Claude to reduce the attack surface of code](https://www.anthropic.com/research/attack-surface-reduction)
 
@@ -153,6 +149,10 @@ Apr 7, 2026![](https://assets.claude.com/c6f8223671a5951af1f700a30a9a0f51391f16a
 
 ### [Assessing Claude Mythos Preview’s cybersecurity capabilities](https://www.anthropic.com/research/mythos-preview)
 
+Mar 6, 2026![](https://assets.claude.com/2de98bd3a82b7e3f0ccd07b98947bd8a19eda8fa.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Reverse engineering Claude's CVE-2026-2796 exploit](https://www.anthropic.com/research/exploit)
+
 See more
 
 ## Explore work from other teams
@@ -189,13 +189,13 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-22 posts
+23 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-41 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -231,12 +231,12 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-22 posts
+23 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-41 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.

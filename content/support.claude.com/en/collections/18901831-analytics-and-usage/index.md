@@ -1,6 +1,6 @@
 # Analytics and usage
 
-6 articles
+7 articles
 
 [View usage analytics for Team and Enterprise plans](https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans)
 
@@ -13,3 +13,5 @@
 [Let team members run smart reports for specific groups](https://support.claude.com/en/articles/16948886-let-team-members-run-smart-reports-for-specific-groups)
 
 [Track spend by cost code with project tags](https://support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags)
+
+[Get started with Smart Reports MCP](https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp)

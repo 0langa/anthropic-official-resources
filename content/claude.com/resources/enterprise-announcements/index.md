@@ -2,11 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Enterprise announcements
 
 The latest on how enterprises and partners are adopting and building with Claude and other enterprise announcements.
+
+[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 [Article Dec 14, 2026
 
@@ -22,17 +30,19 @@ Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-w
 
 [Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
 Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
 
-[Article Nov 9, 2026
+[Article Dec 17, 2026
 
-### JPMorganChase expands Claude Code to more employees across the firm
+### How T-Mobile uses Claude to reimagine the customer experience
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
 [Article Dec 15, 2026
 
@@ -42,17 +52,19 @@ Sellers can now research companies, prep for calls, review pipeline, and draft C
 
 Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
-[Article Dec 14, 2026
-
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-
-Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
+Featured resource 1 of 5: Bringing Salesforce into Claude
 
 Advanced filters
 
-Showing 11 of 15 resources
+Showing 11 of 16 resources
 
-[Article Dec 15, 2026
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
 
@@ -68,7 +80,7 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give cu
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
@@ -82,7 +94,7 @@ Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 21, 2026
+Claude Cowork 2 more: Claude Code and Claude EnterpriseClaude CodeClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 21, 2026
 
 ### HCLTech joins the Claude Partner Network as a Global Premier partner
 
@@ -104,10 +116,6 @@ Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digi
 
 T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
 
-Claude apps Claude Code 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Article Aug 25, 2026
-
-### Bain & Company joins the Claude Partner Network as a Global Premier partner
-
-Anthropic and Bain & Company are partnering to help enterprises deploy AI, building on Bain's rollout of Claude to its 19,000 employees.](https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner)
+Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)
 
 [View more](https://claude.com/resources/enterprise-announcements?page=2)

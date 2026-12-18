@@ -1,6 +1,6 @@
-# Set up separate workspaces to offer zero data retention to your customers
+# Set up separate workspaces to offer zero data retention to your customers on Covered Models
 
-If you build a product on Claude and offer zero data retention (ZDR) on certain **[Covered Models](https://support.claude.com/en/articles/15425695-covered-models)** to your eligible customers, you need to send those customers' traffic through a separate workspace. This article shows how to set up the workspaces in the Claude Console. These steps apply to Legacy ZDR, not Enterprise Frontier Safeguards (EFS).
+If you build a product on Claude and offer zero data retention (ZDR) on **[Covered Models](https://support.claude.com/en/articles/15425695-covered-models)** to your eligible customers, you need to send those customers' traffic through a separate workspace. This article shows how to set up the workspaces in the Claude Console. These steps apply to Legacy ZDR, not Enterprise Frontier Safeguards (EFS). Read the developer docs to learn **[how to set up EFS](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms)**.
 
 Offering ZDR on these models to your customers is only available to eligible platforms under terms agreed with Anthropic.
 
@@ -11,6 +11,8 @@ Offering ZDR on these models to your customers is only available to eligible pla
 - Confirm which of your customers are eligible. Learn more about **[checking customer eligibility](https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility)**.
 
 - Sign in to the Console as an organization Admin or Owner.
+
+- Accept the terms first and complete the required steps for each model by the dates provided by Anthropic.
 
 ## Split your traffic into three workspaces
 

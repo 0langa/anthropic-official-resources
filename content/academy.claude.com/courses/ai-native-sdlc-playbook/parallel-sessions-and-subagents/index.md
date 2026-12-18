@@ -28,7 +28,7 @@ Parallel sessions raise the number of tasks an engineer can have in flight, whil
 ## How to execute it[](https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents)
 
 1. The engineer splits the work into tasks that touch different files, using the plan from the plan mode play (**Stage 3: Build**) to see where the work is independent. Tasks that share files run in a single session, one after another.
-2. Each parallel task gets its own worktree, for example `claude --worktree feature-auth` in one terminal and `claude --worktree fix-rate-limit` in another. A worktree is a separate checkout on its own branch, which stops sessions colliding on files.
+2. Each parallel task gets its own worktree, for example `claude --worktree feature-auth` in one terminal and `claude --worktree fix-rate-limit` in another. A worktree is a separate checkout on its own branch, which stops sessions colliding on files. By default, `--worktree` starts from the remote's default branch, so a `plan.md` that isn't merged there will be missing. To start new worktrees from the current commit instead, [set `worktree.baseRef`(opens in new tab)](https://code.claude.com/docs/en/worktrees) to `"head"` in `.claude/settings.local.json`. Add that file to `.gitignore` so the setting stays personal. Then commit the plan and run the `--worktree` command from the repo's top folder.
 3. Two or three sessions is a sensible starting point. The practical ceiling is how many streams one person can review properly, so add sessions only while review is keeping up.
 4. Turn repeated jobs into subagents, as defined in Markdown files in `.claude/agents/`, each with a name, a description of when to use it, and the tools it may touch. Examples include a code simplifier that strips needless complexity after the main agent finishes, a verifier that runs the app and checks behavior, and a researcher that explores the codebase and reports back without flooding the main context. Check the definitions into Git so the whole team shares them.
 
@@ -53,7 +53,7 @@ behavior that does not match plan.md. Do not fix anything; report only.
 
 ## Governance considerations[](https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents)
 
-More sessions means more output, so the controls have to come from configuration in the repo. Hooks and permission settings there apply to all sessions, and what a session does is logged and attributed to the engineer who ran it.
+More sessions means more output, so the controls have to come from configuration in the repo. Hooks and permission settings there apply to each `--worktree` session whose branch includes them. But a terminal session [started in a subfolder(opens in new tab)](https://code.claude.com/docs/en/permissions) can skip them. What a session does can be [logged and attributed(opens in new tab)](https://code.claude.com/docs/en/monitoring-usage) to the engineer who ran it.
 
 ## How to measure it[](https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents)
 

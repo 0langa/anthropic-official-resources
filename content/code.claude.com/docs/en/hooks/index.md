@@ -327,7 +327,7 @@ Each event type matches on a different field:
 | `ElicitationResult` | MCP server name | same values as `Elicitation` |
 | `UserPromptSubmit`, `PostToolBatch`, `Stop`, `TeammateIdle`, `TaskCreated`, `TaskCompleted`, `WorktreeCreate`, `WorktreeRemove`, `MessageDisplay` | no matcher support | always fires on every occurrence |
 
-Matching `StopFailure` on `cloud_credential_error` requires Claude Code v2.1.267 or later, the first version that reports credential-load failures under that value rather than `server_error` or `unknown`.
+To run a `StopFailure` hook when cloud credentials fail to load, match the error type `cloud_credential_error`. That error type requires Claude Code v2.1.267 or later, or v2.1.317 or later for Azure credentials.
 
 For most events, Claude Code evaluates the matcher against a field from the [JSON input](#hook-input-and-output) it sends to your hook on stdin. On tool events, that field is `tool_name`. For `PreModelSwitch` and `PostModelSwitch`, Claude Code evaluates the matcher against the canonical name it derives from the `to_model` field, as described under [PreModelSwitch](#premodelswitch). Each [hook event](#hook-events) section lists the matcher values and the input schema for that event.
 
@@ -785,10 +785,6 @@ Hook events receive these fields as JSON, in addition to event-specific fields d
 
 [`SessionStart`](#sessionstart-input) hooks can also receive a `model` field. [`PreModelSwitch`](#premodelswitch) and [`PostModelSwitch`](#postmodelswitch) hooks receive `from_model` and `to_model` instead, so use a PostModelSwitch hook to follow the model as it changes during a session.
 
-There is no `$CLAUDE_MODEL` environment variable. The hook can read `$ANTHROPIC_MODEL` if you set it in your shell, but that value doesn't change when you switch models with `/model` during a session.
-
-A hook process inherits the parent environment, apart from the `OTEL_*` exporter variables that Claude Code [removes from every subprocess it spawns](/docs/en/monitoring-usage#administrator-configuration) and, when [`CLAUDE_CODE_SUBPROCESS_ENV_SCRUB`](/docs/en/env-vars#variables) is set to `1`, the variables it strips. In a session that [gets the HIPAA configuration](/docs/en/hipaa-setup#check-how-developers-sign-in-and-connect), Claude Code also [removes Anthropic credentials](/docs/en/hipaa-setup#anthropic-credentials-in-commands-hooks-and-mcp-servers) from the hook's environment.
-
 For example, a `PreToolUse` hook for a Bash command receives this on stdin:
 
 ```json theme={null}
@@ -812,6 +808,16 @@ For example, a `PreToolUse` hook for a Bash command receives this on stdin:
 ```
 
 The `tool_name`, `tool_input`, and `tool_use_id` fields are event-specific. Each [hook event](#hook-events) section documents the additional fields for that event.
+
+#### Environment variables a hook inherits
+
+A hook process inherits the parent environment. Claude Code removes variables from it, including these:
+
+* The [`OTEL_*` exporter variables](/docs/en/monitoring-usage#administrator-configuration)
+* [`CLAUDE_CODE_OAUTH_TOKEN`](/docs/en/env-vars#what-the-subprocess-environment-scrub-removes), which hooks from some official Anthropic plugins can get as `ANTHROPIC_AUTH_TOKEN`
+* For most hooks, the [variables that the environment scrub removes](/docs/en/env-vars#what-the-subprocess-environment-scrub-removes) when you set `CLAUDE_CODE_SUBPROCESS_ENV_SCRUB` to `1`
+
+In a session that [gets the HIPAA configuration](/docs/en/hipaa-setup#check-how-developers-sign-in-and-connect), Claude Code also [removes Anthropic credentials](/docs/en/hipaa-setup#anthropic-credentials-in-commands-hooks-and-mcp-servers) from the hook's environment.
 
 ### Exit code output
 

@@ -75,6 +75,7 @@ def chat(
     temperature=1.0,
     stop_sequences=[],
     tools=None,
+    tool_choice=None,
     thinking=False,
     thinking_budget=1024
 ):

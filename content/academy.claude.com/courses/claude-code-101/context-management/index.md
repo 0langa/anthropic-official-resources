@@ -27,7 +27,9 @@ Think of the context window as the amount of space Claude can hold in its memory
 
 ## What Happens When Context Fills Up[](https://academy.claude.com/courses/claude-code-101/context-management)
 
-When you approach the limit, the context window is automatically **compacted**. Compaction summarizes important details and removes unnecessary tool call results to free up space. Note that this process can potentially lose details.
+As the context window fills up, Claude Code automatically **compacts** it. Compaction summarizes important details and removes unnecessary tool call results to free up space. Note that this process can potentially lose details.
+
+On some models, compaction starts well before the context window is full. To see when it starts, run `/autocompact`.
 
 ![Claude Code showing 'Compacting conversation...' as it summarizes the context](https://academy.claude.com/assets/media/9511065cfe218d3894f551b9096b6eead92b74f5714126e6ccdd26e2d4a5f4a0.jpg)
 

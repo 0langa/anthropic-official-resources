@@ -94,35 +94,53 @@ Depending on the task, agentic work can use more tokens than a quick chat. Claud
 
 ## Getting started
 
-The unified Claude experience is generally available today for Claude Enterprise plans. Admins can manage the rollout in Organization settings. Organizations that use zero data retention for Claude Code, a HIPAA-ready configuration, or customer-managed encryption keys stay on their current configuration.
+The unified Claude experience is generally available today for Claude Enterprise plans. Admins can manage the rollout in Organization settings. Organizations that use zero data retention for Claude Code stay on their current configuration.
+
+**Update, December 15, 2026:** The unified Claude experience is now available for Claude Enterprise organizations that use customer-managed encryption keys (CMEK) or a HIPAA-ready configuration. With CMEK, an Owner can turn it on today. [See what CMEK covers](https://platform.claude.com/docs/en/manage-claude/cmek-coverage-claude-enterprise). With a HIPAA-ready configuration, the Primary Owner first applies the unified HIPAA configuration, and then an Owner can turn it on. [See what's covered for HIPAA](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers).
 
 See the [admin setup guide](https://support.claude.com/en/articles/17444462) for details. If you're an existing Claude Enterprise customer, you'll receive an email about the rollout for your organization.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 14, 2026
+[Explore all resources](https://claude.com/resources)
 
-### Introducing a model router for Claude Enterprise
+[Article Dec 17, 2026
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
-### Make your own phone widgets with Claude
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
 
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+### Talk instead of type with Claude in more apps and languages
 
-Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-### Work has a new rhythm with Claude Duet
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+### Let users sign up and connect to your plugin with their Claude account
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-### Keep agents working while they wait for tools
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
+### Advancing Claude for Microsoft 365
+
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
+
+### Making Claude Science easier to use and share
+
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
+
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -132,4 +150,4 @@ Claude Platform Claude Managed Agents](https://claude.com/resources/articles/asy
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

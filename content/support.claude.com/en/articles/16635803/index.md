@@ -40,6 +40,8 @@ To turn the built-in browser on or off for your organization:
 
 When the built-in browser is off, users can't open it and Claude can't use it. This setting doesn't affect Claude in Chrome. It also covers the browser in Claude Code: while it's off, that browser on the latest desktop app opens only local development servers.
 
+Two Claude Code managed settings also apply to the built-in browser in Cowork and chat. If you set `browserExternalPageTools` to `disabled`, Claude can't open, read, or act on websites in the built-in browser, but users can still browse. If you set `disableBrowserExternalNavigation` to `true`, the built-in browser isn't available in Cowork or chat. Neither setting turns off Claude in Chrome. Learn more about **[restricting external browsing for your organization](https://code.claude.com/docs/en/desktop#restrict-external-browsing-for-your-organization)**.
+
 **Note:** On Enterprise plans, users aren't notified automatically when you turn the built-in browser on. You may want to communicate availability through your internal channels.
 
 ## Allow or block cookie import

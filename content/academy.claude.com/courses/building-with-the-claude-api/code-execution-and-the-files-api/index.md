@@ -70,10 +70,15 @@ First, upload the file using a helper function:
 python
 
 ```
+from pathlib import Path
+
+def upload(file_path):
+    return client.beta.files.upload(file=Path(file_path))
+
 file_metadata = upload('streaming.csv')
 ```
 
-Then create a message that includes both the uploaded file and a request for analysis:
+Raise `max_tokens` in your `chat` function to 10000, so Claude has room to write its code. Then create a message that includes both the uploaded file and a request for analysis:
 
 python
 
@@ -118,6 +123,10 @@ Look for blocks with `type: "bash_code_execution_output"` in the response - thes
 python
 
 ```
+def download_file(file_id):
+    filename = client.beta.files.retrieve_metadata(file_id).filename
+    client.beta.files.download(file_id).write_to_file(Path(filename).name)
+
 download_file("file_id_from_response")
 ```
 

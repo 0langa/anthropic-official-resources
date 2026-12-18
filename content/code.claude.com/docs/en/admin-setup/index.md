@@ -170,6 +170,8 @@ Above the table, turn on **Only allowed accounts can be linked**, which is off b
 
 When you unlink an account, features such as Code Review stop working on its repositories for your Claude organization. Scheduled tasks that a [Claude agent identity](https://claude.com/docs/claude-tag/concepts/agent-identity) runs on those repositories turn off. Members' own [cloud scheduled tasks](/docs/en/routines) stay on.
 
+If your organization runs [Claude Approvals](/docs/en/approvals) on the account's repositories, [turn off Approvals](/docs/en/approvals-setup#turn-off-approvals) there before you unlink, or a required check can block merges.
+
 To see the accounts that aren't allowed, expand **Not allowed** for organizations and **Linked personal accounts** for personal accounts. Select the linked accounts to remove and click **Unlink**, or click **Allow** for the ones to keep.
 
 **5. Get allowed accounts linked**

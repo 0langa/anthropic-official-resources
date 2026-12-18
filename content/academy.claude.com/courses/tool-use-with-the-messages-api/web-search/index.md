@@ -76,11 +76,34 @@ TOOLS = [{ "type": "web\_search\_20260209", "name": "web\_search", "allowed\_dom
 
 Next jobStart over
 
+## Show which page backs each claim[](https://academy.claude.com/courses/tool-use-with-the-messages-api/web-search)
+
+The program prints every page that the search found. It doesn't say which page backs which claim, so a reader at Meridian can't easily check the answer. Citations solve that, because each one links a part of the answer to the page it came from. If you show Claude's answer to your users, you must [show its citations(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) too.
+
+To print citations, make two changes to the program:
+
+1. **Get the citations:** Add `"allowed_callers": ["direct"]` to the entry in `TOOLS`. This setting turns off dynamic filtering, which doesn't currently return citations. Without filtering, a request can use more tokens.
+2. **Print the links:** Replace `print(answer(resp))` with this loop. It prints each part of the answer, then a link to each page that the part cites.
+
+python
+
+```
+for block in resp.content:
+    if block.type == "text":
+        print(block.text, end="")
+        for citation in block.citations or []:
+            print(f" [{citation.title}]({citation.url})", end="")
+print()
+```
+
+The sources in the video came from a search with filtering off, too.
+
 ## Key takeaways[](https://academy.claude.com/courses/tool-use-with-the-messages-api/web-search)
 
 - Web search is a server tool, so you add one entry to `tools` and don't write a handler. Claude usually does all its searching during one request.
 - `allowed_domains` limits search results to the sites you name.
 - On Claude 4.6 and later models, dynamic filtering is on by default in `web_search_20260209` and later versions, so only relevant content reaches the context window.
+- If you show Claude's answer to your users, show its citations too. Dynamic filtering doesn't currently return them, so turn it off with `"allowed_callers": ["direct"]`.
 
 Was this helpful?
 

@@ -169,33 +169,47 @@ The blueprint is available today. [Contact our sales team](https://claude.com/co
 
 Register for our [webinar](https://claude.com/resources/webinars/building-claude-commerce-agents) to see the deep dive where we'll share live walkthroughs, demos, and cover how commerce builders can get the most out of Claude.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
 
-### Making Claude Science easier to use and share
+[Article Dec 17, 2026
 
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
+### How to evaluate new models: four best practices from six teams
 
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
 
-### Bringing Salesforce into Claude
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
+### Talk instead of type with Claude in more apps and languages
 
-### Introducing a model router for Claude Enterprise
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 17, 2026
 
-### Don't let infrastructure slow down your agent build
+### The path to an AI-native SDLC: where and how to start
 
-Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
 
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -205,4 +219,4 @@ Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-s
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

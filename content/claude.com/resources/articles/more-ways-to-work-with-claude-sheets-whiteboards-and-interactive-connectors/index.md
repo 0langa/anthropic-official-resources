@@ -14,7 +14,7 @@ We've seen Claude Code change how developers work. Engineers went from manually 
 
 In Claude Code, the context Claude needs is already in the codebase. For other teams, context sprawls across emails, apps, and drives. Claude reaches it through connectors built on the [Model Context Protocol (opens in new tab)](https://www.anthropic.com/news/model-context-protocol) (MCP), the open standard we introduced for connecting AI to the tools you use. [Claude Marketplace](https://claude.com/resources/articles/claude-marketplace) lists more than 9,000 connectors and plugins, including community-built ones.
 
-[**Interactive connectors** (opens in new tab)](https://claude.com/resources/articles/interactive-connectors-full-tool) take this further. Starting today, partners can embed their apps directly in Claude, so you can work in Adobe, Atlassian, and others without switching tabs. Plugins from [Salesforce](https://claude.com/resources/articles/salesforce-in-claude) (beta), NetSuite, and Workday (beta) come with built-in skills, so sellers can prep for a call, accountants can analyze financial data, and HR teams can handle time off and expenses.
+[**Interactive connectors** (opens in new tab)](https://claude.com/resources/articles/interactive-connectors-full-tool) take this further. Starting today, partners can embed their apps directly in Claude, so you can work in Adobe, Atlassian, and others without switching tabs. Plugins from [Salesforce](https://claude.com/resources/articles/salesforce-in-claude), NetSuite, and Workday (beta) come with built-in skills, so sellers can prep for a call, accountants can analyze financial data, and HR teams can handle time off and expenses.
 
 ## Bring ideas to life faster, together
 
@@ -121,31 +121,47 @@ Protecting sensitive business data is core to how we build, and we're continuing
 
 Modern work is set up around software, but Claude works around you. It knows your team's work through the tools you connect, helps you bring ideas to life in the formats you need, and runs within the controls your admins set. That leaves you more time to focus and make progress on big goals.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 14, 2026
+[Explore all resources](https://claude.com/resources)
 
-### Introducing a model router for Claude Enterprise
+[Article Dec 17, 2026
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
-### Make your own phone widgets with Claude
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
 
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
+### Talk instead of type with Claude in more apps and languages
 
-Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 10, 2026
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-### Work has a new rhythm with Claude Duet
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
 
-Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+### Let users sign up and connect to your plugin with their Claude account
 
-Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-### Keep agents working while they wait for tools
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)
+### Advancing Claude for Microsoft 365
+
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
+
+### Making Claude Science easier to use and share
+
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
+
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
+
+### Bringing Salesforce into Claude
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -155,4 +171,4 @@ Claude Platform Claude Managed Agents](https://claude.com/resources/articles/asy
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

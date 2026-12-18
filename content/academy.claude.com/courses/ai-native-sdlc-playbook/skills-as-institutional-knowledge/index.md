@@ -97,6 +97,8 @@ json
 
 On Windows outside WSL, `api-policy.sh` can't start, so the hook checks no edits.
 
+In the terminal, start Claude Code at the repo root. A session that [starts in a subfolder(opens in new tab)](https://code.claude.com/docs/en/permissions), or moves to one with `/cd`, can skip this hook with no warning.
+
 The hook needs `jq`. If `jq` is missing or fails, it tells Claude that the edit was not checked. Save the script as `.claude/hooks/api-policy.sh` and make it executable with `chmod +x`:
 
 bash

@@ -15,7 +15,7 @@ This webinar series is built for engineering leaders whose roles are changing wi
 - [On demand How to Roadmap with Decisions Rather Than Dates(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)
 - [On demand AI as an Engineering Leadership Multiplier(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/06a83b50-384f-4fa6-ae86-66c7f05c9e16)
 - [Oct 13, 2026 DRI-ing Your Career(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)
-- [Upcoming | Dec 17, 2026 Back to Individual Contributor (IC)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)
+- [Dec 17, 2026 Back to Individual Contributor (IC)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)
 
 Register now
 

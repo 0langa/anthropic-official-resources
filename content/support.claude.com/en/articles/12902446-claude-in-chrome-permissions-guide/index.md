@@ -30,7 +30,7 @@ In "Manually approve," Claude checks with you before it acts. What that looks li
 
 Claude creates a plan from your prompt, which you can approve before Claude starts. The plan specifies which websites you're allowing Claude to access, as well as the approach it will follow:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1797385500&amp;signature=d086b773498b5227fd264b42a2411d07058aeb619d3e2cf3e4bad13d56f7871e&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMVO9IeygN0ADj5oqFBOPgYLpmNdMUyI%2Bwod%0A%2F5gY8VQa7yKXiYUJZPo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1797595200&amp;signature=1e3c5e36623dd6c34566e53248eb57e4c743fbd9120f29ad4de2a0ae52f5b08f&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMVI9Ye1gN0ADj5oqFCqYbrrGJRpc4bwqumH%0AHnpRLfGBP0k5F%2ByC1b8%3D%0A)
 
 Note that Claude will only use the websites listed in the plan, so you’ll need to manually approve any additional access requests.
 
@@ -66,7 +66,7 @@ Only use Skip when you completely trust every action, connector, file, app, etc.
 
 There are some websites on which Claude requires approval for every action. If you navigate to one of these sites, a **New permissions required** prompt will appear in the extension side panel, Claude Cowork, or Claude Code where Claude will ask for permission before accessing the page or taking any action.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1797385500&amp;signature=324d4c67fb3c0dbee1715acc1e0545c8be374badaa3508adef17fb55d5763e71&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2FzgCnp7A4lHPBihAXB%2FEeX6cEPBPZoYF4b%0A1MKsHwcEjnIpTPht910%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1797595200&amp;signature=4cba728ac471b62dc1d6675abc063720e73e79ace995d351323bfcf28b528b0b&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2F1gSnu7A4lHPBihAUChaXlBytnYamDnc4E%0ADFO1fHKJQCtyX6%2FEIDM%3D%0A)
 
 ### Permission options
 

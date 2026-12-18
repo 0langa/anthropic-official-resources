@@ -84,11 +84,15 @@ Rewind rolls back the files Claude edited with its file editing tools in your co
 
 ## Ask for a second opinion[](https://academy.claude.com/courses/claude-code-101/code-review)
 
-Your own read is the first check. The second is the reviewer that the Explore → Plan → Code → Commit lesson asked for. A long session carries everything it has read and decided, which is history you don't want in a reviewer. **`/code-review` starts from a clean context, with none of that history.** It reports what it finds and edits nothing unless you ask.
+Your own read is the first check. The second is the reviewer that the Explore → Plan → Code → Commit lesson asked for. A long session carries everything it has read and decided, which is history you don't want in a reviewer. **In the terminal, `/code-review` starts from a clean context, with none of that history.** It reports what it finds and edits nothing unless you ask.
+
+In the desktop app and on the web, the review runs inside your conversation and sees that history. For a clean context there, run `/clear`, then `/code-review`.
+
+After `/clear`, Claude forgets the conversation. Your file changes stay, but you may not be able to rewind them.
 
 `/code-review`
 
-The review runs in the background for seconds to a few minutes, then its findings arrive in your conversation. It counts against your usage like any other task, so save it for changes that deserve it.
+The review takes seconds to a few minutes, then its findings arrive in your conversation. It counts against your usage like any other task, so save it for changes that deserve it.
 
 You can also ask in plain words. If Claude answers inline and doesn't start a review, run the command yourself.
 
@@ -226,7 +230,7 @@ No. [Claude Code Review(opens in new tab)](https://code.claude.com/docs/en/code-
 ## Recap[](https://academy.claude.com/courses/claude-code-101/code-review)
 
 - Read the diff with `/diff` before you trust the summary.
-- Get a second opinion from a clean context with `/code-review`.
+- Get a second opinion from a clean context with `/code-review`. In the desktop app and on the web, run `/clear` first.
 - Fix, ask why, or leave each finding, and ask for evidence with every fix.
 
 If the reviewer keeps flagging the same issue, write a rule for Claude to read at the start of every session. That rule goes in `CLAUDE.md`, which is next.

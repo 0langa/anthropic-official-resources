@@ -70,14 +70,14 @@ python
 ```
 from google import genai
 
-client = genai.Client(
+genai_client = genai.Client(
     project="YOUR_PROJECT_ID", 
     location="global", 
     vertexai=True
 )
 
 def generate_embedding(text):
-    response = client.models.embed_content(
+    response = genai_client.models.embed_content(
         model="text-embedding-005", 
         contents=text
     )

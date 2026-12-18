@@ -2,11 +2,25 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/articles/rss.xml)
+
+Get new articles in your feed reader.
+
+Copy feed link
 
 # Articles
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
 [Article Dec 14, 2026
 
@@ -34,25 +48,41 @@ Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
-[Article Nov 10, 2026
+[Article Dec 17, 2026
 
-### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
+### Talk instead of type with Claude in more apps and languages
 
-Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
-[Article Dec 14, 2026
-
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-
-Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
+Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
 
 Advanced filters(1)
 
-Showing 12 of 116 resources
+Showing 12 of 119 resources
 
-[Article Dec 8, 2026
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 8, 2026
 
 ### Our PRs doubled every 45 days. Here's how code review kept up.
 
@@ -66,7 +96,7 @@ Claude Code
 
 Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
 
-Claude Platform Claude Code
+Claude Platform 1 more: Claude CodeClaude Code
 
 (opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 3, 2026
 
@@ -86,7 +116,7 @@ Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-
 
 How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
 
-Claude Code Claude apps
+Claude Code 1 more: Claude appsClaude apps
 
 (opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[Article Nov 16, 2026
 
@@ -98,7 +128,7 @@ Claude Code
 
 (opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)[Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
@@ -108,32 +138,10 @@ Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-cla
 
 Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
 
-Claude Platform Claude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article Nov 9, 2026
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Nov 9, 2026
-
-### Claude Fable 5.2 and Mythos 5.2
-
-Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.
-
-Claude apps Claude Code 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://www.anthropic.com/claude-fable-and-mythos-5-2)[Article Nov 9, 2026
-
-### Which Claude model should you build with?
-
-How to choose between Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 by task, cost, and effort level.
-
-Claude Platform Claude Code
-
-(opens in new tab)](https://claude.dev/blog/which-claude-model-should-you-build-with/)[Article Oct 28, 2026
-
-### IDC brings Quanta into Claude and adopts Claude across the company
-
-IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
-
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
 
 View more

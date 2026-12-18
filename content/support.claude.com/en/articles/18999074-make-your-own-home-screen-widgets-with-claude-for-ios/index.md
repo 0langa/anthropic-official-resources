@@ -118,7 +118,7 @@ Add the widget like any other, then tap "Allow." iOS asks for location access on
 
 If the widget shows "Tap to use location," "Turn on location," or "Allow location for widgets," tap it. A widget that uses your location can send it to Claude and to the sites you allowed, even while the app is closed. By default, the location is rounded to about one kilometer.
 
-To give a widget your exact location, turn on **Exact location** on its page. To update a widget as you move, turn on **Update when you move**. iOS then asks to always allow location. Turning it on applies to all your location widgets, and will allow the widget to access your location in the background. You can change this permission at any time in iOS Settings.
+To give a widget your exact location, turn on **Exact location** on its page. To update a widget as you move, turn on **Update when you move**. iOS then asks to always allow location. Turning it on applies only to that widget (or to all your location widgets in app versions before 1.261218), and will allow the widget to access your location in the background. You can change this permission at any time in iOS Settings.
 
 ## How often a widget updates
 

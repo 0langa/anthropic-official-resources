@@ -89,11 +89,11 @@ After the last question I'll show you the whole map here in the chat, and I'll s
 
 Where do your official written documents live?Choose one of 2 options.Question 1 of 3
 
-AOn a computer
+AOn a computer
 
-BWe don't track this
+BWe don't track this
 
-
+C
 
 1 of 3
 
@@ -109,13 +109,13 @@ Claude shows Kofi the map, in his words, before saving it
 
 Is this map right, and should I save it?Choose one of 3 options.
 
-AYes, save it as it is
+AYes, save it as it is
 
-BChange something first
+BChange something first
 
-CDon't save it
+CDon't save it
 
-
+D
 
 Saved. In later chats I'll check this map first, so you won't need to explain where your records are.
 
@@ -213,13 +213,13 @@ Claude writes a sample in Maple Hollow's voice
 
 Does the sample sound like Maple Hollow?Choose one of 3 options.
 
-AYes, that is us
+AYes, that is us
 
-BClose. I have a few fixes
+BClose. I have a few fixes
 
-CNot yet
+CNot yet
 
-
+D
 
 It is close. One line is off: "There is a small chair for you." Nobody does anything in that line. When we invite someone in, a person does something, the way the spring appeal does: "Pull up a chair. A student will be glad to read to you."
 
@@ -248,13 +248,13 @@ Claude rewrites the line that sounded off
 
 With that line fixed, does it sound like Maple Hollow?Choose one of 3 options.
 
-AYes, save it
+AYes, save it
 
-BOne more fix
+BOne more fix
 
-CNot yet
+CNot yet
 
-
+D
 
 Saved. The guide is in memory now, so later chats can find it and write in Maple Hollow's voice. I saved it because you said it sounds like you.
 
@@ -350,15 +350,15 @@ Three answers would settle the open points above.
 
 What is the organization's whole operating budget this year?Choose one of 4 options.Question 1 of 3
 
-AAbout $126,000. The Reading Room is all we do
+AAbout $126,000. The Reading Room is all we do
 
-BMore than $126,000 but under $1 million
+BMore than $126,000 but under $1 million
 
-C$1 million or more
+C$1 million or more
 
-DNot sure
+DNot sure
 
-
+E
 
 1 of 3
 

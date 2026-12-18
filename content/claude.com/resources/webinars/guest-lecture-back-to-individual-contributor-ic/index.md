@@ -1,4 +1,4 @@
-Dec 17, 2026 — 5:00 – 6:00 PM PT
+On demand
 
 # Back to Individual Contributor (IC)
 
@@ -8,7 +8,7 @@ Engineering leadership is commonly equated with managing people, and a bigger te
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

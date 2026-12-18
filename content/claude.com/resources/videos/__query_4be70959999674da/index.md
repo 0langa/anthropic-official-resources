@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Videos
 
@@ -17,6 +17,26 @@ Agents now write more code than any of us can read line by line. We asked Morgan
 Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+
+[Video 14 min watch
+
+### Migrating the Messages API from Python to Rust
+
+Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=fTWF6Z_CdyA)
+
+[Video 6 min watch
+
+### Hill climbing with Claude Code
+
+An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
 [Video 3 min watch
 
@@ -36,23 +56,6 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video 4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
-
-[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,9 +70,23 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 14 of 61 resources
+Showing 12 of 63 resources
 
-[Video 3 min watch
+[Video 5 min watch
+
+### What happens when you talk to AI?
+
+An AI model writes one word at a time, but it doesn't think one word at a time.
+
+(opens in new tab)](https://www.youtube.com/watch?v=j1Vk6Y-23CY)[Video 6 min watch
+
+### How auto mode works with Claude Code
+
+Auto mode lets Claude Code finish long-running work with fewer interruptions, with a separate classifier screening each action.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=b8SV4U6fEIc)[Video 3 min watch
 
 ### Plan smarter with Claude for Teachers
 
@@ -89,7 +106,7 @@ Claude Science
 
 Agents are moving from tools you prompt to infrastructure that runs your business.
 
-Claude Managed Agents Claude Platform
+Claude Managed Agents 1 more: Claude PlatformClaude Platform
 
 (opens in new tab)](https://www.youtube.com/watch?v=ksfm6jeTg3Q)[Video 2 min watch
 
@@ -123,7 +140,7 @@ Claude Cowork
 
 DoorDash runs Claude Code across their entire company and recently gave every one of their 4,000 employees access to Cowork.
 
-Claude Code Claude Cowork
+Claude Code 1 more: Claude CoworkClaude Cowork
 
 (opens in new tab)](https://www.youtube.com/watch?v=hyqLNX3VExQ)[Video 1 min watch
 
@@ -137,38 +154,6 @@ The Milky Way is invisible to the naked eye but that didn't stop Shane Auckland 
 
 We asked 5 teams what’s now possible with Claude Fable 5.
 
-(opens in new tab)](https://www.youtube.com/watch?v=fQ3BuPPfovk)[Video 4 min watch
+(opens in new tab)](https://www.youtube.com/watch?v=fQ3BuPPfovk)
 
-### How Squidsoup makes art installations with Claude
-
-Squidsoup is a collective of artists and designers who make immersive experiences with sound, light and space.
-
-(opens in new tab)](https://www.youtube.com/watch?v=YovuEy7ufhE)[Video 11 min watch
-
-### The future of work with @Claude
-
-"In the past, you had to open Claude and ask. With Claude Tag, Claude jumps in."
-
-Claude Tag Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=MhfnicQVkgY)[Video 1 min watch
-
-### Introducing Claude Science (now in beta)
-
-Introducing Claude Science, a new research app from Anthropic now in public beta.
-
-Claude Science
-
-(opens in new tab)](https://www.youtube.com/watch?v=idtMsa_1yNk)[Video 26 min watch
-
-### How Spotify runs agents across 20M+ lines of code, with Niklas Gustavsson
-
-At Spotify, employees can describe an idea and have Claude build a working prototype in an hour or two.
-
-Claude Code Claude Cowork
-
-(opens in new tab)](https://www.youtube.com/watch?v=9DHZLw5653E)
-
-Showing 14 of 61 resources
-
-[View previous](https://claude.com/resources/videos?page=4)
+[View more](https://claude.com/resources/videos?page=6)[View previous](https://claude.com/resources/videos?page=4)

@@ -8,6 +8,8 @@ Get a first reply from Claude in Amazon Bedrock, with the usage billed to your o
 
 **With Claude in Amazon Bedrock, you call Claude from your own AWS account.** You use your AWS sign-in, and the usage goes on your AWS bill. One short Python file gets you a first reply from Claude. You don't need an Anthropic API key.
 
+Amazon Bedrock gives your code two web addresses for reaching Claude, called endpoints. This page uses the one named `bedrock-mantle`. If you're building a new app, consider the other one, [`bedrock-runtime`(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy), first. [AWS recommends it(opens in new tab)](https://docs.aws.amazon.com/bedrock/latest/userguide/endpoints.html) for most new apps, and some Claude models are available only there.
+
 Before you start, you need an AWS account, Python 3.10 or later, and the AWS CLI. The AWS CLI is the tool for using AWS from a terminal.
 
 ## Get permission to call Claude[](https://academy.claude.com/tutorials/set-up-claude-in-amazon-bedrock)

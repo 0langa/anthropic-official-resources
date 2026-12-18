@@ -82,6 +82,30 @@ Your final JSON schema should look something like this structure, with the `tool
 
 ![The get_weather toolSpec schema: name, a multi-sentence description, and inputSchema with a required location string.](https://academy.claude.com/assets/media/62744d87fb2e71403697f8f18ecf2be24fe1f1ffefff3c8ea39c04cc27652aec.png)
 
+Here's a schema for the `get_current_datetime` function from the previous lesson:
+
+python
+
+```
+get_current_datetime_schema = {
+    "toolSpec": {
+        "name": "get_current_datetime",
+        "description": "Gets the current date and time. Use it whenever you need to know today's date or what time it is. Returns a formatted string.",
+        "inputSchema": {
+            "json": {
+                "type": "object",
+                "properties": {
+                    "date_format": {
+                        "type": "string",
+                        "description": "A Python strftime format. Defaults to %Y-%m-%d %H:%M:%S."
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 The schema acts as a contract between your code and Claude, ensuring that when Claude decides to use your tool, it knows exactly what information to provide and in what format. This clear communication is what makes tool use reliable and effective.
 
 Was this helpful?

@@ -2,17 +2,29 @@
 
 Latest news
 
-December 16, 2026
+December 18, 2026
+
+[Science](https://www.anthropic.com/science)
+
+Dec 17, 2026
+
+Embedded media: https://assets.claude.com/8bc24cca2c48ebbbd7240a212e04b1fa28d63cc4.mp4
+
+[## Introducing Claude Conjectures
+
+Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
-Nov 9, 2026
+Dec 10, 2026[![Collage of navy dots joined by gray lines on pink ledger paper, beside yellow paper covered in small handwritten numbers.](https://assets.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/news/risk-report-updates)[### Updating the alignment and AI R&D risk assessments from our August Risk Report
 
-![Video thumbnail](https://i.ytimg.com/vi/6a1QSJlsYpU/sddefault.jpg)
+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
 
-[## Introducing Claude Fable 5.2 and Claude Mythos 5.2
+[Announcements](https://www.anthropic.com/news/announcements)
 
-Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+Dec 5, 2026[### Joint statement from Anthropic and OpenAI on recent advances in cryptography
+
+We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [Scaling laws](https://www.anthropic.com/search?topic=scaling-laws)
 
@@ -22,27 +34,9 @@ Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advanta
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
-Dec 5, 2026[### Joint statement from Anthropic and OpenAI on recent advances in cryptography
+Nov 9, 2026[![Introducing Claude Fable 5.2 and Claude Mythos 5.2](https://assets.claude.com/3897bb01a63f2f5c37325d6fe22af6746f1964f4.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/claude-fable-and-mythos-5-2)[### Introducing Claude Fable 5.2 and Claude Mythos 5.2
 
-We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-Dec 10, 2026[### Updating the alignment and AI R&D risk assessments from our August Risk Report
-
-We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-Oct 7, 2026[### Introducing Claude Haiku 5.5
-
-Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.](https://www.anthropic.com/claude-haiku-5-5)
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-Sep 22, 2026[### Introducing Claude Opus 5.5
-
-Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.](https://www.anthropic.com/claude-opus-5-5)
+Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
 Features
 
@@ -102,7 +96,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-292
+293
 
 ARTICLES
 
@@ -118,6 +112,19 @@ Category
 
 Date
 
+- [### Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+
+  [Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  Dec 17, 2026
+
+  Dec 17, 2026
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  [### Introducing Claude Conjectures](https://www.anthropic.com/conjectures)[Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
 - [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
 
   [We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
@@ -415,19 +422,6 @@ Date
   [Policy](https://www.anthropic.com/news/policy)
 
   [### 2026 Usage Policy update](https://www.anthropic.com/news/2026-usage-policy-update)[We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.](https://www.anthropic.com/news/2026-usage-policy-update)
-- [### Building on our commitment to American scientific discovery](https://www.anthropic.com/news/genesis-mission-commitment)
-
-  [Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.](https://www.anthropic.com/news/genesis-mission-commitment)
-
-  [Partnerships](https://www.anthropic.com/news/partnerships)
-
-  Oct 8, 2026
-
-  Oct 8, 2026
-
-  [Partnerships](https://www.anthropic.com/news/partnerships)
-
-  [### Building on our commitment to American scientific discovery](https://www.anthropic.com/news/genesis-mission-commitment)[Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.](https://www.anthropic.com/news/genesis-mission-commitment)
 
 See more
 

@@ -37,9 +37,11 @@ We hope you find this study useful as a reference point for your own evaluations
 
 *Get started with [Claude Code for Enterprise (opens in new tab)](https://claude.com/product/claude-code/enterprise) today.*
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
+
+[Explore all resources](https://claude.com/resources)
 
 [Article Dec 9, 2026
 
@@ -71,7 +73,23 @@ Claude Platform
 
 Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
 
-(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)
+(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)[Article Nov 9, 2026
+
+### Claude can design electronic prototypes from start to finish
+
+We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.
+
+(opens in new tab)](https://www.anthropic.com/research/claude-electronics-design)[Article Nov 6, 2026
+
+### The components of agent memory
+
+For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next. Here's how "dreaming" helps it organize memory and correct mistakes.
+
+Claude Platform
+
+(opens in new tab)](https://www.anthropic.com/research/components-of-agent-memory)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -81,4 +99,4 @@ Recommendations for designing, running, and reporting safety evaluations, based 
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

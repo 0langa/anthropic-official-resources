@@ -170,13 +170,14 @@ json
     "enableWeakerNetworkIsolation": false,
     "allowAppleEvents": false,
     "allowNestedUserNamespaces": false,
+    "allowNewRepositories": false,
     "network": {
       "allowedDomains": ["git.internal.example.com", "registry.npmjs.org"],
       "allowManagedDomainsOnly": true,
       "allowAllUnixSockets": false,
       "allowLocalBinding": false
     },
-    "filesystem": { "allowManagedReadPathsOnly": true },
+    "filesystem": { "disabled": false, "allowManagedReadPathsOnly": true },
     "credentials": {
       "files": [
         { "path": "~/.ssh", "mode": "deny" },
@@ -233,8 +234,8 @@ json
 - `autoAllowBashIfSandboxed` set to `false` sends sandboxed commands through the regular permission flow, so the allow rules and the permission mode decide whether Claude Code asks before it runs a command. The sample sets it because its default differs between Claude Code versions, and because a repository's settings could otherwise change it.
 - The sandbox has limits. It covers only the shell commands Claude runs. Hooks and local MCP servers run outside it, so the hook and MCP settings below restrict them.
 - An engineer can still type a command at the `!` prompt and run it outside the sandbox, with the same access they have in any terminal outside Claude Code.
-- The [sandboxing docs(opens in new tab)](https://code.claude.com/docs/en/sandboxing) list the keys that an engineer's own settings could turn on to weaken the sandbox, such as `sandbox.network.allowAllUnixSockets`. The sample sets each of them to `false`, so an engineer's own settings can't turn any of them on.
-- Most of the other settings that loosen the sandbox have no managed-only lock, so an engineer's own settings can still change them. For example, `sandbox.excludedCommands` runs commands outside the sandbox, and `sandbox.filesystem.allowWrite` lets sandboxed commands write to more paths.
+- The [sandboxing docs(opens in new tab)](https://code.claude.com/docs/en/sandbox-admin-config) list the keys that an engineer's own settings could turn on to weaken the sandbox, such as `sandbox.network.allowAllUnixSockets`. The sample sets each of them to `false`, so an engineer's own settings can't turn any of them on.
+- An engineer's own settings can still loosen the sandbox in ways the sample doesn't lock. For example, `sandbox.excludedCommands` runs commands outside the sandbox, and `sandbox.filesystem.allowWrite` lets sandboxed commands write to more paths.
 - `credentials` covers credential files the deny rules don't name. The sample's deny rules name only `.env` files and `./secrets`, and by default a sandboxed command can read most of the machine, `~/.ssh` and `~/.aws/credentials` included. This block denies those reads and strips the listed secrets from the environment of sandboxed commands.
 - `allowManagedReadPathsOnly` stops an `allowRead` entry in an engineer's own settings from reopening the denied paths.
 

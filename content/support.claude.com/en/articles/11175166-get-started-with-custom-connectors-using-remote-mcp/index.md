@@ -30,11 +30,13 @@ Remote MCP servers give models access to internet-hosted tools and data, transfo
 
 When you add a custom connector, Claude connects to your remote MCP server from Anthropic's cloud infrastructure, rather than from your local device. This is true across every Claude client, including claude.ai, Claude Desktop, Cowork, and the mobile apps.
 
-This means your MCP server must be reachable over the public internet from Anthropic's IP ranges. Servers hosted on a private corporate network, behind a VPN, or blocked by a firewall won't connect, even if you can reach them from your own machine. Your server must also be reachable on the standard HTTPS port (443). Claude can't connect to a URL that specifies another port (for example, <https://example.com:8443/mcp>).
+This means your MCP server must be reachable over the public internet from Anthropic's IP ranges, unless your organization connects it through an MCP tunnel. Without a tunnel, servers hosted on a private corporate network, behind a VPN, or blocked by a firewall won't connect, even if you can reach them from your own machine. Your server must also be reachable on the standard HTTPS port (443). Claude can't connect to a URL that specifies another port (for example, <https://example.com:8443/mcp>).
 
 ### If your server is on a private network
 
-You’ll need to allowlist Anthropic's IP addresses in your firewall so inbound connections from Claude can reach your server. See **[Anthropic IP addresses](https://platform.claude.com/docs/en/api/ip-addresses)** for the current ranges.
+You can allowlist Anthropic's IP addresses in your firewall so inbound connections from Claude can reach your server. See **[Anthropic IP addresses](https://platform.claude.com/docs/en/api/ip-addresses)** for the current ranges.
+
+On Enterprise plans, you can use an MCP tunnel instead, so you don't need to open inbound ports. MCP tunnels aren't available to HIPAA-ready organizations. To get access, contact your Anthropic account team. Learn more about **[MCP tunnels](https://support.claude.com/en/articles/14290952)**.
 
 ### Why this applies to Cowork and Claude Desktop
 

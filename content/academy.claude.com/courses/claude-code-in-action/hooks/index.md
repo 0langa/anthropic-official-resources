@@ -152,6 +152,8 @@ You can make this hook [block when it fails(opens in new tab)](https://code.clau
 
 On Windows outside WSL, this script can't start, so the key stays in the command. Blocking when it fails may not help either, because the `Bash|Monitor` matcher skips [PowerShell(opens in new tab)](https://code.claude.com/docs/en/hooks), Claude's usual shell on Windows.
 
+In the terminal, start each session in your project's top folder. Claude Code [doesn't look in parent folders(opens in new tab)](https://code.claude.com/docs/en/permissions) for the project's `.claude/settings.json`. So a session that starts in a subfolder, or moves to one with `/cd`, can skip this hook. The key then stays in the command with no warning.
+
 ## Keep context after a compact[](https://academy.claude.com/courses/claude-code-in-action/hooks)
 
 Hooks can also give Claude information. Compacting a long conversation drops a lot of detail, so Claude can lose track of your files. **To put that back, use SessionStart with the `compact` matcher.** The plain text it prints goes into Claude's context, while PostCompact's output doesn't. This hook lists your uncommitted changes:

@@ -2,11 +2,21 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Insights
 
 Research, trends, and analysis on how AI is reshaping the way organizations work, plan, and build.
+
+[Video 14 min watch
+
+### Migrating the Messages API from Python to Rust
+
+Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=fTWF6Z_CdyA)
 
 [Article Dec 9, 2026
 
@@ -46,31 +56,29 @@ Claude Platform
 
 (opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
 
-[Article Nov 13, 2026
+[Video 14 min watch
 
-### Building strong safety evaluations
+### Migrating the Messages API from Python to Rust
 
-Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
-
-(opens in new tab)](https://www.anthropic.com/research/building-strong-safety-evaluations)
-
-[Article Dec 9, 2026
-
-### The political economy of multi-agent governance
-
-Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/multi-agent-governance)
+(opens in new tab)](https://www.youtube.com/watch?v=fTWF6Z_CdyA)
 
-Featured resource 1 of 5: The political economy of multi-agent governance
+Featured resource 1 of 5: Migrating the Messages API from Python to Rust
 
 Advanced filters
 
-Showing 11 of 22 resources
+Showing 12 of 23 resources
 
-[Article Jul 7, 2026
+[Article Sep 2, 2026
+
+### Building commerce agents with Claude
+
+Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
+
+Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)[Article Jul 7, 2026
 
 ### How people are using Claude Cowork
 
@@ -134,6 +142,6 @@ How enterprises are building and deploying AI agents in production, based on a s
 
 Claude Platform](https://claude.com/resources/guides/the-2026-state-of-ai-agents-report)
 
-Showing 11 of 22 resources
+Showing 12 of 23 resources
 
 [View previous](https://claude.com/resources/insights)

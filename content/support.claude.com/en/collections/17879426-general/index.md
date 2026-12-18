@@ -1,6 +1,6 @@
 # General
 
-10 articles
+11 articles
 
 [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
 
@@ -21,3 +21,5 @@
 [Send files to connected apps and save files from them](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)
 
 [MCP tunnels](https://support.claude.com/en/articles/14290952-mcp-tunnels)
+
+[Let people sign in to your app with Claude](https://support.claude.com/en/articles/19079180-let-people-sign-in-to-your-app-with-claude)

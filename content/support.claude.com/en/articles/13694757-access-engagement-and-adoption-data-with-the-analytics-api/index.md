@@ -1,16 +1,6 @@
-[Admin](https://platform.claude.com/docs/en/manage-claude/administering-claude)Monitoring
-
 # Analytics APIs
 
-Copy page
-
-
-
 Understand which analytics API and API key your organization needs, then provision access to Claude Code productivity metrics or Claude Enterprise engagement and adoption data.
-
-Copy page
-
-
 
 Anthropic provides two product analytics APIs, and which one you use depends on which Claude product your organization manages:
 
@@ -19,7 +9,7 @@ Anthropic provides two product analytics APIs, and which one you use depends on 
 
 The two APIs use different key types, created in different places by different roles. This page describes which API fits your organization and how to create the right key.
 
-## Which API do you need?
+## Which API do you need?
 
 <table><thead><tr><th>API</th><th>Key type</th><th>Created in</th><th>Who can create it</th><th>What it covers</th></tr></thead><tbody><tr><td><strong>Claude Code Analytics API</strong></td><td>Console Admin API key</td><td><a href="https://platform.claude.com/keys/admin-keys">Admin keys</a> page in the Claude Console</td><td class="docs-nowrap">Organization admin</td><td>Daily Claude Code metrics for each user: sessions, lines of code, commits, pull requests, tool acceptance, and estimated cost by model</td></tr><tr><td><strong>Claude Enterprise Analytics API</strong></td><td class="docs-nowrap">Analytics API key</td><td><a href="https://claude.ai/admin-settings/api-access" rel="noopener noreferrer" target="_blank">API settings</a> page in claude.ai (<strong>API</strong> under <strong>Organization settings</strong>)</td><td class="docs-nowrap">Primary owner</td><td>Organization-wide engagement and adoption (user activity, active-user summaries, project, skill, and connector usage), plus cost and usage reports</td></tr></tbody></table>
 
@@ -36,7 +26,7 @@ Looking for token usage and cost data rather than product analytics? See the [Us
 
 If you want to view engagement and adoption data in the product rather than programmatically, use the [Analytics dashboard](https://claude.ai/analytics/activity) in claude.ai. For governance and auditing use cases (individual user actions, raw activity events, conversation content), see the [Compliance API](https://platform.claude.com/docs/en/manage-claude/compliance-api).
 
-## Get access to the Claude Code Analytics API
+## Get access to the Claude Code Analytics API
 
 The Claude Code Analytics API is free for Claude Console organizations on the Claude API. Your organization needs [access to the Admin API](https://platform.claude.com/docs/en/manage-claude/admin-api), and an organization admin creates the key.
 
@@ -61,7 +51,7 @@ The Claude Code Analytics API is free for Claude Console organizations on the Cl
 
 For the available metrics, request parameters, and response schema, see the [Claude Code Analytics API](https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api) guide and the [API reference](https://platform.claude.com/docs/en/api/beta/organization/usage_report/retrieve_claude_code)Preview with links to the API reference available — press Tab until focus enters the card, Escape to return..
 
-## Get access to the Claude Enterprise Analytics API
+## Get access to the Claude Enterprise Analytics API
 
 The Claude Enterprise Analytics API is available to Claude Enterprise organizations. Engagement and adoption data is available on all Enterprise plans. The cost and usage endpoints apply to usage-based Enterprise plans; for seat-based Enterprise plans, they reflect usage credits only.
 
@@ -94,7 +84,7 @@ The cost and usage report endpoints under `/v1/organizations/analytics/` (`usage
 
 For endpoint details, parameters, and response schemas, see the [Claude Enterprise Analytics API reference](https://platform.claude.com/docs/en/api/beta/organization/analytics). The following sections cover data freshness, metric definitions, and operational guidance that apply across those endpoints.
 
-## Data availability and freshness
+## Data availability and freshness
 
 Claude Enterprise Analytics API data is available for dates on or after January 1, 2026.
 
@@ -106,7 +96,7 @@ Claude Enterprise Analytics API data is available for dates on or after January 
 
 Cost and usage responses include a `data_refreshed_at` timestamp. If you omit `ending_at`, it defaults to the earlier of the current time and 31 days after `starting_at`. That range can run past `data_refreshed_at`, and data after that time is incomplete. Earlier data might be too.
 
-## How metrics are defined
+## How metrics are defined
 
 **Active users.** A user counts as active for a day if any of the following is true:
 
@@ -138,7 +128,7 @@ On `/v1/organizations/analytics/projects`, `project_id` starts with `chan_` inst
 
 **Connector names.** Connector names are normalized across sources. For example, `Atlassian MCP server`, `mcp-atlassian`, and `atlassian_MCP` all appear as `atlassian` in the connector usage endpoint.
 
-## Working with the API
+## Working with the API
 
 **Pagination cursors are bound to the query that issued them.** On the cost and usage endpoints, do not change query parameters mid-sequence: if you change `products[]`, `group_by[]`, `order_by`, the date range, or any filter and pass an old cursor, the request returns a 400 error. To change parameters, restart from the first page without a cursor.
 
@@ -148,37 +138,46 @@ On `/v1/organizations/analytics/projects`, `project_id` starts with `chan_` inst
 
 **Rate limits apply at the organization level**, not for each key, with a default of 60 requests per minute across all endpoints in this API. If that is not sufficient for your use case, contact your Anthropic account team to discuss adjusting the limit.
 
-## Versioning
+## Versioning
 
 Send the `anthropic-version` header on every request; see [API versions](https://platform.claude.com/docs/en/api/versioning) for the available versions.
 
-## Known limitations
+## Known limitations
 
-### Claude Code through Amazon Bedrock
+### Claude Code through Amazon Bedrock
 
 If your organization uses Claude Code through Amazon Bedrock, the Claude Enterprise Analytics API does not return Claude Code activity for that usage.
 
-### Claude Code and Cowork with customer-managed encryption keys
+### Claude Code and Cowork with customer-managed encryption keys
 
 If your organization uses [customer-managed encryption keys](https://platform.claude.com/docs/en/manage-claude/cmek), Anthropic leaves some details of Claude Code and Cowork use out of its usage analytics, to protect your data. As a result, do not use the following Claude Enterprise Analytics API numbers to measure how much your organization uses Claude Code or Cowork. They can be zero or lower than actual use:
 
 - **Code changes:** In user activity, these fields in `claude_code_metrics.core_metrics` can be zero: `lines_of_code` (lines added and removed) and `commit_count`. The `pull_request_count` field can be lower than the real number of pull requests.
 - **Skills started with a slash command:** If a user starts a skill in Claude Code or Cowork by typing a slash command, such as `/skill-name`, that use is not counted. This applies to skill usage, and to Cowork skill counts in user activity. Skills that Claude invokes without a slash command are still counted.
 
+Connector numbers can also be low. See [Cowork connector calls in cloud sessions](https://platform.claude.com/docs/en/manage-claude/analytics-api).
+
 For other analytics changes with customer-managed encryption keys, see [What CMEK covers on Claude Enterprise](https://platform.claude.com/docs/en/manage-claude/cmek-coverage-claude-enterprise).
 
-### Cowork connector calls in cloud sessions
+### Cowork connector calls in cloud sessions
 
 Some Cowork sessions run in the cloud in Anthropic-managed environments instead of on the user’s machine. `connectors_used_count` in [user activity](https://platform.claude.com/docs/en/api/beta/organization/analytics/users/list)Preview with links to the API reference available — press Tab until focus enters the card, Escape to return. counts the successful connector calls made in those cloud sessions. For dates before November 9, 2026, it leaves out most of them. This applies to `connectors_used_count` in both `cowork_metrics` and `chat_cowork_unified_metrics.sessions`.
 
 Earlier dates are not restated. If your organization runs Cowork sessions in the cloud, these counts rise on November 9, 2026, with no change in use. As a result, do not compare totals from before and after that date. The count for the most recent available day can also be low until the next day’s data arrives.
 
-The following numbers leave out most connector use in cloud sessions for all dates:
+For dates before December 14, 2026, the following numbers leave out most connector use in cloud sessions:
 
 - **Distinct connectors:** In user activity, this applies to `distinct_connectors_used_count` in the same two objects. A user can have connector calls and zero distinct connectors on the same day.
-- **Connector usage:** In [connector usage](https://platform.claude.com/docs/en/api/beta/organization/analytics/connectors/list)Preview with links to the API reference available — press Tab until focus enters the card, Escape to return., this applies to the Cowork numbers for each connector, such as `cowork_metrics.distinct_session_connector_used_count`. They can be lower than the call counts in user activity suggest.
+- **Connector usage:** In [connector usage](https://platform.claude.com/docs/en/api/beta/organization/analytics/connectors/list)Preview with links to the API reference available — press Tab until focus enters the card, Escape to return., this applies to `distinct_user_count` and `unclassified_call_count` for each connector.
 
-## Next steps
+These dates are not restated. If your organization runs Cowork sessions in the cloud, these numbers can rise on December 14 with no change in use. `read_call_count` and `write_call_count` can fall, because some calls move to `unclassified_call_count`. Do not compare totals from before and after that date.
+
+Some numbers can be low on any date:
+
+- **Restricted organizations:** The numbers in the preceding list can be low if your organization uses [customer-managed encryption keys](https://platform.claude.com/docs/en/manage-claude/cmek). The same applies under some other data-handling restrictions. To check whether one applies to your organization, ask your Anthropic account team.
+- **Session counts:** In connector usage, `distinct_session_connector_used_count` can leave out many cloud sessions. This applies to `cowork_metrics` and `chat_cowork_unified_metrics.sessions`.
+
+## Next steps
 
 [Claude Code Analytics API](https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api)
 
@@ -200,6 +199,4 @@ Was this page helpful?
 
 
 
-Analytics APIs/
-
-Next steps
+[Discuss with Claude](https://claude.ai/new?q=Read+https%3A%2F%2Fplatform.claude.com%2Fdocs%2Fen%2Fmanage-claude%2Fanalytics-api+so+that+I+can+ask+you+questions+about+it&surface=chat)[Open as Markdown](https://platform.claude.com/docs/en/manage-claude/analytics-api.md)Share pageLink copied

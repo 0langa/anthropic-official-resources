@@ -70,16 +70,14 @@ A message like "Hi there!" is far too short to be cached, but a long prompt reac
 
 Cache points aren't restricted to user messages. You can add them to system prompts and tool definitions, which are actually the most common caching opportunities.
 
-!["Tool definitions will be cached" and "System prompt will be cached" label the tools and system code, each shown below.](https://academy.claude.com/assets/media/b0cbe00c845760ca9af1fcab79e6acadc78530e5eb99ac74a074827b121f4096.png)
-
 For tool definitions:
 
 python
 
 ```
 tools = [
-  {"toolSpec": add_duration_to_datetime_schema},
-  {"toolSpec": get_current_datetime_schema},
+  add_duration_to_datetime_schema,
+  get_current_datetime_schema,
   {"cachePoint": {"type": "default"}}
 ]
 ```

@@ -1222,6 +1222,7 @@ https://claude.com/blog/zero-trust-for-ai-agents
 https://claude.com/resources
 https://claude.com/resources/agents
 https://claude.com/resources/agents?page=2
+https://claude.com/resources/agents?page=3
 https://claude.com/resources/articles
 https://claude.com/resources/articles/1m-context
 https://claude.com/resources/articles/1m-context-ga
@@ -1424,6 +1425,8 @@ https://claude.com/resources/articles/how-monday-com-transformed-its-platform-in
 https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity
 https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude
 https://claude.com/resources/articles/how-people-are-using-claude-cowork
+https://claude.com/resources/articles/how-t-mobile-uses-claude
+https://claude.com/resources/articles/how-teams-evaluate-new-models
 https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts
 https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them
 https://claude.com/resources/articles/how-to-configure-hooks
@@ -1473,6 +1476,7 @@ https://claude.com/resources/articles/new-guide-deploying-claude-across-the-ente
 https://claude.com/resources/articles/new-in-claude-managed-agents
 https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
 https://claude.com/resources/articles/observability-for-developers-building-connectors
+https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards
 https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development
 https://claude.com/resources/articles/ooxml.md
 https://claude.com/resources/articles/optimize-code-performance-quickly
@@ -1507,6 +1511,7 @@ https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-su
 https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform
 https://claude.com/resources/articles/subagents-in-claude-code
 https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process
+https://claude.com/resources/articles/talk-instead-of-type
 https://claude.com/resources/articles/team-plan-and-ios
 https://claude.com/resources/articles/the-advisor-strategy
 https://claude.com/resources/articles/the-ai-native-sdlc-playbook
@@ -1514,6 +1519,7 @@ https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents
 https://claude.com/resources/articles/the-claude-cowork-product-guide
 https://claude.com/resources/articles/the-founders-playbook
 https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry
+https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start
 https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode
 https://claude.com/resources/articles/token-saving-updates
 https://claude.com/resources/articles/tool-use-ga
@@ -1553,6 +1559,7 @@ https://claude.com/resources/articles?page=10
 https://claude.com/resources/articles?page=11
 https://claude.com/resources/articles?page=12
 https://claude.com/resources/articles?page=13
+https://claude.com/resources/articles?page=14
 https://claude.com/resources/articles?page=2
 https://claude.com/resources/articles?page=3
 https://claude.com/resources/articles?page=4
@@ -1568,6 +1575,7 @@ https://claude.com/resources/best-practices
 https://claude.com/resources/best-practices?page=10
 https://claude.com/resources/best-practices?page=11
 https://claude.com/resources/best-practices?page=12
+https://claude.com/resources/best-practices?page=13
 https://claude.com/resources/best-practices?page=2
 https://claude.com/resources/best-practices?page=3
 https://claude.com/resources/best-practices?page=4
@@ -1578,6 +1586,7 @@ https://claude.com/resources/best-practices?page=8
 https://claude.com/resources/best-practices?page=9
 https://claude.com/resources/coding
 https://claude.com/resources/coding?page=2
+https://claude.com/resources/coding?page=3
 https://claude.com/resources/collections/how-startups-build-with-claude
 https://claude.com/resources/collections/notes-from-the-field
 https://claude.com/resources/collections/top-claude-agents-articles
@@ -1753,6 +1762,7 @@ https://claude.com/resources/insights
 https://claude.com/resources/insights?page=2
 https://claude.com/resources/knowledge-work
 https://claude.com/resources/knowledge-work?page=2
+https://claude.com/resources/knowledge-work?page=3
 https://claude.com/resources/law
 https://claude.com/resources/nonprofit
 https://claude.com/resources/perspectives
@@ -1768,6 +1778,7 @@ https://claude.com/resources/product-updates?page=11
 https://claude.com/resources/product-updates?page=12
 https://claude.com/resources/product-updates?page=13
 https://claude.com/resources/product-updates?page=14
+https://claude.com/resources/product-updates?page=15
 https://claude.com/resources/product-updates?page=2
 https://claude.com/resources/product-updates?page=3
 https://claude.com/resources/product-updates?page=4
@@ -1781,6 +1792,7 @@ https://claude.com/resources/sales-and-gtm
 https://claude.com/resources/sales-and-gtm?page=2
 https://claude.com/resources/security-and-compliance
 https://claude.com/resources/security-and-compliance?page=2
+https://claude.com/resources/security-and-compliance?page=3
 https://claude.com/resources/small-business
 https://claude.com/resources/startups
 https://claude.com/resources/tutorials
@@ -1812,6 +1824,7 @@ https://claude.com/resources/videos?page=2
 https://claude.com/resources/videos?page=3
 https://claude.com/resources/videos?page=4
 https://claude.com/resources/videos?page=5
+https://claude.com/resources/videos?page=6
 https://claude.com/resources/webinar-series/claude-at-the-frontier-executive-briefings
 https://claude.com/resources/webinar-series/claude-code
 https://claude.com/resources/webinar-series/claude-on-google-cloud
@@ -4544,6 +4557,8 @@ https://platform.claude.com/docs/en/manage-claude/data-residency
 https://platform.claude.com/docs/en/manage-claude/data-residency?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-admin-api-key-scopes
 https://platform.claude.com/docs/en/manage-claude/enterprise-admin-api-key-scopes?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage
@@ -4555,6 +4570,7 @@ https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?cloud=aws
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?cloud=aws\&sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?cloud=claude
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?method=api
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?method=api\&sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?sdk_languages=curl
@@ -4562,6 +4578,10 @@ https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?bucket=gcs\&method=api\&sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=aws
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=aws\&sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude\&bucket=gcs
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude\&bucket=gcs\&method=api
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude\&method=api
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=gcp
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=gcp&sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=gcp\&sdk_languages=curl
@@ -4577,6 +4597,24 @@ https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/human-review-and-access-transparency?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up?method=console
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up?method=console
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application
+https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-case-files
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-case-files?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api
@@ -4683,12 +4721,17 @@ https://platform.claude.com/docs/en/manage-claude/user-profiles-verification-por
 https://platform.claude.com/docs/en/manage-claude/user-profiles/attribute-requests
 https://platform.claude.com/docs/en/manage-claude/user-profiles/attribute-requests?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility
+https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications
 https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work
 https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles
 https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms
 https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings
+https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples
+https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails
+https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements
 https://platform.claude.com/docs/en/manage-claude/user-profiles?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles?sdk_languages=http
 https://platform.claude.com/docs/en/manage-claude/wif-admin-api
@@ -5640,6 +5683,7 @@ https://support.claude.com/en/articles/18534325
 https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them
 https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector
 https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list
+https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-was-removed-from-the-model-selector-and-model-list
 https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label
 https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization
 https://support.claude.com/en/articles/18637277
@@ -5654,6 +5698,7 @@ https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude
 https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings
 https://support.claude.com/en/articles/18927075-use-two-step-verification-by-text-message
 https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers
+https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers-on-covered-models
 https://support.claude.com/en/articles/18938226-user-profiles-for-platforms-faq
 https://support.claude.com/en/articles/18938497
 https://support.claude.com/en/articles/18938497-use-interactive-animations-in-chat
@@ -5663,6 +5708,8 @@ https://support.claude.com/en/articles/18944521
 https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts
 https://support.claude.com/en/articles/18944548
 https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enterprise-plans
+https://support.claude.com/en/articles/18981055
+https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop
 https://support.claude.com/en/articles/18991323
 https://support.claude.com/en/articles/18991323-anthropic-cyber-defender-program-requirements
 https://support.claude.com/en/articles/18999073
@@ -5674,6 +5721,10 @@ https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-
 https://support.claude.com/en/articles/19079163
 https://support.claude.com/en/articles/19079163-sign-in-to-other-apps-with-claude-on-team-and-enterprise-plans
 https://support.claude.com/en/articles/19079180-let-people-sign-in-to-your-app-with-claude
+https://support.claude.com/en/articles/19080023
+https://support.claude.com/en/articles/19080023-use-live-translation
+https://support.claude.com/en/articles/19100238
+https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer

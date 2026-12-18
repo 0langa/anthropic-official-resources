@@ -86,7 +86,7 @@ Every skill consists of a directory containing at minimum a skill.md file, which
 
 **description:** A clear description of what the skill does and when to use it.
 
-- This is critical—Claude uses this to determine when to invoke your skill (200 characters maximum).
+- This is critical—Claude uses this to determine when to invoke your skill (1,024 characters maximum).
 
 - **Example:** Apply Acme Corp brand guidelines to presentations and documents, including official colors, fonts, and logo usage.
 

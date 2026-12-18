@@ -2,11 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Enterprise announcements
 
 The latest on how enterprises and partners are adopting and building with Claude and other enterprise announcements.
+
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
 [Article Dec 15, 2026
 
@@ -30,33 +38,31 @@ Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-w
 
 [Article Nov 12, 2026
 
-### J. Crew brings its signature approach to styling to life with Claude
+### J.Crew brings its signature approach to styling to life with Claude
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
 Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
 
-[Article Nov 9, 2026
+[Article Dec 17, 2026
 
-### JPMorganChase expands Claude Code to more employees across the firm
+### How T-Mobile uses Claude to reimagine the customer experience
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
 
-[Article Dec 15, 2026
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
-### Bringing Salesforce into Claude
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
-
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
-
-Featured resource 1 of 5: Bringing Salesforce into Claude
+Featured resource 1 of 5: How T-Mobile uses Claude to reimagine the customer experience
 
 Advanced filters
 
-Showing 4 of 15 resources
+Showing 5 of 16 resources
 
-[Article Aug 6, 2026
+[Article Aug 25, 2026
+
+### Bain & Company joins the Claude Partner Network as a Global Premier partner
+
+Anthropic and Bain & Company are partnering to help enterprises deploy AI, building on Bain's rollout of Claude to its 19,000 employees.](https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner)[Article Aug 6, 2026
 
 ### Millennium and Anthropic are building a digital risk analyst with Claude
 
@@ -64,18 +70,18 @@ Claude Enterprise](https://claude.com/resources/articles/millennium-and-anthropi
 
 ### Four role-based certifications for the people who put Claude to work for customers
 
-Claude apps Claude Platform](https://claude.com/resources/articles/four-role-based-claude-certifications)[Article May 21, 2026
+Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/four-role-based-claude-certifications)[Article May 21, 2026
 
 ### How our partners are putting Opus to work for cybersecurity
 
 Learn how companies like Wiz, Palo Alto Networks, and Accenture are using Claude Opus to find and fix vulnerabilities faster and deploy AI defense at scale.
 
-Claude Security Claude Platform](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)[Article Sep 24, 2025
+Claude Security 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)[Article Sep 24, 2025
 
 ### Claude is now available in Microsoft 365 Copilot
 
 Claude apps](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)
 
-Showing 4 of 15 resources
+Showing 5 of 16 resources
 
 [View previous](https://claude.com/resources/enterprise-announcements)

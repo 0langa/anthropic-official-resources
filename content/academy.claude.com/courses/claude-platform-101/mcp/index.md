@@ -38,7 +38,7 @@ The short version: **tools are for your stuff, skills are for your processes, an
 
 ## Connecting to an MCP server[](https://academy.claude.com/courses/claude-platform-101/mcp)
 
-The cleanest way to get a feel for MCP is to point Claude at any MCP server and let it discover what's there. For this example, we'll use the Linear MCP server. It needs an auth token, and Linear [accepts an API key(opens in new tab)](https://linear.app/docs/mcp) as that token.
+The cleanest way to get a feel for MCP is to point Claude at a remote MCP server and let it discover what's there. For this example, we'll use the Linear MCP server. It needs an auth token, and Linear [accepts an API key(opens in new tab)](https://linear.app/docs/mcp) as that token.
 
 Create a personal API key in your Linear account settings. Give it only the Read permission, so Claude can't change your workspace. Add the key to your `.env.local` file on a new line: `LINEAR_MCP_TOKEN=` followed by its value.
 
@@ -56,7 +56,7 @@ client = anthropic.Anthropic()
 
 response = client.beta.messages.create(
     model="claude-opus-5",
-    max_tokens=1024,
+    max_tokens=4096,
     messages=[
         {"role": "user", "content": "What tools do you have available?"}
     ],
@@ -82,9 +82,11 @@ print(response)
 
 Notice that we never wrote a single tool schema. Claude **introspects** the server, gets the list of tools and their schemas back, and picks the right one for the prompt. As of this lesson, the MCP connector is in beta — note the beta header in the request.
 
-Run it, and if your MCP URL points at Linear's MCP endpoint, Claude lists Linear's tools and then calls one. The same works for basically any compliant server. We didn't define a single tool. We didn't write a Linear client. Linear is maintaining that.
+Run it, and if your MCP URL points at Linear's MCP endpoint, Claude lists Linear's tools. Add "Then get the newest issue." to the prompt, and Claude also uses those tools to fetch that issue. We didn't define a single tool. We didn't write a Linear client. Linear is maintaining that.
 
 ![Terminal output listing the Linear MCP server's discovered tools, followed by Claude noting they are Linear project management tools and choosing which to call](https://academy.claude.com/assets/media/68fe5bf6c4014b9d7852c1798bd9cd6a29f3604662363025b5cdde44dcd12bc8.png)
+
+The MCP connector works with other servers that have a public HTTPS URL. But it can't directly reach a local server on your machine.
 
 ## Filtering which tools Claude can use[](https://academy.claude.com/courses/claude-platform-101/mcp)
 

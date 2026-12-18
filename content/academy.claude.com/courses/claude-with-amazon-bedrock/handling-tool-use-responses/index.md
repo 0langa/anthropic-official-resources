@@ -28,13 +28,13 @@ The third option is especially useful for testing when you want to ensure Claude
 
 ## Multi-Part Message Structure[](https://academy.claude.com/courses/claude-with-amazon-bedrock/handling-tool-use-responses)
 
-When Claude wants to use a tool, it returns an assistant message with multiple content parts instead of just text:
+When Claude wants to use a tool, it can return an assistant message with multiple content parts instead of just text:
 
 ![Assistant message content list: a "Text" part and a "toolUse" part calling get_current_datetime with date_format %H:%M:%S.](https://academy.claude.com/assets/media/c8f7e87624025a31720dff67b9f4edbb1911958d989c96d53662daec89f4065c.png)
 
-The response contains two parts:
+This response contains two parts:
 
-- **Text Part** - Human-readable explanation like "I can help you find out the current time. Let me find that information for you"
+- **Text Part** (not always present) - Human-readable explanation like "I can help you find out the current time. Let me find that information for you"
 - **ToolUse Part** - Structured data telling you which tool to run and with what arguments
 
 ## Understanding the ToolUse Part[](https://academy.claude.com/courses/claude-with-amazon-bedrock/handling-tool-use-responses)
@@ -82,20 +82,33 @@ def add_assistant_message(messages, content):
     messages.append(assistant_message)
 ```
 
-You'll also want to update your chat function to return both the text and the full parts list:
+You also need to update your chat function so it sends your tools to Claude. Have it return both the text and the full parts list:
 
 python
 
 ```
 def chat(messages, system=None, temperature=1.0, stop_sequences=[], tools=None):
     # ... existing setup code ...
+
+    if tools:
+        params["toolConfig"] = {"tools": tools}
     
     response = client.converse(**params)
     
-    text = response["output"]["message"]["content"][0]["text"]
     parts = response["output"]["message"]["content"]
+    text = "\n".join([p["text"] for p in parts if "text" in p])
     
     return text, parts
+```
+
+Then ask a question that needs your tool:
+
+python
+
+```
+messages = []
+add_user_message(messages, "What time is it?")
+text, parts = chat(messages, tools=[get_current_datetime_schema])
 ```
 
 ## Checking the Stop Reason[](https://academy.claude.com/courses/claude-with-amazon-bedrock/handling-tool-use-responses)

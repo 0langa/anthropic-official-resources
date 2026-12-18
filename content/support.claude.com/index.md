@@ -20,7 +20,7 @@ Search for articles...`⌘K`
 
 Get started with Claude across everyday conversations, projects, and files.
 
-97 articles
+98 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938301/38ac2cf80abb9aeb3af2b9bef14b/141413.svg)
 
@@ -36,7 +36,7 @@ Compare paid plans, manage your subscription, and understand usage limits.
 
 Set up your workspace, add seats, and administer Claude across your organization.
 
-97 articles
+99 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938304/5ffb4feea1e2b255910fc58e99d4/141413.svg)
 
@@ -68,7 +68,7 @@ Use Claude in your terminal to write, review, and ship code.
 
 Install and use the Claude desktop app on macOS and Windows.
 
-9 articles
+10 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938308/b28bba196793ef62db6f92187ce8/141413.svg)
 
@@ -76,7 +76,7 @@ Install and use the Claude desktop app on macOS and Windows.
 
 Take Claude with you on iOS and Android.
 
-19 articles
+20 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938309/4becad479ed9755dc0a561a64e19/141413.svg)
 
@@ -92,7 +92,7 @@ Build with the Claude API and manage keys, usage, and billing in the Console.
 
 Connect Claude to the tools and data sources your team already uses.
 
-20 articles
+21 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938311/0ed8318ca7ceb7754cad55808a88/141413.svg)
 

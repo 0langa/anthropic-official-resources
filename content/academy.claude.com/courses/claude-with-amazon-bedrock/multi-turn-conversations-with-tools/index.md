@@ -38,7 +38,7 @@ First, update your chat function to return more information. Instead of just ret
 python
 
 ```
-def chat(messages, tools=None, system=None, **kwargs):
+def chat(messages, system=None, temperature=1.0, stop_sequences=[], tools=None):
     # ... existing code ...
     
     return {

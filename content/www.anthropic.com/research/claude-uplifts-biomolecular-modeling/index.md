@@ -24,11 +24,11 @@ Topics
 
 Related articles
 
-- Announcements
+- Science
 
-  Oct 28, 2026
+  Dec 17, 2026
 
-  [AI for Science expands to foundations and research institutions](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions)
+  [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
 
 [View more](https://www.anthropic.com/search?topic=life-sciences)
 

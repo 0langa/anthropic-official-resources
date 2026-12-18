@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Best practices
 
@@ -22,7 +22,7 @@ Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -58,9 +58,46 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 248 resources
+Showing 12 of 253 resources
 
-[Article Sep 14, 2026
+[Webinar On demand
+
+### Enterprise Readiness: A CISO's Guide to Deploying Claude
+
+The best security teams don't block AI. They lead the rollout, with full visibility into who uses it, what data it touches, and…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[Webinar On demand
+
+### Inside Claude for Financial Advisors
+
+Most advisors spend more of their week getting ready for client meetings and following up on them than sitting with clients. One…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)[Article Sep 17, 2026
+
+### Working at the frontier: How Balyasny Asset Management evaluates and governs Claude Fable 5
+
+Balyasny Asset Management (BAM) Chief AI Officer Charlie Flanagan on why the firm uses Claude Fable 5 and the role of safeguards in deploying frontier intelligence safely and reliably across the organization.
+‍
+
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Webinar On demand
+
+### Scaling Claude with Cost Controls
+
+Join Anthropic for a practical session on Claude Enterprise cost controls. In 45 minutes, we'll make consumption-pricing spend…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Article Sep 15, 2026
+
+### Building an AI-native revenue organization
+
+In this guide, we share how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.
+
+Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)[Article Sep 14, 2026
 
 ### How healthcare organizations use Claude Tag
 
@@ -72,7 +109,7 @@ Claude Tag](https://claude.com/resources/articles/how-healthcare-organizations-u
 
 Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
 
-Claude Code Claude Enterprise 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Webinar On demand
+Claude Code 2 more: Claude Enterprise and Claude TagClaude EnterpriseClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Webinar On demand
 
 ### Building Claude Commerce Agents
 
@@ -110,36 +147,6 @@ You don't need to be a designer to build a polished, on-brand deck, one-pager or
 
 Claude Design
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/27daf206-7c74-4fb7-ada8-22920ee87d2a)[Article Sep 2, 2026
-
-### Building commerce agents with Claude
-
-Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
-
-Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)[Article Sep 2, 2026
-
-### A guide to the anatomy of effective commerce agents
-
-The architecture, latency & cost techniques, and eval practices for agents that make it easier to buy and sell online.
-
-Claude Platform](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents)[Article Aug 28, 2026
-
-### How Anthropic employees use Claude Tag
-
-Producing customer-ready collateral, compiling weekly issue reports, and running legal review, all where the work already happens.
-
-Claude Tag](https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag)[Article Aug 26, 2026
-
-### How Warp builds self-improving agents on Claude
-
-Learn how Warp devised a simple development pattern that anyone can use to create self-improving agents.
-
-Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude)[Article Aug 24, 2026
-
-### How an Anthropic field marketer uses Claude Code to send weekly personalized updates to every sales rep
-
-Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.
-
-Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/27daf206-7c74-4fb7-ada8-22920ee87d2a)
 
 [View more](https://claude.com/resources/best-practices?page=7)[View previous](https://claude.com/resources/best-practices?page=5)

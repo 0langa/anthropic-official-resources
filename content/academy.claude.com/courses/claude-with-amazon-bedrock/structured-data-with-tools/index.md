@@ -90,7 +90,18 @@ article_details_schema = {
 }
 ```
 
-Then you'd call Claude with your data and force it to use the tool. Our `chat` helper takes the tool name directly as its `tool_choice` argument, so you don't have to build the nested `toolChoice` object yourself:
+Next, give your `chat` function a `tool_choice="auto"` argument. Add this block inside the function, just before the `client.converse` call:
+
+python
+
+```
+if tool_choice == "any":
+    params["toolConfig"]["toolChoice"] = {"any": {}}
+elif tool_choice != "auto":
+    params["toolConfig"]["toolChoice"] = {"tool": {"name": tool_choice}}
+```
+
+This block builds the nested `toolChoice` object for you. So when you call Claude with your data, force the tool by passing its name as `tool_choice`:
 
 python
 

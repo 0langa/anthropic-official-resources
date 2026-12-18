@@ -2,11 +2,25 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/articles/rss.xml)
+
+Get new articles in your feed reader.
+
+Copy feed link
 
 # Articles
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
 [Article Dec 14, 2026
 
@@ -34,23 +48,19 @@ Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
-[Article Nov 10, 2026
+[Article Dec 17, 2026
 
-### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
+### Talk instead of type with Claude in more apps and languages
 
-Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
-[Article Dec 14, 2026
-
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-
-Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
+Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
 
 Advanced filters(1)
 
-Showing 12 of 110 resources
+Showing 12 of 106 resources
 
 [Article Dec 14, 2026
 
@@ -62,7 +72,7 @@ Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-s
 
 ### Keep agents working while they wait for tools
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
+Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
 ### The political economy of multi-agent governance
 
@@ -74,13 +84,13 @@ Claude Platform
 
 ### Workload Authorization Grant: an open standard for secure agent access
 
-Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
+Claude Managed Agents 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026
 
 ### Unhobbling agent harnesses
 
 Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
 
-Claude Platform Claude Code
+Claude Platform 1 more: Claude CodeClaude Code
 
 (opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
 
@@ -88,44 +98,42 @@ Claude Platform Claude Code
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Nov 24, 2026
+Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Dec 3, 2026
+
+### Containing AI agents with honeytokens
+
+We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)[Article Dec 2, 2026
+
+### New ways to build with Claude on AWS
+
+Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
+
+Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Dec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[Article Nov 24, 2026
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
-Claude apps Claude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[Article Nov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude Code Claude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[Article Nov 13, 2026
+Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[Article Nov 13, 2026
 
 ### Building always-on agents
 
 Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
 
-Claude Platform](https://claude.com/resources/articles/building-always-on-agents)[Article Nov 10, 2026
+Claude Platform](https://claude.com/resources/articles/building-always-on-agents)[Article Nov 12, 2026
 
-### How Curative is building a national provider network with agents on Claude
+### Operate Claude Managed Agents inside your security perimeter
 
-Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
+Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.
 
-Claude Platform Claude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article Nov 9, 2026
-
-### Safely scaling multi-agent teams with Claude Fable 5.2
-
-How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.
-
-(opens in new tab)](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)[Article Nov 9, 2026
-
-### Which Claude model should you build with?
-
-How to choose between Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 by task, cost, and effort level.
-
-Claude Platform Claude Code
-
-(opens in new tab)](https://claude.dev/blog/which-claude-model-should-you-build-with/)
+Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)
 
 View more

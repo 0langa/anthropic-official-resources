@@ -16,7 +16,7 @@ SummaryTranscript
 
 Hooks let you run commands at specific points in Claude Code's lifecycle.
 The key difference between hooks and everything else covered in this course
-is that hooks are **deterministic** — they always run.
+is that hooks are **deterministic** — once loaded, they always run.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=IkaPHiMDazM)
 
@@ -87,7 +87,9 @@ This is how you enforce hard rules. Block writes to a production config director
 
 ## Sharing Hooks with Your Team[](https://academy.claude.com/courses/claude-code-101/hooks)
 
-Hooks configured in `.claude/settings.json` are project-level and can be checked into your repo. This means your entire team gets the same hooks automatically. Use the `CLAUDE_PROJECT_DIR` environment variable in your commands to reference scripts stored in your project, so they work regardless of Claude's current working directory.
+Hooks configured in `.claude/settings.json` are project-level and can be checked into your repo. This means your entire team gets the same hooks automatically. Use the `CLAUDE_PROJECT_DIR` environment variable in your commands to reference scripts stored in your project. That way, they still work when Claude changes folders during a task.
+
+In the terminal, start each session in your project's top folder. Claude Code [doesn't look in parent folders(opens in new tab)](https://code.claude.com/docs/en/permissions) for the project's `.claude/settings.json`. So a session that starts in a subfolder, or moves to one with `/cd`, can skip these hooks with no warning.
 
 ## Recap[](https://academy.claude.com/courses/claude-code-101/hooks)
 

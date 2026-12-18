@@ -2,11 +2,25 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/articles/rss.xml)
+
+Get new articles in your feed reader.
+
+Copy feed link
 
 # Articles
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
 [Article Dec 14, 2026
 
@@ -34,25 +48,81 @@ Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
 Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
-[Article Nov 10, 2026
+[Article Dec 17, 2026
 
-### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
+### Talk instead of type with Claude in more apps and languages
 
-Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
-[Article Dec 14, 2026
-
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-
-Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
+Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
 
 Advanced filters
 
-Showing 12 of 355 resources
+Showing 12 of 364 resources
 
-[Article Sep 17, 2026
+[Article Sep 25, 2026
+
+### What a task costs on Opus 5.5
+
+The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)[Article Sep 25, 2026
+
+### Build plugins for Claude
+
+You can now submit plugins to the Claude directory through a new developer portal, track them through review, and see usage analytics once they’re live.
+
+Claude apps](https://claude.com/resources/articles/build-plugins-for-claude)[Article Sep 24, 2026
+
+### Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind.
+
+Our latest Opus model is priced and trained to optimize costs for how developers code now.
+
+Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 24, 2026
+
+### Claude Tag now supports personal connectors in channels
+
+Claude Tag can now use your connectors for requests you make in a channel. Nobody else can use them, and you're in control of how to present the output.
+
+Claude Tag](https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels)[Article Sep 23, 2026
+
+### How we made claude.ai 3x faster in two weeks
+
+Inside our performance sprint: the benchmarks Claude built, the loop each Slack thread ran, and the guardrails that let us ship 3,000 changes safely.
+
+Claude apps
+
+(opens in new tab)](https://claude.dev/blog/how-we-made-claude-ai-faster/)[Article Sep 23, 2026
+
+### Claude Marketplace: one place to discover plugins, agents, and services from our partners
+
+Find the tools and services to do more with Claude, or list what you've built to grow alongside Claude customers.
+
+Claude Platform](https://claude.com/resources/articles/claude-marketplace)[Article Sep 23, 2026
+
+### How to prepare for AI-driven code modernization projects
+
+How to organize AI-driven modernization projects for critical systems and regulated enterprises.
+
+Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 23, 2026
+
+### How CodeRabbit, Power Digital, and ThoughtSpot scale with Snowflake and Vercel on Claude Marketplace
+
+CodeRabbit expanded its Vercel plan through Claude Marketplace, and Power Digital and ThoughtSpot expanded their Snowflake capacity using their existing Anthropic commitment.
+
+Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace)[Article Sep 22, 2026
+
+### Getting the most out of Opus 5.5 in Claude and Claude Code
+
+How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
+
+Claude Code 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Article Sep 17, 2026
 
 ### Projects redesigned: from folder to conversation
 
@@ -65,66 +135,12 @@ Claude Code](https://claude.com/resources/articles/projects-redesigned)[Article 
 Balyasny Asset Management (BAM) Chief AI Officer Charlie Flanagan on why the firm uses Claude Fable 5 and the role of safeguards in deploying frontier intelligence safely and reliably across the organization.
 ‍
 
-Claude Platform Claude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Article Sep 16, 2026
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Article Sep 16, 2026
 
 ### Claude Cowork and chat are now one Claude
 
 You don’t have to choose where a task goes. Claude does more of the work.
 
-Claude apps Claude Cowork](https://claude.com/resources/articles/cowork-is-now-claude)[Article Sep 15, 2026
-
-### Claude for Small Business launches new workflows, integrations, and training programs
-
-We’re releasing new Claude for Small Business workflows and integrations to help owners run and grow their business. We're also kicking off the next leg of our Claude SMB tour, with free partner webinars and community-run workshops.
-
-Claude for Small Business](https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs)[Article Sep 15, 2026
-
-### Building an AI-native revenue organization
-
-In this guide, we share how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.
-
-Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)[Article Sep 14, 2026
-
-### Deploying AI from pilot to production
-
-In this guide, written with Accenture, we share seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make to get there.
-
-Claude Enterprise](https://claude.com/resources/articles/deploying-ai-from-pilot-to-production)[Article Sep 14, 2026
-
-### How healthcare organizations use Claude Tag
-
-How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.
-
-Claude Tag](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)[Article Sep 14, 2026
-
-### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
-
-Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
-
-Claude Code Claude Enterprise 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Article Sep 10, 2026
-
-### What 1,000 small business owners taught us about AI
-
-Lina Ochman, Head of U.S. SMB at Anthropic, shares what she learned during our Claude SMB Tour, and what’s next for the program.
-
-Claude for Small Business](https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai)[Article Sep 10, 2026
-
-### T. Rowe Price brings more of Claude to its investment process
-
-T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
-
-Claude apps Claude Code 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Article Sep 8, 2026
-
-### Reducing cost and improving performance with Claude Platform
-
-Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
-
-Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)[Article Sep 2, 2026
-
-### Building commerce agents with Claude
-
-Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
-
-Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)
+Claude apps 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/cowork-is-now-claude)
 
 [View more](https://claude.com/resources/articles?page=11)[View previous](https://claude.com/resources/articles?page=9)

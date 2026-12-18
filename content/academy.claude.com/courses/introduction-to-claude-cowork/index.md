@@ -10,6 +10,12 @@ Delegate multi-step work to Claude in Cowork: set up workspaces, give context, r
 
 14 lessons · 1 quizIntroduction to Claude Cowork
 
+
+
+Don’t see Cowork in your message box?
+
+Claude Cowork is now just Claude. If you have the new Claude experience, there’s no “Cowork” option to select. Describe your task in any conversation, and Claude takes it from there. This course works the same either way.
+
 What you’ll learnBy the end of this course, you’ll be able to
 
 - Explain what Claude Cowork is and the kind of work it is for

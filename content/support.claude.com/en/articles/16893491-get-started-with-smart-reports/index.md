@@ -18,7 +18,7 @@ First, a Primary Owner, Owner, Admin, or someone with a custom role with analyti
 
 Claude then reads a sample of transcripts in that scope, groups them into workstreams and types of outputs, attaches spend to each group, and writes up what it found. Every chart is interactive. Click a workstream to open the sessions inside it, ranked by cost, each with a one-paragraph summary, the product used, the date, and the output type. You can filter by subcategory and download the report as HTML with drilldowns intact.
 
-Sessions that Claude identifies as involving restricted topics, including personal conversations, are used only for aggregate analysis and don’t include summaries (see **[Privacy guardrails](#h_7b22bb48c1)**). Personal conversations also don’t include individual sessions or names. Admins can delete any report (see **[Delete smart reports](#h_765fe12f41)**).
+Sessions that Claude identifies as involving restricted topics, including personal conversations, are used only for aggregate analysis and don’t include summaries (see **[Privacy guardrails](#h_7b22bb48c1)**). Personal conversations also don’t include individual sessions or names. Admins can delete any report (see **[Delete smart reports](#h_765fe12f41)**). You can also ask Claude about your organization's usage in a chat. Learn more about **[Smart Reports MCP](https://support.claude.com/en/articles/19100238)** (beta).
 
 ## Information included in smart reports
 
@@ -28,13 +28,13 @@ Each report includes the following sections:
 
 Workstreams shows what the group used Claude for most, by sessions and by spend, side by side.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1797385500&amp;signature=46f4a3a624b71cce6e8ded56281b6c887afca2168ae5b98f777d8dcd316fc9a3&amp;req=diYgF8l9nYhfXvMW1HO4zZse%2BmWfQw0JVa%2FWhnGS4GlZIlJIcNe1rFQuQQXu%0Azo9LMwRGlXiiafZDutU%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1797616800&amp;signature=3ff529daeb046739ddab9cd2b041776ae1c1b849fc59286e9e47e0b1572ec09c&amp;req=diYgF8l9nYhfXvMW3nq%2BgYjLrMqCRXw1djGueNPeNxx%2F01CuTAX85BFVPFnE%0A%2FbPdX5j9zMrlMoIYuLd2ObmzRok%3D%0A)
 
 ### Deliverables produced
 
 Deliverables produced groups sessions by the type of output that was produced. For example, analysis, documentation, content drafts, and code.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671035220/2a582bc047a6ba46e7dbd6f05d9f/e17881ac-874c-4747-94ca-8679e0301455?expires=1797385500&amp;signature=f9f053ef33be97c386dc22fdde40850e23ccc3658dbc842988dbb6d9d59b0ad9&amp;req=diYgF8l9mINdWfMW1HO4zelj06BYm9j3YDEFlKbF9Y%2B1ZbeilDDtRC61YczP%0ALRY3O%2F%2F0HHcJjL4Hdq0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671035220/2a582bc047a6ba46e7dbd6f05d9f/e17881ac-874c-4747-94ca-8679e0301455?expires=1797616800&amp;signature=62b158e127022636602957e45044ba521f7062312350fc66cf2661b616fab7b9&amp;req=diYgF8l9mINdWfMW3nq%2BgarkVpAdzJx5sJbD4nw4%2FNV3gkLNputa%2FQO0A98M%0AI%2FC4%2BcQG%2FoxAsiWVYeRuaJnouRc%3D%0A)
 
 ### Cost per session by type of output
 
@@ -48,23 +48,23 @@ Task outcomes  shows what each session produced.
 
 Most common pain points shows what got in the way, by category. For example, a connector that wasn’t set up, output that didn’t match the ask, approval or sign-in gating, tool failures, or rework loops.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671052365/b69f22b75729e5587563e7ab6830/b1647659-a7ea-403b-89fc-0b150ee97675?expires=1797385500&amp;signature=7e52835ae130badad015fe52cd7af9d8ceeebcb4b2989ba85aad33840a20375b&amp;req=diYgF8l7n4JZXPMW1HO4zdDitr02XNhUjFK5P3Uf7RifM%2FJSYEBIwR82%2FT3x%0AxTN7yZdjCPHJtcVcE7I%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671052365/b69f22b75729e5587563e7ab6830/b1647659-a7ea-403b-89fc-0b150ee97675?expires=1797616800&amp;signature=29ebb62745021cc03de5da444910d9151231890aad08e35d6e75779525a19795&amp;req=diYgF8l7n4JZXPMW3nq%2BgelfR%2BcWUGDx7sTUYunlzgRWfhufXD2vvNPWG8hM%0Al045sNyM2Bgdetv08Z%2Bfp39xSgc%3D%0A)
 
 Click into a category to see more information:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671053199/b68936dd5d590c5fbcbbc092b332/5ec247b2-cd67-4f3f-97b5-23479b87a5c6?expires=1797385500&amp;signature=55bce89bcdbdfba3d6fefcc7b32929ae79a3ee1d26a3f1360ab868530325ca95&amp;req=diYgF8l7noBWUPMW1HO4zbuGO4wrLrwZodOVMLl17PW4XPQE%2FUw3R%2FbHHjMP%0ANBlcVss14XPgEOCyTnw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671053199/b68936dd5d590c5fbcbbc092b332/5ec247b2-cd67-4f3f-97b5-23479b87a5c6?expires=1797616800&amp;signature=4ce06a4dbf2aa0ca4e74e0c5d35e43d6b72a2740fbccb17d81bc1ca32df04fdb&amp;req=diYgF8l7noBWUPMW3nq%2BgWyn0a4cwWGRfhjXzS32B3BBCkD2GhVyNNhP0eZh%0Ax15I9Z6%2FxYvUzEc%2Bd7nAvJgZGQ0%3D%0A)
 
 ### Inefficiencies
 
 Inefficiencies counts sessions that produced nothing usable and sessions that were personal or off-topic, with their cost (shown only as an aggregate count and cost, with no summaries or drilldown).
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671036122/90dc848a7adf371a872bd89a2f5e/de86945b-ccfe-4e0f-892d-abacc475c5c4?expires=1797385500&amp;signature=f08aa486123052f721638b41b8b26b40df0bea38995e71c0eb01eeab13b030bc&amp;req=diYgF8l9m4BdW%2FMW1HO4zcYfhgiVBfEfBas8rgXn%2Fb1%2Be9DyNQEhogKW01ij%0AXr97bjwm7L1wlNR8yDY%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671036122/90dc848a7adf371a872bd89a2f5e/de86945b-ccfe-4e0f-892d-abacc475c5c4?expires=1797616800&amp;signature=f6de8cf1d562910af3a9d8200f1628d8c355f7d846a5d62ce1d1f95c014b624b&amp;req=diYgF8l9m4BdW%2FMW3nq%2BgeoSslrzjIRGEP9xx0rcKdFPdYR1BLod8oAsEJJm%0A9vLk%2F9lztxIhsOJ9kCK3dm6AMkM%3D%0A)
 
 ### Complex, autonomous work
 
 Complex, autonomous work shows  sessions scoring highest on task complexity, time saved, how long Claude worked on its own, and the expertise required.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1797385500&amp;signature=22bb98366684b4287f9968a1872fc8e6760c75cb7d367b379f051cc6f3255d2b&amp;req=dicgF8p%2BmYleUPMW1HO4zRKi0HGAhUtjhdMrWDTaChX%2B1dBnNFyWwNR23idk%0ANvBrWYrOuKRQvMB5vGg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1797616800&amp;signature=250aa337223f7f91088d1e803959f0fbc21bc90a57ea7b6d5b0902fc097d3668&amp;req=dicgF8p%2BmYleUPMW3nq%2BgYlXrFSOwR8t0lSxHSKGet5qAimIr6W16TVCP5ta%0Ape7OgZ6J3oljIrMxUOH3fKTNMcc%3D%0A)
 
 ### New to the organization
 
@@ -78,7 +78,7 @@ This section shows work that people have automated for themselves.
 
 Most expensive sessions lists where spend concentrates.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8ba26436/image.png?expires=1797385500&amp;signature=f354a63b342e5053cd7df14fb8e11e8ae0502c01c1aa33e803bd34da9a7e6388&amp;req=diYgF8l9n4FXWvMW1HO4zdLkImim4kMsnUoxuhUXEhiiGy7WuH9z5WTMl3FY%0A3csjQ2YuL8FLsAfY5Bo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8ba26436/image.png?expires=1797616800&amp;signature=c73145137b65d4cfede7b31f77d61298c8f0af461bcf84c4be75b465289592da&amp;req=diYgF8l9n4FXWvMW3nq%2BgQL8lhi0Z1kbgJ%2BDH9GO2Se2PCt%2FsATQWt7gAPlN%0ARxWMpTNCcIw4QUH2mmk2tQN3z5U%3D%0A)
 
 ### Answers to custom questions
 
@@ -112,13 +112,15 @@ An Owner or Primary Owner can take the following steps to enable smart reports f
 
 3. Turn on the "Smart reports" toggle, which is off by default. This makes smart reports available to your organization’s admins with analytics access.
 
-4. (Optional) Turn on the "Allow attribution to individual users" toggle, which is off by default. This toggle controls whether report viewers can ever see who ran a given session, and each time a viewer reveals names, that action is logged.
+4. (Optional) Turn on the "Allow attribution to individual org members" toggle, which is off by default. This toggle controls whether report viewers can ever see who ran a given session, and each time a viewer reveals names, that action is logged.
 
   1. **If the toggle is off:** every drilldown shows "User" in place of a name and hides session IDs.
 
-  2. **If the toggle is on:** drilldowns still show "User" by default. The person viewing the report gets an in-report control to reveal member names and session IDs. Unveils are logged.
+  2. **If the toggle is on:** drilldowns still show "User" by default. The person viewing the report gets an in-report control to reveal member names and session IDs. Unveils are logged. People who can use Smart Reports MCP can also get session IDs and, at High data sensitivity, ask Claude about individual sessions.
 
 After you've successfully completed these steps, smart reports are enabled for your Enterprise organization.
+
+To leave groups out of new reports, find Excluded groups in the same section, click "Manage," and select the groups. Claude also stops labeling sessions from people in those groups and leaves them out of Smart Reports MCP.
 
 You can manage access to let team leads or department heads run smart reports without making them admins. Learn how to **[let team members run smart reports for specific groups](https://support.claude.com/en/articles/16948886)**.
 
@@ -156,7 +158,7 @@ To create a smart report:
 
 9. Choose who you want to share the report with.
 
-10. (Optional) Turn on the "Allow attributed view for people you share with" toggle. Note that this option is only available when the org-level "Allow attribution to individual users" toggle is on.
+10. (Optional) Turn on the "Allow attributed view for people you share with" toggle. Note that this option is only available when the org-level "Allow attribution to individual org members" toggle is on.
 
 11. Choose a report template, the questions Claude will answer, and any custom insights. You can customize these to your specific requirements.
 
@@ -222,7 +224,7 @@ Smart reports can be shared to individual users in your organization. To share a
 
 2. Add people to share with.
 
-3. (Optional) Turn on the "Allow attributed view for people you share with" toggle. Note that this option is only available when the org-level "Allow attribution to individual users" toggle is on.
+3. (Optional) Turn on the "Allow attributed view for people you share with" toggle. Note that this option is only available when the org-level "Allow attribution to individual org members" toggle is on.
 
 The report only opens through the sharing link. Only the people it's shared with, and admins who can already view reports, can open that link. You can also pre-share a report while you’re creating it or while it’s still generating, so those people can open the report as soon as it’s ready without the admin having to set up sharing again.
 
