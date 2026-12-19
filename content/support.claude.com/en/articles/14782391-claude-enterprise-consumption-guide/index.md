@@ -155,7 +155,7 @@ Beyond setting a default, you can restrict which models are available at all—a
 
 - **Organization level:** each model is enabled or disabled for everyone, including Owners and Admins. Disabling a model here removes it from every picker org-wide.
 
-- **Custom role level:** for members on Custom roles, each role grants access to a *subset* of what's enabled at the org level. A role can't grant a model the org has disabled — the org setting is always the ceiling.
+- **Custom role level:** for members on Custom roles, each role grants access to a *subset* of what's enabled at the org level. A role can't grant a model the org has disabled—the org setting is the ceiling, unless you turn on the model router (beta).
 
 If a member belongs to multiple groups with different custom roles, access is **additive** — they get every model any of their roles grants (as long as it's enabled org-wide).
 
@@ -167,9 +167,33 @@ You can also set a **default effort level** for a role's default model, so new c
 
 **Where this applies**
 
-Model access and effort restrictions are enforced across most Claude products, including chat (web, desktop, mobile), Claude Cowork, and Claude Code (CLI 2.1.199 or later—earlier versions still show restricted options but requests using them are rejected). Claude in Chrome and Claude Security don't support this yet. For the current list of supported products, see **[Manage model access for your organization](https://support.claude.com/en/articles/15694740)**.
+Model access and effort restrictions are enforced across most Claude products, including chat (web, desktop, mobile), Claude Cowork, and Claude Code (CLI 2.1.199 or later—earlier versions still show restricted options but requests using them are rejected). Claude in Chrome and Claude Security don't support this yet. For the current list of supported products, see **[Manage model access for your organization](https://support.claude.com/en/articles/15694740)**. If you turn on the model router (beta), it overrides these restrictions for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience. See **[Using the model router](#h_2016777df5)** below.
 
 **How to configure:** **Organization settings > Roles > select a role > Models tab**. Set model access, an optional effort cap per model, an optional role-level default model, default effort level, and the **Always start with the default model and effort level** switch. To manage configuration across the org, go to **Organization settings > Models**.  More details in **[Manage model access for your organization](https://support.claude.com/en/articles/15694740)**.
+
+### Using the model router (beta)
+
+The model router picks the model and effort level for each new chat in the unified Claude experience, so team members don't have to choose. It appears as Auto in the model picker. Claude reads the first message and matches the task to one of three models:
+
+- **Haiku 5.5** for short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+- **Sonnet 5.5** for everyday work, such as drafting documents or updating records across connected apps.
+
+- **Opus 5.5** for multi-step or high-stakes work, such as data analysis, strategy, and planning.
+
+Once there's a specific task and a model is picked, the chat generally stays on that model to preserve the prompt cache. Auto becomes the default for members who have it, and they can still switch to any other model they have access to.
+
+**What to expect on cost**
+
+You can use the router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. It isn't designed to cost less than those controls. It helps you direct frontier model spend to the work that benefits most. In Anthropic's testing, the router was roughly cost neutral overall, though results varied by organization, and those that previously defaulted to smaller models tended to pay slightly more. There's no additional charge for the router, and each chat is billed at the standard rate for the model it picks.
+
+**Before you turn it on**
+
+- **Model and effort limits:** Turning on the router overrides any limits you've set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three. Limits on other models, including Fable, and on Claude Code don't change. If you restrict Opus to manage spend, start with one custom role.
+
+- **Availability:** The router works only in the unified Claude experience. It isn't available to members on Efficient mode or to some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+**How to configure:** The router is off by default. Go to Organization settings → Models → Auto model for unified Chat and Cowork, then turn it on for the whole organization or for specific roles. To see the effect on spend, check the Auto model page in Analytics, which compares model mix with the 30 days before the router was turned on. Data can take a couple of days to appear. For setup steps, eligibility, and data handling, see **[Model router in unified Claude (beta)](https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta)**.
 
 ### Admin configuration recommendations
 
@@ -207,7 +231,7 @@ A few ways you can use organization instructions to manage consumption and usage
 
 ### Analytics page
 
-The Analytics page within the user menu (**claude.ai/analytics**) is the fastest way to get a read on your org. It shows weekly active users, seat utilization, top connectors, total spend (MTD/QTD/YTD), spend by model, and a top-10 users-by-spend leaderboard. Product-specific views for chat, Claude Code, Cowork, and Claude Design break down activity for each surface. **[Learn more](https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans)**.
+The Analytics page within the user menu (**claude.ai/analytics**) is the fastest way to get a read on your org. It shows weekly active users, seat utilization, top connectors, total spend (MTD/QTD/YTD), spend by model, and a top-10 users-by-spend leaderboard. Product-specific views for chat, Claude Code, Cowork, and Claude Design break down activity for each surface. If you've turned on the model router (beta), the Auto model page shows adoption, which models handle those chats, and usage and spend per member. **[Learn more](https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans)**.
 
 ### Skills analytics and per-skill ROI
 
@@ -227,7 +251,7 @@ The calculation currently happens outside the product, but the CSV export makes 
 
 If you need a one-off detailed breakdown, you can export a per-user, per-model spend report as a CSV from the Analytics page: in the spend section ("How much is Claude costing?") on the Overview tab, click "Export spend report" and choose MTD, last month, last 90 days, or a custom range up to 90 days back.
 
-### Spend by tag (beta)
+### Spend by tag
 
 Eligible organizations can add tags, such as a WBS code or client-matter number, to see spend by tag in **Organization settings > Spend > Usage > Spend by tag**. Tags work on projects and, if an owner allows it, on chats and sessions outside them. Not every Claude product is covered. Tag names and values are visible to all users in your organization, and amounts may not match your invoice. Learn more about **[tracking spend by cost code with project tags](https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags)**.
 
@@ -236,6 +260,12 @@ Eligible organizations can add tags, such as a WBS code or client-matter number,
 Analytics chat lets you ask questions about your org's usage in plain language. Type a question—"show me daily spend for the last 30 days," "who are our top spenders," "what's our seat utilization rate"—and Claude returns a chart and a short written summary of what it found. You can follow up to refine, drill in, or pivot without starting over.
 
 Use this when you have a specific question and don't want to navigate the dashboard, or when you're exploring trends and want fast back-and-forth. Results cover the last 30 days by default; specify a different range in your question if you need it. Data refreshes daily. **[Learn more](https://support.claude.com/en/articles/14729354-use-analytics-chat-to-ask-claude-about-usage)**.
+
+### Smart Reports MCP (beta)
+
+With Smart Reports MCP, owners, Admins, and people in custom roles with Analytics access can ask Claude how your organization uses Claude. Use it to see what people use Claude for and what it costs at list price. You can also compare usage with data from connected tools, such as deals closed in your CRM.
+
+It's off by default, and an owner turns it on and chooses a data sensitivity level. Learn more about **[Smart Reports MCP](https://support.claude.com/en/articles/19100238)**.
 
 ### Analytics API
 
@@ -253,7 +283,7 @@ This is useful for the same per-skill ROI questions above, just broken down by i
 
 For organizations managing limits across many groups, the **[Admin API](https://support.claude.com/en/articles/15330651-claude-enterprise-admin-api-reference-guide)** moves cost-control workflows into scripts — automating increase-request reviews, flagging members near their limits, and surfacing rapidly changing usage at scale. The API reads every member's effective limit and month-to-date spend and sets or clears per-user overrides. Group, seat-type, org-level limits, and pooled group budgets are still configured in Organization settings. The Admin API's user-management endpoints (currently in beta for Enterprise organizations) also let you create groups, add or remove members, and read your custom roles programmatically. See **[User management](https://platform.claude.com/docs/en/manage-claude/user-management)**.
 
-The Admin API can also list project tags (beta), add values to a tag's list, and set a project's tags. Learn more about **[tracking spend by cost code with project tags](https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags)**.
+The Admin API can also list project tags, add values to a tag's list, and set a project's tags. These endpoints are in beta. Learn more about **[tracking spend by cost code with project tags](https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags)**.
 
 ### Spend-threshold alerts
 

@@ -54,7 +54,7 @@ When stateless HTTP is enabled:
 - **Clients don't get session IDs** - the server can't track individual clients
 - **No server-to-client requests** - the GET SSE pathway becomes unavailable
 - **No sampling** - can't use Claude or other AI models
-- **No progress reports** - can't send progress updates during long operations
+- **No progress reports on older SDK versions** - MCP Python SDK 1.29 and later can still send them, unless you also set `json_response=True`
 - **No subscriptions** - can't notify clients about resource updates
 
 However, there's one benefit: **client initialization is no longer required**. Clients can make requests directly without the initial handshake process.
@@ -91,5 +91,9 @@ With streaming disabled:
 If you're developing locally with standard I/O transport but planning to deploy with HTTP transport, test with the same transport you'll use in production. The behavior differences between stateful and stateless modes can be significant, and it's better to catch any issues during development rather than after deployment.
 
 These flags fundamentally change how your MCP server operates, so choose them based on your specific scaling and functionality requirements.
+
+By default, anyone who can reach your HTTP server can call its tools. Add [authentication(opens in new tab)](https://claude.com/docs/connectors/building/authentication) before you deploy tools that read private data or make changes.
+
+Some older versions of the MCP Python SDK let websites or other machines reach a server on your computer. So if you use version 1, update with `uv add "mcp[cli]>=1.30,<2"` before you test over HTTP.
 
 Was this helpful?

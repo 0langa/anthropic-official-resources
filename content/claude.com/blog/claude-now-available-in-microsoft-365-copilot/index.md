@@ -29,29 +29,45 @@ Claude in Researcher is rolling out today via Microsoft’s Frontier Program to 
 
 Stay tuned for additional Claude experiences within the Microsoft 365 ecosystem, and learn more about Claude's enterprise capabilities and our commitment to safe, trusted AI at [anthropic.com/enterprise](http://anthropic.com/enterprise). Additional details are available in [Microsoft’s launch blog](https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/24/expanding-model-choice-in-microsoft-365-copilot/).
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
 
-### Making Claude Science easier to use and share
+[Article Dec 18, 2026
 
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Dec 17, 2026
 
-### Bringing Salesforce into Claude
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
+### How T-Mobile uses Claude to reimagine the customer experience
 
-### Introducing a model router for Claude Enterprise
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 17, 2026
 
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
+
+### Let users sign up and connect to your plugin with their Claude account
+
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
+
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
+
+### Advancing Claude for Microsoft 365
+
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -61,4 +77,4 @@ Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

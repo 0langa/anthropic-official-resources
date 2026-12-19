@@ -1223,6 +1223,7 @@ https://claude.com/resources
 https://claude.com/resources/agents
 https://claude.com/resources/agents?page=2
 https://claude.com/resources/agents?page=3
+https://claude.com/resources/agents?page=4
 https://claude.com/resources/articles
 https://claude.com/resources/articles/1m-context
 https://claude.com/resources/articles/1m-context-ga
@@ -1470,6 +1471,7 @@ https://claude.com/resources/articles/message-threads
 https://claude.com/resources/articles/microsoft-purview-sensitivity-labels
 https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude
 https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors
+https://claude.com/resources/articles/morgan-stanley-works-with-claude
 https://claude.com/resources/articles/multi-agent-coordination-patterns
 https://claude.com/resources/articles/new-agents-and-products-claude-marketplace
 https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork
@@ -1497,11 +1499,13 @@ https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compu
 https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
 https://claude.com/resources/articles/running-an-ai-native-engineering-org
 https://claude.com/resources/articles/salesforce-in-claude
+https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture
 https://claude.com/resources/articles/scaling-agentic-coding
 https://claude.com/resources/articles/seeing-like-an-agent
 https://claude.com/resources/articles/self-hosted-claude-managed-agents
 https://claude.com/resources/articles/self-serve-enterprise
 https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions
+https://claude.com/resources/articles/seven-security-projects-defenders-start-now
 https://claude.com/resources/articles/sheets-whiteboards-data
 https://claude.com/resources/articles/skills
 https://claude.com/resources/articles/skills-explained
@@ -1560,6 +1564,7 @@ https://claude.com/resources/articles?page=11
 https://claude.com/resources/articles?page=12
 https://claude.com/resources/articles?page=13
 https://claude.com/resources/articles?page=14
+https://claude.com/resources/articles?page=15
 https://claude.com/resources/articles?page=2
 https://claude.com/resources/articles?page=3
 https://claude.com/resources/articles?page=4
@@ -1576,6 +1581,7 @@ https://claude.com/resources/best-practices?page=10
 https://claude.com/resources/best-practices?page=11
 https://claude.com/resources/best-practices?page=12
 https://claude.com/resources/best-practices?page=13
+https://claude.com/resources/best-practices?page=14
 https://claude.com/resources/best-practices?page=2
 https://claude.com/resources/best-practices?page=3
 https://claude.com/resources/best-practices?page=4
@@ -1584,9 +1590,11 @@ https://claude.com/resources/best-practices?page=6
 https://claude.com/resources/best-practices?page=7
 https://claude.com/resources/best-practices?page=8
 https://claude.com/resources/best-practices?page=9
+https://claude.com/resources/best-practices?types=article
 https://claude.com/resources/coding
 https://claude.com/resources/coding?page=2
 https://claude.com/resources/coding?page=3
+https://claude.com/resources/coding?page=4
 https://claude.com/resources/collections/how-startups-build-with-claude
 https://claude.com/resources/collections/notes-from-the-field
 https://claude.com/resources/collections/top-claude-agents-articles
@@ -1607,6 +1615,7 @@ https://claude.com/resources/data-and-analytics
 https://claude.com/resources/education
 https://claude.com/resources/enterprise-announcements
 https://claude.com/resources/enterprise-announcements?page=2
+https://claude.com/resources/enterprise-announcements?types=article
 https://claude.com/resources/financial-services
 https://claude.com/resources/financial-services?page=2
 https://claude.com/resources/government
@@ -1760,9 +1769,11 @@ https://claude.com/resources/guides?page=2
 https://claude.com/resources/healthcare-and-life-sciences
 https://claude.com/resources/insights
 https://claude.com/resources/insights?page=2
+https://claude.com/resources/insights?types=article
 https://claude.com/resources/knowledge-work
 https://claude.com/resources/knowledge-work?page=2
 https://claude.com/resources/knowledge-work?page=3
+https://claude.com/resources/knowledge-work?page=4
 https://claude.com/resources/law
 https://claude.com/resources/nonprofit
 https://claude.com/resources/perspectives
@@ -1771,6 +1782,7 @@ https://claude.com/resources/perspectives?page=3
 https://claude.com/resources/perspectives?page=4
 https://claude.com/resources/perspectives?page=5
 https://claude.com/resources/perspectives?page=6
+https://claude.com/resources/perspectives?types=article
 https://claude.com/resources/product-announcements
 https://claude.com/resources/product-updates
 https://claude.com/resources/product-updates?page=10
@@ -1779,6 +1791,7 @@ https://claude.com/resources/product-updates?page=12
 https://claude.com/resources/product-updates?page=13
 https://claude.com/resources/product-updates?page=14
 https://claude.com/resources/product-updates?page=15
+https://claude.com/resources/product-updates?page=16
 https://claude.com/resources/product-updates?page=2
 https://claude.com/resources/product-updates?page=3
 https://claude.com/resources/product-updates?page=4
@@ -1787,12 +1800,14 @@ https://claude.com/resources/product-updates?page=6
 https://claude.com/resources/product-updates?page=7
 https://claude.com/resources/product-updates?page=8
 https://claude.com/resources/product-updates?page=9
+https://claude.com/resources/product-updates?types=article
 https://claude.com/resources/retail-and-consumer-goods
 https://claude.com/resources/sales-and-gtm
 https://claude.com/resources/sales-and-gtm?page=2
 https://claude.com/resources/security-and-compliance
 https://claude.com/resources/security-and-compliance?page=2
 https://claude.com/resources/security-and-compliance?page=3
+https://claude.com/resources/security-and-compliance?page=4
 https://claude.com/resources/small-business
 https://claude.com/resources/startups
 https://claude.com/resources/tutorials
@@ -2195,6 +2210,14 @@ https://code.claude.com/docs/en/sandboxing
 https://code.claude.com/docs/en/scheduled-tasks
 https://code.claude.com/docs/en/security
 https://code.claude.com/docs/en/security-guidance
+https://code.claude.com/docs/en/self-hosted-agent-proxy
+https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials
+https://code.claude.com/docs/en/self-hosted-agent-proxy-data
+https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy
+https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks
+https://code.claude.com/docs/en/self-hosted-agent-proxy-reference
+https://code.claude.com/docs/en/self-hosted-agent-proxy-setup
+https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting
 https://code.claude.com/docs/en/self-hosted-environments
 https://code.claude.com/docs/en/self-hosted-environments-configuration
 https://code.claude.com/docs/en/self-hosted-environments-deploy
@@ -4385,6 +4408,14 @@ https://platform.claude.com/docs/en/build-with-claude/streaming
 https://platform.claude.com/docs/en/build-with-claude/streaming?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/streaming?sdk_languages=http
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classify-content
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs?sdk_languages=http
 https://platform.claude.com/docs/en/build-with-claude/task-budgets
@@ -4639,6 +4670,9 @@ https://platform.claude.com/docs/en/manage-claude/inference-hooks?sdk_languages=
 https://platform.claude.com/docs/en/manage-claude/ip-allowlist
 https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api
 https://platform.claude.com/docs/en/manage-claude/ip-allowlist?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts
+https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup
+https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting
 https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/app-review
 https://platform.claude.com/docs/en/manage-claude/oauth-apps/branding-samples
@@ -5716,6 +5750,8 @@ https://support.claude.com/en/articles/18999073
 https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android
 https://support.claude.com/en/articles/18999074
 https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
+https://support.claude.com/en/articles/19073289
+https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you
 https://support.claude.com/en/articles/19079089
 https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps
 https://support.claude.com/en/articles/19079163
@@ -6158,6 +6194,7 @@ https://www.anthropic.com/news/expanding-global-operations-to-india
 https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services
 https://www.anthropic.com/news/expanding-partnership-gsa
 https://www.anthropic.com/news/expanding-project-glasswing
+https://www.anthropic.com/news/expanding-safeguards-ai-research
 https://www.anthropic.com/news/expanding-support-for-scientists
 https://www.anthropic.com/news/fable-mythos-access
 https://www.anthropic.com/news/fable-safeguards-jailbreak-framework
@@ -6522,6 +6559,7 @@ https://www.anthropic.com/research/political-even-handedness
 https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models
 https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream
 https://www.anthropic.com/research/probes-catch-sleeper-agents
+https://www.anthropic.com/research/progress-on-flashprove
 https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs
 https://www.anthropic.com/research/project-fetch-phase-two
 https://www.anthropic.com/research/project-fetch-robot-dog
@@ -6587,6 +6625,8 @@ https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for
 https://www.anthropic.com/research/working-papers/2026-03
 https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.md
 https://www.anthropic.com/research/working-papers/2026-04
+https://www.anthropic.com/research/working-papers/2026-05
+https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md
 https://www.anthropic.com/research/working-with-ai
 https://www.anthropic.com/research/writing-tools-for-agents
 https://www.anthropic.com/research/yes-claude-can-do-nine-loops

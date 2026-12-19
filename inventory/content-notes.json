@@ -543,6 +543,9 @@
   "https://claude.com/resources/agents?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/agents?page=3": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/articles": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -801,6 +804,9 @@
   "https://claude.com/resources/articles/salesforce-in-claude": [
     "Embedded media URLs preserved; video/audio binaries are not mirrored."
   ],
+  "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": [
+    "Embedded media URLs preserved; video/audio binaries are not mirrored."
+  ],
   "https://claude.com/resources/articles/scaling-agentic-coding": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -880,6 +886,9 @@
   "https://claude.com/resources/articles?page=13": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/articles?page=14": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/articles?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -925,6 +934,9 @@
   "https://claude.com/resources/best-practices?page=12": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/best-practices?page=13": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/best-practices?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -953,6 +965,9 @@
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/coding?page=2": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
+  "https://claude.com/resources/coding?page=3": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/collections/top-claude-cybersecurity-articles": [
@@ -1447,6 +1462,9 @@
   "https://claude.com/resources/knowledge-work?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/knowledge-work?page=3": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/law": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -1492,6 +1510,9 @@
   "https://claude.com/resources/product-updates?page=14": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/product-updates?page=15": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/product-updates?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -1531,6 +1552,9 @@
   "https://claude.com/resources/security-and-compliance?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/security-and-compliance?page=3": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/small-business": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -1550,6 +1574,9 @@
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/videos?page=5": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
+  "https://claude.com/resources/videos?page=6": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/webinars": [
@@ -2222,6 +2249,30 @@
     "Contains upstream MDX/components; Markdown is not a visual website replica."
   ],
   "https://code.claude.com/docs/en/security-guidance": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-data": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup": [
+    "Contains upstream MDX/components; Markdown is not a visual website replica."
+  ],
+  "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting": [
     "Contains upstream MDX/components; Markdown is not a visual website replica."
   ],
   "https://code.claude.com/docs/en/self-hosted-environments": [
@@ -8413,6 +8464,30 @@
   "https://platform.claude.com/docs/en/build-with-claude/structured-outputs": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classify-content": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/build-with-claude/structured-outputs?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
@@ -8956,6 +9031,9 @@
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?cloud=aws\\&sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?cloud=claude": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage-manage?method=api": [
     "Native source; upstream MDX components retained."
   ],
@@ -8975,6 +9053,18 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=aws\\&sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude\\&bucket=gcs": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude\\&bucket=gcs\\&method=api": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=claude\\&method=api": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/external-storage?cloud=gcp": [
@@ -9037,6 +9127,9 @@
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up?method=console": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files": [
     "Native source; upstream MDX components retained."
   ],
@@ -9056,6 +9149,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up?method=console": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events": [
@@ -9140,6 +9236,15 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/ip-allowlist?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling": [
@@ -12187,6 +12292,9 @@
   "https://support.claude.com/en/articles/18944548-manage-explore-on-team-and-enterprise-plans": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/18981055": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop": [
     "Native source; upstream MDX components retained."
   ],
@@ -12208,6 +12316,9 @@
   "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/19079089": [
     "Native source; upstream MDX components retained."
   ],
@@ -12223,7 +12334,13 @@
   "https://support.claude.com/en/articles/19079180-let-people-sign-in-to-your-app-with-claude": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/19080023": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/19080023-use-live-translation": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/19100238": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp": [
@@ -13503,6 +13620,9 @@
   "https://www.anthropic.com/research/probes-catch-sleeper-agents": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
+  "https://www.anthropic.com/research/progress-on-flashprove": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
   "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs": [
     "Embedded media URLs preserved; video/audio binaries are not mirrored.",
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
@@ -13651,6 +13771,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://www.anthropic.com/research/working-papers/2026-04": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
+  "https://www.anthropic.com/research/working-papers/2026-05": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
   "https://www.anthropic.com/research/working-with-ai": [

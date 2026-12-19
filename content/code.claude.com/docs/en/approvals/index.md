@@ -76,7 +76,7 @@ Approvals is in public beta for Claude organizations on [Team and Enterprise](/d
 
 ### Who can turn Approvals on or off
 
-Once the [prerequisites](/docs/en/approvals-setup#prerequisites) are met, anyone who can merge a policy file into the default branch can turn Approvals on. An Owner of the Claude organization can [turn Approvals off](/docs/en/approvals-setup#turn-off-approvals) for the whole organization, and it then stays off when a policy file merges.
+Once the [prerequisites](/docs/en/approvals-setup#prerequisites) are met, anyone who can merge a policy file into the default branch can turn Approvals on. An Owner or [Claude Ship admin](/docs/en/claude-ship#delegate-claude-ship-administration) of the Claude organization can [turn Approvals off](/docs/en/approvals-setup#turn-off-approvals) for the whole organization, and it then stays off when a policy file merges.
 
 ### Merges without human review
 

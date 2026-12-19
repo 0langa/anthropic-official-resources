@@ -22,6 +22,8 @@ We took many steps to build this product with safety and security at its core. F
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=IypXvHej9eY)
 
+The video says Claude asks before sensitive actions. Check what your [permission mode(opens in new tab)](https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide) lets it do without asking.
+
 Claude in Chrome is available for paid plan users on the Chrome web browser.
 
 

@@ -2,25 +2,11 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Product updates
 
 The latest news about Claude, including new products, features, and updates.
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Meet Claude Duet: Your Proactive Agent for Work
-
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
-
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 [Webinar Upcoming | Multiple dates
 
@@ -28,35 +14,73 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 15, 2026
-
-### Making Claude Science easier to use and share
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
-
-[Article Dec 15, 2026
-
-### Bringing Salesforce into Claude
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
-
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
-
-[Webinar Upcoming | Dec 17, 2026
+[Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+[Webinar On demand
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
+[Webinar Upcoming | Multiple dates
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 190 resources
+Showing 12 of 194 resources
 
-[Article Feb 12, 2026
+[Article Feb 24, 2026
+
+### Cowork and plugins for finance
+
+New plugins built for how finance actually works, plus cross-app workflows that move with you from Excel to PowerPoint to final deliverable.
+
+Claude Enterprise](https://claude.com/resources/articles/cowork-plugins-finance)[Article Feb 20, 2026
+
+### Bringing automated preview, review, and merge to Claude Code on desktop
+
+Updates to Claude Code on desktop help you close the development loop, so you can go from writing code to merging PRs in one place.
+
+Claude Code](https://claude.com/resources/articles/preview-review-and-merge-with-claude-code)[Article Feb 17, 2026
+
+### Increase web search accuracy and efficiency with dynamic filtering
+
+Dynamic filtering makes Claude more accurate and efficient on complex web search tasks. Here’s how it works, and how to enable it on the API.
+
+Claude Platform](https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering)[Webinar On demand
+
+### How to transform work with Claude for Excel and Claude for PowerPoint
+
+With significant new improvements such as Claude Opus 4.6, Cowork, Claude for Excel and Claude for PowerPoint, Claude is now…
+
+Claude apps 1 more: Claude CoworkClaude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9227a1c-f9f0-4776-9ad7-9da93621f61f)[Article Feb 12, 2026
 
 ### Claude Enterprise, now available self-serve
 
@@ -99,28 +123,6 @@ Claude apps](https://claude.com/resources/articles/interactive-tools-in-claude)[
 
 ### Skills for organizations, partners, the ecosystem
 
-Claude apps Claude Enterprise](https://claude.com/resources/articles/organization-skills-and-directory)[Article Dec 12, 2025
-
-### Making Claude a better electrical engineer
-
-How collaboration with domain experts, like custom circuit board manufacturers, helps us train Claude to handle specialized tasks more effectively.
-
-Claude Enterprise](https://claude.com/resources/articles/making-claude-a-better-electrical-engineer)[Article Dec 8, 2025
-
-### Claude Code and Slack
-
-Claude Code](https://claude.com/resources/articles/claude-code-and-slack)[Article Nov 20, 2025
-
-### What’s new in Claude: Turning Claude into your thinking partner
-
-Over the past several weeks, we've released features that help Claude transform your most creative ideas into finished work. Here's how.
-
-Claude apps](https://claude.com/resources/articles/your-thinking-partner)[Article Nov 14, 2025
-
-### Structured outputs on the Claude Developer Platform
-
-Guarantee responses match your JSON schemas and tool definitions with structured outputs.
-
-Claude Platform](https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform)
+Claude apps 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/organization-skills-and-directory)
 
 [View more](https://claude.com/resources/product-updates?page=13)[View previous](https://claude.com/resources/product-updates?page=11)

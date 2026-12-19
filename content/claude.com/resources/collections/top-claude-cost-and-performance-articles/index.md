@@ -26,7 +26,7 @@ Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improvi
 
 ### Claude models explained: choosing the best model for your use case
 
-Claude Code Claude Cowork 3 more: Claude Design, Claude Enterprise, and Claude PlatformClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Webinar Upcoming | Multiple dates
+Claude Code 4 more: Claude Cowork, Claude Design, Claude Enterprise, and Claude PlatformClaude CoworkClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Webinar Upcoming | Multiple dates
 
 ### Controlling Cost and Maximizing Value: Guidance for Enterprise Admins
 
@@ -58,7 +58,7 @@ Claude Enterprise](https://claude.com/resources/articles/giving-admins-more-visi
 
 ### Introducing a model router for Claude Enterprise
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)
 
 Claude Academy
 

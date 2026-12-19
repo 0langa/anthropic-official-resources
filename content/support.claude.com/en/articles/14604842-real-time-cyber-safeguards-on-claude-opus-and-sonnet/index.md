@@ -2,7 +2,7 @@
 
 This article explains what the Cyber Verification Program (CVP) is, who can join, how to apply, and how to turn on access after you're approved.
 
-The Cyber Verification Program is available on paid Claude plans (Pro, Max, Ultra, Team, and Enterprise), in Claude Console with billing set up, and through linked cloud accounts and third-party platforms. It isn't available on the Free plan.
+The Cyber Verification Program is available on paid Claude plans (Pro, Max, Ultra, Team, and Enterprise), in Claude Console with billing set up, and through linked cloud accounts and third-party platforms.
 
 **Updated October 6, 2026.** The Cyber Verification Program (CVP) previously covered Claude Opus 5, 4.8, and 4.7, and Sonnet 5 with a single level of access. CVP now offers three access tiers for Claude Mythos, Opus, and Sonnet models starting with Claude Mythos 5.1, Claude Opus 5.5, and Claude Sonnet 5.5.
 
@@ -65,7 +65,7 @@ Defense Access suits most critical infrastructure operators. Operating critical 
 
 Data retention is required for everyone enrolled in the program so that we can help monitor and mitigate cyber misuse. If your organization had a data retention exemption for Claude Fable or Claude Mythos models made available to you before December 15, 2026, you can use CVP with legacy zero data retention (ZDR) for internal use. Talk to your account team for more information.
 
-Once Enterprise Frontier Safeguards (EFS) is generally available, eligible organizations can store data in cloud infrastructure they control. **[Register your interest in EFS](https://claude.com/form/enterprise-frontier-safeguards)**.
+Once Enterprise Frontier Safeguards (EFS) is generally available, eligible organizations can store data in cloud infrastructure they control. Companies can now apply for EFS using the **[form in the Verification Portal](https://portal.anthropic.com/programs/efs-application)**. Individuals can register their interest using **[this form](https://claude.com/form/enterprise-frontier-safeguards)**.
 
 ## Prepare your application
 

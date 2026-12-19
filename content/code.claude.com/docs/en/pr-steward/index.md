@@ -7,7 +7,7 @@ PR Steward is an agent that works on your team's open GitHub pull requests. It p
 
 > [!TIP]
 >
-> To turn on PR Steward, follow [Set up PR Steward](/docs/en/pr-steward-setup), which requires an Owner role in your Claude organization.
+> To turn on PR Steward, follow [Set up PR Steward](/docs/en/pr-steward-setup), which requires an Owner role or the [Claude Ship Admin permission](/docs/en/claude-ship#delegate-claude-ship-administration) in your Claude organization.
 
 PR Steward picks up a problem on GitHub, works on it in a cloud session, and reports back on the pull request:
 
@@ -23,9 +23,9 @@ While PR Steward watches a pull request, it pushes commits and replies to commen
 
 ### When PR Steward starts
 
-In a repository where an Owner set PR Steward to **On**, it starts when you open a pull request, reopen one, or mark a draft as ready for review. It also starts at the next push to an open pull request that it hasn't started on before. On a bot's pull request, it starts by itself only [after a check fails](/docs/en/pr-steward-setup#when-pr-steward-starts-on-pull-requests-from-bots).
+In a repository where PR Steward is set to **On**, it starts when you open a pull request, reopen one, or mark a draft as ready for review. It also starts at the next push to an open pull request that it hasn't started on before. On a bot's pull request, it starts automatically only [after a check fails](/docs/en/pr-steward-setup#when-pr-steward-starts-on-pull-requests-from-bots).
 
-PR Steward skips drafts, pull requests from forks, and pull requests opened by someone without write access to the repository. It skips a bot's pull requests unless the repository is on github.com, is set to **On**, and [lists the bot](/docs/en/pr-steward-setup#run-pr-steward-on-pull-requests-from-bots). An Owner can [change the repository's setting](/docs/en/pr-steward-setup#choose-when-pr-steward-starts-in-each-repository) so that PR Steward includes drafts, or normally starts only when someone asks it to.
+PR Steward skips drafts, pull requests from forks, and pull requests opened by someone without write access to the repository. It skips a bot's pull requests unless the repository is on github.com, is set to **On**, and [lists the bot](/docs/en/pr-steward-setup#run-pr-steward-on-pull-requests-from-bots). An Owner or Claude Ship admin can [change the repository's setting](/docs/en/pr-steward-setup#choose-when-pr-steward-starts-in-each-repository) so that PR Steward includes drafts, or normally starts only when someone asks it to.
 
 ### What PR Steward fixes
 
@@ -63,7 +63,7 @@ PR Steward's usage is billed by tokens to your organization's [usage credits](ht
 
 ## Next steps
 
-* [Set up PR Steward](/docs/en/pr-steward-setup), which requires an Owner role
+* [Set up PR Steward](/docs/en/pr-steward-setup)
 * [Work with PR Steward](/docs/en/pr-steward-pull-requests) on your pull requests
 * [What PR Steward can access](/docs/en/pr-steward-security)
 * [Troubleshoot PR Steward](/docs/en/pr-steward-troubleshooting)

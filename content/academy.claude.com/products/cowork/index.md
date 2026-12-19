@@ -156,17 +156,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -176,7 +166,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -343,17 +343,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -363,7 +353,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -530,17 +530,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -550,7 +540,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -717,17 +717,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -737,7 +727,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -904,17 +904,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -924,7 +914,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -1083,17 +1083,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1103,7 +1093,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -1270,17 +1270,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1290,7 +1280,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -1449,17 +1449,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1469,7 +1459,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -1596,17 +1596,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1616,7 +1606,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -1783,17 +1783,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1803,7 +1793,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -1970,17 +1970,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -1990,7 +1980,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -2157,17 +2157,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2177,7 +2167,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -2304,17 +2304,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2324,7 +2314,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -2451,17 +2451,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2471,7 +2461,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 
@@ -2598,17 +2598,7 @@ APSM
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Nov 19
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording · Nov 19
 
 ### Claude Rearview Roadmap Review: November 2026 
 
@@ -2618,7 +2608,17 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 4
+
+### Unified Claude: What it means for admins 
+
+What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
+
+DFMMAP
+
+·Recording·Nov 4
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)
 
 ## Browse it all
 

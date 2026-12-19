@@ -2,25 +2,11 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Product updates
 
 The latest news about Claude, including new products, features, and updates.
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Meet Claude Duet: Your Proactive Agent for Work
-
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
-
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 [Webinar Upcoming | Multiple dates
 
@@ -28,35 +14,73 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 15, 2026
-
-### Making Claude Science easier to use and share
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
-
-[Article Dec 15, 2026
-
-### Bringing Salesforce into Claude
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
-
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
-
-[Webinar Upcoming | Dec 17, 2026
+[Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+[Webinar On demand
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
+[Webinar Upcoming | Multiple dates
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 190 resources
+Showing 12 of 194 resources
 
-[Article Sep 24, 2026
+[Video 1 min watch
+
+### Introducing Claude Sonnet 5.5
+
+Claude Sonnet 5.5 runs more than 30% faster than Sonnet 5 and writes more clearly, so it’s well suited to quick back-and-forth on the things you do most.
+
+(opens in new tab)](https://www.youtube.com/watch?v=s5nkj-L2vAw)[Article Sep 28, 2026
+
+### A new approach to agent security with Claude Managed Agents and NVIDIA
+
+Note: This blog has been updated from its original version to include additional technical details on Claude Managed Agents.
+
+Claude Platform](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia)[Webinar On demand
+
+### Opus 5.5 for Work
+
+Claude Opus 5.5 is now available, and it’s our most capable Opus model for everyday work. It communicates more naturally and it…
+
+Claude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Article Sep 25, 2026
+
+### Build plugins for Claude
+
+You can now submit plugins to the Claude directory through a new developer portal, track them through review, and see usage analytics once they’re live.
+
+Claude apps](https://claude.com/resources/articles/build-plugins-for-claude)[Article Sep 24, 2026
 
 ### Claude Tag now supports personal connectors in channels
 
@@ -80,7 +104,7 @@ Claude Code](https://claude.com/resources/articles/projects-redesigned)[Article 
 
 You don’t have to choose where a task goes. Claude does more of the work.
 
-Claude apps Claude Cowork](https://claude.com/resources/articles/cowork-is-now-claude)[Article Sep 15, 2026
+Claude apps 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/cowork-is-now-claude)[Article Sep 15, 2026
 
 ### Claude for Small Business launches new workflows, integrations, and training programs
 
@@ -104,22 +128,6 @@ Claude apps](https://claude.com/resources/articles/claude-for-teachers-now-avail
 
 Claude opens its own browser to navigate sites, read pages, and fill forms, inside the desktop app.
 
-Claude Cowork Claude apps](https://claude.com/resources/articles/cowork-built-in-browser)[Article Aug 26, 2026
-
-### Claude in Chrome is generally available
-
-Give Claude a task in your browser, work across tabs, and continue the conversation in the desktop, mobile, and web apps.
-
-Claude Cowork Claude apps](https://claude.com/resources/articles/claude-in-chrome-generally-available)[Article Aug 25, 2026
-
-### Claude's memory works everywhere, and you decide what's in it
-
-Claude Cowork](https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it)[Article Aug 21, 2026
-
-### Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders](https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders)[Article Aug 20, 2026
-
-### Build production agents with computer use, the Skills API, and the Files API
-
-Claude Platform](https://claude.com/resources/articles/computer-use-skills-api-files-api)
+Claude Cowork 1 more: Claude appsClaude apps](https://claude.com/resources/articles/cowork-built-in-browser)
 
 [View more](https://claude.com/resources/product-updates?page=7)[View previous](https://claude.com/resources/product-updates?page=5)

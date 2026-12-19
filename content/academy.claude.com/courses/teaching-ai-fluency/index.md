@@ -1,23 +1,42 @@
+[All courses](https://academy.claude.com/courses)
+
 # Teaching AI Fluency
 
-Equips academic faculty and instructional designers to teach and assess AI fluency in instructor-led settings. Builds on the 4D AI Fluency Framework with strategies for assessment, assignment design, and discipline-specific application.
+Teach and assess AI Fluency with lessons, rubrics, and assignments built for your discipline.
 
-7 lessons4.5 hr1 quizCompletion badge
+Free course7 lessons · 4.5 hr
 
 [Start course](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fteaching-ai-fluency)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-nc8419pr.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lp5lxb5m.png)
+[![](https://academy.claude.com/assets/v1/hero-e1af5cob.png)Lesson 1 · Welcome & approaches to teaching AI Fluency32 min](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)
 
-7 lessons · 1 quizTeaching AI Fluency
+## What you’ll be able to do
 
-What you’ll learnBy the end of this course, you’ll be able to
+[01Choose a teaching approachCompare ways to teach the framework, and pick one that fits your students.Lesson 1Start at lesson 1](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)[02Plan lessons on the 4DsTeach students how to delegate to AI responsibly, guide it, and evaluate its work.Lessons 2–3Start at lesson 2](https://academy.claude.com/courses/teaching-ai-fluency/the-delegation-diligence-loop)[03Assess your students’ AI FluencyBuild a rubric and an assignment while keeping grading manageable.Lessons 4–5Start at lesson 4](https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)[04Adapt the 4Ds to your fieldAnalyze how AI changes your discipline, and set standards with colleagues.Lessons 6–7Start at lesson 6](https://academy.claude.com/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)
 
-- Select and adapt a linear, non-linear, focused, or loop-based approach to teaching the AI Fluency Framework for your students and context
-- Teach the Delegation-Diligence and Description-Discernment loops as connected strategic and tactical processes
-- Apply outcome, process, and reflection-based assessment strategies to evaluate the 4D competencies
-- Design authentic, iterative assignments that develop AI Fluency while keeping grading manageable
-- Analyze AI's impact on curriculum, pedagogy, and assessment in your discipline
-- Create discipline-specific applications of the 4Ds in collaboration with colleagues
+LessonsLessonsAbout this courseAbout this course
+
+## Lessons
+
+Go in order, or jump to the one you need.
+
+### Introduction and approaches to teaching AI Fluency
+
+[![](https://academy.claude.com/assets/v1/welcome-approaches-to-teaching-ai-fluency-clsfw4f5.png)Welcome & approaches to teaching AI FluencyLesson 1 · Read and watch · 32 minStart](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)[![](https://academy.claude.com/assets/v1/the-delegation-diligence-loop-fu2zcomf.png)The Delegation-Diligence loopLesson 2 · Read and watch · 31 min](https://academy.claude.com/courses/teaching-ai-fluency/the-delegation-diligence-loop)[![](https://academy.claude.com/assets/v1/the-description-discernment-loop-hd00zljs.png)The Description-Discernment loopLesson 3 · Read and watch · 35 min](https://academy.claude.com/courses/teaching-ai-fluency/the-description-discernment-loop)
+
+### Assessing AI Fluency
+
+[![](https://academy.claude.com/assets/v1/how-do-we-assess-the-4ds-elv0yvr4.png)How do we assess the 4Ds?Lesson 4 · Read and watch · 51 min](https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)[![](https://academy.claude.com/assets/v1/designing-assignments-for-ai-fluency-zcfb8lz2.png)Designing assignments for AI FluencyLesson 5 · Read and watch · 41 min](https://academy.claude.com/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency)
+
+### AI's Impact on disciplinary content
+
+[![](https://academy.claude.com/assets/v1/ai-s-impact-and-your-discipline-cubw660w.png)AI's impact and your disciplineLesson 6 · Read and watch · 53 min](https://academy.claude.com/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)[![](https://academy.claude.com/assets/v1/applying-discipline-expertise-to-ai-fluency-lg5s1m0g.png)Applying discipline expertise to AI FluencyLesson 7 · Read and watch · 24 min](https://academy.claude.com/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency)
+
+### Finish
+
+[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 9 min](https://academy.claude.com/courses/teaching-ai-fluency/certificate-of-completion)
+
+## About this course
 
 At Anthropic, we believe that empowering people with AI, and ensuring that AI makes safe contributions to society, requires engaging with a wide range of human perspectives and experiences. Responsible AI development and engagement isn't something any single discipline or viewpoint can fully address. It demands collaborative approaches that span a wide range of technical, creative, business, scientific, and educational domains. That's why we partnered with educators who bring complementary expertise to create this course on AI collaboration for educators.
 
@@ -27,7 +46,7 @@ This course is the result of a long partnership between Anthropic and professors
 
 The work was supported in part by the Higher Education Authority (Ireland) through the National Forum for the Enhancement of Teaching and Learning.
 
-## Recommended prerequisites[](https://academy.claude.com/courses/teaching-ai-fluency)
+## Recommended prerequisites
 
 This course lightly covers the foundational AI Fluency concepts. However, for deeper understanding, participants should complete AI Fluency: Framework & Foundations before beginning this educator-focused curriculum.
 
@@ -43,40 +62,33 @@ About this course
 
 *Copyright 2025 Rick Dakan, Joseph Feller, and Anthropic. Released under the CC BY-NC-SA 4.0 license. This course is based on The AI Fluency Framework by Dakan and Feller. Supported in part by the Higher Education Authority, Ireland, through the National Forum for the Enhancement of Teaching and Learning.*
 
-### Completion badge[](https://academy.claude.com/courses/teaching-ai-fluency)
+### Completion badge
 
 After finishing the course, you will have the opportunity to take a final assessment and earn a completion badge.
 
-## Inside the course
+## What you’ll learn
 
-### Introduction and approaches to teaching AI Fluency
+By the end of this course, you’ll be able to
 
-Scaffolding student AI Fluency through the 4D Framework.
+- Select and adapt a linear, non-linear, focused, or loop-based approach to teaching the AI Fluency Framework for your students and context
+- Teach the Delegation-Diligence and Description-Discernment loops as connected strategic and tactical processes
+- Apply outcome, process, and reflection-based assessment strategies to evaluate the 4D competencies
+- Design authentic, iterative assignments that develop AI Fluency while keeping grading manageable
+- Analyze AI's impact on curriculum, pedagogy, and assessment in your discipline
+- Create discipline-specific applications of the 4Ds in collaboration with colleagues
 
-- [Welcome & approaches to teaching AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)
-- [The Delegation-Diligence loop](https://academy.claude.com/courses/teaching-ai-fluency/the-delegation-diligence-loop)
-- [The Description-Discernment loop](https://academy.claude.com/courses/teaching-ai-fluency/the-description-discernment-loop)
+## Who this is for
 
-![](https://academy.claude.com/assets/media/0daa56890def1a10406fc948b02b7ce1f02d4b2b0725ba157cca32a120cb364c.webp)![](https://academy.claude.com/assets/media/31d27924a286f20ba9d503b6590586f14d48a22bd4b1774517cde9b38cd52c25.webp)![](https://academy.claude.com/assets/media/5906cf60bbbf81e05dc62cffb8f8578c729d5dd6c95a4a72cd5b2d5346f6b497.webp)
+Faculty and instructional designers who know the 4D AI Fluency Framework and are ready to teach it. You’ll get the most from the exercises if you have a course to teach or design.
 
-### Assessing AI Fluency
+## Before you start
 
-Designing assessments and assignments that develop and measure student AI Fluency alongside disciplinary expertise.
+For the exercises, use Claude or any other AI assistant. This course builds on “AI Fluency: Framework and foundations,” so we recommend taking that first.
 
-- [How do we assess the 4Ds?](https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)
-- [Designing assignments for AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency)
+## Who this is for
 
-![](https://academy.claude.com/assets/media/ed786b8bd7d501d3407a113cdbc3b23cbab0fd88c6cbb7eb99a6bfaf1ba96bda.webp)![](https://academy.claude.com/assets/media/d34e389ea4154dc68503a1a916069e40f44b96993e8b394aead214679502b10c.webp)![](https://academy.claude.com/assets/media/bd39c9a58cc8cf1f0f6d8997c27e25b16526a837e5bbbeda5b6b51b90875a3e2.webp)
+Faculty and instructional designers who know the 4D AI Fluency Framework and are ready to teach it. You’ll get the most from the exercises if you have a course to teach or design.
 
-### AI's Impact on disciplinary content
+## Before you start
 
-Building institutional capacity for responsible and meaningful AI integration in pedagogy, assessment, and curricula across disciplines.
-
-- [AI's impact and your discipline](https://academy.claude.com/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)
-- [Applying discipline expertise to AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency)
-
-![](https://academy.claude.com/assets/media/c3ce46721fbcfdfa3495f9aaff658aeb000f90d86ace70b66a259bf02e3b463e.webp)![](https://academy.claude.com/assets/media/f75087cc0aaad32e03a784470d636c57bd54b44aeafc3d1e027b253653f40d3f.webp)![](https://academy.claude.com/assets/media/a65e720b5e3b683ba7a92a97ff91f632c87490b49dbc3eda8fc433577d542fb2.webp)
-
-### Conclusion & badge
-
-- [Course quizQuiz](https://academy.claude.com/courses/teaching-ai-fluency/certificate-of-completion)
+For the exercises, use Claude or any other AI assistant. This course builds on “AI Fluency: Framework and foundations,” so we recommend taking that first.

@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Videos
 
@@ -17,6 +17,26 @@ Agents now write more code than any of us can read line by line. We asked Morgan
 Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+
+[Video 14 min watch
+
+### Migrating the Messages API from Python to Rust
+
+Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=fTWF6Z_CdyA)
+
+[Video 6 min watch
+
+### Hill climbing with Claude Code
+
+An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
 [Video 3 min watch
 
@@ -36,23 +56,6 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video 4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
-
-[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -67,15 +70,31 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 61 resources
+Showing 12 of 63 resources
 
-[Video 2 min watch
+[Video 4 min watch
+
+### Which Claude model should you use?
+
+Picking the cheapest Claude model at the lowest effort looks like the obvious way to save money.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.youtube.com/watch?v=71-8fJIGi34)[Video 1 min watch
+
+### Projects are now a conversation with Claude
+
+Projects in Claude used to be a folder of chats.
+
+Claude apps
+
+(opens in new tab)](https://www.youtube.com/watch?v=5qt_aGyAsKk)[Video 2 min watch
 
 ### Meet Claude Slides, Claude Design and Claude Docs
 
 A deck, a set of social images and a field one-pager from one launch brief, without leaving the conversation.
 
-Claude Design Claude apps
+Claude Design 1 more: Claude appsClaude apps
 
 (opens in new tab)](https://www.youtube.com/watch?v=To5nrYqvR44)[Video 1 min watch
 
@@ -83,7 +102,7 @@ Claude Design Claude apps
 
 You don't have to choose between chat and Claude Cowork anymore.
 
-Claude Cowork Claude apps
+Claude Cowork 1 more: Claude appsClaude apps
 
 (opens in new tab)](https://www.youtube.com/watch?v=qMUf-jwSpMo)[Video 2 min watch
 
@@ -121,7 +140,7 @@ Claude Managed Agents
 
 A year ago, using Claude Code meant prompting, giving feedback, and accepting permission prompts. What does it look like now?
 
-Claude Code Claude Tag
+Claude Code 1 more: Claude TagClaude Tag
 
 (opens in new tab)](https://www.youtube.com/watch?v=S-sYlFiGFv8)[Video 1 min watch
 
@@ -145,18 +164,6 @@ Claude Fable 5.1 can take a job from a folder of raw data to a finished deck, an
 
 Claude Tag
 
-(opens in new tab)](https://www.youtube.com/watch?v=G3vwVsh9RtU)[Video 1 min watch
-
-### Claude codes turn-by-turn directions for the Moon
-
-Claude built a working navigation app for the Moon from scratch.
-
-(opens in new tab)](https://www.youtube.com/watch?v=KcRcbHxeoKk)[Video 1 min watch
-
-### Claude turns flight data into "look behind you"
-
-Claude built a Mac app that tells you when to look up, and where.
-
-(opens in new tab)](https://www.youtube.com/watch?v=NkJPtSLLDLs)
+(opens in new tab)](https://www.youtube.com/watch?v=G3vwVsh9RtU)
 
 [View more](https://claude.com/resources/videos?page=4)[View previous](https://claude.com/resources/videos?page=2)

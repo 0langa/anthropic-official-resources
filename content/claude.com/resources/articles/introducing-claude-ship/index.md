@@ -88,29 +88,43 @@ Teams new to Code Review can read the [setup guide](https://code.claude.com/docs
 
 Learn more in [documentation](https://code.claude.com/docs/en/claude-ship).
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
 
-### Making Claude Science easier to use and share
+[Article Dec 18, 2026
 
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Article Dec 18, 2026
 
-### Bringing Salesforce into Claude
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Dec 18, 2026
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
+### Seven security projects for defenders to start now
 
-### Introducing a model router for Claude Enterprise
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
 
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -120,4 +134,4 @@ Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

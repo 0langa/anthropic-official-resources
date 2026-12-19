@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Best practices
 
@@ -22,7 +22,7 @@ Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -58,9 +58,53 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 248 resources
+Showing 12 of 254 resources
 
-[Guide 49 min read
+[Article Oct 19, 2026
+
+### Redesigning source control at Anthropic
+
+As merges to Anthropic's monorepo grew from about 2,500 to more than 30,000 a day, source control became the biggest development bottleneck. Here is how the team built Scion, an in-house version control system designed for always-online agents, and migrated off git in five months.
+
+Claude Code
+
+(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)[Article Oct 16, 2026
+
+### How an Anthropic BDR in Japan runs his day with Claude Managed Agents
+
+How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.
+
+Claude Managed Agents](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day)[Article Oct 16, 2026
+
+### How the Claude Code team does code review
+
+How do you review code at the volume agents produce it? The Claude Code team shares its review process, from Claude verifying its own work to risk-tiered human approval, plus a checklist for adopting it.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)[Webinar On demand
+
+### Claude Tag on-call: A new teammate in your incident channel
+
+We open on an incident. An alert fires in a Slack channel and, without anyone typing a prompt, Claude reads the logs, repos and…
+
+Claude Tag
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1c9579ed-c917-4e8c-b2f8-fb56c077a7d5)[Webinar On demand
+
+### Measuring AI Fluency at Your Organization
+
+Seat counts don't show if AI is working. Kristen Swanson shares how to measure AI Fluency beyond usage, without a huge lift.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d12c8ff1-867e-445a-bcf7-60f95aeca348)[Article Oct 8, 2026
+
+### Building effective agent automations
+
+A reference implementation walkthrough for a scheduled Claude Managed Agents automation, with the config files and six rules for avoiding common failure modes.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-effective-agent-automations/)[Guide 49 min read
 
 ### The AI investment firm
 
@@ -100,51 +144,6 @@ Claude Code
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/getting-started-with-claude-code-mods/)[Webinar On demand
-
-### Enterprise Transformation with Claude on AWS: Paths to Production
-
-There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
-
-Claude Platform Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ceba8af9-f89f-4c14-bfda-7b2bf684e185)[Article Sep 30, 2026
-
-### How Anthropic's sales team rebuilt inbound with Claude Managed Agents
-
-Carl Johnson, a sales development leader at Anthropic, shares how a Claude-powered buying agent now answers most inbound customers, and how that changed the way our sales team works.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents)[Article Sep 29, 2026
-
-### Agents you can coach: how Asana builds human-agent teams with Claude
-
-Arnab Bose, Chief Product Officer at Asana, on how Asana runs AI agents as teammates with scoped roles, shared memory, and work that everyone can see.
-‍
-
-Claude Platform](https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude)[Article Sep 28, 2026
-
-### Automating eval design and hillclimbing with Claude
-
-Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
-
-Claude Platform
-
-(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Sep 28, 2026
-
-### Building with Claude Sonnet 5.5
-
-When to choose Sonnet over Opus, what it costs, and how to tune it.
-
-Claude Platform
-
-(opens in new tab)](https://claude.dev/blog/building-with-claude-sonnet-5-5/)[Webinar On demand
-
-### Opus 5.5 for Work
-
-Claude Opus 5.5 is now available, and it’s our most capable Opus model for everyday work. It communicates more naturally and it…
-
-Claude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)
+(opens in new tab)](https://claude.dev/blog/getting-started-with-claude-code-mods/)
 
 [View more](https://claude.com/resources/best-practices?page=5)[View previous](https://claude.com/resources/best-practices?page=3)

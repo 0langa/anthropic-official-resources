@@ -92,7 +92,7 @@ You: Make a random number generator and use it.
 
 Wrote and ran code
 
-Claude: 6
+Claude: 1
 
 Reply to Claude…
 
@@ -118,7 +118,7 @@ Tally of 40 chats
 
 10
 
-Picked 7 in 4 of 40
+Picked 7 in 7 of 40
 
 Ask 40 times
 

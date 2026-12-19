@@ -68,11 +68,17 @@ The sample is collected at a capped rate—a fixed maximum number of sessions pe
 
 ‍
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 9, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Article Dec 9, 2026
 
 ### The political economy of multi-agent governance
 
@@ -102,7 +108,15 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)
+(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[Article Nov 23, 2026
+
+### KPMG's Todd Lohr on AI when your data is also your clients' data
+
+Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
+
+Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -112,4 +126,4 @@ Claude Platform
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

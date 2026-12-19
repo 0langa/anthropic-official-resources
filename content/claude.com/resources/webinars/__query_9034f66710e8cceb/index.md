@@ -2,13 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -44,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -60,6 +66,40 @@ Showing 12 of 134 resources
 
 [Webinar On demand
 
+### Measuring AI Fluency at Your Organization
+
+Seat counts don't show if AI is working. Kristen Swanson shares how to measure AI Fluency beyond usage, without a huge lift.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d12c8ff1-867e-445a-bcf7-60f95aeca348)[Webinar Oct 13, 2026
+
+### DRI-ing Your Career
+
+Your career is yours. It always was - but when the market was hot, it didn't seem like you needed to think about it.
+
+Claude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)[Webinar On demand
+
+### AI as an Engineering Leadership Multiplier
+
+Most conversations about AI in engineering focus on how the IC role is changing, but the engineering leadership role is adapting…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/06a83b50-384f-4fa6-ae86-66c7f05c9e16)[Webinar On demand
+
+### Claude Corps Cohort 2: How to Become a Host Organization
+
+A lot has changed since you applied to host Claude Corps fellows, and we want you to have what you need for what comes next.…
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/78ccb4a0-5d54-411f-b26c-55fcdd47b06c)[Webinar On demand
+
+### Building with the Claude 5.5 Family: Choosing the Right Model and Getting More from Every Token
+
+Claude Sonnet 5.5 joins Opus 5.5 on the Claude Platform as a faster, lower-cost complement. In this session, Anthropic’s…
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/feb0f842-19cc-48a2-9b52-ad5ad3b75f20)[Webinar On demand
+
 ### How to control costs and show ROI for Claude Code on Google Cloud
 
 Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
@@ -72,13 +112,13 @@ Claude Code
 
 There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
 
-Claude Platform Claude Enterprise](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-apac-rebroadcast)[Webinar On demand
+Claude Platform 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-apac-rebroadcast)[Webinar On demand
 
 ### Enterprise Transformation with Claude on AWS: Paths to Production
 
 There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
 
-Claude Platform Claude Enterprise
+Claude Platform 1 more: Claude EnterpriseClaude Enterprise
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ceba8af9-f89f-4c14-bfda-7b2bf684e185)[Webinar On demand
 
@@ -112,45 +152,7 @@ Claude Opus 5.5 is now available, and it’s our most capable Opus model for eve
 
 Claude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Webinar On demand
-
-### Modernizing Legacy Code with Claude Code
-
-Most modernization programs stall before the new system ships. Legacy code is poorly documented, the people who wrote it have…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[Webinar On demand
-
-### How to Roadmap with Decisions Rather Than Dates
-
-Many of the "best practices" of engineering leadership have been built around managing dates, timelines and priorities. However,…
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)[Webinar On demand
-
-### Enterprise Readiness: A CISO's Guide to Deploying Claude
-
-The best security teams don't block AI. They lead the rollout, with full visibility into who uses it, what data it touches, and…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[Webinar On demand
-
-### Inside Claude for Financial Advisors
-
-Most advisors spend more of their week getting ready for client meetings and following up on them than sitting with clients. One…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)[Webinar On demand
-
-### Enterprise Transformation with Claude on AWS: Paths to Production
-
-There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
-
-Claude Platform Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/13647298-532d-4383-8615-cc332a560936)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)
 
 [View more](https://claude.com/resources/webinars?page=4)[View previous](https://claude.com/resources/webinars?page=2)
 

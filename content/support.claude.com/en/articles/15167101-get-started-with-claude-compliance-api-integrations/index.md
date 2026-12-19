@@ -20,6 +20,8 @@ The Compliance API provides access to different data depending on the product:
 
   - **Activity feed events** covering user logins, admin actions, and configuration changes
 
+  - **Session content from Claude Duet**, in beta. Includes users' messages, Claude's replies, and tool calls, such as a search in a connected app. Some content isn't included, and some tool calls show only the tool's name.
+
 - **Claude Platform:**
 
   - **Activity feed events**, including admin and system events (such as member and workspace changes, API key creation, and account settings) and resource events (such as file creation, downloads, and skill changes)
@@ -58,7 +60,7 @@ For Claude Platform, contact your Anthropic sales team. Review **[Compliance API
 
 - **Apiiro:** Apiiro uses the Compliance API activity feed to give security teams visibility into the AI coding agents, MCP servers, skills, and plugins active across their organization, correlating that activity with Apiiro's software supply chain risk model to surface unsafe or unauthorized components. Learn more about **[Apiiro’s integration with the Claude Compliance API](https://apiiro.com/blog/claude-compliance-api-now-in-the-apiiro-software-graph)**.
 
-- **Archive Intel:** Archive Intel uses the Compliance API to archive Claude Enterprise chats, files, projects and Cowork sessions, helping regulated firms retain, search, supervise and produce them alongside their other communications. Learn more about **[Archive Intel's integration with the Claude Compliance API](https://archiveintel.com/claude-compliance-api-mcp)**.
+- **Archive Intel:** Archive Intel uses the Compliance API to archive Claude Enterprise chats, files, projects, and Cowork sessions, helping SEC and FINRA regulated firms retain, search, supervise, and produce them alongside their other business communications. Learn more about **[Archive Intel's integration with the Claude Compliance API](https://archiveintel.com/claude-compliance-api-mcp)**.
 
 - **Artemis Security:** Artemis ingests Claude Compliance API data to detect and investigate malicious behavior, correlating Claude activity with the rest of the environment for machine-speed detection and response. To set up this integration, see the **[Artemis setup guide](https://artemissecurity.com/company-news/secure-your-enterprise-ai-artemis-now-integrates-with-anthropic-compliance-api-and-telemetry/)**.
 

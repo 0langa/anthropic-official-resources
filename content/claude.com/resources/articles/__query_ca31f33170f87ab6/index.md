@@ -2,11 +2,25 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/articles/rss.xml)
+
+Get new articles in your feed reader.
+
+Copy feed link
 
 # Articles
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
 [Article Dec 14, 2026
 
@@ -28,31 +42,39 @@ A new Explore page helps your team find what coworkers share, plus a public page
 
 Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Nov 23, 2026
+[Article Dec 18, 2026
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+### Seven security projects for defenders to start now
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-[Article Nov 10, 2026
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
-### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
+[Article Dec 17, 2026
 
-Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.
+### Talk instead of type with Claude in more apps and languages
 
-Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-[Article Dec 14, 2026
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
 
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-
-Featured resource 1 of 5: Introducing the reseller program for the Claude Partner Network
+Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
 
 Advanced filters(1)
 
-Showing 12 of 53 resources
+Showing 12 of 55 resources
 
-[Article Dec 15, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 16, 2026
+
+### Advancing Claude for Microsoft 365
+
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
 
@@ -62,7 +84,7 @@ Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[A
 
 ### Introducing a model router for Claude Enterprise
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 11, 2026
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 11, 2026
 
 ### Giving defenders the advantage in the AI transition
 
@@ -72,7 +94,7 @@ Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-ad
 
 ### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 3, 2026
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 3, 2026
 
 ### Containing AI agents with honeytokens
 
@@ -90,7 +112,7 @@ Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-wh
 
 ### More visibility and control over Claude Enterprise for security teams
 
-Claude Enterprise Claude apps](https://claude.com/resources/articles/claude-enterprise-security-updates)[Article Oct 28, 2026
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/claude-enterprise-security-updates)[Article Oct 28, 2026
 
 ### Smart reports, surveys, and pooled group budgets for Claude Enterprise
 
@@ -102,22 +124,12 @@ Claude Enterprise](https://claude.com/resources/articles/smart-reports-surveys-p
 
 IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
 
-Claude Cowork Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 28, 2026
+Claude Cowork 2 more: Claude Code and Claude EnterpriseClaude CodeClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 28, 2026
 
 ### Introducing artifacts for legal work
 
 Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.
 
-Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)[Article Oct 23, 2026
-
-### Claude Cowork and chat come together for Enterprise
-
-Claude Enterprise](https://claude.com/resources/articles/unified-claude-enterprise)[Article Oct 8, 2026
-
-### How Block orchestrates Claude Fable across thousands of pull requests
-
-Bradley Axen, Head of AI Capabilities at Block, on how his team evaluates new large language models, how Claude Fable 5 orchestrates company-wide code migrations, and why safeguards are a critical part of deploying frontier intelligence responsibly, at scale.
-
-Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)
+Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)
 
 View more

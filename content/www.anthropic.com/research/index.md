@@ -20,7 +20,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [## Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-41 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -38,7 +38,7 @@ Studies how AI affects people, both individually and collectively.
 
 [## Science](https://www.anthropic.com/science)
 
-22 posts
+23 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -62,7 +62,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [## Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-41 posts
+40 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -80,15 +80,21 @@ Studies how AI affects people, both individually and collectively.
 
 [## Science](https://www.anthropic.com/science)
 
-22 posts
+23 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
+- [![Kaleidoscope of plant cells and petals shifting from green to blue.](https://assets.claude.com/6af9b4a2fb0703fb1360e78d7875f74eaf6665be.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/conjectures)
 - [![Collage of a spirograph pattern, an 1892 photograph of an observatory telescope, and a diagram of circles and squares linked by arrows](https://assets.claude.com/e9ead1165af7b4d4cb6dd0cd62660521f0e0866d.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/institute/scaling-agents)
 - [![Collage image of the night sky](https://assets.claude.com/866581b3684abe665f102df7ce43e73269acc469.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 - [![Anthropic Economic Index report: Undercurrents](https://assets.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/economic-index-december-2026-report)
 - [![Rows of people drawn in small dots](https://assets.claude.com/1211d662149b46031ea20952ceb4e9c818e7206d.jpg?w=2560&q=70&fm=webp&fit=max)](https://institute.anthropic.com/your-thoughts-on-ai)
-- [![The political economy of multi-agent governance](https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/multi-agent-governance)
+
+[Science](https://www.anthropic.com/science)
+
+Dec 17, 2026[## Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+
+Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
 
 [Agents](https://www.anthropic.com/search?topic=agents)
 
@@ -114,25 +120,33 @@ Dec 10, 2026[## Your thoughts on AI, 2026](https://institute.anthropic.com/your-
 
 In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.
 
-[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
-
-Dec 9, 2026[## The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
-
-How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.
-
 01
 
 /
 
 05
 
-224
+226
 
 ARTICLES
 
 Filter
 
 Most recentGallery view
+
+[Science](https://www.anthropic.com/science)
+
+Dec 17, 2026![Kaleidoscope of plant cells and petals shifting from green to blue.](https://assets.claude.com/6af9b4a2fb0703fb1360e78d7875f74eaf6665be.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+
+Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
+
+Dec 17, 2026![Collage of a silver chain winding across gray pencil scribbles, yellow paper, beige graph paper, and pink ledger paper.](https://assets.claude.com/f269d61ba80cc2922bce0017213e6db29409697e.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
+
+FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.
 
 Dec 15, 2026![Collage of a spirograph pattern, an 1892 photograph of an observatory telescope, and a diagram of circles and squares linked by arrows](https://assets.claude.com/d94cdf13cafd0930e9b094cfb79e6dbf62d8d461.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -150,7 +164,7 @@ We’re now publishing Anthropic Economic Index data monthly, so researchers, po
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
-Dec 15, 2026![](https://assets.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=2560&q=70&fm=webp&fit=max)
+Dec 15, 2026![](https://assets.claude.com/aba3a1fa6d71feae0d191da19ea6cc51a2205cb2.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 
@@ -158,7 +172,7 @@ Labor productivity is growing faster in US industries that are more exposed to A
 
 [Economics](https://www.anthropic.com/research/team/economics)
 
-Dec 10, 2026![Collage of a black line looping across green and blue graph paper into the sky above snowcapped mountains.](https://assets.claude.com/54be8606231bbba308c3aa01c33b874f200431bb.jpg?w=2560&q=70&fm=webp&fit=max)
+Dec 10, 2026![Collage of a black line looping across green and blue graph paper into the sky above snowcapped mountains.](https://assets.claude.com/41383b943ff7720f7ffbb7b030c313d4613de764.jpg?w=2560&q=70&fm=webp&fit=max)
 
 ### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
 
@@ -196,7 +210,7 @@ Dec 7, 2026![](https://assets.claude.com/0f8ee5a000a068894b6fb3310821888f7681eca
 
 We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.
 
-Dec 4, 2026![](https://assets.claude.com/1e83e15306efe0db8aba4930fc8ade41708bc4fb.png?w=2560&q=70&fm=webp&fit=max)
+Dec 4, 2026![](https://assets.claude.com/5b29ba5e54f5aa5e4687e1962b9f883b78cd2bad.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
@@ -296,28 +310,10 @@ Nov 4, 2026![Collage illustration pairing vintage measuring scales over a black-
 
 We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.
 
-[Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
-
 Nov 2, 2026![](https://assets.claude.com/66a72ed558145b284fcefd6c2e279eae2e134bc0.jpg?rect=438%2C0%2C1125%2C1125&w=2560&q=70&fm=webp&fit=max)
 
 ### [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference)
 
 We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.
-
-[Science](https://www.anthropic.com/science)
-
-Oct 27, 2026![](https://assets.claude.com/eb51635204f8a73d9a0016d3c80cd7a93c7cbdda.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Early progress on accelerating drug development with Claude](https://www.anthropic.com/research/early-progress-drug-development)
-
-We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.
-
-[Alignment](https://www.anthropic.com/research/team/alignment)
-
-Oct 27, 2026![Collage of a vintage lithograph of a schooner heeling in a stormy sea, layered over an aged paper folder and a blue-tinted handwritten ship passenger list.](https://assets.claude.com/ff7aefed2d3ba435d284bb32fd01895d46dfc8ff.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls)
-
-As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible options the agent would favor. Analysts mostly went with the agent’s side, and few named the agent as a reason afterward.
 
 See more

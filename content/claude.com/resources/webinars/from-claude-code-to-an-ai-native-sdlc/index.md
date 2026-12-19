@@ -1,4 +1,4 @@
-Dec 17, 2026 — 10:00 – 11:00 AM PT
+On demand
 
 # From Claude Code to an AI-native SDLC
 
@@ -6,7 +6,7 @@ Your engineers already use Claude Code, but faster code still waits on review qu
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

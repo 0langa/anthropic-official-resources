@@ -64,7 +64,7 @@ Claude Platform](https://claude.com/resources/articles/harnessing-claudes-intell
 
 While single-agent systems handle most enterprise workflows effectively, multi-agent architectures can unlock additional value for your organization. Learn when and how to use them.
 
-Claude Platform Claude Code](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them)[Article Dec 14, 2026
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them)[Article Dec 14, 2026
 
 ### Don't let infrastructure slow down your agent build
 

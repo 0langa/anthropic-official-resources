@@ -28,13 +28,13 @@ Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-impr
 
 We share how founders are using AI at every stage of the startup journey, with practical exercises, frameworks, and prompts for using Claude.
 
-Claude Cowork Claude Platform 2 more: Claude Code and Claude appsClaude CodeClaude apps](https://claude.com/resources/articles/the-founders-playbook)[Article Nov 10, 2026
+Claude Cowork 3 more: Claude Platform, Claude Code, and Claude appsClaude PlatformClaude CodeClaude apps](https://claude.com/resources/articles/the-founders-playbook)[Article Nov 10, 2026
 
 ### How Curative is building a national provider network with agents on Claude
 
 Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
 
-Claude Platform Claude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article May 27, 2026
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article May 27, 2026
 
 ### How CodeRabbit used Claude to build an agent orchestration system
 

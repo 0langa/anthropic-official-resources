@@ -28,7 +28,7 @@ Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-impr
 
 How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations
 
-Claude Code Claude Platform](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)[Article May 27, 2026
+Claude Code 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)[Article May 27, 2026
 
 ### How CodeRabbit used Claude to build an agent orchestration system
 

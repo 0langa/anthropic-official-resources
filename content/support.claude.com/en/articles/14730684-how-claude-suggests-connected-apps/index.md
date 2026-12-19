@@ -36,7 +36,7 @@ When more than one app could help, the order you see them in reflects what’s l
 
 You control which of your connected apps Claude can bring into a conversation.
 
-**Disable an app for one conversation**: Click the “+” in the lower left of the chat, hover over Connectors, and toggle the app off. Claude won’t use it for that conversation.
+**Disable an app for one conversation**: Click the “+” in the lower left of the chat, hover over Connectors, and toggle the app off. Claude won’t use it for that conversation. You can't turn off an app for just one Claude Duet chat.
 
 **Disconnect an app entirely**: Go to **[your connectors](https://claude.ai/customize/connectors/yours)**, find the app, and disconnect it. Claude stops accessing it immediately.
 

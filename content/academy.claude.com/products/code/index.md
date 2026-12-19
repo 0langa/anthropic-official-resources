@@ -8,7 +8,7 @@ Build software with Claude. Plan, write, debug, and ship wherever you code.
 
 Use Claude Code on your codebase, so tasks that took an afternoon can fit in one session.
 
-·Course·12 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-code-101)
+·Course·12 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-code-101)
 
 [### Your first day 
 
@@ -75,17 +75,17 @@ Go deep on Claude Code power skills: context engineering, MCP, hooks and permiss
 
 ·Recurring
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Upcoming · Dec 17, 10:00 AM PT
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Upcoming · Jan 20, 3:00 PM GMT
 
-### From Claude Code to an AI-native SDLC 
+### Best Practices for Government: Expanding Claude Across Your Department 
 
-The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
+A practical path for government departments to roll out Claude Code and Claude desktop on Bedrock, Google Cloud, or Microsoft Foundry.
 
-LCRK
+JLAPNM
 
-·Upcoming·Dec 17·10:00 AM PT
+·Upcoming·Jan 20·3:00 PM GMT
 
- (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
 ## Docs and reference
 

@@ -28,7 +28,11 @@ Approved vendors:
 
 - Evoke Security
 
+- Kontext
+
 - Neo
+
+- Netzilo
 
 - Palo Alto Networks
 
@@ -37,6 +41,8 @@ Approved vendors:
 - SentinelOne
 
 - Tanium
+
+- Upwind
 
 - Zscaler
 

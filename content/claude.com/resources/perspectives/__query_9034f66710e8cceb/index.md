@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Perspectives
 
@@ -15,6 +15,12 @@ Ideas and points of view on where AI is headed, from builders and leaders thinki
 Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
+
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
 
 [Video 9 min watch
 
@@ -40,16 +46,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -62,15 +58,21 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 12 of 69 resources
+Showing 12 of 70 resources
 
 [Article Sep 14, 2026
+
+### Deploying AI from pilot to production
+
+In this guide, written with Accenture, we share seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make to get there.
+
+Claude Enterprise](https://claude.com/resources/articles/deploying-ai-from-pilot-to-production)[Article Sep 14, 2026
 
 ### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
 
 Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
 
-Claude Code Claude Enterprise 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Article Sep 10, 2026
+Claude Code 2 more: Claude Enterprise and Claude TagClaude EnterpriseClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Article Sep 10, 2026
 
 ### What 1,000 small business owners taught us about AI
 
@@ -99,7 +101,7 @@ A conversation with Jaime DeLanghe, Chief Product Officer at Slack.
 
 We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
 
-Claude Code Claude Platform
+Claude Code 1 more: Claude PlatformClaude Platform
 
 (opens in new tab)](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)[Article Jul 21, 2026
 
@@ -107,7 +109,7 @@ Claude Code Claude Platform
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code Claude Tag 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 17, 2026
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 17, 2026
 
 ### Zero risk isn't the job: a CISO's guide to agentic AI
 
@@ -129,12 +131,6 @@ Claude Code](https://claude.com/resources/articles/getting-started-with-loops)[A
 
 How Claude Tag’s agent identity access model works, and best practices for configuring it in your team’s workspace.
 
-Claude Tag](https://claude.com/resources/articles/agent-identity-access-model)[Article Jun 24, 2026
-
-### Building effective human-agent teams
-
-The way we work with AI is evolving from a single-player to a multiplayer experience, where humans and agents work together as a team to achieve shared goals. We share examples of this new way of working in action.
-
-Claude Tag](https://claude.com/resources/articles/building-effective-human-agent-teams)
+Claude Tag](https://claude.com/resources/articles/agent-identity-access-model)
 
 [View more](https://claude.com/resources/perspectives?page=4)[View previous](https://claude.com/resources/perspectives?page=2)

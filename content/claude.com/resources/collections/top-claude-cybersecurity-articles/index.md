@@ -130,15 +130,21 @@ Anthropic partnered with Pacific Northwest National Laboratory to explore how AI
 
 02 Guides
 
-![](https://assets.claude.com/81ca1073236829b885ca6f2ae029e643beaba415.gif)
+![](https://assets.claude.com/cfac4b207e201f7f238feda97374291110e42a65.png?w=2400&q=75&fm=webp&fit=max)
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+[Read more](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
+
+[Article Nov 23, 2026
 
 ### The enterprise guide to securing coding agents
 
 How security and technical leaders can understand and bound risk as they scale Claude Code
 
-[Read more](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
-
-[Webinar On demand
+Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[Webinar On demand
 
 ### The State of Cybersecurity: What Frontier AI Changes for Security Leaders
 
@@ -196,13 +202,7 @@ Claude Enterprise](https://claude.com/resources/articles/preparing-your-security
 
 Build an agent that autonomously investigates IOCs by querying multiple threat intel sources, cross-referencing findings, mapping to MITRE ATT&CK, and producing structured reports for SIEM and SOAR integration.
 
-(opens in new tab)](https://platform.claude.com/cookbook/tool-use-threat-intel-enrichment-agent)[Article Dec 11, 2026
-
-### Giving defenders the advantage in the AI transition
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
+(opens in new tab)](https://platform.claude.com/cookbook/tool-use-threat-intel-enrichment-agent)
 
 ## 03In the field
 
@@ -240,7 +240,7 @@ The Government of Alberta has been using Claude Code with both Opus and Sonnet m
 
 The metric that matters for security teams today is time from scan to shipped fix. Claude Security is built around closing that…
 
-Claude Security Claude Code
+Claude Security 1 more: Claude CodeClaude Code
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/7719518b-b40a-4d50-9935-b8cc87ac477c)[Article May 21, 2026
 
@@ -248,7 +248,7 @@ Claude Security Claude Code
 
 Learn how companies like Wiz, Palo Alto Networks, and Accenture are using Claude Opus to find and fix vulnerabilities faster and deploy AI defense at scale.
 
-Claude Security Claude Platform](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)[Article May 12, 2026
+Claude Security 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)[Article May 12, 2026
 
 ### How Anthropic's cybersecurity team built a threat detection platform with Claude Code
 

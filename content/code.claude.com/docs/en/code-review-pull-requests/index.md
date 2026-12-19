@@ -3,7 +3,7 @@ Source: https://code.claude.com/docs/en/code-review-pull-requests
 
 Read Code Review findings on your GitHub pull request, respond to or dismiss them, and request a review with `@claude review`.
 
-Code Review is a managed service that an Owner in your Claude organization turns on for a set of GitHub repositories. Once it's on, Claude reviews pull requests in those repositories. It posts its findings as inline comments, a summary in the review body, and a check run named **Claude Code Review**. An Owner controls [when reviews run](/docs/en/code-review-setup#set-when-reviews-run) and [how thorough they are](/docs/en/code-review-setup#set-the-default-review-level) for each repository.
+Code Review is a managed service that your Claude organization turns on for a set of GitHub repositories. Once it's on, Claude reviews pull requests in those repositories. It posts its findings as inline comments, a summary in the review body, and a check run named **Claude Code Review**. An Owner or [Claude Ship admin](/docs/en/claude-ship#delegate-claude-ship-administration) controls [when reviews run](/docs/en/code-review-setup#set-when-reviews-run) and [how thorough they are](/docs/en/code-review-setup#set-the-default-review-level) for each repository.
 
 By itself, a review doesn't approve or block your pull request. If a repository has a [Claude Approvals](/docs/en/approvals#keep-automatic-code-reviews) policy file, the policy can use a review's result to decide who has to approve. It can also change which pull requests get an automatic review.
 
@@ -173,7 +173,7 @@ Also replace each `@claude` in your workflow's `if` condition with the new phras
 
 * [Troubleshoot Code Review](/docs/en/code-review-troubleshooting): a review that didn't start, failed, or was skipped for budget
 * [Code Review](/docs/en/code-review): what the service is and how a review runs
-* [Set up Code Review](/docs/en/code-review-setup): for Owners, turn on Code Review and choose when reviews run and at what level
+* [Set up Code Review](/docs/en/code-review-setup): for Owners and Claude Ship admins, turn on Code Review and choose when reviews run and at what level
 * [Customize Code Review](/docs/en/code-review-customize): change what Claude flags with `REVIEW.md` and `CLAUDE.md`
 * [Code Review costs and usage](/docs/en/code-review-costs): how reviews are billed and where the spend limit is set
 * [Review locally with `/code-review`](/docs/en/code-review-local): run a review of your branch from a Claude Code session

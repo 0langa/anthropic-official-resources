@@ -5,12 +5,12 @@ AI agents are delivering measurable results in healthcare and life sciences whil
 - Category [Best practices](https://claude.com/resources/best-practices)
 - Product Claude Platform
 - Date October 30, 2025
-- Reading time 16 min
+- Reading time 15 min
 - ShareCopy link
 
 In healthcare and life sciences, AI is proving its worth where it matters most: real-world patient outcomes.
 
-AI agents are delivering measurable efficiency gains: [16,000 hours](https://aws.amazon.com/solutions/case-studies/pfizer-PACT-case-study/) of annual research time saved at Pfizer and clinical documentation study delivered in hours, not weeks at [Novo Nordisk](https://www.anthropic.com/news/driving-ai-transformation-with-claude).
+AI agents are delivering measurable efficiency gains: [16,000 hours](https://aws.amazon.com/solutions/case-studies/pfizer-PACT-case-study/) of annual research time saved at Pfizer.
 
 For technical leaders evaluating their agentic investments, these production implementations demonstrate concrete ROI. The question isn't whether to build agents—it's how to architect systems that meet healthcare's unique regulatory requirements and clinical safety standards while delivering real results.
 
@@ -31,10 +31,6 @@ AI-powered healthcare agents are already delivering real-world results in areas 
 ### Research acceleration and drug development
 
 [Pfizer](https://aws.amazon.com/solutions/case-studies/pfizer-PACT-case-study/) reduced annual research time by 16,000 hours using Claude to handle literature review, data synthesis, and documentation, freeing researchers to focus on scientific problem-solving rather than tedious workflow management. For organizations facing pressure to accelerate drug development timelines while managing costs, this productivity gain demonstrates measurable ROI.
-
-### Administrative workflow automation
-
-[Novo Nordisk](https://www.claude.com/customers/novo-nordisk) automated clinical study report generation using Claude, reducing documentation production from 10+ weeks to 10 minutes. The pharmaceutical company built NovoScribe, an AI-powered platform using Claude Code and MongoDB Atlas, to handle regulatory documents that previously required entire departments. Clinical study reports—comprehensive trial summaries running up to 300 pages—now generate automatically while maintaining regulatory compliance standards. Staff writers who previously averaged 2.3 reports annually can now produce documentation in minutes rather than months.
 
 ## **Healthcare-specific considerations**
 
@@ -98,7 +94,7 @@ The goal is creating AI agents that make excellent clinicians even better, not r
 
 ## **Implementation strategy**
 
-Production implementations at Pfizer and Novo Nordisk demonstrate specific efficiency gains: 16,000 hours of annual research time saved, automated processing of thousands of daily referrals, and 40-50% improvements in quality control workflows. How do you build and deploy agents that deliver similar results while meeting regulatory requirements and clinical safety standards?
+Production implementations at Pfizer demonstrate specific efficiency gains: 16,000 hours of annual research time saved, automated processing of thousands of daily referrals, and 40-50% improvements in quality control workflows. How do you build and deploy agents that deliver similar results while meeting regulatory requirements and clinical safety standards?
 
 ### Where to start
 
@@ -155,7 +151,7 @@ The observability and human-in-the-loop mechanisms you built for simpler use cas
 
 ## **Driving AI transformation at scale**
 
-For technical leaders evaluating agent investments, production implementations at Pfizer, Novo Nordisk, and other organizations demonstrate measurable efficiency gains across research, administrative workflows, quality control, and regulatory documentation.
+For technical leaders evaluating agent investments, production implementations at Pfizer and other organizations demonstrate measurable efficiency gains across research, administrative workflows, quality control, and regulatory documentation.
 
 - **Success requires thoughtful implementation** that balances technological capability with the unique challenges to the healthcare industry. This approach delivers quick wins that build confidence while establishing the technical foundation needed for evolving into more sophisticated agent initiatives.
 - **Evaluate whether your workflows have sufficient complexity to warrant agent architectur**e. As a general rule of thumb, some organizations achieve better ROI with simpler automation solutions that address their specific problems more efficiently than full agent implementations.
@@ -173,39 +169,49 @@ Accelerate your enterprise AI transformation with proven strategies from Anthrop
 
 ![](https://assets.claude.com/29d8142c0cc732871194b2e7397a2564c3fb7e39.png)
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 14, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 14, 2026
 
 ### Don't let infrastructure slow down your agent build
 
 Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
 
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
 
-### Giving defenders the advantage in the AI transition
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
-
-### Unhobbling agent harnesses
-
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
-
-Claude Platform Claude Code
-
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -215,4 +221,4 @@ Claude Platform Claude Code
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

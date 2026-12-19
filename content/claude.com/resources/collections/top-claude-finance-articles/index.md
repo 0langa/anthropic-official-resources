@@ -24,7 +24,7 @@ Claude apps](https://claude.com/resources/articles/how-anthropics-finance-team-u
 
 T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
 
-Claude apps Claude Code 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Webinar On demand
+Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Webinar On demand
 
 ### Claude for Financial Services: Putting agents to work
 

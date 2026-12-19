@@ -1,10 +1,10 @@
-# Claude Sonnet 4.6 is leaving the model selector and model list
+# Claude Sonnet 4.6 was removed from the model selector and model list
 
-We removed Claude Sonnet 4.6 from the model selector in Claude, and we're removing it from the model list in Claude Code, for some plans. We recommend Claude Sonnet 5.5 as a replacement. This article explains what’s changing and when, where Sonnet 4.6 stays available, and what happens to your existing chats and Claude Code sessions.
+We removed Claude Sonnet 4.6 from the model selector in Claude and the model list in Claude Code for some plans. We recommend Claude Sonnet 5.5 as a replacement. This article explains what changed and when, where Sonnet 4.6 is still available, and what happened to your existing chats and Claude Code sessions.
 
-Sonnet 4.6 was removed from the model selector in chat and Claude Cowork on the Free, Pro, Max, and Ultra plans, including in Claude Desktop and Claude Mobile. It will also be removed from the model list in Claude Code on the Pro, Max, and Ultra plans.
+Sonnet 4.6 was removed from the model selector in chat and Claude Cowork on the Free, Pro, Max, and Ultra plans, including in Claude Desktop and Claude Mobile. It was also removed from the model list in Claude Code on the Pro, Max, and Ultra plans.
 
-## What’s changing and when
+## What changed and when
 
 ### In Claude
 
@@ -12,11 +12,11 @@ As of December 8, 2026, you can no longer select Sonnet 4.6 in the model selecto
 
 ### In Claude Code
 
-Until December 17, 2026, you can still select Sonnet 4.6 in the model list in Claude Code. Starting December 17, Sonnet 4.6 no longer appears in the model list.
+As of December 17, 2026, you can no longer select Sonnet 4.6 in the model list in Claude Code.
 
-## Where Sonnet 4.6 stays available
+## Where Sonnet 4.6 is still available
 
-This change doesn’t affect Sonnet 4.6 in:
+This change didn't affect Sonnet 4.6 in:
 
 - Team and Enterprise plans, including Claude Code
 
@@ -28,11 +28,11 @@ Your Sonnet 4.6 chats are still in your account, and nothing was deleted. As of 
 
 To keep a copy of your chats, you can export your data at any time. Learn more about **[exporting your Claude data](https://support.claude.com/en/articles/9450526)**.
 
-## What happens in Claude Code
+## What happened in Claude Code
 
-Starting December 17, 2026, Sonnet 4.6 no longer appears in the Claude Code model list on the Pro, Max, and Ultra plans.
+As of December 17, 2026, Sonnet 4.6 no longer appears in the Claude Code model list on the Pro, Max, and Ultra plans.
 
-Sessions you started on Sonnet 4.6 may not switch automatically. Use `/model`  to switch to Sonnet 5.5.
+Sessions you started on Sonnet 4.6 may not have switched automatically. Use `/model`  to switch to Sonnet 5.5.
 
 ## Switch models
 

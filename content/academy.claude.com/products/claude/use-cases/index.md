@@ -4,7 +4,7 @@
 
 RoleAll
 
-68 use cases
+69 use cases
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-jiiwmich.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kfwebxwg.png)
 

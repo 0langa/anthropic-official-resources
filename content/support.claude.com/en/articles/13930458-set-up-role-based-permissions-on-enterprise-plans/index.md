@@ -116,7 +116,15 @@ The **Permissions** tab lists each admin area: Identity & Access, Billing, Analy
 
 - **No access:** The member doesn't see this area in their organization settings.
 
-- **Can view:** View grants read-only access. The member sees the same pages and settings as someone who can manage that area, but every control is disabled or shown as read-only. Use this permission level for compliance reviewers, finance auditors, security teams, or anyone who needs to see the configuration without changing it. Analytics is an exception: It has no "Can manage" level, and "Can view" isn't read-only. Where surveys are available, the member can create, close, and delete surveys, and export responses with each respondent's email. Where smart reports are turned on, the member can also create, share, and delete them.
+- **Can view:** View grants read-only access. The member sees the same pages and settings as someone who can manage that area, but every control is disabled or shown as read-only. Use this permission level for compliance reviewers, finance auditors, security teams, or anyone who needs to see the configuration without changing it.
+
+  - Analytics is an exception: It has no "Can manage" level, and "Can view" isn't read-only.
+
+  - Where surveys are available, the member can create, close, and delete surveys, and export responses with each respondent's email.
+
+  - Where smart reports are turned on, the member can also create, share, and delete them.
+
+  - Where Smart Reports MCP (beta) is turned on, the member can also ask Claude about usage and spend across the whole organization and, if an owner allows it, about individual sessions. To break down answers by group, the role also needs permission to view Identity & Access.
 
 - **Can manage:** Manage grants full read and write access to the area and includes view access.
 

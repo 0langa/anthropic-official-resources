@@ -2,7 +2,7 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Perspectives
 
@@ -15,6 +15,12 @@ Ideas and points of view on where AI is headed, from builders and leaders thinki
 Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
+
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
 
 [Video 9 min watch
 
@@ -40,16 +46,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -62,9 +58,15 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 10 of 69 resources
+Showing 11 of 70 resources
 
-[Article Oct 15, 2025
+[Webinar On demand
+
+### Scaling AI Agent Development at Netflix: Production Insights with Claude Sonnet 4.5
+
+Join Netflix engineering leaders and Anthropic's Applied AI team for an exclusive deep dive into how Netflix scales AI-powered…
+
+Claude Platform](https://claude.com/resources/webinars/scaling-ai-agent-development-at-netflix)[Article Oct 15, 2025
 
 ### How to scale agentic coding across your engineering organization
 
@@ -76,7 +78,7 @@ Claude Code](https://claude.com/resources/articles/scaling-agentic-coding)[Webin
 
 Join Anthropic and British Columbia Investment Management Corporation (BCI) for a deep dive into how AI tools like Claude’s…
 
-Claude apps MCP](https://claude.com/resources/webinars/bci-claude-financial-analysis)[Article Oct 1, 2025
+Claude apps 1 more: MCPMCP](https://claude.com/resources/webinars/bci-claude-financial-analysis)[Article Oct 1, 2025
 
 ### How enterprises are driving AI transformation with Claude
 
@@ -124,6 +126,6 @@ Join us for a technical deep dive into AI agents with leaders from Anthropic and
 
 Claude Platform](https://claude.com/resources/webinars/ai-agents-in-enterprise)
 
-Showing 10 of 69 resources
+Showing 11 of 70 resources
 
 [View previous](https://claude.com/resources/perspectives?page=5)

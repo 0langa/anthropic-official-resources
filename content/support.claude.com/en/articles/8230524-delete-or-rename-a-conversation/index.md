@@ -44,15 +44,15 @@ These steps apply to Claude for iOS, listed on the App Store as Claude by Anthro
 
 4. If deleting, tap "Delete" again in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599501318/75c28edc693efbe8befd21e4da64/d18a921a-df4b-4788-833c-12c966a32527?expires=1797439500&amp;signature=a101b9a4654c3d765c9e11c3a03877792ee22542f712fece427334ad9ecb6eb8&amp;req=diUuH8x%2BnIJeUfMW1HO4zSc12Klei2mu1DBI29QsIlGXREp%2FzuOLIcLdONVh%0ABMMfnaZ0pkMrnlU6yng%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599501318/75c28edc693efbe8befd21e4da64/d18a921a-df4b-4788-833c-12c966a32527?expires=1797746400&amp;signature=b94381733e23e68ef9b25d2368fb00661d4d69e74bdb6c8d1c8038858657cc14&amp;req=diUuH8x%2BnIJeUfMW3nq%2Bgcnum%2FlTDHm%2BoRWqhleo9aD3Uan8AZL0r%2B5PFlu0%0AE%2F3Fb5Pib1c9Q8JGX320mxhAk3w%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493852/2e58b92d18f307bb79ae30650f26/1bbe52f3-202b-4d5d-9f9a-eeda4d6952c3?expires=1797439500&amp;signature=0079bf685a2b2a2a096bc670b47f023c71fb004f1c3614f6eda8f3207f1cbce2&amp;req=diUuH813nolaW%2FMW1HO4zTjXM%2BCILcngj7blKEDtUI0CWgRpSoOTq16F5qvL%0A81vrtU%2BFgPM%2BokQ9Co0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493852/2e58b92d18f307bb79ae30650f26/1bbe52f3-202b-4d5d-9f9a-eeda4d6952c3?expires=1797746400&amp;signature=46f1f5b2dbd558c4c869b5e07ae8f6da08fd4bbfa07eaece716656fa3aaab8df&amp;req=diUuH813nolaW%2FMW3nq%2BgSNa%2FzQr2VuRT7beWkerT3FOitUxXAAJOv497jU1%0A6k4t5xyAy0fIdekq4tSjoUzqt74%3D%0A)
 
 You can also delete the conversation you have open: tap the "⋯" button in the top right corner, tap "Delete," then confirm.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493848/997184c386d0e6fb0bd2d7c1f2b6/5d2bc394-25fc-4814-8c2a-2f54d004f83f?expires=1797439500&amp;signature=c4278bf18a83831909dfe47dd8c6e3981ab6891c7ea124f357df7a914a19d3da&amp;req=diUuH813nolbUfMW1HO4zVCIq53LyNVDzQl%2BKgU984wd%2BeHStXv2afWe8ORi%0AgdDwkI%2FALI1O%2F1Ig3tQ%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493848/997184c386d0e6fb0bd2d7c1f2b6/5d2bc394-25fc-4814-8c2a-2f54d004f83f?expires=1797746400&amp;signature=3f2e7b2b6abe16e62487d6b6959f63b430a9e4dad3f1d53fbbfc6c2fbb467f05&amp;req=diUuH813nolbUfMW3nq%2BgbvcA5qjtWTwQ7gbzV4hhFd17F2IGrD6fg69T4%2Bl%0A1rn%2BprydIWZGyRE%2BlsX51NmH0Sg%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493856/799041da9fa918e90068c5ebf5bd/2e8d5cee-c45a-41d7-a14b-486e50a37f88?expires=1797439500&amp;signature=5e04c35848e7c4da9f18bba4a7c97c9baafe89cfb537318925bcedc0fec5aa8f&amp;req=diUuH813nolaX%2FMW1HO4zVCl4Q%2F20mxIEDIU8RT6jk3XRpQxrHLFbLJyse%2FV%0AS1cFWk9FB5cKeLmDp%2Fo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493856/799041da9fa918e90068c5ebf5bd/2e8d5cee-c45a-41d7-a14b-486e50a37f88?expires=1797746400&amp;signature=484b06441b25cd0c6c3fc91e5ec4b1d30fdea24b7799322a8ef258821b068d8c&amp;req=diUuH813nolaX%2FMW3nq%2Bgd5mh3Cuip3sHkqkmGIZWnE7asly1cK81yEpzaDk%0APndudxDJyIVrP1zyYtKtJKKC45U%3D%0A)
 
 ## Delete or rename a conversation on Claude for Android
 
@@ -66,9 +66,9 @@ These steps apply to the Claude for Android, listed on Google Play as Claude by 
 
 3. If deleting, tap "Delete" again in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493850/a64e6561222d535f2f5bd03e71f0/5de429c2-d8ed-4e8a-89e8-a13ccaa49767?expires=1797439500&amp;signature=770c5a85590de274acce0123920c0c7118da709d2806b7663bf6fd3bf9a31f04&amp;req=diUuH813nolaWfMW1HO4zVTddtUowVlwrqtc0YNNUtLdTAtdAGDJHZqNdFR0%0A4yB2yu3w2hN9ULQlG9M%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493850/a64e6561222d535f2f5bd03e71f0/5de429c2-d8ed-4e8a-89e8-a13ccaa49767?expires=1797746400&amp;signature=d93e7fdf5f342ebad927affc1a2958faf37e3242b379de56dca5621fb3acccc4&amp;req=diUuH813nolaWfMW3nq%2BgSg0pZECVOMDqtbcwz%2FLdr5Vh7k3%2F2ciSAHA6ec%2F%0As7vwnaoYRghZ3YmeTSkYqt2GTYE%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493851/f21b39c60e88050d4b0745325f0d/0a8c0d08-dc53-4ef1-8d9f-2b995242c1f9?expires=1797439500&amp;signature=76d742aaef470b8e6d8cc685b3687bb5a7ab35dea35a65bb8ded04aab5c4c7d9&amp;req=diUuH813nolaWPMW1HO4zUYvwlIPoTdZ%2FjekULCQNzUms2NaEJMGw7sVGQ16%0A7tdwedTa7frqwppkdh0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493851/f21b39c60e88050d4b0745325f0d/0a8c0d08-dc53-4ef1-8d9f-2b995242c1f9?expires=1797746400&amp;signature=9b7f94a32e3a8a9d2691e88f20c7a3c24c53aa7cfc71e307fe3fa46794cd1b75&amp;req=diUuH813nolaWPMW3nq%2BgYwnzNiSvbptfO76TR1xIAowlUTrY9UHSbz%2F7rZv%0AUDG%2Fdit9iYAZw3xF8SEAmHo98Vo%3D%0A)
 
 **To delete multiple conversations at once:**
 
@@ -80,7 +80,7 @@ These steps apply to the Claude for Android, listed on Google Play as Claude by 
 
 ## What happens when you delete a conversation
 
-When you delete a conversation, it's removed from your conversation history immediately and deleted from our back-end systems within 30 days. Other data associated with your account, like your projects and account information, is kept until you delete it or delete your account.
+When you delete a conversation, it's removed from your conversation history immediately and deleted from our back-end systems within 30 days. Other data associated with your account, like your projects and account information, is kept until you delete it or delete your account. Claude Duet has its own way to delete data. Learn more about **[deleting your Claude Duet data](https://support.claude.com/en/articles/17631495#h_74900eacac)**.
 
 Learn more about **[how Anthropic deletes your data](https://privacy.claude.com/en/articles/7996878-can-you-delete-data-sent-via-claude)**.
 

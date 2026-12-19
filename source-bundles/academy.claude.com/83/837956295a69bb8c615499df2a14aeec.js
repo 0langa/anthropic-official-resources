@@ -1,0 +1,14 @@
+import{n as e,r as t}from"../../../../../react-dijh7vs2.js";var n=t();function r(t){let r={a:"a",h2:"h2",li:"li",ol:"ol",p:"p",...e(),...t.components},{Blank:i,GenericPrompt:o,ResourceWidget:s}=r;return i||a("Blank",!0),o||a("GenericPrompt",!0),s||a("ResourceWidget",!0),(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(r.p,{children:["The ways scientists use AI cluster around a few kinds of work. In ",(0,n.jsx)(r.a,{href:"https://www.anthropic.com/research/how-researchers-use-claude",children:"Anthropic’s report on how researchers use Claude"}),", four of them make up about 80% of research sessions on Claude: coming up with ideas, gathering data, analyzing data, and writing."]}),`
+`,(0,n.jsx)(r.p,{children:"Within each one, AI does some things and the scientist still does others. The work passes back and forth."}),`
+`,(0,n.jsx)(r.h2,{id:"how-scientists-collaborate-with-ai-across-four-types-of-work",children:"How scientists collaborate with AI across four types of work"}),`
+`,(0,n.jsx)(s,{name:"KindsOfWork",title:"Four kinds of work, and who does what"}),`
+`,(0,n.jsx)(r.h2,{id:"try-it-in-claude",children:"Try it in Claude"}),`
+`,(0,n.jsxs)(r.ol,{children:[`
+`,(0,n.jsxs)(r.li,{children:["Open ",(0,n.jsx)(r.a,{href:"https://claude.ai",children:"claude.ai"})," and start a new chat. Ask Claude to show you the same four uses in your own field."]}),`
+`]}),`
+`,(0,n.jsxs)(o,{children:[(0,n.jsxs)(r.p,{children:["My field is ",(0,n.jsx)(i,{id:"your-field",children:"[your field]"}),". I am thinking about using AI for four types of work: coming up with ideas, gathering data, analyzing data, and writing."]}),(0,n.jsx)(r.p,{children:"For each one, pick a real task from my field. Here in this chat, make me a simple but granular diagram of the workflow. Suggest who does each step: me, or the AI, and label the step with what is getting done."})]}),`
+`,(0,n.jsxs)(r.ol,{start:"2",children:[`
+`,(0,n.jsx)(r.li,{children:"Look at who does what. Find one turn that Claude gave to AI that you would keep for yourself, and one turn it gave to you that you would be happy to hand over. There is no right answer."}),`
+`]}),`
+`,(0,n.jsx)(r.h2,{id:"key-takeaway",children:"Key takeaway"}),`
+`,(0,n.jsx)(r.p,{children:"Scientists use AI for a few kinds of work: ideas, data gathering, analysis and writing. In each one, AI does some of the work and you still do some. You decide which is which."})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}function a(e,t){throw Error("Expected "+(t?"component":"object")+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}i.uses=["Blank","GenericPrompt","ResourceWidget"];export{i as default};

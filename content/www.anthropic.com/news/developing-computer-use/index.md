@@ -18,11 +18,11 @@ Topics
 
 Related articles
 
-- Models
+- Safeguards
 
-  Jun 30, 2026
+  Dec 18, 2026
 
-  [Introducing Claude Sonnet 5](https://www.anthropic.com/news/claude-sonnet-5)
+  [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 [View more](https://www.anthropic.com/search?topic=computer-use)
 

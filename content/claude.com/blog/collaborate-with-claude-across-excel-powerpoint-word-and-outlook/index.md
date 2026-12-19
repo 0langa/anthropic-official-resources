@@ -8,7 +8,7 @@ One conversation that carries context across all four apps
 - Reading time 4 min
 - ShareCopy link
 
-Starting today, [Claude for Excel, PowerPoint, and Word](https://claude.com/claude-for-microsoft-365) are generally available, and Claude for Outlook is now in public beta for all paid plans. As Claude moves between tasks in your Microsoft apps, it keeps the full context of your conversation.
+Starting today, [Claude for Excel, PowerPoint, and Word](https://claude.com/claude-for-microsoft-365) are generally available, and Claude for Outlook is now available for all paid plans. As Claude moves between tasks in your Microsoft apps, it keeps the full context of your conversation.
 
 ‍
 
@@ -30,7 +30,7 @@ Open an attachment in Word or Excel and Claude already knows what the sender ask
 
 ## **Deploying Claude for Microsoft 365 across your organization**
 
-Claude for Excel, PowerPoint, and Word are now generally available, with the controls IT admins and organizations need. One AppSource listing covers Excel, PowerPoint, and Word, and a separate listing adds Outlook in beta. Admins can deploy both from the Microsoft admin center.
+Claude for Excel, PowerPoint, and Word are now generally available, with the controls IT admins and organizations need. One AppSource listing covers Excel, PowerPoint, and Word, and a separate listing adds Outlook. Admins can deploy both from the Microsoft admin center.
 
 Enterprise admins can configure [OpenTelemetry](https://support.claude.com/en/articles/14447276-configure-a-custom-opentelemetry-collector-for-office-agents) to stream prompts, tool calls, and document references to their own collector, so [security teams see exactly what Claude does](https://claude.com/resources/articles/claude-enterprise-security-updates) across every app. The [Analytics API](https://support.claude.com/en/articles/13703965-claude-enterprise-analytics-api-reference-guide) breaks out activity per user, per app, per day.
 
@@ -110,13 +110,35 @@ Atte Lahtiranta, Head of Core Engineering
 
 ## **Getting started**
 
-All Mac and Windows users on paid plans can access [Claude for Microsoft 365.](https://claude.com/claude-for-microsoft-365) [Claude for Outlook](https://claude.com/claude-for-microsoft-365) is available in beta on all paid plans. Admins can deploy these add-ins from Microsoft AppSource through the Microsoft admin center.
+All Mac and Windows users on paid plans can access [Claude for Microsoft 365.](https://claude.com/claude-for-microsoft-365) [Claude for Outlook](https://claude.com/claude-for-microsoft-365) is available on all paid plans. Admins can deploy these add-ins from Microsoft AppSource through the Microsoft admin center.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Dec 15, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
+
+### Let users sign up and connect to your plugin with their Claude account
+
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
+
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
+
+### Advancing Claude for Microsoft 365
+
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
 
 ### Making Claude Science easier to use and share
 
@@ -128,17 +150,9 @@ Claude Science](https://claude.com/resources/articles/claude-science-easier-to-u
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
-### Introducing a model router for Claude Enterprise
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
-
-### Make your own phone widgets with Claude
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -148,4 +162,4 @@ Claude apps](https://claude.com/resources/articles/make-widgets)
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

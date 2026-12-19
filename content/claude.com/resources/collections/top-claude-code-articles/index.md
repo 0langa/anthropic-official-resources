@@ -10,7 +10,25 @@ How do you review code at the volume agents produce it? The Claude Code team sha
 
 [Read more (opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)
 
-[Article May 14, 2026
+[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article May 14, 2026
 
 ### How Claude Code works in large codebases: Best practices and where to start
 
@@ -47,7 +65,7 @@ Claude Code](https://claude.com/resources/articles/ai-code-migration)[Article Au
 How to transform your software development lifecycle with AI—stage by stage.
 ‍
 
-Claude Enterprise Claude Code 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Article Jul 24, 2025
+Claude Enterprise 2 more: Claude Code and Claude TagClaude CodeClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Article Jul 24, 2025
 
 ### How Anthropic teams use Claude Code
 

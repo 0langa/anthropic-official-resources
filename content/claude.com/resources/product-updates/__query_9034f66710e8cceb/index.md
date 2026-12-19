@@ -2,25 +2,11 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
 
 # Product updates
 
 The latest news about Claude, including new products, features, and updates.
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Meet Claude Duet: Your Proactive Agent for Work
-
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
-
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 [Webinar Upcoming | Multiple dates
 
@@ -28,35 +14,68 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 15, 2026
-
-### Making Claude Science easier to use and share
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
-
-[Article Dec 15, 2026
-
-### Bringing Salesforce into Claude
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
-
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
-
-[Webinar Upcoming | Dec 17, 2026
+[Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+[Webinar On demand
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
+[Webinar Upcoming | Multiple dates
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 190 resources
+Showing 12 of 194 resources
 
-[Article Nov 17, 2026
+[Article Nov 24, 2026
+
+### Turn artifacts into Mac and Windows apps
+
+Open the artifacts you use every day like any other app, and let them do more on your computer
+
+Claude apps](https://claude.com/resources/articles/install-as-app)[Article Nov 24, 2026
+
+### MCP servers can now ship skills, run tasks, and more with Claude
+
+Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)[Article Nov 23, 2026
+
+### Zero data retention with Enterprise Frontier Safeguards is now in beta
+
+Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)[Video 4 min watch
+
+### Five brand new ways to use Claude at work
+
+Claude's family of tools helps teams work at the speed of thought.
+Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
+
+(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)[Article Nov 17, 2026
 
 ### Linked billing on the Claude Platform
 
@@ -66,7 +85,7 @@ Claude Platform](https://claude.com/resources/articles/linked-billing-on-claude-
 
 Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.
 
-Claude Platform Claude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)[Article Nov 12, 2026
+Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)[Article Nov 12, 2026
 
 ### Introducing Claude for Manufacturing
 
@@ -80,7 +99,7 @@ Add Claude to your video call and get the work started while you talk](https://c
 
 Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.
 
-Claude apps MCP](https://claude.com/resources/articles/interactive-connectors-full-tool)[Article Nov 10, 2026
+Claude apps 1 more: MCPMCP](https://claude.com/resources/articles/interactive-connectors-full-tool)[Article Nov 10, 2026
 
 ### More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors
 
@@ -98,24 +117,8 @@ Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)[Arti
 
 Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.
 
-Claude apps Claude Code 1 more: Claude PlatformClaude Platform
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-(opens in new tab)](https://www.anthropic.com/claude-fable-and-mythos-5-2)[Article Nov 5, 2026
-
-### Introducing Personal Finance in Claude
-
-Ask Claude about your money and get straight answers from the accounts you connect.](https://claude.com/resources/articles/introducing-personal-finance-in-claude)[Article Nov 5, 2026
-
-### More visibility and control over Claude Enterprise for security teams
-
-Claude Enterprise Claude apps](https://claude.com/resources/articles/claude-enterprise-security-updates)[Article Nov 4, 2026
-
-### New agents and products for security, productivity, and creative work on Claude Marketplace](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace)[Article Nov 2, 2026
-
-### Make long-running agents faster with message threads
-
-New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.
-
-Claude Platform](https://claude.com/resources/articles/message-threads)
+(opens in new tab)](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
 [View more](https://claude.com/resources/product-updates?page=4)[View previous](https://claude.com/resources/product-updates?page=2)

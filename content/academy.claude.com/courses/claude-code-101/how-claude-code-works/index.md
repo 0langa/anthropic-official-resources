@@ -35,7 +35,7 @@ Throughout this loop, you can add context, interrupt, or steer the model to help
 
 ## Context[](https://academy.claude.com/courses/claude-code-101/how-claude-code-works)
 
-Claude has a **context window** that determines how much of your conversation, file contents, command outputs, and more it can store and reference. Once you reach that limit, Claude Code compacts your conversation — automatically determining what it can remove or summarize to bring the context window back down to a usable size.
+Claude has a **context window** that determines how much of your conversation, file contents, command outputs, and more it can store and reference. Before you reach that limit, Claude Code compacts your conversation — automatically determining what it can remove or summarize to bring the context window back down to a usable size.
 
 ## Tools[](https://academy.claude.com/courses/claude-code-101/how-claude-code-works)
 
@@ -67,13 +67,13 @@ Was this helpful?
 
 # How Claude Code works
 
-Correction: The video says every shell command asks for permission. Some don't. The words in brackets, at 1:54 and 2:04, correct what the video says.
+Correction: The video says every shell command asks for permission. Some don't. The video also says compaction starts once the context window is full. It starts before then. The words in brackets, at 1:12, 1:54 and 2:04, correct what the video says.
 
 We know that Claude Code is different from usual chat applications, but how does it work? Claude Code is best explained through the agentic loop.
 
 You enter a prompt into Claude Code. Claude Code will then gather context required to complete your prompt. It does so by interacting with the model which will return text or a tool call that Claude Code can execute. Then it takes action. For example, editing a file or running a command. Finally, it verifies those results and determines if they achieve what your prompt set out to do in the first place. If they do, then Claude finishes and waits for the next prompt. And if they don't, Claude goes back and runs the loop again until the results are complete and verifiable. Throughout this loop, you're able to add context, interrupt it, or steer the model to help guide it towards your end goal.
 
-Claude has a context window, which determines how much of your conversation, file contents, command outputs, and more, it can store and look back on. Once you reach that limit, Claude Code compacts your conversation, which automatically determines what it can take out of the context window and what it can summarize in order to bring the context window back down.
+Claude has a context window, which determines how much of your conversation, file contents, command outputs, and more, it can store and look back on. [Before] you reach that limit, Claude Code compacts your conversation, which automatically determines what it can take out of the context window and what it can summarize in order to bring the context window back down.
 
 Tools are the backbone of how agents work. Currently, most AI assistants are simply input text and output text. Nothing in between. Tools let Claude Code and other agents determine when to execute code to get closer to a task. This could be Read File Tool or Search Web Tool, for example. Claude Code uses semantic searching to determine when to call a tool and get the output of it.
 

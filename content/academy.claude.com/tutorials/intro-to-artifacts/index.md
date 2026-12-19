@@ -38,9 +38,9 @@ Not everything Claude makes beside the chat is an artifact. Claude can also buil
 
 You can specify which kind you want, or describe the work and Claude picks what fits the task. When your work fits none of those kinds, like a quiz or a planner, Claude builds a custom artifact for it. If Claude makes the wrong one, say which you wanted, for instance *"make this a Claude Slides deck"* or *"give me this as a file for PowerPoint."*
 
-Explorer: seven kinds of artifact, from Claude Docs to a custom artifact. Each comes with what it is, a request to try, and a sample open in Claude.
+Explorer: pick among seven artifact kinds, such as Docs, Slides, Design, Sheets, Data, and Motion, to see what each looks like, what it's for, and sample wording for asking Claude to build one.
 
-DocsSlidesDesignSheetsBetaDataMotionBetaCustom
+DocsSlidesDesignSheetsDataMotionCustom
 
 **Claude Docs:** a document that you, your teammates, and Claude all write in at the same time.
 
@@ -473,9 +473,9 @@ When the work has to leave Claude, export a file in the format the destination n
 
 ### What your plan includes[](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts)
 
-- **Every plan, including Free:** you can ask for an artifact and make Claude Docs, Slides, and Design.
-- **Paid plans (Pro, Max, Ultra, Team, Enterprise):** Claude Sheets (in beta) for spreadsheets, Claude Whiteboards (in beta) for shared boards, Claude Data for dashboards, saving entries in an artifact, and connecting an artifact to your tools.
-- **Team and Enterprise:** Claude Motion (in beta). An owner of your organization decides [which kinds you can use(opens in new tab)](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans) and whether you can share outside it.
+- **Every plan, including Free:** you can ask for an artifact and make Claude Docs, Slides, Design, Sheets, and Whiteboards.
+- **Paid plans (Pro, Max, Ultra, Team, Enterprise):** sharing a whiteboard, Claude Data for dashboards, saving entries in an artifact, and connecting an artifact to your tools.
+- **Team and Enterprise:** Claude Motion. An owner of your organization decides [which kinds you can use(opens in new tab)](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans) and whether you can share outside it.
 
 For the details on each plan, see [What are artifacts and how do I use them(opens in new tab)](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) in the Help Center.
 
@@ -1155,7 +1155,6 @@ FriT
 
 
 ## Sheets
-Beta
 
 Hiring budgetMDShare
 
@@ -1772,7 +1771,6 @@ FriT
 
 
 ## Motion
-Beta
 
 Q3 churn, animatedShare
 

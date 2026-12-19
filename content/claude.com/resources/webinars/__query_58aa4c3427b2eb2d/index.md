@@ -2,13 +2,19 @@
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Unsubscribe at any time.
+By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.
+
+## [RSS feed](https://claude.com/resources/webinars/rss.xml)
+
+Get new webinars in your feed reader.
+
+Copy feed link
 
 # Webinars
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -16,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -44,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -59,6 +65,46 @@ Advanced filters
 Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Production-Grade Agents on Claude Sonnet 5: Live with Zed and ClickHouse
+
+Join Neel at Zed, and Ryadh at ClickHouse, alongside Musa, a member of Anthropic's Technical Staff, for an inside look at how…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)[Webinar On demand
+
+### Cowork for Nonprofits
+
+Cowork is Claude you can hand off work to, not just chat with: you describe what you need, point it at the source material, and…
+
+Claude for Nonprofits 1 more: Claude CoworkClaude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)[Webinar On demand
+
+### How Anthropic works with Claude Tag in Slack
+
+Anthropic has run on @Claude in Slack for the past year. It now opens roughly 65% of our pull requests and sits in channels…
+
+Claude Tag
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/529a2144-e333-47a2-8a9e-d10693853ba6)[Webinar On demand
+
+### Claude Code: Foundations
+
+New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c435c2ff-014c-4868-a7c9-51300bdb0d14)[Webinar On demand
+
+### Cooking with Claude: Building an SRE Incident Response Agent
+
+Join Gagan Bhat from Anthropic's Applied AI team for a live session on how to build an SRE incident response agent with Claude…
+
+Claude Managed Agents
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)[Webinar On demand
 
 ### Claude on Google Cloud: Monitoring and Securing Agents at Scale
 
@@ -88,7 +134,7 @@ Claude Cowork
 
 Join Anthropic’s Product team to learn about recent launches to help you secure and govern Claude across your organization. In…
 
-Claude Enterprise Claude Platform
+Claude Enterprise 1 more: Claude PlatformClaude Platform
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d81d3156-fa4d-4449-8075-058399dd543e)[Webinar On demand
 
@@ -114,47 +160,7 @@ Watch Claude take on the finance work that eats up your close and your quarter. 
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)[Webinar On demand
-
-### Claude Security: Putting Claude to Work for Defenders
-
-The metric that matters for security teams today is time from scan to shipped fix. Claude Security is built around closing that…
-
-Claude Security Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/7719518b-b40a-4d50-9935-b8cc87ac477c)[Webinar On demand
-
-### How Anthropic’s sales team run their week with Cowork
-
-Two members of Anthropic's sales team, Travis Bryant, Head of US Mid-Market GTM, and Brittney Tong, Growth Account Executive,…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8928734f-e18b-4d7e-82af-a58cf01a288e)[Webinar On demand
-
-### Claude Code for State and Local Governments
-
-A live, demo-first session on how SLED IT and digital services teams are using Claude Code to understand and safely change…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/026eae32-e421-4721-86c6-5dc4e8615436)[Webinar On demand
-
-### How legal teams put Claude to work
-
-Over the last few months, in-house legal teams and firms have put Claude Cowork to work on the documents that eat the week —…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a3112c1-9653-4d0c-96cd-04a27879708a)[Webinar On demand
-
-### How Warp builds self improving agents on Claude
-
-Most teams deploy an agent, watch it work, and move on. Warp built something different: agents that study how your team corrects…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63497838-a5c5-4daa-897b-f646174d573e)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)
 
 [View more](https://claude.com/resources/webinars?page=7)[View previous](https://claude.com/resources/webinars?page=5)
 

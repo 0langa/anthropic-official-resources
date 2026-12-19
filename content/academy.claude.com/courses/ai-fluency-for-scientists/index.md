@@ -1,101 +1,83 @@
+[All courses](https://academy.claude.com/courses)
+
 # AI Fluency for Scientists (beta)
 
-A structured program that teaches you how to approach your work in an AI-fluent way.
+Put AI to work on your research a few minutes a day, while the thinking and the decisions stay yours.
 
-40 lessons3 hrNo completion badge
+Free course40 lessons · 3 hrNo completion badge
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-daily-reminder)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-scientists)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-o07wukcy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jtivm6ws.png)
+[![](https://academy.claude.com/assets/v1/hero-jajfxrer.png)Lesson 1 · Set a daily reminder2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-daily-reminder)
 
-40 lessonsAI Fluency for Scientists (beta)
+## What you’ll be able to do
 
-What you’ll learnBy the end of this course, you’ll be able to
+[01Set up Claude for your researchDecide what data to share, give context, and ask for answers you can check.Lessons 1–14Start at lesson 1](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-daily-reminder)[02Build good habits with AIDivide the work, give feedback on drafts, and find out what to disclose.Lessons 15–22Start at lesson 15](https://academy.claude.com/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft)[03Hand off a whole workflowMake and test a skill, then build an agent that reports on your field each week.Lessons 23–30Start at lesson 23](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-a-skill-is)[04Test how far AI can goTry more ambitious tasks, and build a benchmark from your own work.Lessons 31–40Start at lesson 31](https://academy.claude.com/courses/ai-fluency-for-scientists/find-the-limit)
 
-- Get help analyzing sensitive data without sharing the data
-- Ask for answers you can check, with the code, assumptions and sources shown
-- Hand off a whole workflow, and test whether you can trust the result
+LessonsLessonsAbout this courseAbout this course
+
+## Lessons
+
+Go in order, or jump to the one you need.
+
+### Lay the groundwork
+
+[![](https://academy.claude.com/assets/v1/set-a-daily-reminder-o0i26pvc.png)Set a daily reminderLesson 1 · Practice · 2 minStart](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-daily-reminder)[![](https://academy.claude.com/assets/v1/see-how-scientists-use-ai-futbwzqh.png)See how scientists are using AILesson 2 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/see-how-scientists-use-ai)[![](https://academy.claude.com/assets/v1/come-up-with-use-cases-enr63yro.png)Come up with starting use cases for AILesson 3 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/come-up-with-use-cases)[![](https://academy.claude.com/assets/v1/read-the-privacy-policy-hevamczg.png)Read your AI tool’s privacy policyLesson 4 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/read-the-privacy-policy)[![](https://academy.claude.com/assets/v1/decide-what-data-to-share-hkk4nilv.png)Decide what data you can share with AILesson 5 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-what-data-to-share)[![](https://academy.claude.com/assets/v1/check-life-sciences-verification-kxs9xq6h.png)Check whether your team can get verified for life sciences workLesson 6 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/check-life-sciences-verification)
+
+### Give AI the context and goals it needs
+
+[![](https://academy.claude.com/assets/v1/give-the-right-context-i6udjpgz.png)Give the AI the right contextLesson 7 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/give-the-right-context)[![](https://academy.claude.com/assets/v1/set-a-clear-goal-lmv5i4vq.png)Set a clear goal for you and for the AILesson 8 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-clear-goal)[![](https://academy.claude.com/assets/v1/ask-for-answers-you-can-validate-cac8rb6n.png)Change how you ask questions to get answers you can validateLesson 9 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate)[![](https://academy.claude.com/assets/v1/give-claude-persistent-context-c6oi1ys6.png)Give Claude persistent contextLesson 10 · Practice · 7 min](https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-persistent-context)[![](https://academy.claude.com/assets/v1/learn-how-memory-works-br1lx60x.png)Learn how Claude’s memory worksLesson 11 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-how-memory-works)[![](https://academy.claude.com/assets/v1/give-claude-a-space-to-work-mxvjk5oe.png)Give Claude a space to workLesson 12 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-a-space-to-work)[![](https://academy.claude.com/assets/v1/let-claude-interview-you-odxlpf5d.png)Let Claude interview youLesson 13 · Practice · 7 min](https://academy.claude.com/courses/ai-fluency-for-scientists/let-claude-interview-you)[![](https://academy.claude.com/assets/v1/what-other-scientists-use-ai-for-in2j2oeq.png)Learn from other scientists: what they use AI forLesson 14 · Read · 2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/what-other-scientists-use-ai-for)
+
+### Build good habits for working with AI
+
+[![](https://academy.claude.com/assets/v1/treat-the-first-output-as-a-draft-ng6dy01u.png)Treat the first output as a draftLesson 15 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft)[![](https://academy.claude.com/assets/v1/break-a-workflow-into-steps-f7ihs2q8.png)Break a workflow down into stepsLesson 16 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/break-a-workflow-into-steps)[![](https://academy.claude.com/assets/v1/decide-roles-for-you-and-the-ai-higu0paj.png)Decide roles for you and the AILesson 17 · Practice · 7 min](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai)[![](https://academy.claude.com/assets/v1/try-speaking-out-loud-fqjsy0c0.png)Try speaking out loudLesson 18 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/try-speaking-out-loud)[![](https://academy.claude.com/assets/v1/use-ai-to-model-decisions-n3jta5kp.png)Use AI to model decisions, not to decideLesson 19 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/use-ai-to-model-decisions)[![](https://academy.claude.com/assets/v1/write-with-ai-ffs56vf4.png)Write with AI, and stay accountable for what you sendLesson 20 · Practice · 7 min](https://academy.claude.com/courses/ai-fluency-for-scientists/write-with-ai)[![](https://academy.claude.com/assets/v1/find-out-what-to-disclose-ml7umady.png)Find out what you have to discloseLesson 21 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/find-out-what-to-disclose)[![](https://academy.claude.com/assets/v1/other-scientists-top-lessons-c32mg30o.png)Learn from other scientists: their top lessonsLesson 22 · Read · 2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/other-scientists-top-lessons)
+
+### Learn to work agentically
+
+[![](https://academy.claude.com/assets/v1/learn-what-a-skill-is-pcd0kumf.png)Learn what a skill isLesson 23 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-a-skill-is)[![](https://academy.claude.com/assets/v1/do-the-work-then-ask-for-the-skill-mpiz40bv.png)Do the work, then ask for the skillLesson 24 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill)[![](https://academy.claude.com/assets/v1/scope-a-skill-i6xgie0r.png)Scope a skill for your own workLesson 25 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/scope-a-skill)[![](https://academy.claude.com/assets/v1/test-your-skill-cur90756.png)Test your skill and make one improvementLesson 26 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/test-your-skill)[![](https://academy.claude.com/assets/v1/write-an-eval-for-your-skill-f5kwaewi.png)Write an eval for your skillLesson 27 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill)[![](https://academy.claude.com/assets/v1/give-claude-an-outcome-k3chlti3.png)Give Claude an outcome, not instructionsLesson 28 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-an-outcome)[![](https://academy.claude.com/assets/v1/learn-what-an-agent-is-gydnljs3.png)Learn what an agent isLesson 29 · Practice · 7 min](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-an-agent-is)[![](https://academy.claude.com/assets/v1/other-scientists-skills-and-agents-ldx47fc4.png)Learn from other scientists: their favorite skills and agentsLesson 30 · Read · 2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents)
+
+### Find the edge of Claude's evolving capabilities
+
+[![](https://academy.claude.com/assets/v1/find-the-limit-ifak4gbt.png)Find the limit: try something you expect to failLesson 31 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/find-the-limit)[![](https://academy.claude.com/assets/v1/think-more-ambitiously-os3w9orq.png)Think more ambitiously: level up your ideasLesson 32 · Practice · 2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/think-more-ambitiously)[![](https://academy.claude.com/assets/v1/push-visualization-jq95pjy2.png)Push the visualization capabilities: ask what it can show youLesson 33 · Practice · 5 min](https://academy.claude.com/courses/ai-fluency-for-scientists/push-visualization)[![](https://academy.claude.com/assets/v1/push-data-ltshw3ag.png)Push the data capabilities: bring your data togetherLesson 34 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/push-data)[![](https://academy.claude.com/assets/v1/how-other-scientists-push-the-limits-onssl5s9.png)Learn from other scientists: how they push the limitsLesson 35 · Read · 2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/how-other-scientists-push-the-limits)
+
+### Set benchmarks for the progress that matters to you
+
+[![](https://academy.claude.com/assets/v1/learn-what-a-benchmark-is-djg1tua4.png)Learn what a benchmark isLesson 36 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-a-benchmark-is)[![](https://academy.claude.com/assets/v1/build-a-small-benchmark-k1jkru6r.png)Build a small benchmark from your own workLesson 37 · Practice · 7 min](https://academy.claude.com/courses/ai-fluency-for-scientists/build-a-small-benchmark)[![](https://academy.claude.com/assets/v1/run-your-benchmark-twice-kserefyg.png)Run it twiceLesson 38 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/run-your-benchmark-twice)[![](https://academy.claude.com/assets/v1/decide-what-each-score-would-change-fza58hs2.png)Decide what each score would changeLesson 39 · Practice · 3 min](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-what-each-score-would-change)[![](https://academy.claude.com/assets/v1/benchmarks-other-scientists-built-jpva5q2a.png)Learn from other scientists: the benchmarks they builtLesson 40 · Read · 2 min](https://academy.claude.com/courses/ai-fluency-for-scientists/benchmarks-other-scientists-built)
+
+## About this course
 
 Each lesson takes 2 to 7 minutes, and most of them are hands-on exercises in Claude.
 
-## What you will build[](https://academy.claude.com/courses/ai-fluency-for-scientists)
+## What you will build
 
 - A workspace where Claude already knows your research, so you stop explaining it
 - An agent that finds the new papers in your field and reports to you every week
 - A five-task benchmark that shows whether a new model is better at your work
 
-## Who this course is for[](https://academy.claude.com/courses/ai-fluency-for-scientists)
+## Who this course is for
 
 Scientists who want to develop methods for accelerating their work with AI.
 
-## Inside the course
+## What you’ll learn
 
-### Lay the groundwork
+By the end of this course, you’ll be able to
 
-Before you give an AI your work, develop a plan for how you will collaborate with it and what data you feel comfortable sharing with it. By the end of this section you will have an understanding of different approaches for collaborating with AI, and rules for what you want to share.
+- Get help analyzing sensitive data without sharing the data
+- Ask for answers you can check, with the code, assumptions and sources shown
+- Hand off a whole workflow, and test whether you can trust the result
 
-- [Set a daily reminder](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-daily-reminder)
-- [See how scientists are using AI](https://academy.claude.com/courses/ai-fluency-for-scientists/see-how-scientists-use-ai)
-- [Come up with starting use cases for AI](https://academy.claude.com/courses/ai-fluency-for-scientists/come-up-with-use-cases)
-- [Read your AI tool’s privacy policy](https://academy.claude.com/courses/ai-fluency-for-scientists/read-the-privacy-policy)
-- [Decide what data you can share with AI](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-what-data-to-share)
-- [Check whether your team can get verified for life sciences work](https://academy.claude.com/courses/ai-fluency-for-scientists/check-life-sciences-verification)
+## Who this is for
 
-### Give AI the context and goals it needs
+Scientists who want to speed up their work with AI. Each lesson takes 2 to 7 minutes, and most are hands-on exercises in Claude.
 
-AIs tend to give generic answers unless they have context about your work. This section shows you what an AI needs to know to be helpful, and how to make that context persist between sessions. By the end of this section you will have an AI that already knows your research, your methods and your goals, plus five experiments to try with it.
+## Before you start
 
-- [Give the AI the right context](https://academy.claude.com/courses/ai-fluency-for-scientists/give-the-right-context)
-- [Set a clear goal for you and for the AI](https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-clear-goal)
-- [Change how you ask questions to get answers you can validate](https://academy.claude.com/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate)
-- [Give Claude persistent context](https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-persistent-context)
-- [Learn how Claude’s memory works](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-how-memory-works)
-- [Give Claude a space to work](https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-a-space-to-work)
-- [Let Claude interview you](https://academy.claude.com/courses/ai-fluency-for-scientists/let-claude-interview-you)
-- [Learn from other scientists: what they use AI for](https://academy.claude.com/courses/ai-fluency-for-scientists/what-other-scientists-use-ai-for)
+You need a Claude account with skills, file creation, and web search turned on. Scheduled tasks need a paid plan, but you can finish without them.
 
-### Build good habits for working with AI
+## Who this is for
 
-How you work with an AI affects the result as much as what you ask for. These habits apply to any task and any AI tool, and they keep you in control of your work and your decisions. By the end of this section you will have seven habits that get you better results from any AI tool, while the thinking and the decisions stay yours.
+Scientists who want to speed up their work with AI. Each lesson takes 2 to 7 minutes, and most are hands-on exercises in Claude.
 
-- [Treat the first output as a draft](https://academy.claude.com/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft)
-- [Break a workflow down into steps](https://academy.claude.com/courses/ai-fluency-for-scientists/break-a-workflow-into-steps)
-- [Decide roles for you and the AI](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai)
-- [Try speaking out loud](https://academy.claude.com/courses/ai-fluency-for-scientists/try-speaking-out-loud)
-- [Use AI to model decisions, not to decide](https://academy.claude.com/courses/ai-fluency-for-scientists/use-ai-to-model-decisions)
-- [Write with AI, and stay accountable for what you send](https://academy.claude.com/courses/ai-fluency-for-scientists/write-with-ai)
-- [Find out what you have to disclose](https://academy.claude.com/courses/ai-fluency-for-scientists/find-out-what-to-disclose)
-- [Learn from other scientists: their top lessons](https://academy.claude.com/courses/ai-fluency-for-scientists/other-scientists-top-lessons)
+## Before you start
 
-### Learn to work agentically
-
-In a chat, you direct every step, so the AI saves you time only while you are there. This section shows you how to hand over a whole workflow, and how to know whether you can trust the result. By the end of this section you will have a tested skill that does part of your work the way you would, and an agent that reports on your field every week.
-
-- [Learn what a skill is](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-a-skill-is)
-- [Do the work, then ask for the skill](https://academy.claude.com/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill)
-- [Scope a skill for your own work](https://academy.claude.com/courses/ai-fluency-for-scientists/scope-a-skill)
-- [Test your skill and make one improvement](https://academy.claude.com/courses/ai-fluency-for-scientists/test-your-skill)
-- [Write an eval for your skill](https://academy.claude.com/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill)
-- [Give Claude an outcome, not instructions](https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-an-outcome)
-- [Learn what an agent is](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-an-agent-is)
-- [Learn from other scientists: their favorite skills and agents](https://academy.claude.com/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents)
-
-### Find the edge of Claude's evolving capabilities
-
-AI capabilities are advancing rapidly. To be truly AI literate, you'll need to stay adaptive, keep an experimental mindset, and learn to think bigger about what's possible. By the end of this section you will have a first-hand sense of how far AI can go today, and a more ambitious version of one of your own ideas.
-
-- [Find the limit: try something you expect to fail](https://academy.claude.com/courses/ai-fluency-for-scientists/find-the-limit)
-- [Think more ambitiously: level up your ideas](https://academy.claude.com/courses/ai-fluency-for-scientists/think-more-ambitiously)
-- [Push the visualization capabilities: ask what it can show you](https://academy.claude.com/courses/ai-fluency-for-scientists/push-visualization)
-- [Push the data capabilities: bring your data together](https://academy.claude.com/courses/ai-fluency-for-scientists/push-data)
-- [Learn from other scientists: how they push the limits](https://academy.claude.com/courses/ai-fluency-for-scientists/how-other-scientists-push-the-limits)
-
-### Set benchmarks for the progress that matters to you
-
-New models come out often, and their public scores say little about your own work. This section gives you a repeatable way to measure whether AI is getting better at the tasks you care about, and to decide in advance what you will do when it is. By the end of this section you will have your own benchmark, so when a new model comes out you can tell in minutes whether it is better at your work.
-
-- [Learn what a benchmark is](https://academy.claude.com/courses/ai-fluency-for-scientists/learn-what-a-benchmark-is)
-- [Build a small benchmark from your own work](https://academy.claude.com/courses/ai-fluency-for-scientists/build-a-small-benchmark)
-- [Run it twice](https://academy.claude.com/courses/ai-fluency-for-scientists/run-your-benchmark-twice)
-- [Decide what each score would change](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-what-each-score-would-change)
-- [Learn from other scientists: the benchmarks they built](https://academy.claude.com/courses/ai-fluency-for-scientists/benchmarks-other-scientists-built)
+You need a Claude account with skills, file creation, and web search turned on. Scheduled tasks need a paid plan, but you can finish without them.

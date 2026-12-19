@@ -3,24 +3,12 @@
 - Category [Perspectives](https://claude.com/resources/perspectives)
 - Product Claude Enterprise
 - Date October 1, 2025
-- Reading time 12 min
+- Reading time 10 min
 - ShareCopy link
 
 As [the leader](https://menlovc.com/perspective/2025-mid-year-llm-market-update/) in enterprise AI, Anthropic builds state-of-the-art models specializing in industries where precision matters, from coding and cybersecurity to financial services. [Claude Sonnet 4.5](https://www.anthropic.com/news/claude-sonnet-4-5), our latest release, delivers measurable results—reducing vulnerability response time by 44% for security organizations like HackerOne, enabling investment-grade financial analysis at institutional firms like NBIM, and helping developers at Netflix and GitHub tackle complex, codebase-spanning tasks with unprecedented accuracy.
 
-Here's how five leading organizations are using Claude to drive transformation across their businesses.
-
-## **How Novo Nordisk drives breakthrough drug development**
-
-Pharmaceutical development moves at the speed of documentation—and for Novo Nordisk, creator of Ozempic, that documentation was a critical bottleneck. Clinical study reports can run 300 pages, and staff writers averaged just 2.3 reports annually. Each day of delay costs up to $15 million in potential revenue. More importantly, patients with chronic conditions wait longer for treatments that could transform their lives.
-
-After benchmarking AI providers on clinical data accuracy, Novo Nordisk built NovoScribe—an AI-powered documentation platform using Claude models on Amazon Bedrock, Claude Code, and MongoDB Atlas. The platform combines [semantic search](https://www.anthropic.com/news/contextual-retrieval) with domain expert-approved text to produce regulatory-grade documentation that consistently earns positive feedback from regulators.
-
-The transformation was immediate: documentation that took **10+ weeks now takes 10 minutes**—a 90% reduction in writing time. Device verification protocols that previously required entire departments need just one user. Review cycles dropped 50% as quality improved. The team expanded NovoScribe beyond clinical study reports to device protocols and patient materials, generating complete study booklets in under a minute—work that previously took months with external agencies.
-
-With Claude Code, even non-technical team members prototype features in hours instead of weeks, enabling their 11-person development team to avoid scaling up while dramatically expanding capabilities.
-
-"In a highly regulated industry, we can't just throw our data into a large language model and hope for the best," said Waheed Jowiya, Digitalization Strategy Director at Novo Nordisk. "Our conversations with Anthropic guided us on how to securely use Claude for planning, strategic tasks, and code generation."
+Here's how four leading organizations are using Claude to drive transformation across their businesses.
 
 ## **How Cox Automotive personalizes the car-buying experience**
 
@@ -67,7 +55,7 @@ From pilot programs to production-scale deployments, enterprises are moving beyo
 - **They measure what matters.** Tracking concrete metrics—productivity gains, time savings, quality improvements—turns impressive demos into defensible business cases. This evidence-based approach ensures continuous refinement and proves ROI to stakeholders.
 - **They build for scale from day one.** Integration, security, compliance, and trust aren't afterthoughts. Treating AI as an enterprise transformation rather than a technology experiment leads to faster adoption and more sustainable outcomes.
 
-Organizations like Novo Nordisk, IG Group, Palo Alto Networks, Cox Automotive, and Salesforce are pioneering this approach with Claude, expanding use cases across teams, building agentic systems that reshape workflows, and delivering true AI transformation.
+Organizations like IG Group, Palo Alto Networks, Cox Automotive, and Salesforce are pioneering this approach with Claude, expanding use cases across teams, building agentic systems that reshape workflows, and delivering true AI transformation.
 
 **Research-driven reliability at enterprise scale**
 
@@ -85,11 +73,17 @@ Whether you're just beginning to explore AI or already deploying agents at scale
 
 [Contact](https://claude.com/contact-sales) our Sales team to learn more.
 
-## Related articles
+## Keep exploring
 
 Explore more product news and best practices for teams building with Claude.
 
-[Article Nov 23, 2026
+[Explore all resources](https://claude.com/resources)
+
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Article Nov 23, 2026
 
 ### KPMG's Todd Lohr on AI when your data is also your clients' data
 
@@ -111,7 +105,13 @@ Uber's CISO, Philip Martin, on the importance of monitoring and observability fo
 
 Bradley Axen, Head of AI Capabilities at Block, on how his team evaluates new large language models, how Claude Fable 5 orchestrates company-wide code migrations, and why safeguards are a critical part of deploying frontier intelligence responsibly, at scale.
 
-Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)
+Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests)[Article Oct 6, 2026
+
+### How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases
+
+Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.](https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases)
+
+View more
 
 ## Transform how your organization operates with Claude
 
@@ -121,4 +121,4 @@ Claude Enterprise](https://claude.com/resources/articles/how-block-orchestrates-
 
 Product updates, how-tos, community spotlights, and more. Delivered monthly to your inbox.
 
-Please provide your email address if you'd like to receive our monthly developer newsletter. You can unsubscribe at any time.
+Please provide your email address if you'd like to receive our monthly developer newsletter. By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy) and can unsubscribe at any time.

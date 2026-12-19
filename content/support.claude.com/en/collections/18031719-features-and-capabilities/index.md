@@ -1,6 +1,6 @@
 # Features and capabilities
 
-44 articles
+45 articles
 
 [What are artifacts and how do I use them?](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
 
@@ -89,3 +89,5 @@
 [Use Intuit QuickBooks in Claude](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)
 
 [Install and use Claude Duet for Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+
+[Save logins so Claude can sign in for you](https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you)
