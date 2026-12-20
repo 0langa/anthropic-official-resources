@@ -84,25 +84,25 @@ To add Claude for Intune for enrolled company-owned devices:
 
 1. In the Microsoft Intune admin center, select "Apps" from the left side navigation panel:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700192269/ce2bf95a18aba11042da50f4c1ad/dda0f9a2-d585-4b09-ae4f-a1ff70b1e010?expires=1797508800&amp;signature=55de32c8057c471a7dd5b111e1bbb3b77fdd7cb0b48e9ba5145aa6ce91fb7475&amp;req=dicnFsh3n4NZUPMW1HO4ze7khjbU4mNoAMLV2Uu0R4X%2FEiRCbjwMzYmmzA1M%0AwVFh%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700192269/ce2bf95a18aba11042da50f4c1ad/dda0f9a2-d585-4b09-ae4f-a1ff70b1e010?expires=1797765300&amp;signature=229c8f0bc3fe244ebea664f89e495f9f5098f1a883ff6b99414a9540e00bd289&amp;req=dicnFsh3n4NZUPMW1HO4ze7khjbW5G5jAMLV2Uu0R4UtuweBAuVXmpu8ggjG%0AfWjZ%0A)
 
 2. Under Platforms, select "iOS/iPadOS":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195036/b70c6c0bdeff5f2b72568ef4943b/67cc834c-5e91-42da-9d3b-1f32c8dd8c05?expires=1797508800&amp;signature=3f8f1a28afda438c79163f8aef4324f5937da0f3aca9f55ccb006e0e3a9b8825&amp;req=dicnFsh3mIFcX%2FMW1HO4zeH1oUrisXucQ7hR7Wh%2Bi72f62Wt98aSCFUhDmtz%0Ar6lu%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195036/b70c6c0bdeff5f2b72568ef4943b/67cc834c-5e91-42da-9d3b-1f32c8dd8c05?expires=1797765300&amp;signature=5a91ed68ddb58ed6303ce3e7d5600723ac73c7ed9aff7de09472ebd03bea08c0&amp;req=dicnFsh3mIFcX%2FMW1HO4zeH1oUrgt3aXQ7hR7Wh%2Bi73sttfk2zW5V19nv45X%0A1AMK%0A)
 
 3. Click "+ Create." For the App type, select the "iOS store app," and click the "Select" button on the bottom:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195791/9a01290b4189e6a39c473af0a448/cfed06da-f35a-4b22-b687-286ea48864c1?expires=1797508800&amp;signature=d58e179e9f66849cd4bed6072e4055da89bb3d96e72c2888fca2a4a1892175ff&amp;req=dicnFsh3mIZWWPMW1HO4zTni3cEsYpYk2SRx6amjj9Gm%2BnfdVZu6iMEbgQkc%0ACVaU%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700195791/9a01290b4189e6a39c473af0a448/cfed06da-f35a-4b22-b687-286ea48864c1?expires=1797765300&amp;signature=d7a748c687cff57a4117797b8be94efd959f935d6888d84784c4c7f27cd6d991&amp;req=dicnFsh3mIZWWPMW1HO4zTni3cEuZJsv2SRx6amjj9EU9sXA1Gjqc9PTGczZ%0AEnjl%0A)
 
 4. Search "Claude Intune" and click the "Select" button on the bottom.
 
 5. In **App Information**, set **Minimum operating system** to iOS 18, then click the "Next" button:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700196458/588327ab209e9524c45111a244a1/258697c2-2f82-471b-9104-2bccb1b01614?expires=1797508800&amp;signature=b71774883e8533f315e1d0578fd50e21fd5d83fe2a03162b98234e6dbf5b2d6f&amp;req=dicnFsh3m4VaUfMW1HO4zbxl5Y9SdzomDNNSLAHCCFoFV40h740XfgyChuNS%0A7GFY%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700196458/588327ab209e9524c45111a244a1/258697c2-2f82-471b-9104-2bccb1b01614?expires=1797765300&amp;signature=df5274346186ae3f9a8a38853b51f0cb5acf13a3227134fa440dad434332d740&amp;req=dicnFsh3m4VaUfMW1HO4zbxl5Y9QcTctDNNSLAHCCFqpM56mfi6GFD54sa8j%0AhYMJ%0A)
 
 6. For **Assignments**, add the groups that should get the app: under Required to install it automatically, or under Available for enrolled devices so employees can install it from Company Portal. You can use user groups or device groups.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2741107114/8f15b0d179a54c2ca4effaad8577/55bed25a-4b20-47b0-9e89-7f8adc86c04f?expires=1797508800&amp;signature=a3307e152f829631432b811f7661ae384850a98e7b7a6d4b428beca21abd8f38&amp;req=dicjF8h%2BmoBeXfMW1HO4zYaZMe%2B5efuWmN%2B6UXepdg%2FRjMkZ6Oc2djc0ntYS%0AFRP5%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2741107114/8f15b0d179a54c2ca4effaad8577/55bed25a-4b20-47b0-9e89-7f8adc86c04f?expires=1797765300&amp;signature=3219cd75ab05dd85d3ea4f47196e1cd67a6ed5dff09aff9ef926f281c8aef581&amp;req=dicjF8h%2BmoBeXfMW1HO4zYaZMe%2B7f%2FadmN%2B6UXepdg8ZUNzMigKwXyGNkIW7%0ApilF%0A)
 
 7. Click "Next," review and create.
 
@@ -114,27 +114,27 @@ An existing policy that targets "All apps" doesn't cover Claude for Intune. Foll
 
 1. In the Microsoft Intune admin center, select "Apps" from the left side navigation panel:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700190760/9f6412fe68632cffee29826f7d30/42fdeb30-64af-4089-a976-5094bb6b8292?expires=1797508800&amp;signature=90f44c2b3ebe1f74e2449a4613e4c8a2e288d373d3ed6e45874fc7bb3b4c4fc6&amp;req=dicnFsh3nYZZWfMW1HO4zQwrZI0HU9o0LtTCoSp4D6rMvma2TyPN1SUvgWkK%0AtGKP%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700190760/9f6412fe68632cffee29826f7d30/42fdeb30-64af-4089-a976-5094bb6b8292?expires=1797765300&amp;signature=94ea9df2552912896db6e2d41aae750f9fbd20ab243e15c453e5b3512fa9328c&amp;req=dicnFsh3nYZZWfMW1HO4zQwrZI0FVdc%2FLtTCoSp4D6qukt80DbOgg%2Bn%2B2zEh%0ADCyu%0A)
 
 2. Under **Manage apps**, select "Protection":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700200858/a7ddd4265aeb6d61a7a096297cd5/fc9a1fe2-3d0e-4038-9b2c-f96bd19e4020?expires=1797508800&amp;signature=abc2a81a341ce80bba5c360a9978c5adf3e33d2f49c949dc6803956af7ba479d&amp;req=dicnFst%2BnYlaUfMW1HO4zeBHXBg49fXlnJWY0xu8hzJnvlLkM0Sgd75nSoAm%0AuIiy%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700200858/a7ddd4265aeb6d61a7a096297cd5/fc9a1fe2-3d0e-4038-9b2c-f96bd19e4020?expires=1797765300&amp;signature=8bd128e77cfcbdb55ef796d3a3907443d4f50093ff9e857bcc13352d94cb794a&amp;req=dicnFst%2BnYlaUfMW1HO4zeBHXBg68%2FjunJWY0xu8hzJjjut30bQ3B3YsjmHc%0ABGLx%0A)
 
 3. Click "+ Create" and then select "iOS/iPadOS":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201382/6240e257b2b498b5fa5ac1111561/11ef4f59-aba1-4d2b-ac58-9aec1dd60a4d?expires=1797508800&amp;signature=68b9c5453e1876851a838f3c7970ab3f992cd8030bbfad89a8770fecf5319f23&amp;req=dicnFst%2BnIJXW%2FMW1HO4zc89y0xTAnJGV2VWh%2B9zzEo%2B6rAkQ%2FvPMI3MyQj1%0ArnAt%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201382/6240e257b2b498b5fa5ac1111561/11ef4f59-aba1-4d2b-ac58-9aec1dd60a4d?expires=1797765300&amp;signature=e4fe551996d3831e02b6c5ac7fc6358d11ea7f7bc06c1d34100aa65e22632d0e&amp;req=dicnFst%2BnIJXW%2FMW1HO4zc89y0xRBH9NV2VWh%2B9zzEpU3iXX%2B288ZdwA4hYc%0A5OK5%0A)
 
 4. Enter Name in the **Basics** tab, then click "Next" to **Apps**. Set **Target policy to** "Selected apps." Click "+ Select custom apps":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201929/2edf45cedc0bc03204f86d01a49e/4d96c12d-962b-43f6-8b3f-668e3247d4c1?expires=1797508800&amp;signature=b1db1ab1ef8514a5b016f1aecb60666d09902b708118732eab4e15e606c21398&amp;req=dicnFst%2BnIhdUPMW1HO4zVmMRJYRUzUAKETwku7gMsu8usKyF1wu4oYXuura%0A3VCD%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700201929/2edf45cedc0bc03204f86d01a49e/4d96c12d-962b-43f6-8b3f-668e3247d4c1?expires=1797765300&amp;signature=f417ea4e94dcdb4a6d90a0585e6b0c2627f236941fbd9c356e413d44796635f3&amp;req=dicnFst%2BnIhdUPMW1HO4zVmMRJYTVTgLKETwku7gMss1DGw7Xd8m5IXPsMBp%0AiiL9%0A)
 
 5. Type in the bundle ID `com.anthropic.claudeforintune`. Select it so it appears under **Selected Apps** before clicking "Select":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700202816/3565aea2d1b9c22a5f8d105825c5/3de6d241-6259-463e-a503-a6ca9f2095e0?expires=1797508800&amp;signature=5e92bbd4f9e7cc1612ce40022088a4197734d8776153dfee675b219e49e740ac&amp;req=dicnFst%2Bn4leX%2FMW1HO4zf6tYiQtyKJ%2F12LT9vQL0W41RMUC9fVLGA3x6Xme%0Azkgo%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700202816/3565aea2d1b9c22a5f8d105825c5/3de6d241-6259-463e-a503-a6ca9f2095e0?expires=1797765300&amp;signature=765a3b4b675f7a4ed72945f1875f273c075a1686bb3cb335e0d0fc3821328619&amp;req=dicnFst%2Bn4leX%2FMW1HO4zf6tYiQvzq9012LT9vQL0W4fTiggnzhfJvW5SjKu%0AGXsl%0A)
 
 6. In Apps, confirm the bundle ID now appears under **Custom apps** before clicking "Next":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700203780/24ed354ef0de87bf0a0c1bc129a1/46eed662-f488-48ee-a4d1-8a9a76079884?expires=1797508800&amp;signature=0b60b9c94580c12ca7180ba1434093ea56b213dfd8765bde89485bb86138a0e4&amp;req=dicnFst%2BnoZXWfMW1HO4zQd95NKP28DX8F6Cfy2R7u8U4UO0B29bVwWqscLO%0Av%2FuC%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2700203780/24ed354ef0de87bf0a0c1bc129a1/46eed662-f488-48ee-a4d1-8a9a76079884?expires=1797765300&amp;signature=36072aea24eeedd81b0a262c8984daf93bca5670e5a2c0d36112036d32b1ce3f&amp;req=dicnFst%2BnoZXWfMW1HO4zQd95NKN3c3c8F6Cfy2R7u8aScmSa3x%2BULrRv77t%0AcZAY%0A)
 
 7. Configure the Data protection, Access requirements, and Conditional launch settings as needed.
 

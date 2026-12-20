@@ -22,9 +22,9 @@ Related articles
 
 - Frontier Red Team
 
-  Nov 2, 2026
+  Oct 20, 2026
 
-  [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference)
+  [Using Claude to reduce the attack surface of code](https://www.anthropic.com/research/attack-surface-reduction)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

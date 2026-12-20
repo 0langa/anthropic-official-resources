@@ -99,7 +99,7 @@ When the team discusses where a project or program stands, they point to its tra
 
 ### A standing dashboard
 
-When we launch a product, our Data Science team creates a dashboard artifact with Claude Data. The dashboard pulls live data through connectors, so we can track KPI's and trend lines. This dashboard artifact becomes the team's reference for what it knows about the product, and keep coming back to it. When we want to track another metric, we ask Claude to add it.
+When we launch a product, our Data Science team creates a dashboard artifact with Claude Data. The dashboard pulls live data through connectors, so we can track KPIs and trend lines. This dashboard artifact becomes the team's reference for what it knows about the product, and we keep coming back to it. When we want to track another metric, we ask Claude to add it.
 
 ![A screenshot of a standing dashboard artifact](https://assets.claude.com/55ab6a2765a9e474685bcdbf444ab83bc56f6436.png)
 
@@ -171,7 +171,23 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 16, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
 
 ### Rethinking Claude Code best practices
 
@@ -191,29 +207,7 @@ Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-s
 
 Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
 
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
-
-### Unhobbling agent harnesses
-
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
-
-Claude Platform 1 more: Claude CodeClaude Code
-
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026
-
-### How Anthropic's engineers turn ideas into AI agents
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
-Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
 
 View more
 

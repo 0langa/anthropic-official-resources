@@ -22,31 +22,31 @@ Go in order, or jump to the one you need.
 
 ### Introduction
 
-[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-creative-work-i6wvzmp4.png)6:10Welcome to AI Fluency for creative workLesson 1 · Read and watch · 15 minStart](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)
+[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-creative-work-i6wvzmp4.png)Welcome to AI Fluency for creative workLesson 1 · Read and watch · 15 minStart](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)
 
 ### The Creative Lenses
 
-[![](https://academy.claude.com/assets/v1/the-creative-value-lens-esyr07vq.png)7:18The creative value lensLesson 2 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens)[![](https://academy.claude.com/assets/v1/the-production-lens-expclqnk.png)8:11The production lensLesson 3 · Read and watch · 40 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens)
+[![](https://academy.claude.com/assets/v1/the-creative-value-lens-esyr07vq.png)The creative value lensLesson 2 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens)[![](https://academy.claude.com/assets/v1/the-production-lens-expclqnk.png)The production lensLesson 3 · Read and watch · 40 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens)
 
 ### The AI Fluency Framework
 
-[![](https://academy.claude.com/assets/v1/the-4d-framework-jp5ytemd.png)6:35The 4D FrameworkLesson 4 · Read and watch · 25 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework)
+[![](https://academy.claude.com/assets/v1/the-4d-framework-jp5ytemd.png)The 4D FrameworkLesson 4 · Read and watch · 25 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework)
 
 ### The Inner Loop
 
-[![](https://academy.claude.com/assets/v1/description-and-discernment-ftr2rfd9.png)8:58Description and DiscernmentLesson 5 · Read and watch · 60 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment)
+[![](https://academy.claude.com/assets/v1/description-and-discernment-ftr2rfd9.png)Description and DiscernmentLesson 5 · Read and watch · 60 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment)
 
 ### The Outer Loop
 
-[![](https://academy.claude.com/assets/v1/delegation-and-diligence-j8jf5nbh.png)6:10Delegation and DiligenceLesson 6 · Read and watch · 45 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence)
+[![](https://academy.claude.com/assets/v1/delegation-and-diligence-j8jf5nbh.png)Delegation and DiligenceLesson 6 · Read and watch · 45 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence)
 
 ### Putting it all together
 
-[![](https://academy.claude.com/assets/v1/ai-roles-as-delegation-outcomes-klec3xjz.png)6:26AI roles as Delegation outcomesLesson 7 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes)[![](https://academy.claude.com/assets/v1/putting-it-all-together-exi5f0vs.png)8:25Putting it all togetherLesson 8 · Read and watch · 60 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together)
+[![](https://academy.claude.com/assets/v1/ai-roles-as-delegation-outcomes-klec3xjz.png)AI roles as Delegation outcomesLesson 7 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes)[![](https://academy.claude.com/assets/v1/putting-it-all-together-exi5f0vs.png)Putting it all togetherLesson 8 · Read and watch · 60 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/t13-obiuwd2d.png)Course quizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/course-quiz)
+[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/course-quiz)
 
 ## About this course
 

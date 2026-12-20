@@ -44,12 +44,12 @@ This approach minimizes deployment risk but requires coordination across multipl
 
 Many development teams are moving beyond reactive profiling tools toward proactive performance engineering with AI coding assistants like Claude. These tools analyze functions instantly, identify algorithmic bottlenecks, and provide ways to improve your code. You can work with Claude in two ways:
 
-- [**Claude.ai**](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672): Free web interface. Paste slow functions, get complexity analysis and optimization recommendations. Any browser, no setup required.
+- [**Claude.ai**](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9): Free web interface. Paste slow functions, get complexity analysis and optimization recommendations. Any browser, no setup required.
 - [**Claude Code**](https://claude.com/product/claude-code): Agentic terminal coding tool that integrates with your development environment. Analyzes project-wide performance patterns, directly implements optimizations across multiple files. Install with npm.
 
 ## Start with Claude.ai
 
-Before setting up complex profiling environments or writing benchmark suites, paste short code snippets in [Claude.ai](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672) to quickly determine whether a performance issue is algorithmic, structural, or configuration-related. Unlike traditional profilers that only show where time is spent, Claude explains why code is slow and how to fix it. This initial analysis helps you decide between a quick code change or a comprehensive architectural review.
+Before setting up complex profiling environments or writing benchmark suites, paste short code snippets in [Claude.ai](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9) to quickly determine whether a performance issue is algorithmic, structural, or configuration-related. Unlike traditional profilers that only show where time is spent, Claude explains why code is slow and how to fix it. This initial analysis helps you decide between a quick code change or a comprehensive architectural review.
 
 ### Get quick optimization ideas
 
@@ -67,9 +67,9 @@ Claude: "I see two main bottlenecks here: 1. The nested loop creates O(n²) comp
 
 Typical questions that work well:
 
-- ["Why are my code functions slow with large datasets?"](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672/new?q=Why+are+my+code+functions+slow+with+large+datasets%3F)
-- ["Can you rewrite my code to be more efficient?"](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672/new?q=Can+you+help+me+rewrite+my+code+to+be+more+efficient%3F)
-- ["What's wrong with this algorithm performance-wise?"](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672/new?q=What%27s+wrong+with+this+algorithm+performance-wise%3F)
+- ["Why are my code functions slow with large datasets?"](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9/new?q=Why+are+my+code+functions+slow+with+large+datasets%3F)
+- ["Can you rewrite my code to be more efficient?"](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9/new?q=Can+you+help+me+rewrite+my+code+to+be+more+efficient%3F)
+- ["What's wrong with this algorithm performance-wise?"](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9/new?q=What%27s+wrong+with+this+algorithm+performance-wise%3F)
 
 ### Understand why your code is slow
 
@@ -133,7 +133,7 @@ Claude Code typically identifies additional optimizations such as adding composi
 
 ## Choose your optimization approach
 
-[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672): Use Claude.ai when you're investigating a specific slow function, validating an optimization approach, or need quick analysis without environment setup. The browser interface makes it ideal for sharing optimization ideas with others or getting second opinions on performance tradeoffs.
+[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9): Use Claude.ai when you're investigating a specific slow function, validating an optimization approach, or need quick analysis without environment setup. The browser interface makes it ideal for sharing optimization ideas with others or getting second opinions on performance tradeoffs.
 
 [**Claude Code**](https://claude.com/product/claude-code): Use Claude Code when performance issues span multiple files, require coordinated changes across services, or need automated testing to verify improvements. The terminal integration is essential for implementing optimizations that touch database schemas, API contracts, or caching layers.
 
@@ -153,7 +153,7 @@ Results:
 
 ## Get started with systematic optimization
 
-**Immediate performance analysis**: Visit [Claude.ai](https://claude.ai/redirect/claude_com.v1.0329cf3d-2103-4848-9198-ee94bcf82672), paste slow functions, get instant complexity analysis and optimization recommendations.
+**Immediate performance analysis**: Visit [Claude.ai](https://claude.ai/redirect/claude_com.v1.f495ff60-3dfc-47d4-b5ad-bf692d1237d9), paste slow functions, get instant complexity analysis and optimization recommendations.
 
 **Comprehensive optimization**: Install [Claude Code](https://claude.com/product/claude-code):
 
@@ -189,7 +189,23 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 16, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
 
 ### How the Claude Code team uses Artifacts
 
@@ -207,29 +223,7 @@ Claude Code
 
 Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
 
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
-
-### Giving defenders the advantage in the AI transition
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
-
-### Unhobbling agent harnesses
-
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
-
-Claude Platform 1 more: Claude CodeClaude Code
-
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
 
 View more
 

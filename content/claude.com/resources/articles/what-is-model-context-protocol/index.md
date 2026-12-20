@@ -10,7 +10,7 @@ Connect AI assistants to your tools without custom integrations using Model Cont
 - Reading time 10 min
 - ShareCopy link
 
-AI models are only as good as the context provided to them. AI assistants like [Claude](https://claude.ai/redirect/claude_com.v1.ace517f3-fa6d-4dfd-ae3c-24777d5138f2) can answer questions and perform an impressive range of tasks, but if they can't access the data or tools they need, they're limited in what they can do for you. You typically solve this by copying and pasting context from one tab to another, whether it's editing a document in Google Drive, replying to a thread in Slack, or updating code in an IDE. This process is slow, manual, and risks leaving out important context.
+AI models are only as good as the context provided to them. AI assistants like [Claude](https://claude.ai/redirect/claude_com.v1.76cc4886-8496-4b39-b935-38aa3a921d64) can answer questions and perform an impressive range of tasks, but if they can't access the data or tools they need, they're limited in what they can do for you. You typically solve this by copying and pasting context from one tab to another, whether it's editing a document in Google Drive, replying to a thread in Slack, or updating code in an IDE. This process is slow, manual, and risks leaving out important context.
 
 The **Model Context Protocol (MCP)** offers a solution that is open and widely available across all AI apps and assistants. In this article, you'll learn what MCP is, how it works and why it matters, and who it's for. You'll see examples of MCP in action and understand how you can start using or building with MCP today.
 
@@ -74,7 +74,7 @@ Enterprises can drive internal adoption of AI tools and applications more effect
 
 MCP provides end-users with seamless connectivity between their favorite AI assistants and work tools. It makes it easier to automate tasks and avoid copying and pasting across tabs. In short, MCP gives AI greater access and connectivity to your world.
 
-In [Claude](https://claude.ai/redirect/claude_com.v1.ace517f3-fa6d-4dfd-ae3c-24777d5138f2), you can instantly connect to MCP Servers, known as [**Connectors**](https://claude.com/partners/mcp). This provides you with a straightforward way to connect Claude to your favorite work apps.
+In [Claude](https://claude.ai/redirect/claude_com.v1.76cc4886-8496-4b39-b935-38aa3a921d64), you can instantly connect to MCP Servers, known as [**Connectors**](https://claude.com/partners/mcp). This provides you with a straightforward way to connect Claude to your favorite work apps.
 
 ## Connectors (MCP) in action
 
@@ -120,7 +120,7 @@ Two paths exist based on your needs.
 
 ### Connectors in Claude
 
-[Connectors](https://claude.com/partners/mcp) are pre-built, giving Claude instant access to tools, databases, and applications, and providing you with a new set of capabilities. Open [Claude](https://claude.ai/redirect/claude_com.v1.ace517f3-fa6d-4dfd-ae3c-24777d5138f2/directory), browse available connectors, and click to add them.
+[Connectors](https://claude.com/partners/mcp) are pre-built, giving Claude instant access to tools, databases, and applications, and providing you with a new set of capabilities. Open [Claude](https://claude.ai/redirect/claude_com.v1.76cc4886-8496-4b39-b935-38aa3a921d64/directory), browse available connectors, and click to add them.
 
 ### Build custom MCP connections
 
@@ -156,7 +156,23 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 16, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
 
 ### How the Claude Code team uses Artifacts
 
@@ -174,29 +190,7 @@ Claude Code
 
 Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
 
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
-
-### Giving defenders the advantage in the AI transition
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
-
-### Unhobbling agent harnesses
-
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
-
-Claude Platform 1 more: Claude CodeClaude Code
-
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
 
 View more
 

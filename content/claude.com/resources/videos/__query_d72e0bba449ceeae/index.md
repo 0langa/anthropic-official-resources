@@ -18,6 +18,16 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 14 min watch
+
+### Migrating the Messages API from Python to Rust
+
+Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=fTWF6Z_CdyA)
+
 [Video 6 min watch
 
 ### Hill climbing with Claude Code
@@ -46,15 +56,6 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Video 4 min watch
-
-### Five brand new ways to use Claude at work
-
-Claude's family of tools helps teams work at the speed of thought.
-Add Claude to your call with Claude Meetings, and ask it out loud to start a board in Claude Whiteboards while it takes notes. Afterward, ask for a spreadsheet in Claude Sheets or a dashboard in Claude Data. With interactive connectors, you work in the apps you already use without leaving Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=t2Zo3YAJdj4)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -69,9 +70,15 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 62 resources
+Showing 12 of 63 resources
 
 [Video 1 min watch
+
+### Claude codes turn-by-turn directions for the Moon
+
+Claude built a working navigation app for the Moon from scratch.
+
+(opens in new tab)](https://www.youtube.com/watch?v=KcRcbHxeoKk)[Video 1 min watch
 
 ### Claude turns flight data into "look behind you"
 
@@ -145,12 +152,6 @@ Ramp runs AI agents across its engineering lifecycle: writing code, reviewing it
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video 5 min watch
-
-### What happens when you talk to AI?
-
-An AI model writes one word at a time, but it doesn't think one word at a time.
-
-(opens in new tab)](https://www.youtube.com/watch?v=j1Vk6Y-23CY)
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
 
 [View more](https://claude.com/resources/videos?page=5)[View previous](https://claude.com/resources/videos?page=3)

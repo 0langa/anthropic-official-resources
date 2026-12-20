@@ -34,57 +34,7 @@ APSM
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 17, 10:00 AM PT
-
-### From Claude Code to an AI-native SDLC 
-
-The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
-
-LCRK
-
-·Upcoming·Dec 17·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming · Dec 17, 11:00 AM PT
-
-### Meet Claude Duet: Your Proactive Agent for Work 
-
-Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
-
-KAGMNZ
-
-·Upcoming·Dec 17·11:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming · Dec 17, 1:00 PM PT
-
-### Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Upcoming · Dec 17, 5:00 PM PT
-
-### Back to Individual Contributor (IC) 
-
-Ryan Law on moving from Head of Engineering at Grab back to IC, and what senior IC work looks like as AI agents reshape software.
-
-RL
-
-·Upcoming·Dec 17·5:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming · Dec 18, 10:00 AM PT
-
-### Connectors: put Claude to work in the tools you use every day 
-
-See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
-
-CHEA
-
-·Upcoming·Dec 18·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Upcoming · Dec 22, 10:00 AM PT
+[Upcoming · Dec 22, 10:00 AM PT
 
 ### Scheduled tasks: hand Claude the work you repeat every week 
 
@@ -128,7 +78,37 @@ MCOALF
 
 [View all](https://academy.claude.com/all?status=on-demand)
 
-[Recording · Dec 8
+[Recording · Dec 17
+
+### Meet Claude Duet: Your Proactive Agent for Work 
+
+Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
+
+KAGMNZ
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Recording · Dec 17
+
+### From Claude Code to an AI-native SDLC 
+
+The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
+
+LCRK
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Recording · Dec 15
+
+### How legal teams can get started with Claude 
+
+See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
+
+RM
+
+·Recording·Dec 15
+
+ (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Recording · Dec 8
 
 ### Best Practices for Government: IT Modernization with Claude 
 
@@ -188,34 +168,4 @@ MW
 
 ·Recording·Nov 10
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy)[Recording · Nov 5
-
-### The State of Cybersecurity: What Frontier AI Changes for Security Leaders 
-
-A CISO briefing on how attackers use AI, based on Anthropic threat research, plus using Claude Security to scan code and review patches.
-
-RGBA
-
-·Recording·Nov 5
-
- (opens in new tab)](https://claude.com/resources/webinars/the-state-of-cybersecurity)[Recording · Nov 4
-
-### Unified Claude: What it means for admins 
-
-What changes for admins and security teams as Chat and Cowork merge into one Claude, including governance, security review, and rollout.
-
-DFMMAP
-
-·Recording·Nov 4
-
- (opens in new tab)](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins)[Recording · Oct 22
-
-### Claude Rearview Roadmap Review: October 2026 
-
-A live look back at what shipped across Claude chat, Cowork, Claude Code and the Platform, what it means for your admins and users, plus a demo and Q&A.
-
-SSIP
-
-·Recording·Oct 22
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-october-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy)

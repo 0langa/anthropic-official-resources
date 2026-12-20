@@ -14,7 +14,7 @@ Copy feed link
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -22,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -50,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -65,6 +65,44 @@ Advanced filters
 Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Modernizing Legacy Code with Claude Code
+
+Most modernization programs stall before the new system ships. Legacy code is poorly documented, the people who wrote it have…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[Webinar On demand
+
+### How to Roadmap with Decisions Rather Than Dates
+
+Many of the "best practices" of engineering leadership have been built around managing dates, timelines and priorities. However,…
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)[Webinar On demand
+
+### Enterprise Readiness: A CISO's Guide to Deploying Claude
+
+The best security teams don't block AI. They lead the rollout, with full visibility into who uses it, what data it touches, and…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[Webinar On demand
+
+### Inside Claude for Financial Advisors
+
+Most advisors spend more of their week getting ready for client meetings and following up on them than sitting with clients. One…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)[Webinar On demand
+
+### Enterprise Transformation with Claude on AWS: Paths to Production
+
+There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
+
+Claude Platform 1 more: Claude EnterpriseClaude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/13647298-532d-4383-8615-cc332a560936)[Webinar On demand
 
 ### Scaling Claude with Cost Controls
 
@@ -120,47 +158,7 @@ Autonomous agents can now take actions across systems, make decisions without ma
 
 Claude Agent SDK
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4c49d05a-b396-4b06-a6e1-2abe077ec059)[Webinar On demand
-
-### Claude Science AMA: How to accelerate scientific discovery
-
-A scientist's work is scattered across dozens of disconnected tools, databases, and compute environments — every transition…
-
-Claude Science
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)[Webinar On demand
-
-### Claude for Business Development Representatives
-
-See the Claude Cowork workflows Anthropic's business development team runs every week. John Albert and Taylre Duarte will walk…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/effc10d6-6e7b-43d8-8d3d-a275599cd06f)[Webinar On demand
-
-### Claude Code for Data Engineering
-
-Data engineers are well acquainted with fire drills. A pipeline breaks, but no one knows why or what's impacted downstream. A…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)[Webinar On demand
-
-### Claude for Marketing Ops and Analytics
-
-Two members of Anthropic's marketing team, Ian Chan and Annabel Custer, will show the Claude Cowork workflows they run every…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)[Webinar On demand
-
-### Startup Builds: Getting Started with Loops
-
-Join Mark Nowicki from Anthropic’s Applied AI team for a live session on the four loop patterns in Claude Code, and which one to…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4c49d05a-b396-4b06-a6e1-2abe077ec059)
 
 [View more](https://claude.com/resources/webinars?page=5)[View previous](https://claude.com/resources/webinars?page=3)
 

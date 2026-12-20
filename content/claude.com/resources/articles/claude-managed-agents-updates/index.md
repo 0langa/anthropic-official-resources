@@ -63,7 +63,7 @@ Andy Fang, Co-founder
 
 Ryan Chang, AI Engineering
 
-![Rogo](https://assets.claude.com/c0fcb1875e1dc462ab8875733bd22e98359457d6.svg)
+![Rogo](https://assets.claude.com/66a80d1b3afbd910e5065510a5acc304645ac015.svg)
 
 > “Claude Managed Agents handles the agent loop, Vercel’s sandboxes give us an environment we can configure for our workloads. This gives us the option to leverage best-in-class infrastructure while we focus on what compounds for a financial AI platform: depth and breadth of tools and data, and a product surface built for how investors and bankers actually work.”
 
@@ -93,7 +93,7 @@ Andy Fang, Co-founder
 
 Ryan Chang, AI Engineering
 
-![Rogo](https://assets.claude.com/c0fcb1875e1dc462ab8875733bd22e98359457d6.svg)
+![Rogo](https://assets.claude.com/66a80d1b3afbd910e5065510a5acc304645ac015.svg)
 
 > “Claude Managed Agents handles the agent loop, Vercel’s sandboxes give us an environment we can configure for our workloads. This gives us the option to leverage best-in-class infrastructure while we focus on what compounds for a financial AI platform: depth and breadth of tools and data, and a product surface built for how investors and bankers actually work.”
 
@@ -119,7 +119,17 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 16, 2026
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
 
 ### Let users sign up and connect to your plugin with their Claude account
 
@@ -141,17 +151,7 @@ Claude Science](https://claude.com/resources/articles/claude-science-easier-to-u
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 14, 2026
-
-### Introducing a model router for Claude Enterprise
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
-
-### Make your own phone widgets with Claude
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 View more
 

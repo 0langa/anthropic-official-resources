@@ -140,7 +140,9 @@ Apps and folders follow your organization's **Computer use** setting for Claude 
 
 Your **App access list** also applies to Claude Duet, except when a member shares their screen on a call. Computer use and folders aren't available to organizations with the HIPAA-ready configuration, zero data retention (ZDR) for Claude Code, customer-managed encryption keys (CMEK), a custom data retention period, or FERPA or K-12 settings. If you limit Claude Desktop's folders in Organization settings, folders aren't available in Claude Duet. If your organization blocks unattended use, computer use and folders aren't available.
 
-Claude Duet chats, including screenshots and text from files, aren't in the Compliance API yet. Don't rely on Cowork monitoring for a record of these chats. Turning off Cowork or auto mode for your organization doesn't affect Claude Duet. Using hooks to restrict computer use or folders isn't supported. Rules for other tools, such as Read, don't apply to either feature.
+On Enterprise plans, Claude Duet chats are available in the Compliance API, in beta. For computer use and folders, the API shows which tools Claude used, but not the screenshots or file text those tools returned. If Claude repeats any of it in a written reply, the API includes that reply. Some other content, such as Claude's side of voice calls, isn't included. Learn more about **[Claude Duet sessions in the Compliance API](https://platform.claude.com/docs/en/manage-claude/compliance-sessions#claude-duet-sessions)**.
+
+Don't rely on Cowork monitoring for a record of Claude Duet chats. Turning off Cowork or auto mode for your organization doesn't affect Claude Duet. Using hooks to restrict computer use or folders isn't supported. Rules for other tools, such as Read, don't apply to either feature.
 
 Computer use and folders follow the computer use, folder, and organization limits in Claude Desktop's configuration profile, but not its tool policies. To apply other settings, deploy a second profile for the preference domain com.anthropic.aibo.macOS, with the same key names.
 

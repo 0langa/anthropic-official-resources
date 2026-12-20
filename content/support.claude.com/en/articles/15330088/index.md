@@ -86,7 +86,7 @@ By default, each user's next conversation starts on the model they last used. Tu
 
 With this setting on:
 
-- Every new conversation starts on the default model at the default effort level.
+- Every new conversation starts on the default model at the default effort level. The exception is members who have Auto through the **[model router (beta)](https://support.claude.com/en/articles/18415222)**: on web and desktop, their new chats in the unified Claude experience start on Auto, even if they switched models in their last chat.
 
 - Users can still change the model and effort level within a conversation. Their next conversation starts on the default again.
 

@@ -58,9 +58,30 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 251 resources
+Showing 12 of 254 resources
 
-[Article Jul 7, 2026
+[Webinar On demand
+
+### Claude Code: Foundations
+
+New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c435c2ff-014c-4868-a7c9-51300bdb0d14)[Article Jul 8, 2026
+
+### How Anthropic's marketing operations team uses Claude to automate reporting and campaign builds
+
+Ian Chan and Annabel Custer, in marketing operations at Anthropic, share how they automate work their team used to do by hand across multiple platforms.
+
+Claude Enterprise](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds)[Article Jul 8, 2026
+
+### Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work
+
+Joel Hron, CTO at Thomson Reuters, has spent years putting AI inside products trusted by lawyers and accountants. Here is why he considers Claude Fable 5 a critical evolution in what’s possible with AI for knowledge work.
+‍
+
+Claude Platform 2 more: Claude Enterprise and Claude CodeClaude EnterpriseClaude Code](https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work)[Article Jul 7, 2026
 
 ### Choosing a Claude model and effort level in Claude Code
 
@@ -68,7 +89,7 @@ Claude Code](https://claude.com/resources/articles/claude-model-and-effort-level
 
 ### A field guide to Claude Fable 5: Finding your unknowns
 
-Claude Code](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns)[Guide 38 min read
+Claude Code](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns)[Guide 37 min read
 
 ### Claude Science product guide
 
@@ -106,34 +127,12 @@ Claude Tag](https://claude.com/resources/articles/agent-identity-access-model)[A
 
 ### Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents
 
-Claude Code](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)[Guide 35 min read
+Claude Code](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)[Guide 34 min read
 
 ### The Enterprise AI Transformation Guide for Life Sciences
 
 A step-by-step guide to deploying AI in regulated science — from governance and compliance to pilots that scale.
 
-Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences)[Article Jun 10, 2026
-
-### The evolution of agentic surfaces: building with Claude Managed Agents
-
-As model intelligence and agentic harnesses evolve, Anthropic's Claude Managed Agents allows teams to build and deploy agents in production environments reliably at scale. Here’s why and how teams are using it.
-
-Claude Platform](https://claude.com/resources/articles/building-with-claude-managed-agents)[Webinar On demand
-
-### Cowork Workshop: Foundations
-
-Join Anthropic's Cowork team for a hands-on introduction to Cowork — the mode of Claude that goes beyond chat to delegate real,…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2f55e61b-b93f-4d8c-b5ab-f16ab41db195)[Webinar On demand
-
-### Securing & Governing Claude: The Compliance API and Security Integrations
-
-Join Anthropic’s Product team to learn about recent launches to help you secure and govern Claude across your organization. In…
-
-Claude Enterprise 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d81d3156-fa4d-4449-8075-058399dd543e)
+Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences)
 
 [View more](https://claude.com/resources/best-practices?page=12)[View previous](https://claude.com/resources/best-practices?page=10)

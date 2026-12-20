@@ -26,17 +26,17 @@ Giving an agent real access means planning for three things: overreach, hijackin
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 14, 2026
+[Article Dec 18, 2026
 
-### Introducing a model router for Claude Enterprise
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
 
-[Article Dec 9, 2026
+[Article Dec 17, 2026
 
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
 
 [Article Nov 23, 2026
 
@@ -48,7 +48,7 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters
 
-Showing 11 of 39 resources
+Showing 11 of 41 resources
 
 [Webinar Upcoming | Jan 20, 2027
 
@@ -58,7 +58,15 @@ Giving an agent real access means planning for three things: overreach, hijackin
 
 ### Unified Claude: Security and admins Q&A session
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 14, 2026
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 14, 2026
 
 ### Introducing a model router for Claude Enterprise
 
@@ -92,20 +100,6 @@ Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-
 
 How security and technical leaders can understand and bound risk as they scale Claude Code
 
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[Article Nov 12, 2026
-
-### Operate Claude Managed Agents inside your security perimeter
-
-Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.
-
-Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)[Webinar On demand
-
-### Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy
-
-For the admin in charge of your nonprofit's Claude settings: the data answers in writing, plus a one-page AI use policy.
-
-Claude for Nonprofits 1 more: Claude EnterpriseClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)
+Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 
 [View more](https://claude.com/resources/security-and-compliance?page=2)

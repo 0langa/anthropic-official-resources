@@ -60,6 +60,8 @@ These steps apply to Claude for Android, listed on Google Play as Claude by Anth
 
 When you delete your account, you’ll no longer have access to your conversations, projects, account information, or any remaining usage credits. Learn more about **[how long Anthropic stores your data](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)**.
 
+If you only want to delete your Claude Duet data, you can do that without deleting your account. Learn more about **[deleting your Claude Duet data](https://support.claude.com/en/articles/17631495#h_74900eacac)**.
+
 Deleting your account also removes your Claude profile. Closing only your personal account while you stay in a Team or Enterprise organization keeps your username and profile, but the artifacts from that account come off it. Copies other people made of your artifacts may remain.
 
 ## When you need to contact support

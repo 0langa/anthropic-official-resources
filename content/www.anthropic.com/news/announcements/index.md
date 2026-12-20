@@ -2,7 +2,7 @@
 
 # Announcements
 
-84
+85
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+
+  [Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
+
+  Dec 17, 2026
+
+  Dec 17, 2026
+
+  [### Introducing Claude Conjectures](https://www.anthropic.com/conjectures)[Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
 - [### Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
 
   [We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.](https://www.anthropic.com/news/model-hardware-standard-arm)
@@ -221,15 +230,6 @@ Date
   Aug 27, 2026
 
   [### Expanding our support for scientists](https://www.anthropic.com/news/expanding-support-for-scientists)[Starting today, 10,000 scientists around the world can get Claude at no cost to start. Verified principal investigators qualify for a Claude Team subscription plan and then add their research team to Standard seats for free, or Premium seats for $15 per month, for up to a year.](https://www.anthropic.com/news/expanding-support-for-scientists)
-- [### Funding better evaluations of AI’s impact on wellbeing](https://www.anthropic.com/news/wellbeing-research-grants)
-
-  [We’re launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.](https://www.anthropic.com/news/wellbeing-research-grants)
-
-  Aug 25, 2026
-
-  Aug 25, 2026
-
-  [### Funding better evaluations of AI’s impact on wellbeing](https://www.anthropic.com/news/wellbeing-research-grants)[We’re launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.](https://www.anthropic.com/news/wellbeing-research-grants)
 
 See more
 

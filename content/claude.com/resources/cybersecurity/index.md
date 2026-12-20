@@ -8,6 +8,14 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 Finding vulnerabilities and defending systems with Claude.
 
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+
 [Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
@@ -36,33 +44,31 @@ Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take 
 
 Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
 
-[Article Dec 3, 2026
+[Article Dec 18, 2026
 
-### Containing AI agents with honeytokens
+### Seven security projects for defenders to start now
 
-We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-Claude Enterprise
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)
-
-[Webinar Dec 14, 2026
-
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
-
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
-
-Featured resource 1 of 5: Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+Featured resource 1 of 5: Seven security projects for defenders to start now
 
 Advanced filters
 
-Showing 11 of 21 resources
+Showing 11 of 22 resources
 
 [Webinar Upcoming | Jan 27, 2027
 
 ### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
-Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)[Webinar Dec 14, 2026
+Cyber incidents are on the rise, and defenders need to move faster than ever.](https://claude.com/resources/webinars/best-practices-government-cyber-defense)[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Webinar Dec 14, 2026
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
@@ -112,8 +118,6 @@ Uber's CISO, Philip Martin, on the importance of monitoring and observability fo
 
 ### How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases
 
-Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.](https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases)[Article Aug 21, 2026
-
-### Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders](https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders)
+Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.](https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases)
 
 [View more](https://claude.com/resources/cybersecurity?page=2)

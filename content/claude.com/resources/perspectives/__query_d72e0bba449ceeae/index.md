@@ -16,6 +16,12 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -40,16 +46,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -62,9 +58,15 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 12 of 69 resources
+Showing 12 of 70 resources
 
-[Article Jun 10, 2026
+[Article Jun 24, 2026
+
+### Building effective human-agent teams
+
+The way we work with AI is evolving from a single-player to a multiplayer experience, where humans and agents work together as a team to achieve shared goals. We share examples of this new way of working in action.
+
+Claude Tag](https://claude.com/resources/articles/building-effective-human-agent-teams)[Article Jun 10, 2026
 
 ### The evolution of agentic surfaces: building with Claude Managed Agents
 
@@ -140,14 +142,6 @@ Claude Code](https://claude.com/resources/articles/onboarding-claude-code-like-a
 
 AI is changing the speed at which vulnerabilities are found and exploited. We're publishing an initial set of recommendations to shore up your defenses based on our own findings and security practices.
 
-Claude Enterprise](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense)[Article Apr 8, 2026
-
-### Scaling Managed Agents: Decoupling the brain from the hands
-
-Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.
-
-Claude Managed Agents 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://www.anthropic.com/engineering/managed-agents)
+Claude Enterprise](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense)
 
 [View more](https://claude.com/resources/perspectives?page=5)[View previous](https://claude.com/resources/perspectives?page=3)

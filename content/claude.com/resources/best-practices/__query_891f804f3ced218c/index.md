@@ -58,9 +58,29 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 251 resources
+Showing 12 of 254 resources
 
-[Article Aug 13, 2026
+[Article Aug 17, 2026
+
+### How ABC Legal turned every employee into a builder with Claude Managed Agents
+
+ABC Legal transformed their organization’s AI adoption from scattered experiments to a governed fleet of specialized agents with Claude.
+
+Claude Enterprise](https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents)[Article Aug 14, 2026
+
+### Maximizing the value of your Claude Code sessions
+
+How to run efficient sessions that get the most value from every token.
+
+Claude Code](https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions)[Webinar On demand
+
+### Claude for Business Development Representatives
+
+See the Claude Cowork workflows Anthropic's business development team runs every week. John Albert and Taylre Duarte will walk…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/effc10d6-6e7b-43d8-8d3d-a275599cd06f)[Article Aug 13, 2026
 
 ### Securing the frontier: How JetBrains evaluates and deploys Claude Fable 5
 
@@ -119,24 +139,6 @@ Investing runs on documents: CIMs, data rooms, filings, models, memos, LP letter
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)[Article Jul 24, 2026
-
-### Claude models explained: choosing the best model for your use case
-
-Claude Code 4 more: Claude Cowork, Claude Design, Claude Enterprise, and Claude PlatformClaude CoworkClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Article Jul 24, 2026
-
-### The new rules of context engineering for Claude 5 generation models
-
-We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
-
-Claude Code 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)[Article Jul 24, 2026
-
-### How the product designer who built Claude Design uses it to explore ideas before building them
-
-Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.
-
-Claude Design](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)
 
 [View more](https://claude.com/resources/best-practices?page=9)[View previous](https://claude.com/resources/best-practices?page=7)

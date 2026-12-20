@@ -28,11 +28,11 @@ If your organization already allows Marketplace apps, this takes about two minut
 
 2. Open a Google Docs, Sheets, or Slides file and go to Extensions > Claude > “Open Claude":
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2707281468/abc0497defca04936c9a4b97d147/8b17d05f-3fb1-4e49-8d1f-65364ac3f496?expires=1797508800&amp;signature=0bb0c615444792418f67c09a0c0f00760769975ca27bff1df3c44ccc5feb290e&amp;req=dicnEct2nIVZUfMW1HO4zRwmJTtpVOxHaAKM49NdBLOkN%2BZ7WXA8uTsu%2FiAj%0Ahrp9%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2707281468/abc0497defca04936c9a4b97d147/8b17d05f-3fb1-4e49-8d1f-65364ac3f496?expires=1797764400&amp;signature=ef0b3556e6668f4d56322c1843adc7dc512ff3ca924104c972cbd87bff771441&amp;req=dicnEct2nIVZUfMW1HO4zRwmJTtrUuBLaAKM49NdBLMqspwaclqBXOqDBknl%0AzEes%0A)
 
 3. The first time, Google asks you to allow the permissions Claude needs. Review them and click "Allow":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2854959233/47cda48ba103288448e3c34f8275/google-permissions.png?expires=1797508800&amp;signature=80395553d2b977b7afd806c036c6496101b6415540411e28f126d906e6f1d276&amp;req=digiEsB7lINcWvMW1HO4zTz87mfMRLvvTn79PVVuT3v4BVfoWA3%2FILs9orDx%0AEsYy%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2854959233/47cda48ba103288448e3c34f8275/google-permissions.png?expires=1797764400&amp;signature=904ca84dcccbb165b23f6d5f536bdff69f01b75a371de75f07a79253a217689a&amp;req=digiEsB7lINcWvMW1HO4zTz87mfOQrfjTn79PVVuT3tZxubgt%2BuMjZRbYbNX%0A69S4%0A)
 
 4. Sign in with your Claude account in the sidebar, and optionally enable your connectors.
 

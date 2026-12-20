@@ -42,7 +42,7 @@ Claude Cowork is on by default, but organization owners can manually disable it.
 
 4. Toggle off to disable Cowork for all users in your organization.
 
-This toggle controls whether Cowork is available at all. Whether sessions can run in the cloud is a separate control.
+This toggle controls whether Cowork is available at all. It doesn't turn off Claude Duet. Whether sessions can run in the cloud is a separate control.
 
 **Note:** This is an organization-wide setting. On Enterprise plans, you can use groups and custom roles to enable Cowork for specific teams. See **[Access controls](#h_8465b1b558)** below.
 

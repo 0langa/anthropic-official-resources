@@ -54,7 +54,7 @@ Before [February 16, 2027](#when-the-fallback-ends), if you set `CLAUDE_CODE_DIS
 
 ### When Claude Code's own classifier requests end
 
-From February 16, 2027, at 18:00 UTC, if you set `CLAUDE_CODE_AUTO_MODE_SERVER=0`, Claude Code v2.1.345 or later no longer sends its own classifier requests. Outside [cloud sessions](/docs/en/claude-code-on-the-web), Claude Code also ignores the `0` from that date and asks the server to check each action that needs a check. To avoid those checks for most actions, use [Manual or Accept edits mode](/docs/en/permission-modes#switch-permission-modes).
+From February 16, 2027, at 18:00 UTC, if you set `CLAUDE_CODE_AUTO_MODE_SERVER=0`, Claude Code v2.1.345 or later no longer sends its own classifier requests, on any provider. Outside [cloud sessions](/docs/en/claude-code-on-the-web), Claude Code also ignores the `0` from that date and asks the server to check each action that needs a check. To avoid those checks for most actions, use [Manual or Accept edits mode](/docs/en/permission-modes#switch-permission-modes).
 
 On the Anthropic API, directly or through `ANTHROPIC_BASE_URL`, the server's checks also stay on from February 16, 2027, if you set `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`. Behind a gateway, [approval prompts](#stop-approval-prompts-behind-a-gateway) or denials can already replace Claude Code's own classifier requests, whatever `CLAUDE_CODE_AUTO_MODE_SERVER` is set to.
 
@@ -72,6 +72,7 @@ From February 16, 2027, you approve actions that auto mode would check, or [Clau
 
 * Sessions with a non-Claude model, which Anthropic [doesn't support](/docs/en/llm-gateway)
 * Sessions behind a gateway that doesn't forward [what the checks need](#make-the-session-eligible)
+* Sessions in a [region without the checks yet](#why-the-notice-appears)
 
 Actions that auto mode would check include shell commands that change something. Read-only actions and most file edits in your working directory still run without asking, apart from [protected paths](/docs/en/permission-modes#protected-paths).
 

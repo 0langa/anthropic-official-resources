@@ -2,7 +2,7 @@
 
 This guide explains how to enable and use connectors with Claude to enhance its capabilities.
 
-Web connectors are available for all users on Claude, Cowork, Claude Desktop, and Claude Mobile (iOS and Android). Desktop extensions are available to all users on Claude Desktop.
+Web connectors are available for all users on Claude, Cowork, Claude Desktop, and Claude Mobile (iOS and Android). They also work in Claude Duet, although some have limited features. Desktop extensions are available to all users on Claude Desktop.
 
 **Note:** Plaid is part of Personal Finance and has its own requirements and limits. Learn more about how to **[use Personal Finance in Claude](https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude)**.
 
@@ -136,13 +136,13 @@ To configure action restrictions:
 
 ### Turn on file transfers
 
-On Team and Enterprise plans, file transfers with connectors (beta) are off until an Owner or Primary Owner turns them on:
+On Team and Enterprise plans, file transfers with connectors are off until an Owner or Primary Owner turns them on:
 
 1. Navigate to **[Organization settings > Connectors](https://claude.ai/admin-settings/connectors)**.
 
 2. Under **File transfers**, turn on **File uploads to connectors**, **File downloads from connectors**, or both.
 
-Learn more about **[managing file transfers on Team and Enterprise plans](https://support.claude.com/en/articles/18534325)**.
+These settings don't cover files that a connector moves with its own tools, such as Google Drive, Gmail, or Microsoft 365. Learn more about **[managing file transfers on Team and Enterprise plans](https://support.claude.com/en/articles/18534325)**.
 
 ---
 
@@ -156,7 +156,7 @@ Once connected, services become available in your conversations:
 
 2. Hover over “Connectors” to open the menu.
 
-3. Enable the specific services you want Claude to use for that conversation by toggling them on.
+3. Enable the specific services you want Claude to use for that conversation by toggling them on. You can't turn off an app for just one Claude Duet chat.
 
 4. Claude will now be able to use these services when relevant to your requests.
 

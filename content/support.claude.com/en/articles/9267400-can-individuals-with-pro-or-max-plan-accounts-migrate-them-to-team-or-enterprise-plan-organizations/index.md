@@ -64,6 +64,8 @@ Both paths move the same content for each person. Before you confirm, the last s
 
 - Personal Finance. It isn’t available on Team and Enterprise plans. Unlink your banks before you move.
 
+- Claude Duet chats, tasks, and working notes. Save anything you need before you migrate.
+
 - Custom connectors you added yourself. You'll need to add them again in your organization account, and your organization's policy may not allow them.
 
 - Published legacy artifacts (made in a chat). Their public links stop working permanently. Publishing a legacy artifact isn't available on Team and Enterprise plans.
@@ -226,7 +228,7 @@ For the full walkthrough of your options, deadlines, and what happens to your su
 
 You may have both a personal account and an organization account tied to the same email address. You can switch between them by clicking your initials or name in the lower left corner of the screen.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1797681600&amp;signature=9940ee87fc7b892631dfa3d9277a495d228581f1c4e1c990903be7e9d2d4e570&amp;req=diMmFMh3noJbXvMW3nq%2BgXydQ01V60EGAupl6PawEbm%2BNjF1P%2BeNkHROIQBA%0A1Ko1FBj%2F9x1TQbeV0HrrKXNHpGg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312193347/712f763fc290b2488c103849f20c/0c135a6f-3442-4ee1-9ab7-98673f03ef6e?expires=1797767100&amp;signature=b0e8dc1ac1d305ba43906fe2aa50828dd64ac37bf95ddb9ef44a29b015fda99a&amp;req=diMmFMh3noJbXvMW1HO4zXhPnNcxzhhgufhmlOXMdYbWSlfZqOSe82er0YNq%0AJV3bgytvS1zO1uQHU%2Bs%3D%0A)
 
 A blue checkmark shows which account you're currently using. Click the other account to switch to it and access its separate chats and projects.
 

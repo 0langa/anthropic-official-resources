@@ -14,7 +14,7 @@ Copy feed link
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -22,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -50,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -62,9 +62,39 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 10 of 134 resources
+Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Claude for Life Sciences: Accelerating Discovery from Hypothesis to Breakthrough
+
+Join us for an exclusive look at how leading pharmaceutical companies and research institutions are transforming their R&D…
+
+Claude Science](https://claude.com/resources/webinars/claude-for-life-sciences)[Webinar On demand
+
+### Claude Code Best Practices: Power User Insights from Lightspeed Portfolio Companies
+
+Join Anthropic for an intimate technical session showing Anthropic’s best practices for getting the most from Claude Code. This…
+
+Claude Code](https://claude.com/resources/webinars/claude-code-best-practices-lightspeed)[Webinar On demand
+
+### Transforming Financial Analysis at scale: How BCI leverages Claude's Financial Analysis solution
+
+Join Anthropic and British Columbia Investment Management Corporation (BCI) for a deep dive into how AI tools like Claude’s…
+
+Claude apps 1 more: MCPMCP](https://claude.com/resources/webinars/bci-claude-financial-analysis)[Webinar On demand
+
+### Building for production ready use-cases: How Lovable scales with Claude
+
+Join Anthropic and Lovable for an exclusive technical deep dive showcasing why leading engineering teams are choosing Claude for…
+
+Claude Platform](https://claude.com/resources/webinars/production-ready-use-cases-lovable)[Webinar On demand
+
+### Deploying multi-agent systems using MCP and A2A with Claude on Vertex AI
+
+Explore how to build and connect AI agents that collaborate together to create high-performing, multi-agent systems. This…
+
+MCP 1 more: Claude PlatformClaude Platform](https://claude.com/resources/webinars/deploying-multi-agent-systems-using-mcp-and-a2a-with-claude-on-vertex-ai)[Webinar On demand
 
 ### Claude Code in Financial Services: From Analyzing Data to Modernizing Legacy Systems
 
@@ -106,29 +136,9 @@ Claude Platform](https://claude.com/resources/webinars/how-cursor-pioneering-cod
 
 Discover how Norges Bank Investment Management (NBIM), manager of the world's largest sovereign wealth fund valued at ~$1.8…
 
-Claude Platform](https://claude.com/resources/webinars/nbim-ai-journey)[Webinar On demand
+Claude Platform](https://claude.com/resources/webinars/nbim-ai-journey)
 
-### Claude Code Live: Origin story, live demos, & best practices
-
-Join the creators of Claude Code for a behind-the-scenes look at Anthropic's first AI agent. In this technical session, you'll…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-live)[Webinar On demand
-
-### AI agents in the Enterprise: Leadership lessons and demos from Box and Anthropic
-
-Join us for a technical deep dive into AI agents with leaders from Anthropic and Box. You’ll get practical leadership lessons on…
-
-Claude Platform](https://claude.com/resources/webinars/ai-agents-in-enterprise)[Webinar On demand
-
-### Claude for Work: Unlocking the power of Claude with research and the Google Workspace integration
-
-Join us for an exclusive look at Claude’s newest capabilities: Research and Google Workspace integration. In this session,…
-
-Claude apps](https://claude.com/resources/webinars/claude-for-work-research-google-integration)
-
-Showing 10 of 134 resources
-
-[View previous](https://claude.com/resources/webinars?page=9)
+[View more](https://claude.com/resources/webinars?page=11)[View previous](https://claude.com/resources/webinars?page=9)
 
 ## Webinar series
 

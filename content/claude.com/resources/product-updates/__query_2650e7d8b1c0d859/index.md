@@ -8,13 +8,19 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar Upcoming | Multiple dates
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -22,39 +28,43 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
 [Webinar Upcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 16, 2026
-
-### Let users sign up and connect to your plugin with their Claude account
-
-Developers can now add Claude as a sign in option for their plugin. Available today in beta.
-
-Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
-
-[Article Dec 16, 2026
-
-### Advancing Claude for Microsoft 365
-
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 192 resources
+Showing 12 of 194 resources
 
-[Article Nov 20, 2025
+[Article Dec 12, 2025
+
+### Making Claude a better electrical engineer
+
+How collaboration with domain experts, like custom circuit board manufacturers, helps us train Claude to handle specialized tasks more effectively.
+
+Claude Enterprise](https://claude.com/resources/articles/making-claude-a-better-electrical-engineer)[Article Dec 8, 2025
+
+### Claude Code and Slack
+
+Claude Code](https://claude.com/resources/articles/claude-code-and-slack)[Article Nov 20, 2025
 
 ### What’s new in Claude: Turning Claude into your thinking partner
 
@@ -108,16 +118,6 @@ Claude Code](https://claude.com/resources/articles/beyond-permission-prompts-mak
 
 Access Claude directly in Slack so you can get help in channels and threads, or connect your Slack workspace to Claude for searching conversations and pulling context when you need it.
 
-Claude Enterprise](https://claude.com/resources/articles/claude-and-slack)[Article Sep 29, 2025
-
-### Managing context on the Claude Developer Platform
-
-Introducing context editing and the memory tool to help developers build more effective agents that handle long-running tasks.
-
-Claude Platform](https://claude.com/resources/articles/context-management)[Article Sep 24, 2025
-
-### Claude is now available in Microsoft 365 Copilot
-
-Claude apps](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)
+Claude Enterprise](https://claude.com/resources/articles/claude-and-slack)
 
 [View more](https://claude.com/resources/product-updates?page=14)[View previous](https://claude.com/resources/product-updates?page=12)

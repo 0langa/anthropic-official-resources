@@ -14,7 +14,7 @@ Copy feed link
 
 Live and recorded sessions with Anthropic and customer teams — demos, deep dives, Q&A, and practical takeaways.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -22,7 +22,7 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -50,7 +50,7 @@ A briefing for CISOs and security leaders on what attackers can do with AI now, 
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -65,6 +65,46 @@ Advanced filters
 Showing 12 of 134 resources
 
 [Webinar On demand
+
+### Claude Security: Putting Claude to Work for Defenders
+
+The metric that matters for security teams today is time from scan to shipped fix. Claude Security is built around closing that…
+
+Claude Security 1 more: Claude CodeClaude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/7719518b-b40a-4d50-9935-b8cc87ac477c)[Webinar On demand
+
+### How Anthropic’s sales team run their week with Cowork
+
+Two members of Anthropic's sales team, Travis Bryant, Head of US Mid-Market GTM, and Brittney Tong, Growth Account Executive,…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8928734f-e18b-4d7e-82af-a58cf01a288e)[Webinar On demand
+
+### Claude Code for State and Local Governments
+
+A live, demo-first session on how SLED IT and digital services teams are using Claude Code to understand and safely change…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/026eae32-e421-4721-86c6-5dc4e8615436)[Webinar On demand
+
+### How legal teams put Claude to work
+
+Over the last few months, in-house legal teams and firms have put Claude Cowork to work on the documents that eat the week —…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a3112c1-9653-4d0c-96cd-04a27879708a)[Webinar On demand
+
+### How Warp builds self improving agents on Claude
+
+Most teams deploy an agent, watch it work, and move on. Warp built something different: agents that study how your team corrects…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63497838-a5c5-4daa-897b-f646174d573e)[Webinar On demand
 
 ### Secure the Advantage: A CISO’s Guide to Agentic AI
 
@@ -120,47 +160,7 @@ Healthcare workers are using Claude Code to build tools for patient care. See wh
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ee5e1e18-1ace-4c7f-a20f-c4a69bb7247f)[Webinar On demand
-
-### Claude for Legal teams
-
-Watch Claude Cowork tackle the legal work that eats up your week. We'll show how in-house teams and firms are using Cowork…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b95a2b46-e771-49e8-937f-482a74f2e590)[Webinar On demand
-
-### Deploying Claude Cowork across the Enterprise — with PayPal
-
-Rolling Claude Cowork out to a handful of early adopters is one thing. Rolling it out to an entire organization is another. This…
-
-Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8c9b1a0b-1455-4b63-8a72-ec7ca117423b)[Webinar On demand
-
-### Plan First, Ship Faster: How CodeRabbit Built Agent Orchestration on Claude
-
-AI coding tools helped engineering teams ship faster, but faster doesn't mean aligned. CodeRabbit saw this firsthand across…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/90b5f908-1202-448f-a85e-185adfa521cd)[Webinar On demand
-
-### What We Shipped: Feature Updates, Tips, and Live Q&A with the Claude Code Team
-
-Join the team for a monthly look at what we’ve shipped and how to get the most out of Claude Code. We’ll walk through the latest…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9e373c2d-26b9-4a37-917d-c355df38c6a1)[Webinar On demand
-
-### Ship Code Faster with Claude Code on Vertex AI
-
-Explore how to build and access Claude Code on Vertex AI to accelerate your development workflows. In this technical webinar,…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0e1d85b2-da2f-4607-a115-0e55b0a48d06)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ee5e1e18-1ace-4c7f-a20f-c4a69bb7247f)
 
 [View more](https://claude.com/resources/webinars?page=8)[View previous](https://claude.com/resources/webinars?page=6)
 

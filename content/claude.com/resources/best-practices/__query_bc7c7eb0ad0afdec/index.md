@@ -58,9 +58,29 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 251 resources
+Showing 12 of 254 resources
 
-[Article Dec 8, 2026
+[Article Dec 14, 2026
+
+### Don't let infrastructure slow down your agent build
+
+Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
+
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
+
+### Giving defenders the advantage in the AI transition
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Video 7 min watch
+
+### Claude Code Review, explained
+
+Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)[Article Dec 8, 2026
 
 ### Our PRs doubled every 45 days. Here's how code review kept up.
 
@@ -126,26 +146,6 @@ How end-to-end, property and differential tests let coding agents verify their w
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)[Article Nov 13, 2026
-
-### Building always-on agents
-
-Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
-
-Claude Platform](https://claude.com/resources/articles/building-always-on-agents)[Article Nov 13, 2026
-
-### The Claude Tag guide for startups
-
-How leading startups use Claude Tag to ship faster and scale operations
-
-Claude Tag](https://claude.com/resources/articles/claude-tag-guide-for-startups)[Webinar On demand
-
-### Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One
-
-Most nonprofit staff on Claude open a chat, get a decent but generic answer, and go back to doing it by hand.
-
-Claude for Nonprofits
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6f40c8ed-a9d9-46cd-8749-62b21d35e1a4)
+(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
 
 [View more](https://claude.com/resources/best-practices?page=3)[View previous](https://claude.com/resources/best-practices)

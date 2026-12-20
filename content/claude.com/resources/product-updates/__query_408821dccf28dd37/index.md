@@ -8,13 +8,19 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar Upcoming | Multiple dates
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -22,39 +28,43 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
 [Webinar Upcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 16, 2026
-
-### Let users sign up and connect to your plugin with their Claude account
-
-Developers can now add Claude as a sign in option for their plugin. Available today in beta.
-
-Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
-
-[Article Dec 16, 2026
-
-### Advancing Claude for Microsoft 365
-
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 192 resources
+Showing 12 of 194 resources
 
-[Article Aug 21, 2026
+[Article Aug 26, 2026
+
+### Claude in Chrome is generally available
+
+Give Claude a task in your browser, work across tabs, and continue the conversation in the desktop, mobile, and web apps.
+
+Claude Cowork 1 more: Claude appsClaude apps](https://claude.com/resources/articles/claude-in-chrome-generally-available)[Article Aug 25, 2026
+
+### Claude's memory works everywhere, and you decide what's in it
+
+Claude Cowork](https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it)[Article Aug 21, 2026
 
 ### Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders](https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders)[Article Aug 20, 2026
 
@@ -98,18 +108,6 @@ Claude Enterprise 3 more: Claude apps, Claude Cowork, and Claude CodeClaude apps
 
 ### Bringing MCP 2026-07-28 to Claude
 
-Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude)[Article Jul 23, 2026
-
-### Think through hard problems in voice mode
-
-Starting today, voice mode runs on Claude Opus, Claude Sonnet, and Claude Haiku, reaches the tools you’ve connected like Gmail and Slack, and speaks many more languages.
-
-Claude apps](https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode)[Article Jul 7, 2026
-
-### Claude Cowork is coming to mobile and web
-
-Your work goes everywhere with you, and keeps going without you.
-
-Claude Cowork](https://claude.com/resources/articles/cowork-web-mobile)
+Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude)
 
 [View more](https://claude.com/resources/product-updates?page=8)[View previous](https://claude.com/resources/product-updates?page=6)

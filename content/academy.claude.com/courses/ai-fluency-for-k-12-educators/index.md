@@ -26,23 +26,23 @@ Go in order, or jump to the one you need.
 
 ### Introduction and AI Fluency framework
 
-[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-k-12-educators-btj8yso2.png)3:59Welcome to AI Fluency for educatorsLesson 2 · Read and watch · 15 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/welcome-to-ai-fluency-for-k-12-educators)[![](https://academy.claude.com/assets/v1/the-4d-framework-jr1qn1ds.png)6:45The 4D FrameworkLesson 3 · Read and watch · 19 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/the-4d-framework)[![](https://academy.claude.com/assets/v1/explore-ewk6dapl.png)Explore!Lesson 4 · Practice · 1 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/explore)
+[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-k-12-educators-btj8yso2.png)Welcome to AI Fluency for educatorsLesson 2 · Read and watch · 15 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/welcome-to-ai-fluency-for-k-12-educators)[![](https://academy.claude.com/assets/v1/the-4d-framework-jr1qn1ds.png)The 4D FrameworkLesson 3 · Read and watch · 19 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/the-4d-framework)[![](https://academy.claude.com/assets/v1/explore-ewk6dapl.png)Explore!Lesson 4 · Practice · 1 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/explore)
 
 ### How AI works
 
-[![](https://academy.claude.com/assets/v1/ai-capabilities-and-limitations-hcqfzrzi.png)11:35AI capabilities and limitationsLesson 5 · Read and watch · 23 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations)
+[![](https://academy.claude.com/assets/v1/ai-capabilities-and-limitations-hcqfzrzi.png)AI capabilities and limitationsLesson 5 · Read and watch · 23 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations)
 
 ### Using AI responsibly
 
-[![](https://academy.claude.com/assets/v1/creating-high-quality-ai-outputs-in-your-teaching-practice-dk74rg3g.png)9:30Creating high quality AI outputsLesson 6 · Read and watch · 23 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice)[![](https://academy.claude.com/assets/v1/ethics-responsible-use-mzxuh04f.png)9:44Ethics & responsible AI useLesson 7 · Read and watch · 23 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ethics-responsible-use)[![](https://academy.claude.com/assets/v1/ai-s-constitution-pedagogy-and-you-g8xfi9mo.png)5:42AI's constitution, pedagogy, and youLesson 8 · Read and watch · 18 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you)
+[![](https://academy.claude.com/assets/v1/creating-high-quality-ai-outputs-in-your-teaching-practice-dk74rg3g.png)Creating high quality AI outputsLesson 6 · Read and watch · 23 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice)[![](https://academy.claude.com/assets/v1/ethics-responsible-use-mzxuh04f.png)Ethics & responsible AI useLesson 7 · Read and watch · 23 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ethics-responsible-use)[![](https://academy.claude.com/assets/v1/ai-s-constitution-pedagogy-and-you-g8xfi9mo.png)AI's constitution, pedagogy, and youLesson 8 · Read and watch · 18 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-s-constitution-pedagogy-and-you)
 
 ### Putting it all together
 
-[![](https://academy.claude.com/assets/v1/tying-it-all-together-ef1j557s.png)7:22Tying it all togetherLesson 9 · Read and watch · 20 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/tying-it-all-together)
+[![](https://academy.claude.com/assets/v1/tying-it-all-together-ef1j557s.png)Tying it all togetherLesson 9 · Read and watch · 20 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/tying-it-all-together)
 
 ### Conclusion and badge
 
-[![](https://academy.claude.com/assets/v1/closure-and-enrichment-l5vefzsw.png)3:00Closure and enrichmentLesson 10 · Read and watch · 16 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/closure-and-enrichment)[![](https://academy.claude.com/assets/v1/t13-obiuwd2d.png)Course QuizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/course-quiz)
+[![](https://academy.claude.com/assets/v1/closure-and-enrichment-l5vefzsw.png)Closure and enrichmentLesson 10 · Read and watch · 16 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/closure-and-enrichment)[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course QuizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/course-quiz)
 
 ## About this course
 

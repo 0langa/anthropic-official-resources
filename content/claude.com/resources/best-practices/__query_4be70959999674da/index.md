@@ -58,9 +58,30 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 251 resources
+Showing 12 of 254 resources
 
-[Article Sep 28, 2026
+[Webinar On demand
+
+### Enterprise Transformation with Claude on AWS: Paths to Production
+
+There's no single path to running Claude on AWS. What you build depends on what your compliance team needs, what your engineers…
+
+Claude Platform 1 more: Claude EnterpriseClaude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ceba8af9-f89f-4c14-bfda-7b2bf684e185)[Article Sep 30, 2026
+
+### How Anthropic's sales team rebuilt inbound with Claude Managed Agents
+
+Carl Johnson, a sales development leader at Anthropic, shares how a Claude-powered buying agent now answers most inbound customers, and how that changed the way our sales team works.
+
+Claude Platform](https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents)[Article Sep 29, 2026
+
+### Agents you can coach: how Asana builds human-agent teams with Claude
+
+Arnab Bose, Chief Product Officer at Asana, on how Asana runs AI agents as teammates with scoped roles, shared memory, and work that everyone can see.
+‍
+
+Claude Platform](https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude)[Article Sep 28, 2026
 
 ### Automating eval design and hillclimbing with Claude
 
@@ -128,30 +149,6 @@ Claude apps
 
 How to organize AI-driven modernization projects for critical systems and regulated enterprises.
 
-Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 22, 2026
-
-### Getting the most out of Opus 5.5 in Claude and Claude Code
-
-How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
-
-Claude Code 1 more: Claude appsClaude apps
-
-(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Webinar On demand
-
-### Enterprise Readiness: A CISO's Guide to Deploying Claude
-
-The best security teams don't block AI. They lead the rollout, with full visibility into who uses it, what data it touches, and…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[Webinar On demand
-
-### Inside Claude for Financial Advisors
-
-Most advisors spend more of their week getting ready for client meetings and following up on them than sitting with clients. One…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)
+Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)
 
 [View more](https://claude.com/resources/best-practices?page=6)[View previous](https://claude.com/resources/best-practices?page=4)

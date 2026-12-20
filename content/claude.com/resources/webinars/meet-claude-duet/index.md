@@ -1,4 +1,4 @@
-Dec 17, 2026 — 11:00 AM – 12:00 PM PT
+On demand
 
 # Meet Claude Duet: Your Proactive Agent for Work
 
@@ -10,7 +10,7 @@ This session is for anyone with a lot on their plate who wants to make room for 
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

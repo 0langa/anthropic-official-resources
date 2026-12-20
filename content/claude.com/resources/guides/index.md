@@ -8,7 +8,7 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 Step-by-step walkthroughs and practical playbooks for getting the most out of Claude.
 
-[Guide 38 min read
+[Guide 37 min read
 
 ### Claude Science product guide
 
@@ -16,7 +16,7 @@ A practical deployment guide: which Claude surface to use when, and how to roll 
 
 Claude Science](https://claude.com/resources/guides/claude-science-product-guide)
 
-[Guide 35 min read
+[Guide 34 min read
 
 ### The Enterprise AI Transformation Guide for Life Sciences
 
@@ -46,7 +46,7 @@ Claude Code 1 more: MCPMCP](https://claude.com/resources/guides/zero-trust-for-a
 
 We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)
 
-[Guide 38 min read
+[Guide 37 min read
 
 ### Claude Science product guide
 
@@ -64,13 +64,13 @@ Showing 11 of 18 resources
 
 ### The AI investment firm
 
-We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)[Guide 38 min read
+We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)[Guide 37 min read
 
 ### Claude Science product guide
 
 A practical deployment guide: which Claude surface to use when, and how to roll out Claude Science in a research org.
 
-Claude Science](https://claude.com/resources/guides/claude-science-product-guide)[Guide 35 min read
+Claude Science](https://claude.com/resources/guides/claude-science-product-guide)[Guide 34 min read
 
 ### The Enterprise AI Transformation Guide for Life Sciences
 

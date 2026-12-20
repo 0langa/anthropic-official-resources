@@ -43,7 +43,7 @@ Claude Cowork
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a3112c1-9653-4d0c-96cd-04a27879708a)
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 
@@ -63,7 +63,7 @@ Advanced filters
 
 Showing 9 of 9 resources
 
-[Webinar Dec 15, 2026
+[Webinar On demand
 
 ### How legal teams can get started with Claude
 

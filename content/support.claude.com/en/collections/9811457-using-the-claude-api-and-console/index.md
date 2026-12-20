@@ -36,4 +36,4 @@
 
 [Turn on data retention for a Workspace in a zero data retention organization](https://support.claude.com/en/articles/16824617-turn-on-data-retention-for-a-workspace-in-a-zero-data-retention-organization)
 
-[Set up separate workspaces to offer zero data retention to your customers](https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers)
+[Set up separate workspaces to offer zero data retention to your customers on Covered Models](https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers-on-covered-models)

@@ -10,7 +10,7 @@ Sellers can now research companies, prep for calls, review pipeline, and draft C
 
 Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
 
-Embedded media: https://www.youtube-nocookie.com/embed/t6z0Ea0GwSk?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
+Embedded media: https://assets.claude.com/42c40003c2f9f8532f439e58f94d7918bcee56af.mp4
 
 Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
 
@@ -47,7 +47,7 @@ Alexa Vignone President and Chief Revenue Officer, Salesforce
 
 ## **Getting started**
 
-Salesforce in Claude is generally available on Team and Enterprise plans. The [Salesforce MCP](https://claude.ai/directory/bundles/salesforce) is available to install directly through the marketplace today. To install the plugin, admins can request access through [AgentExchange](https://agentexchange.salesforce.com/sales-cloud-in-claude-beta-access) and connect Salesforce once for their entire organization. For admins, we have a [setup guide](https://support.claude.com/en/articles/16952184) with instructions on how to turn this on for your org. For sales leaders, we have a [guide on running an effective sales organization with Claude](https://claude.com/resources/articles/building-an-ai-native-revenue-organization).
+[Salesforce in Claude](https://claude.ai/customize/plugins/id/a8c81f06-e5b9-4327-a57a-11c5fdf89b47%40anthropic-plugin-directory?via=directory) is generally available on Team and Enterprise plans. To get started, a Salesforce admin turns it on in Salesforce, then a Claude admin adds the plugin and connects it once for the entire organization. From there, sellers sign in with their own Salesforce accounts. For admins, we have a [setup guide](https://support.claude.com/en/articles/16952184-set-up-salesforce-in-claude-for-your-organization) with requirements and full instructions. For sales leaders, we have a [guide on running an effective sales organization with Claude](https://claude.com/resources/articles/building-an-ai-native-revenue-organization).
 
 *This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.*
 
@@ -57,7 +57,27 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 16, 2026
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
 
 ### Let users sign up and connect to your plugin with their Claude account
 
@@ -67,25 +87,7 @@ Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-a
 
 ### Advancing Claude for Microsoft 365
 
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
-
-### Making Claude Science easier to use and share
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 14, 2026
-
-### Introducing a model router for Claude Enterprise
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
-
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 14, 2026
-
-### Make your own phone widgets with Claude
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
 
 View more
 

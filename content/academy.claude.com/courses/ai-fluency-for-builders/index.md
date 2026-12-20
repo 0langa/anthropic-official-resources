@@ -22,27 +22,27 @@ Go in order, or jump to the one you need.
 
 ### Introduction and AI Fluency framework
 
-[![](https://academy.claude.com/assets/v1/ai-fluency-for-builders-epel3twj.png)3:49Welcome to AI Fluency for buildersLesson 1 · Read and watch · 16 minStart](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders)[![](https://academy.claude.com/assets/v1/the-4d-framework-f1x1m7ei.png)6:35The 4D FrameworkLesson 2 · Read and watch · 19 min](https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework)
+[![](https://academy.claude.com/assets/v1/ai-fluency-for-builders-epel3twj.png)Welcome to AI Fluency for buildersLesson 1 · Read and watch · 16 minStart](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders)[![](https://academy.claude.com/assets/v1/the-4d-framework-f1x1m7ei.png)The 4D FrameworkLesson 2 · Read and watch · 19 min](https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework)
 
 ### How AI works
 
-[![](https://academy.claude.com/assets/v1/ai-capabilities-and-limitations-nht9e6sr.png)11:36AI capabilities & limitationsLesson 3 · Read and watch · 25 min](https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations)
+[![](https://academy.claude.com/assets/v1/ai-capabilities-and-limitations-nht9e6sr.png)AI capabilities & limitationsLesson 3 · Read and watch · 25 min](https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations)
 
 ### The 4D framework for builders
 
-[![](https://academy.claude.com/assets/v1/delegation-the-builder-s-toolkit-ic1q838a.png)4:27Delegation & the builder's toolkitLesson 4 · Read and watch · 17 min](https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit)[![](https://academy.claude.com/assets/v1/description-building-great-things-e2vd8qpx.png)5:06Description & building great thingsLesson 5 · Read and watch · 17 min](https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things)
+[![](https://academy.claude.com/assets/v1/delegation-the-builder-s-toolkit-ic1q838a.png)Delegation & the builder's toolkitLesson 4 · Read and watch · 17 min](https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit)[![](https://academy.claude.com/assets/v1/description-building-great-things-e2vd8qpx.png)Description & building great thingsLesson 5 · Read and watch · 17 min](https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things)
 
 ### Discernment for builders
 
-[![](https://academy.claude.com/assets/v1/discernment-for-code-oepjbmu2.png)4:36Discernment for codeLesson 6 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code)[![](https://academy.claude.com/assets/v1/discernment-for-user-experience-jpjqeqsl.png)2:22Discernment for user experienceLesson 7 · Read and watch · 14 min](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience)
+[![](https://academy.claude.com/assets/v1/discernment-for-code-oepjbmu2.png)Discernment for codeLesson 6 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code)[![](https://academy.claude.com/assets/v1/discernment-for-user-experience-jpjqeqsl.png)Discernment for user experienceLesson 7 · Read and watch · 14 min](https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience)
 
 ### Tying it all together
 
-[![](https://academy.claude.com/assets/v1/stand-behind-what-you-build-jt0gwrov.png)3:10Stand behind what you buildLesson 8 · Read and watch · 15 min](https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build)
+[![](https://academy.claude.com/assets/v1/stand-behind-what-you-build-jt0gwrov.png)Stand behind what you buildLesson 8 · Read and watch · 15 min](https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build)
 
 ### Wrapping up
 
-[![](https://academy.claude.com/assets/v1/closure-looking-forward-blu49pav.png)3:56Closure & looking forwardLesson 9 · Read and watch · 16 min](https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward)[![](https://academy.claude.com/assets/v1/t13-obiuwd2d.png)Course quizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-builders/course-quiz)
+[![](https://academy.claude.com/assets/v1/closure-looking-forward-blu49pav.png)Closure & looking forwardLesson 9 · Read and watch · 16 min](https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward)[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-builders/course-quiz)
 
 ## About this course
 

@@ -269,19 +269,21 @@ With neither set, PR Steward can use your organization's [default environment](/
 
 ### Run PR Steward in a self-hosted environment
 
-For the environment that PR Steward runs in, you can select a [self-hosted environment](/docs/en/self-hosted-environments). Its runners need Claude Code v2.1.317 or later. The [limits on approvals and merges](/docs/en/pr-steward-security#limits-on-approvals-and-merges) are described for Anthropic-hosted sessions only. On a runner without [Anthropic-managed git](/docs/en/self-hosted-environments-deploy#use-the-anthropic-git-proxy), PR Steward pushes with the runner's own git credentials.
+For the environment that PR Steward runs in, you can select a [self-hosted environment](/docs/en/self-hosted-environments). Its runners need Claude Code v2.1.317 or later.
+
+> [!NOTE]
+>
+> From [February 16, 2027](/docs/en/auto-mode-classifier-billing#when-the-fallback-ends), your runners need Claude Code v2.1.345 or later to run PR Steward. Before that date, follow the steps in [Update runners for auto mode](/docs/en/self-hosted-environments-deploy#update-runners-for-auto-mode). To stay at or above PR Steward's minimum version, [upgrade your runners](/docs/en/self-hosted-environments-deploy#pin-the-version) as new Claude Code releases come out.
+>
+> If your runners set [`CLAUDE_CODE_AUTO_MODE_SERVER`](/docs/en/env-vars) to `0`, make sure that any proxy or gateway [passes auto mode's server review through](/docs/en/auto-mode-classifier-billing#make-the-session-eligible), then remove the variable. It's a temporary setting.
+
+The [limits on approvals and merges](/docs/en/pr-steward-security#limits-on-approvals-and-merges) are described for Anthropic-hosted sessions only. On a runner without [Anthropic-managed git](/docs/en/self-hosted-environments-deploy#use-the-anthropic-git-proxy), PR Steward pushes with the runner's own git credentials.
 
 > [!WARNING]
 >
 > In a self-hosted environment, Claude can reach GitHub directly with [any GitHub credential that a session can read](/docs/en/self-hosted-environments-deploy#harden-your-deployment). Anthropic's service can't refuse an approval that's made that way. GitHub can count it toward the approvals that you require.
 
 In a self-hosted environment, PR Steward doesn't load a `CLAUDE.md` or rules file from the runner or from the runner's checkout of the pull request. It doesn't load a [managed `CLAUDE.md`](/docs/en/memory#deploy-organization-wide-claude-md). Put what PR Steward should follow [on the repository's default branch](/docs/en/pr-steward-pull-requests#save-pr-steward-instructions-for-everyone-in-a-repository).
-
-> [!NOTE]
->
-> To stay at or above PR Steward's minimum version, [upgrade your runners](/docs/en/self-hosted-environments-deploy#pin-the-version) as new Claude Code releases come out.
->
-> If your runners set [`CLAUDE_CODE_AUTO_MODE_SERVER`](/docs/en/env-vars) to `0`, make sure that any proxy or gateway [passes auto mode's server review through](/docs/en/auto-mode-classifier-billing#make-the-session-eligible), then remove the variable. It's a temporary setting.
 
 ### Give PR Steward credentials from a Claude Tag bundle
 

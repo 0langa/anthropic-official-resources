@@ -200,7 +200,7 @@ Your organization's artifacts don't appear on Explore or on Claude profiles for 
 
 **Organization settings** don't make your profile public or private, because it belongs to your own account. Learn more about **[Claude profiles and usernames](https://support.claude.com/en/articles/18519800)**.
 
-Profiles are available on Max and Ultra plans.
+Profiles are available on Pro, Max, and Ultra plans.
 
 ### Search engines
 

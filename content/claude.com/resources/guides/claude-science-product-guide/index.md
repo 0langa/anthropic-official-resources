@@ -8,4 +8,4 @@ This guide covers which Claude surface to reach for when, then goes deep on depl
 
 [Start reading](https://claude.com/resources/guides/claude-science-product-guide/foreword)[Download now](https://assets.claude.com/b3b5bed92304446a922204a173a864d75a04f2a4.pdf?dl=)
 
-38 min read
+37 min read

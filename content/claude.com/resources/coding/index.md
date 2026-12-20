@@ -10,14 +10,6 @@ Writing, reviewing, and shipping software with Claude.
 
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
-
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
-
-[Webinar Upcoming | Multiple dates
-
 ### Claude Code: Advanced
 
 You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90…
@@ -32,23 +24,21 @@ This Claude Code workshop, presented with Tenex, is a 1.5 hour product experienc
 
 Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
 
-[Article Dec 16, 2026
-
-### Rethinking Claude Code best practices
-
-Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
-
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### From Claude Code to an AI-native SDLC
 
 In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
 
 Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)
+
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
 [Webinar Upcoming | Multiple dates
 
@@ -58,19 +48,21 @@ New to Claude Code? You’re in the right place. Join Anthropic's Claude Code sp
 
 Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
 
-Featured resource 1 of 5: Claude Code: Foundations
+[Webinar Upcoming | Multiple dates
+
+### Claude Code: Advanced
+
+You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90…
+
+Claude Code](https://claude.com/resources/webinars/claude-code-workshop-advanced)
+
+Featured resource 1 of 5: Claude Code: Advanced
 
 Advanced filters
 
-Showing 11 of 146 resources
+Showing 11 of 149 resources
 
-[Webinar Upcoming | Dec 17, 2026
-
-### From Claude Code to an AI-native SDLC
-
-In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
-
-Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Webinar Upcoming | Multiple dates
+[Webinar Upcoming | Multiple dates
 
 ### Claude Code: Foundations
 
@@ -88,7 +80,29 @@ Claude Code](https://claude.com/resources/webinars/claude-code-workshop-advanced
 
 This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
 
-Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)[Article Dec 16, 2026
+Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)[Webinar On demand
+
+### From Claude Code to an AI-native SDLC
+
+In this session, Anthropic's Applied AI team shares the path we follow with enterprise engineering organizations, from first use of Claude Code to an AI-native process running in your own environment, under your own controls.
+
+Claude Code](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
 
 ### Rethinking Claude Code best practices
 
@@ -112,26 +126,6 @@ Claude Code
 
 ### Engineers, agents, and Black Friday: what Shopify learned at peak
 
-As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[Article Dec 3, 2026
-
-### Understanding the business value of Claude Code
-
-We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
-
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Nov 25, 2026
-
-### Migrating our Messages API to Rust
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/research/migrating-api-to-rust)[Article Nov 23, 2026
-
-### The enterprise guide to securing coding agents
-
-How security and technical leaders can understand and bound risk as they scale Claude Code
-
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
+As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)
 
 [View more](https://claude.com/resources/coding?page=2)

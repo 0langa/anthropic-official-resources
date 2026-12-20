@@ -62,19 +62,13 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 24 of 134 resources
+Showing 23 of 134 resources
 
 ## Upcoming webinars
 
 Register for the live sessions with Anthropic and partner teams — bring your questions and get answers in real time.
 
-[Webinar Upcoming | Dec 18, 2026
-
-### Connectors: put Claude to work in the tools you use every day
-
-A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
-
-Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Dec 22, 2026
 
 ### Scheduled tasks: hand Claude the work you repeat every week
 
@@ -152,7 +146,13 @@ Claude Code](https://claude.com/resources/webinars/claude-code-foundations-serie
 
 Missed the session? Stream past sessions anytime and catch up at your own pace.
 
-[Webinar Dec 17, 2026
+[Webinar Dec 18, 2026
+
+### Connectors: put Claude to work in the tools you use every day
+
+A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
+
+Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Webinar Dec 17, 2026
 
 ### Back to Individual Contributor (IC)
 
@@ -196,15 +196,7 @@ As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, 
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)[Webinar On demand
-
-### How the Claude Code team does code review
-
-When agents write the code, pull requests pile up faster than anyone can read them.
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469060fe-0d95-4f43-8c9d-789fd12392c9)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)
 
 [View more](https://claude.com/resources/webinars?page=2)
 

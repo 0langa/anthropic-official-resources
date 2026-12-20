@@ -8,13 +8,19 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar Upcoming | Multiple dates
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -22,39 +28,41 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
+[Article Dec 17, 2026
+
+### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+
+Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
 [Webinar Upcoming | Multiple dates
 
 ### Unified Claude: Security and admins Q&A session
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
-[Article Dec 16, 2026
-
-### Let users sign up and connect to your plugin with their Claude account
-
-Developers can now add Claude as a sign in option for their plugin. Available today in beta.
-
-Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
-
-[Article Dec 16, 2026
-
-### Advancing Claude for Microsoft 365
-
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
-
-[Webinar Upcoming | Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
 
 Advanced filters
 
-Showing 12 of 192 resources
+Showing 12 of 194 resources
 
-[Article May 7, 2026
+[Article May 11, 2026
+
+### Introducing the Claude Platform on AWS
+
+Claude Platform](https://claude.com/resources/articles/claude-platform-on-aws)[Article May 11, 2026
+
+### Agent view in Claude Code
+
+Claude Code](https://claude.com/resources/articles/agent-view-in-claude-code)[Article May 7, 2026
 
 ### Collaborate with Claude across Excel, PowerPoint, Word and Outlook
 
@@ -107,20 +115,6 @@ Claude Enterprise](https://claude.com/resources/articles/cowork-for-enterprise)[
 
 Pair Opus as an advisor with Sonnet or Haiku as an executor, and get near Opus-level intelligence in your agents at a fraction of the cost.
 
-Claude Platform](https://claude.com/resources/articles/the-advisor-strategy)[Article Apr 8, 2026
-
-### Claude Managed Agents: get to production 10x faster
-
-Announcing Claude Managed Agents, Anthropic's new suite of composable APIs for building and deploying cloud-hosted agents at scale.
-
-Claude Platform](https://claude.com/resources/articles/claude-managed-agents)[Webinar On demand
-
-### What We Shipped: Feature Updates, Tips, and Live Q&A with the Claude Code Team
-
-Join the team for a monthly look at what we’ve shipped and how to get the most out of Claude Code. We’ll walk through the latest…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9e373c2d-26b9-4a37-917d-c355df38c6a1)
+Claude Platform](https://claude.com/resources/articles/the-advisor-strategy)
 
 [View more](https://claude.com/resources/product-updates?page=11)[View previous](https://claude.com/resources/product-updates?page=9)

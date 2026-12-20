@@ -141,7 +141,7 @@ Your usage is counted in tokens, which are small units of text Claude processes.
 
 The cost that matters more is the cost per task. A more capable model often finishes a difficult task in fewer turns. So a more capable model can cost less per task on long or hard work, even though it costs more per token. This is one reason we recommend starting on Opus.
 
-Diagram: why a more capable model can cost less per task on long or ambiguous work.
+Diagram: Two illustrations compare how many turns a less capable and a more capable model take on a clear task versus a long or ambiguous one, showing which costs less per task overall.
 
 A clearly defined task
 

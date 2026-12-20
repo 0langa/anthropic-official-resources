@@ -54,7 +54,7 @@ A removed card isn't used for future renewals or auto-reload unless you add it b
 
 If you want to use a name other than the one tied to your payment method, check the "Use a different name on invoices" box when adding or updating your payment method in **[Settings > Billing](https://claude.ai/settings/billing)**.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922141785/666191101c11030b05f03a668a74/image.png?expires=1797593400&amp;signature=beb4c67e3817d6c0a43ae143e7176fe2adfc692f18604773c5bd9453b710a097&amp;req=dSklFMh6nIZXXPMW1HO4zVXW8WquYjDIQoNvNFTb5ceajeZW4yY6YEmJqu8d%0AqmZ7hKByoOVDfJvRPqk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1922141785/666191101c11030b05f03a668a74/image.png?expires=1797766200&amp;signature=d3ca377568337658a118023312b39ab1fa9a93e0914cdcb418d51f6acfebb9e9&amp;req=dSklFMh6nIZXXPMW1HO4zVXW8WqsbTXOQoNvNFTb5cd%2BOLoWxHRokgtHON%2BY%0AHel5k4RuksZ3Ss73IKw%3D%0A)
 
 ## How can I edit a paid invoice?
 
@@ -78,4 +78,4 @@ If you've paid for a Pro, Max, or Ultra plan but are not seeing this reflected i
 
 ## Where can I see my monthly API credits?
 
-In the Claude Console. All credits appear under **[Settings > Billing](https://platform.claude.com/settings/billing)** in your linked Console organization, with their amount and expiry date. Usage is never charged to your Claude plan. Learn more about **[monthly API credits for Max, Ultra, and Team plans](https://support.claude.com/en/articles/17154008)**.
+In the Claude Console. All credits appear on the **[Billing page](https://platform.claude.com/spending/billing)** in your linked Console organization, with their amount and expiry date. Usage is never charged to your Claude plan. Learn more about **[monthly API credits for Max, Ultra, and Team plans](https://support.claude.com/en/articles/17154008)**.

@@ -100,7 +100,7 @@ Claude Duet also works with a few partner services:
 
 - **Shop Pay:** Pay for purchases you approve with Shop Pay, Shopify's wallet. Learn more about **[how to use Shop Pay with Claude Duet](https://support.claude.com/en/articles/17666489)**.
 
-Claude Duet is designed to ask before each purchase, and each purchase uses a one-time card that works once, up to the amount you approved. Link and Shop Pay are available only in Claude Duet for now, on Pro, Max, and Ultra plans in the US. You connect them in Claude Duet, not in the connectors directory.
+Claude Duet is designed to ask before each purchase, and each purchase uses a one-time card that works once, up to the amount you approved. Link and Shop Pay are available only in Claude Duet for now, on Pro, Max, and Ultra plans. Link is available in the US, Brazil, Canada, Japan, Mexico, and Singapore. Shop Pay is available in the US. You connect them in Claude Duet, not in the connectors directory.
 
 ---
 
@@ -174,7 +174,7 @@ Claude Duet is designed to show you what it's about to do and wait for your appr
 
 Claude Duet reads content written by other people, such as email and web pages, and that content can contain instructions meant to mislead it. This is called *prompt injection*. Claude Duet is built to treat what it reads as information and to act on what you ask, but no defense is perfect, which is one reason it's designed to wait for your approval before consequential actions.
 
-When a site asks for a password, you type it into a separate form on your device. The form sends it straight to the browser, which is designed to keep it out of your chat with Claude Duet. If a site asks for a human check, Claude Duet asks you how to continue, and you can take control or cancel.
+When a site asks for a password, you type it into a separate form on your device. The form sends it straight to the browser, which is designed to keep it out of your chat with Claude Duet. If saved logins are available to you, you can also save the login so Claude Duet can use it the next time it signs in to that site. Learn more about **[using saved logins in Claude](https://support.claude.com/en/articles/19073289)**. If a site asks for a human check, Claude Duet asks you how to continue, and you can take control or cancel.
 
 ---
 
@@ -188,7 +188,7 @@ Claude Duet may make small changes without asking, like saving an email draft or
 
 ## What Claude can see when you take control of the cloud browser
 
-You can take control of Claude Duet's browser when Claude asks you to, or when it's open on a website. Then you can type, click, or finish a step yourself. While you're in control, Claude isn't watching.
+You can take control of Claude Duet's browser when Claude asks you to, or when it's open on a website. Then you can type, click, or finish a step yourself. If you use a screen reader, we recommend taking control in Claude Duet on the web. While you're in control, Claude isn't watching.
 
 When you hand back control of its cloud browser, Claude picks up where you left off. It can read what's on the page, including anything you typed but didn't submit, and it can use the cookies and site data saved while you were in control, like sign-ins, carts, and drafts. The browser tries to hide fields it recognizes as passwords, card numbers, security codes, and one-time codes, but websites build these fields differently, so it may not catch every one.
 
@@ -209,6 +209,8 @@ When Claude only needs you to sign in, use the secure sign-in prompt instead of 
 In Claude Duet settings, select "Pause all scheduled tasks." This stops scheduled tasks, check-ins, and the morning brief, and keeps your data.
 
 ## Delete your data
+
+**Important:** Deleting your Claude Duet data doesn't delete your saved logins, but it turns off "Always allow" for all of them. You can remove them in Settings. Learn more about **[using saved logins in Claude](https://support.claude.com/en/articles/19073289)**.
 
 To delete your Claude Duet data:
 

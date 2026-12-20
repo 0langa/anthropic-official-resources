@@ -58,7 +58,7 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 11 of 251 resources
+Showing 11 of 254 resources
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -76,13 +76,29 @@ Claude Code](https://claude.com/resources/webinars/best-practices-for-government
 
 A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Webinar Upcoming | Dec 18, 2026
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Webinar Dec 18, 2026
 
 ### Connectors: put Claude to work in the tools you use every day
 
 A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
 
-Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Article Dec 16, 2026
+Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
 
 ### How the Claude Code team uses Artifacts
 
@@ -106,26 +122,6 @@ Claude Code
 
 ### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
 
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Article Dec 14, 2026
-
-### Don't let infrastructure slow down your agent build
-
-Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
-
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
-
-### Giving defenders the advantage in the AI transition
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Video 7 min watch
-
-### Claude Code Review, explained
-
-Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
 
 [View more](https://claude.com/resources/best-practices?page=2)

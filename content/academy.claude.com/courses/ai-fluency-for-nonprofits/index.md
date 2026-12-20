@@ -22,23 +22,23 @@ Go in order, or jump to the one you need.
 
 ### Introduction and AI Fluency framework
 
-[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-nonprofits-bouofas1.png)3:20Welcome to AI Fluency for nonprofitsLesson 1 · Read and watch · 16 minStart](https://academy.claude.com/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits)[![](https://academy.claude.com/assets/v1/the-4d-framework-d3vn6317.png)5:59The 4D FrameworkLesson 2 · Read and watch · 28 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/the-4d-framework)
+[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-nonprofits-bouofas1.png)Welcome to AI Fluency for nonprofitsLesson 1 · Read and watch · 16 minStart](https://academy.claude.com/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits)[![](https://academy.claude.com/assets/v1/the-4d-framework-d3vn6317.png)The 4D FrameworkLesson 2 · Read and watch · 28 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/the-4d-framework)
 
 ### The Description-Discernment loop
 
-[![](https://academy.claude.com/assets/v1/researching-with-ai-nh9ww1k9.png)6:48Researching with AILesson 3 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/researching-with-ai)[![](https://academy.claude.com/assets/v1/writing-with-ai-ma348pqh.png)7:03Writing with AILesson 4 · Read and watch · 31 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/writing-with-ai)
+[![](https://academy.claude.com/assets/v1/researching-with-ai-nh9ww1k9.png)Researching with AILesson 3 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/researching-with-ai)[![](https://academy.claude.com/assets/v1/writing-with-ai-ma348pqh.png)Writing with AILesson 4 · Read and watch · 31 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/writing-with-ai)
 
 ### The Delegation-Diligence loop
 
-[![](https://academy.claude.com/assets/v1/using-data-with-ai-o52qwknv.png)10:43Understanding privacy and dataLesson 5 · Read and watch · 34 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data)[![](https://academy.claude.com/assets/v1/data-analysis-with-ai-c2lv7rgd.png)6:57Data analysis with AILesson 6 · Read and watch · 41 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/data-analysis-with-ai)
+[![](https://academy.claude.com/assets/v1/using-data-with-ai-o52qwknv.png)Understanding privacy and dataLesson 5 · Read and watch · 34 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data)[![](https://academy.claude.com/assets/v1/data-analysis-with-ai-c2lv7rgd.png)Data analysis with AILesson 6 · Read and watch · 41 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/data-analysis-with-ai)
 
 ### Putting it all together
 
-[![](https://academy.claude.com/assets/v1/tying-it-all-together-f75oqzql.png)5:55Workflow augmentationLesson 7 · Read and watch · 40 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/workflow-augmentation)[![](https://academy.claude.com/assets/v1/integration-b9w3vdtr.png)5:05IntegrationLesson 8 · Read and watch · 19 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/integration)
+[![](https://academy.claude.com/assets/v1/tying-it-all-together-f75oqzql.png)Workflow augmentationLesson 7 · Read and watch · 40 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/workflow-augmentation)[![](https://academy.claude.com/assets/v1/integration-b9w3vdtr.png)IntegrationLesson 8 · Read and watch · 19 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/integration)
 
 ### Conclusion and badge
 
-[![](https://academy.claude.com/assets/v1/next-steps-lfm4lfiw.png)3:03Next stepsLesson 9 · Read and watch · 6 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/next-steps)[![](https://academy.claude.com/assets/v1/t13-obiuwd2d.png)Course QuizQuiz · 8 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/course-quiz)
+[![](https://academy.claude.com/assets/v1/next-steps-lfm4lfiw.png)Next stepsLesson 9 · Read and watch · 6 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/next-steps)[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course QuizQuiz · 8 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/course-quiz)
 
 ## About this course
 

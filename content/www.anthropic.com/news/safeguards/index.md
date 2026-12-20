@@ -2,7 +2,7 @@
 
 # Safeguards
 
-22
+23
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+  [Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+  Dec 18, 2026
+
+  Dec 18, 2026
+
+  [### Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)[Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 - [### Preparing for the 2026 US midterms](https://www.anthropic.com/news/2026-us-midterms)
 
   [Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.](https://www.anthropic.com/news/2026-us-midterms)

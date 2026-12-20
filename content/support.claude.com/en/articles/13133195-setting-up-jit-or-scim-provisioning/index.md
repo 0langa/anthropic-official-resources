@@ -40,7 +40,7 @@ Use this table to help decide which provisioning mode is right for your organiza
 
 Both JIT and SCIM can be combined with **Enable group mappings** to control role or seat tier assignment based on IdP group membership. If you select either of these options for your provisioning mode, **Enable group mappings** will appear within the **User provisioning** section:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312706099/35d5d3ec149880a96bb7acec59f6/a4cfce55-86bf-40b0-b455-c8f412d48e9e?expires=1797509700&amp;signature=238b3f5f3acf39e1b9875f0c96a3b4084c256b13171d326ade0a339e887cfa6a&amp;req=diMmFM5%2Bm4FWUPMW1HO4zXBDQqxRDVNxxFMG%2BIEvQSeBOggutsgomha3VztH%0AW1ci2DdIV%2FrK8Uovawc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312706099/35d5d3ec149880a96bb7acec59f6/a4cfce55-86bf-40b0-b455-c8f412d48e9e?expires=1797765300&amp;signature=a0d4f75e1d2e6a2ad25e4547801c50194ea3de1a139c75ccbd5c81be8c54064f&amp;req=diMmFM5%2Bm4FWUPMW1HO4zXBDQqxTC191xFMG%2BIEvQSdhh9M4QuIBhbyffXDq%0ADdAF%2BhNeFD%2BV8AOmRK0%3D%0A)
 
 **Important:** Group mappings set a user’s role type and seat tier only. Users with the Custom role get their permissions from groups in Claude, and those groups sync from your IdP only when your provisioning mode is SCIM directory sync. With JIT, you need to create groups and add users to them manually in **[Organization settings > Groups](https://claude.ai/admin-settings/groups)**. If you map an IdP group to the Custom role under JIT without doing this, those users have no permissions when they log in. Learn more about **[managing groups on Enterprise plans](https://support.claude.com/en/articles/13799932)**.
 
@@ -64,7 +64,7 @@ For information on purchasing seats or adjusting your plan's seat allocation, se
 
 If you chose SCIM as your provisioning mode, you need to establish the connection between your Identity Provider and Anthropic before enabling it.
 
-1. Navigate to your **Organization and access** settings in Claude (**[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**) or your **Identity and access** settings in Console (**[platform.claude.com/settings/identity](https://platform.claude.com/settings/identity)**)
+1. Navigate to your **Organization and access** settings in Claude (**[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**) or your **Security** settings in Console (**[platform.claude.com/settings/security](https://platform.claude.com/settings/security)**).
 
 2. In the **User provisioning** section, click “Setup SCIM” (or “Manage SCIM”) next to **SCIM directory sync**.
 
@@ -132,11 +132,11 @@ Learn more about **[setting up role-based permissions on Enterprise plans](https
 
 2. Add users to the groups you created, ensuring at least one user (including yourself) is in a group that will be mapped to an Admin (Console) or Owner (Claude) role.
 
-3. Return to your **Organization and access** or **Identity and access** settings in Claude or Console, and find **User provisioning**.
+3. Return to your **Organization and access** settings in Claude or your **Security** settings in Console, and find **User provisioning**.
 
 4. Toggle **Enable group mappings** on (if it’s not already):
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312714635/b57870b51e6511c8293637bceee2/da1ceabc-b6bc-451b-9cda-24ff6aa90d02?expires=1797509700&amp;signature=40a93af8597c4586657b738ab1335e370e9ccf9ce0c60dcb2a72cdc0dfbf4dc3&amp;req=diMmFM5%2FmYdcXPMW1HO4zeBEb8Ldl%2FNPyb72rapuHpNM7e0mT0z4D%2FdxjCwY%0A6gia%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312714635/b57870b51e6511c8293637bceee2/da1ceabc-b6bc-451b-9cda-24ff6aa90d02?expires=1797765300&amp;signature=d8f704292cf93d8165a35838d58a55ad8cc4b61ca46fd7bbd7813c795e08a571&amp;req=diMmFM5%2FmYdcXPMW1HO4zeBEb8Lfkf9Lyb72rapuHpPMxO%2BgGRqQEfukf5nT%0AUiGk%0A)
 
 5. In the **Enable group mappings** section, click “Add” next to each role and select the corresponding group from your IdP in the dropdown.
 
@@ -188,7 +188,7 @@ Verify you have enough seats purchased and available to add members to your org.
 
 4. **For SCIM:** Click "Sync" to prompt an immediate sync, or wait for the automatic sync cycle:
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312717421/c97fce49ad17d4660880a05fbaaf/59fbfa2a-1072-4662-8ca5-102970d5a795?expires=1797509700&amp;signature=0ccbc326beebb4ffdccc7853ab529e3da2d86fd69272871cf7d7b51e62d2090e&amp;req=diMmFM5%2FmoVdWPMW1HO4zZ9LalqoGcPF5hujYvMis4eNOA6Nhz5l35AAubNe%0AOkeg%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312717421/c97fce49ad17d4660880a05fbaaf/59fbfa2a-1072-4662-8ca5-102970d5a795?expires=1797765300&amp;signature=92a82332ced1cef8908cd0f1f898dab3c519184bb9afefd0796af5053663d9b1&amp;req=diMmFM5%2FmoVdWPMW1HO4zZ9LalqqH8%2FB5hujYvMis4eXci0DJdEN21kisYJ8%0AAnz1%0A)
 
 ### Users mapped to the Custom role can't access anything after logging in
 

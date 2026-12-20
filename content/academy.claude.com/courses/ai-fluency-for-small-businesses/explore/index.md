@@ -22,27 +22,27 @@ Go in order, or jump to the one you need.
 
 ### Introduction and AI Fluency framework
 
-[![](https://academy.claude.com/assets/v1/ai-fluency-for-small-businesses-koybmf4b.png)3:59AI Fluency for small businessesLesson 1 · Read and watch · 28 minStart](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)[![](https://academy.claude.com/assets/v1/the-4d-framework-d3vn6317.png)6:36The 4D FrameworkLesson 2 · Read and watch · 18 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/the-4d-framework)
+[![](https://academy.claude.com/assets/v1/ai-fluency-for-small-businesses-koybmf4b.png)AI Fluency for small businessesLesson 1 · Read and watch · 28 minStart](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)[![](https://academy.claude.com/assets/v1/the-4d-framework-d3vn6317.png)The 4D FrameworkLesson 2 · Read and watch · 18 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/the-4d-framework)
 
 ### How AI works
 
-[![](https://academy.claude.com/assets/v1/ai-capabilities-and-limits-hdy6h53y.png)11:39AI capabilities and limitationsLesson 3 · Read and watch · 25 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-capabilities-and-limits)
+[![](https://academy.claude.com/assets/v1/ai-capabilities-and-limits-hdy6h53y.png)AI capabilities and limitationsLesson 3 · Read and watch · 25 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-capabilities-and-limits)
 
 ### The Description-Discernment loop
 
-[![](https://academy.claude.com/assets/v1/researching-with-ai-cru7r8ia.png)6:01Refining with AILesson 4 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/researching-with-ai)
+[![](https://academy.claude.com/assets/v1/researching-with-ai-cru7r8ia.png)Refining with AILesson 4 · Read and watch · 30 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/researching-with-ai)
 
 ### The Delegation-Diligence loop
 
-[![](https://academy.claude.com/assets/v1/using-data-with-ai-o52qwknv.png)6:27Transparent AI useLesson 5 · Read and watch · 39 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/using-data-with-ai)
+[![](https://academy.claude.com/assets/v1/using-data-with-ai-o52qwknv.png)Transparent AI useLesson 5 · Read and watch · 39 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/using-data-with-ai)
 
 ### Putting it all together
 
-[![](https://academy.claude.com/assets/v1/tying-it-all-together-f75oqzql.png)9:27Tying it all togetherLesson 6 · Read and watch · 45 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together)[![](https://academy.claude.com/assets/v1/human-in-the-loop-jo4mqt9f.png)4:32Human in the loopLesson 7 · Read and watch · 17 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/human-in-the-loop)
+[![](https://academy.claude.com/assets/v1/tying-it-all-together-f75oqzql.png)Tying it all togetherLesson 6 · Read and watch · 45 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together)[![](https://academy.claude.com/assets/v1/human-in-the-loop-jo4mqt9f.png)Human in the loopLesson 7 · Read and watch · 17 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/human-in-the-loop)
 
 ### Conclusion and badge
 
-[![](https://academy.claude.com/assets/v1/next-steps-lfm4lfiw.png)2:54Closure and looking forwardLesson 8 · Read and watch · 16 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/closure-and-looking-forward)[![](https://academy.claude.com/assets/v1/t13-obiuwd2d.png)Course quizQuiz · 5 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/course-quiz)
+[![](https://academy.claude.com/assets/v1/next-steps-lfm4lfiw.png)Closure and looking forwardLesson 8 · Read and watch · 16 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/closure-and-looking-forward)[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 5 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/course-quiz)
 
 ## About this course
 

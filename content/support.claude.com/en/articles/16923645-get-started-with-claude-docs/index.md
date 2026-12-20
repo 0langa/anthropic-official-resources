@@ -16,7 +16,7 @@ A doc is a rich-text document saved to your Claude account. It can include headi
 
 Claude starts from the context it already has. When you ask for a doc, Claude can draw on your files, memory, projects, skills, and the apps you've connected, so you don't start from a blank page.
 
-The person who creates a doc is its owner. Anyone the owner shares it with can view, comment on, or edit it. Claude works on a doc only when a signed-in person asks it to, and it can't do anything that person doesn't have permission to do. Every change is attributed to whoever made it, whether that's a person or Claude.
+The person who creates a doc is its owner. Anyone the owner shares it with can view, comment on, or edit it. Claude works on a doc when a signed-in person asks it to, and it can't do anything that person doesn't have permission to do. In Claude Duet, Claude can also create a doc without being asked, such as to help you prepare for a meeting. Every change is attributed to whoever made it, whether that's a person or Claude.
 
 ## Create a doc
 

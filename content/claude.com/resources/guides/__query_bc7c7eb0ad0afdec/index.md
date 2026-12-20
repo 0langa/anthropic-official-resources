@@ -14,7 +14,7 @@ Step-by-step walkthroughs and practical playbooks for getting the most out of Cl
 
 We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)
 
-[Guide 38 min read
+[Guide 37 min read
 
 ### Claude Science product guide
 
@@ -22,7 +22,7 @@ A practical deployment guide: which Claude surface to use when, and how to roll 
 
 Claude Science](https://claude.com/resources/guides/claude-science-product-guide)
 
-[Guide 35 min read
+[Guide 34 min read
 
 ### The Enterprise AI Transformation Guide for Life Sciences
 
@@ -70,7 +70,7 @@ Claude Code](https://claude.com/resources/guides/the-complete-guide-to-building-
 
 Eight trends we predict will define agentic coding in 2026, and how coding agents are reshaping software development.
 
-Claude Code](https://claude.com/resources/guides/2026-agentic-coding-trends-report)[Guide 57 min read
+Claude Code](https://claude.com/resources/guides/2026-agentic-coding-trends-report)[Guide 55 min read
 
 ### The 2026 State of AI Agents Report
 

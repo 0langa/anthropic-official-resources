@@ -4,7 +4,7 @@ Table of contentsChapter 03
 
 Chapter 03
 
-22 min remaining
+21 min remaining
 
 Claude Science is an AI daily driver that takes the toil out of science so researchers spend their time on the work only they can do. It's an agentic research app for the digital workflows core to scientific progress, from planning research and running analysis to explaining the results, all through natural language with Claude. It covers the six workflow archetypes that fill a biologist's day—literature review, experiment planning, data management, data analysis, figure generation, and scientific writing—and its starting thesis is to remove the toil between them: the database schemas, format conversions, and package interop that sit between a question and its answer, so the scientist keeps the design decisions and the interpretation.
 

@@ -10,7 +10,7 @@ ProductAll
 
 RoleAll
 
-450 resources
+448 resources
 
 [## AI capabilities and limitations
 
@@ -173,7 +173,7 @@ ProductAll
 
 RoleAll
 
-450 resources
+448 resources
 
 [## AI capabilities and limitations
 
@@ -917,69 +917,9 @@ ProductAll
 
 StatusAll
 
-119 webinars
+117 webinars
 
 [Upcoming
-
-## From Claude Code to an AI-native SDLC 
-
-The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
-
-LCRK
-
-·Dec 17·10:00 AM PT
-
-·Upcoming·Dec 17·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Upcoming
-
-## Meet Claude Duet: Your Proactive Agent for Work 
-
-Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
-
-KAGMNZ
-
-·Dec 17·11:00 AM PT
-
-·Upcoming·Dec 17·11:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Upcoming
-
-## Claude Rearview Roadmap Review: December 2026 
-
-A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
-
-SS
-
-·Dec 17·1:00 PM PT
-
-·Upcoming·Dec 17·1:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Upcoming
-
-## Back to Individual Contributor (IC) 
-
-Ryan Law on moving from Head of Engineering at Grab back to IC, and what senior IC work looks like as AI agents reshape software.
-
-RL
-
-·Dec 17·5:00 PM PT
-
-·Upcoming·Dec 17·5:00 PM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Upcoming
-
-## Connectors: put Claude to work in the tools you use every day 
-
-See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
-
-CHEA
-
-·Dec 18·10:00 AM PT
-
-·Upcoming·Dec 18·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Upcoming
 
 ## Scheduled tasks: hand Claude the work you repeat every week 
 
@@ -1026,6 +966,42 @@ MCOALF
 ·Upcoming·Jan 27·9:00 AM PT
 
  (opens in new tab)](https://claude.com/resources/webinars/best-practices-government-cyber-defense)[Recording
+
+## Meet Claude Duet: Your Proactive Agent for Work 
+
+Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
+
+KAGMNZ
+
+·Dec 17
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Recording
+
+## From Claude Code to an AI-native SDLC 
+
+The path from first use of Claude Code to an AI-native SDLC running in your own enterprise environment and controls.
+
+LCRK
+
+·Dec 17
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Recording
+
+## How legal teams can get started with Claude 
+
+See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
+
+RM
+
+·Dec 15
+
+·Recording·Dec 15
+
+ (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Recording
 
 ## Best Practices for Government: IT Modernization with Claude 
 
@@ -1201,4 +1177,28 @@ SA
 
 ·Recording·Oct 8
 
- (opens in new tab)](https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier)[Recording
+
+## Claude Corps Cohort 2: How to Become a Host Organization 
+
+A walkthrough of the Claude Corps Cohort 2 timeline, revised intake interview, selection and matching, and host organization grants and contracts.
+
+CMCCJE
+
+·Oct 8
+
+·Recording·Oct 8
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-corps-cohort-2-how-to-become-a-host-organization)[Recording
+
+## Building with the Claude 5.5 Family: Choosing the Right Model and Getting More from Every Token 
+
+How the Claude 5.5 models were built, how to pick the right one with evals, and cut cost per task with caching and orchestration.
+
+LGBL
+
+·Oct 1
+
+·Recording·Oct 1
+
+ (opens in new tab)](https://claude.com/resources/webinars/building-with-the-claude-5-5-family-choosing-the-right-model-and-getting-more-from-every-token)Load more

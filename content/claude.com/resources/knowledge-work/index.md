@@ -8,6 +8,22 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 Research, analysis, documents, and meetings with Claude.
 
+[Webinar On demand
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+
+[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+
 [Article Dec 14, 2026
 
 ### Make your own phone widgets with Claude
@@ -32,15 +48,7 @@ Now you can brainstorm on whiteboards, build sheets, and share data directly in 
 
 Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
 
-[Article Oct 21, 2026
-
-### Introducing Claude Duet
-
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
-
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
-
-[Webinar Upcoming | Dec 17, 2026
+[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -48,27 +56,13 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 14, 2026
-
-### Make your own phone widgets with Claude
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)
-
-Featured resource 1 of 5: Make your own phone widgets with Claude
+Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 11 of 83 resources
+Showing 11 of 84 resources
 
-[Webinar Upcoming | Dec 17, 2026
-
-### Meet Claude Duet: Your Proactive Agent for Work
-
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
-
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Webinar Upcoming | Multiple dates
+[Webinar Upcoming | Multiple dates
 
 ### Building your first workflow with Cowork
 
@@ -80,7 +74,19 @@ Claude Cowork](https://claude.com/resources/webinars/recurring-building-your-fir
 
 This Claude Workshop, presented with Tenex, is a 1.5 hour product experience for business leaders who live in documents,…
 
-Claude apps](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Article Dec 16, 2026
+Claude apps](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Webinar On demand
+
+### Meet Claude Duet: Your Proactive Agent for Work
+
+Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
+
+Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Article Dec 17, 2026
+
+### Talk instead of type with Claude in more apps and languages
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
 
 ### Advancing Claude for Microsoft 365
 
@@ -120,10 +126,6 @@ Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available
 
 Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.
 
-Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Article Nov 30, 2026
-
-### Claude projects are now in beta on Team and Enterprise plans
-
-Start one conversation, and Claude runs the work in parallel threads.](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
 
 [View more](https://claude.com/resources/knowledge-work?page=2)

@@ -1,4 +1,4 @@
-Dec 18, 2026 — 10:00 – 11:00 AM PT
+On demand
 
 # Connectors: put Claude to work in the tools you use every day
 
@@ -6,7 +6,7 @@ Join Anthropic and our partner Andela for a 60-minute live session on connecting
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

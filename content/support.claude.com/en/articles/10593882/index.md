@@ -2,6 +2,8 @@
 
 Learn how to create shareable links to your chats with Claude. While chats are always private by default, you can easily create snapshots of your conversations to share via direct link. This guide walks you through the process of sharing and unsharing chats.
 
+**Note:** Sharing a Claude Code cloud session works differently: people with the link also see messages added later and tool output, until you stop sharing. See **[Share a cloud or Remote Control session](https://code.claude.com/docs/en/share-sessions)**.
+
 ## Share chats
 
 To share a chat:

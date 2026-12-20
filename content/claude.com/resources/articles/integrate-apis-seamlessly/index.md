@@ -38,7 +38,7 @@ You can integrate AI coding assistants like Claude into your integration workflo
 
 You can work with Claude in two different ways:
 
-[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.45fb6a31-b452-4cd0-b7de-bc1c38451a60) provides a free web interface where you can paste API specifications, explore authentication flows, and receive integration guidance with specific failure scenarios to prevent. Accessible from any browser, desktop, or mobile device.
+[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.371d991a-91f7-4cb8-bee3-de9e22ee0f4f) provides a free web interface where you can paste API specifications, explore authentication flows, and receive integration guidance with specific failure scenarios to prevent. Accessible from any browser, desktop, or mobile device.
 
 [**Claude Code**](https://claude.com/product/claude-code) integrates directly into your development environment as an [agentic](https://claude.com/resources/articles/introduction-to-agentic-coding) terminal tool. It autonomously analyzes entire codebases, generates production-ready clients with comprehensive error handling, and implements authentication flows that match your existing patterns.
 
@@ -124,7 +124,7 @@ Generates descriptive commit messages, crafts clear PR descriptions linking chan
 
 ## Choose your integration approach
 
-[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.45fb6a31-b452-4cd0-b7de-bc1c38451a60): to evaluate new APIs, understand authentication requirements, or plan error handling strategies before implementation. The browser interface supports sharing integration approaches with your team or conducting research about vendor-specific API behaviors via web search functionality.
+[**Claude.ai**](https://claude.ai/redirect/claude_com.v1.371d991a-91f7-4cb8-bee3-de9e22ee0f4f): to evaluate new APIs, understand authentication requirements, or plan error handling strategies before implementation. The browser interface supports sharing integration approaches with your team or conducting research about vendor-specific API behaviors via web search functionality.
 
 [**Claude Code**](https://claude.com/product/claude-code): Use Claude Code when you need to generate boilerplate client code, implement complex authentication flows across multiple files, or create comprehensive test suites. The agentic terminal integration is essential for implementations that touch configuration files, environment variables, and CI/CD pipelines.
 
@@ -134,15 +134,15 @@ Describe the integration you're trying to build, and [Claude Code](https://claud
 
 How can I identify API rate limiting issues before hitting production?
 
-Analyzing API documentation upfront helps identify rate limit thresholds, counting methods (per user, per IP, per API key), and reset windows before deployment. AI tools like [Claude](https://claude.ai/redirect/claude_com.v1.45fb6a31-b452-4cd0-b7de-bc1c38451a60) analyze specifications to suggest appropriate backoff strategies, request queuing patterns, and circuit breaker implementations based on your specific API requirements. This prevents the trial-and-error cycle of discovering rate limits through production failures.
+Analyzing API documentation upfront helps identify rate limit thresholds, counting methods (per user, per IP, per API key), and reset windows before deployment. AI tools like [Claude](https://claude.ai/redirect/claude_com.v1.371d991a-91f7-4cb8-bee3-de9e22ee0f4f) analyze specifications to suggest appropriate backoff strategies, request queuing patterns, and circuit breaker implementations based on your specific API requirements. This prevents the trial-and-error cycle of discovering rate limits through production failures.
 
 What's the fastest way to understand a third-party API's authentication flow?
 
-Paste the API documentation into [Claude.ai](https://claude.ai/redirect/claude_com.v1.45fb6a31-b452-4cd0-b7de-bc1c38451a60) and ask specific questions about the authentication requirements. Claude breaks down OAuth2 flows, token refresh cycles, and header requirements in plain language. You get concrete implementation guidance for handling token expiration, refresh logic, and credential rotation without parsing through pages of vendor documentation.
+Paste the API documentation into [Claude.ai](https://claude.ai/redirect/claude_com.v1.371d991a-91f7-4cb8-bee3-de9e22ee0f4f) and ask specific questions about the authentication requirements. Claude breaks down OAuth2 flows, token refresh cycles, and header requirements in plain language. You get concrete implementation guidance for handling token expiration, refresh logic, and credential rotation without parsing through pages of vendor documentation.
 
 Should I use polling or webhooks for real-time data updates?
 
-The choice depends on your latency requirements, data volume, and infrastructure constraints. Webhooks provide immediate updates but require webhook validation, idempotency handling, and retry logic for failed deliveries. Polling offers simpler implementation but increases API calls and introduces latency. [Claude](https://claude.ai/redirect/claude_com.v1.45fb6a31-b452-4cd0-b7de-bc1c38451a60) can analyze your specific use case and API constraints to recommend the approach that fits your requirements, including hybrid strategies that combine both methods.
+The choice depends on your latency requirements, data volume, and infrastructure constraints. Webhooks provide immediate updates but require webhook validation, idempotency handling, and retry logic for failed deliveries. Polling offers simpler implementation but increases API calls and introduces latency. [Claude](https://claude.ai/redirect/claude_com.v1.371d991a-91f7-4cb8-bee3-de9e22ee0f4f) can analyze your specific use case and API constraints to recommend the approach that fits your requirements, including hybrid strategies that combine both methods.
 
 How do I handle API schema changes without breaking production?
 
@@ -154,7 +154,23 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 16, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
 
 ### How the Claude Code team uses Artifacts
 
@@ -172,29 +188,7 @@ Claude Code
 
 Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
 
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Article Dec 11, 2026
-
-### Giving defenders the advantage in the AI transition
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026
-
-### Unhobbling agent harnesses
-
-Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.
-
-Claude Platform 1 more: Claude CodeClaude Code
-
-(opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)
+Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
 
 View more
 
