@@ -4,7 +4,7 @@ Table of contentsChapter 02
 
 Chapter 02
 
-22 min remaining
+21 min remaining
 
 Driving AI adoption across a life sciences organization starts with deliberate groundwork. In this section we cover how to define your strategy around life sciences use cases, build alignment among scientific, regulatory, and technical stakeholders, and establish governance that meets GxP, FDA, and EU AI Act requirements.
 

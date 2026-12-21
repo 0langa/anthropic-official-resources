@@ -24,13 +24,13 @@ Since its publication two things have prompted us to expand on its guidance:
 
 The original article and free [Claude Academy course](https://academy.claude.com/courses/ai-native-sdlc-playbook) remain the best place to understand the final state—this article will go deeper into the question we've heard most frequently from technical and business leaders on this topic, "how do we get started?"
 
-We'll cover the pre-requisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).
+We'll cover the prerequisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).
 
 ![Diagram of three steps from first use of Claude Code to an AI-native SDLC. Before you begin: make it a team habit. Step 1: agree on your target. Step 2: find your bottleneck. Step 3: fix the bottleneck you picked. After the first change ships, clear one bottleneck, then find the next.](https://assets.claude.com/b4b0f7cccf71c3fe4de56d7b8e7e831746480565.png)
 
 You don't have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let's start with the prerequisites.
 
-## Before you begin: the pre-requisites
+## Before you begin: the prerequisites
 
 You are ready for Step 1 when these statements are true for at least one team:
 
@@ -74,7 +74,7 @@ Note
 
 ### Using PRs as a metric: pros and cons
 
-PRs are an easily available metric for most teams and can provide a directional sense of productivity, but it is imperfect. For speed we're seeing more organizations start to focus on metrics like effective output that aim to better measure the value of the code delivered. For example, the [effective output](https://www.salesforce.com/news/stories/agentic-shift-for-salesforce-engineers/) metric Salesforce created with Stanford looks at each commit's quality, complexity, and effort.
+PRs are an easily available metric for most teams and can provide a directional sense of productivity, but they are imperfect. For speed we're seeing more organizations start to focus on metrics like effective output that aim to better measure the value of the code delivered. For example, the [effective output](https://www.salesforce.com/news/stories/agentic-shift-for-salesforce-engineers/) metric Salesforce created with Stanford looks at each commit's quality, complexity, and effort.
 
 ### Set your risk levels
 
@@ -276,7 +276,13 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 17, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
 
 ### How to evaluate new models: four best practices from six teams
 
@@ -304,15 +310,7 @@ Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-s
 
 Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
 
-Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)[Article Dec 8, 2026
-
-### Our PRs doubled every 45 days. Here's how code review kept up.
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+Claude Enterprise](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
 
 View more
 

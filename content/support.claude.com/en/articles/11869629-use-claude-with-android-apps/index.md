@@ -222,7 +222,7 @@ Permission requirements vary by feature:
 
 For features requiring permissions (like location or calendar access), Claude will request permission contextually with clear explanations of why the access is needed. You’ll be prompted to approve the action with three options: Allow once, Always allow, or Don't allow.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1707351614/ccb910e4b87b1e96ad9a11bbd835/b57b2130-d8d6-4499-89f6-6c12de236fd4?expires=1797594300&amp;signature=4b3373384427785059efd88237a12aba22baed21a31d58dbd986c3265ffc07f3&amp;req=dScnEcp7nIdeXfMW1HO4zQe5G1iK0iH3S5x65TIld%2FD4DY0Lqor71y0hAbdZ%0AEu4O1LqhcEqs7CiwxGw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1707351614/ccb910e4b87b1e96ad9a11bbd835/b57b2130-d8d6-4499-89f6-6c12de236fd4?expires=1797858000&amp;signature=dc35b2764b6d7eef4cd5ecdb87abadd56735c6adcea714b3ee1550f02ea3e656&amp;req=dScnEcp7nIdeXfMW1HO4zQe5G1iH3i30S5x65TIld%2FAsMv%2BN5WB%2FZB%2FSymrQ%0A9YMYGmPIl8S04kfcsO0%3D%0A)
 
 These permissions can be managed at any time in your device settings by going to Settings > Apps > Claude > Permissions. Click into each permission listed under **Allowed** and **Not allowed** to make changes. You can toggle between “Allow only while using the app” or “Ask every time” to change Claude’s access, or remove permissions by choosing “Don’t allow.” Claude will only request permissions if needed for specific features, and you can always choose to decline while still using other capabilities.
 

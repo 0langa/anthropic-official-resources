@@ -38,13 +38,13 @@ You can verify multiple domains for a single organization, but all domains must 
 
 **Note:** Verifying your domain by itself will not impact existing users' ability to access our products. End users’ access is only affected once SSO is set up and explicitly enforced.
 
-1. Navigate to your **Organization and access** settings in Claude (**[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**) or your **Identity and access** settings in Console (**[platform.claude.com/settings/identity](https://platform.claude.com/settings/identity)**) – note this page will only appear on Console if you've worked with Sales to enable SSO or completed a merge proposal.
+1. Navigate to your **Organization and access** settings in Claude (**[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**) or your **Security** settings in Console (**[platform.claude.com/settings/security](https://platform.claude.com/settings/security)**). SSO is only available in Console if you've worked with Sales to enable it or completed a merge proposal.
 
 2. In the **Domains** section, click “Add or edit domains.”
 
 3. Enter the domain(s) you want to verify in the **Update organization email domains** modal and click the “+” button:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2498843282/561d5ceb1c3a5df75bdfee8bfc3f/d2491145-362d-490b-bdcf-66a0a7656ddc?expires=1797595200&amp;signature=0daa38a43a041410ddd50d42ff65e7bc13c72f9b6d0b357e0f69098efe2e8b13&amp;req=diQuHsF6noNXW%2FMW1HO4zSdmH3s888GOe3H0OpmIzWGm2YSVceDJh1PbSELC%0A8dkU%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2498843282/561d5ceb1c3a5df75bdfee8bfc3f/d2491145-362d-490b-bdcf-66a0a7656ddc?expires=1797858900&amp;signature=d1603f5e2ef6e10c24094e7305df595288bdcc6038e50d5b6dfd13db71994f46&amp;req=diQuHsF6noNXW%2FMW1HO4zSdmH3sx%2F8yFe3H0OpmIzWE8mdcdgV2zk%2Fu4nyV4%0A%2BlJE%0A)
 
 4. Click “Save” when you’re finished adding domains.
 
@@ -52,7 +52,7 @@ You can verify multiple domains for a single organization, but all domains must 
 
 6. Enter your domain in the text box and click “Continue”:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2047042630/0617a562cd28a7ff0e607d66a30b/6bd08e1d-2b65-40ab-bc79-a257153854c1?expires=1797595200&amp;signature=ddaba7974c4446bc1ff0cec9acc386e04f36afebde7f35e0650f896f508dd1ca&amp;req=diAjEcl6n4dcWfMW1HO4zWHctBqSntSoyoyXAW0OlXo52GHO9GprZnV8AbCd%0AeAN8%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2047042630/0617a562cd28a7ff0e607d66a30b/6bd08e1d-2b65-40ab-bc79-a257153854c1?expires=1797858900&amp;signature=3e2ae2c4f96590851db3b2d05e58d8acb10d3a3d182de979b60c59328d16a495&amp;req=diAjEcl6n4dcWfMW1HO4zWHctBqfktmjyoyXAW0OlXrrSlALXYNnasGB5nsT%0AYYi7%0A)
 
 7. The setup screen displays a TXT record. **Copy the full Value using the copy button**—it begins with `anthropic-domain-verification-` and is longer than what's visible in the box. In your DNS provider, add a TXT record to your domain and **Value** set to the copied string. The domain must match exactly what you entered in the previous step, including any subdomains. Add it alongside any existing TXT records; don't replace them. The value is case-sensitive, so paste it exactly. Please refer to your DNS provider's documentation on this topic.
 
@@ -78,7 +78,7 @@ Clicking "Refresh" re-checks your DNS; it won't show Verified until the publishe
 
 If the record is correct and propagated but the status still shows Pending, contact Support.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2047044496/b8df54a0331784cc9ae8f00112aa/bf9609c1-dc93-4665-a066-4cae2fe4b002?expires=1797595200&amp;signature=8450a3deeeba94ee40e2c52d10cf9621c6a22771677027299cafbb702ce53b76&amp;req=diAjEcl6mYVWX%2FMW1HO4zVjmWC4FZnG7PM2D8ZcdgriZspPN%2BbwAyedR%2FfQZ%0AW%2FGEcAtq3F5Xo4Q2bKs%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2047044496/b8df54a0331784cc9ae8f00112aa/bf9609c1-dc93-4665-a066-4cae2fe4b002?expires=1797858900&amp;signature=6e8a590d37b20f05f6b2328c04ef13709d55ff04aee7851a2857856c7c07f66b&amp;req=diAjEcl6mYVWX%2FMW1HO4zVjmWC4IanywPM2D8ZcdgriNWENVpNodW%2Bf%2FsxKM%0AnUd9sivbck4aMrbqgNI%3D%0A)
 
 **Note:** Once your domain is verified, you'll see a **Restrict organization creation** toggle under **Security** on the Organization and access organization settings page. Enable this if you want to prevent users from creating new Claude or Console organizations—including personal accounts—using your verified domains.
 
@@ -86,7 +86,7 @@ If the record is correct and propagated but the status still shows Pending, cont
 
 ## Step 3: Set up SSO with your Identity Provider
 
-1. Navigate to your **Organization and access** settings in Claude (**[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**) or your **Identity and access** settings in Console (**[platform.claude.com/settings/identity](https://platform.claude.com/settings/identity)**).
+1. Navigate to your **Organization and access** settings in Claude (**[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**) or your **Security** settings in Console (**[platform.claude.com/settings/security](https://platform.claude.com/settings/security)**).
 
 2. In the **Authentication** section, click “Setup SSO” (or “Manage SSO”).
 
@@ -118,7 +118,7 @@ For IdP-specific setup instructions, see:
 
 You can now choose to toggle on **Require SSO for Console** and/or **Require SSO for Claude,** on the **Organization and access** page, under the **Authentication** section:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312690200/bd2403586d4f6651ccd79e2a45af/b9f8d7ce-0def-49d9-bfb2-3a14352d7214?expires=1797595200&amp;signature=cf1732fc871c45be0c4c764a8f2c14474efb465e577f8dcd4577ebec8ec9d167&amp;req=diMmFM93nYNfWfMW1HO4zdAICgikC3kIItXtKivx6ZHUU75S4pzUnWtXa7PV%0AFKlhogSh%2FY6HLnnhMUE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312690200/bd2403586d4f6651ccd79e2a45af/b9f8d7ce-0def-49d9-bfb2-3a14352d7214?expires=1797858900&amp;signature=36a65c692d9e09bbf6734e67f63fec9e8b4b9b27605f1e726411c6800f01c6b6&amp;req=diMmFM93nYNfWfMW1HO4zdAICgipB3QDItXtKivx6ZF9oGcNbqgDf7iQXrIG%0AEk%2FDSYcB%2FezU6vDZLUU%3D%0A)
 
 When SSO is required, users must use the “Continue with SSO” option to log in to their Claude/Console accounts. When SSO is not required, they will have the option to choose “Continue with SSO” or “Continue with email.”
 
@@ -156,7 +156,7 @@ When your Identity Provider’s X.509 signing certificate (SAML) or client secre
 
   - For Team and Enterprise plans: **[claude.ai/admin-settings/organization](https://claude.ai/admin-settings/organization)**
 
-  - For Claude Console: **[platform.claude.com/settings/identity](https://platform.claude.com/settings/identity)**
+  - For Claude Console: **[platform.claude.com/settings/security](https://platform.claude.com/settings/security)**
 
 2. In the **Authentication** section, click “Manage SSO.”
 

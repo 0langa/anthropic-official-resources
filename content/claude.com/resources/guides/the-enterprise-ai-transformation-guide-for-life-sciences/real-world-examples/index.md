@@ -49,24 +49,6 @@ FutureHouse built four Claude-powered agents spanning literature search, analysi
 
 While discovery teams accelerate the front of the pipeline, regulatory and clinical development teams use Claude to clear the documentation work that stands between a finished trial and patient access.
 
-### Regulatory documentation: Novo Nordisk
-
-[Novo Nordisk (opens in new tab)](https://claude.com/customers/novo-nordisk) tackled the documentation bottleneck that delays treatments from reaching patients.
-
-#### The challenge: documentation delays blocking patient access
-
-Each new treatment requires mountains of documentation: clinical study reports running hundreds of pages, technical device verification protocols, and patient guides written in plain language. Producing a single clinical study report was a multi-month effort, with staff writers averaging only 2.3 reports a year. Each day of delay in bringing a medicine to market can cost up to 15 million dollars in potential revenue, and patients keep waiting.
-
-#### The solution: the NovoScribe documentation platform
-
-Novo Nordisk built NovoScribe, a generative AI platform on Amazon Bedrock and MongoDB Atlas with Claude as the frontier intelligence, developed using Claude Code. It combines retrieval-augmented generation with expert-approved text and case-specific variables to produce accurate, compliant documentation, starting with clinical study reports and expanding to device protocols and patient materials.
-
-- 10+ weeks to 10 minutes for clinical study documentation
-- 95 percent reduction in resources for device verification protocols, from entire departments to single users
-- 50 percent fewer review cycles through improved clinical accuracy
-- Complete study booklets produced in under one minute
-- An 11-person team that stays agile while expanding capabilities
-
 ### Clinical workflows: Bluenote
 
 [Bluenote (opens in new tab)](https://claude.com/customers/bluenote) built AI agents that let life sciences researchers spend their time on science, not paperwork.

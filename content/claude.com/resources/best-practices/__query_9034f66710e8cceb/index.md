@@ -58,9 +58,15 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 253 resources
+Showing 12 of 254 resources
 
 [Article Nov 13, 2026
+
+### Building always-on agents
+
+Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
+
+Claude Platform](https://claude.com/resources/articles/building-always-on-agents)[Article Nov 13, 2026
 
 ### The Claude Tag guide for startups
 
@@ -134,14 +140,6 @@ Your advisors want to use Claude for Financial Advisors. Before you turn on Cowo
 
 Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)[Article Oct 19, 2026
-
-### Redesigning source control at Anthropic
-
-As merges to Anthropic's monorepo grew from about 2,500 to more than 30,000 a day, source control became the biggest development bottleneck. Here is how the team built Scion, an in-house version control system designed for always-online agents, and migrated off git in five months.
-
-Claude Code
-
-(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)
 
 [View more](https://claude.com/resources/best-practices?page=4)[View previous](https://claude.com/resources/best-practices?page=2)

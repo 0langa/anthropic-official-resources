@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+
 [Article Dec 17, 2026
 
 ### Talk instead of type with Claude in more apps and languages
@@ -42,27 +50,37 @@ A new Explore page helps your team find what coworkers share, plus a public page
 
 Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Nov 23, 2026
+[Article Dec 18, 2026
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+### Seven security projects for defenders to start now
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-[Article Dec 17, 2026
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
-### Talk instead of type with Claude in more apps and languages
-
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
-
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
-
-Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
+Featured resource 1 of 5: Seven security projects for defenders to start now
 
 Advanced filters
 
-Showing 12 of 364 resources
+Showing 12 of 367 resources
 
-[Article Aug 19, 2026
+[Article Aug 20, 2026
+
+### The Claude Code guide for startups
+
+How fast-growing startups use Claude Code to ship—five operating principles drawn from interviews with more than a dozen companies.
+
+Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[Article Aug 20, 2026
+
+### How monday.com transformed its platform into an agent-first product where humans and agents collaborate
+
+After it hit a ceiling with add-on AI features, monday rebuilt its platform around Claude. Two months and five million agent interactions later, its team shares five lessons from the transition to an agent-first product.
+
+Claude Enterprise](https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate)[Article Aug 20, 2026
+
+### Anthropic’s approach to teaching and learning AI
+
+Claude Academy gives users the educational tools they need to learn how to use AI effectively. In this post, we highlight why we’re launching it and how our own approach to teaching and learning influenced its development.](https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai)[Article Aug 19, 2026
 
 ### Turning conversation into knowledge: how Slack builds human-agent teams
 
@@ -110,24 +128,6 @@ Claude Cowork 1 more: Claude appsClaude apps](https://claude.com/resources/artic
 
 ### Compliance API coverage extends to Claude Cowork and Claude Code
 
-Claude Enterprise 3 more: Claude apps, Claude Code, and Claude CoworkClaude appsClaude CodeClaude Cowork](https://claude.com/resources/articles/compliance-api-cowork-and-claude-code)[Article Aug 7, 2026
-
-### Running auto mode in production
-
-How the teams at Nuro, Gusto, and Garner Health use auto mode to balance speed and safety at production scale.
-
-Claude Code](https://claude.com/resources/articles/auto-mode-in-production)[Article Aug 7, 2026
-
-### Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans
-
-Claude Code will soon run auto mode by default for Pro, Max, Ultra, and Team plans, enabling longer-running autonomous work, and catching more dangerous commands than manual review in our testing.
-
-Claude Code](https://claude.com/resources/articles/auto-mode-default-in-claude-code)[Article Aug 7, 2026
-
-### How Anthropic's business development team uses Claude to run inbound and outbound at scale
-
-John Albert, a business development rep at Anthropic, shares how his team uses Claude to research account books, draft customer replies, and address the ad-hoc requests that used to queue behind data teams.
-
-Claude Cowork](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale)
+Claude Enterprise 3 more: Claude apps, Claude Code, and Claude CoworkClaude appsClaude CodeClaude Cowork](https://claude.com/resources/articles/compliance-api-cowork-and-claude-code)
 
 [View more](https://claude.com/resources/articles?page=14)[View previous](https://claude.com/resources/articles?page=12)

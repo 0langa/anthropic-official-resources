@@ -58,9 +58,17 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 253 resources
+Showing 12 of 254 resources
 
-[Webinar On demand
+[Article Sep 22, 2026
+
+### Getting the most out of Opus 5.5 in Claude and Claude Code
+
+How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
+
+Claude Code 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Webinar On demand
 
 ### Enterprise Readiness: A CISO's Guide to Deploying Claude
 
@@ -139,14 +147,6 @@ A single well-crafted prompt only gets an agent so far. This session shows how t
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4e017033-014c-4089-9b6c-64ff1af7005b)[Webinar On demand
-
-### Getting Started with Claude Design
-
-You don't need to be a designer to build a polished, on-brand deck, one-pager or prototype. If you have Claude Enterprise, you…
-
-Claude Design
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/27daf206-7c74-4fb7-ada8-22920ee87d2a)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4e017033-014c-4089-9b6c-64ff1af7005b)
 
 [View more](https://claude.com/resources/best-practices?page=7)[View previous](https://claude.com/resources/best-practices?page=5)

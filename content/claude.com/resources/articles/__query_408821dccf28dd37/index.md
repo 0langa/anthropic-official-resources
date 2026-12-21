@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+
 [Article Dec 17, 2026
 
 ### Talk instead of type with Claude in more apps and languages
@@ -42,27 +50,37 @@ A new Explore page helps your team find what coworkers share, plus a public page
 
 Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Nov 23, 2026
+[Article Dec 18, 2026
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+### Seven security projects for defenders to start now
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-[Article Dec 17, 2026
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
-### Talk instead of type with Claude in more apps and languages
-
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
-
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
-
-Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
+Featured resource 1 of 5: Seven security projects for defenders to start now
 
 Advanced filters
 
-Showing 12 of 364 resources
+Showing 12 of 367 resources
 
-[Article Oct 26, 2026
+[Article Oct 28, 2026
+
+### Introducing artifacts for legal work
+
+Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.
+
+Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)[Article Oct 27, 2026
+
+### Manage costs and demonstrate ROI for Claude Code on Google Cloud
+
+Best practices for managing costs and measuring return on investment for Claude Code on Google Cloud.
+
+Claude Code](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud)[Article Oct 27, 2026
+
+### Claude for Financial Advisors
+
+Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.](https://claude.com/resources/articles/claude-for-financial-advisors)[Article Oct 26, 2026
 
 ### Expanding Claude for Nonprofits
 
@@ -108,28 +126,6 @@ Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported cou
 
 Claude Security now keeps up with your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.
 
-Claude Security](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes)[Article Oct 19, 2026
-
-### Redesigning source control at Anthropic
-
-As merges to Anthropic's monorepo grew from about 2,500 to more than 30,000 a day, source control became the biggest development bottleneck. Here is how the team built Scion, an in-house version control system designed for always-online agents, and migrated off git in five months.
-
-Claude Code
-
-(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)[Article Oct 16, 2026
-
-### How an Anthropic BDR in Japan runs his day with Claude Managed Agents
-
-How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.
-
-Claude Managed Agents](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day)[Article Oct 16, 2026
-
-### How the Claude Code team does code review
-
-How do you review code at the volume agents produce it? The Claude Code team shares its review process, from Claude verifying its own work to risk-tiered human approval, plus a checklist for adopting it.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)
+Claude Security](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes)
 
 [View more](https://claude.com/resources/articles?page=8)[View previous](https://claude.com/resources/articles?page=6)

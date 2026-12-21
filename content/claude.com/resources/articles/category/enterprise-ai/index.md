@@ -42,11 +42,13 @@ A new Explore page helps your team find what coworkers share, plus a public page
 
 Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Nov 23, 2026
+[Article Dec 18, 2026
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+### Seven security projects for defenders to start now
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
 [Article Dec 17, 2026
 
@@ -60,9 +62,15 @@ Featured resource 1 of 5: Talk instead of type with Claude in more apps and lang
 
 Advanced filters(1)
 
-Showing 12 of 54 resources
+Showing 12 of 55 resources
 
-[Article Dec 16, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 16, 2026
 
 ### Advancing Claude for Microsoft 365
 
@@ -122,10 +130,6 @@ Claude Cowork 2 more: Claude Code and Claude EnterpriseClaude CodeClaude Enterpr
 
 Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.
 
-Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)[Article Oct 23, 2026
-
-### Claude Cowork and chat come together for Enterprise
-
-Claude Enterprise](https://claude.com/resources/articles/unified-claude-enterprise)
+Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)
 
 View more

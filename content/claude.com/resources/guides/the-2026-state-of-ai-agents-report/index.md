@@ -8,4 +8,4 @@ In partnership with research firm Material, we surveyed over 500 technical leade
 
 [Start reading](https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/foreword)[Download now](https://assets.claude.com/f16be510381799bc0bcd3a2c18957d2e6e0b78da.pdf?dl=)
 
-57 min read
+55 min read

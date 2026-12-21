@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+
 [Article Dec 17, 2026
 
 ### Talk instead of type with Claude in more apps and languages
@@ -42,27 +50,43 @@ A new Explore page helps your team find what coworkers share, plus a public page
 
 Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Nov 23, 2026
+[Article Dec 18, 2026
 
-### Zero data retention with Enterprise Frontier Safeguards is now in beta
+### Seven security projects for defenders to start now
 
-Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-[Article Dec 17, 2026
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
-### Talk instead of type with Claude in more apps and languages
-
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
-
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
-
-Featured resource 1 of 5: Talk instead of type with Claude in more apps and languages
+Featured resource 1 of 5: Seven security projects for defenders to start now
 
 Advanced filters
 
-Showing 12 of 364 resources
+Showing 12 of 367 resources
 
-[Article Sep 25, 2026
+[Article Sep 28, 2026
+
+### Building with Claude Sonnet 5.5
+
+When to choose Sonnet over Opus, what it costs, and how to tune it.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-with-claude-sonnet-5-5/)[Article Sep 28, 2026
+
+### A new approach to agent security with Claude Managed Agents and NVIDIA
+
+Note: This blog has been updated from its original version to include additional technical details on Claude Managed Agents.
+
+Claude Platform](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia)[Article Sep 25, 2026
+
+### Using Claude Code: Spending your effort
+
+What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/spending-your-effort/)[Article Sep 25, 2026
 
 ### What a task costs on Opus 5.5
 
@@ -122,25 +146,6 @@ How to prompt Opus 5.5, steer a long run, and check your results in Claude apps 
 
 Claude Code 1 more: Claude appsClaude apps
 
-(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Article Sep 17, 2026
-
-### Projects redesigned: from folder to conversation
-
-A new experience for Claude projects, now available in beta in Claude Code
-
-Claude Code](https://claude.com/resources/articles/projects-redesigned)[Article Sep 17, 2026
-
-### Working at the frontier: How Balyasny Asset Management evaluates and governs Claude Fable 5
-
-Balyasny Asset Management (BAM) Chief AI Officer Charlie Flanagan on why the firm uses Claude Fable 5 and the role of safeguards in deploying frontier intelligence safely and reliably across the organization.
-‍
-
-Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Article Sep 16, 2026
-
-### Claude Cowork and chat are now one Claude
-
-You don’t have to choose where a task goes. Claude does more of the work.
-
-Claude apps 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/cowork-is-now-claude)
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)
 
 [View more](https://claude.com/resources/articles?page=11)[View previous](https://claude.com/resources/articles?page=9)

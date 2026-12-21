@@ -12,35 +12,9 @@ Take web development startup, [Lovable (opens in new tab)](https://claude.com/re
 
 In 2025, companies have transitioned agents from efficiency plays (coding, process automation, etc.) to sources of competitive advantage (product development, research, etc.) and we anticipate adoption of long-running, multi-step agentic systems will only accelerate. The following stories show what that looks like in practice across healthcare, retail, financial services, cybersecurity, and beyond.
 
-## Healthcare and life sciences
+## Healthcare
 
-Healthcare and life sciences organizations face a mounting tension: the need to move fast to improve patient outcomes while maintaining the highest standards for safety, privacy, and regulatory compliance. All too often, it can feel like the pressure to build agents stands in stark contrast to existing protocols. But as we're finding, the organizations succeeding with agents aren't choosing between speed and rigor–they're achieving both.
-
-### Novo Nordisk transforms clinical documentation from months to minutes
-
-[Novo Nordisk (opens in new tab)](https://www.claude.com/customers/novo-nordisk), a global pharmaceutical company and maker of Ozempic, develops innovative medicines for chronic diseases including diabetes and obesity. The company serves millions of patients worldwide with life-changing treatments that require extensive regulatory documentation before reaching patients.
-
-The challenge
-
-Documentation delays drug discovery
-
-For pharmaceutical companies, the path from drug discovery to patient access is paved with paperwork. Each new treatment comes with its own mountain of required documentation: clinical study reports running hundreds of pages, highly technical device verification protocols, and guides explaining complex treatments in consumer-friendly ways.
-
-The pinnacle of this process is the clinical study report (CSR), a document up to 300 pages long. Staff writers averaged only 2.3 CSRs per year, and the manual process remained prone to errors. With each day of delay costing up to $15 million in potential revenue—and patients with diabetes and obesity continuing to wait—the stakes couldn't have been higher.
-
-The solution
-
-AI-powered documentation platform delivers regulatory-grade content
-
-Novo Nordisk developed NovoScribe, a generative AI platform built with Claude Code on Amazon Bedrock and MongoDB Atlas, with Claude models as the frontier intelligence driving the entire system. The platform combines retrieval-augmented generation with domain expert-approved text and case-specific variables to produce accurate, compliant documentation.
-
-Claude Code has also fundamentally changed product development at Novo Nordisk by enabling non-technical team members to prototype ideas. This ability to spin up a prototype in hours instead of days or weeks has been a strategic catalyst for their 11-person development team, allowing them to maintain a small size while dramatically expanding capabilities.
-
-#### Results and impact
-
-- **10+ weeks to 10 minutes** for clinical study documentation production
-- **95% reduction in resources** needed to create device verification protocols
-- **Review cycles cut in half** as output quality improved
+Healthcare organizations face a mounting tension: the need to move fast to improve patient outcomes while maintaining the highest standards for safety, privacy, and regulatory compliance. All too often, it can feel like the pressure to build agents stands in stark contrast to existing protocols. But as we're finding, the organizations succeeding with agents aren't choosing between speed and rigor–they're achieving both.
 
 ### Doctolib cuts engineering cycle time from weeks to hours
 

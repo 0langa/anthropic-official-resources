@@ -16,6 +16,12 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -40,16 +46,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -62,9 +58,13 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 11 of 69 resources
+Showing 11 of 70 resources
 
-[Video 9 min watch
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Video 9 min watch
 
 ### How AI is being used in medical research
 
@@ -135,10 +135,6 @@ Your career is yours. It always was - but when the market was hot, it didn't see
 
 Claude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)[Article Oct 13, 2026
-
-### Uber's CISO on building an insider threat program for AI
-
-Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)
 
 [View more](https://claude.com/resources/perspectives?page=2)

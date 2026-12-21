@@ -8,6 +8,14 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest on how enterprises and partners are adopting and building with Claude and other enterprise announcements.
 
+[Article Dec 17, 2026
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
+
+Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
+
 [Article Dec 15, 2026
 
 ### Bringing Salesforce into Claude
@@ -28,13 +36,11 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give cu
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
 
-[Article Nov 12, 2026
+[Article Dec 18, 2026
 
-### J.Crew brings its signature approach to styling to life with Claude
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
-J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
-
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
 
 [Article Dec 17, 2026
 
@@ -44,21 +50,17 @@ From launching new wireless experiences to tackling complex engineering challeng
 
 Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
-[Article Dec 15, 2026
-
-### Bringing Salesforce into Claude
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
-
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
-
-Featured resource 1 of 5: Bringing Salesforce into Claude
+Featured resource 1 of 5: How T-Mobile uses Claude to reimagine the customer experience
 
 Advanced filters
 
-Showing 11 of 16 resources
+Showing 11 of 17 resources
 
-[Article Dec 17, 2026
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Dec 17, 2026
 
 ### How T-Mobile uses Claude to reimagine the customer experience
 
@@ -110,12 +112,6 @@ Claude Platform](https://claude.com/resources/articles/giving-companies-more-con
 
 CodeRabbit expanded its Vercel plan through Claude Marketplace, and Power Digital and ThoughtSpot expanded their Snowflake capacity using their existing Anthropic commitment.
 
-Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace)[Article Sep 10, 2026
-
-### T. Rowe Price brings more of Claude to its investment process
-
-T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
-
-Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)
+Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace)
 
 [View more](https://claude.com/resources/enterprise-announcements?page=2)

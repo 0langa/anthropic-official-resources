@@ -66,6 +66,14 @@ Showing 12 of 134 resources
 
 [Webinar On demand
 
+### Claude Science AMA: How to accelerate scientific discovery
+
+A scientist's work is scattered across dozens of disconnected tools, databases, and compute environments — every transition…
+
+Claude Science
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)[Webinar On demand
+
 ### Claude for Business Development Representatives
 
 See the Claude Cowork workflows Anthropic's business development team runs every week. John Albert and Taylre Duarte will walk…
@@ -152,15 +160,7 @@ Join Anthropic's Applied AI team for a session on evaluating AI agents. Most tea
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2b66710b-1e1c-4f9d-abd6-f5ab4ba87662)[Webinar On demand
-
-### Production-Grade Agents on Claude Sonnet 5: Live with Zed and ClickHouse
-
-Join Neel at Zed, and Ryadh at ClickHouse, alongside Musa, a member of Anthropic's Technical Staff, for an inside look at how…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2b66710b-1e1c-4f9d-abd6-f5ab4ba87662)
 
 [View more](https://claude.com/resources/webinars?page=6)[View previous](https://claude.com/resources/webinars?page=4)
 

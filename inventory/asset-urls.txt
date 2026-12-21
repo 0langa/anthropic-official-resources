@@ -3542,6 +3542,7 @@ https://academy.claude.com/assets/v1/a19228083bd3-kbkpff1w.jpg
 https://academy.claude.com/assets/v1/ad513f212c47-iacq6473.jpg
 https://academy.claude.com/assets/v1/adapt-a-standard-textbook-page-to-every-reading-level-eix1o9nc.png
 https://academy.claude.com/assets/v1/adapt-content-across-platforms-okh99dmm.png
+https://academy.claude.com/assets/v1/adoption-signals-mfpfteze.png
 https://academy.claude.com/assets/v1/ai-as-a-learning-partner-k7a4zzb0.png
 https://academy.claude.com/assets/v1/ai-capabilities-and-limitations-hcqfzrzi.png
 https://academy.claude.com/assets/v1/ai-capabilities-and-limitations-nht9e6sr.png
@@ -3587,6 +3588,8 @@ https://academy.claude.com/assets/v1/check-life-sciences-verification-kxs9xq6h.p
 https://academy.claude.com/assets/v1/checklist-emi8umvn.png
 https://academy.claude.com/assets/v1/choosing-the-right-model-n9bbf7se.png
 https://academy.claude.com/assets/v1/ci-cd-integration-and-deployment-fqi5usry.png
+https://academy.claude.com/assets/v1/claude-for-microsoft-365-gb1jlnzf.png
+https://academy.claude.com/assets/v1/claude-in-chrome-ce9mvjmt.png
 https://academy.claude.com/assets/v1/claude-md-f0x7wqys.png
 https://academy.claude.com/assets/v1/clean-up-promotional-emails-cmtrslyu.png
 https://academy.claude.com/assets/v1/cli_project-npl05utu.zip
@@ -3608,6 +3611,7 @@ https://academy.claude.com/assets/v1/compare-products-across-sites-gbbb62e6.png
 https://academy.claude.com/assets/v1/compass-fo5is3he.png
 https://academy.claude.com/assets/v1/computer-use-oqck91y7.png
 https://academy.claude.com/assets/v1/configuration-and-multi-file-skills-l4e3670a.png
+https://academy.claude.com/assets/v1/connectors-m707eaz0.png
 https://academy.claude.com/assets/v1/continuous-evals-in-ci-i8ed2bmb.png
 https://academy.claude.com/assets/v1/contract-redlining-and-negotiation-lcs75flx.png
 https://academy.claude.com/assets/v1/correlation-matrix-o97olz9z.png
@@ -3678,11 +3682,14 @@ https://academy.claude.com/assets/v1/fb00d337c540-dnnr12yc.jpg
 https://academy.claude.com/assets/v1/fig-bottleneck-moved-kfhak6zu.png
 https://academy.claude.com/assets/v1/fig-line-vs-loop-ij67hlkm.png
 https://academy.claude.com/assets/v1/fig-play-dependency-graph-li0n7bnt.png
+https://academy.claude.com/assets/v1/file-document-tasks-m1hm02p9.png
 https://academy.claude.com/assets/v1/find-out-what-to-disclose-ml7umady.png
 https://academy.claude.com/assets/v1/find-the-limit-ifak4gbt.png
+https://academy.claude.com/assets/v1/five-decisions-and-the-frame-m63y3477.png
 https://academy.claude.com/assets/v1/flowers-n8or8ecw.png
 https://academy.claude.com/assets/v1/generate-an-ai-policy-b0u0aek1.png
 https://academy.claude.com/assets/v1/generate-project-status-reports-izl8gxwu.png
+https://academy.claude.com/assets/v1/getting-set-up-oy064086.png
 https://academy.claude.com/assets/v1/gift-pyramid-la5fpucb.png
 https://academy.claude.com/assets/v1/github-actions-and-code-review-dv5p58to.png
 https://academy.claude.com/assets/v1/give-claude-a-feedback-loop-ix39gekg.png
@@ -3690,8 +3697,10 @@ https://academy.claude.com/assets/v1/give-claude-a-space-to-work-mxvjk5oe.png
 https://academy.claude.com/assets/v1/give-claude-an-outcome-k3chlti3.png
 https://academy.claude.com/assets/v1/give-claude-persistent-context-c6oi1ys6.png
 https://academy.claude.com/assets/v1/give-the-right-context-i6udjpgz.png
+https://academy.claude.com/assets/v1/giving-cowork-context-kn5m2gzu.png
 https://academy.claude.com/assets/v1/google-sheets-k5mxxqec.svg
 https://academy.claude.com/assets/v1/google-slides-89ww9gcq.svg
+https://academy.claude.com/assets/v1/governing-customizations-etmjspyd.png
 https://academy.claude.com/assets/v1/grant-options-chart-bm9wl7ug.png
 https://academy.claude.com/assets/v1/grant-proposal-assembly-line-l7pm65pj.png
 https://academy.claude.com/assets/v1/hands-description-ebo73skd.png
@@ -3700,9 +3709,11 @@ https://academy.claude.com/assets/v1/hands-nodescurve-fkcr1519.png
 https://academy.claude.com/assets/v1/help-desk-ticket-o2ccz8ok.png
 https://academy.claude.com/assets/v1/hero-c0gu3gwg.png
 https://academy.claude.com/assets/v1/hero-c8lfcj0n.png
+https://academy.claude.com/assets/v1/hero-cw738i5s.png
 https://academy.claude.com/assets/v1/hero-e1af5cob.png
 https://academy.claude.com/assets/v1/hero-e67qr3st.png
 https://academy.claude.com/assets/v1/hero-febiom3m.png
+https://academy.claude.com/assets/v1/hero-g5d35pnz.png
 https://academy.claude.com/assets/v1/hero-g80qwh4e.png
 https://academy.claude.com/assets/v1/hero-hf1pdtgh.png
 https://academy.claude.com/assets/v1/hero-htgrql3u.png
@@ -3719,6 +3730,7 @@ https://academy.claude.com/assets/v1/hooks-as-approval-gates-gyiikcss.png
 https://academy.claude.com/assets/v1/hooks-k17rosv2.png
 https://academy.claude.com/assets/v1/how-do-we-assess-the-4ds-elv0yvr4.png
 https://academy.claude.com/assets/v1/how-other-scientists-push-the-limits-onssl5s9.png
+https://academy.claude.com/assets/v1/how-the-decisions-connect-i6iulvzi.png
 https://academy.claude.com/assets/v1/how-this-course-was-made-emqzbftm.png
 https://academy.claude.com/assets/v1/how-to-use-the-kit-gyl2pze7.png
 https://academy.claude.com/assets/v1/human-in-the-loop-jo4mqt9f.png
@@ -3741,10 +3753,12 @@ https://academy.claude.com/assets/v1/lightbulb-i8rjix70.png
 https://academy.claude.com/assets/v1/lightning-ef5gdxem.png
 https://academy.claude.com/assets/v1/lit-review-map-ez8spo4g.png
 https://academy.claude.com/assets/v1/log-sales-calls-to-your-crm-j8g34vm9.png
+https://academy.claude.com/assets/v1/managing-spend-fj3t0s4r.png
 https://academy.claude.com/assets/v1/map-your-understanding-and-build-lessons-from-the-gaps-ercok7ub.png
 https://academy.claude.com/assets/v1/mcp-8i0lhj47.png
 https://academy.claude.com/assets/v1/next-steps-jb7ycn1u.png
 https://academy.claude.com/assets/v1/next-steps-lfm4lfiw.png
+https://academy.claude.com/assets/v1/one-organization-or-many-lq5f15j4.png
 https://academy.claude.com/assets/v1/orbital-tradeoff-o007te4a.png
 https://academy.claude.com/assets/v1/organize-files-by-whats-in-them-iaux70mt.png
 https://academy.claude.com/assets/v1/organize-files-in-google-drive-mhi29x6i.png
@@ -3752,9 +3766,11 @@ https://academy.claude.com/assets/v1/organize-your-business-finances-j0fvwk2s.pn
 https://academy.claude.com/assets/v1/organize-your-legal-workflows-using-projects-hkym4oh1.png
 https://academy.claude.com/assets/v1/other-scientists-skills-and-agents-ldx47fc4.png
 https://academy.claude.com/assets/v1/other-scientists-top-lessons-c32mg30o.png
+https://academy.claude.com/assets/v1/owners-and-intake-lpcera5g.png
 https://academy.claude.com/assets/v1/parallel-sessions-and-subagents-c50uw7j0.png
 https://academy.claude.com/assets/v1/parallel-tool-calling-o17bb5s8.png
 https://academy.claude.com/assets/v1/permission-modes-d0d3xfox.png
+https://academy.claude.com/assets/v1/permissions-usage-choosing-your-model-glwh33o2.png
 https://academy.claude.com/assets/v1/pick-a-number-l3v8phkj.png
 https://academy.claude.com/assets/v1/pictoChip-n1862015.png
 https://academy.claude.com/assets/v1/pictoGlobe-m728bgxx.png
@@ -3763,11 +3779,13 @@ https://academy.claude.com/assets/v1/pictoKnobs-l02c6wf6.png
 https://academy.claude.com/assets/v1/plan-mode-b76m3dcm.png
 https://academy.claude.com/assets/v1/plan-your-career-path-iar8vg4f.png
 https://academy.claude.com/assets/v1/plan-your-literature-review-etqhk9vh.png
+https://academy.claude.com/assets/v1/plugins-cowork-as-a-specialist-kedo1vk2.png
 https://academy.claude.com/assets/v1/plugins-fsfp0fzw.png
 https://academy.claude.com/assets/v1/power-by-effect-size-nl0tg8qa.jpg
 https://academy.claude.com/assets/v1/practice-case-interviews-with-feedback-jcm7a9ka.png
 https://academy.claude.com/assets/v1/prepare-and-plan-from-your-calendar-o4y1fyqa.png
 https://academy.claude.com/assets/v1/prepare-for-sales-deals-bttnu00w.png
+https://academy.claude.com/assets/v1/prerequisites-gjleplyi.png
 https://academy.claude.com/assets/v1/process-batches-of-vendors-with-cowork-dcw2eowd.png
 https://academy.claude.com/assets/v1/protocol-draft-eqhjshxw.jpg
 https://academy.claude.com/assets/v1/pull-metrics-from-analytics-dashboards-ot36n6cn.png
@@ -3779,28 +3797,33 @@ https://academy.claude.com/assets/v1/read-the-privacy-policy-hevamczg.png
 https://academy.claude.com/assets/v1/regression-canvas-iir2n6w7.png
 https://academy.claude.com/assets/v1/report-k0tv13nc.zip
 https://academy.claude.com/assets/v1/requirements-and-design-gtxqx5r7.png
+https://academy.claude.com/assets/v1/research-analysis-at-scale-dmzlxa5c.png
 https://academy.claude.com/assets/v1/research-and-compare-travel-destinations-ldeutsce.png
 https://academy.claude.com/assets/v1/researching-with-ai-cru7r8ia.png
 https://academy.claude.com/assets/v1/researching-with-ai-nh9ww1k9.png
 https://academy.claude.com/assets/v1/routines-and-headless-emeymcmm.png
 https://academy.claude.com/assets/v1/run-your-benchmark-twice-kserefyg.png
+https://academy.claude.com/assets/v1/scheduled-tasks-n0hw416b.png
 https://academy.claude.com/assets/v1/scope-a-skill-i6xgie0r.png
 https://academy.claude.com/assets/v1/see-how-scientists-use-ai-futbwzqh.png
 https://academy.claude.com/assets/v1/set-a-clear-goal-lmv5i4vq.png
 https://academy.claude.com/assets/v1/set-a-daily-reminder-o0i26pvc.png
 https://academy.claude.com/assets/v1/shapes-bkuhe0qf.png
+https://academy.claude.com/assets/v1/share-what-you-build-with-your-team-k1fz0ucs.png
 https://academy.claude.com/assets/v1/sharing-skills-cb141xpb.png
 https://academy.claude.com/assets/v1/size-a-market-using-your-research-fs1r7icl.png
 https://academy.claude.com/assets/v1/skills-as-institutional-knowledge-bj16cusq.png
 https://academy.claude.com/assets/v1/skills-vs-other-claude-code-features-eunxb432.png
 https://academy.claude.com/assets/v1/snowflake-f7euzg40.svg
 https://academy.claude.com/assets/v1/source-insights-from-your-tools-to-build-a-deck-nmg2vyrt.png
+https://academy.claude.com/assets/v1/spend-caps-mg0tlkyv.png
 https://academy.claude.com/assets/v1/stand-behind-what-you-build-jt0gwrov.png
 https://academy.claude.com/assets/v1/steering-long-sessions-l4ysssa5.png
 https://academy.claude.com/assets/v1/streaming-msdihdug.zip
 https://academy.claude.com/assets/v1/streaming-tool-calls-jfv17ax8.png
 https://academy.claude.com/assets/v1/stress-test-your-financial-plan-across-scenarios-jf5kslme.png
 https://academy.claude.com/assets/v1/strict-tool-use-eaq6ejwn.png
+https://academy.claude.com/assets/v1/surfaces-each-group-gets-mcs2nxax.png
 https://academy.claude.com/assets/v1/syllabus-dependency-map-oqub48dw.png
 https://academy.claude.com/assets/v1/t10-hxxj8cb1.png
 https://academy.claude.com/assets/v1/t13-c8nl6syh.png
@@ -3817,6 +3840,7 @@ https://academy.claude.com/assets/v1/the-creative-value-lens-esyr07vq.png
 https://academy.claude.com/assets/v1/the-delegation-diligence-loop-fu2zcomf.png
 https://academy.claude.com/assets/v1/the-description-discernment-loop-hd00zljs.png
 https://academy.claude.com/assets/v1/the-production-lens-expclqnk.png
+https://academy.claude.com/assets/v1/the-task-loop-ma9c8hyo.png
 https://academy.claude.com/assets/v1/theory-of-change-chain-l327p9h2.png
 https://academy.claude.com/assets/v1/think-more-ambitiously-os3w9orq.png
 https://academy.claude.com/assets/v1/thoughtful-gift-giving-with-claude-cl8zpvlk.png
@@ -5816,6 +5840,7 @@ https://academy.claude.com/assets/v1/thumbnail.light.w384q90r1-yflwdz60.webp
 https://academy.claude.com/assets/v1/thumbnail.light.w384q90r1-zernvaqe.webp
 https://academy.claude.com/assets/v1/track-discovery-timelines-and-analyze-patterns-jkl17upg.png
 https://academy.claude.com/assets/v1/treat-the-first-output-as-a-draft-ng6dy01u.png
+https://academy.claude.com/assets/v1/troubleshooting-next-steps-f4ik7h0q.png
 https://academy.claude.com/assets/v1/troubleshooting-skills-idger929.png
 https://academy.claude.com/assets/v1/trust-it-verifying-unsupervised-runs-mh28fl3t.png
 https://academy.claude.com/assets/v1/try-speaking-out-loud-fqjsy0c0.png
@@ -5831,8 +5856,10 @@ https://academy.claude.com/assets/v1/use-ai-to-model-decisions-n3jta5kp.png
 https://academy.claude.com/assets/v1/using-data-with-ai-o52qwknv.png
 https://academy.claude.com/assets/v1/using-subagents-effectively-il95axft.png
 https://academy.claude.com/assets/v1/validate-reserves-and-draft-filing-narrative-with-claude-for-excel-facgxrom.png
+https://academy.claude.com/assets/v1/validating-skills-for-plugins-bo1dmx6m.png
 https://academy.claude.com/assets/v1/verification-skills-nyb18sgx.png
 https://academy.claude.com/assets/v1/verify-statistics-from-raw-data-8du7m0z5.png
+https://academy.claude.com/assets/v1/visibility-what-you-can-measure-cy19k9r4.png
 https://academy.claude.com/assets/v1/visualize-program-data-j89ybsd7.png
 https://academy.claude.com/assets/v1/web-search-dzzoqago.png
 https://academy.claude.com/assets/v1/welcome-approaches-to-teaching-ai-fluency-clsfw4f5.png
@@ -5842,10 +5869,12 @@ https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-nonprofits-bouofa
 https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-students-j16jkkjg.png
 https://academy.claude.com/assets/v1/what-are-managed-agents-iw5yplr8.png
 https://academy.claude.com/assets/v1/what-are-skills-hoshjedd.png
+https://academy.claude.com/assets/v1/what-is-cowork-m99k2u08.png
 https://academy.claude.com/assets/v1/what-is-the-claude-platform-bcwbwq6q.png
 https://academy.claude.com/assets/v1/what-is-thinking-h9sdjv4j.png
 https://academy.claude.com/assets/v1/what-is-tool-use-cjfr6quu.png
 https://academy.claude.com/assets/v1/what-other-scientists-use-ai-for-in2j2oeq.png
+https://academy.claude.com/assets/v1/when-a-new-product-arrives-ou3qz37t.png
 https://academy.claude.com/assets/v1/when-to-use-what-model-j6ti3pij.png
 https://academy.claude.com/assets/v1/work-along-companion-c5lkvz0n.pdf
 https://academy.claude.com/assets/v1/workflow-improvement-planner-gq1j3keu.png
@@ -5854,6 +5883,7 @@ https://academy.claude.com/assets/v1/write-an-impact-report-hthtvr2i.png
 https://academy.claude.com/assets/v1/write-with-ai-ffs56vf4.png
 https://academy.claude.com/assets/v1/writing-with-ai-ma348pqh.png
 https://academy.claude.com/assets/v1/your-first-api-call-ihjcxn1r.png
+https://academy.claude.com/assets/v1/your-groups-he804uj4.png
 https://academy.claude.com/favicon.svg
 https://academy.claude.com/surfaces/design-icon.svg
 https://academy.claude.com/surfaces/excel-icon.svg
@@ -30541,6 +30571,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d06b8d1/image.png?expires=1797606000&signature=684b623fe7fe05dc4b6ab348223ded546bde3da2d0a8f9d219e4016b4b23ccf3&req=dSYuFsp8mIZcXfMW3Hu4gZzas%2FXsvjlSm2rRiVwqPzaB9tKNeJOVAD9PHyW4%0Arg%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d06b8d1/image.png?expires=1797714000&signature=c63e48fcd2078eabf91d0419ee98e63a78855f2a919e490686cba4a1c81405e4&req=dSYuFsp8mIZcXfMW3Hu4gZzas%2FXsvjhTmWrRiVwqPzbnGphlLCP6mIqjuWSi%0A0g%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d06b8d1/image.png?expires=1797876000&signature=95c031b72d3c91ec84693c09c222acbaebe49fdc5c7f452d1fb2a5272f851c74&req=dSYuFsp8mIZcXfMW3Hu4gZzas%2FXsvjdVm2rRiVwqPzbffXUxQQagllRO%2BGht%0A5w%3D%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/1690325734/d47f714680d78408d6022d06b8d1/image.png?expires=1797984000&signature=42527689a7cf70b4acde8a21262ba4b75f4e6d6cc63a689a9a9b360e4da51d47&req=dSYuFsp8mIZcXfMW3Hu4gZzas%2FXsvjZamWrRiVwqPzZC%2BSajUsgSrojtmbg9%0AfQ%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1788102000&signature=6381b89bd9002c31fb1b38dace84786a3526791b62690fb017e3f7f0906e16f4&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk78VAzhie5vzcg6znXU0QhmtNHI5r2ze7Ag%0Abg%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1788156000&signature=f62d2560ab9495ee82db22be3690e9678ae313ca33ab40f2f5dbb2de6113e757&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk78VAzkje5vzcg6znX31GiogwiJSGs6f%2FT1%0A1A%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1788210000&signature=283ff665c10cf33792d1dafae0c71adf4cc5dc859ef2810b26632bfb2af3ba13&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk78VA%2Fgi%2B5vzcg6znU5i4cje0q5XZYERk5U%0AbQ%3D%3D%0A
@@ -30640,6 +30671,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ec
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1797606000&signature=36ab2ad65779cc1d12bf40954b1c6b3b8b072ee56ca48ea1cc02491f707e5221&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk79Wwvhje5vzcg6znW4BT9w1rOS0OYAqGQO%0ARw%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1797714000&signature=915f320d7a0e0077381fe5c2e8f16582a6904731c10776f00c8eb22cb89cabc3&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk79Wwrgj%2B5vzcg6znWWCHCgfcpmdd%2Bd6csE%0AnA%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1797876000&signature=0d2ef0595b981d94715362e8a6a4c5ba30acbf33356df46935d29f88a661a4b1&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk79WwXmje5vzcg6znXPJfmjuvsWq1Eky6pd%0AwQ%3D%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/1690326039/3a91cdc5fff57d188a18ecc6273f/image.png?expires=1797984000&signature=ceafe16cbfdfcc23444fdf202ff2089a50783927776b1d157bb842b5aee36bd0&req=dSYuFsp8m4FcUPMW3Hu4gbNj%2Bk79WwTpj%2B5vzcg6znUQlXkZ%2BPwxHJLetFFD%0Arg%3D%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1729186182/ebf4032a12a8c56959ca927726ce/Screenshot+2025-09-16+at+12_32_31%E2%80%AFPM.png?expires=1788003900&signature=0672c0e757e81c5dd36156ae1e8e8a54bb7b0a9b2346b2103a497580a4af07f2&req=dSclH8h2m4BXW%2FMW1HO4zVpN5H8dWWtMJ%2FadMup7FQe%2BJwJRSYG2XE%2Fg3PXB%0AV5pqoEU25%2FZCN6sbYnc%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1729186182/ebf4032a12a8c56959ca927726ce/Screenshot+2025-09-16+at+12_32_31%E2%80%AFPM.png?expires=1788064200&signature=9a09c6359e23c7f01620cf842e79c0fea546bc8d95f088807b69731db8675049&req=dSclH8h2m4BXW%2FMW1HO4zVpN5H8dX2xHJ%2FadMup7FQdT7HqC9u03HrJrBMoQ%0AZU4VO3HSEHbwwUfJ5Zg%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1729186182/ebf4032a12a8c56959ca927726ce/Screenshot+2025-09-16+at+12_32_31%E2%80%AFPM.png?expires=1788086700&signature=0d1f1a8f4534081f3432180363330734c117fbbb4b14d16a48e38a4143b55749&req=dSclH8h2m4BXW%2FMW1HO4zVpN5H8dUW5CJ%2FadMup7FQcALKkHCWu51IuJXlGO%0A%2BGLjHdAsbbxKEunJHXk%3D%0A
@@ -30729,6 +30761,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797027300&signature=087601b24ca156cac83c95809c05a4a2494d5c3d3468db3dfe1e97fa725a0d39&req=dSguFcl2lYJZXPMW1HO4zWggDtlRpJuZRC8c%2FcM5c2KoRoOYZKIdr9sXK8ga%0A8zCxwSqHdQmhtyTfCrg%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797422400&signature=758814015791320353ffb0ab8c5d3da25ec18decc12572f8c2ccbd0c72ca73ca&req=dSguFcl2lYJZXPMW3nq%2BgSB7eY9Fu%2BdIj%2FnZdG996ePEdyVo9jmk3LjKlhuP%0AV%2FCT0q2fIo1CFriAHsFpyFEUQtw%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797616800&signature=0a30c6dbd8e27b0623cb4fbe51e4798a657c3b07e59d8afd6cd3aad3600afb97&req=dSguFcl2lYJZXPMW3nq%2BgSB7eY9Fu%2BVLi%2FXZdG996eMie%2BQ%2BkEeAeOlqgF1M%0A4gugHWlBZn5aBn7pte6nnMrasUs%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797858900&signature=cfb9ca5817ba45cc2effd3d05f8b410b8b1189ed352900507fd943754920848f&req=dSguFcl2lYJZXPMW1HO4zWggDtlZo5STRC8c%2FcM5c2LZpWng1Lw8%2F8%2FBBVS6%0AWOv6r5zY0o4daROyf9k%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1788005700&signature=b4559b9616cdfd170583c4f4d8261f663a0d70ba8381e185059f52eba41a192e&req=dSkmEMt%2BlYRYUfMW1HO4zV2J7SfKtIKG9crMELaMZPzjbE3yxWyRbSUvUWS%2F%0AMc3xCROxO2JQ8F9ibvQ%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1788057900&signature=04d247129a61b0510754b3a96312d282e9a75633cad6b9f76e1cdc116b0ef35e&req=dSkmEMt%2BlYRYUfMW1HO4zV2J7SfKsYCI9crMELaMZPz9bFaXgNRxEInt%2Bwp%2F%0Aj5iqY7tSilKGhjJpO5E%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1788066000&signature=76cb9648aac50d821ad998d98f801d29ba860038203b6533d1f8ad6be82c608c&req=dSkmEMt%2BlYRYUfMW1HO4zV2J7SfKsoGB9crMELaMZPxEzrNJmlyaR%2B7Evg7t%0Ae2%2BhFXb4iCWweoINxMw%3D%0A
@@ -31251,6 +31284,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/1935026646/d90d1613a3dbe763fef5ab
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1935026646/d90d1613a3dbe763fef5abb96e3c/image.png?expires=1797027300&signature=f4098ecf3224a305fc251c62bd3088404003d93c63c2d97419537a3920d77260&req=dSkkE8l8m4dbX%2FMW1HO4zcrI5o7soocO8vUNcPt4%2B73Y7zTvbBl%2B2XzEa5%2BN%0A7hO%2FHuAoYrkZj5s2CoQ%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1935026646/d90d1613a3dbe763fef5abb96e3c/image.png?expires=1797385500&signature=a4a440326827603c0a4e48562eed91deccab32b1dd02a2857981d674f8ebbc9c&req=dSkkE8l8m4dbX%2FMW1HO4zcrI5o7vqIUI8vUNcPt4%2B72FyJ98H9FRKZofq13l%0AtlKOWmkrndmA1ECpKEI%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1935026646/d90d1613a3dbe763fef5abb96e3c/image.png?expires=1797595200&signature=e4c315a6416596df70a2c7e4bf9da0fe8d4b4f9df79e0e43c75af041e383e7fd&req=dSkkE8l8m4dbX%2FMW1HO4zcrI5o7pqYUP8vUNcPt4%2B71G37qcw2ESWbRKHdTB%0AihEBke1BJZMEUdZGFng%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/1935026646/d90d1613a3dbe763fef5abb96e3c/image.png?expires=1797858900&signature=454fc2e13287fbfc186f4988478fc8dfa074df8c172ad87f768291544c492dfd&req=dSkkE8l8m4dbX%2FMW1HO4zcrI5o7kpYgE8vUNcPt4%2B73rpYAHXFMj%2B6%2Fb%2Fu11%0AWzXx2MYwuCP9zuaYmS4%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1941108004/5217903737ddd9bb62fe5d7a904c/CleanShot+2026-01-14+at+09_12_58.png?expires=1788005700&signature=7285a5c8167ca8acf568e1be6cb40344288a264be335766fc25996ea56fc7be1&req=dSkjF8h%2BlYFfXfMW1HO4zUS%2BB1f2WX7oylfYa7uDb9liIT4QbkWx4Y4m2WBy%0AzXz9Y270DqxVFWzm1Gk%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1941108004/5217903737ddd9bb62fe5d7a904c/CleanShot+2026-01-14+at+09_12_58.png?expires=1788066000&signature=6548290f0973841673964059e92b44081218a34ee242af354ac8e31b656f4274&req=dSkjF8h%2BlYFfXfMW1HO4zUS%2BB1f2X33vylfYa7uDb9lc9rAb6BIJCqVy7Oue%0AGSLv9D6fcfIG5c8k4OQ%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/1941108004/5217903737ddd9bb62fe5d7a904c/CleanShot+2026-01-14+at+09_12_58.png?expires=1788088500&signature=afcba7183339e71ce5063ebdaeecba15c5c25f65fb1b52463c7b5a3f665eb422&req=dSkjF8h%2BlYFfXfMW1HO4zUS%2BB1f2UXPqylfYa7uDb9kjhu6R7c%2Bn8Fk6KpY6%0A1tA%2Fqy7fhscXWn1KiJA%3D%0A
@@ -31567,6 +31601,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c3f6d52/CleanShot+2026-02-11+at+16_34_47%402x.png?expires=1797163200&signature=580b2e5639499776cfae75346751772e97ba5c79510f9860dcf7e04010e39349&req=diAiEs55mYFfXPMW3nq%2BgWwhvHahSPEU6Op%2BPMWT8DgO%2BXXAVg0bczNkJfh9%0AvMr71LFAV0%2BWMbEEmwQhFt%2BQQ9w%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c3f6d52/CleanShot+2026-02-11+at+16_34_47%402x.png?expires=1797385500&signature=212c203a87666da39547a8ffc51877f37d824c513e723ea1ba9041c5658e2d17&req=diAiEs55mYFfXPMW1HO4zYFJygpGBJzLPQVowIiib2lAzLk0PqgNd2EtvrvF%0AA%2FX6bH7gDBkYZ4GHdo0%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c3f6d52/CleanShot+2026-02-11+at+16_34_47%402x.png?expires=1797594300&signature=07afc4fc7a6d65e5024b56de863cb17d4a7e880c77a625ada0f88a07abf3b530&req=diAiEs55mYFfXPMW1HO4zYFJygpABZ3NPQVowIiib2m%2FKa6jidxZ9eDo%2Bo%2BH%0ALe3VeT6SHwPM67ca%2Bfw%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2054774005/25bcfffba6c249cd128d6c3f6d52/CleanShot+2026-02-11+at+16_34_47%402x.png?expires=1797858000&signature=131176abb8114c38c9d620dfb8597a80e1f531c5ea88a848509c1f90e9f0487b&req=diAiEs55mYFfXPMW1HO4zYFJygpNCZHOPQVowIiib2l49kExE3lAZQtx7tpX%0ABE2jF80pLDkdxK7c7Jg%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1788003900&signature=75cd394a766db867d62a14a6361d215b88ed5215a2317b942fc2ee9132dbc4df&req=diAiHst3n4dfWvMW1HO4zYGm8i8cEKvF085gFtEpvcRtL5ZAb9oCijUseZ8s%0AgL3zIeoW1enqRYtVUVM%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1788056100&signature=08ba42da7144fb24fd435ecfd42d10b7681984315559c1955ba19a3ef1740b10&req=diAiHst3n4dfWvMW1HO4zYGm8i8cFa7N085gFtEpvcSMPmmsdnwSatCzmHfJ%0AFPuTqcgzQaJ5pBoR8HU%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1788064200&signature=8e2e21c06bedffd143080a4e7217e1050b92aad9f318b524b624918330ab1f70&req=diAiHst3n4dfWvMW1HO4zYGm8i8cFqzO085gFtEpvcRIVAGbw78Hd8kPXW5s%0A93i2aQoeR5eaR18bFTA%3D%0A
@@ -31680,6 +31715,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1797507900&signature=25d08152648de76c9eb0506502674b5124f6ca8bda03c6b184d6a89f0482ea90&req=diAiHst3n4dfWvMW1HO4zYGm8yAZEK%2FF085gFtEpvcS8UFexEUh%2FU9Bt5Y4y%0AFv89srs2%2BJFTQw1XwsE%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1797594300&signature=bef9e6b7f7125d74ff410d341847b677c0d1fad59f9147a0c02793fbd7870603&req=diAiHst3n4dfWvMW1HO4zYGm8yAZGazP085gFtEpvcQxruFitUN6dHHZKDRe%0AljwDJp%2FTQ8YgvJX%2FcqM%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1797764400&signature=ba0ccbcd3ef36dd6447ecfcd690d78e833ab28c8c565b9e62c214223293c733f&req=diAiHst3n4dfWvMW1HO4zYGm8yAbFqzI085gFtEpvcRj33WydeaMePlg0XyQ%0Ad4peKyborE00qjI4SLY%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2058292603/75752add0bed6a9f3ab217f01708/CleanShot%2B2026-02-12%2Bat%2B08_55_14-402x.png?expires=1797858000&signature=70b83e28466815a56369b1c4d956597107b74a1cf421c098570aaab5f441dfc5&req=diAiHst3n4dfWvMW1HO4zYGm8yAUFaDM085gFtEpvcTnb2Ta1heGeeBwO2Wi%0AL8RpzRh8WyJqvH0FZ0E%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1788004800&signature=fc8821fd2a0487aa6da386e9e472d07f8e271780a29c931a93d352d1fa4fc60d&req=diEnE8p3nINYWvMW1HO4zSOgDyMowuKlH%2BdCnFXB0ujB2qoXZU%2BVPb9RdtDS%0Ap6vo%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1788057000&signature=11163d20c57a9bb139ded82068211d8f20ea77061893b76484206efc0b5a5166&req=diEnE8p3nINYWvMW1HO4zSOgDyMox%2BGtH%2BdCnFXB0uh93Wte9JijYH7bQAIn%0AMFWj%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1788065100&signature=350e6a8d6b012a35dd1b73b01be661e293b4def5abc5bf2097980395de43dd96&req=diEnE8p3nINYWvMW1HO4zSOgDyMoxOOsH%2BdCnFXB0ujb7djVS12XOzEBUFUP%0ADw19%0A
@@ -31791,6 +31827,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3f
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797508800&signature=607288b2205535f93b1ac03deb08f2eb3bc6c170450e6e056ae17524753d8a38&req=diEnE8p3nINYWvMW1HO4zSOgDiwtwu6lH%2BdCnFXB0uh2vBg5IqlEkodwiWik%0A8Cg2%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797594300&signature=d898acfce61ea4e9a5d8f0970bda35d69944466979380fb7e8949ecaf8ed6d8b&req=diEnE8p3nINYWvMW1HO4zSOgDiwty%2BKuH%2BdCnFXB0ugv0d6xi2v0mL8o5sqr%0A0a2p%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797765300&signature=2578344113260c78b5d5695dd7d255264e69865bf33f9c2118795dfb7d0aaf90&req=diEnE8p3nINYWvMW1HO4zSOgDiwvxOOuH%2BdCnFXB0uhG0NQJt1lmip7n1%2Fwu%0AFOsA%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797858900&signature=e44f15655789279e0f5a18474f4811a9c9c35cd6e765a8cd8434d89e1646a16c&req=diEnE8p3nINYWvMW1HO4zSOgDiwgx%2B6kH%2BdCnFXB0uj1XwiE8pDS5uTPAQXB%0ADA2N%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2149347604/936ac4eb025d3ef1f00c3b8a26b0/image.png?expires=1788003900&signature=89c72b7918af5de22da2a2a9f3b3b3d6f7d40b3e495c500c497e2aacdee15737&req=diEjH8p6modfXfMW1HO4zQHwg6nXli2v6DwhVVpk1mCS%2BbyBkGEOIeBQnWzH%0AFr2dlxojHpAX5%2FfiEX0%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2149347604/936ac4eb025d3ef1f00c3b8a26b0/image.png?expires=1788057000&signature=10f6203096bbf3fded7a9335079cbd442175af00a6b4ebb310bf697484b84656&req=diEjH8p6modfXfMW1HO4zQHwg6nXkymm6DwhVVpk1mCFem4C%2BaKGvnurgugL%0A9N2wSoi0nv21dqupqYY%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2149347604/936ac4eb025d3ef1f00c3b8a26b0/image.png?expires=1788065100&signature=10ef54c4c1c994fbef8e0a3d680bfd742918ccfd5a8699c46b0f783b43d50744&req=diEjH8p6modfXfMW1HO4zQHwg6nXkCun6DwhVVpk1mAhQEz2zluy8d8rySg6%0AcKCKqhqF5%2BoiIjLBnNA%3D%0A
@@ -32303,6 +32340,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783d
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797552000&signature=987b6f183bdb877a05e0a57e8dc4920e6324b3302718a2591df290580bfdd849&req=diEiEcp3m4lbXfMW3nq%2BgasPOp6KGgXvJ%2BQpIe1p%2BLZXb%2Bs5DLJSWg8gXQD9%0AciolLRjubS25FoMTjt9Yzj%2BUUxU%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797677100&signature=a67e056e44969eed359b196434910afeede700ea232a86d4e738b42907b42df7&req=diEiEcp3m4lbXfMW1HO4zf4NBfH6hEeVmKUxugP2BQt46uK9qd7LVEs%2B6BND%0AoompNIhipXYBYY1VglU%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797765300&signature=0fdeb6f32c47ba91d5efbb546f53397b2696a5b8bbcc0819abfb6425353b7ec9&req=diEiEcp3m4lbXfMW1HO4zf4NBfH7hUWXmKUxugP2BQu7mCNN%2ByWA%2FNmKhRLc%0Aja3fx3smD29IkMhk2bY%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797859800&signature=ee5f6dc214475ed2d876d5400ea988b698b6e5ae84111eb1487e9c6599dcb737&req=diEiEcp3m4lbXfMW1HO4zf4NBfH0hkmcmKUxugP2BQsfi7mg8bWBmLmpk4w2%0ANvfzxS4lllHJZl8T42E%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1788004800&signature=cc0f58716f52723ca2ee866b65e44e7bd650795529313c6db944cf9c4d55ef11&req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UGtdypwXjggUT7FIJz8HJDK%2FrwDid7gR8UBa%0AGIgkED18yuIT55WpI88%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1788057900&signature=069c6ab628e5e76ff95f6000528d68d57ec09f2a76a624eab0617367a997d78e&req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UGtdz58WjggUT7FIJz8jwQeu3w1pKqLyd6gv%0ApQlhoIVYRg0HnR%2FV1eI%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2183717962/acdc11bcc825ae76a13f508365bc/CleanShot+2026-03-20+at+09_12_08.png?expires=1788065100&signature=d0b21637d0c97da0eef08d3996ea19256ab83ab8f43a0b3c33a1962eec7b8ac8&req=diEvFc5%2FmohZW%2FMW1HO4zQQ7UGtdzJ0ejggUT7FIJz8ewHNHyV%2FNJ8SB4iYS%0A0haI2hLdu89CBZz99tI%3D%0A
@@ -33162,6 +33200,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2583875713/e3cb3c329f3b643cb9a380
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2583875713/e3cb3c329f3b643cb9a3809876b3/image.png?expires=1797509700&signature=ae564d1a5ee41e06dbf2ffb5c7c37966822983cbceac5a4f270242031efd1f02&req=diUvFcF5mIZeWvMW1HO4zciS3K%2FsmrdsDFD6TO7tG4i14hwatVMJ2g7Fzz2X%0APIPlDMyPIc3eEp4QqvY%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2583875713/e3cb3c329f3b643cb9a3809876b3/image.png?expires=1797595200&signature=da7bc37b8c1b46bab2d23cbcadf21413f7bf444d01621fdc79f16f07d761b46d&req=diUvFcF5mIZeWvMW1HO4zciS3K%2Fsk7tpDFD6TO7tG4j4GfCLF1i4UAz6ATnP%0AAarHWiJYs7HiLagIaK4%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2583875713/e3cb3c329f3b643cb9a3809876b3/image.png?expires=1797765300&signature=4e72ee806c60cf80abd2e707552731a887feabb7b9f4909d8d280e43b77e6e83&req=diUvFcF5mIZeWvMW1HO4zciS3K%2FunLtoDFD6TO7tG4ij7vUlmLjKDYE2CzgT%0AKxPq5zZOfPynaXIB2y4%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2583875713/e3cb3c329f3b643cb9a3809876b3/image.png?expires=1797858900&signature=7b03c6f46bde2af8b217c321fd44712ed654272b8d6b1bf12620004ea6264194&req=diUvFcF5mIZeWvMW1HO4zciS3K%2Fhn7ZiDFD6TO7tG4gubTBVH9EU5wFU06Ep%0AHycZhdN9ZoaNJ%2FfwHek%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1789581600&signature=1dd7cc66f8b893dda845091f2fcc7fdbca1f9365f02b41bfeae92d7191a4c2d8&req=diYgF8l9nYhfXvMW3nq%2BgYjLrMqDS388cT%2BueNPeNxwiA%2FYzoxCtRF78x%2B9J%0AbPN8OsDb8BVeJfaBVQXFyx6rYi0%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1789641900&signature=88b15d42e66ba2c4f858eec4e6e35bdc1ff74ddfc547df5b4d7b70277b857e8a&req=diYgF8l9nYhfXvMW1HO4zZse%2B2uaTwkFVa%2FWhnGS4Gl7VFcVW4NbPyyiwRAP%0AFaLle3yiJ1r3leD%2B%2Bus%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1789810200&signature=638de7963fdf8a9bb573646611887f09c2313e939f3ce4c8ad8f317c8fc3d166&req=diYgF8l9nYhfXvMW1HO4zZse%2B2uUSggOVa%2FWhnGS4GngYrRUReUNcycPXerJ%0A9%2B0kPnEcALHbwFIDJwo%3D%0A
@@ -33204,6 +33243,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1797027300&signature=5b58dd2f17f7e8ac5de7dbd958552e63793c26c9d95eb44e91ae321518e7d110&req=diYgF8l9nYhfXvMW1HO4zZse%2BmWcSQ8PVa%2FWhnGS4GkoOm6gXhI0lzuF7KjB%0AMrVI5kVcVEsYOMKexmc%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1797385500&signature=46f4a3a624b71cce6e8ded56281b6c887afca2168ae5b98f777d8dcd316fc9a3&req=diYgF8l9nYhfXvMW1HO4zZse%2BmWfQw0JVa%2FWhnGS4GlZIlJIcNe1rFQuQQXu%0Azo9LMwRGlXiiafZDutU%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1797616800&signature=3ff529daeb046739ddab9cd2b041776ae1c1b849fc59286e9e47e0b1572ec09c&req=diYgF8l9nYhfXvMW3nq%2BgYjLrMqCRXw1djGueNPeNxx%2F01CuTAX85BFVPFnE%0A%2FbPdX5j9zMrlMoIYuLd2ObmzRok%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2671030907/7b62b605189fe8e9474a20c1eaf2/image.png?expires=1797858000&signature=6f65c69075c2da90149291ef8563dc3941959854cfa28c589d9c1bfc4fd1426f&req=diYgF8l9nYhfXvMW1HO4zZse%2BmWUTgAMVa%2FWhnGS4Gn99u6K%2BMliNZiS1Mw5%0ArO7%2FywDQwIEwYtQc3ms%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671031695/3781b98c5cb9cdc069439aa3d9ab/image.png?expires=1789581600&signature=57d21575863bd54e9ed8f50a5638c2385448b918dbfdef3472b80c3179f53040&req=diYgF8l9nIdWXPMW3nq%2BgWLYAa4c22%2F9RQqRMc0VtCQ5b7RSzEgqbdss7%2Bna%0AZC5JuNscwiO5e8KZ5kmVLcPyFDc%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671031695/3781b98c5cb9cdc069439aa3d9ab/image.png?expires=1789641900&signature=d66bb1c965f0600aa747bb084632eead0595933b62402aa71adf970ea3fed616&req=diYgF8l9nIdWXPMW1HO4zcPtgzv3D97NtjDEKfEvx0OG0HMx6TFxVcPjWr0f%0A6nrzTmE%2BPH8HIt9%2BWyc%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671031695/3781b98c5cb9cdc069439aa3d9ab/image.png?expires=1789810200&signature=8fb40c4e7fa39ad1de8ec25ea0b670817ff4d0fa3ef6929d80dfd1e98bdd076c&req=diYgF8l9nIdWXPMW1HO4zcPtgzv5Ct%2FGtjDEKfEvx0PrBlTtHDI7h4TuCPC5%0Ai0AzeeOelQgJoGSVL5I%3D%0A
@@ -33269,6 +33309,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8b
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8ba26436/image.png?expires=1797027300&signature=3cdcc95de15192e476c4c7cba0c84ca677b9762d107d0ecd7694ed59e256b415&req=diYgF8l9n4FXWvMW1HO4zdLkImil6EEqnUoxuhUXEhgCmiz0E5dlLvHYPlNn%0AWxvleqzC%2Fi3ZZ%2BvUOoU%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8ba26436/image.png?expires=1797385500&signature=f354a63b342e5053cd7df14fb8e11e8ae0502c01c1aa33e803bd34da9a7e6388&req=diYgF8l9n4FXWvMW1HO4zdLkImim4kMsnUoxuhUXEhiiGy7WuH9z5WTMl3FY%0A3csjQ2YuL8FLsAfY5Bo%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8ba26436/image.png?expires=1797616800&signature=c73145137b65d4cfede7b31f77d61298c8f0af461bcf84c4be75b465289592da&req=diYgF8l9n4FXWvMW3nq%2BgQL8lhi0Z1kbgJ%2BDH9GO2Se2PCt%2FsATQWt7gAPlN%0ARxWMpTNCcIw4QUH2mmk2tQN3z5U%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2671032083/2b075387a4a3473f884a8ba26436/image.png?expires=1797858000&signature=554f52626dd6e6e3fbef6fe7ff57c5ebdc5a1f148f99fb52ea59ae5b6eb94743&req=diYgF8l9n4FXWvMW1HO4zdLkImit704pnUoxuhUXEhgq%2ByOk4NU%2BP4g8wapq%0A2W3gWanWoOtMg6IJ3kY%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1793445300&signature=f9b3f8593649187f5d525e9868bb38c2b031f33e115cac71c467b397781644f2&req=dicgF8p%2BmYleUPMW1HO4zRKi0HWHiUtlhdMrWDTaChVRgWNe7bDyWclJ6625%0AYJxSsXOod4wmj4ztEm8%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1793626200&signature=ed835daee20d2a8c9d068aefa9574a142563096625d3e377a6159d82dfe75d05&req=dicgF8p%2BmYleUPMW1HO4zRKi0HWFj0hkhdMrWDTaChV8yhKHfes4%2BEvh%2FLfU%0A4CSyJYa58m2eJEjAp1M%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1793799900&signature=03e3786bb43db982c5863aa21635032238afff8498960290bd8a0c254e5442e1&req=dicgF8p%2BmYleUPMW1HO4zRKi0HWEhEdvhdMrWDTaChVebsLKhojBLn9%2BKcuv%0AjKgO9hRKst%2BbBbYpyY4%3D%0A
@@ -33288,6 +33329,7 @@ https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1797027300&signature=f290dc2f719daf9a612eabfd9a4177b46ec47d5734c645d3ff770c1e2470d5e3&req=dicgF8p%2BmYleUPMW1HO4zRKi0HGDj0llhdMrWDTaChUBzemrGeVUsbWr8m2P%0A4UE8UCm97TJtEhYUfvQ%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1797385500&signature=22bb98366684b4287f9968a1872fc8e6760c75cb7d367b379f051cc6f3255d2b&req=dicgF8p%2BmYleUPMW1HO4zRKi0HGAhUtjhdMrWDTaChX%2B1dBnNFyWwNR23idk%0ANvBrWYrOuKRQvMB5vGg%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1797616800&signature=250aa337223f7f91088d1e803959f0fbc21bc90a57ea7b6d5b0902fc097d3668&req=dicgF8p%2BmYleUPMW3nq%2BgYlXrFSOwR8t0lSxHSKGet5qAimIr6W16TVCP5ta%0Ape7OgZ6J3oljIrMxUOH3fKTNMcc%3D%0A
+https://downloads.intercomcdn.com/i/o/lupk8zyo/2771304819/746adaaa5ae3196304f0af43cbdd/image.png?expires=1797858000&signature=55a8fedcd3b2592128da561675349321954e09decf44011b69dcc65e8c529547&req=dicgF8p%2BmYleUPMW1HO4zRKi0HGLiEZmhdMrWDTaChUT6LE8ugMDAu2CCQhm%0A6BT0x%2FEHuuCQZsfN%2FHI%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2806511265/bf14805691a94c651943902ed7ad/CleanShot+2026-11-12+at+2_43_29+PM.png?expires=1794700800&signature=aeb7c5491be328a983937488626313e7a86f2bca3e75af25c4d14db39f064085&req=dignEMx%2FnINZXPMW3nq%2BgawX3zNbTMWhQH3W18YNmcd3voOAjGN5ApekkKqv%0AkOAxX0yp6tbm9BacrIkKQy1m4WM%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2806511265/bf14805691a94c651943902ed7ad/CleanShot+2026-11-12+at+2_43_29+PM.png?expires=1794749400&signature=2ae1d3e6fabfc1a4222c6d69fb3152e590da9bd5c8689d088cc0a52c9a60378d&req=dignEMx%2FnINZXPMW1HO4zUslpEBA5n88wA0QijyN3qqBLs2D%2BvyJnPDkEieN%0ACmzAjC13ovuBm78Ne6g%3D%0A
 https://downloads.intercomcdn.com/i/o/lupk8zyo/2806511265/bf14805691a94c651943902ed7ad/CleanShot+2026-11-12+at+2_43_29+PM.png?expires=1795024800&signature=39ffcd99aca8d74471c0c4cd4e7ca9b9d60a93dacd68abf1e9c42b424835999b&req=dignEMx%2FnINZXPMW3nq%2BgawX3zNbTcKjRH3W18YNmce6UEKsLEl%2BOJoKDerN%0AZPRZikAcg%2FFaLDwQ9C%2BS724mUF8%3D%0A
@@ -33911,6 +33953,7 @@ https://platform.claude.com/docs/images/how-to-prompt-eng.svg
 https://platform.claude.com/docs/images/inference-hooks-flow-2.svg
 https://platform.claude.com/docs/images/inference-hooks-flow.png
 https://platform.claude.com/docs/images/inference-hooks-flow.svg
+https://platform.claude.com/docs/images/interleaved-thinking-lanes.svg
 https://platform.claude.com/docs/images/linked-billing-link-flow.svg
 https://platform.claude.com/docs/images/linked-billing-round-trip.svg
 https://platform.claude.com/docs/images/model-routing-advisor-strategy.png
@@ -33959,6 +34002,7 @@ https://platform.claude.com/docs/images/preserved-thinking-keep-tail-compaction.
 https://platform.claude.com/docs/images/preserved-thinking-model-switch.gif
 https://platform.claude.com/docs/images/preserved-thinking-model-switch.svg
 https://platform.claude.com/docs/images/preserved-thinking-simple-compaction.svg
+https://platform.claude.com/docs/images/progress-updates-conversation.svg
 https://platform.claude.com/docs/images/project-tags-how-they-work.svg
 https://platform.claude.com/docs/images/prompt-cache-mixed-ttl.svg
 https://platform.claude.com/docs/images/promptable-offerings-limits.svg
@@ -33966,6 +34010,7 @@ https://platform.claude.com/docs/images/rate-limits/request-higher-limits-button
 https://platform.claude.com/docs/images/rate-limits/request-higher-limits-form.png
 https://platform.claude.com/docs/images/risk-detection/email-high-risk-session.png
 https://platform.claude.com/docs/images/risk-detection/how-it-works-with-pause.svg
+https://platform.claude.com/docs/images/server-side-fallback-sequence.svg
 https://platform.claude.com/docs/images/ticket-hierarchy.png
 https://platform.claude.com/docs/images/tool_choice.png
 https://platform.claude.com/docs/images/tool_choice.svg
@@ -33984,6 +34029,7 @@ https://platform.claude.com/images/dashboard-discovery/cursor.svg
 https://platform.claude.com/images/dashboard-discovery/head.svg
 https://platform.claude.com/llms-full.txt
 https://platform.claude.com/llms.txt
+https://platform.claude.com/manifest.json?v=07ed0604ad
 https://platform.claude.com/manifest.json?v=1672e038b3
 https://platform.claude.com/manifest.json?v=17e0221760
 https://platform.claude.com/manifest.json?v=25abdfc43a

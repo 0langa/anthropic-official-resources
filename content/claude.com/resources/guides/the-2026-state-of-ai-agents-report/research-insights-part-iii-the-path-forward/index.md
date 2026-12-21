@@ -4,7 +4,7 @@ Table of contentsChapter 04
 
 Chapter 04
 
-37 min remaining
+35 min remaining
 
 Driving AI agent adoption in 2026.
 

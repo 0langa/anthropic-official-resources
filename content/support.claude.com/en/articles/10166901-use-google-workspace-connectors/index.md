@@ -144,11 +144,11 @@ Live editing uses separate Google Docs, Google Sheets, and Google Slides connect
 
 - Claude can only access the Gmail, Calendar, and Drive data for the Google account you've connected.
 
-- Claude only accesses your data when you explicitly ask a question or request an action requiring this information, and retrieves the minimum information needed.
+- Claude accesses your data when you ask a question or request an action requiring this information, and retrieves the minimum information needed. Claude Duet also checks your connected apps every few hours and for its morning brief.
 
 - Claude mirrors your existing permissions—you cannot access information you don't already have access to in Google Workspace.
 
-- Data retrieved while using connectors is stored on Anthropic servers, protected by Anthropic's security infrastructure (see our **[Trust Center](https://trust.anthropic.com/controls#organizational-security)** for details). This data is retained with its associated chat, so you can delete any retrieved data by deleting the chat.
+- Data retrieved while using connectors is stored on Anthropic servers, protected by Anthropic's security infrastructure (see our **[Trust Center](https://trust.anthropic.com/controls#organizational-security)** for details). This data is retained with its associated chat, so you can delete any retrieved data by deleting the chat. In Claude Duet, information Claude already read can also stay in your tasks and memory.
 
 - We do not train our models on your Gmail, Drive, or Calendar connector data, ensuring your private information remains private.
 

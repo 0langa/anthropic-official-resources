@@ -4,7 +4,7 @@ Table of contentsChapter 01
 
 Chapter 01
 
-53 min remaining
+51 min remaining
 
 Over the past several months, AI agents have moved from experimental technology to infrastructure that enterprises use in production. Unlike traditional software that waits for human input, agents reason through problems, make decisions, and take action autonomously—handling everything from multi-step coding workflows to cross-functional business processes.
 

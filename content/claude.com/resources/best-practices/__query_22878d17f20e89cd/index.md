@@ -58,9 +58,15 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 253 resources
+Showing 12 of 254 resources
 
-[Webinar On demand
+[Article Jun 10, 2026
+
+### The evolution of agentic surfaces: building with Claude Managed Agents
+
+As model intelligence and agentic harnesses evolve, Anthropic's Claude Managed Agents allows teams to build and deploy agents in production environments reliably at scale. Here’s why and how teams are using it.
+
+Claude Platform](https://claude.com/resources/articles/building-with-claude-managed-agents)[Webinar On demand
 
 ### Cowork Workshop: Foundations
 
@@ -136,15 +142,6 @@ Watch Claude take on the finance work that eats up your close and your quarter. 
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)[Article Jun 2, 2026
-
-### A harness for every task: dynamic workflows in Claude Code
-
-Claude Code can now write and orchestrate its own multi-agent harness on the fly. Here's how dynamic workflows work, and the patterns that get the most out of them.
-‍
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)
 
 [View more](https://claude.com/resources/best-practices?page=13)[View previous](https://claude.com/resources/best-practices?page=11)

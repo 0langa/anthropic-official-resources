@@ -2,7 +2,7 @@
 
 Latest news
 
-December 18, 2026
+December 21, 2026
 
 [Science](https://www.anthropic.com/science)
 
@@ -96,7 +96,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-293
+294
 
 ARTICLES
 
@@ -112,6 +112,19 @@ Category
 
 Date
 
+- [### Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+  [Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+  [Safeguards](https://www.anthropic.com/news/safeguards)
+
+  Dec 18, 2026
+
+  Dec 18, 2026
+
+  [Safeguards](https://www.anthropic.com/news/safeguards)
+
+  [### Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)[Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 - [### Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
 
   [Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
@@ -409,19 +422,6 @@ Date
   [Security](https://www.anthropic.com/news/security)
 
   [### Introducing the Anthropic Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)[We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.](https://www.anthropic.com/news/anthropic-cyber-mission)
-- [### 2026 Usage Policy update](https://www.anthropic.com/news/2026-usage-policy-update)
-
-  [We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.](https://www.anthropic.com/news/2026-usage-policy-update)
-
-  [Policy](https://www.anthropic.com/news/policy)
-
-  Oct 8, 2026
-
-  Oct 8, 2026
-
-  [Policy](https://www.anthropic.com/news/policy)
-
-  [### 2026 Usage Policy update](https://www.anthropic.com/news/2026-usage-policy-update)[We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.](https://www.anthropic.com/news/2026-usage-policy-update)
 
 See more
 

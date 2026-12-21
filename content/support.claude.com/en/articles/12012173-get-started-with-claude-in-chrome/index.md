@@ -40,7 +40,7 @@ Follow these steps to connect Claude in Chrome in your desktop app:
 
 4. Toggle the connector on, then download and install the extension if you haven’t already.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604933811/ae37c41fc808dbdf48d135338334/6cc9ba4b-9d31-43a2-ab80-8048b5f9d791?expires=1797594300&amp;signature=ccd82f98cd96454eb6fba364491ac1be3ec10217d0a636e28fb351e364e3a3ec&amp;req=diYnEsB9noleWPMW1HO4zUOPbfvDn%2BaOnt%2F2nPMwUPiwikH1H4Y1EvTWtlSq%0AErLJWnWZun%2BbYR74Gf0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604933811/ae37c41fc808dbdf48d135338334/6cc9ba4b-9d31-43a2-ab80-8048b5f9d791?expires=1797858000&amp;signature=7cc989785fcba35223449c4a83fa980798e9d4f8009d65e53e2610fa076847da&amp;req=diYnEsB9noleWPMW1HO4zUOPbfvOk%2BqNnt%2F2nPMwUPiah%2BtLHHgvU2L3xZ4r%0APo%2BrGeaC77F7AmFGecQ%3D%0A)
 
 Completing these steps will add Claude in Chrome to the “Connectors” drop-down on your chats with Claude. This is disabled by default, so you’ll need to enable it manually for each conversation.
 
@@ -167,6 +167,14 @@ Claude has built-in knowledge of how to navigate popular platforms including Sla
 ### Sign in with 1Password
 
 When a task requires signing in, Claude can request the login from 1Password instead of stopping at the login page. You approve each request with biometrics, and 1Password fills the credential directly so Claude never sees your password or one-time code. 1Password for Claude is in beta on macOS. Learn more in **[Get started with 1Password for Claude](https://support.claude.com/en/articles/15936181)**.
+
+### Sign in with the secure form
+
+When a task requires signing in, Claude can show you a secure sign-in form in Claude Desktop, on the computer where Chrome is open. Check that the form names the site you expect, then enter your password or one-time code. The browser fills it in for you. Support for PINs and API keys is rolling out gradually. Claude can also look for a one-time code in your connected apps, such as email, and ask you to approve it.
+
+The form and codes work in chats and Cowork tasks when Claude Desktop is open on macOS or Windows. They aren't available for some organizations, including those that have enabled HIPAA. Learn more about what Claude can see in **[Use Claude in Chrome safely](https://support.claude.com/en/articles/12902428)**.
+
+The form isn't available on every site. If it doesn't appear, sign in on the site yourself, and don't type your password into the chat.
 
 ### Background workflows
 

@@ -4,7 +4,7 @@ Table of contentsChapter 01
 
 Chapter 01
 
-32 min remaining
+31 min remaining
 
 Life sciences organizations are putting frontier AI into the hands of their scientists and regulatory teams, and the early movers are seeing real gains in how quickly they can work.
 
@@ -18,6 +18,6 @@ Working alongside our customers, Anthropic has developed a proven approach to br
 - **Launch a pilot.** Next, teams run carefully chosen pilots that show value quickly while building real expertise.
 - **Scale impact.** Finally, successful pilots expand across the business through structured rollout programs and centers of excellence.
 
-This guide covers what matters at each step. We'll start by identifying high-impact use cases across R&D, clinical development, regulatory affairs, and commercial functions. We'll then walkthrough how to build business cases that win cross-functional support while meeting compliance requirements. And we'll share how teams at [Bluenote (opens in new tab)](https://claude.com/customers/bluenote), [Biomni (opens in new tab)](https://claude.com/customers/biomni), [FutureHouse (opens in new tab)](https://claude.com/customers/futurehouse), and [Novo Nordisk (opens in new tab)](https://claude.com/customers/novo-nordisk) put AI to work to drive better scientific and regulatory outcomes.
+This guide covers what matters at each step. We'll start by identifying high-impact use cases across R&D, clinical development, regulatory affairs, and commercial functions. We'll then walkthrough how to build business cases that win cross-functional support while meeting compliance requirements. And we'll share how teams at [Bluenote (opens in new tab)](https://claude.com/customers/bluenote), [Biomni (opens in new tab)](https://claude.com/customers/biomni), and [FutureHouse (opens in new tab)](https://claude.com/customers/futurehouse) put AI to work to drive better scientific and regulatory outcomes.
 
 Let's dive in.

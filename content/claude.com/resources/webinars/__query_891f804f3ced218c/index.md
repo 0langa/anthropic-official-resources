@@ -66,6 +66,14 @@ Showing 12 of 134 resources
 
 [Webinar On demand
 
+### Claude for Legal teams
+
+Watch Claude Cowork tackle the legal work that eats up your week. We'll show how in-house teams and firms are using Cowork…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b95a2b46-e771-49e8-937f-482a74f2e590)[Webinar On demand
+
 ### Deploying Claude Cowork across the Enterprise — with PayPal
 
 Rolling Claude Cowork out to a handful of early adopters is one thing. Rolling it out to an entire organization is another. This…
@@ -152,15 +160,7 @@ See what's possible when world-class product teams build on Claude Opus 4.6. Opu
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/fd2a6fdb-4744-479d-838a-4c1665f9da7f)[Webinar On demand
-
-### How to transform work with Claude for Excel and Claude for PowerPoint
-
-With significant new improvements such as Claude Opus 4.6, Cowork, Claude for Excel and Claude for PowerPoint, Claude is now…
-
-Claude apps 1 more: Claude CoworkClaude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9227a1c-f9f0-4776-9ad7-9da93621f61f)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/fd2a6fdb-4744-479d-838a-4c1665f9da7f)
 
 [View more](https://claude.com/resources/webinars?page=9)[View previous](https://claude.com/resources/webinars?page=7)
 

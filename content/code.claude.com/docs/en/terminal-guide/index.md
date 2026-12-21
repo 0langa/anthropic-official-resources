@@ -291,7 +291,7 @@ If you run into problems installing on Windows, check these common issues:
 >
 > ```powershell theme={null}
 > $currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')
-> [Environment]::SetEnvironmentVariable('PATH', "$currentPath;$env:USERPROFILE\.local\bin", 'User')
+> [Environment]::SetEnvironmentVariable('PATH', ("$currentPath;$env:USERPROFILE\.local\bin" -replace ';+', ';').TrimStart(';'), 'User')
 > ```
 >
 > Close PowerShell, open a new window, and try `claude` again. You should see the Claude Code welcome screen. See [verify your PATH](https://code.claude.com/docs/en/troubleshoot-install.md#verify-your-path) for more details.

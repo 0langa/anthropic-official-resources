@@ -4,7 +4,7 @@ Table of contentsChapter 03
 
 Chapter 03
 
-16 min remaining
+15 min remaining
 
 Good pilots deliver quick wins while building capability. Choose projects carefully, show cross-functional potential, and learn rigorously from every experiment.
 

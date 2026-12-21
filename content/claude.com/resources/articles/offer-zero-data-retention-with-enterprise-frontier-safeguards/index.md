@@ -22,7 +22,7 @@ Sid Pardeshi, CTO
 
 John LaBarre, Chief Legal Officer
 
-![Rogo](https://assets.claude.com/c0fcb1875e1dc462ab8875733bd22e98359457d6.svg)
+![Rogo](https://assets.claude.com/66a80d1b3afbd910e5065510a5acc304645ac015.svg)
 
 > “Financial institutions need access to the most capable AI models and confidence that those capabilities can be deployed safely. We’re excited to work with Anthropic on Enterprise Frontier Safeguards to bring more frontier AI capabilities to our clients.”
 

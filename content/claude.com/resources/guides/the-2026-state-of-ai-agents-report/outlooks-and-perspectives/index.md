@@ -87,7 +87,7 @@ Setting your AI strategy for 2026? Check out other resources from our team:
 ### Blog articles
 
 - [Building AI agents for startups: (opens in new tab)](https://claude.com/resources/articles/building-ai-agents-for-startups) Learn how leading startups like eSentire and Gradient Labs build and deploy AI to accelerate the software development lifecycle, scale operations with lean teams, and even prototype new products.
-- [Building AI agents in healthcare and life sciences: (opens in new tab)](https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences) Learn how leading healthcare and life sciences organizations like Novo Nordisk and Pfizer build AI agents that expedite drug discovery and clinical trials, streamline operations, and ensure regulatory compliance at scale.
+- [Building AI agents in healthcare and life sciences: (opens in new tab)](https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences) Learn how leading healthcare and life sciences organizations like Pfizer build AI agents that expedite drug discovery and clinical trials, streamline operations, and ensure regulatory compliance at scale.
 - [Building AI agents for financial services: (opens in new tab)](https://claude.com/resources/articles/building-ai-agents-in-financial-services) Learn how leading financial services institutions like NBIM and Intuit TurboTax build AI agents that combat fraud, improve customer experiences, and generate real-time market analysis.
 
 ## Start building with Claude

@@ -4,7 +4,7 @@ Table of contentsChapter 03
 
 Chapter 03
 
-42 min remaining
+40 min remaining
 
 Expanding use cases and measuring ROI.
 

@@ -4,7 +4,7 @@ Table of contentsChapter 02
 
 Chapter 02
 
-48 min remaining
+46 min remaining
 
 How organizations are deploying AI agents today.
 

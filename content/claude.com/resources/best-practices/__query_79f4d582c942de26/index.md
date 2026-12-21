@@ -58,9 +58,13 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 253 resources
+Showing 12 of 254 resources
 
 [Article Jul 24, 2026
+
+### Claude models explained: choosing the best model for your use case
+
+Claude Code 4 more: Claude Cowork, Claude Design, Claude Enterprise, and Claude PlatformClaude CoworkClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Article Jul 24, 2026
 
 ### The new rules of context engineering for Claude 5 generation models
 
@@ -133,12 +137,6 @@ Claude Code 2 more: Claude Cowork and Claude PlatformClaude CoworkClaude Platfor
 
 ### Zero risk isn't the job: a CISO's guide to agentic AI
 
-Anthropic's Deputy CISO, Jason Clinton, shares his team's lessons learned adopting agentic AI, and the risk assessment framework they've developed for building and deploying agents securely.](https://claude.com/resources/articles/ciso-guide-to-agentic-ai)[Article Jul 17, 2026
-
-### Working at the frontier: How Cursor knew Claude Fable 5 was ready for the hardest 1% of problems
-
-Nate Schmidt's job at Cursor is to evaluate frontier models against their ability to tackle long-running, real-world engineering problems. Here’s why–and how–Claude Fable 5 changed the calculus on what coding agents are capable of.
-
-Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-cursor)
+Anthropic's Deputy CISO, Jason Clinton, shares his team's lessons learned adopting agentic AI, and the risk assessment framework they've developed for building and deploying agents securely.](https://claude.com/resources/articles/ciso-guide-to-agentic-ai)
 
 [View more](https://claude.com/resources/best-practices?page=10)[View previous](https://claude.com/resources/best-practices?page=8)

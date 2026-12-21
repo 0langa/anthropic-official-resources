@@ -118,7 +118,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/collections/higher-education/index.md",
-    "sha256": "837193b0443c11cb67e5d9245f3b89d3ff3a2cd861fa9a41f86c7fe73e7068fa",
+    "sha256": "c315d9278e59ed6404726290242540693bbd5e52496dba29e0bf46b79a1a3c11",
     "source_url": "https://academy.claude.com/collections/higher-education",
     "status": "archived",
     "text_validation": "complete",
@@ -5571,7 +5571,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/courses/deploying-claude-enterprise-with-confidence/index.md",
-    "sha256": "d0c68d1a2e75a445a76095119619ebcc09049675726f357bf138837642320183",
+    "sha256": "15fa4a08a54bdf579de16f800a39f726d1c9869be659fcac4325f992856a4cf1",
     "source_url": "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
     "status": "archived",
     "text_validation": "complete",
@@ -5858,7 +5858,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/courses/introduction-to-claude-cowork/index.md",
-    "sha256": "533109f7e87320f92f165a9ccefce7d725aa625b27ac415a2458624da9fdb0bc",
+    "sha256": "1d1e840f71e9360e46022c57bd965dff2bfb79f45e8958499394eac04b95796f",
     "source_url": "https://academy.claude.com/courses/introduction-to-claude-cowork",
     "status": "archived",
     "text_validation": "complete",
@@ -12611,7 +12611,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases/index.md",
-    "sha256": "743d72556fe833ceda35cb9c7fd70dbc788dd663780f66996ac58e73306630fb",
+    "sha256": "058f4c96e9869b073b2862e6fb37d5ed58a358b2253526de6b3dc83cc0435d3f",
     "source_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
     "status": "archived",
     "text_validation": "complete",
@@ -13895,7 +13895,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/agents/__query_bc7c7eb0ad0afdec/index.md",
-    "sha256": "2bfaaeea5f4f1ef7e825b042c0b1cffed0828713ba9abd5a200bfca48c34c66d",
+    "sha256": "c38c7da5a3dbff0021cfbaf7f33623379319c0448560a223ee6d114e6911d74e",
     "source_url": "https://claude.com/resources/agents?page=2",
     "status": "archived",
     "text_validation": "partial",
@@ -13923,6 +13923,19 @@
     "path": "content/claude.com/resources/agents/__query_d72e0bba449ceeae/index.md",
     "sha256": "45da41405adcd6122ac44bcf491998d45a5c758e80ccb92bf0314c628b165774",
     "source_url": "https://claude.com/resources/agents?page=4",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents | Claude by Anthropic"
+  },
+  "https://claude.com/resources/agents?page=5": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/agents/__query_4be70959999674da/index.md",
+    "sha256": "ebc5a931669cba92ecec1cff2ffcec8957da74c9e5da23311385785e742513dc",
+    "source_url": "https://claude.com/resources/agents?page=5",
     "status": "archived",
     "text_validation": "partial",
     "title": "Agents | Claude by Anthropic"
@@ -14547,7 +14560,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/category/enterprise-ai/index.md",
-    "sha256": "d394f50646a16dd8c827b2d13ec213e02ddde726d7a90ddd92ddc71efab0dd5d",
+    "sha256": "9beb6465177daed8dcb33acf7eaea005f92bfa3bd94e586f866bcdc227c95fa4",
     "source_url": "https://claude.com/resources/articles?products=claude-enterprise",
     "status": "archived",
     "text_validation": "partial",
@@ -15796,7 +15809,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition/index.md",
-    "sha256": "8e295bfa645322b79dc4cc42ddcd6b46df679178d4833c33d49fe35326f6fe9b",
+    "sha256": "19b8adeadb015dfa1472e176698606dc23e945f9bbf734d72a46d60446b1983f",
     "source_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
     "status": "archived",
     "text_validation": "complete",
@@ -15818,7 +15831,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/hcltech-joins-claude-partner-network/index.md",
-    "sha256": "540e2d3d7b948e91e411ce8bde1a2c5ef41a169da71fb7f6a56ec859c37c7bfe",
+    "sha256": "15d12065660269f007d7ecd98a897dfbf1b2bd111f9e3210c410ea1b47a96111",
     "source_url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
     "status": "archived",
     "text_validation": "complete",
@@ -16002,7 +16015,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/index.md",
-    "sha256": "0ef9e4355a3105f74814176e3d6d5de942e6168c188b91b47b84ee3907863760",
+    "sha256": "fa05da3d46993947694e4904e81e73d9d351ad96e2b7c258f5db4174e611460d",
     "source_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
     "status": "archived",
     "text_validation": "complete",
@@ -16035,7 +16048,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds/index.md",
-    "sha256": "fc2006899689c838f58a43572ec7ff005b66f32b335bbfde9d6cde2e1c675da9",
+    "sha256": "96c13c83e18bb49cf6fb97880f613a75ebc0e31adf9435c91b59e8ec6816109a",
     "source_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
     "status": "archived",
     "text_validation": "complete",
@@ -16134,7 +16147,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude/index.md",
-    "sha256": "155ce13147f63455762c59289518bb6631e27cbb9efac7342ef09353a0de1bc9",
+    "sha256": "4e540ef35c310e75804f1f8db572640c19c8bb364f64b224479c9226e50a8bb6",
     "source_url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
     "status": "archived",
     "text_validation": "complete",
@@ -16257,7 +16270,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/how-t-mobile-uses-claude/index.md",
-    "sha256": "099e83e03a2a502b734c2665323d2ac04614d068ce5b10e87a9e5ec0d67fce1a",
+    "sha256": "7e23234b32dae9a916be0134e8779e6408a3ccd050370ba48eeecdb472532f10",
     "source_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
     "status": "archived",
     "text_validation": "complete",
@@ -16268,7 +16281,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/how-teams-evaluate-new-models/index.md",
-    "sha256": "7f9f080803f283b5379001dd93b27adf9b70d8cdb4c90ac174d4f53838a67fdc",
+    "sha256": "43e3cbf2e7088d3c957591079a1e9d8e4d681da14dc69102466d0fdb988dff2d",
     "source_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
     "status": "archived",
     "text_validation": "complete",
@@ -16524,7 +16537,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/introducing-reseller-program/index.md",
-    "sha256": "99f898a635057aaf9e1f4ea1d37e4a2595cf2ccb82486d4189891b1d9d37976d",
+    "sha256": "8b868a65f4914f823e11ac718bc0a513eb0c9dd4c8ffdb4209b80f51212b3e01",
     "source_url": "https://claude.com/resources/articles/introducing-reseller-program",
     "status": "archived",
     "text_validation": "complete",
@@ -16738,7 +16751,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/message-threads/index.md",
-    "sha256": "f89c3595017e2e7537c019f63bef00cc1766cecd038154f7ef6987a19407ab9e",
+    "sha256": "142a5cb78f9529a5678da7e639937b44d8b4e30cdaf3cdb5300a39303e84dc7a",
     "source_url": "https://claude.com/resources/articles/message-threads",
     "status": "archived",
     "text_validation": "complete",
@@ -16773,7 +16786,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors/index.md",
-    "sha256": "fc276ecb57f7dd386264dfad9403e280a5e55a966466cad0f8b76270a832d0d1",
+    "sha256": "92822db4984f8858dcb73bcc0433079ba74fe54f6b0380d3ba0d45bb30c412e1",
     "source_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
     "status": "archived",
     "text_validation": "complete",
@@ -16861,7 +16874,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/index.md",
-    "sha256": "474e13de6372f61eff6cee8c86d37703a416bfcd30a841ec7e66633a31cafd6b",
+    "sha256": "1577576a25e63b5d4b795c6156a84d3d76c8492cb9ed7dada76e2f676dfe906b",
     "source_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
     "status": "archived",
     "text_validation": "complete",
@@ -17181,7 +17194,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/sheets-whiteboards-data/index.md",
-    "sha256": "934da03c43813d0140a0cdc0bf339b626cf44ff9948cebda77de05401d4e2111",
+    "sha256": "74bec3d73bce58f976ed0d0fd126fcda18b76f62b9a964346084d9efe1859092",
     "source_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
     "status": "archived",
     "text_validation": "complete",
@@ -17376,7 +17389,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/index.md",
-    "sha256": "af2af96daa30137e5d8cdf543b9cd4e7c68b3ca4d6ae6454da71168eaa944582",
+    "sha256": "9224512324bc40fbe6792dbd3db6582417ce6a5021d96c95fef979211f668aca",
     "source_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
     "status": "archived",
     "text_validation": "complete",
@@ -17805,7 +17818,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/__query_bea30fe73a2bb476/index.md",
-    "sha256": "89441dda42498173151dd2d5730978e02c6db8c2bbd29786b094f26a60c7703f",
+    "sha256": "03fd51efdda9206b0ec126bce7e3a926eba1286f326b34b1965060845e30d44e",
     "source_url": "https://claude.com/resources/articles?page=10",
     "status": "archived",
     "text_validation": "partial",
@@ -17844,7 +17857,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/__query_2650e7d8b1c0d859/index.md",
-    "sha256": "db18cf2a2ca11611d69121fd529551b6a05a47ee4b715761832ffbaee7060968",
+    "sha256": "92a2d089377d1d373cc2a4a1e65d7f4fbcce8aa33e7bf5aa2ed2dfb68c884089",
     "source_url": "https://claude.com/resources/articles?page=13",
     "status": "archived",
     "text_validation": "partial",
@@ -17872,6 +17885,19 @@
     "path": "content/claude.com/resources/articles/__query_0fd20df53811b59a/index.md",
     "sha256": "b4aa5cba53e6626996ff03da4a31df937acc92144c3eea3e80833480d7975607",
     "source_url": "https://claude.com/resources/articles?page=15",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Articles | Claude by Anthropic"
+  },
+  "https://claude.com/resources/articles?page=16": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/articles/__query_97bff2f8279a9c62/index.md",
+    "sha256": "f85b28b6365b4bcde04220a4eaea48e42e06f30beb0c0532dcfcb3a47fc928af",
+    "source_url": "https://claude.com/resources/articles?page=16",
     "status": "archived",
     "text_validation": "partial",
     "title": "Articles | Claude by Anthropic"
@@ -17909,7 +17935,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/__query_d72e0bba449ceeae/index.md",
-    "sha256": "19995f6a57b8092767d73d0dec6b4fd366cf3bf6ddf309716a3e65d806d716e5",
+    "sha256": "bd05a3d22b4ca8be44c65fe5f651e3c41c03aac08dd0e5bbbd093848460c69a0",
     "source_url": "https://claude.com/resources/articles?page=4",
     "status": "archived",
     "text_validation": "partial",
@@ -17948,7 +17974,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/__query_408821dccf28dd37/index.md",
-    "sha256": "0f80f0bf29f7c7897dd57cededd0232cccc730e697ff97a6421d1dccdedca38e",
+    "sha256": "f2695bb4494cb313d885b6f92bfc40e3f3ad63057f003c4ec924d8bb8347a686",
     "source_url": "https://claude.com/resources/articles?page=7",
     "status": "archived",
     "text_validation": "partial",
@@ -18065,7 +18091,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/best-practices/__query_22878d17f20e89cd/index.md",
-    "sha256": "8e8d6ff5bd53c0946a92c0ea2aaac3441061161401a686791614b34004a0c173",
+    "sha256": "146a31caa4404811c1b1422328b371041aa1ef044de3162386f38d30ae1bf9b3",
     "source_url": "https://claude.com/resources/best-practices?page=12",
     "status": "archived",
     "text_validation": "partial",
@@ -18097,6 +18123,19 @@
     "text_validation": "partial",
     "title": "Best practices | Claude by Anthropic"
   },
+  "https://claude.com/resources/best-practices?page=15": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/best-practices/__query_0fd20df53811b59a/index.md",
+    "sha256": "c125658df02879a12e32cb4dfec177b7a5e06b701476c14e5d9e2b085a02e501",
+    "source_url": "https://claude.com/resources/best-practices?page=15",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Best practices | Claude by Anthropic"
+  },
   "https://claude.com/resources/best-practices?page=2": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
@@ -18117,7 +18156,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/best-practices/__query_9034f66710e8cceb/index.md",
-    "sha256": "969771fc22028aca7dc3020f6eaaf407d3886761f551fa8ffd8c81e4d3e8e257",
+    "sha256": "9385409f0ab1004fac96c403a0cc8612e9387803371b3c7a11b5f265f74554b8",
     "source_url": "https://claude.com/resources/best-practices?page=3",
     "status": "archived",
     "text_validation": "partial",
@@ -18156,7 +18195,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/best-practices/__query_58aa4c3427b2eb2d/index.md",
-    "sha256": "fd94d15fd0a9a30f5960a3bc03194534afd71f9b7ac724495609d31356493e0b",
+    "sha256": "6634c632315c921bb487186258bc05ffcdaa14a31d029ff2f8c8e27a9ad29d14",
     "source_url": "https://claude.com/resources/best-practices?page=6",
     "status": "archived",
     "text_validation": "partial",
@@ -18195,7 +18234,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/best-practices/__query_79f4d582c942de26/index.md",
-    "sha256": "263748072ecaf10f46a0ac19cfdb0f8757e8932848eab320a0a0ec09f32e5ecf",
+    "sha256": "bd3349962a83e96228a3c8820e5604b8ced4e2a3b05592a571e04964d4940ec3",
     "source_url": "https://claude.com/resources/best-practices?page=9",
     "status": "archived",
     "text_validation": "partial",
@@ -18234,7 +18273,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/coding/__query_bc7c7eb0ad0afdec/index.md",
-    "sha256": "9d1b9729d1bc2942e4e566eadee7d7254b478784e7a9b26aca10d658ff6b1681",
+    "sha256": "9386f1863fa04e7487f8d55cae38832af487c7d3f95e0450f5961f4ab0417246",
     "source_url": "https://claude.com/resources/coding?page=2",
     "status": "archived",
     "text_validation": "partial",
@@ -18262,6 +18301,19 @@
     "path": "content/claude.com/resources/coding/__query_d72e0bba449ceeae/index.md",
     "sha256": "62ded82423f3721524d70bde56f3417901869477a339dc8bf7775d7bb034727a",
     "source_url": "https://claude.com/resources/coding?page=4",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Coding | Claude by Anthropic"
+  },
+  "https://claude.com/resources/coding?page=5": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/coding/__query_4be70959999674da/index.md",
+    "sha256": "d674dffe38b301aa8185cb9271a4a654d0e6d1940061a6aaf268fd8a7758e49e",
+    "source_url": "https://claude.com/resources/coding?page=5",
     "status": "archived",
     "text_validation": "partial",
     "title": "Coding | Claude by Anthropic"
@@ -18446,7 +18498,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/cybersecurity/__query_bc7c7eb0ad0afdec/index.md",
-    "sha256": "b833a704b8e1f7159b62e2d83dd0d357fad5332afd3624b0efefa6c0d483d980",
+    "sha256": "9a1796a461e2799faae7e5b5caebda044b4043957460078ecb99aae9d9b0a77c",
     "source_url": "https://claude.com/resources/cybersecurity?page=2",
     "status": "archived",
     "text_validation": "partial",
@@ -18485,7 +18537,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/enterprise-announcements/index.md",
-    "sha256": "eba96490526400b6d4acb6c9c19e73028ccf9aaace7badf242e77b87f55b74b7",
+    "sha256": "ce988032c5d2bdf09fb15e58c5289012691af432834a7cbcf25037d19d4d988f",
     "source_url": "https://claude.com/resources/enterprise-announcements",
     "status": "archived",
     "text_validation": "partial",
@@ -19239,7 +19291,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents/better-together/index.md",
-    "sha256": "9ed077cc15a6122d68158e5a78f048c7749c13e7aab2d85c4ad80555e7f1ab80",
+    "sha256": "9c9dbede3636cfb559c80dcce1dd2f3c2f207e7fc620c81e60be7ec171ec1aa1",
     "source_url": "https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents/better-together",
     "status": "archived",
     "text_validation": "partial",
@@ -19252,7 +19304,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents/executive-summary/index.md",
-    "sha256": "af960122db16fa264c41d2a087d6752dc87cefccb9de7153ce01cacd92aca3d9",
+    "sha256": "d2bab86d3d694351bf9354a331f4a090b2defc6ba89b01a019f8fae8a7f11676",
     "source_url": "https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents/executive-summary",
     "status": "archived",
     "text_validation": "partial",
@@ -19421,7 +19473,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/index.md",
-    "sha256": "550bcf5d8ce25aa07035fa1c4ed5a22a0a7820ca2e3b4f123f3683d2eee9f120",
+    "sha256": "4b43cce37d368e8b23f0a08638052148088a0037ecd747b661d6ed787bf25915",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report",
     "status": "archived",
     "text_validation": "partial",
@@ -19434,7 +19486,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/ai-agents-in-production/index.md",
-    "sha256": "ee0936ab5dc73b0f819fdaaf394f3b226678fba7413eac5d0ac4b8060fb99061",
+    "sha256": "991cbe4390487038d7c611d06b4091baca7a7eec7b63007eb47d2e74a5735b6b",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/ai-agents-in-production",
     "status": "archived",
     "text_validation": "partial",
@@ -19447,7 +19499,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/foreword/index.md",
-    "sha256": "c9fdd96f60cc484e0f017208f0a6a43bd2c0e72a5ac620a8b92564474574051b",
+    "sha256": "3ee14567d40e7977f8b1909db32f974d87ed488622fedc78978ed104b4f1203d",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/foreword",
     "status": "archived",
     "text_validation": "partial",
@@ -19460,7 +19512,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/outlooks-and-perspectives/index.md",
-    "sha256": "d7130c8e90f43248372bf00698d941e9c0496f061866d0bf12f8841d78e2738f",
+    "sha256": "a0ec3160b26ad4b11d54d2892d4d876c143411591d69cecc24b65849210d720e",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/outlooks-and-perspectives",
     "status": "archived",
     "text_validation": "partial",
@@ -19473,7 +19525,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/research-insights-part-i-the-current-landscape/index.md",
-    "sha256": "3ca0bc28b4cc2bbe5f03524835f175d3c00c87a92c37713120e60dacf2986bda",
+    "sha256": "5a07872e11ae7486d6ea55191ed4d5ece415c3070e33463682f40f78eaa2f741",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/research-insights-part-i-the-current-landscape",
     "status": "archived",
     "text_validation": "partial",
@@ -19486,7 +19538,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/research-insights-part-ii-going-deeper/index.md",
-    "sha256": "8fa55881e02a8ec8468396210f2a9ca9ed359a54328fdc74fe0c986190c600d5",
+    "sha256": "8708695b3ce8df92b7dda03096788be5d0e64a5d27a27973cb17f37ac60ff87d",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/research-insights-part-ii-going-deeper",
     "status": "archived",
     "text_validation": "partial",
@@ -19499,7 +19551,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-2026-state-of-ai-agents-report/research-insights-part-iii-the-path-forward/index.md",
-    "sha256": "218c05ab7cdb6fcb4d6b7ce1be2e9de36c4bb145de680be22c8320913ccd4db3",
+    "sha256": "8ed8df703113f13f417ea1d8d2565a0bb3c777d4f00e4e1494c6412193859616",
     "source_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report/research-insights-part-iii-the-path-forward",
     "status": "archived",
     "text_validation": "partial",
@@ -19967,7 +20019,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/index.md",
-    "sha256": "93f319e9e8d4b1e2ed032e86512fb3d0641fd69081119903dd50c04788d4a2d5",
+    "sha256": "df211eb2ff0198e4e737310557bdb82e5463a4fb5d21acb0b510ae611dc6dd1f",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences",
     "status": "archived",
     "text_validation": "partial",
@@ -19980,7 +20032,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/launch-a-pilot/index.md",
-    "sha256": "ae05b0f0631f83b26207a75c6b64f4d1d441661b38504f3addabeafc9f981ba6",
+    "sha256": "697caa85741f52837b371980132acc88fc04234e3c19e95bd209724263a32631",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/launch-a-pilot",
     "status": "archived",
     "text_validation": "partial",
@@ -19993,7 +20045,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/lay-the-foundation/index.md",
-    "sha256": "7666fdcfbda558f7d99690de08ca8a6b0ccffea788c36730dc80c5e5c7154e38",
+    "sha256": "89ff7289a415c02a2406cfb0940124436ec6ac6a271e4a7fbfd278ff73e65299",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/lay-the-foundation",
     "status": "archived",
     "text_validation": "partial",
@@ -20006,7 +20058,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/real-world-examples/index.md",
-    "sha256": "54ee1fbe8f5e5f0763d3f66fcf9baa5cda1f8f889337ff448048f7d0e2a79879",
+    "sha256": "b3aaa4b79506ddae637ef1c5ddac6a5596cf2f3c905677fd44862737eb0d0c8b",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/real-world-examples",
     "status": "archived",
     "text_validation": "partial",
@@ -20019,7 +20071,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/scale-impact/index.md",
-    "sha256": "7b901fc9c9ac854f6ecf5434eb619bdd7e95aff0e1a561eb9b762060c65fa45f",
+    "sha256": "18ca92705fc638c79432166417eda11d08e26c4dce8ed876e063a344f9cbc625",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/scale-impact",
     "status": "archived",
     "text_validation": "partial",
@@ -20032,7 +20084,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/the-ai-imperative-for-life-sciences/index.md",
-    "sha256": "ec96243a2b40a92b5f1432c134c69952470538e90ce059156abb1560b3382f1f",
+    "sha256": "7f92dbcc3b7a02b754c68c1977684e92c897cfba7a650d541428084d07c8b2f9",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/the-ai-imperative-for-life-sciences",
     "status": "archived",
     "text_validation": "partial",
@@ -20149,7 +20201,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-retail/your-retail-ai-roadmap-starts-today/index.md",
-    "sha256": "5304ae9979ff63a77a5d67a3a0cad3819274b8889dac9bf8a350d5117650615b",
+    "sha256": "bd6a290296b49fa725b5e3bde5941adc01fba52733dfa361400b608744e9fd1a",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-retail/your-retail-ai-roadmap-starts-today",
     "status": "archived",
     "text_validation": "partial",
@@ -20227,7 +20279,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-enterprise-ai-transformation-guide/your-ai-transformation-starts-today/index.md",
-    "sha256": "95b9542d4e5525f74b93a1a955e70751e0596f59852bab7e4c39421011547525",
+    "sha256": "77f9ab06ac6a73d8b82adbbc0daafcb350413072cbd7ea19c32c7cedc3d8a55d",
     "source_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide/your-ai-transformation-starts-today",
     "status": "archived",
     "text_validation": "partial",
@@ -20253,7 +20305,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup/idea-stage/index.md",
-    "sha256": "1436ba22eb66bc1cd23ac8be6f0cb44041915807a52107304f7de2ff4371a82a",
+    "sha256": "97929b35a8dd8de87e6097df4b31921863d0a3361592429a9b9e1b9d49abd164",
     "source_url": "https://claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup/idea-stage",
     "status": "archived",
     "text_validation": "partial",
@@ -20571,6 +20623,19 @@
     "text_validation": "partial",
     "title": "Knowledge work | Claude by Anthropic"
   },
+  "https://claude.com/resources/knowledge-work?page=5": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/knowledge-work/__query_4be70959999674da/index.md",
+    "sha256": "6a436982f70d79cd9eaa70736b241d78016980811cdcdc1d82856f288a724332",
+    "source_url": "https://claude.com/resources/knowledge-work?page=5",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Knowledge work | Claude by Anthropic"
+  },
   "https://claude.com/resources/law": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
@@ -20604,7 +20669,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/perspectives/index.md",
-    "sha256": "6b3e4e10c92cb519855210c497d04950305d8eb2f61ba73c450f4f2fd76b7b5a",
+    "sha256": "dcd2038146c2a285e5cdc23fc16774fa1771bb3bede462f3a8314f5cffba6f7e",
     "source_url": "https://claude.com/resources/perspectives",
     "status": "archived",
     "text_validation": "partial",
@@ -20656,7 +20721,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/perspectives/__query_4be70959999674da/index.md",
-    "sha256": "056bafd2d3e6e884968dcfd63cd77f24a8c9f206154f2082ad653d011a9f9b71",
+    "sha256": "b9075819aa9a49df21bf691240c01c343a847eb9aefd2d18a64a8b35b7e6c728",
     "source_url": "https://claude.com/resources/perspectives?page=5",
     "status": "archived",
     "text_validation": "partial",
@@ -20801,6 +20866,19 @@
     "path": "content/claude.com/resources/product-updates/__query_97bff2f8279a9c62/index.md",
     "sha256": "6d2c608e171e166ac6365be5f75d1c1f239bbfc831c7e5caaab0734524cc1ee5",
     "source_url": "https://claude.com/resources/product-updates?page=16",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Product updates | Claude by Anthropic"
+  },
+  "https://claude.com/resources/product-updates?page=17": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/product-updates/__query_12f2a894d444930a/index.md",
+    "sha256": "bde08d651594573dd83bad07809c1682a1a3e4a06795d074a217904245f8102f",
+    "source_url": "https://claude.com/resources/product-updates?page=17",
     "status": "archived",
     "text_validation": "partial",
     "title": "Product updates | Claude by Anthropic"
@@ -20981,7 +21059,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/security-and-compliance/__query_bc7c7eb0ad0afdec/index.md",
-    "sha256": "7298c5d11a5a8ac7e7aa34ce82d2c52205548b623b854e355d9d3d6bab55699c",
+    "sha256": "5696040094927d4f77984ca5ecc8ac872fac0e1757f786ab8cc6c20866df2a4d",
     "source_url": "https://claude.com/resources/security-and-compliance?page=2",
     "status": "archived",
     "text_validation": "partial",
@@ -21421,7 +21499,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/webinars/index.md",
-    "sha256": "36a38444bfc0e37bf3ed0a1b34289eebca2b6433f95767eefeebd90d2afdddd2",
+    "sha256": "fb34624e9fd9ed38f81e6ff9880e3685b2c5b998a7db4ffb99630b929eb881e2",
     "source_url": "https://claude.com/resources/webinars",
     "status": "archived",
     "text_validation": "partial",
@@ -22947,6 +23025,19 @@
     "text_validation": "partial",
     "title": "Webinars | Claude by Anthropic"
   },
+  "https://claude.com/resources/webinars?page=11": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/webinars/__query_aa1edb8418f741f1/index.md",
+    "sha256": "4121b3479545c71d457f2a811ca58666582e67cee1f331b5289f93f27136ceff",
+    "source_url": "https://claude.com/resources/webinars?page=11",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Webinars | Claude by Anthropic"
+  },
   "https://claude.com/resources/webinars?page=2": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
@@ -22993,7 +23084,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/webinars/__query_4be70959999674da/index.md",
-    "sha256": "99b0df4a88cb4a050e005f46038ad2308342e2859b996c82601c591506aef7d4",
+    "sha256": "fc901fa66402c659c647d08a2a1524da14d8812dadb954211a2b3e45b85f2fa7",
     "source_url": "https://claude.com/resources/webinars?page=5",
     "status": "archived",
     "text_validation": "partial",
@@ -23032,7 +23123,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/webinars/__query_891f804f3ced218c/index.md",
-    "sha256": "ce5d5c7f5c064d67426224ef034f5486e961cfb156f92fa9e8400202e16d43df",
+    "sha256": "940986e46df2f8a8a8c8b2b00aed8585e908ad4a6e26982ac299a10d0f07875b",
     "source_url": "https://claude.com/resources/webinars?page=8",
     "status": "archived",
     "text_validation": "partial",
@@ -23679,7 +23770,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/best-practices/index.md",
-    "sha256": "2a172fb0e2bd3cc829480740bf799fa37f0bdbf0a368f302fb877604f4477de5",
+    "sha256": "c8719d4c51d2cf7a997fdb064703ffc20ac35b581ef34344926f452834e0264f",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Best practices for Claude Code"
@@ -23755,7 +23846,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/chrome/index.md",
-    "sha256": "df0af8400ef13d16ce9ca10bcd6e7ee75b7cd79d48142aa10d98551e4b01e3ff",
+    "sha256": "6ef3470495d1cee3f510582eaa7b8c190d10cd95927481aac9d12a27b6c0777c",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Use Claude Code with Chrome"
@@ -23843,7 +23934,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/claude-directory/index.md",
-    "sha256": "0f79914609607b43ee014ebbedde795af8cda21f2f01c1d29d658a8181939b4e",
+    "sha256": "596c1539a5b22f38f5164f2433ec8c4496a48ccb188c99973d3be0cb3003dff0",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Explore the .claude directory"
@@ -23876,7 +23967,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/claude-projects/index.md",
-    "sha256": "e241e142969e1f7270cb160fb5bc2ecac0f73a0c2120bd63e6846210ad2167dd",
+    "sha256": "c0e5b4ff818628f65ca51e236fab0fc005e7c1697669fee3d61e5603fde8b55f",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Let Claude coordinate ongoing work with Projects"
@@ -23920,7 +24011,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/claude_code_docs_map/index.md",
-    "sha256": "355b9f64e702b07ab02ed34ae730af5046956ba98e5a9cddf4e7cf87892f531d",
+    "sha256": "446dacb46b11912e513a74349074a0650f6a7b66f8a09e79d23e9a119e34a2dc",
     "source_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
     "status": "archived"
   },
@@ -24094,7 +24185,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/context-window/index.md",
-    "sha256": "5f43ca5b712dbccf1f8b2243a728dbb5f470b1962c03c2b0a9789af91355c64a",
+    "sha256": "d33f7e4344e4f4ebacdf8e7b5ecbaa0ba457f470cbabbc3b2558632f203a7f7b",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Explore the context window"
@@ -24302,7 +24393,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/errors/index.md",
-    "sha256": "1fa5b17f93e8e6872a8eb30dff7f8333ee3cfe4b796b0695abf04abe434550ff",
+    "sha256": "8346a9eea296fc60568d7e64197c508addddd864f7df1d098385440a36f2ed9f",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Error reference"
@@ -24433,7 +24524,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/glossary/index.md",
-    "sha256": "8b63adba57e814e564b920db76cdafa84a583dd99a604ceb4cafb7c11956654f",
+    "sha256": "74d7d27f2234873b047962e2722691325ffd69b04270644f475c3d8e45c90981",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Glossary"
@@ -24466,7 +24557,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/headless/index.md",
-    "sha256": "4f1526842b25560208baf97ca521be2d6dde51911e3ab9397d332c6b7a42e0c7",
+    "sha256": "593155320a4fa16c6594fd3ee0acbf68329262ccfa7cc7cea1df657cdd15e349",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Run Claude Code programmatically"
@@ -24488,7 +24579,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/hooks/index.md",
-    "sha256": "6c927b4ffa1631c6d168d57734144871f470d8f6409c86eb5b411e6393b97f58",
+    "sha256": "d0125aa11551a5eeb0ee2ece816eb3d2b09a9acd1649275415693f25f9e998db",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Hooks reference"
@@ -24574,7 +24665,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/large-codebases/index.md",
-    "sha256": "4d828b68ef1d4c7f87b14352a8b1ad284d648e457d548e0c91e664f0078602b6",
+    "sha256": "3fbf707b41e4c5cfe8e8f1d9e94a3bdd38927f99781cc756e88d9fccd964c680",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Set up Claude Code in a monorepo or large codebase"
@@ -24662,7 +24753,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/mcp/index.md",
-    "sha256": "5577d46b4201b6fd23e214751a6df1e0683dc21d0fe76d21f13fe5b88860df68",
+    "sha256": "bdbc2ebe59e27fdfad767ddc18dc419092b8a8797c2aa95624c4737d8c3bedad",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Connect Claude Code to tools via MCP"
@@ -24684,7 +24775,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/memory/index.md",
-    "sha256": "c140ab2b316ab9c502bcebfea1afae700b7f0a8ba2aafbf5682ca1c91c775b29",
+    "sha256": "dca22b6508e53233590e2a7d8431fed280f5e6f4cca70794d7f68af4c6c265cc",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "How Claude remembers your project"
@@ -24717,7 +24808,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/model-config/index.md",
-    "sha256": "c77bdc0d69ebf4f07774a5c390e516e12e7374bbbfca6be7da46a305eb7409cd",
+    "sha256": "99715dbcda9534f2206a5e52b807c303391f5bdd6fa30ad89fdfdf4b79b82eea",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Model configuration"
@@ -24815,7 +24906,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugin-evals/index.md",
-    "sha256": "bb3cd78268172f49b0c12007682ca4bf90f5be9105a6690649902d6b23666d3c",
+    "sha256": "e04ea9a6c761b21c95660f00cc79a5ce0f088826f41e055d6c33ee9d451dd9c9",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Test plugins with evals"
@@ -24986,7 +25077,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/loading/index.md",
-    "sha256": "e28b707b0b6c6ba1377287828fd16ca383122f640c81d17d6a542726cc4d9585",
+    "sha256": "9e09a8ad457f4541d33ff4ff28fcc2b39fb47fb8fddb62a909fd102c8aca8d24",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Plugin loading reference"
@@ -25195,7 +25286,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/troubleshooting/index.md",
-    "sha256": "1b2fd21a2f1099d671e661bd2e8a71297a50ce57132350d16e133c1e728ab28a",
+    "sha256": "26b4f0f5399f498b0283b755f4b31dfea42916633215112c794acb0e5e7b1e0e",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Troubleshoot plugins"
@@ -25294,7 +25385,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/remote-control/index.md",
-    "sha256": "47dccff195a96b67b5ea2efad7b7c623e495c08e43260eb54b4df6900c47c1d3",
+    "sha256": "203c07bb1a996b62e33f878d0f78d2baf49e63ce1bbcf23946f7fc8b1725e205",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Continue local sessions from any device with Remote Control"
@@ -25514,7 +25605,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/self-hosted-environments-configuration/index.md",
-    "sha256": "7f1499b6c273665d9a4dab86fd17b0fd3e1b20a0d9966ebff2fc5f50dd81a4c9",
+    "sha256": "1d03074a68d338c66068a74940a08826bc443a078ce7fb58a61b9aa28dc5aa4e",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Customize sessions in self-hosted environments"
@@ -25558,7 +25649,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/self-hosted-environments-reference/index.md",
-    "sha256": "cb2ee0b0e9b947686edab6fe868da924270c0395d4c852107e8cd0fee5db95e9",
+    "sha256": "68ed552edca41e0494597104a46e053b1b6193aaca11ec93efe878a031a60317",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Self-hosted environments reference"
@@ -25743,7 +25834,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/terminal-guide/index.md",
-    "sha256": "e9135262c139f9b0bfcb64b727e7d89d2b596ac394627dfa619733f88e8690f7",
+    "sha256": "6549093ac5d75baca8d2daecb21a5aa443163e8b1dfc36fea3b0d639a5e8a60b",
     "source_url": "https://code.claude.com/docs/en/terminal-guide.md",
     "status": "archived"
   },
@@ -25785,7 +25876,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/troubleshoot-install/index.md",
-    "sha256": "f0e8c4af59f23371f36e2cc570fd5aa15c0e616c054e124a157704356d7df2ef",
+    "sha256": "a0a56d9622778214645ffe79871ac00449d0dc676221daf7078d565069deb20c",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Troubleshoot installation and login"
@@ -39969,6 +40060,16 @@
     "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/http/beta/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/beta/organization/academy/index.md",
+    "sha256": "fbc2fd3d548d08d9153bc7d79968ec2f4a6c2dc055b80ddf11d8333fb3a31596",
+    "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/academy.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/http/beta/organization/analytics": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -40347,6 +40448,16 @@
     "path": "content/platform.claude.com/docs/en/api/http/beta/organization/api_keys/update/index.md",
     "sha256": "eb52769ec126290598fcb5920871834735075a802e5bada73b288ed52b3dc7da",
     "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/update.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/http/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/beta/organization/apps/index.md",
+    "sha256": "d677c9ee18e1339954109bcfccc198b24ccea177b416177851608ae325c0f9f4",
+    "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/apps.md",
     "status": "archived"
   },
   "https://platform.claude.com/docs/en/api/http/beta/organization/apps/project_tag_keys/list": {
@@ -40869,6 +40980,16 @@
     "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/mcp_tunnels/tunnel_certificates/retrieve.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/http/beta/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/beta/organization/plugins/index.md",
+    "sha256": "78178efe0897b43b454ea67884cc21697b51c6a6051f1cfdd3c33cc55af9df47",
+    "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/plugins.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/http/beta/organization/rate_limits": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -41257,6 +41378,16 @@
     "path": "content/platform.claude.com/docs/en/api/http/beta/organization/spend_limits/increase_requests/retrieve/index.md",
     "sha256": "9ff642a1a77478e5514ac0e67c62cda0dc04543ce30af2b9e2b1cf39a0c745a7",
     "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/increase_requests/retrieve.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/list": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/beta/organization/spend_limits/list/index.md",
+    "sha256": "0a40efaccecb035d7395e73c3b577670fbd1081c293e0c759e1ecffb5c60a06d",
+    "source_url": "https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/list.md",
     "status": "archived"
   },
   "https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/list_effective": {
@@ -42378,6 +42509,19 @@
     "sha256": "5e877f49e8c0db29ac1e31779085a0b8c718d6237aa0c742c3e42cb40f7b96ba",
     "source_url": "https://platform.claude.com/docs/en/api/http/completions/create.md",
     "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/http/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/http/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "d0f8fdec9971b528be06753c0553711cdabccc97613406f97844ce6b078f1b59",
+    "source_url": "https://platform.claude.com/docs/en/api/http/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
   },
   "https://platform.claude.com/docs/en/api/http/compliance": {
     "content_notes": [
@@ -46709,6 +46853,36 @@
     "source_url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/extended-thinking/migration/index.md",
+    "sha256": "886676a30e1590b4f3cf77a099e116920c8317e2f2d46c21b041307d72cb5fbf",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/reference": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/extended-thinking/reference/index.md",
+    "sha256": "c5160e088628fab508a3de3e040aa0d62aa0dccee654226ac6d8a78371280da4",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/reference.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting/index.md",
+    "sha256": "44617625b3d066b067ae57abae54bb3f08c9bbf632ce1db61c4d74ff514577eb",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/build-with-claude/extended-thinking?sdk_languages=curl": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -46737,6 +46911,36 @@
     "path": "content/platform.claude.com/docs/en/build-with-claude/fallback-credit/index.md",
     "sha256": "7b905362d937bc559439a47fe262d51ab26d1e098da35c31a6437d958897c03b",
     "source_url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing/index.md",
+    "sha256": "f2c7f43d5b560295ca9d0341b6196a756fac0179195ddadddbf5b680be71a6a2",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption/index.md",
+    "sha256": "e90f96268c1127721b3d858bc4d3ab0b71d4dbcde03b2a7dc752cd2ca3802dfd",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting/index.md",
+    "sha256": "5a369d277e33e0eb8dcb038856b6e6138a35061afd7313602bbad5e710014430",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting.md",
     "status": "archived"
   },
   "https://platform.claude.com/docs/en/build-with-claude/fallback-credit?sdk_languages=curl": {
@@ -47309,6 +47513,206 @@
     "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/index.md",
+    "sha256": "d401e5d9e1c6ec38e71bd1475c75904162e846c8f53d816bc9479d2e902088d0",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference/index.md",
+    "sha256": "2addd01d78e451f9e35cb46fd18b98f83b6d731909cefcc13def364388675e11",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting/index.md",
+    "sha256": "8c162f1dbdaafcd689a63506de6417f7e47d1e4df83156cb18888e49c42a9f10",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/index.md",
+    "sha256": "b87146e3a8e1ac8c71e7d663ee0aa8eb825acdcb5edf644ebe7eb3b8e920f1bc",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry/index.md",
+    "sha256": "3274e393a1293f562da22877eacb24035a1793db915ca0e7fac969c8f48a889a",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model/index.md",
+    "sha256": "d33f116aa7f4d1800e1891132a79aec53ad9a54b52023031a3b880f3a442f057",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests/index.md",
+    "sha256": "8cc2a0d2e027d2bc4f0599529a1657b3638ed6a19e773857391029aa29a38750",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback/index.md",
+    "sha256": "28f82247c5f933df1542adaf664bf59017543c17b3b94a8ee043c34d765d43f4",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing/index.md",
+    "sha256": "160841520d8b936c797a50a3e86eb7f8f654c0c4f8fc12309b2f89dbdfafda6b",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/index.md",
+    "sha256": "e6432e9eec2d9182293baf362828cd0067b16c90010711d572ed4cb95e88b2a1",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories/index.md",
+    "sha256": "9bfa9214c6569a95192fa4af946a59342659270d0d5759558266eb0767ed9c98",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models/index.md",
+    "sha256": "5f4fddb575124124dae7fe8ecfdd01e24e37d42be5669a463b5aae485c81f180",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode/index.md",
+    "sha256": "19f3d1d5d822b717933f955f512c50ea374192d324f131a5da5192d55d12d206",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses/index.md",
+    "sha256": "e07bccc2bf007358697cb924e55aea99f753dc261b7fd6de73f02ea34949c0fe",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/index.md",
+    "sha256": "35c43c1b25e3d9fddaea629008f9fca586ea2d8d5e3cb8ca70f8d63161d4bc39",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing/index.md",
+    "sha256": "ecee02dc76ade0b736e56152f7bbbc64689902762b007b47896b7ee4c9b2e66b",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests/index.md",
+    "sha256": "e80b3f9df8c18bcd06e34a4fe1003ad73ce52a666d2bf4ca8d123a2b8da05b57",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses/index.md",
+    "sha256": "62c2439da7756dd1ef6c797934975b0cb4db87ee47fc80a08bdc3fe01b276e1e",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting/index.md",
+    "sha256": "645fef0344d36191ad24d41aed5e31565c6bbbe3d2dffb4c8068679302fc2f48",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting/index.md",
+    "sha256": "98ed2723e3b50fe8d31f90fc72958af0af81d1536b26ec748844c4e3112621b8",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback?sdk_languages=curl": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -47617,6 +48021,196 @@
     "path": "content/platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting/__query_c70a10883342d3cf/index.md",
     "sha256": "30886cd6c29f23f1201970e82a9af1932c77357721590c4452310e596a1adf36",
     "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting.md?sdk_languages=curl",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/adaptive/index.md",
+    "sha256": "05cf22901e96782b634009169f8a0fad55116e1c7600681d20c1f8afa9a06899",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/examples": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/examples/index.md",
+    "sha256": "242ab729a77ce0d2e2f954116244592c3133dadf0c458df2219cf269004458e2",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels/index.md",
+    "sha256": "decaee22f07787ad4ff9c3a1673e761eceb2b2a1d3e1528ae7ad692a392e3f1f",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop/index.md",
+    "sha256": "91095daa3c18fd31ad3d7fb9d5d5dc3cf156d5a947bcd61640047a581274439d",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates/index.md",
+    "sha256": "d3612f8d9b2074e07059fad4aad8a179ea342cc3b3a253446f7c7793194dfd62",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries/index.md",
+    "sha256": "52f1b17eb191f2f2d8b2c3282aa26cc43909162b9450d80e6b6c0cf075abbf02",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns/index.md",
+    "sha256": "4c32f4d5c247f856bf0da932fd4e1c486ed5b923dadab0bdbfb5d866423c1761",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/faq": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/faq/index.md",
+    "sha256": "1a1689041b7443ae890efc619e5805e5549910240b8a0714869a6dbaa098f37c",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/faq.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/interleaved": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/interleaved/index.md",
+    "sha256": "667ea9e61cf49fc29d80432f3085d28c6c949baf537d82e4c6b3caf416187f70",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/interleaved.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/pricing": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/pricing/index.md",
+    "sha256": "6381d1f86a09edaeed3c4e5d5c616c2ea2b3550c9d9243ab1c5532535c70c7db",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/pricing.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/index.md",
+    "sha256": "b74767ea7e131e9b0cefc66c0573b33125f5470c56fc106076229a55c96202f1",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference/index.md",
+    "sha256": "53fbfec3bd1757d68825cfac8fa3d6231127e789a271f897977a46b0ba9c89d0",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/reference": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/reference/index.md",
+    "sha256": "f83515596d3d1f761ddfe26906f14552aea205d499e3beeff745bd63cf0192c8",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks/index.md",
+    "sha256": "e0229ad9c6d8713e17fbdf1f2a8b65a45914951bd2748719b5be45b4150926b2",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration/index.md",
+    "sha256": "974729279b23f8c06923574857099eb4100a1027a22ef9af0a4c1e7a1fb75522",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching/index.md",
+    "sha256": "dfbc22eb45b6f61ce83f217488dd0d13b9d6b39ea4180f49f26bd2a5927244e6",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use/index.md",
+    "sha256": "1091b0d10887e6394834dbde1f691add5170f8730eef55adcbe8617a3c75d6b2",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/turn-off/index.md",
+    "sha256": "f18ed5f0f3ca39d13e8f98dbcece91dcd717608ac4a11e5285391d85eae3c7f2",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting/index.md",
+    "sha256": "8b802681c535956c8608bf883ecb8ccc2bd7d29e2b8765d19651b83556b302a0",
+    "source_url": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting.md",
     "status": "archived"
   },
   "https://platform.claude.com/docs/en/build-with-claude/thinking?sdk_languages=curl": {
@@ -53874,7 +54468,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/support.claude.com/index.md",
-    "sha256": "15ba4c03ce6a4be1041cfd9fa1aa7ec8239d44f373903591cf6997c1be52b7a2",
+    "sha256": "ed1d9f643bf5d44916ee13ad14db562b1ab3d74d81fd9e39fa6e5a54f8d02192",
     "source_url": "https://support.claude.com/en/",
     "status": "archived",
     "text_validation": "complete",
@@ -53885,7 +54479,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/support.claude.com/en/index.md",
-    "sha256": "15ba4c03ce6a4be1041cfd9fa1aa7ec8239d44f373903591cf6997c1be52b7a2",
+    "sha256": "ed1d9f643bf5d44916ee13ad14db562b1ab3d74d81fd9e39fa6e5a54f8d02192",
     "source_url": "https://support.claude.com/en",
     "status": "archived",
     "text_validation": "complete",
@@ -53896,7 +54490,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/support.claude.com/en/directory-index.md",
-    "sha256": "15ba4c03ce6a4be1041cfd9fa1aa7ec8239d44f373903591cf6997c1be52b7a2",
+    "sha256": "ed1d9f643bf5d44916ee13ad14db562b1ab3d74d81fd9e39fa6e5a54f8d02192",
     "source_url": "https://support.claude.com/en/",
     "status": "archived",
     "text_validation": "complete",
@@ -54008,7 +54602,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10166901-use-google-workspace-connectors/index.md",
-    "sha256": "94d3c4282530014ebdb3dc139b6372ddbcf865782c64cbb7178cff039adf454d",
+    "sha256": "ec3acc5db7b4f9a86aeb26986436830d6272c9f57473ef6c0a28588a6483e683",
     "source_url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors.md",
     "status": "archived"
   },
@@ -54128,7 +54722,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning/index.md",
-    "sha256": "53026a2a196d4b3acf291959dca3c9d1484af66e16cf044a59403eff91b4a1f8",
+    "sha256": "77a6821b1b1d60c784d6d3223692b4604eb7d86c8ed04cd4d9e79d6932affbc3",
     "source_url": "https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning.md",
     "status": "archived"
   },
@@ -54188,7 +54782,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10366376-how-can-i-delete-my-claude-console-account/index.md",
-    "sha256": "30c90a9b4428f9af93ecafac3763dc6c453b263a1bf18923ffefc7100ad2838e",
+    "sha256": "b9bf611636e831cc12227b0e5812a937e073c1ddd78f049d36e31decf6f4e868",
     "source_url": "https://support.claude.com/en/articles/10366376-how-can-i-delete-my-claude-console-account.md",
     "status": "archived"
   },
@@ -54288,7 +54882,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10504844-manage-user-feedback-settings-on-team-and-enterprise-plans/index.md",
-    "sha256": "6d317466025fe247c84b95e38ade07f0139e0c3636b7a9d4c59445a482457347",
+    "sha256": "881b5e281f2ffb61686dec56c853c19ecd2b341009feb759b0df469ac08f13ea",
     "source_url": "https://support.claude.com/en/articles/10504844-manage-user-feedback-settings-on-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -54308,7 +54902,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10504853-manage-user-feedback-settings-on-claude-console/index.md",
-    "sha256": "5e953c983193409b88f7e295016b115e060a3b4d8c947d17fa5f4294662900a4",
+    "sha256": "005f6b0a6a56be0ac04349a7cf40788df7c1573888a135f969cc6e4bba89a5f3",
     "source_url": "https://support.claude.com/en/articles/10504853-manage-user-feedback-settings-on-claude-console.md",
     "status": "archived"
   },
@@ -54429,7 +55023,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop/index.md",
-    "sha256": "ebfaad2139d55cdd942f36f1c4774d45c682ff9092f485b2df754660f4e3b188",
+    "sha256": "9ed02c2effa8d36c112dd3cfae381362f39901db1e80a7cc472f94c1b946a01a",
     "source_url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop.md",
     "status": "archived"
   },
@@ -54650,7 +55244,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan/index.md",
-    "sha256": "ea9ee386e857bf4a14f5fc3617607e0089efee9caa9e8b7e77c12c8ad803bfd4",
+    "sha256": "c6db9ee7d54ef1efa2779e949918357d0efe805d044ef2165019ff34c30d00ce",
     "source_url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan.md",
     "status": "archived"
   },
@@ -54660,7 +55254,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan/index.md",
-    "sha256": "ea9ee386e857bf4a14f5fc3617607e0089efee9caa9e8b7e77c12c8ad803bfd4",
+    "sha256": "c6db9ee7d54ef1efa2779e949918357d0efe805d044ef2165019ff34c30d00ce",
     "source_url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan.md",
     "status": "archived"
   },
@@ -54680,7 +55274,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11174108-about-the-development-partner-program/index.md",
-    "sha256": "41d6d4760bf8158aea5fc5aaa923bad5c4ba4c3082f7087d57a6b981ed7eaf9d",
+    "sha256": "d5357b081022d68bcac0d538712ba443811756f0696fc28daaaa34b8d0102c8b",
     "source_url": "https://support.claude.com/en/articles/11174108-about-the-development-partner-program.md",
     "status": "archived"
   },
@@ -54720,7 +55314,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp/index.md",
-    "sha256": "25825abc4bd72e9692b4790ceeab23ce312395ec22d00283060f00c6da2f357b",
+    "sha256": "bb0304380b2cb6f85b1671030d57f5da8549df1575acb1fd3fdd698c11808ee6",
     "source_url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp.md",
     "status": "archived"
   },
@@ -54730,7 +55324,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp/index.md",
-    "sha256": "25825abc4bd72e9692b4790ceeab23ce312395ec22d00283060f00c6da2f357b",
+    "sha256": "bb0304380b2cb6f85b1671030d57f5da8549df1575acb1fd3fdd698c11808ee6",
     "source_url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp.md",
     "status": "archived"
   },
@@ -54760,7 +55354,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities/index.md",
-    "sha256": "4d76164fa46f88298f12a9466a7ec7aee96757bd14662cf3c55855ca6663b75e",
+    "sha256": "acd08ba05ccbd36e694f988caa902a655b479c61737b0f2e06bfce58a48f3bba",
     "source_url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities.md",
     "status": "archived"
   },
@@ -54860,7 +55454,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work/index.md",
-    "sha256": "6ffae8fc0eee3b441a5b51861ae591592580c85084a95d24a6658902de61233d",
+    "sha256": "5bd32bc64d129351b13b119f87c6d675439abfb6cb810c3922778a554f6cbdbd",
     "source_url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work.md",
     "status": "archived"
   },
@@ -54911,7 +55505,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors/index.md",
-    "sha256": "60053e131bd1756fbbdab600b7085eee9004996215995fced683446b7d756360",
+    "sha256": "dc49d722a994716376275d3537fb304b662630b616e034e4a701659d367ca8c5",
     "source_url": "https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors.md",
     "status": "archived"
   },
@@ -54921,7 +55515,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure/index.md",
-    "sha256": "301011aac7cd88e90a7904f141ce7ae56af73c5304642d8f80b55b32062928d8",
+    "sha256": "3a81c6384bc0216ef0bf0f71d18d20bad415aabf933cf9d328b235ddee8faa69",
     "source_url": "https://support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure.md",
     "status": "archived"
   },
@@ -54962,7 +55556,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context/index.md",
-    "sha256": "f3f618d59ac5b103779e28f7e0f956c7d3d8b999cb3a9b3c0ee4a5390751e5d8",
+    "sha256": "7737bbd8c90c59d964ee0ea3a308a2b78d3fbda7aae400914127d448b46def93",
     "source_url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context.md",
     "status": "archived"
   },
@@ -54982,7 +55576,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11818288-why-am-i-being-asked-to-verify-my-payment-method/index.md",
-    "sha256": "43f68fbe266efb47af1d629e40a124ea81e02fb2ed6289f66c79534bad92b3a4",
+    "sha256": "31ff1968dae09bc202b93d3c9b01e0e08fc492597138a6b7ee08ec4e81ab15c2",
     "source_url": "https://support.claude.com/en/articles/11818288-why-am-i-being-asked-to-verify-my-payment-method.md",
     "status": "archived"
   },
@@ -55062,7 +55656,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11869629-use-claude-with-android-apps/index.md",
-    "sha256": "ec9101b346cb7e6038dd192cf01b395732b8bac17c6bd844b8b6c33b52435caf",
+    "sha256": "5098b86f1ecca042be8f76b881c61a6856a2d0487d286b9ecef73816ca6a758a",
     "source_url": "https://support.claude.com/en/articles/11869629-use-claude-with-android-apps.md",
     "status": "archived"
   },
@@ -55222,7 +55816,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome/index.md",
-    "sha256": "5568115a9532d8a805f82c21b6d44fa32d4695e8a60614038c63a8ab67c66af4",
+    "sha256": "6fb095925a9f5e0829108a5f64d549f4071ac9954c11f0b7124ac75c979dc698",
     "source_url": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome.md",
     "status": "archived"
   },
@@ -55242,7 +55836,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome/index.md",
-    "sha256": "5568115a9532d8a805f82c21b6d44fa32d4695e8a60614038c63a8ab67c66af4",
+    "sha256": "6fb095925a9f5e0829108a5f64d549f4071ac9954c11f0b7124ac75c979dc698",
     "source_url": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome.md",
     "status": "archived"
   },
@@ -55252,7 +55846,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12053672-what-happens-to-a-user-s-data-when-they-are-removed-from-a-team-or-enterprise-organization/index.md",
-    "sha256": "5534c1818a4b6d99d63e21b2bdfdd2a5caea9537172dd06bc2fdb0baaa29f91d",
+    "sha256": "0a6c268c42c1e0f25de42c4f4368f5322f431abae136e350447586a2a4fe35f9",
     "source_url": "https://support.claude.com/en/articles/12053672-what-happens-to-a-user-s-data-when-they-are-removed-from-a-team-or-enterprise-organization.md",
     "status": "archived"
   },
@@ -55262,7 +55856,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12083917-change-your-team-plan-from-monthly-to-annual-billing/index.md",
-    "sha256": "c5bea4605ba60fc2c6e4c77e4a304f1e257a26f6f72d81e1f5bd5d44f17786d1",
+    "sha256": "fac3f01398c416e640685ab2f68c97cc2f89c00fd9881a1954216c42a263390e",
     "source_url": "https://support.claude.com/en/articles/12083917-change-your-team-plan-from-monthly-to-annual-billing.md",
     "status": "archived"
   },
@@ -55292,7 +55886,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12111783-create-and-edit-files-with-claude/index.md",
-    "sha256": "3496b3024a8794556ad0e71949c9606a740e27a2173648b94d561ccb24cd46fe",
+    "sha256": "a5c2b733ff8321e9f15a7b7724cb3f1f7614cb6b00311df803223533e17fa367",
     "source_url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude.md",
     "status": "archived"
   },
@@ -55312,7 +55906,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude/index.md",
-    "sha256": "201517d85a1dfc3c568e9b69467bc662db489f22e185377a046b28f8649be10e",
+    "sha256": "7c4647d7f2d562e15260a54b3ab0294770f1e9cd29a8f748af0dbc33dc09cd8e",
     "source_url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude.md",
     "status": "archived"
   },
@@ -55353,7 +55947,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12157520-claude-code-usage-analytics/index.md",
-    "sha256": "46435abf8d5ed1c6087528d7db3061a5caf7b57735f00fc7011dad694764d916",
+    "sha256": "3f1698ecf9c67dcf61ce4fdc9da64137cc835578b9b2034265ebdb6e18a36cbe",
     "source_url": "https://support.claude.com/en/articles/12157520-claude-code-usage-analytics.md",
     "status": "archived"
   },
@@ -55448,7 +56042,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12260368-use-incognito-chats/index.md",
-    "sha256": "94360b822dac27ff882bb2a7d70d600ac4686a5dc34cccf9575ce8939a572158",
+    "sha256": "37ca24cb406f9014dbbde39d657f7dd2fa4fc98e5f660f215f0231a12dacaaf9",
     "source_url": "https://support.claude.com/en/articles/12260368-use-incognito-chats.md",
     "status": "archived"
   },
@@ -55468,7 +56062,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12293051-use-claude-in-xcode/index.md",
-    "sha256": "ca3cf342748e6318e33499562786b920ec0e23bdda45a8718b852c9f9a43618f",
+    "sha256": "e03de575dfddba8705a6bb0a6017d283a008bbf3415bbee10c6fd649afe46ee1",
     "source_url": "https://support.claude.com/en/articles/12293051-use-claude-in-xcode.md",
     "status": "archived"
   },
@@ -55688,7 +56282,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12512180-use-skills-in-claude/index.md",
-    "sha256": "8cbf1af8240d97053cfb3c33a406e0f535139b4e82b151e52baa21641c5031cc",
+    "sha256": "3c3e0746ce0f32ae5076bf0ce547ef65180ff81e0a34e0d2fc6e3f77bd83a667",
     "source_url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude.md",
     "status": "archived"
   },
@@ -55698,7 +56292,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12512180-using-skills-in-claude/index.md",
-    "sha256": "8cbf1af8240d97053cfb3c33a406e0f535139b4e82b151e52baa21641c5031cc",
+    "sha256": "3c3e0746ce0f32ae5076bf0ce547ef65180ff81e0a34e0d2fc6e3f77bd83a667",
     "source_url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude.md",
     "status": "archived"
   },
@@ -55758,7 +56352,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector/index.md",
-    "sha256": "79bd03c09d921bf9dc8688d6c342f31b5c45dd7263f9668f534d96900816403b",
+    "sha256": "d46e79801d7ccf65918f39d9369b23c461bc180709b5e66644e7c975f3af9a45",
     "source_url": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector.md",
     "status": "archived"
   },
@@ -55851,7 +56445,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12618689-claude-code-on-the-web/index.md",
-    "sha256": "b9eabca6b47683d8dd150e72ac64a87dab2a3bc4150da6a4e79dc8541d188bce",
+    "sha256": "3212084a6da10bc3a17770bbc7dba17be1fa02a8f1b73a21eae9fa05844b0944",
     "source_url": "https://support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud.md",
     "status": "archived"
   },
@@ -55861,7 +56455,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud/index.md",
-    "sha256": "9c327752563a3c017011b24b04cdeece8fd86c70839d1485af8aba45f4b9ae65",
+    "sha256": "c1ec4f20949f9f43e5846bb97707d7bd70f98db4491a8f140c891091b3db3591",
     "source_url": "https://support.claude.com/en/articles/12618689-use-claude-code-in-the-cloud.md",
     "status": "archived"
   },
@@ -55892,7 +56486,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12622667-enterprise-configuration/index.md",
-    "sha256": "ae5cf739298d19a163260580f38e4b14aaccd9fbade774e50c35005c3acd9f6b",
+    "sha256": "4dce7e8b606243e94a9c79a05ece1f7836ed55268082adea65d76f24dfb958ea",
     "source_url": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop.md",
     "status": "archived"
   },
@@ -55902,7 +56496,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop/index.md",
-    "sha256": "ae5cf739298d19a163260580f38e4b14aaccd9fbade774e50c35005c3acd9f6b",
+    "sha256": "4dce7e8b606243e94a9c79a05ece1f7836ed55268082adea65d76f24dfb958ea",
     "source_url": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop.md",
     "status": "archived"
   },
@@ -55932,7 +56526,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac/index.md",
-    "sha256": "b7fa2842c5daa032167756c8c8c5c84ba6143754ed05b04ac97766874ed23de5",
+    "sha256": "416073b3d7f9867106d80dc12a2caa2353c5729e3e9c952e0502ed24f03b89f6",
     "source_url": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac.md",
     "status": "archived"
   },
@@ -55942,7 +56536,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide/index.md",
-    "sha256": "ae33c5e5b67277506d339bc37e8ba763e66b8e629deca89a716c3d5be71e2497",
+    "sha256": "ea3a95cfdee8d30afa8b4ad1cd665ed39c368d0adf13e3405e9afe1feec8e2d7",
     "source_url": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide.md",
     "status": "archived"
   },
@@ -56022,7 +56616,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans/index.md",
-    "sha256": "2637407c143f6439f801eddbb751db73cb59b43214af33e3a8fee267cd3d36d3",
+    "sha256": "e2e3d03ee6229da5c0bdc5bb01fb324ab2d8c611b27320759b3ba9b7d5935dd5",
     "source_url": "https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -56052,7 +56646,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12902428-use-claude-in-chrome-safely/index.md",
-    "sha256": "2621fddde7be15a8e640d6f263e85ed971ddc607364da1ff6e7f6c70edfc403f",
+    "sha256": "b7056b8c3df4eb977ec452d208d290a88d6b130957ec5260cbc1d0cb24c8f2e3",
     "source_url": "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely.md",
     "status": "archived"
   },
@@ -56072,7 +56666,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12902428-using-claude-in-chrome-safely/index.md",
-    "sha256": "2621fddde7be15a8e640d6f263e85ed971ddc607364da1ff6e7f6c70edfc403f",
+    "sha256": "b7056b8c3df4eb977ec452d208d290a88d6b130957ec5260cbc1d0cb24c8f2e3",
     "source_url": "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely.md",
     "status": "archived"
   },
@@ -56102,7 +56696,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide/index.md",
-    "sha256": "d6866bf01a309bb2aa58d68121290fcab38220ca8296bb8a3a6f14b06451ad3f",
+    "sha256": "3a1cdcfddd9318c9252b19e8338ef66c3118e50606efd306ae1461c8e27f9258",
     "source_url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide.md",
     "status": "archived"
   },
@@ -56142,7 +56736,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12997130-understanding-your-billing-address-and-tax-calculation/index.md",
-    "sha256": "466c0157aa82bb54bfbf3ccaf8c7b9ccd5df1ff530f3bddd60664b3e7bf0aba3",
+    "sha256": "8c176faa8bc53dc1e6ef137ed3736e2875ad91d35bad345972870764b69c337f",
     "source_url": "https://support.claude.com/en/articles/12997130-understanding-your-billing-address-and-tax-calculation.md",
     "status": "archived"
   },
@@ -56173,7 +56767,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12997503-team-plan-billing-faqs/index.md",
-    "sha256": "c140ae85c54b7ea8c23440e76f589127c6d8c7218bd6c73c9ebebe75b247904c",
+    "sha256": "4547d3064a071beff5e6fceb121d0fdfd0e58a234108a645db3c1a289aa357e8",
     "source_url": "https://support.claude.com/en/articles/12997503-team-plan-billing-faqs.md",
     "status": "archived"
   },
@@ -56253,7 +56847,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls/index.md",
-    "sha256": "fc619b31fc6fe17bf021087184c306d68b6e2063ed9fc63e91201e9e0de5fb93",
+    "sha256": "777dbab4120733eb42e5b1790ca869351a8befd2998777969d3c38f2c9d896ad",
     "source_url": "https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls.md",
     "status": "archived"
   },
@@ -56344,7 +56938,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13132885-set-up-single-sign-on-sso/index.md",
-    "sha256": "16393398fdb4b9606c1320057034b9f5de1ea6a277fc90fe39529a31151dade2",
+    "sha256": "af97a800ac63a27d6d021bb354babe39539cb0f6ad0c12fb34a943a9a15d5e62",
     "source_url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso.md",
     "status": "archived"
   },
@@ -56354,7 +56948,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso/index.md",
-    "sha256": "16393398fdb4b9606c1320057034b9f5de1ea6a277fc90fe39529a31151dade2",
+    "sha256": "af97a800ac63a27d6d021bb354babe39539cb0f6ad0c12fb34a943a9a15d5e62",
     "source_url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso.md",
     "status": "archived"
   },
@@ -56384,7 +56978,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning/index.md",
-    "sha256": "b55066aefa5dcb70f1848544c50eb7136c5f9b1084fa6fab7b22be8d29bac985",
+    "sha256": "1527ea1632cb0918a3f6b0d0b21f0c4720eabc7b57f37d297ec63f58e9dec98c",
     "source_url": "https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning.md",
     "status": "archived"
   },
@@ -56584,7 +57178,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13345190-get-started-with-claude-cowork/index.md",
-    "sha256": "ed73f17293f8a3c05d10fb8165de2b655353cce863c0f2c821298339e943f45a",
+    "sha256": "ca497eb3322507bf82927b90ced5c14a53f748ab88531a8765459f975e771e6d",
     "source_url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork.md",
     "status": "archived"
   },
@@ -56594,7 +57188,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13345190-get-started-with-cowork/index.md",
-    "sha256": "ed73f17293f8a3c05d10fb8165de2b655353cce863c0f2c821298339e943f45a",
+    "sha256": "ca497eb3322507bf82927b90ced5c14a53f748ab88531a8765459f975e771e6d",
     "source_url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork.md",
     "status": "archived"
   },
@@ -56644,7 +57238,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13346720-export-your-organization-s-data/index.md",
-    "sha256": "36a724f670694de2234d51dac2106c447c78b7d18a924601c6651bdff482539d",
+    "sha256": "13fe88aa84fbc6b78da15650cc3696358f55881700cd82d58070e522f6d4d2e4",
     "source_url": "https://support.claude.com/en/articles/13346720-export-your-organization-s-data.md",
     "status": "archived"
   },
@@ -56674,7 +57268,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13364135-use-claude-cowork-safely/index.md",
-    "sha256": "71ab6645f96ad724c3fa359a3334aa166a64b41d540037c004c58d11a05feb1e",
+    "sha256": "d4705199cf4ba2c51875b5aba877ba84b52879918357288f01b9a2a336ba8cee",
     "source_url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely.md",
     "status": "archived"
   },
@@ -56704,7 +57298,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13371040-log-in-to-your-console-account/index.md",
-    "sha256": "95379b8ac93aa3a1371f712b5b0af4705c3c8acad644ce29f51e0bc31bed9095",
+    "sha256": "c5572cd75df4f963a5fafa3a291227fbaae71da0a64d25061889bc96d94a3600",
     "source_url": "https://support.claude.com/en/articles/13371040-log-in-to-your-console-account.md",
     "status": "archived"
   },
@@ -56764,7 +57358,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13443687-switching-to-a-different-identity-provider-idp/index.md",
-    "sha256": "fb195f4ff25fdd1c863ac415faf4630141200618b32c7b87e5db875b3b5e51fa",
+    "sha256": "1b70007eed17bbf07a9766cec5d6b8401e70891e2146a79d2b6ae94ab8df5891",
     "source_url": "https://support.claude.com/en/articles/13443687-switch-to-a-different-identity-provider-idp.md",
     "status": "archived"
   },
@@ -56834,7 +57428,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans/index.md",
-    "sha256": "96b91de6eb02f9da2abaa8be4f38764c87e44a7046bc116e6d0e081a3c4133e0",
+    "sha256": "76a1bcf16728dc545b03e8ff8c11d649b964d816c629d1edb7b6124cb646a529",
     "source_url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -56874,7 +57468,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13641943-visual-and-interactive-content/index.md",
-    "sha256": "588afdfb55e9d8d66a49a3cd0decba3b21d747a048dad608915a5e53f6758b40",
+    "sha256": "03a62204158afa21bd3fe6121663cd1fbe1cc08bb637db4c4d607681082330a6",
     "source_url": "https://support.claude.com/en/articles/13641943-visual-and-interactive-content.md",
     "status": "archived"
   },
@@ -57090,7 +57684,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13837440-use-plugins-in-claude/index.md",
-    "sha256": "c10a07abc35fa03f019cd989f6d2169ce164f9c262f1e12f8e7bd04c45486469",
+    "sha256": "fd10710664124664ed48a9b4149367303594ffe2db187c70f2ece409dcb17882",
     "source_url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude.md",
     "status": "archived"
   },
@@ -58700,7 +59294,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/15937951-view-your-organization-s-support-tickets/index.md",
-    "sha256": "899253b34203fa08f8b0ea36edb38d9d661fe4afde832925da13cfcc2e1e264a",
+    "sha256": "11ac5a78ff8e49366f18ea64e52670fc0b8c64eecac3691e7d69f8ca13c0a81d",
     "source_url": "https://support.claude.com/en/articles/15937951-view-your-organization-s-support-tickets.md",
     "status": "archived"
   },
@@ -58820,7 +59414,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices/index.md",
-    "sha256": "27970e091abec66e431b1dad2a88da354425f78ad2349449eb50da8a3f3d5b4a",
+    "sha256": "fc6b67e140adbb459ac0bfca3c5f0cfc623d909ee309c7337c216b0eaa432649",
     "source_url": "https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices.md",
     "status": "archived"
   },
@@ -58990,7 +59584,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/16764810-assign-a-program-to-workspaces-in-claude-console/index.md",
-    "sha256": "0ba6ce27ee10fa836c8aa3f28e7684349dca9e58509f542b7180079a65c36520",
+    "sha256": "042cb38d0e13b36c389a57113d643e3787716c3bb8bb2c04604def4b6e0b196d",
     "source_url": "https://support.claude.com/en/articles/16764810-assign-a-program-to-workspaces-in-claude-console.md",
     "status": "archived"
   },
@@ -59010,7 +59604,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/16893491-get-started-with-smart-reports/index.md",
-    "sha256": "afdff5e7b25ccf3fd50d450ebb10a6b4d375794944567577d2d3d01ce138530a",
+    "sha256": "9931c50cc64fb04d41c1653f1f3e0235d599afeecb595fb59355df6a4e924aee",
     "source_url": "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports.md",
     "status": "archived"
   },
@@ -59129,7 +59723,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/support.claude.com/en/articles/16989529-invite-people-outside-your-organization-to-an-artifact/index.md",
-    "sha256": "6b0eb6162808d8d684e1e7affc25bfa2ae25f91beb2d25aa8033b08ffb29461b",
+    "sha256": "01e8045dd65a32a01ebfac531047004b34d257230124d456c2aee27b98bdfe51",
     "source_url": "https://support.claude.com/en/articles/9547008-share-artifacts",
     "status": "archived",
     "text_validation": "complete",
@@ -59161,7 +59755,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/17005973-manage-pooled-group-budgets-on-enterprise-plans/index.md",
-    "sha256": "56babaf2e6e6449ec4fbe6a55cf7354624f0bd5eadc0bd88b19d5fc9fc5e5af0",
+    "sha256": "3888e8e53a3cddce9d6744b15db62254ba40ef40ccdb4d5b949185caa0ddae09",
     "source_url": "https://support.claude.com/en/articles/17005973-manage-pooled-group-budgets-on-enterprise-plans.md",
     "status": "archived"
   },
@@ -59271,7 +59865,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans/index.md",
-    "sha256": "01be5811b78d9f1988057d411fab896dab3f63e92260e8e5bf5d725225caa387",
+    "sha256": "ccb52e23c87ed269449c96744e76008387a9797fb4626266fdac9b90d9df6529",
     "source_url": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans.md",
     "status": "archived"
   },
@@ -59671,7 +60265,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/17728952-what-is-the-ultra-plan/index.md",
-    "sha256": "816a39cf52ac9c1744a5acbd54d381652a491eda50d26074005fa4b4521713ed",
+    "sha256": "bc7468e4cc4d8da59ac01834028332584d17f85e7baf384a60e94d2d7d39052a",
     "source_url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan.md",
     "status": "archived"
   },
@@ -59811,7 +60405,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags/index.md",
-    "sha256": "693255b3182acf18e495ea0b03316dfa8e85d54e7a424439f134d727496e7f62",
+    "sha256": "be88cd714aef9c4be3f28ea86b8a9f5860d1c659c9525a4918d3cf44c029d9db",
     "source_url": "https://support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags.md",
     "status": "archived"
   },
@@ -60151,7 +60745,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/18534325/index.md",
-    "sha256": "fdedb4f4cb887952960e730a0342545e2543b1a65268e1a88b9d13763685bf77",
+    "sha256": "6b5e582518a30fb5a62999a455e1dbed2236394cdacf251a635f7f39e50bf243",
     "source_url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them.md",
     "status": "archived"
   },
@@ -60163,6 +60757,16 @@
     "path": "content/support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them/index.md",
     "sha256": "6b5e582518a30fb5a62999a455e1dbed2236394cdacf251a635f7f39e50bf243",
     "source_url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them.md",
+    "status": "archived"
+  },
+  "https://support.claude.com/en/articles/18537562": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/support.claude.com/en/articles/18537562/index.md",
+    "sha256": "45d7fe59a7ef594936698ede195e039b2af50ba88b25941e3d717293e37276c9",
+    "source_url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-was-removed-from-the-model-selector-and-model-list.md",
     "status": "archived"
   },
   "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector": {
@@ -60481,7 +61085,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/18999073/index.md",
-    "sha256": "525919b4db34b7cd34d0374fdc674e6bb4394c2a63bb17446dba15d085e1dc3d",
+    "sha256": "b772a3b790083b41af26c57434dc20f1c20ea1c9005a26d5a9043a5fb7d852e6",
     "source_url": "https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android.md",
     "status": "archived"
   },
@@ -60491,7 +61095,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android/index.md",
-    "sha256": "525919b4db34b7cd34d0374fdc674e6bb4394c2a63bb17446dba15d085e1dc3d",
+    "sha256": "b772a3b790083b41af26c57434dc20f1c20ea1c9005a26d5a9043a5fb7d852e6",
     "source_url": "https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android.md",
     "status": "archived"
   },
@@ -60501,7 +61105,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/18999074/index.md",
-    "sha256": "9cb8c4587d9841ee9fb907254b8bd82e7f0bb30d0da0345c949047130f0b4925",
+    "sha256": "90e2273b78635a283625b94ec37e08b08b2e8722379c85cb552fa1879dda15f5",
     "source_url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios.md",
     "status": "archived"
   },
@@ -60511,7 +61115,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios/index.md",
-    "sha256": "9cb8c4587d9841ee9fb907254b8bd82e7f0bb30d0da0345c949047130f0b4925",
+    "sha256": "90e2273b78635a283625b94ec37e08b08b2e8722379c85cb552fa1879dda15f5",
     "source_url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios.md",
     "status": "archived"
   },
@@ -61021,7 +61625,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription/index.md",
-    "sha256": "00689d381010f9975993e515fb2e53c1f69de8f284a54870828a839b23bb611e",
+    "sha256": "820cdbfeb8336e22371d6ac11650255afebb8ef81c283dc2f409c88f9538c382",
     "source_url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription.md",
     "status": "archived"
   },
@@ -61620,7 +62224,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/support.claude.com/en/articles/9487310/index.md",
-    "sha256": "0e178015d7fe000939db7f8cf173a6c97e8e29d6e0be15c93ea373b26d0d1b77",
+    "sha256": "a40301138308f3768e9b1704b691bb46022e012685e990aa3dd79344205e6475",
     "source_url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
     "status": "archived",
     "text_validation": "complete",
@@ -61643,7 +62247,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9517075/index.md",
-    "sha256": "7d8a8fad6adc5d969101e2685c493cc24d9ef6fe03ece8988991fca7e1424603",
+    "sha256": "278562850a0309652d7e3a30f4500556d57dd5e6954d4cb9afc506c044001e25",
     "source_url": "https://support.claude.com/en/articles/9517075-what-are-projects.md",
     "status": "archived"
   },
@@ -61663,7 +62267,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9519177/index.md",
-    "sha256": "0bea9b09bfa74ed217bf31d4cb4debbcece394b5a659f8052d1a87bacfe2b336",
+    "sha256": "d3842d4e5483fd6801232b8cb881214b01e3424f4c057aeae45e78253f02055c",
     "source_url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects.md",
     "status": "archived"
   },
@@ -61683,7 +62287,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9519189/index.md",
-    "sha256": "1c1b974e8f69788fa157aa990d9a9a2f0c832b4589f874a4098d24b7032f1450",
+    "sha256": "2d533cb5e6ed97e628a97e423d6aa341e0f2eba4e5d4eb5889a20735c8de2fb6",
     "source_url": "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing.md",
     "status": "archived"
   },
@@ -61703,7 +62307,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9519189-project-visibility-and-sharing/index.md",
-    "sha256": "1c1b974e8f69788fa157aa990d9a9a2f0c832b4589f874a4098d24b7032f1450",
+    "sha256": "2d533cb5e6ed97e628a97e423d6aa341e0f2eba4e5d4eb5889a20735c8de2fb6",
     "source_url": "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing.md",
     "status": "archived"
   },
@@ -61823,7 +62427,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9796617/index.md",
-    "sha256": "d0e6dd84689f218ddf8d52c1e7f63a3c22fc14f2244c213c72eeb795c14b0caa",
+    "sha256": "775c8fb457c062c48b76bec1e09a9d0d9c7e2df22c1bf90f584b4fc80b1f79e2",
     "source_url": "https://support.claude.com/en/articles/9796617-can-you-delete-data-that-i-sent-via-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -62045,7 +62649,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9970975-how-to-access-audit-logs/index.md",
-    "sha256": "5623b28b8151a32b8337f54940381a653a6f8ff35c2bfefb211f95325cb9f3a3",
+    "sha256": "52b816dbbda98d4af0ba4b8d0548fa479f1fecb3524614a10a5ae8f4f0d0bed1",
     "source_url": "https://support.claude.com/en/articles/9970975-access-audit-logs.md",
     "status": "archived"
   },
@@ -63124,7 +63728,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/index.md",
-    "sha256": "695821e7f65f42b27f7db0cc8fafffae5af9d0cbbe18f1bf1c4d55f19a142c91",
+    "sha256": "2ad91c7ce97ae5fff4912f2fd5ad8ab0a61c380bf1fd79b70d364501f35b11b2",
     "source_url": "https://www.anthropic.com/news",
     "status": "archived",
     "text_validation": "partial",
@@ -63299,7 +63903,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/advancing-claude-for-financial-services/index.md",
-    "sha256": "1b002add06931e8dc6cff2244b09879c418f490f80001709ab405f856f4defcb",
+    "sha256": "1942ee3603bb8f8fe846b2bb89bc47c9126db8e2d6a50067baf202aed38cda16",
     "source_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
     "status": "archived",
     "text_validation": "partial",
@@ -63603,7 +64207,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/anthropic-economic-index-september-2025-report/index.md",
-    "sha256": "edfbbe8e703e3255ba52476ee729a25d6c9a2beb8061559cdf9e97a5961856e6",
+    "sha256": "a2f0efaa4afb3b810c33257fbc7d9dffb9c81ac7ced0e9bf26b399b80e874958",
     "source_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
     "status": "archived",
     "text_validation": "partial",
@@ -64173,7 +64777,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/claude-3-5-sonnet/index.md",
-    "sha256": "cd9115824e9ec45692e417fed8368663c359aa321a73520f56f90cbe5f3626d5",
+    "sha256": "c07166678061adb6574faed1793d02c2f411b0d004f3d4c9ce91ee76e59aebc0",
     "source_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
     "status": "archived",
     "text_validation": "partial",
@@ -64186,7 +64790,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/claude-3-7-sonnet/index.md",
-    "sha256": "f8c5b2b34e65554ae47a77dc6580e38c4b12e2164923911f3d3548e180100a0d",
+    "sha256": "cef2218d27ff31a594495427197aa6b88c89b6e0f15e2d4d6755749eafba2229",
     "source_url": "https://www.anthropic.com/news/claude-3-7-sonnet",
     "status": "archived",
     "text_validation": "partial",
@@ -64221,7 +64825,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/claude-4/index.md",
-    "sha256": "92806aa0b96804960d2008d64b8b2cd860c461fcc091889271a2ea7c5ac1a470",
+    "sha256": "3bc2eaf822d3d4f4465bc33b2b883e74be543cebf3ce812991786660819d51d6",
     "source_url": "https://www.anthropic.com/news/claude-4",
     "status": "archived",
     "text_validation": "partial",
@@ -64424,7 +65028,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/claude-for-life-sciences/index.md",
-    "sha256": "784c122858798f5b75df7f7b13920f1864c9d6423ec607c436a265e5c744c3f3",
+    "sha256": "81db79c0a887bcc5aa06eb65ba9f98f08d98288e904f81a2bb7a70ab0bc527da",
     "source_url": "https://www.anthropic.com/news/claude-for-life-sciences",
     "status": "archived",
     "text_validation": "partial",
@@ -64614,7 +65218,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/claude-opus-4-8/index.md",
-    "sha256": "6167652f928cbdc1ca6a94e46ebd43a202822ba59f05425307c8e35845424aa4",
+    "sha256": "aa80ca756291d4e1b41ecdf2cc39bfee7c152c01b0262f37237e1a8131991e64",
     "source_url": "https://www.anthropic.com/news/claude-opus-4-8",
     "status": "archived",
     "text_validation": "partial",
@@ -64688,7 +65292,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/claude-sonnet-4-6/index.md",
-    "sha256": "80f743b53a71ad2bf0aaeab7dad328293c9acbfb235ff6287ebc527d1c67b729",
+    "sha256": "4dda85d327af54d56adfc8648bb0cd1a7f2c8db6d1a66ce1899aad7ec0e8b824",
     "source_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
     "status": "archived",
     "text_validation": "partial",
@@ -64808,7 +65412,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/constitutional-classifiers/index.md",
-    "sha256": "8681fdfb53afdb9367e0ff97c5dbdc5ad7d19cec0f355122680bf3b13738805a",
+    "sha256": "ed0ba2b92e79f995645edfd488701801598b1dda5195dd893a0b088a06cfc153",
     "source_url": "https://www.anthropic.com/research/constitutional-classifiers",
     "status": "archived",
     "text_validation": "partial",
@@ -65305,7 +65909,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/www.anthropic.com/news/expanding-safeguards-ai-research/index.md",
-    "sha256": "5c9d4c2507f6a2e12fd45d58f49d8f4d0723b61903219a266b30d47169a27ba7",
+    "sha256": "fe407c2fa4fe10c5f97ee276024c1a4e2724b84afec2685070c85f434fd698f6",
     "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "status": "archived",
     "text_validation": "complete",
@@ -66278,7 +66882,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/political-even-handedness/index.md",
-    "sha256": "4ce58a709cd9b39b000fb5409188a9cd5aa89a4636f80c902871f9b1df8c61a9",
+    "sha256": "3d4efbe8e9c95da925c8e8603adc4802357be079144241d1cc1939d2c7eb117a",
     "source_url": "https://www.anthropic.com/research/political-even-handedness",
     "status": "archived",
     "text_validation": "partial",
@@ -66361,7 +66965,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/prompt-engineering-for-business-performance/index.md",
-    "sha256": "f803dbd58229ed1eb04eac338542b0c3fa95d0f3403232d1085f98c540c3990d",
+    "sha256": "181afce3ba3135b780a510c606196e3e6bb1b504ffb3b9dc2410b52241279388",
     "source_url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
     "status": "archived",
     "text_validation": "partial",
@@ -66501,7 +67105,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/reflect-with-claude/index.md",
-    "sha256": "3ba13b1111e4bdf8dc2337514275983bfbc599ec8e34086e002b0a1fe4b89cf9",
+    "sha256": "02975d81fef57ea315b5f83761dcaeb84f53145f05bda3b993cf3fc4b2af7060",
     "source_url": "https://www.anthropic.com/news/reflect-with-claude",
     "status": "archived",
     "text_validation": "partial",
@@ -70541,7 +71145,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/your-thoughts-on-ai/index.md",
-    "sha256": "96d2f49fd2438ded2d844352a09550353faf293f9537428235ec2057bd01b681",
+    "sha256": "dcd1b6f0f6db6b9333e2d3dd0e2402b82282b1515d32be5c5e5aa7ce3b8307cf",
     "source_url": "https://www.anthropic.com/research/your-thoughts-on-ai",
     "status": "archived",
     "text_validation": "partial",

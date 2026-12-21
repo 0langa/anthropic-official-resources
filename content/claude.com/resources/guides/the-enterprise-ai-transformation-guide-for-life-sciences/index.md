@@ -8,4 +8,4 @@ Working alongside our customers, Anthropic has developed a proven approach to br
 
 [Start reading](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences/the-ai-imperative-for-life-sciences)[Download now](https://assets.claude.com/4ab17c5effbd02ad2ad86c278de0e8455a693305.pdf?dl=)
 
-35 min read
+34 min read

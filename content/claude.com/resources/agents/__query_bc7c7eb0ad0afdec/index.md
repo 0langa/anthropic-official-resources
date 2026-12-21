@@ -22,6 +22,12 @@ Claude Platform](https://claude.com/resources/articles/building-agents-when-to-f
 
 Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
 
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
+
 [Article Dec 14, 2026
 
 ### Don't let infrastructure slow down your agent build
@@ -33,12 +39,6 @@ Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-s
 [Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)
-
-[Article Dec 9, 2026
-
-### Keep agents working while they wait for tools
-
-Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/async-tools)
 
 [Article Oct 22, 2026
 
@@ -52,9 +52,15 @@ Featured resource 1 of 5: Building agents: When to fold subagents into your main
 
 Advanced filters
 
-Showing 12 of 140 resources
+Showing 12 of 141 resources
 
-[Article Nov 24, 2026
+[Article Dec 2, 2026
+
+### Claude Managed Agents for Amazon Bedrock is now available in public preview
+
+Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
+
+Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[Article Nov 24, 2026
 
 ### MCP servers can now ship skills, run tasks, and more with Claude
 
@@ -120,10 +126,6 @@ Claude Platform](https://claude.com/resources/articles/claude-models-on-google-c
 
 How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.
 
-Claude Managed Agents](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day)[Article Oct 14, 2026
-
-### Agent observability on the Claude Platform
-
-Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Anthropic SDKs on the Claude Platform.](https://claude.com/resources/articles/agent-observability-on-the-claude-platform)
+Claude Managed Agents](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day)
 
 [View more](https://claude.com/resources/agents?page=3)[View previous](https://claude.com/resources/agents)

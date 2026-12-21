@@ -124,7 +124,7 @@ To give a widget your exact location, turn on **Exact location** on its page. To
 
 iOS decides when a widget loads new data. For a widget you look at often, expect new data every 15 to 60 minutes. This may take longer at certain times of day, for example at night.
 
-Open the Claude app at least once a week if the widget uses a connected app, Claude, or your location, or gets its content from a scheduled task or a chat. After about seven days without the app, the widget can stop getting new content and say "Update in Claude." It stops reading your location after seven days. A scheduled task keeps running until you delete it.
+Open the Claude app at least once a week if the widget uses a connected app, Claude, or your location, or gets its content from a scheduled task or a chat. After about seven days without the app, the widget can stop getting new content and say "Update in Claude." It stops reading your location after seven days. A scheduled task may keep running until you delete it.
 
 ## Usage and limits
 
@@ -136,7 +136,7 @@ Past your plan's limit, new widgets, changes, answers, and safety checks use you
 
 For content such as a morning digest, Claude sets up a scheduled task. Each run counts toward your usage limits, and past them it uses usage credits if you have them on.
 
-The task keeps running if you remove the widget from the Home Screen, sign out, or delete the app. To stop it, ask Claude, delete the task under **Scheduled**, or delete the widget. Deleting the widget doesn't stop a task in a project or a task you made yourself. Learn more about **[scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)**.
+The task may keep running if you remove the widget from the Home Screen, sign out, or delete the app. To stop it, ask Claude, delete the task under **Scheduled**, or delete the widget. Deleting the widget doesn't stop a task in a project or a task you made yourself. Learn more about **[scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)**.
 
 ## Report a widget
 
@@ -180,7 +180,7 @@ Claude is told not to show passwords or bank, card, or government ID numbers in 
 
 ## Remove or delete a widget
 
-To remove a widget from your Home Screen, touch and hold it, tap "Remove Widget," then tap "Remove." This doesn't delete the widget or stop its scheduled task.
+To remove a widget from your Home Screen, touch and hold it, tap "Remove Widget," then tap "Remove." This doesn't delete the widget and may not stop its scheduled task.
 
 To delete a widget:
 
@@ -190,6 +190,6 @@ To delete a widget:
 
 3. Tap "Delete."
 
-If the alert names a scheduled task, that task and its past runs are deleted too. Chats from those runs can be deleted too.
+If the alert names a scheduled task, that task and its past runs are deleted too. Chats from those runs can be deleted too. If you delete the artifact somewhere else, delete its task under Scheduled too.
 
 Requests that the widget already sent to Claude, including safety checks, are kept according to our data retention practices, even after you delete it. Learn more in **[How long do you store my data?](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)**

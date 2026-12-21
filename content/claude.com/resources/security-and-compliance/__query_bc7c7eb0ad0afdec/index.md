@@ -26,17 +26,17 @@ Giving an agent real access means planning for three things: overreach, hijackin
 
 We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
 [Article Dec 17, 2026
 
 ### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
 Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
-
-[Article Dec 14, 2026
-
-### Introducing a model router for Claude Enterprise
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)
 
 [Article Nov 23, 2026
 
@@ -48,9 +48,15 @@ Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguard
 
 Advanced filters
 
-Showing 12 of 40 resources
+Showing 12 of 41 resources
 
-[Webinar On demand
+[Article Nov 12, 2026
+
+### Operate Claude Managed Agents inside your security perimeter
+
+Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.
+
+Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/self-hosted-claude-managed-agents)[Webinar On demand
 
 ### Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy
 
@@ -119,10 +125,6 @@ Autonomous agents can now take actions across systems, make decisions without ma
 
 Claude Agent SDK
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4c49d05a-b396-4b06-a6e1-2abe077ec059)[Article Aug 11, 2026
-
-### Compliance API coverage extends to Claude Cowork and Claude Code
-
-Claude Enterprise 3 more: Claude apps, Claude Code, and Claude CoworkClaude appsClaude CodeClaude Cowork](https://claude.com/resources/articles/compliance-api-cowork-and-claude-code)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4c49d05a-b396-4b06-a6e1-2abe077ec059)
 
 [View more](https://claude.com/resources/security-and-compliance?page=3)[View previous](https://claude.com/resources/security-and-compliance)

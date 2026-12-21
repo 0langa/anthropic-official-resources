@@ -18,9 +18,9 @@ This article describes classic projects. On Team and Enterprise plans where an o
 
   - **Share with your broader organization:** Everyone in your organization can view and use this project (where enabled by administrators).
 
-5. If you're on an Enterprise plan and your organization requires project tags (beta), set a value for each required tag. See **[Track spend by cost code with project tags](https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags)**. Tag names and values are visible to all users in your organization, so keep sensitive information out of them.
+5. If you're on an Enterprise plan and your organization requires project tags, set a value for each required tag. See **[Track spend by cost code with project tags](https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags)**. Tag names and values are visible to all users in your organization, so keep sensitive information out of them.
 
-Once your project is set up, you can initiate chats with Claude within the project.
+Once your project is set up, you can initiate chats with Claude within the project. Claude Duet can also work with your projects, and you can choose which ones it sees. It can't message classic projects. Learn more about **[using Claude Duet with your projects](https://support.claude.com/en/articles/17631495#h_b19d961867)**.
 
 ## Add content to project knowledge
 
@@ -64,7 +64,7 @@ If you're on a Team or Enterprise plan, you can share projects with other users 
 
   - **Can view:** Members can see project contents, knowledge, and instructions, and chat within the project, but cannot edit it.
 
-  - **Can edit:** Members can modify project instructions and knowledge, update member settings, add project tags (beta) on Enterprise plans, and actively contribute to the project.
+  - **Can edit:** Members can modify project instructions and knowledge, update member settings, add project tags on Enterprise plans, and actively contribute to the project.
 
 5. Click "Share" to send invitations.
 
@@ -110,11 +110,11 @@ You can move a standalone chat into a project by clicking on the three-dot menu 
 
 Browse or search for the correct project in the **Move chat** modal that appears, then click on it to move the chat.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1797593400&amp;signature=ab9e1aac0da9a558d66863d4b7b217cbc1877662b579a2ebfa7fa3313800836c&amp;req=dScvEsh3nYhaWPMW1HO4zSMECye1wgoFgYbpTjViBxCbVCQL0K0rfq%2BC9WYn%0Arq8yIpr5kn6k0kpU7cc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1797856200&amp;signature=cd5e3cb06039dc377359451a7d7e40dc797683676236bfde8a246078d79c94fb&amp;req=dScvEsh3nYhaWPMW1HO4zSMECye4zg8DgYbpTjViBxA0%2Fq%2BKPJdiTZKr530v%0ARqmeqxJFVfq1a7O4TJI%3D%0A)
 
 You can also remove chats from projects, or move them between projects, using the same dropdown menu within the chat:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1797593400&amp;signature=8b241ac5f2b7bdcefa33bc52a52d98cf8d265b94714068773a4a8cd1ecfc6a9c&amp;req=dScvEsh2mIdXW%2FMW1HO4zb6DufApB0YOS2r1%2FGRlqOSCfKgEmuJBcsmwcBdZ%0AyUKd3F%2BWODSgy7DkmOg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1797856200&amp;signature=824d19d5fc878807e4e8a96978ec047a95331fd1e25bdca4c7129b6a72e2b977&amp;req=dScvEsh2mIdXW%2FMW1HO4zb6DufAkC0MIS2r1%2FGRlqOSMQLFBDXh4bN%2BDVxWt%0A600SBypD62fGouwrV64%3D%0A)
 
 ---
 
@@ -122,7 +122,7 @@ You can also remove chats from projects, or move them between projects, using th
 
 Memory is on by default for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude Mobile. On Team and Enterprise plans, owners control whether memory is available.
 
-Each project has its own memory. While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects. New memory is saved to the project, and if you have memory turned on, Claude can reference it in chats outside of projects too. To keep a project's memory fully separate, turn off "Use account memory" under **Memory** on the project's page.
+Each project has its own memory. While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects. New memory is saved to the project, and if you have memory turned on, Claude can reference it in chats outside of projects too. To keep a project's memory separate, turn off "Use account memory" under **Memory** on the project's page.
 
 You can turn memory off for a single chat, inside or outside a project, by turning off "Memory" in the "+" menu before you send your first message. A project chat started this way doesn't use or add to the project's memory.
 

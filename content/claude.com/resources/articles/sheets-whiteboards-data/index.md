@@ -8,6 +8,8 @@ Now you can brainstorm on whiteboards, build sheets, and share data directly in 
 - Reading time 6 min
 - ShareCopy link
 
+***Update, December 17, 2026:** Claude Whiteboards and Claude Sheets are now generally available on all plans, including Free.*
+
 Today we’re launching Claude Whiteboards and Claude Sheets in beta, and [Claude Dashboards (opens in new tab)](https://claude.com/resources/articles/dashboards-and-motion) becomes generally available as Claude Data. Whiteboards is a shared board where your team brainstorms with Claude, Sheets is a spreadsheet Claude builds and edits with you, and Claude Data adds data stories, certified queries, and live sharing. These are available on all paid plans.
 
 Embedded media: https://www.youtube-nocookie.com/embed/YewAJPawE7I?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
@@ -26,7 +28,7 @@ For now, sheets have simple spreadsheet functionality, but we are working on add
 
 ## Claude Data
 
-[Claude Dashboards (opens in new tab)](https://claude.com/resources/articles/dashboards-and-motion) launched in beta in October, enabling teams to ask quick questions of their company’s data in tools like Amazon Redshift, BigQuery, and ClickHouse. Starting today, it’s generally available as Claude Data. We changed the name because the way companies use their data is broader than dashboards, and the product now covers how they work more broadly. Certified queries and live sharing are in beta. Here are some ways teams can use Claude Data:
+[Claude Dashboards (opens in new tab)](https://claude.com/resources/articles/dashboards-and-motion) launched in beta in October, enabling teams to ask quick questions of their company’s data in tools like Amazon Redshift, BigQuery, and ClickHouse. Starting today, it’s generally available as Claude Data. We changed the name because the way companies use their data is broader than dashboards, and the product now covers how they work more broadly. Certified queries and live sharing are generally available. Here are some ways teams can use Claude Data:
 
 - **Create certified definitions of metrics.** Your data team can certify the queries everyone should use, so you don’t end up building or working on dashboards with conflicting data. Charts built on these metrics carry a "certified" badge showing they’re certified.
 - **Craft stories** **from data.** You can work with Claude in Claude Data to draft data stories or narrated videos from your metrics, for you to review before sharing.

@@ -16,6 +16,12 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -40,16 +46,6 @@ Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. T
 
 (opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -62,9 +58,17 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 12 of 69 resources
+Showing 12 of 70 resources
 
-[Article Mar 25, 2026
+[Article Apr 8, 2026
+
+### Scaling Managed Agents: Decoupling the brain from the hands
+
+Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.
+
+Claude Managed Agents 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/engineering/managed-agents)[Article Mar 25, 2026
 
 ### How we built Claude Code auto mode: a safer way to skip permissions
 
@@ -138,12 +142,6 @@ MCP 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/buildi
 
 Agentic coding transforms how developers work—instead of suggesting code snippets, AI agents like Claude Code execute entire tasks autonomously. Discover the key benefits driving this shift and how to get started using Claude Code.
 
-Claude Code](https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding)[Webinar On demand
-
-### Scaling AI Agent Development at Netflix: Production Insights with Claude Sonnet 4.5
-
-Join Netflix engineering leaders and Anthropic's Applied AI team for an exclusive deep dive into how Netflix scales AI-powered…
-
-Claude Platform](https://claude.com/resources/webinars/scaling-ai-agent-development-at-netflix)
+Claude Code](https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding)
 
 [View more](https://claude.com/resources/perspectives?page=6)[View previous](https://claude.com/resources/perspectives?page=4)

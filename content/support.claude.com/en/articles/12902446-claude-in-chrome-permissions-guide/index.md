@@ -30,7 +30,7 @@ In "Manually approve," Claude checks with you before it acts. What that looks li
 
 Claude creates a plan from your prompt, which you can approve before Claude starts. The plan specifies which websites you're allowing Claude to access, as well as the approach it will follow:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1797595200&amp;signature=1e3c5e36623dd6c34566e53248eb57e4c743fbd9120f29ad4de2a0ae52f5b08f&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMVI9Ye1gN0ADj5oqFCqYbrrGJRpc4bwqumH%0AHnpRLfGBP0k5F%2ByC1b8%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1797858900&amp;signature=8a857c2438ffbcae7610ebf8371668b9ddd9f9514f6be13614f360447c5c3b8c&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMVF%2BYq%2BgN0ADj5oqFAoqdKHp6zhYJfn9QFm%0AEWPIGqMfoiwy1DtKKSs%3D%0A)
 
 Note that Claude will only use the websites listed in the plan, so you’ll need to manually approve any additional access requests.
 
@@ -66,7 +66,7 @@ Only use Skip when you completely trust every action, connector, file, app, etc.
 
 There are some websites on which Claude requires approval for every action. If you navigate to one of these sites, a **New permissions required** prompt will appear in the extension side panel, Claude Cowork, or Claude Code where Claude will ask for permission before accessing the page or taking any action.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1797595200&amp;signature=4cba728ac471b62dc1d6675abc063720e73e79ace995d351323bfcf28b528b0b&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2F1gSnu7A4lHPBihAUChaXlBytnYamDnc4E%0ADFO1fHKJQCtyX6%2FEIDM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1797858900&amp;signature=2e5092c32f0c9ab6fae72f89d8e43f737b8a9b5e7327ab168e69d8e35c4bcaaf&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq2F4jSTl7A4lHPBihAU3oK%2FR6Q%2BoTed%2BpEug%0AGU8D21mhbqIGWZUFMfk%3D%0A)
 
 ### Permission options
 

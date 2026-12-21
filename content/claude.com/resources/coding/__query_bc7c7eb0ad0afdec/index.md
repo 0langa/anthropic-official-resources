@@ -60,9 +60,15 @@ Featured resource 1 of 5: Claude Code: Foundations
 
 Advanced filters
 
-Showing 12 of 148 resources
+Showing 12 of 149 resources
 
-[Article Nov 25, 2026
+[Article Dec 3, 2026
+
+### Understanding the business value of Claude Code
+
+We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
+
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Nov 25, 2026
 
 ### Migrating our Messages API to Rust
 
@@ -138,14 +144,6 @@ How do you review code at the volume agents produce it? The Claude Code team sha
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)[Webinar On demand
-
-### Claude Tag on-call: A new teammate in your incident channel
-
-We open on an incident. An alert fires in a Slack channel and, without anyone typing a prompt, Claude reads the logs, repos and…
-
-Claude Tag
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1c9579ed-c917-4e8c-b2f8-fb56c077a7d5)
+(opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)
 
 [View more](https://claude.com/resources/coding?page=3)[View previous](https://claude.com/resources/coding)
