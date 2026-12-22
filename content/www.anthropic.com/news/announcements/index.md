@@ -2,7 +2,7 @@
 
 # Announcements
 
-85
+86
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+  [More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [### Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - [### Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
 
   [Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
@@ -221,15 +230,6 @@ Date
   Aug 27, 2026
 
   [### Previewing the Model Hardware Standard](https://www.anthropic.com/news/model-hardware-standard-research-preview)[We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.](https://www.anthropic.com/news/model-hardware-standard-research-preview)
-- [### Expanding our support for scientists](https://www.anthropic.com/news/expanding-support-for-scientists)
-
-  [Starting today, 10,000 scientists around the world can get Claude at no cost to start. Verified principal investigators qualify for a Claude Team subscription plan and then add their research team to Standard seats for free, or Premium seats for $15 per month, for up to a year.](https://www.anthropic.com/news/expanding-support-for-scientists)
-
-  Aug 27, 2026
-
-  Aug 27, 2026
-
-  [### Expanding our support for scientists](https://www.anthropic.com/news/expanding-support-for-scientists)[Starting today, 10,000 scientists around the world can get Claude at no cost to start. Verified principal investigators qualify for a Claude Team subscription plan and then add their research team to Standard seats for free, or Premium seats for $15 per month, for up to a year.](https://www.anthropic.com/news/expanding-support-for-scientists)
 
 See more
 

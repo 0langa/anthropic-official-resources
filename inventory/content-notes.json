@@ -89,6 +89,9 @@
   "https://academy.claude.com/courses/ai-native-sdlc-playbook/complete": [
     "No semantic main/article element; full body retained."
   ],
+  "https://academy.claude.com/courses/build-an-mcp-server/course-quiz": [
+    "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete."
+  ],
   "https://academy.claude.com/courses/building-effective-human-agent-teams/badge": [
     "No semantic main/article element; full body retained."
   ],
@@ -203,6 +206,9 @@
   "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/certificate-quiz": [
     "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete."
   ],
+  "https://academy.claude.com/courses/give-claude-the-right-context/course-quiz": [
+    "Quiz UI text retained; hidden questions/feedback and learner state are not certified complete."
+  ],
   "https://academy.claude.com/courses/introduction-to-agent-skills/complete": [
     "No semantic main/article element; full body retained."
   ],
@@ -289,6 +295,9 @@
   ],
   "https://academy.claude.com/products/tag/use-cases": [
     "No semantic main/article element; full body retained."
+  ],
+  "https://academy.claude.com/tutorials/the-4-properties-of-ai": [
+    "Transcript control present, but transcript capture could not be confirmed."
   ],
   "https://academy.claude.com/webinars": [
     "No semantic main/article element; full body retained."
@@ -579,6 +588,9 @@
   "https://claude.com/resources/agents?page=5": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/agents?page=6": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/articles": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -626,6 +638,9 @@
   ],
   "https://claude.com/resources/articles/category/enterprise-ai": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
+  "https://claude.com/resources/articles/claude-3d-builds": [
+    "Embedded media URLs preserved; video/audio binaries are not mirrored."
   ],
   "https://claude.com/resources/articles/claude-and-slack": [
     "Embedded media URLs preserved; video/audio binaries are not mirrored."
@@ -928,6 +943,9 @@
   "https://claude.com/resources/articles?page=16": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/articles?page=17": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/articles?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -982,6 +1000,9 @@
   "https://claude.com/resources/best-practices?page=15": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/best-practices?page=16": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/best-practices?page=2": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -1022,6 +1043,9 @@
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/coding?page=5": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
+  "https://claude.com/resources/coding?page=6": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/collections/top-claude-cybersecurity-articles": [
@@ -1529,6 +1553,9 @@
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/knowledge-work?page=5": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
+  "https://claude.com/resources/knowledge-work?page=6": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
   "https://claude.com/resources/law": [
@@ -7069,6 +7096,9 @@
   "https://platform.claude.com/docs/en/api/http/completions/create": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/http/completions/create?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/http/completions?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
@@ -7309,6 +7339,9 @@
   "https://platform.claude.com/docs/en/api/http/messages/create": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/http/messages?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/http/models": [
     "Native source; upstream MDX components retained."
   ],
@@ -7319,6 +7352,12 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/http/organization": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/http/organization/academy": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/http/organization/analytics": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/http/organization/api_keys/list": [
@@ -7354,6 +7393,9 @@
   "https://platform.claude.com/docs/en/api/http/organization/invites/retrieve": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/http/organization/plugins": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/http/organization/rate_limits/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -7373,6 +7415,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/http/organization/users/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/http/organization/workspaces": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/http/organization/workspaces/create": [
@@ -7424,6 +7469,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/http/skills/versions/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/http/user_profiles": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/http/user_profiles/action_urls/create": [
@@ -8548,6 +8596,9 @@
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
@@ -8558,6 +8609,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5?sdk_languages=curl": [
@@ -8671,6 +8725,12 @@
   "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema": [
     "Native source; upstream MDX components retained."
   ],
@@ -8771,6 +8831,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/build-with-claude/thinking/titles": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off": [
@@ -8968,6 +9031,12 @@
   "https://platform.claude.com/docs/en/intro?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/manage-claude/academy-enrollments": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/manage-claude/access-transparency": [
     "Native source; upstream MDX components retained."
   ],
@@ -9035,6 +9104,48 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/claude-tag-api": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/manage-claude/claude-tag-api?sdk_languages=curl": [
@@ -9760,6 +9871,9 @@
   "https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms": [
     "Native source; upstream MDX components retained."
   ],
@@ -10393,6 +10507,15 @@
   "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/models/opus-5-6/overview": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/models/opus-5/migration-guide": [
     "Native source; upstream MDX components retained."
   ],
@@ -10439,6 +10562,15 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/models/sonnet-5-6/overview": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/models/sonnet-5/migration-guide": [
@@ -10558,6 +10690,9 @@
   "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-5?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
@@ -10598,6 +10733,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-5?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5?sdk_languages=curl": [
@@ -12040,6 +12178,9 @@
   "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/16059458": [
     "Native source; upstream MDX components retained."
   ],
@@ -12203,6 +12344,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-5-5": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-models": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/17202708": [
@@ -12601,10 +12745,16 @@
   "https://support.claude.com/en/articles/19080023-use-live-translation": [
     "Native source; upstream MDX components retained."
   ],
+  "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://support.claude.com/en/articles/19100238": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for": [
@@ -13024,6 +13174,9 @@
   "https://www.anthropic.com/constitution": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
+  "https://www.anthropic.com/constitution/v1": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
   "https://www.anthropic.com/engineering": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
@@ -13357,6 +13510,9 @@
   "https://www.anthropic.com/news/physical-ai": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
+  "https://www.anthropic.com/news/piloting-a-speed-limit": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
   "https://www.anthropic.com/news/policy": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
@@ -13420,6 +13576,9 @@
   "https://www.anthropic.com/news/tool-use-ga": [
     "Embedded media URLs preserved; video/audio binaries are not mirrored."
   ],
+  "https://www.anthropic.com/news/updating-claudes-constitution": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
   "https://www.anthropic.com/news/visible-extended-thinking": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
@@ -13471,6 +13630,9 @@
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
   "https://www.anthropic.com/research/agents-judgment-calls": [
+    "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
+  ],
+  "https://www.anthropic.com/research/ai-changing-ai-research": [
     "Content dependencies blocked by scope or robots policy: https://a.anthropic.com/isolated-segment.html"
   ],
   "https://www.anthropic.com/research/ai-expectations-gap": [

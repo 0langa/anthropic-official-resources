@@ -8,17 +8,25 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Multiple dates
+[Article Dec 21, 2026
 
-### Unified Claude: Security and admins Q&A session
+### Turn ideas into physical objects with Claude 3D Builds
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
 [Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
+
+[Webinar On demand
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
 [Webinar On demand
 
@@ -34,27 +42,27 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
 Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
 
-### Talk instead of type with Claude in more apps and languages
+### Turn ideas into physical objects with Claude 3D Builds
 
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 194 resources
+Showing 12 of 195 resources
 
-[Article Jun 23, 2025
+[Article Jun 25, 2025
+
+### Turn ideas into interactive AI-powered apps
+
+Turn ideas into interactive AI-powered apps through conversation—no coding required—with artifacts.
+
+Claude apps](https://claude.com/resources/articles/build-artifacts)[Article Jun 23, 2025
 
 ### Introducing Citations on the Anthropic API
 
@@ -118,12 +126,6 @@ Claude now offers cache-aware rate limits, simplified prompt caching, and token-
 
 Claude Platform](https://claude.com/resources/articles/token-saving-updates)[Article Mar 6, 2025
 
-### Get to production faster with the upgraded Anthropic Console](https://claude.com/resources/articles/upgraded-anthropic-console)[Webinar On demand
-
-### Claude for Work: Unlocking the power of Claude with research and the Google Workspace integration
-
-Join us for an exclusive look at Claude’s newest capabilities: Research and Google Workspace integration. In this session,…
-
-Claude apps](https://claude.com/resources/webinars/claude-for-work-research-google-integration)
+### Get to production faster with the upgraded Anthropic Console](https://claude.com/resources/articles/upgraded-anthropic-console)
 
 [View more](https://claude.com/resources/product-updates?page=16)[View previous](https://claude.com/resources/product-updates?page=14)

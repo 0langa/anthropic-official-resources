@@ -18,9 +18,9 @@ Related articles
 
 - Policy
 
-  Jan 22, 2026
+  Dec 21, 2026
 
-  [Claude's new constitution](https://www.anthropic.com/news/claude-new-constitution)
+  [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 
 [View more](https://www.anthropic.com/search?topic=claude-s-character)
 

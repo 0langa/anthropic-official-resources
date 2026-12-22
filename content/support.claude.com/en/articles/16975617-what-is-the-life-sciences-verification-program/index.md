@@ -36,7 +36,7 @@ We’ve designed these new safeguards specifically to defend against three conce
 
 Access grants apply to Claude Mythos, Claude Opus, Claude Sonnet, and Claude Haiku class for select models today, and to select future models as they launch.
 
-Claude Fable models aren't part of LSVP and keep their full biology safeguards. On Sonnet 5.5, LSVP relaxes biology safeguards only through the High-risk Use add-on.
+Claude Fable models aren't part of LSVP and keep their full biology safeguards. LSVP includes Claude Opus 5.6 and Claude Sonnet 5.6. On Sonnet 5.5, LSVP relaxes biology safeguards only through the High-risk Use add-on.
 
 ### Seats
 

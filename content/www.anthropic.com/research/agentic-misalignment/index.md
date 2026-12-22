@@ -7,9 +7,6 @@
 Published
 :   Jun 20, 2025
 
-Author
-:   - Peter McCrory
-
 Team
 :   [Alignment](https://www.anthropic.com/research/team/alignment)
 

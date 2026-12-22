@@ -14,29 +14,31 @@ Search AI agent`⌘K`
   ### The enterprise guide to securing coding agents
 
   Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
-- [Article Nov 12, 2026
-
-  ### Using Claude Opus 5.5 as your daily driver for knowledge work](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)
-- [Article Nov 13, 2026
-
-  ### Building always-on agents
-
-  Claude Platform](https://claude.com/resources/articles/building-always-on-agents)
-- [Article Sep 23, 2026
-
-  ### How to prepare for AI-driven code modernization projects
-
-  Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)
-- [Article Jun 3, 2026
-
-  ### How Anthropic enables self-service data analytics with Claude
-
-  Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)
 - [Article Dec 7, 2026
 
   ### How Anthropic's engineers turn ideas into AI agents
 
   Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+- [Article Nov 13, 2026
+
+  ### Building always-on agents
+
+  Claude Platform](https://claude.com/resources/articles/building-always-on-agents)
+- [Article Dec 18, 2026
+
+  ### Seven security projects for defenders to start now
+
+  Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+- [Article Jun 3, 2026
+
+  ### How Anthropic enables self-service data analytics with Claude
+
+  Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)
+- [Article Dec 21, 2026
+
+  ### Turn ideas into physical objects with Claude 3D Builds
+
+  Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
 By topicBy use case
 
@@ -70,7 +72,13 @@ Claude Duet is now out of research preview and available in more than 150 countr
 
 Claude Duet
 
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 17, 2026
+![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)[Article Dec 17, 2026
 
 ### Talk instead of type with Claude in more apps and languages
 
@@ -92,13 +100,7 @@ Claude apps](https://claude.com/resources/articles/explore-artifacts)[Webinar De
 
 ### Claude Rearview Roadmap Review: December 2026
 
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Webinar On demand
-
-### Meet Claude Duet: Your Proactive Agent for Work
-
-Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
-
-Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
 
 ## Best practices
 
@@ -106,17 +108,23 @@ Proven workflows and practical guides to help your team get more out of Claude, 
 
 [See more](https://claude.com/resources/best-practices)
 
-![Animation in two parts. Before: a Claude Code session where a person approves every edit and command. After: several sessions run in the cloud and verify their own work while a person reviews the finished ones.](https://assets.claude.com/1a211218dba8a2c3453442c98fc3f70ac95c8574.gif)
+![Animated diagram of work flowing through the six SDLC stages. Code is written in minutes at Build, then waits for days at Deploy, held up by review queues, change boards, and release windows.](https://assets.claude.com/e06aa338c47e34675821feb136bfa08c9494c038.gif)
 
 Article
 
-### Rethinking Claude Code best practices
+### The path to an AI-native SDLC: where and how to start
 
-Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
 
-[Learn more (opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+[Learn more](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
 
-[Webinar Upcoming | Jan 27, 2027
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Webinar Upcoming | Jan 27, 2027
 
 ### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
@@ -126,13 +134,7 @@ Cyber incidents are on the rise, and defenders need to move faster than ever.](h
 
 You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)[Webinar Upcoming | Dec 22, 2026
-
-### Scheduled tasks: hand Claude the work you repeat every week
-
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
 Recurring webinars
 
@@ -142,17 +144,19 @@ Recurring webinars
 - [Building your first workflow with Cowork Webinar](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
 - [Claude Code: Foundations Webinar](https://claude.com/resources/webinars/claude-code-foundations-series)
 
-[Webinar Upcoming | Dec 18, 2026
+[Webinar Upcoming | Dec 22, 2026
+
+### Scheduled tasks: hand Claude the work you repeat every week
+
+A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
+
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Webinar Dec 18, 2026
 
 ### Connectors: put Claude to work in the tools you use every day
 
 A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
 
-Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Article Dec 17, 2026
-
-### How to evaluate new models: four best practices from six teams
-
-Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)
+Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)
 
 ## Perspectives
 
@@ -168,25 +172,25 @@ Video
 
 Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
 
-[Video 9 min watch
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)[Video 9 min watch
 
 ### How AI is being used in medical research
 
 At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
 
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)[Article Nov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
+(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
 ## Insights
 
@@ -238,7 +242,11 @@ The latest on how enterprises and partners are adopting and building with Claude
 
 [Article Dec 14, 2026
 
-### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 17, 2026
+### Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Dec 17, 2026
 
 ### How T-Mobile uses Claude to reimagine the customer experience
 
@@ -250,19 +258,23 @@ Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)[Art
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Dec 2, 2026
-
-### New ways to build with Claude on AWS
-
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
-
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
 
 ## Coding
 
 Writing, reviewing, and shipping software with Claude.
 
 [See more](https://claude.com/resources/coding)
+
+![Animation: before, a person approves every Claude Code edit; after, cloud sessions verify their own work.](https://assets.claude.com/1a211218dba8a2c3453442c98fc3f70ac95c8574.gif)
+
+Article
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+[Learn more (opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 [Webinar On demand
 
@@ -284,17 +296,15 @@ The prerequisites and three steps for getting started: agree on targets, find yo
 
 Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
 
-### Rethinking Claude Code best practices
+### How the Claude Code team uses Artifacts
 
-Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Webinar On demand
 
-Claude Code
+### Claude Code: Foundations
 
-(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Webinar On demand
+New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
 
-### Best Practices for Government: IT Modernization with Claude
-
-Hear directly from a government technology leader on modernizing a legacy system with Claude, what they learned, and how peers can do it securely.](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)
+Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
 
 ## Knowledge work
 
@@ -302,7 +312,23 @@ Research, analysis, documents, and meetings with Claude.
 
 [See more](https://claude.com/resources/knowledge-work)
 
+![Claude Duet: Work has a new rhythm](https://i.ytimg.com/vi/EGV79NQS7O0/maxresdefault.jpg)
+
+Article
+
+### Work has a new rhythm with Claude Duet
+
+Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
+
+[Learn more](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+
 [Webinar On demand
+
+### Virtual Claude Workshop
+
+This Claude Workshop, presented with Tenex, is a 1.5 hour product experience for business leaders who live in documents,…
+
+Claude apps](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Webinar On demand
 
 ### Meet Claude Duet: Your Proactive Agent for Work
 
@@ -314,21 +340,17 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Article Dec
 
 Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Webinar On demand
+
+### Building your first workflow with Cowork
+
+Join Anthropic's Customer Success Team for a step-by-step guide to launching your first workflow with Cowork. Ideal for brand…
+
+Claude Cowork](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Article Dec 16, 2026
 
 ### Advancing Claude for Microsoft 365
 
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 14, 2026
-
-### Introducing a model router for Claude Enterprise
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 14, 2026
-
-### Make your own phone widgets with Claude
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.
-
-Claude apps](https://claude.com/resources/articles/make-widgets)
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
 
 ## Agents
 
@@ -336,17 +358,25 @@ Designing, building, and running AI agents with Claude.
 
 [See more](https://claude.com/resources/agents)
 
-[Webinar Upcoming | Jan 20, 2027
+![Diagram of the agent build stack: test cases, evaluation harness, agent runtime, MCP gateway, and expert feedback loop.](https://assets.claude.com/2aa97297d13102549d1a88de603a8097492c24d0.png?w=2400&q=75&fm=webp&fit=max)
 
-### How Anthropic secures its agents
-
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Article Dec 14, 2026
+Article
 
 ### Don't let infrastructure slow down your agent build
 
 Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
 
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)[Webinar Dec 9, 2026
+[Learn more](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
+
+[Webinar Upcoming | Jan 20, 2027
+
+### How Anthropic secures its agents
+
+Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Article Dec 9, 2026
 
@@ -368,7 +398,13 @@ Finding vulnerabilities and defending systems with Claude.
 
 [See more](https://claude.com/resources/cybersecurity)
 
-[Webinar Upcoming | Jan 27, 2027
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Webinar Upcoming | Jan 27, 2027
 
 ### Best Practices for Government: Cyber Defense and Incident Response with Claude
 
@@ -390,13 +426,7 @@ We show how honeytokens, combined with inference hooks, can detect and stop agen
 
 Claude Enterprise
 
-(opens in new tab)](https://www.anthropic.com/research/honeytokens)[Article Nov 30, 2026
-
-### Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
-Claude Platform](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+(opens in new tab)](https://www.anthropic.com/research/honeytokens)
 
 ## Cost and ROI
 
@@ -442,6 +472,14 @@ Exploring, analyzing, and visualizing data with Claude.
 
 [See more](https://claude.com/resources/data-and-analytics)
 
+![Diagram: the warehouse says what moved, the knowledge index says why, and Claude Tag joins them in one answer.](https://assets.claude.com/1b2aadbb6df491cab7467bbd713292a80298f7ec.png?w=2400&q=75&fm=webp&fit=max)
+
+Article
+
+### Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
+
+[Learn more](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)
+
 [Article Nov 10, 2026
 
 ### Introducing Claude Whiteboards, Claude Sheets, and Claude Data
@@ -454,11 +492,7 @@ Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)[Arti
 
 Claude Dashboards and Claude Motion are now in beta. Docs, Slides, and Design are out of beta and on every Claude plan, including Free.
 
-Claude apps 3 more: Claude Design, Claude Cowork, and Claude CodeClaude DesignClaude CoworkClaude Code](https://claude.com/resources/articles/dashboards-and-motion)[Article Aug 13, 2026
-
-### Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
-
-Claude Tag](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)[Webinar On demand
+Claude apps 3 more: Claude Design, Claude Cowork, and Claude CodeClaude DesignClaude CoworkClaude Code](https://claude.com/resources/articles/dashboards-and-motion)[Webinar On demand
 
 ### Claude Code for Data Engineering
 
@@ -474,7 +508,11 @@ Two members of Anthropic's marketing team, Ian Chan and Annabel Custer, will sho
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)[Article Jun 3, 2026
+
+### How Anthropic enables self-service data analytics with Claude
+
+Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)
 
 ## Financial services
 
@@ -482,17 +520,27 @@ How banks, investors, and advisors work with Claude.
 
 [See more](https://claude.com/resources/financial-services)
 
-[Webinar Dec 9, 2026
+![Claude for financial advisors](https://i.ytimg.com/vi/oMpb-u6HZBQ/maxresdefault.jpg)
+
+Article
+
+### Claude for Financial Advisors
+
+Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.
+
+[Learn more](https://claude.com/resources/articles/claude-for-financial-advisors)
+
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
 
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Article Oct 27, 2026
-
-### Claude for Financial Advisors
-
-Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.](https://claude.com/resources/articles/claude-for-financial-advisors)[Webinar On demand
+Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)[Webinar On demand
 
 ### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered
 
@@ -516,13 +564,17 @@ Selling, marketing, and growing revenue with Claude.
 
 [See more](https://claude.com/resources/sales-and-gtm)
 
-[Article Dec 15, 2026
+![Salesforce in Claude](https://i.ytimg.com/vi/t6z0Ea0GwSk/maxresdefault.jpg)
+
+Article
 
 ### Bringing Salesforce into Claude
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
 
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)[Article Oct 16, 2026
+[Learn more](https://claude.com/resources/articles/salesforce-in-claude)
+
+[Article Oct 16, 2026
 
 ### How an Anthropic BDR in Japan runs his day with Claude Managed Agents
 
@@ -546,7 +598,15 @@ Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-reven
 
 Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.
 
-Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)
+Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)[Webinar On demand
+
+### Claude for Business Development Representatives
+
+See the Claude Cowork workflows Anthropic's business development team runs every week. John Albert and Taylre Duarte will walk…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/effc10d6-6e7b-43d8-8d3d-a275599cd06f)
 
 ## Security and compliance
 
@@ -554,11 +614,29 @@ Governing Claude, protecting data, and meeting compliance needs.
 
 [See more](https://claude.com/resources/security-and-compliance)
 
+![Animated diagram of a request passing external checks, a model in a bounded environment, and checks on the way out.](https://assets.claude.com/81ca1073236829b885ca6f2ae029e643beaba415.gif)
+
+Article
+
+### The enterprise guide to securing coding agents
+
+How security and technical leaders can understand and bound risk as they scale Claude Code
+
+[Learn more](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
+
 [Webinar Upcoming | Jan 20, 2027
 
 ### How Anthropic secures its agents
 
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Article Dec 17, 2026
+Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Webinar On demand
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 17, 2026
 
 ### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
@@ -566,21 +644,23 @@ Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention
 
 ### Introducing a model router for Claude Enterprise
 
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)[Article Dec 9, 2026
-
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 8, 2026
-
-### Workload Authorization Grant: an open standard for secure agent access
-
-Claude Managed Agents 1 more: Claude TagClaude Tag](https://claude.com/resources/articles/workload-authorization-grant)
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/auto-model-router)
 
 ## Startups
 
 Building and growing a startup with Claude.
 
 [See more](https://claude.com/resources/startups)
+
+![The Claude founders playbook](https://i.ytimg.com/vi/K2IxihMHFZ8/maxresdefault.jpg)
+
+Article
+
+### The founder's playbook: Building an AI-native startup
+
+We share how founders are using AI at every stage of the startup journey, with practical exercises, frameworks, and prompts for using Claude.
+
+[Learn more](https://claude.com/resources/articles/the-founders-playbook)
 
 [Article Nov 13, 2026
 
@@ -616,6 +696,16 @@ Running and growing a small business with Claude.
 
 [See more](https://claude.com/resources/small-business)
 
+![Claude for Small Business: Baton Rouge workshop](https://i.ytimg.com/vi/HFzLvJbsUD8/maxresdefault.jpg)
+
+Article
+
+### What 1,000 small business owners taught us about AI
+
+Lina Ochman, Head of U.S. SMB at Anthropic, shares what she learned during our Claude SMB Tour, and what’s next for the program.
+
+[Learn more](https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai)
+
 [Article Dec 8, 2026
 
 ### Bringing QuickBooks Financial Platform into Claude
@@ -628,13 +718,7 @@ Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Artic
 
 We’re releasing new Claude for Small Business workflows and integrations to help owners run and grow their business. We're also kicking off the next leg of our Claude SMB tour, with free partner webinars and community-run workshops.
 
-Claude for Small Business](https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs)[Article Sep 10, 2026
-
-### What 1,000 small business owners taught us about AI
-
-Lina Ochman, Head of U.S. SMB at Anthropic, shares what she learned during our Claude SMB Tour, and what’s next for the program.
-
-Claude for Small Business](https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai)
+Claude for Small Business](https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs)
 
 ## Healthcare & life sciences
 
@@ -642,19 +726,23 @@ How care teams, researchers, and life sciences companies work with Claude.
 
 [See more](https://claude.com/resources/healthcare-and-life-sciences)
 
+![Diagram of Gwen, Curative’s deal agent on Claude Opus: what it reads, the actions it takes, and who checks its work.](https://assets.claude.com/b72a4b872ebbed253dc2492d8d0db2c4664b6b2f.png?w=2400&q=75&fm=webp&fit=max)
+
+Article
+
+### How Curative is building a national provider network with agents on Claude
+
+Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
+
+[Learn more](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)
+
 [Article Dec 15, 2026
 
 ### Making Claude Science easier to use and share
 
 Researchers can now use Claude Science alongside their other projects and tools in Claude.
 
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Nov 10, 2026
-
-### How Curative is building a national provider network with agents on Claude
-
-Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
-
-Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article Sep 14, 2026
+Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Sep 14, 2026
 
 ### How healthcare organizations use Claude Tag
 
@@ -674,7 +762,15 @@ Claude Science
 
 The methodology that onboards new developers to MacCoss Lab's 700,000-line codebase works on Claude Code, too. Here's how Brendan MacLean, a Claude Developer Ambassador whose lab is part of our Claude for Open Source program, did it.
 
-Claude Code](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development)
+Claude Code](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development)[Webinar On demand
+
+### Claude Code for Healthcare: How Physicians Build with AI
+
+Healthcare workers are using Claude Code to build tools for patient care. See what they've made, and get your questions answered…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ee5e1e18-1ace-4c7f-a20f-c4a69bb7247f)
 
 ## Law
 
@@ -682,17 +778,21 @@ How law firms and in-house legal teams work with Claude.
 
 [See more](https://claude.com/resources/law)
 
-[Webinar On demand
+![Advancing Claude for Legal](https://i.ytimg.com/vi/o6h3IpqzQGc/maxresdefault.jpg)
 
-### How legal teams can get started with Claude
-
-See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Article Oct 28, 2026
+Article
 
 ### Introducing artifacts for legal work
 
 Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.
 
-Claude Enterprise](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)[Article Aug 17, 2026
+[Learn more](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)
+
+[Webinar On demand
+
+### How legal teams can get started with Claude
+
+See how ready-to-use artifacts get your team started quickly, and how Claude works in Word and Outlook.](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Article Aug 17, 2026
 
 ### How ABC Legal turned every employee into a builder with Claude Managed Agents
 
@@ -713,7 +813,13 @@ Over the last few months, in-house legal teams and firms have put Claude Cowork 
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a3112c1-9653-4d0c-96cd-04a27879708a)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a3112c1-9653-4d0c-96cd-04a27879708a)[Article May 15, 2026
+
+### Deploying Claude across the legal industry
+
+We share how legal professionals are using Claude to accelerate their most tedious workflows, covering when to use what product, new connectors, practice-area plugins, and a three-phase adoption roadmap.
+
+Claude Cowork](https://claude.com/resources/articles/deploying-claude-across-the-legal-industry)
 
 ## Government
 
@@ -755,6 +861,16 @@ How retailers and consumer brands work with Claude.
 
 [See more](https://claude.com/resources/retail-and-consumer-goods)
 
+![The commerce blueprint’s shopping agent answering a gift request with three product cards beside a cart.](https://assets.claude.com/6cedf267a2a6e031979d330ff1c684963c1ce249.png?w=2400&q=75&fm=webp&fit=max)
+
+Article
+
+### Building commerce agents with Claude
+
+Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
+
+[Learn more](https://claude.com/resources/articles/claude-for-commerce-agents)
+
 [Webinar Dec 3, 2026
 
 ### Engineers, agents, and Black Friday: what Shopify learned at peak
@@ -775,23 +891,33 @@ Claude Platform
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47093b0c-19ae-4e10-855d-e549d6c88763)[Article Sep 2, 2026
 
-### Building commerce agents with Claude
-
-Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
-
-Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)[Article Sep 2, 2026
-
 ### A guide to the anatomy of effective commerce agents
 
 The architecture, latency & cost techniques, and eval practices for agents that make it easier to buy and sell online.
 
-Claude Platform](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents)
+Claude Platform](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents)[Article Jan 28, 2026
+
+### How leading retailers are turning AI pilots into enterprise-wide transformation
+
+Most enterprise AI initiatives start strong and stall fast. Our new guide documents what the organizations pulling ahead are doing differently.
+
+Claude Enterprise](https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation)
 
 ## Nonprofit
 
 How nonprofits work with Claude.
 
 [See more](https://claude.com/resources/nonprofit)
+
+![Claude for Nonprofits](https://i.ytimg.com/vi/8o7D8YbU9Rc/maxresdefault.jpg)
+
+Article
+
+### Expanding Claude for Nonprofits
+
+Our new Claude for Nonprofits plugin brings new skills to every verified nonprofit organization, taking on the operational work that stretches small teams across fundraising, marketing, and hiring.
+
+[Learn more](https://claude.com/resources/articles/expanding-claude-for-nonprofits)
 
 [Webinar On demand
 
@@ -809,11 +935,7 @@ For the admin in charge of your nonprofit's Claude settings: the data answers in
 
 Claude for Nonprofits 1 more: Claude EnterpriseClaude Enterprise
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)[Article Oct 26, 2026
-
-### Expanding Claude for Nonprofits
-
-Our new Claude for Nonprofits plugin brings new skills to every verified nonprofit organization, taking on the operational work that stretches small teams across fundraising, marketing, and hiring.](https://claude.com/resources/articles/expanding-claude-for-nonprofits)[Webinar On demand
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bd340adc-6643-4cce-97b0-f72a956d1e7f)[Webinar On demand
 
 ### Claude Corps Cohort 2: How to Become a Host Organization
 
@@ -827,7 +949,15 @@ A working session for the person who administers Claude at your nonprofit, wheth
 
 Claude for Nonprofits
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/085e21f7-e307-48b7-80ae-1161b00e8960)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/085e21f7-e307-48b7-80ae-1161b00e8960)[Webinar On demand
+
+### Cowork for Nonprofits
+
+Cowork is Claude you can hand off work to, not just chat with: you describe what you need, point it at the source material, and…
+
+Claude for Nonprofits 1 more: Claude CoworkClaude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)
 
 ## Education
 
@@ -835,13 +965,17 @@ How schools, teachers, and students work with Claude.
 
 [See more](https://claude.com/resources/education)
 
-[Article Aug 28, 2026
+![Plan smarter with Claude for Teachers](https://i.ytimg.com/vi/V-OOEC5RNaQ/maxresdefault.jpg)
+
+Article
 
 ### Claude for Teachers, now available for U.S. K-12 schools and districts
 
 Starting today, Claude for Teachers is available for U.S. K-12 schools and districts as a free Enterprise offering. This includes premium Claude capabilities like teaching skills grounded in learning science and a direct connection to academic standards in all 50 states. Claude for Teachers is free for qualifying organizations through July 30, 2028.
 
-Claude apps](https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts)[Article Aug 20, 2026
+[Learn more](https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts)
+
+[Article Aug 20, 2026
 
 ### Anthropic’s approach to teaching and learning AI
 

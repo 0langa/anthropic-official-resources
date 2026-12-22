@@ -10,7 +10,7 @@ Sellers can now research companies, prep for calls, review pipeline, and draft C
 
 Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
 
-Embedded media: https://www.youtube-nocookie.com/embed/t6z0Ea0GwSk?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
+Embedded media: https://assets.claude.com/42c40003c2f9f8532f439e58f94d7918bcee56af.mp4
 
 Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
 
@@ -57,7 +57,17 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Dec 17, 2026
 
 ### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
@@ -79,17 +89,7 @@ Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article
 
 Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
-
-### Advancing Claude for Microsoft 365
-
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
-
-### Making Claude Science easier to use and share
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
 
 View more
 

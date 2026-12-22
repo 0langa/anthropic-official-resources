@@ -1,0 +1,7 @@
+import{n as e,r as t}from"../../../react-dijh7vs2.js";var n=t();function r(t){let r={h2:"h2",p:"p",...e(),...t.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:"An MCP server can connect Claude to any API you have access to. Claude can then use that API in chat, in Claude Code, and in apps you build with the Claude API. MCP (Model Context Protocol) is an open-source standard, so any AI assistant or code editor that supports MCP can use your MCP server too."}),`
+`,(0,n.jsx)(r.p,{children:"This course shows you how to build an MCP server for an existing API, such as one your team built. After you finish the course, you'll know how to write MCP tools, test them, and host your MCP server so that other people can use it."}),`
+`,(0,n.jsx)(r.p,{children:"The lessons show how a fictional company builds an MCP server so that its staff can book meeting rooms by asking Claude. There's nothing to download or run."}),`
+`,(0,n.jsx)(r.h2,{id:"prerequisites",children:"Prerequisites"}),`
+`,(0,n.jsx)(r.p,{children:"You should be able to read Python, and you should have called an HTTP API before."}),`
+`,(0,n.jsx)(r.h2,{id:"who-this-course-is-for",children:"Who this course is for"}),`
+`,(0,n.jsx)(r.p,{children:"This course is for developers who want to connect Claude to an API."})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}export{i as default};

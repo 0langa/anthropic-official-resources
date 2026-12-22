@@ -322,7 +322,7 @@ Cloud sessions support [built-in commands](/docs/en/commands) that produce text 
 
 * **`/model`, `/effort`, `/color`, and `/rename`**: pass the value as an argument, for example `/model sonnet`, instead of opening the terminal picker or slider. The argument forms follow each command's [availability notes](/docs/en/commands#all-commands).
 * **`/fast`**: toggles [fast mode](/docs/en/fast-mode#use-fast-mode-in-cloud-sessions) for the session when fast mode is [available on your account](/docs/en/fast-mode#requirements). Requires Claude Code v2.1.271 or later in the session's environment.
-* **`/config`**: in your browser at claude.ai/code, opens **Settings > Code** instead of setting a value. To change a setting for a cloud session, set an [environment variable](/docs/en/cloud-environments#set-environment-variables) on the environment. In a session with one repository outside a [project](/docs/en/claude-projects)'s threads, commit the key to that repository's `.claude/settings.json` instead. [Settings in cloud sessions](/docs/en/settings#settings-in-cloud-sessions) lists what each session reads.
+* **`/config`**: in your browser at claude.ai/code, opens **Settings > Code**. To change a setting for a cloud session, set an [environment variable](/docs/en/cloud-environments#set-environment-variables) on the environment. In a [session that reads your repository's `.claude/settings.json`](/docs/en/settings#settings-in-cloud-sessions), you can instead commit the key to that file.
 
 For context management in a cloud session outside a [project's threads](/docs/en/claude-projects#choose-models-and-let-claude-manage-context):
 
@@ -353,7 +353,9 @@ Select **Add** on a plugin to turn it on for your claude.ai account, where it st
 
 #### Turn off plugin suggestions
 
-To stop Claude from suggesting plugins, deny the `SearchPlugins` and `SuggestPluginInstall` tools with [permission rules](/docs/en/permissions#manage-permissions). In a session with one repository outside a [project](/docs/en/claude-projects), commit the rules to that repository's `.claude/settings.json`, listing both tool names under `permissions.deny`:
+To stop Claude from suggesting plugins, deny the `SearchPlugins` and `SuggestPluginInstall` tools with [permission rules](/docs/en/permissions#manage-permissions).
+
+In a [session that reads your repository's `.claude/settings.json`](/docs/en/settings#settings-in-cloud-sessions), commit the rules to that file, listing both tool names under `permissions.deny`:
 
 ```json theme={null}
 {
@@ -428,6 +430,26 @@ Claude may reply to review comment threads on GitHub as part of resolving them. 
 >
 > If your repository uses comment-triggered automation such as Atlantis, Terraform Cloud, or custom GitHub Actions that run on `issue_comment` events, be aware that Claude can reply on your behalf, which can trigger those workflows. Review your repository's automation before enabling auto-fix, and consider disabling auto-fix for repositories where a PR comment can deploy infrastructure or run privileged operations.
 
+## Find high-value work with `/big-bets`
+
+To find the work that could make or save you the most money, run `/big-bets` at the Claude Code prompt or in a [new cloud session](https://claude.ai/code?q=/big-bets). The command starts a cloud session in [auto mode](/docs/en/permission-modes#eliminate-prompts-with-auto-mode) whichever permission mode you're in, so auto mode must be available to you.
+
+`/big-bets` is in public beta on [some plans](/docs/en/feature-availability#availability-by-subscription-plan). It's rolling out gradually, starting with Max, Ultra, and Team, so check whether your `/` menu lists it. It's unavailable in organizations with the [HIPAA configuration](/docs/en/hipaa-setup#what-developers-see-in-cloud-sessions).
+
+To focus the search, add an area or idea:
+
+```text theme={null}
+/big-bets cut our cloud bill
+```
+
+The dialog that opens tells you if the run uploads your repository. After you confirm the run, Claude works in a cloud session for about an hour and publishes the results as an [artifact](/docs/en/artifacts). Claude might use your [connectors](/docs/en/mcp#how-connectors-reach-claude-code). An Enterprise [retention policy](/docs/en/artifacts#set-a-retention-policy) can delete the artifact. The policy [generally doesn't apply](https://support.claude.com/en/articles/10440198-custom-data-retention-controls-for-enterprise-plans) to the cloud session.
+
+Where `/big-bets` is available on Team and Enterprise, an [Owner](/docs/en/server-managed-settings#access-control) turns it on or off with the **Big bets** toggle at [**Organization settings > Claude Code**](https://claude.ai/admin-settings/claude-code). The toggle is off by default on Enterprise. If [custom roles](https://support.claude.com/en/articles/13930452) govern your access, you also need a role with the **Big bets** permission.
+
+> [!NOTE]
+>
+> While the [**Allow self-hosted environments** setting](/docs/en/self-hosted-environments#availability-and-limitations) is on for your organization, a run that needs to upload your repository stops with `Your organization doesn’t allow this upload`. To avoid the upload, push the repository to github.com and install the [Claude GitHub App](#github-authentication-options) on it.
+
 ## Security and isolation
 
 By default, a cloud session runs its shell commands and file edits in an isolated, Anthropic-managed VM. Sessions your organization routes to a [self-hosted environment](/docs/en/self-hosted-environments) run on your own infrastructure instead, where isolation and network egress are your deployment's responsibility.
@@ -501,15 +523,16 @@ These errors come from running `claude` with [`--cloud <session-id>`](#send-foll
 
 ### Environment expired
 
-Cloud sessions stop after a period of inactivity and the session's VM is reclaimed. A session counts as inactive while it waits for you to approve an [MCP connector](/docs/en/cloud-environments#network-access) tool call or to sign in to an MCP server, and it can expire during that wait.
+In an Anthropic-hosted environment, a session's VM [pauses](/docs/en/cloud-environments#time-limits) after a period of inactivity and can later be reclaimed. A session counts as inactive while it waits for you to approve an [MCP connector](/docs/en/cloud-environments#network-access) tool call or to sign in to an MCP server. The session can expire during that wait.
 
-Reopen the session from [claude.ai/code](https://claude.ai/code) to provision a fresh VM:
+If the VM was reclaimed, reopen the session from [claude.ai/code](https://claude.ai/code) to provision a fresh VM:
 
 * **Restored**: your conversation history, and tracking of [MCP tasks](/docs/en/mcp#mcp-task-results-in-the-cloud) still running on a connector
-* **Not restored**: other background work that was still running or pending when the VM was reclaimed, including:
+* **Not restored**: other background work that was still running or pending, and files that were only on the reclaimed VM, including:
   * **Shell commands**: Claude Code tells Claude which commands stopped. Ask Claude to rerun the ones you still need.
   * **Subagents**: Claude Code tells Claude which subagents stopped, and which of those can be [resumed](/docs/en/sub-agents#resume-subagents) instead of started over. Ask Claude to continue their work.
   * **Session-scoped scheduled tasks**: Ask Claude to [schedule the tasks](/docs/en/scheduled-tasks) again, or rerun your earlier `/loop` command.
+  * **Unpushed commits and file edits**: Before you leave a session that [can push to a repository](#limitations), ask Claude to commit and push work you want to keep.
 
 ## Limitations
 

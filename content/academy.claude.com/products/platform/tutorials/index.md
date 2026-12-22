@@ -2,7 +2,15 @@
 
 
 
-7 tutorials
+8 tutorials
+
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)
+
+## Add examples to a prompt
+
+Put a few examples in your prompt to show Claude the format and tone you want.
+
+·7 min](https://academy.claude.com/tutorials/add-examples-to-a-prompt)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
 

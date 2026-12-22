@@ -21,7 +21,11 @@ Sign in with the same claude.ai account you use for Claude Code, and the same or
 
 **3. Open the Code tab**
 
-Tap **Code** in the app's navigation to reach your sessions, or open [claude.ai/code/new](https://claude.ai/code/new) on your phone to start a new Code session in the app. If you don't see the Code tab, your plan or organization may not include these features; see [availability by subscription plan](/docs/en/feature-availability#availability-by-subscription-plan).
+Tap **Code** in the app's navigation to reach your sessions, or open [claude.ai/code/new](https://claude.ai/code/new) on your phone to start a new Code session in the app. If the tabs show only icons, Code is the square with `< >` inside.
+
+If you don't see the Code tab, your plan or organization may not include these features; see [availability by subscription plan](/docs/en/feature-availability#availability-by-subscription-plan).
+
+If you see **Not available in this app** or **Not available in a mobile browser**, ask an [Owner](/docs/en/server-managed-settings#access-control) whether your organization [restricts access to the Claude mobile apps](https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps).
 
 ## Work from your phone
 
@@ -33,15 +37,15 @@ From the app you can start cloud sessions, open a project, or drive a Claude Cod
 | [Projects](/docs/en/claude-projects) | A conversation where Claude coordinates parallel threads of work and reports back | You have a stream of related work rather than one task and want to see which threads finished or need you. |
 | [Remote Control](/docs/en/remote-control) | A Claude Code session running on your computer | The work needs your local filesystem, tools, or MCP servers. |
 
-If your computer will be off, use cloud sessions or a project, which run in the cloud and continue with your laptop closed. Remote Control needs your machine on with Claude Code or the Desktop app running. If your machine sleeps during a Remote Control session, Claude Code reconnects when the machine comes back online.
+If your computer will be off, use cloud sessions or a project. Remote Control needs your machine on with Claude Code or the Desktop app running.
 
 For more options, see [work when you are away from your terminal](/docs/en/platforms#work-when-you-are-away-from-your-terminal).
 
 ### Start and monitor cloud sessions
 
-Cloud sessions run tasks on cloud infrastructure, Anthropic-managed by default, so a session continues after you put your phone away. With [GitHub connected](/docs/en/web-quickstart#connect-github), select a repository and branch from the Code tab, then describe the task and submit it. A cloud session you start on your laptop is ready to review from your phone, and one you start from your phone is waiting when you're back at your desk.
+To start a cloud session with [GitHub connected](/docs/en/web-quickstart#connect-github), select a repository and branch from the Code tab, then describe the task and submit it.
 
-Open a session in the app to check progress, answer Claude's questions, or steer it in a new direction. You can also tell Claude to [watch a pull request](/docs/en/claude-code-on-the-web#auto-fix-pull-requests) and fix CI failures or review comments as they arrive. To connect GitHub and set up your environment, follow the [cloud quickstart](/docs/en/web-quickstart), and see [Use Claude Code in the cloud](/docs/en/claude-code-on-the-web) for everything cloud sessions can do.
+Open a session in the app to check progress, answer Claude's questions, or steer it in a new direction. You can also tell Claude to [watch a pull request](/docs/en/claude-code-on-the-web#auto-fix-pull-requests) and fix CI failures or review comments as they arrive. To start a [voice call](/docs/en/desktop#talk-to-claude-in-a-voice-call), tap the voice button next to the microphone if you see it in the empty message box.
 
 ### Continue a local session with Remote Control
 

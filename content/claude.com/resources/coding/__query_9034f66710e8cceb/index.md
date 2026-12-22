@@ -10,22 +10,6 @@ Writing, reviewing, and shipping software with Claude.
 
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
-
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
-
-[Webinar Upcoming | Multiple dates
-
-### Claude Code: Advanced
-
-You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-workshop-advanced)
-
-[Webinar Upcoming | Multiple dates
-
 ### Virtual Claude Code Workshop
 
 This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
@@ -48,15 +32,29 @@ From launching new wireless experiences to tackling complex engineering challeng
 
 Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
+[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+
+[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)
+
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
+### Virtual Claude Code Workshop
 
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
+This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
 
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
+Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
 
-Featured resource 1 of 5: Claude Code: Foundations
+Featured resource 1 of 5: Virtual Claude Code Workshop
 
 Advanced filters
 

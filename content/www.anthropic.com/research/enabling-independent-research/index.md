@@ -24,11 +24,9 @@ Topics
 
 Related articles
 
-- Societal Impacts
+- Dec 21, 2026
 
-  Sep 29, 2026
-
-  [What do you want from AI?](https://www.anthropic.com/research/your-thoughts-on-ai)
+  [How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research)
 
 [View more](https://www.anthropic.com/search?topic=how-people-use-ai)
 

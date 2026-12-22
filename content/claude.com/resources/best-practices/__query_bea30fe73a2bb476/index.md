@@ -58,9 +58,13 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 255 resources
 
 [Article Jul 17, 2026
+
+### Zero risk isn't the job: a CISO's guide to agentic AI
+
+Anthropic's Deputy CISO, Jason Clinton, shares his team's lessons learned adopting agentic AI, and the risk assessment framework they've developed for building and deploying agents securely.](https://claude.com/resources/articles/ciso-guide-to-agentic-ai)[Article Jul 17, 2026
 
 ### Working at the frontier: How Cursor knew Claude Fable 5 was ready for the hardest 1% of problems
 
@@ -132,14 +136,6 @@ Cowork is Claude you can hand off work to, not just chat with: you describe what
 
 Claude for Nonprofits 1 more: Claude CoworkClaude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)[Webinar On demand
-
-### How Anthropic works with Claude Tag in Slack
-
-Anthropic has run on @Claude in Slack for the past year. It now opens roughly 65% of our pull requests and sits in channels…
-
-Claude Tag
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/529a2144-e333-47a2-8a9e-d10693853ba6)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)
 
 [View more](https://claude.com/resources/best-practices?page=11)[View previous](https://claude.com/resources/best-practices?page=9)

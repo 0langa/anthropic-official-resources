@@ -44,15 +44,15 @@ These steps apply to Claude for iOS, listed on the App Store as Claude by Anthro
 
 4. If deleting, tap "Delete" again in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599501318/75c28edc693efbe8befd21e4da64/d18a921a-df4b-4788-833c-12c966a32527?expires=1797746400&amp;signature=b94381733e23e68ef9b25d2368fb00661d4d69e74bdb6c8d1c8038858657cc14&amp;req=diUuH8x%2BnIJeUfMW3nq%2Bgcnum%2FlTDHm%2BoRWqhleo9aD3Uan8AZL0r%2B5PFlu0%0AE%2F3Fb5Pib1c9Q8JGX320mxhAk3w%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599501318/75c28edc693efbe8befd21e4da64/d18a921a-df4b-4788-833c-12c966a32527?expires=1797945300&amp;signature=49f945d60fd832e92fecd9443c1a3ce0094c44cea6ddc5096b99769d7dfe1139&amp;req=diUuH8x%2BnIJeUfMW1HO4zSc12KlTjGWo1DBI29QsIlE1ys65iWF4m0%2FitEiN%0AHZjQ%2FV6ioyk4yg76zI8%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493852/2e58b92d18f307bb79ae30650f26/1bbe52f3-202b-4d5d-9f9a-eeda4d6952c3?expires=1797746400&amp;signature=46f1f5b2dbd558c4c869b5e07ae8f6da08fd4bbfa07eaece716656fa3aaab8df&amp;req=diUuH813nolaW%2FMW3nq%2BgSNa%2FzQr2VuRT7beWkerT3FOitUxXAAJOv497jU1%0A6k4t5xyAy0fIdekq4tSjoUzqt74%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493852/2e58b92d18f307bb79ae30650f26/1bbe52f3-202b-4d5d-9f9a-eeda4d6952c3?expires=1797945300&amp;signature=389a97188fd7cbbb464567b2bee2f66926b949cf497fc909e2f181a43fc06176&amp;req=diUuH813nolaW%2FMW1HO4zTjXM%2BCFKsXmj7blKEDtUI3x5ZE85xFlo5Ny9sbp%0Ai%2FoUdPLenMRakzrp8wE%3D%0A)
 
 You can also delete the conversation you have open: tap the "⋯" button in the top right corner, tap "Delete," then confirm.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493848/997184c386d0e6fb0bd2d7c1f2b6/5d2bc394-25fc-4814-8c2a-2f54d004f83f?expires=1797746400&amp;signature=3f2e7b2b6abe16e62487d6b6959f63b430a9e4dad3f1d53fbbfc6c2fbb467f05&amp;req=diUuH813nolbUfMW3nq%2BgbvcA5qjtWTwQ7gbzV4hhFd17F2IGrD6fg69T4%2Bl%0A1rn%2BprydIWZGyRE%2BlsX51NmH0Sg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493848/997184c386d0e6fb0bd2d7c1f2b6/5d2bc394-25fc-4814-8c2a-2f54d004f83f?expires=1797945300&amp;signature=d67df73f6f0a9cf78a02e6b0adefc35f936c3e7644ded494226d594c3ea801c7&amp;req=diUuH813nolbUfMW1HO4zVCIq53Gz9lFzQl%2BKgU984yM8%2FMnzgwK%2Fih7A1dG%0AL1HwL5pfiARkWrKMm4o%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493856/799041da9fa918e90068c5ebf5bd/2e8d5cee-c45a-41d7-a14b-486e50a37f88?expires=1797746400&amp;signature=484b06441b25cd0c6c3fc91e5ec4b1d30fdea24b7799322a8ef258821b068d8c&amp;req=diUuH813nolaX%2FMW3nq%2Bgd5mh3Cuip3sHkqkmGIZWnE7asly1cK81yEpzaDk%0APndudxDJyIVrP1zyYtKtJKKC45U%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493856/799041da9fa918e90068c5ebf5bd/2e8d5cee-c45a-41d7-a14b-486e50a37f88?expires=1797945300&amp;signature=7336f200464a8221b4efdb95e3c3d01836d9f3cc78dd1a07b4e0c35fdb1d51a3&amp;req=diUuH813nolaX%2FMW1HO4zVCl4Q%2F71WBOEDIU8RT6jk2I1BQLUA2dXgVW4DgL%0AkiKYBjUXPOAVYRQ7fgQ%3D%0A)
 
 ## Delete or rename a conversation on Claude for Android
 
@@ -66,9 +66,9 @@ These steps apply to the Claude for Android, listed on Google Play as Claude by 
 
 3. If deleting, tap "Delete" again in the confirmation prompt.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493850/a64e6561222d535f2f5bd03e71f0/5de429c2-d8ed-4e8a-89e8-a13ccaa49767?expires=1797746400&amp;signature=d93e7fdf5f342ebad927affc1a2958faf37e3242b379de56dca5621fb3acccc4&amp;req=diUuH813nolaWfMW3nq%2BgSg0pZECVOMDqtbcwz%2FLdr5Vh7k3%2F2ciSAHA6ec%2F%0As7vwnaoYRghZ3YmeTSkYqt2GTYE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493850/a64e6561222d535f2f5bd03e71f0/5de429c2-d8ed-4e8a-89e8-a13ccaa49767?expires=1797945300&amp;signature=ef0d54229d4eaae62f924e7cd5c7a84d86d9702f52a871e75f19aea0cd8d1973&amp;req=diUuH813nolaWfMW1HO4zVTddtUlxlV2rqtc0YNNUtI3YanTIvZJJ81YZWAl%0ADwoqcd7K0xUs%2BYBb9us%3D%0A)
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493851/f21b39c60e88050d4b0745325f0d/0a8c0d08-dc53-4ef1-8d9f-2b995242c1f9?expires=1797746400&amp;signature=9b7f94a32e3a8a9d2691e88f20c7a3c24c53aa7cfc71e307fe3fa46794cd1b75&amp;req=diUuH813nolaWPMW3nq%2BgYwnzNiSvbptfO76TR1xIAowlUTrY9UHSbz%2F7rZv%0AUDG%2Fdit9iYAZw3xF8SEAmHo98Vo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2599493851/f21b39c60e88050d4b0745325f0d/0a8c0d08-dc53-4ef1-8d9f-2b995242c1f9?expires=1797945300&amp;signature=4b5a8f415e26c739c545c3790e76273a96eb19417ae7d0d1b9ba257f9df4ebfc&amp;req=diUuH813nolaWPMW1HO4zUYvwlICpjtf%2FjekULCQNzWMiaI0oanp%2BluI5DJy%0AWIsEbEPNSaB3XK%2FaNDg%3D%0A)
 
 **To delete multiple conversations at once:**
 

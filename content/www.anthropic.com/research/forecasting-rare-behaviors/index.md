@@ -25,9 +25,9 @@ Related articles
 
 - Alignment
 
-  Apr 2, 2024
+  Jun 20, 2025
 
-  [Many-shot jailbreaking](https://www.anthropic.com/research/many-shot-jailbreaking)
+  [Agentic misalignment: How LLMs could be insider threats](https://www.anthropic.com/research/agentic-misalignment)
 
 [View more](https://www.anthropic.com/search?topic=safety-evaluations)
 

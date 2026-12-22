@@ -2,7 +2,7 @@
 
 # Policy
 
-52
+54
 
 ARTICLES
 
@@ -14,6 +14,24 @@ Description
 
 Date
 
+- [### Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+  [What we learned from holding a new frontier model back from capabilities research for 14 days.](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [### Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)[What we learned from holding a new frontier model back from capabilities research for 14 days.](https://www.anthropic.com/news/piloting-a-speed-limit)
+- [### Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+
+  [We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.](https://www.anthropic.com/news/updating-claudes-constitution)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [### Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)[We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.](https://www.anthropic.com/news/updating-claudes-constitution)
 - [### Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
 
   [Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
@@ -210,24 +228,6 @@ Date
   Sep 4, 2025
 
   [### Anthropic Signs White House Pledge to America's Youth: Investing in AI Education](https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education)[Anthropic signs White House pledge investing in AI education for America's youth, supporting AI students and educators nationwide.](https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education)
-- [### Updating restrictions of sales to unsupported regions](https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions)
-
-  [To account for this reality and better align with our commitment to ensuring that transformative AI capabilities advance democratic interests, we are strengthening our regional restrictions.](https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions)
-
-  Sep 4, 2025
-
-  Sep 4, 2025
-
-  [### Updating restrictions of sales to unsupported regions](https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions)[To account for this reality and better align with our commitment to ensuring that transformative AI capabilities advance democratic interests, we are strengthening our regional restrictions.](https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions)
-- [### Updates to Consumer Terms and Privacy Policy](https://www.anthropic.com/news/updates-to-our-consumer-terms)
-
-  [Claude Free, Pro, and Max users can now opt in to having conversations used to improve models, with a five-year retention period for participants.](https://www.anthropic.com/news/updates-to-our-consumer-terms)
-
-  Aug 28, 2025
-
-  Aug 28, 2025
-
-  [### Updates to Consumer Terms and Privacy Policy](https://www.anthropic.com/news/updates-to-our-consumer-terms)[Claude Free, Pro, and Max users can now opt in to having conversations used to improve models, with a five-year retention period for participants.](https://www.anthropic.com/news/updates-to-our-consumer-terms)
 
 See more
 

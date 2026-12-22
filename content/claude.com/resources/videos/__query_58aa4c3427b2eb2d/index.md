@@ -18,6 +18,16 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
+
 [Video 14 min watch
 
 ### Migrating the Messages API from Python to Rust
@@ -48,14 +58,6 @@ Claude Duet
 
 (opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
 
-[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -70,9 +72,15 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 4 of 63 resources
+Showing 5 of 64 resources
 
-[Video 4 min watch
+[Video 3 min watch
+
+### Claude Fable 5: working at the frontier
+
+We asked 5 teams what’s now possible with Claude Fable 5.
+
+(opens in new tab)](https://www.youtube.com/watch?v=fQ3BuPPfovk)[Video 4 min watch
 
 ### How Squidsoup makes art installations with Claude
 
@@ -104,6 +112,6 @@ Claude Code 1 more: Claude CoworkClaude Cowork
 
 (opens in new tab)](https://www.youtube.com/watch?v=9DHZLw5653E)
 
-Showing 4 of 63 resources
+Showing 5 of 64 resources
 
 [View previous](https://claude.com/resources/videos?page=5)

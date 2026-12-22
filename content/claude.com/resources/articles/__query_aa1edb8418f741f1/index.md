@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,29 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 368 resources
 
-[Article Sep 17, 2026
+[Article Sep 22, 2026
+
+### Getting the most out of Opus 5.5 in Claude and Claude Code
+
+How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
+
+Claude Code 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)[Article Sep 17, 2026
 
 ### Projects redesigned: from folder to conversation
 
@@ -131,12 +139,6 @@ Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https
 
 Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
 
-Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)[Article Sep 2, 2026
-
-### Building commerce agents with Claude
-
-Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
-
-Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)
+Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)
 
 [View more](https://claude.com/resources/articles?page=12)[View previous](https://claude.com/resources/articles?page=10)

@@ -16,6 +16,22 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Article Dec 18, 2026
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
+
 [Video 9 min watch
 
 ### How AI is being used in medical research
@@ -32,24 +48,6 @@ Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on ado
 
 Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
 
-[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
-
-[Video 15 min watch
-
-### How Salesforce uses Claude Code
-
-Engineering leaders from Salesforce explain how they measure AI coding ROI with an "effective output" score built with Stanford researchers, and how an agent maturity curve moved engineers from simple prompts to autonomous agents across the software development life cycle.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=4ZsVR-6YOzs)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -62,9 +60,21 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 12 of 69 resources
+Showing 12 of 71 resources
 
-[Webinar On demand
+[Webinar Oct 13, 2026
+
+### DRI-ing Your Career
+
+Your career is yours. It always was - but when the market was hot, it didn't seem like you needed to think about it.
+
+Claude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36e79ccc-1163-4dec-afac-50de83549efc)[Article Oct 13, 2026
+
+### Uber's CISO on building an insider threat program for AI
+
+Uber's CISO, Philip Martin, on the importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Enterprise Frontier Safeguards.](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai)[Webinar On demand
 
 ### AI as an Engineering Leadership Multiplier
 
@@ -131,20 +141,6 @@ Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-
 
 Many of the "best practices" of engineering leadership have been built around managing dates, timelines and priorities. However,…
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)[Webinar On demand
-
-### Enterprise Readiness: A CISO's Guide to Deploying Claude
-
-The best security teams don't block AI. They lead the rollout, with full visibility into who uses it, what data it touches, and…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b863dfc3-1f1d-4cb4-86af-fab76bc6e2c0)[Article Sep 14, 2026
-
-### Deploying AI from pilot to production
-
-In this guide, written with Accenture, we share seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make to get there.
-
-Claude Enterprise](https://claude.com/resources/articles/deploying-ai-from-pilot-to-production)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)
 
 [View more](https://claude.com/resources/perspectives?page=3)[View previous](https://claude.com/resources/perspectives)

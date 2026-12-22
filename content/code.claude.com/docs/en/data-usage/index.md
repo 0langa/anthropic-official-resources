@@ -54,7 +54,7 @@ Anthropic retains Claude Code data based on your account type and preferences.
 
 You can delete individual cloud sessions at any time. Deleting a session permanently removes the session's event data. For instructions on how to delete sessions, see [Delete sessions](/docs/en/claude-code-on-the-web#delete-sessions).
 
-You can also ask Anthropic to delete its copies of the sessions you ran on your computer with your claude.ai account. Search **Settings** on claude.ai for **Delete sessions stored by Anthropic**, then select **Delete**. This doesn't delete the copies kept for [Remote Control](/docs/en/remote-control), which you delete the same way as cloud sessions.
+You can also ask Anthropic to delete its copies of the sessions you ran on your computer with your claude.ai account. Search **Settings** on claude.ai for **Delete sessions stored by Anthropic**, then select **Delete**. Selecting **Delete** can also remove your [Remote Control](/docs/en/remote-control) sessions from [claude.ai/code](https://claude.ai/code). If any remain there or in your [archived sessions](/docs/en/claude-code-on-the-web#find-an-archived-session), [delete them](/docs/en/claude-code-on-the-web#delete-sessions) the same way as cloud sessions.
 
 Learn more about data retention practices in our [Privacy Center](https://privacy.anthropic.com/).
 

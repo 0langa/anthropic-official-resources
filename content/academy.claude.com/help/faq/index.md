@@ -145,6 +145,10 @@ When you’re signed in to Academy with a Team or Enterprise organization, cours
 
 Yes, from your personal account to a Team or Enterprise organization, if both use the same email address. Sign in to Academy with that organization first: click your avatar in the top right and choose “Switch organization”. A banner on Your journey and a button on the course’s page then offer the move. Nothing moves until you confirm, and you choose which courses to move. You can’t move a course back. You also can’t move a course that counts toward another organization or that you’ve withdrawn from.
 
+### Should I move my courses before I close my personal account?
+
+Yes. After you join your organization, sign in to Academy with it and move your courses before your personal account closes. If you’re asked what to do with your personal account first, choose “Keep both accounts” and close it later. Once it’s closed, the courses you started there can’t be moved or count toward your organization, and taking them again doesn’t change that.
+
 ### What does my organization see after a move?
 
 People who can view your organization’s reports will see the courses you moved, with your progress and dates. Quiz scores are never shared.
@@ -163,13 +167,13 @@ Your employer sees your Academy progress only if you enrolled in a course (compl
 
 ### How do I delete my account? Does this delete my data in Skilljar also?
 
-You can delete your Academy data without deleting your Claude account. Click your avatar in the top right, choose Settings, then choose Delete your Academy data. This permanently removes your enrollments, progress, activity, quiz attempts, and completion badges, and shared badge links stop working. Deleting your Claude account also deletes your Academy data, so save any badges you want to keep first. Deleting your Academy data doesn’t change anything on Skilljar.
+You can delete your Academy data without deleting your Claude account. Click your avatar in the top right, choose Settings, then choose Delete your Academy data. This permanently removes your enrollments, progress, activity feed, quiz attempts, and completion badges, and shared badge links stop working. Some activity logs, such as when you enrolled in a course or earned a badge, are kept for compliance and stay linked to your Claude account until that account is deleted. Deleting your Claude account also deletes your Academy data, so save any badges you want to keep first. Deleting your Academy data doesn’t change anything on Skilljar.
 
 ### What happens to what I type in search?
 
-Academy’s search can match pages to the meaning of your search, not only its keywords. When it does, a line under the search box says “Search finds the most relevant pages for what you’re looking for.” Your search text is then sent as you type to Google Cloud, one of Anthropic’s service providers, and the result is used to rank pages. Anthropic doesn’t log your search text or save it to a database. The search service holds recent searches in memory to answer repeats faster. If you don’t see that line while you search, your search text isn’t sent to the search service or to Google Cloud, and search matches keywords only (for example, when you’re signed in, and semantic search isn’t available for your organization). Search also falls back to keywords when the service is unavailable.  
+Academy’s search can match pages to the meaning of your search, not only its keywords. When it does, a line under the search box says “Search finds the most relevant pages for what you’re looking for.” Your search text is then sent as you type to Anthropic’s search service and used to rank pages. The service may pass it on to Google Cloud, one of Anthropic’s service providers. Anthropic doesn’t log your search text or save it to a database. The search service holds recent searches in memory to answer repeats faster. If you don’t see that line while you search, your search text isn’t sent to the search service or to Google Cloud, and search matches keywords only (for example, when you’re signed in, and semantic search isn’t available for your organization). Search also falls back to keywords when the service is unavailable.  
   
-Where the search\_academy MCP tool ranks by meaning, searches an AI client makes with it go to Google Cloud, regardless of your organization, as the MCP server is unauthenticated. When you ask Claude a question from either the search box or the Ask Claude button in the corner of the page, or use Chat with Claude in Academy, what you write is matched to pages the same way, if semantic search is available for your organization. Anthropic’s service providers are listed at [trust.anthropic.com/subprocessors(opens in new tab)](https://trust.anthropic.com/subprocessors).
+Where the search\_academy MCP tool ranks by meaning, searches an AI client makes with it are handled the same way, regardless of your organization, as the MCP server is unauthenticated. When you ask Claude a question from either the search box or the Ask Claude button in the corner of the page, or use Chat with Claude in Academy, what you write is matched to pages the same way, if semantic search is available for your organization. Anthropic’s service providers are listed at [trust.anthropic.com/subprocessors(opens in new tab)](https://trust.anthropic.com/subprocessors).
 
 ### Can I answer a knowledge check by speaking?
 

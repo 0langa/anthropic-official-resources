@@ -62,9 +62,39 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 134 resources
+Showing 12 of 135 resources
 
-[Webinar Nov 17, 2026
+[Webinar Dec 9, 2026
+
+### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Webinar On demand
+
+### Claude Code: Advanced
+
+You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90…
+
+Claude Code](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Webinar On demand
+
+### Best Practices for Government: IT Modernization with Claude
+
+Hear directly from a government technology leader on modernizing a legacy system with Claude, what they learned, and how peers can do it securely.](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Webinar Dec 3, 2026
+
+### Engineers, agents, and Black Friday: what Shopify learned at peak
+
+As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[Webinar On demand
+
+### Claude Rearview Roadmap Review: November 2026
+
+Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d48929c9-c819-4015-886e-2ef92662ad5d)[Webinar On demand
+
+### How the Claude Code team does code review
+
+When agents write the code, pull requests pile up faster than anyone can read them.
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469060fe-0d95-4f43-8c9d-789fd12392c9)[Webinar Nov 17, 2026
 
 ### Build Agents with Claude Models on Google Cloud
 
@@ -106,49 +136,7 @@ Chat and Cowork are coming together into a single, simpler Claude experience acr
 
 Claude Enterprise 2 more: Claude Cowork and Claude appsClaude CoworkClaude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)[Webinar On demand
-
-### Claude Rearview Roadmap Review: October 2026
-
-Your rollout plan depends on knowing what's changed and what matters the most.
-
-Claude Code 4 more: Claude Platform, Claude Cowork, Claude apps, and Claude EnterpriseClaude PlatformClaude CoworkClaude appsClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/93382d9c-795b-4053-9e0f-bcf3e2765258)[Webinar On demand
-
-### Tokenomics on AWS: Control and optimize your Claude spend
-
-Learn how to control and optimize Claude spend on AWS, from admin controls and default models to cost per task for API agents.
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f9040d53-be56-4092-88b5-ec19c178e20c)[Webinar On demand
-
-### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered
-
-Your advisors want to use Claude for Financial Advisors. Before you turn on Cowork, you need to know how client data is handled.
-
-Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)[Webinar On demand
-
-### Claude Tag on-call: A new teammate in your incident channel
-
-We open on an incident. An alert fires in a Slack channel and, without anyone typing a prompt, Claude reads the logs, repos and…
-
-Claude Tag
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1c9579ed-c917-4e8c-b2f8-fb56c077a7d5)[Webinar On demand
-
-### Inside the Cyber Verification Program: Tiers, Migration, and Best Practices
-
-Join the teams behind the program for a walkthrough of the Cyber Verification Program.
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d894bd8f-2433-4bbe-a3f8-754729d14847)[Webinar On demand
-
-### Measuring AI Fluency at Your Organization
-
-Seat counts don't show if AI is working. Kristen Swanson shares how to measure AI Fluency beyond usage, without a huge lift.
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d12c8ff1-867e-445a-bcf7-60f95aeca348)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)
 
 [View more](https://claude.com/resources/webinars?page=3)[View previous](https://claude.com/resources/webinars)
 

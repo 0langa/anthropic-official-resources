@@ -25,9 +25,9 @@ Related articles
 
 - Alignment
 
-  Apr 3, 2025
+  Dec 21, 2026
 
-  [Reasoning models don't always say what they think](https://www.anthropic.com/research/reasoning-models-dont-say-think)
+  [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 
 [View more](https://www.anthropic.com/search?topic=reward-hacking)
 

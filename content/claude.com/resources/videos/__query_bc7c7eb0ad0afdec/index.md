@@ -18,6 +18,16 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
+
 [Video 14 min watch
 
 ### Migrating the Messages API from Python to Rust
@@ -48,14 +58,6 @@ Claude Duet
 
 (opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
 
-[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -70,9 +72,15 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 63 resources
+Showing 12 of 64 resources
 
-[Video 33 min watch
+[Video 12 min watch
+
+### Inside Shopify's AI strategy with CTO Mikhail Parakhin
+
+In this conversation with Boris, Shopify's CTO explains why the real value of working with Claude is in building things that weren't possible before. He describes solving a problem he'd worked on for seven years, how Shopify built a digital twin of the company, and the unique barbell strategy he recommends for getting the most out of Claude.
+
+(opens in new tab)](https://www.youtube.com/watch?v=9GtcbnmldcY)[Video 33 min watch
 
 ### Building secure agents for knowledge work
 
@@ -150,12 +158,6 @@ Claude traced 2,781 points along the Moon's horizon in the 1968 Earthrise photo 
 
 Describe a model or drop in a photo, and Claude designs it in bricks where every piece connects, with a step-by-step manual.
 
-(opens in new tab)](https://www.youtube.com/watch?v=lCR9epzSNGc)[Video 1 min watch
-
-### Claude Opus 5.5 turns graphite into gravity
-
-Claude read a hand-drawn catapult part by part and stood the sketch up as a wooden model, where every throw is simulated physics.
-
-(opens in new tab)](https://www.youtube.com/watch?v=uMsZ21ubIMM)
+(opens in new tab)](https://www.youtube.com/watch?v=lCR9epzSNGc)
 
 [View more](https://claude.com/resources/videos?page=3)[View previous](https://claude.com/resources/videos)

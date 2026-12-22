@@ -33,7 +33,7 @@ This diagram shows each agent's part in a pull request, and the parts that stay 
 
 ### PR Steward pushes fixes
 
-[PR Steward](/docs/en/pr-steward) works on failing checks, merge conflicts, and review comments from people and from review bots such as Code Review. It pushes commits with its fixes.
+[PR Steward](/docs/en/pr-steward) works on failing checks, merge conflicts, and review comments from human reviewers and from review bots such as Code Review. It pushes commits with its fixes.
 
 Steward is designed not to approve or merge pull requests. Use branch protection to require the approvals you want before anything merges. See [Limits on approvals and merges](/docs/en/pr-steward-security#limits-on-approvals-and-merges).
 

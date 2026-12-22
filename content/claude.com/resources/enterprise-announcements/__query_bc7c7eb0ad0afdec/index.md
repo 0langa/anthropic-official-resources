@@ -8,6 +8,12 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest on how enterprises and partners are adopting and building with Claude and other enterprise announcements.
 
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
+
 [Article Dec 17, 2026
 
 ### How T-Mobile uses Claude to reimagine the customer experience
@@ -36,29 +42,25 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give cu
 
 Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
 
-[Article Nov 12, 2026
+[Article Dec 18, 2026
 
-### J.Crew brings its signature approach to styling to life with Claude
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
-J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
-
-[Article Dec 17, 2026
-
-### How T-Mobile uses Claude to reimagine the customer experience
-
-From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
-
-Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
-
-Featured resource 1 of 5: How T-Mobile uses Claude to reimagine the customer experience
+Featured resource 1 of 5: Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
 Advanced filters
 
-Showing 5 of 16 resources
+Showing 6 of 17 resources
 
-[Article Aug 25, 2026
+[Article Sep 10, 2026
+
+### T. Rowe Price brings more of Claude to its investment process
+
+T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
+
+Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Article Aug 25, 2026
 
 ### Bain & Company joins the Claude Partner Network as a Global Premier partner
 
@@ -82,6 +84,6 @@ Claude Security 1 more: Claude PlatformClaude Platform](https://claude.com/resou
 
 Claude apps](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)
 
-Showing 5 of 16 resources
+Showing 6 of 17 resources
 
 [View previous](https://claude.com/resources/enterprise-announcements)

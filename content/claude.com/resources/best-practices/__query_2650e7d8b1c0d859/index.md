@@ -58,9 +58,17 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 255 resources
 
-[Article Jun 2, 2026
+[Webinar On demand
+
+### How finance teams use Claude Cowork
+
+Watch Claude take on the finance work that eats up your close and your quarter. We'll show how FP&A and controllership teams…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)[Article Jun 2, 2026
 
 ### A harness for every task: dynamic workflows in Claude Code
 
@@ -134,15 +142,6 @@ Claude Security 1 more: Claude PlatformClaude Platform](https://claude.com/resou
 Travis Bryant, Head of US Mid-Market GTM at Anthropic, shares how he uses Claude Cowork to prepare customer briefs and weekly forecasts, and to run an overnight territory scoring that used to take cross-functional teams hundreds of hours.
 Travis walks through how he uses Claude Cowork to prepare customer briefs, pull weekly forecasts, and score 4,000 accounts overnight.
 
-Claude Cowork](https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book)[Article May 20, 2026
-
-### Using Claude Code: The unreasonable effectiveness of HTML
-
-How and why members of the Claude Code team use HTML instead of Markdown to produce richer, more readable, and easily shareable outputs.
-‍
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
+Claude Cowork](https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book)
 
 [View more](https://claude.com/resources/best-practices?page=14)[View previous](https://claude.com/resources/best-practices?page=12)

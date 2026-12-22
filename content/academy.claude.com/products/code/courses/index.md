@@ -2,7 +2,13 @@
 
 
 
-7 courses
+8 courses
+
+[## Build an MCP server
+
+Build an MCP server that connects Claude to an API, so Claude can look up information and take actions for you. Then host your MCP server so other people can use it too.
+
+·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/build-an-mcp-server)
 
 [## Claude Code 101
 

@@ -2,7 +2,7 @@
 
 # Models
 
-29
+30
 
 ARTICLES
 
@@ -14,6 +14,15 @@ Description
 
 Date
 
+- [### Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+  [More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [### Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - [### Introducing Claude Fable 5.2 and Claude Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
   [Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
@@ -221,15 +230,6 @@ Date
   Jun 21, 2024
 
   [### Claude 3.5 Sonnet](https://www.anthropic.com/news/claude-3-5-sonnet)[Introducing Claude 3.5 Sonnet—our most intelligent model yet. Sonnet now outperforms competitor models and Claude 3 Opus on key evaluations, at twice the speed.](https://www.anthropic.com/news/claude-3-5-sonnet)
-- [### Claude 3 Haiku: our fastest model yet](https://www.anthropic.com/news/claude-3-haiku)
-
-  [Claude 3 Haiku is the fastest and most affordable model in its intelligence class.](https://www.anthropic.com/news/claude-3-haiku)
-
-  Mar 13, 2024
-
-  Mar 13, 2024
-
-  [### Claude 3 Haiku: our fastest model yet](https://www.anthropic.com/news/claude-3-haiku)[Claude 3 Haiku is the fastest and most affordable model in its intelligence class.](https://www.anthropic.com/news/claude-3-haiku)
 
 See more
 

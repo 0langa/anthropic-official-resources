@@ -16,11 +16,11 @@ The full spectrum of working with Anthropic models using the Claude API: prompti
 
 ·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
 
-[### Introduction to Model Context Protocol
+[### Build an MCP server
 
-Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
+Build an MCP server that connects Claude to an API, so Claude can look up information and take actions for you. Then host your MCP server so other people can use it too.
 
-·Course·10 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-model-context-protocol)
+·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/build-an-mcp-server)
 
 ## Learn more
 
@@ -108,4 +108,4 @@ AWASAV
 
 ## Browse it all
 
-[Tutorials7 tutorials](https://academy.claude.com/all)[Courses8 courses](https://academy.claude.com/all)[API reference docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/api/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Tutorials8 tutorials](https://academy.claude.com/all)[Courses10 courses](https://academy.claude.com/all)[API reference docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/api/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

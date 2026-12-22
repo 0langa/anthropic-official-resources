@@ -113,6 +113,8 @@ Actions available in the `Chat` context:
 | `chat:killAgents` | Ctrl+X Ctrl+K | Stop all running [background subagents](/docs/en/sub-agents#run-subagents-in-foreground-or-background) in this session and turn off [artifact auto-replies](/docs/en/artifacts#let-claude-reply-to-comments-on-its-own) for the rest of it. Press the shortcut twice within 3 seconds to confirm. You can press it while a background subagent's permission prompt is open |
 | `chat:cycleMode` | Shift+Tab\* | Cycle permission modes |
 | `chat:modelPicker` | Meta+P | Open model picker |
+| `chat:increaseEffort` | Shift+Up, Ctrl+X =, Ctrl+X Ctrl+= | Move to the next higher effort level for the current session. See the [shortcut requirements](/docs/en/model-config#change-the-effort-level-with-keyboard-shortcuts) |
+| `chat:decreaseEffort` | Shift+Down, Ctrl+X -, Ctrl+X Ctrl+-, Ctrl+X Ctrl+\_ | Move to the next lower effort level for the current session. See the [shortcut requirements](/docs/en/model-config#change-the-effort-level-with-keyboard-shortcuts) |
 | `chat:fastMode` | Meta+O | Toggle fast mode |
 | `chat:thinkingToggle` | Meta+T | Toggle extended thinking |
 | `chat:workflowKeywordToggle` | Meta+W | Dismiss or restore the [`ultracode` keyword](/docs/en/workflows#dismiss-or-turn-off-the-keyword) in the current prompt |

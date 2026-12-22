@@ -35,7 +35,13 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 18, 2026
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)[Article Dec 18, 2026
 
 ### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
@@ -61,11 +67,7 @@ Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article
 
 Developers can now add Claude as a sign in option for their plugin. Available today in beta.
 
-Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
-
-### Advancing Claude for Microsoft 365
-
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)
 
 View more
 

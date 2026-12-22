@@ -190,7 +190,7 @@ In `claude -p` and the Agent SDK, the Workflow tool call goes through the same [
 * **A hook**: return `"allow"` for the call from a [`PreToolUse`](/docs/en/hooks#pretooluse) hook. In [plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode), the workflow doesn't start on the hook's approval alone, so use a permission rule or your host's approval there instead.
 * **Your host**: a [`--permission-prompt-tool`](/docs/en/cli-reference#cli-flags) or, with the Agent SDK, a [`canUseTool`](/docs/en/agent-sdk/permissions) callback approves it.
 
-In the Desktop app, an approval card shows the workflow name, the phase list, and a token-usage caution, with **Once**, **Always**, and **Deny** actions. The progress view appears in the Background tasks side pane.
+In the Desktop app, you approve the run from a card that shows the workflow name. The progress view appears in the Background tasks side pane.
 
 The subagents the workflow spawns use your [permission rules](/docs/en/settings-reference#permission-settings), and Claude Code picks their permission mode by the rules under [which permission mode a subagent runs in](/docs/en/sub-agents#permission-modes). To avoid prompts on a long run, add the tools the agents need to your allow rules before starting.
 
@@ -224,13 +224,13 @@ Plugin workflows are namespaced by the plugin name. A plugin called `acme-tools`
 
 A saved workflow can accept input through the `args` parameter. The script reads it as a global named `args`. Use this to supply a research question, a list of target paths, or a configuration object at invocation time instead of editing the script for each run.
 
-The following prompt runs a saved workflow with a list of issue numbers:
+The following command runs a saved workflow with a JSON array of issue numbers, so the script can call array methods on the `args` global:
 
 ```text wrap theme={null}
-Run /triage-issues on issues 1024, 1025, and 1030
+/triage-issues [1024, 1025, 1030]
 ```
 
-Claude passes the list as structured data, so the script can call array and object methods on `args` directly. If `args` is omitted, the global is `undefined` inside the script.
+If `args` is omitted, the global is `undefined` inside the script.
 
 ## Example workflow prompts
 

@@ -2,7 +2,13 @@
 
 
 
-8 courses
+10 courses
+
+[## Build an MCP server
+
+Build an MCP server that connects Claude to an API, so Claude can look up information and take actions for you. Then host your MCP server so other people can use it too.
+
+·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/build-an-mcp-server)
 
 [## Building with the Claude API
 
@@ -27,6 +33,12 @@ Build on the Claude Platform from your first API call, so Claude can become part
 Integrating and deploying Claude through Amazon Bedrock: API implementation, tool use, RAG pipelines, agents, and production-ready applications on AWS.
 
 ·65 lessons · 8 quizzes·8 hr](https://academy.claude.com/courses/claude-with-amazon-bedrock)
+
+[## Give Claude the right context
+
+Use the Messages API to put files, documents, and retrieved passages in front of Claude, see what they cost, and keep a long-running agent inside its context window.
+
+·11 lessons · 1 quiz·2 hr](https://academy.claude.com/courses/give-claude-the-right-context)
 
 [## Introduction to evals
 

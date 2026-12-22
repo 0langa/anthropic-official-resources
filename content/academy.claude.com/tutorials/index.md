@@ -126,6 +126,12 @@ Build your skills with written guides and video lessons, from quick tasks to com
 
 [View all](https://academy.claude.com/all)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)
+
+### Add examples to a prompt
+
+·7 min](https://academy.claude.com/tutorials/add-examples-to-a-prompt)
+
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
 
 ### One request, a workflow, or an agent
@@ -155,12 +161,6 @@ Build your skills with written guides and video lessons, from quick tasks to com
 ### Stream Claude's replies into your app
 
 ·10 min](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
-
-### What is Claude Managed Agents?
-
-·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
 
 ## How AI works
 

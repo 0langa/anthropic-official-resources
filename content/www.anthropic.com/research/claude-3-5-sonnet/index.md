@@ -2,7 +2,7 @@
 
 # Claude 3.5 Sonnet
 
-[Try on Claude.ai](https://claude.ai/redirect/website.v1.ccdb04a6-9b9b-4b68-a800-8aa6f6801c10)
+[Try on Claude.ai](https://claude.ai/redirect/website.v1.4756745e-b95b-4a62-8c6e-99514a26a905)
 
 Published
 :   Jun 21, 2024

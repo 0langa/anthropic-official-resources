@@ -134,7 +134,7 @@ Claude Code](https://claude.com/resources/articles/eight-trends-defining-how-sof
 
 ### How enterprises are building AI agents in 2026
 
-How are organizations deploying AI agents today—and what's in store for tomorrow? We surveyed over 500 technical leaders across industries to find out.](https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026)[Guide 57 min read
+How are organizations deploying AI agents today—and what's in store for tomorrow? We surveyed over 500 technical leaders across industries to find out.](https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026)[Guide 55 min read
 
 ### The 2026 State of AI Agents Report
 

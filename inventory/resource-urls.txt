@@ -189,6 +189,22 @@ https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and
 https://academy.claude.com/courses/ai-native-sdlc-playbook/plan-mode
 https://academy.claude.com/courses/ai-native-sdlc-playbook/requirements-and-design
 https://academy.claude.com/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge
+https://academy.claude.com/courses/build-an-mcp-server
+https://academy.claude.com/courses/build-an-mcp-server/add-a-prompt
+https://academy.claude.com/courses/build-an-mcp-server/add-a-resource
+https://academy.claude.com/courses/build-an-mcp-server/add-a-server-to-claude-code
+https://academy.claude.com/courses/build-an-mcp-server/badge
+https://academy.claude.com/courses/build-an-mcp-server/choose-a-tool-a-resource-or-a-prompt
+https://academy.claude.com/courses/build-an-mcp-server/choose-how-claude-reaches-your-system
+https://academy.claude.com/courses/build-an-mcp-server/choose-how-people-sign-in
+https://academy.claude.com/courses/build-an-mcp-server/course-quiz
+https://academy.claude.com/courses/build-an-mcp-server/keep-state-without-a-session
+https://academy.claude.com/courses/build-an-mcp-server/report-progress-from-a-long-running-tool
+https://academy.claude.com/courses/build-an-mcp-server/return-errors-claude-can-act-on
+https://academy.claude.com/courses/build-an-mcp-server/run-a-server-over-http
+https://academy.claude.com/courses/build-an-mcp-server/test-a-server-in-the-inspector
+https://academy.claude.com/courses/build-an-mcp-server/turn-an-apis-operations-into-tools
+https://academy.claude.com/courses/build-an-mcp-server/write-a-tool-description
 https://academy.claude.com/courses/building-effective-human-agent-teams
 https://academy.claude.com/courses/building-effective-human-agent-teams/badge
 https://academy.claude.com/courses/building-effective-human-agent-teams/course-quiz
@@ -502,6 +518,20 @@ https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/s
 https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/visibility-what-you-can-measure
 https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/when-a-new-product-arrives
 https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/your-groups
+https://academy.claude.com/courses/give-claude-the-right-context
+https://academy.claude.com/courses/give-claude-the-right-context/add-compaction-to-a-long-running-agent
+https://academy.claude.com/courses/give-claude-the-right-context/add-the-memory-tool-to-a-long-running-agent
+https://academy.claude.com/courses/give-claude-the-right-context/badge
+https://academy.claude.com/courses/give-claude-the-right-context/cache-a-long-conversation
+https://academy.claude.com/courses/give-claude-the-right-context/cache-the-part-every-request-shares
+https://academy.claude.com/courses/give-claude-the-right-context/count-tokens-before-you-send
+https://academy.claude.com/courses/give-claude-the-right-context/course-quiz
+https://academy.claude.com/courses/give-claude-the-right-context/find-where-an-agents-tokens-go
+https://academy.claude.com/courses/give-claude-the-right-context/pass-retrieved-passages-as-search-results
+https://academy.claude.com/courses/give-claude-the-right-context/reuse-a-file-by-its-id
+https://academy.claude.com/courses/give-claude-the-right-context/send-an-image-or-a-pdf
+https://academy.claude.com/courses/give-claude-the-right-context/send-many-requests-in-one-batch
+https://academy.claude.com/courses/give-claude-the-right-context/turn-on-citations
 https://academy.claude.com/courses/introduction-to-agent-skills
 https://academy.claude.com/courses/introduction-to-agent-skills/complete
 https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills
@@ -636,6 +666,7 @@ https://academy.claude.com/products/tag/use-cases
 https://academy.claude.com/start
 https://academy.claude.com/tutorials
 https://academy.claude.com/tutorials/a-discussion-guide-for-the-ai-fluency-index
+https://academy.claude.com/tutorials/add-examples-to-a-prompt
 https://academy.claude.com/tutorials/best-practices-using-claude-tag
 https://academy.claude.com/tutorials/build-custom-artifacts-with-claude
 https://academy.claude.com/tutorials/building-a-powerpoint-with-claude
@@ -1226,6 +1257,7 @@ https://claude.com/resources/agents?page=3
 https://claude.com/resources/agents?page=4
 https://claude.com/resources/agents?page=5
 https://claude.com/resources/agents?page=6
+https://claude.com/resources/agents?page=7
 https://claude.com/resources/articles
 https://claude.com/resources/articles/1m-context
 https://claude.com/resources/articles/1m-context-ga
@@ -1283,6 +1315,7 @@ https://claude.com/resources/articles/category/enterprise-ai
 https://claude.com/resources/articles/ciso-guide-to-agentic-ai
 https://claude.com/resources/articles/claude-2-1-prompting
 https://claude.com/resources/articles/claude-2-amazon-bedrock
+https://claude.com/resources/articles/claude-3d-builds
 https://claude.com/resources/articles/claude-and-slack
 https://claude.com/resources/articles/claude-api-skill
 https://claude.com/resources/articles/claude-builds-visuals
@@ -1569,6 +1602,7 @@ https://claude.com/resources/articles?page=14
 https://claude.com/resources/articles?page=15
 https://claude.com/resources/articles?page=16
 https://claude.com/resources/articles?page=17
+https://claude.com/resources/articles?page=18
 https://claude.com/resources/articles?page=2
 https://claude.com/resources/articles?page=3
 https://claude.com/resources/articles?page=4
@@ -1588,6 +1622,7 @@ https://claude.com/resources/best-practices?page=13
 https://claude.com/resources/best-practices?page=14
 https://claude.com/resources/best-practices?page=15
 https://claude.com/resources/best-practices?page=16
+https://claude.com/resources/best-practices?page=17
 https://claude.com/resources/best-practices?page=2
 https://claude.com/resources/best-practices?page=3
 https://claude.com/resources/best-practices?page=4
@@ -1603,6 +1638,7 @@ https://claude.com/resources/coding?page=3
 https://claude.com/resources/coding?page=4
 https://claude.com/resources/coding?page=5
 https://claude.com/resources/coding?page=6
+https://claude.com/resources/coding?page=7
 https://claude.com/resources/collections/how-startups-build-with-claude
 https://claude.com/resources/collections/notes-from-the-field
 https://claude.com/resources/collections/top-claude-agents-articles
@@ -1784,6 +1820,7 @@ https://claude.com/resources/knowledge-work?page=3
 https://claude.com/resources/knowledge-work?page=4
 https://claude.com/resources/knowledge-work?page=5
 https://claude.com/resources/knowledge-work?page=6
+https://claude.com/resources/knowledge-work?page=7
 https://claude.com/resources/law
 https://claude.com/resources/nonprofit
 https://claude.com/resources/perspectives
@@ -1889,6 +1926,7 @@ https://claude.com/resources/webinars/claude-code-foundations
 https://claude.com/resources/webinars/claude-code-foundations-series
 https://claude.com/resources/webinars/claude-code-in-an-hour-a-developers-intro
 https://claude.com/resources/webinars/claude-code-in-healthcare-how-physicians-are-building-with-claude
+https://claude.com/resources/webinars/claude-code-level-1
 https://claude.com/resources/webinars/claude-code-live
 https://claude.com/resources/webinars/claude-code-maximizing-value
 https://claude.com/resources/webinars/claude-code-service-delivery
@@ -3609,6 +3647,7 @@ https://platform.claude.com/docs/en/api/http/beta/agents/retrieve
 https://platform.claude.com/docs/en/api/http/beta/agents/update
 https://platform.claude.com/docs/en/api/http/beta/agents/versions
 https://platform.claude.com/docs/en/api/http/beta/agents/versions/list
+https://platform.claude.com/docs/en/api/http/beta/agents?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/deployment_runs
 https://platform.claude.com/docs/en/api/http/beta/deployment_runs/list
 https://platform.claude.com/docs/en/api/http/beta/deployment_runs/retrieve
@@ -3715,6 +3754,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/analytics/user_us
 https://platform.claude.com/docs/en/api/http/beta/organization/analytics/user_usage_report/list
 https://platform.claude.com/docs/en/api/http/beta/organization/analytics/users
 https://platform.claude.com/docs/en/api/http/beta/organization/analytics/users/list
+https://platform.claude.com/docs/en/api/http/beta/organization/analytics?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/list
 https://platform.claude.com/docs/en/api/http/beta/organization/api_keys/retrieve
@@ -3773,6 +3813,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/mcp_tunnels/tunne
 https://platform.claude.com/docs/en/api/http/beta/organization/mcp_tunnels/tunnel_certificates/list
 https://platform.claude.com/docs/en/api/http/beta/organization/mcp_tunnels/tunnel_certificates/retrieve
 https://platform.claude.com/docs/en/api/http/beta/organization/plugins
+https://platform.claude.com/docs/en/api/http/beta/organization/plugins?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/rate_limits
 https://platform.claude.com/docs/en/api/http/beta/organization/rate_limits/list
 https://platform.claude.com/docs/en/api/http/beta/organization/rbac_groups
@@ -3898,6 +3939,7 @@ https://platform.claude.com/docs/en/api/http/beta/tunnels/list
 https://platform.claude.com/docs/en/api/http/beta/tunnels/retrieve
 https://platform.claude.com/docs/en/api/http/beta/tunnels/reveal_token
 https://platform.claude.com/docs/en/api/http/beta/tunnels/rotate_token
+https://platform.claude.com/docs/en/api/http/beta/tunnels?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/user_profiles
 https://platform.claude.com/docs/en/api/http/beta/user_profiles/create
 https://platform.claude.com/docs/en/api/http/beta/user_profiles/create_enrollment_url
@@ -3923,6 +3965,8 @@ https://platform.claude.com/docs/en/api/http/beta/vaults/update
 https://platform.claude.com/docs/en/api/http/beta/webhooks
 https://platform.claude.com/docs/en/api/http/beta/webhooks/parse_unverified
 https://platform.claude.com/docs/en/api/http/beta/webhooks/unwrap
+https://platform.claude.com/docs/en/api/http/beta/webhooks?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/beta?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/completions
 https://platform.claude.com/docs/en/api/http/completions/create
 https://platform.claude.com/docs/en/api/http/completions/create?version=2023-06-01
@@ -3930,6 +3974,7 @@ https://platform.claude.com/docs/en/api/http/completions?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/compliance
 https://platform.claude.com/docs/en/api/http/compliance/activities
 https://platform.claude.com/docs/en/api/http/compliance/activities/list
+https://platform.claude.com/docs/en/api/http/compliance/activities?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/compliance/apps
 https://platform.claude.com/docs/en/api/http/compliance/apps/artifacts
 https://platform.claude.com/docs/en/api/http/compliance/apps/artifacts/download
@@ -3946,6 +3991,7 @@ https://platform.claude.com/docs/en/api/http/compliance/apps/chats/generated_fil
 https://platform.claude.com/docs/en/api/http/compliance/apps/chats/list
 https://platform.claude.com/docs/en/api/http/compliance/apps/chats/messages
 https://platform.claude.com/docs/en/api/http/compliance/apps/chats/messages/list
+https://platform.claude.com/docs/en/api/http/compliance/apps/chats?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/compliance/apps/code/artifacts/list
 https://platform.claude.com/docs/en/api/http/compliance/apps/projects
 https://platform.claude.com/docs/en/api/http/compliance/apps/projects/attachments
@@ -3996,20 +4042,31 @@ https://platform.claude.com/docs/en/api/http/files/download
 https://platform.claude.com/docs/en/api/http/files/list
 https://platform.claude.com/docs/en/api/http/files/retrieve_metadata
 https://platform.claude.com/docs/en/api/http/files/upload
+https://platform.claude.com/docs/en/api/http/files?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages
 https://platform.claude.com/docs/en/api/http/messages/batches
 https://platform.claude.com/docs/en/api/http/messages/batches/cancel
+https://platform.claude.com/docs/en/api/http/messages/batches/cancel?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/batches/create
+https://platform.claude.com/docs/en/api/http/messages/batches/create?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/batches/delete
+https://platform.claude.com/docs/en/api/http/messages/batches/delete?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/batches/list
+https://platform.claude.com/docs/en/api/http/messages/batches/list?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/batches/results
+https://platform.claude.com/docs/en/api/http/messages/batches/results?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/batches/retrieve
+https://platform.claude.com/docs/en/api/http/messages/batches/retrieve?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/messages/batches?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/count_tokens
+https://platform.claude.com/docs/en/api/http/messages/count_tokens?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages/create
+https://platform.claude.com/docs/en/api/http/messages/create?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/messages?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/models
 https://platform.claude.com/docs/en/api/http/models/list
 https://platform.claude.com/docs/en/api/http/models/retrieve
+https://platform.claude.com/docs/en/api/http/models?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/organization
 https://platform.claude.com/docs/en/api/http/organization/academy
 https://platform.claude.com/docs/en/api/http/organization/analytics
@@ -4018,6 +4075,7 @@ https://platform.claude.com/docs/en/api/http/organization/api_keys/retrieve
 https://platform.claude.com/docs/en/api/http/organization/external_keys
 https://platform.claude.com/docs/en/api/http/organization/external_keys/list
 https://platform.claude.com/docs/en/api/http/organization/external_keys/validate
+https://platform.claude.com/docs/en/api/http/organization/external_keys?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/organization/federation/issuers
 https://platform.claude.com/docs/en/api/http/organization/federation/rules
 https://platform.claude.com/docs/en/api/http/organization/invites/create
@@ -4040,6 +4098,8 @@ https://platform.claude.com/docs/en/api/http/organization/workspaces/rate_limits
 https://platform.claude.com/docs/en/api/http/organization/workspaces/rate_limits/update
 https://platform.claude.com/docs/en/api/http/organization/workspaces/retrieve
 https://platform.claude.com/docs/en/api/http/organization/workspaces/update
+https://platform.claude.com/docs/en/api/http/organization/workspaces?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/organization?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/skills
 https://platform.claude.com/docs/en/api/http/skills/create
 https://platform.claude.com/docs/en/api/http/skills/delete
@@ -4050,6 +4110,7 @@ https://platform.claude.com/docs/en/api/http/skills/versions/create
 https://platform.claude.com/docs/en/api/http/skills/versions/delete
 https://platform.claude.com/docs/en/api/http/skills/versions/list
 https://platform.claude.com/docs/en/api/http/skills/versions/retrieve
+https://platform.claude.com/docs/en/api/http/skills?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/user_profiles
 https://platform.claude.com/docs/en/api/http/user_profiles/action_urls/create
 https://platform.claude.com/docs/en/api/http/user_profiles/create
@@ -4057,6 +4118,7 @@ https://platform.claude.com/docs/en/api/http/user_profiles/delete
 https://platform.claude.com/docs/en/api/http/user_profiles/list
 https://platform.claude.com/docs/en/api/http/user_profiles/retrieve
 https://platform.claude.com/docs/en/api/http/user_profiles/update
+https://platform.claude.com/docs/en/api/http/user_profiles?version=2023-06-01
 https://platform.claude.com/docs/en/api/ip-addresses
 https://platform.claude.com/docs/en/api/ip-addresses?sdk_languages=curl
 https://platform.claude.com/docs/en/api/listing-message-batches
@@ -4079,8 +4141,10 @@ https://platform.claude.com/docs/en/api/messages/count_tokens
 https://platform.claude.com/docs/en/api/messages/count_tokens?sdk_languages=curl
 https://platform.claude.com/docs/en/api/messages/create
 https://platform.claude.com/docs/en/api/messages/create?sdk_languages=curl
+https://platform.claude.com/docs/en/api/messages/create?version=2023-06-01
 https://platform.claude.com/docs/en/api/messages?sdk_languages=curl
 https://platform.claude.com/docs/en/api/messages?sdk_languages=http
+https://platform.claude.com/docs/en/api/messages?version=2023-06-01
 https://platform.claude.com/docs/en/api/migration-2026-10-21
 https://platform.claude.com/docs/en/api/migration-2026-10-21?sdk_languages=curl
 https://platform.claude.com/docs/en/api/models
@@ -4314,6 +4378,7 @@ https://platform.claude.com/docs/en/api/user_profiles/update?sdk_languages=curl
 https://platform.claude.com/docs/en/api/versioning
 https://platform.claude.com/docs/en/api/versioning?sdk_languages=curl
 https://platform.claude.com/docs/en/api/versioning?sdk_languages=http
+https://platform.claude.com/docs/en/api/versioning?version=2023-06-01
 https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking
 https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking?sdk_languages=http
 https://platform.claude.com/docs/en/build-with-claude/administration-api
@@ -4427,10 +4492,12 @@ https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompti
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5?sdk_languages=curl
+https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5?sdk_languages=curl
+https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering?sdk_languages=curl
 https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback
@@ -4469,6 +4536,8 @@ https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classif
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules
 https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers
@@ -4503,6 +4572,7 @@ https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks
 https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration
 https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching
 https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use
+https://platform.claude.com/docs/en/build-with-claude/thinking/titles
 https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off
 https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting
 https://platform.claude.com/docs/en/build-with-claude/thinking?sdk_languages=curl
@@ -4572,6 +4642,8 @@ https://platform.claude.com/docs/en/get-started?sdk_languages=http
 https://platform.claude.com/docs/en/home
 https://platform.claude.com/docs/en/intro
 https://platform.claude.com/docs/en/intro?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/academy-enrollments
+https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules
 https://platform.claude.com/docs/en/manage-claude/access-transparency
 https://platform.claude.com/docs/en/manage-claude/access-transparency-log
 https://platform.claude.com/docs/en/manage-claude/access-transparency-log?sdk_languages=curl
@@ -4595,6 +4667,20 @@ https://platform.claude.com/docs/en/manage-claude/authentication?sdk_languages=c
 https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api
 https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/claude-tag-api
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules
+https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting
 https://platform.claude.com/docs/en/manage-claude/claude-tag-api?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins
 https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories
@@ -4836,6 +4922,7 @@ https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profile
 https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles
 https://platform.claude.com/docs/en/manage-claude/user-profiles/manage-profiles?sdk_languages=curl
+https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention
 https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms
 https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms?sdk_languages=curl
 https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings
@@ -5049,6 +5136,9 @@ https://platform.claude.com/docs/en/models/opus-5-5/overview
 https://platform.claude.com/docs/en/models/opus-5-5/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5
 https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5?sdk_languages=curl
+https://platform.claude.com/docs/en/models/opus-5-6/migration-guide
+https://platform.claude.com/docs/en/models/opus-5-6/overview
+https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6
 https://platform.claude.com/docs/en/models/opus-5/migration-guide
 https://platform.claude.com/docs/en/models/opus-5/overview
 https://platform.claude.com/docs/en/models/opus-5/overview?sdk_languages=curl
@@ -5065,6 +5155,9 @@ https://platform.claude.com/docs/en/models/sonnet-5-5/overview
 https://platform.claude.com/docs/en/models/sonnet-5-5/overview?sdk_languages=curl
 https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5
 https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5?sdk_languages=curl
+https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide
+https://platform.claude.com/docs/en/models/sonnet-5-6/overview
+https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6
 https://platform.claude.com/docs/en/models/sonnet-5/migration-guide
 https://platform.claude.com/docs/en/models/sonnet-5/overview
 https://platform.claude.com/docs/en/models/sonnet-5/overview?sdk_languages=curl
@@ -5105,6 +5198,7 @@ https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-4?s
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-5
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-5?sdk_languages=curl
+https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5?sdk_languages=curl
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-3-5
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-3-5?sdk_languages=curl
@@ -5119,6 +5213,7 @@ https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-4
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-5
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-5?sdk_languages=curl
+https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6
 https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5?sdk_languages=curl
 https://platform.claude.com/docs/en/release-notes/system-prompts/overview
 https://platform.claude.com/docs/en/release-notes/system-prompts/overview?sdk_languages=curl
@@ -5648,6 +5743,7 @@ https://support.claude.com/en/articles/15937951-view-your-organization-s-support
 https://support.claude.com/en/articles/16049681
 https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5
 https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5
+https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models
 https://support.claude.com/en/articles/16059458
 https://support.claude.com/en/articles/16059458-inference-hooks-overview
 https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content
@@ -5704,6 +5800,7 @@ https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-and-
 https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans
 https://support.claude.com/en/articles/17161993
 https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-5-5
+https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-models
 https://support.claude.com/en/articles/17202708
 https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements
 https://support.claude.com/en/articles/17203415
@@ -5836,8 +5933,11 @@ https://support.claude.com/en/articles/19079163-sign-in-to-other-apps-with-claud
 https://support.claude.com/en/articles/19079180-let-people-sign-in-to-your-app-with-claude
 https://support.claude.com/en/articles/19080023
 https://support.claude.com/en/articles/19080023-use-live-translation
+https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
 https://support.claude.com/en/articles/19100238
 https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp
+https://support.claude.com/en/articles/19151300
+https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer
@@ -6047,6 +6147,7 @@ https://support.claude.com/en/collections/9879004-claude-for-android
 https://www.anthropic.com/ai-fluency
 https://www.anthropic.com/building-effective-ai-agents
 https://www.anthropic.com/constitution
+https://www.anthropic.com/constitution/v1
 https://www.anthropic.com/economic-index
 https://www.anthropic.com/engineering
 https://www.anthropic.com/engineering/AI-resistant-technical-evaluations
@@ -6353,6 +6454,7 @@ https://www.anthropic.com/news/partnering-with-scale
 https://www.anthropic.com/news/partnerships
 https://www.anthropic.com/news/paul-smith-to-join-anthropic
 https://www.anthropic.com/news/physical-ai
+https://www.anthropic.com/news/piloting-a-speed-limit
 https://www.anthropic.com/news/policy
 https://www.anthropic.com/news/policy-principles-embedded-evaluators
 https://www.anthropic.com/news/policy-recap-q4-2023
@@ -6427,6 +6529,7 @@ https://www.anthropic.com/news/towards-understanding-sycophancy-in-language-mode
 https://www.anthropic.com/news/tx-data-center-support
 https://www.anthropic.com/news/uk-ai-safety-summit
 https://www.anthropic.com/news/updates-to-our-consumer-terms
+https://www.anthropic.com/news/updating-claudes-constitution
 https://www.anthropic.com/news/updating-our-usage-policy
 https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions
 https://www.anthropic.com/news/us-elections-readiness
@@ -6460,7 +6563,9 @@ https://www.anthropic.com/research/advanced-tool-use
 https://www.anthropic.com/research/agentic-misalignment
 https://www.anthropic.com/research/agents-in-biology
 https://www.anthropic.com/research/agents-judgment-calls
+https://www.anthropic.com/research/ai-changing-ai-research
 https://www.anthropic.com/research/ai-expectations-gap
+https://www.anthropic.com/research/aligning-claude
 https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
 https://www.anthropic.com/research/alignment-assessment-ukaisi
 https://www.anthropic.com/research/alignment-faking
