@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,39 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
 [Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 16, 2026
+
+### Let users sign up and connect to your plugin with their Claude account
+
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
+
+Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-account)[Article Dec 16, 2026
 
 ### Advancing Claude for Microsoft 365
 
@@ -112,20 +130,6 @@ Claude Duet is now out of research preview and available in more than 150 countr
 
 Claude Duet
 
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)[Article Dec 9, 2026
-
-### Keep agents working while they wait for tools
-
-Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
-
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 
 [View more](https://claude.com/resources/articles?page=3)[View previous](https://claude.com/resources/articles)

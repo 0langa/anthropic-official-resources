@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,37 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters(1)
 
-Showing 12 of 119 resources
+Showing 12 of 121 resources
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
+
+### Claude Opus 5.6 and Claude Sonnet 5.6
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Article Dec 17, 2026
 
 ### How T-Mobile uses Claude to reimagine the customer experience
 
@@ -134,16 +150,6 @@ Claude Code
 
 J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.
 
-Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)[Article Nov 10, 2026
-
-### How Curative is building a national provider network with agents on Claude
-
-Curative’s deal-making agent negotiates 2,000+ provider contracts a week.
-
-Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude)[Article Nov 9, 2026
-
-### JPMorganChase expands Claude Code to more employees across the firm
-
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
+Claude Code](https://claude.com/resources/articles/j-crew-style-advisor-with-claude)
 
 View more

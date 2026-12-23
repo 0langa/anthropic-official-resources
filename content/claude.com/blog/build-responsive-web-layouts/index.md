@@ -84,7 +84,7 @@ This debugging process is iterative and can be tedious. Each fix requires re-tes
 
 You can integrate AI into your responsive design workflow for immediate layout generation and systematic refactoring. Claude works in two ways depending on your needs:
 
-- ‍**[Claude.ai](http://claude.ai/redirect/claude_com.v1.adf09e27-3c44-4b60-a010-6839c272afd2):** Browser-based interface where you paste layout requirements and receive complete responsive HTML/CSS with proper viewport configuration and media queries. Accessible from any browser, no installation required. Good for learning responsive patterns and generating boilerplate.[**‍**](https://claude.com/product/claude-code)
+- ‍**[Claude.ai](http://claude.ai/redirect/claude_com.v1.cb72da62-dc69-4096-9cfd-fce9d9f28ab1):** Browser-based interface where you paste layout requirements and receive complete responsive HTML/CSS with proper viewport configuration and media queries. Accessible from any browser, no installation required. Good for learning responsive patterns and generating boilerplate.[**‍**](https://claude.com/product/claude-code)
 - **[Claude Code](https://claude.com/product/claude-code):** Command-line tool that analyzes existing stylesheets across your codebase, identifies viewport-specific issues, and implements fixes directly in your files. Requires npm installation and API access. Built for refactoring responsive layouts in large codebases.
 
 ### **Start with Claude.ai**
@@ -208,7 +208,7 @@ Finally, Claude Code generates a comprehensive Playwright test suite that valida
 
 ## ‍**Get started**
 
-**Quick prototyping:** Visit [**Claude.ai**](https://claude.ai/redirect/claude_com.v1.adf09e27-3c44-4b60-a010-6839c272afd2) to generate responsive layouts and learn design patterns without any setup. Describe your layout requirements—like a three-column card grid that stacks on mobile—and receive complete HTML and CSS with proper viewport configuration and media queries. It's ideal for understanding responsive techniques and creating boilerplate code you can adapt to your projects.
+**Quick prototyping:** Visit [**Claude.ai**](https://claude.ai/redirect/claude_com.v1.cb72da62-dc69-4096-9cfd-fce9d9f28ab1) to generate responsive layouts and learn design patterns without any setup. Describe your layout requirements—like a three-column card grid that stacks on mobile—and receive complete HTML and CSS with proper viewport configuration and media queries. It's ideal for understanding responsive techniques and creating boilerplate code you can adapt to your projects.
 
 **Codebase refactoring:** When responsive issues span multiple stylesheets or affect your entire application, install [**Claude Code**](https://claude.com/product/claude-code) to systematically analyze and fix layout problems across your project:
 
@@ -246,7 +246,15 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 18, 2026
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
 
@@ -274,13 +282,7 @@ Our best practices moved from the prompt to your setup. Here’s how to set up l
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 14, 2026
-
-### Don't let infrastructure slow down your agent build
-
-Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
-
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 View more
 

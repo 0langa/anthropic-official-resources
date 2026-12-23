@@ -1,116 +1,63 @@
 # Build with Claude
 
-Courses and tutorials from Anthropic for developers. Learn Claude Code and the Claude API, then build agents with MCP, skills, and tool use.
+Claude Code, the Claude API, and agents
 
-## Start here
+[Start with Claude Code 101](https://academy.claude.com/courses/claude-code-101/what-is-claude-code)Save all to your journey
 
-[### Claude Code 101
+## Start with Claude Code
 
-Use Claude Code on your codebase, so tasks that took an afternoon can fit in one session.
+- [Claude Code 101
 
-·Course·12 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-code-101)[### Claude Code in action
+  What Claude Code is, how it works, and the core workflows for real work.
 
-Run long, hands-off Claude Code sessions you can trust: steer, configure, automate, and verify
+  ·Course·12 lessons·1 quiz·1.5 hr
 
-·Course·9 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/claude-code-in-action)[### Claude Platform 101
+  ·Course·12 lessons·1 quiz·1.5 hr](https://academy.claude.com/courses/claude-code-101/what-is-claude-code)
+- [Claude Code in action
 
-Build on the Claude Platform from your first API call, so Claude can become part of your product.
+  Run long, hands-off sessions you can trust.
 
-·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
+  ·Course·9 lessons·1 quiz·1 hr
 
-## Learn Claude Code
+  ·Course·9 lessons·1 quiz·1 hr](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 
-[## Introduction to agent skills
+## Teach Claude Code how you work
 
-Teach Claude Code your standards once with skills, so it applies them consistently.
+- [Introduction to agent skills
 
-·Course·6 lessons·1 hr](https://academy.claude.com/courses/introduction-to-agent-skills)
+  Write skills that Claude Code follows when a task calls for them.
 
-[## Introduction to subagents
+  ·Course·6 lessons·1 hr
 
-Delegate tasks to Claude Code subagents that work in their own context windows and return focused summaries.
+  ·Course·6 lessons·1 hr](https://academy.claude.com/courses/introduction-to-agent-skills/what-are-skills)
+- [Introduction to subagents
 
-·Course·4 lessons·45 min](https://academy.claude.com/courses/introduction-to-subagents)
+  Split a big task across subagents that work in parallel.
 
-[![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)
+  ·Course·4 lessons·30 min
 
-## Choosing the right effort level in Claude Code
+  ·Course·4 lessons·30 min](https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents)
 
-Match the effort in Claude Code to each task, so you can spend just the tokens the work needs.
+## Build on the Claude API
 
-·Tutorial·15 min](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)
+- [Claude Platform 101
 
-[![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)
+  Start from your first API call, even if you’ve only used Claude in chat.
 
-## Using Claude Code Remote Control
+  ·Course·13 lessons·1 quiz·1.5 hr
 
-Steer a Claude Code session from your phone, so you can leave your desk.
+  ·Course·13 lessons·1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)
+- [Build an MCP server
 
-·Tutorial·3 min](https://academy.claude.com/tutorials/using-claude-code-remote-control)
+  Connect Claude to outside services with your own MCP server.
 
-## Learn the Claude API
+  ·Course·13 lessons·1 quiz·2.5 hr
 
-[## Building with the Claude API
+  ·Course·13 lessons·1 quiz·2.5 hr](https://academy.claude.com/courses/build-an-mcp-server/choose-how-claude-reaches-your-system)
+- [Introduction to evals
 
-The full spectrum of working with Anthropic models using the Claude API: prompting, tool use, RAG, agents, MCP, and production patterns.
+  Test your prompts and choose a model with a small eval on your own data.
 
-·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
+  ·Course·4 lessons·1 quiz·1 hr
 
-[![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
-
-## What is Claude Managed Agents?
-
-See what Claude Managed Agents lets you build, to decide if it fits your project.
-
-·Tutorial·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
-
-### Claude with your cloud provider
-
-[Amazon Bedrock65 lessons · 8 quizzes](https://academy.claude.com/courses/claude-with-amazon-bedrock)[Google Cloud66 lessons · 9 quizzes](https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai)
-
-## Build agents with MCP and tool use
-
-- [Introduction to Model Context ProtocolCourse10 lessons · 1 quiz
-
-  ·Course·10 lessons · 1 quiz](https://academy.claude.com/courses/introduction-to-model-context-protocol)
-- [Model Context Protocol: Advanced topicsCourse11 lessons · 1 quiz
-
-  ·Course·11 lessons · 1 quiz](https://academy.claude.com/courses/model-context-protocol-advanced-topics)
-- [Tool use with the Messages APICourse9 lessons · 1 quiz
-
-  ·Course·9 lessons · 1 quiz](https://academy.claude.com/courses/tool-use-with-the-messages-api)
-- [Building effective agents www.anthropic.com—
-
-  ·www.anthropic.com
-
-   (opens in new tab)](https://www.anthropic.com/engineering/building-effective-agents)
-- [Claude Agent SDK overview code.claude.com—
-
-  ·code.claude.com
-
-   (opens in new tab)](https://code.claude.com/docs/en/agent-sdk/overview)
-
-## Prompt engineering, context, and evals
-
-- [Introduction to evalsCourse4 lessons · 1 quiz
-
-  ·Course·4 lessons · 1 quiz](https://academy.claude.com/courses/introduction-to-evals)
-- [Prompt engineering best practices platform.claude.com—
-
-  ·platform.claude.com
-
-   (opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
-- [Interactive prompt engineering tutorial github.com—
-
-  ·github.com
-
-   (opens in new tab)](https://github.com/anthropics/prompt-eng-interactive-tutorial)
-- [Effective context engineering for AI agents www.anthropic.com—
-
-  ·www.anthropic.com
-
-   (opens in new tab)](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
-
-## More resources
-
-[Developer docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/home)[Claude Code docs code.claude.com (opens in new tab)](https://code.claude.com/docs/en/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Claude Console platform.claude.com (opens in new tab)](https://platform.claude.com/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+  ·Course·4 lessons·1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model)

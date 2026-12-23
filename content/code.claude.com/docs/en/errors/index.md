@@ -119,7 +119,7 @@ The following table lists error messages and the section or step for each.
 | `Failed to authenticate: OAuth token revoked` | [Authentication](#oauth-token-revoked-or-expired) |
 | `Your account does not have access to Claude. Please login again or contact your administrator.` | [Authentication](#oauth-token-revoked-or-expired) |
 | `API Error: 401 Invalid authentication credentials` | [Authentication](#api-error-401-invalid-authentication-credentials) |
-| `Login expired · Please run /login` | [Authentication](#login-expired) |
+| `Login expired · Please run /login` / `Login expired · Sign in again to continue` | [Authentication](#login-expired) |
 | `Authentication error · This may be a temporary network issue` in a cloud session | Send your message again. |
 | `login required — run /login` in agent view | If a message listed in this table follows it, use that row. Otherwise run `/login`. |
 | `Warning: this sign-in` | [Check when a stored login ends](/docs/en/authentication#check-when-a-stored-login-ends) |
@@ -227,6 +227,7 @@ The following table lists error messages and the section or step for each.
 | `Prompt is too long · automatic compaction failed:` | [Request errors](#prompt-is-too-long) |
 | `Prompt is too long · this conversation is a single exchange` / `A single-exchange conversation cannot be compacted` | [Request errors](#prompt-is-too-long) |
 | `Prompt is too long · the provider said:` | [Request errors](#prompt-is-too-long) |
+| `Prompt is too long · compacted` / `Compacted, but the messages alone are still` / `Compacted, but nothing more can be compacted` | [Request errors](#prompt-is-too-long) |
 | `Context limit reached · /compact or /clear to continue` | [Request errors](#prompt-is-too-long) |
 | `Context limit reached · /clear to continue` | [Request errors](#prompt-is-too-long) |
 | `Could not compact` | Run the command the message names. If it names none, fix any error it shows, then run `/compact`. |
@@ -423,6 +424,7 @@ The following table lists error messages and the section or step for each.
 | `No conversation found with session ID: <session-id>` | [Command-line errors](#no-conversation-found-with-the-session-id) |
 | `This conversation is also open in` followed by `can't see each other's work` | [Branch a session](/docs/en/sessions#branch-a-session) |
 | `The original session is still open and keeps its goal` | [Keep Claude working toward a goal](/docs/en/goal) |
+| `Every session you can continue here is archived` | [Archive a session](/docs/en/sessions#archive-a-session) |
 | `Windows reported an error (EBADF) when Claude Code read this session's transcript file` | [Command-line errors](#windows-reported-an-error-ebadf) |
 | `Failed to resolve base branch "HEAD"` / `Failed to resolve HEAD in <folder>` | [Run parallel sessions with worktrees](/docs/en/common-workflows#run-parallel-sessions-with-worktrees) |
 | `points to a bare repository` | [Manage worktrees manually](/docs/en/worktrees#manage-worktrees-manually) |
@@ -731,6 +733,7 @@ The following table lists error messages and the section or step for each.
 | `hook needs quotes around a path with a space` | [Configuration warnings](#hook-needs-quotes-around-a-path-with-a-space) |
 | `Instruction file not loaded` | [Configuration warnings](#instruction-file-not-loaded) |
 | `~/.claude/CLAUDE.md and ~/.claude/rules no longer load here because CLAUDE_CONFIG_DIR is set` / `~/.claude/CLAUDE.md no longer loads` | Add `@~/.claude/CLAUDE.md` to the `CLAUDE.md` file in your [`CLAUDE_CONFIG_DIR`](/docs/en/env-vars#variables) directory, and make that directory's `rules` folder a symlink to `~/.claude/rules` to keep your rules. |
+| `CLAUDE_CONFIG_DIR needs a full path` | [Set variables in settings files](/docs/en/env-vars#in-settings-files) |
 | `Not loaded: rename <path>, then restart — its name uses "<name>", a name reserved for the skills synced from your claude.ai account` | [Configuration warnings](#a-skill-command-or-workflow-wasnt-loaded-because-its-name-is-reserved) |
 | `N skill or command names refused: run with --debug to see which ([names]), rename, then restart` | [Configuration warnings](#skill-or-command-name-refused) |
 | `Ignoring N permissions.allow entries from ... this workspace has not been trusted` | [Configuration warnings](#workspace-has-not-been-trusted) |
@@ -784,6 +787,7 @@ The following table lists error messages and the section or step for each.
 | `headersHelper not run — this workspace has no persisted trust` | [Configuration warnings](#headershelper-not-run) |
 | `Invalid permission rule "..." was skipped: Malformed Tool(content) rule` | [Configuration warnings](#malformed-tool-content-rule) |
 | `matches no tool · check for typos` / `matches no known tool — check for typos` | [Configuration warnings](#matches-no-tool) |
+| `Parentheses in an MCP rule work only in deny and ask rules on one tool` | [Match a parameter on an MCP tool](/docs/en/permissions#match-a-parameter-on-an-mcp-tool) |
 | `lets <tool> run without asking only in the working directories` / `adds nothing to <tool>'s default` | [Allow a file tool outside the working directories](/docs/en/permissions#allow-a-file-tool-outside-the-working-directories) |
 | `The parentheses need a parameter and a value` / `reads <letter> as a parameter name, not a drive` | Follow the fix in the message. |
 | `... is not matched by file permission checks` | [Configuration warnings](#is-not-matched-by-file-permission-checks) |
@@ -1797,13 +1801,17 @@ Claude Code tried to renew your saved claude.ai login and the OAuth service reje
 Login expired · Please run /login
 ```
 
+You might see `Login expired · Sign in again to continue` instead.
+
 In [non-interactive mode](/docs/en/headless) (`-p`) and the [Agent SDK](/docs/en/agent-sdk/overview), the message reads as follows, and the structured error code is `authentication_failed`:
 
 ```text theme={null}
 Failed to authenticate: OAuth session expired and could not be refreshed
 ```
 
-If the login reached its time limit, both messages say `reached its time limit` instead on Claude Code v2.1.318 or later. For a `Login expired` message that ends with `or re-authenticate your Anthropic profile`, see [Anthropic profile login expired](#anthropic-profile-login-expired).
+If the login reached its time limit, the `/login` and non-interactive messages say `reached its time limit` instead on Claude Code v2.1.318 or later.
+
+For a `Login expired` message that ends with `or re-authenticate your Anthropic profile`, see [Anthropic profile login expired](#anthropic-profile-login-expired).
 
 When the renewal fails because the account itself is suspended, Claude Code shows [Your account is on hold](#your-account-is-on-hold) instead.
 
@@ -2952,7 +2960,7 @@ The API refused the request as one the model can't process. The message is the A
 API Error: 400 Request rejected as unprocessable by the model (too many or oversized images, or unsupported parameters)
 ```
 
-Claude Code can remove the oldest images and documents from a refused request and send it again. Before v2.1.290, Claude Code didn't remove images on this refusal, so a long session that accumulated hundreds of them could fail with this error on every turn.
+Claude Code v2.1.290 or later can remove older images and documents from a refused request and send it again. On earlier versions, a session with hundreds of images could fail with this error on every turn.
 
 **What to do:**
 
@@ -5126,7 +5134,7 @@ A tool call to an HTTP [MCP server](/docs/en/mcp) or a [claude.ai connector](/do
 MCP server "<name>" connection closed before the tool call was answered. The tool may have run: check whether it did before running it again.
 ```
 
-Repeating the call could repeat the tool's action, such as creating a second issue. Claude Code therefore repeats the call on its own, once, when the server marks the tool as safe to repeat.
+Repeating the call could repeat the tool's action, such as creating a second issue.
 
 **What to do:**
 

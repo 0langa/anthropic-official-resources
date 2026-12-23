@@ -167,7 +167,7 @@ See more
 
 [### Alignment](https://www.anthropic.com/research/team/alignment)
 
-50 posts
+51 posts
 
 Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
 
@@ -185,7 +185,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -197,7 +197,7 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Science](https://www.anthropic.com/science)
 
-23 posts
+24 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -209,7 +209,7 @@ Studies how AI affects people, both individually and collectively.
 
 [### Alignment](https://www.anthropic.com/research/team/alignment)
 
-50 posts
+51 posts
 
 Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
 
@@ -227,7 +227,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -239,7 +239,7 @@ Studies how large language models work internally as a foundation for AI safety.
 
 [### Science](https://www.anthropic.com/science)
 
-23 posts
+24 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 

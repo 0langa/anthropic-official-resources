@@ -1,0 +1,1 @@
+import{r as e}from"../../../../react-m2eh7lvh.js";import{d as t}from"../../../../WidgetCopy-bs7eqha2.js";import"../../../../ResourceWidget-ot25jics.js";import{n}from"../../../../_duet-d4tue9vz.js";var r="/assets/v1/duet-ask-bud3wq8h.png",i="/assets/v1/duet-page-hudjlzps.png",a=e();function o(){let e=t();return(0,a.jsx)(n,{label:e("aria"),first:r,second:i})}export{o as default};

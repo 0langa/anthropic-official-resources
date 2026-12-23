@@ -4,23 +4,23 @@ Live sessions and on-demand recordings from the Anthropic team.
 
 ## Featured webinars
 
-[Recurring
+[Recording · Dec 15
 
 ### Claude Code: Foundations 
 
 A hands-on intro to Claude Code: install the CLI, fix a live bug, teach it your codebase with claude.md, and scale agents via MCP.
 
-·Recurring
+·Recording·Dec 15
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recurring
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recording · Dec 8
 
 ### Claude Code: Advanced 
 
-Go deep on Claude Code power skills: context engineering, MCP, hooks and permissions, and agent orchestration in a real codebase.
+Go deep on Claude Code power moves: context engineering with CLAUDE.md, MCP, permissions, hooks, and agent orchestration in a real codebase.
 
-·Recurring
+·Recording·Dec 8
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Recurring
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Recording · Dec 16
 
 ### Building your first workflow with Cowork 
 
@@ -28,23 +28,13 @@ A hands-on build-along launching your first Cowork workflow, covering connectors
 
 APSM
 
-·Recurring
+·Recording·Dec 16
 
  (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
 
 ## Upcoming live webinars
 
-[Upcoming · Dec 22, 10:00 AM PT
-
-### Scheduled tasks: hand Claude the work you repeat every week 
-
-See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
-
-CHEA
-
-·Upcoming·Dec 22·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Upcoming · Jan 20, 3:00 PM GMT
+[Upcoming · Jan 20, 3:00 PM GMT
 
 ### Best Practices for Government: Expanding Claude Across Your Department 
 
@@ -78,7 +68,15 @@ MCOALF
 
 [View all](https://academy.claude.com/all?status=on-demand)
 
-[Recording · Dec 17
+[Recording · Dec 21
+
+### Virtual Claude Workshop 
+
+Hands-on workshop showing Claude, Claude for Excel and PowerPoint, and connectors tackle a real business workday and build tools for your role.
+
+·Recording·Dec 21
+
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Recording · Dec 17
 
 ### Meet Claude Duet: Your Proactive Agent for Work 
 
@@ -89,6 +87,16 @@ KAGMNZ
 ·Recording·Dec 17
 
  (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Recording · Dec 17
+
+### Unified Claude: Security and admins Q&A session 
+
+Guidance for admins and security teams on migrating your org to unified Claude, including governance, security review, and rollout timeline.
+
+APAR
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Recording · Dec 17
 
 ### From Claude Code to an AI-native SDLC 
 
@@ -148,24 +156,4 @@ MW
 
 ·Recording·Nov 12
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)[Recording · Nov 12
-
-### Claude in Microsoft Foundry: control the cost, prove the value 
-
-Lower the cost of your Claude workloads in Microsoft Foundry, keep spend visible with gateways and controls, and prove ROI.
-
-AWASAV
-
-·Recording·Nov 12
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value)[Recording · Nov 10
-
-### Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy 
-
-An admin's guide to documenting how Claude handles your nonprofit's data and putting a one-page AI use policy in place.
-
-MW
-
-·Recording·Nov 10
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)

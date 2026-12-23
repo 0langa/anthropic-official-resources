@@ -21,9 +21,9 @@ Related articles
 
 - Alignment
 
-  Oct 23, 2026
+  Dec 21, 2026
 
-  [An alignment assessment of the UK AISI cybertesting incident](https://www.anthropic.com/research/alignment-assessment-ukaisi)
+  [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 
 [View more](https://www.anthropic.com/search?topic=responsible-scaling-policy)
 

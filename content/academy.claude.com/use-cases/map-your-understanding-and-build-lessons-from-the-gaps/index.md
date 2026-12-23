@@ -1,6 +1,6 @@
 # Map your understanding and build lessons from the gaps
 
-Claude Opus 5.5 traces your confusion to its source. It maps what you already understand, finds the specific misconception underneath, and builds personalized learning experiences around it.
+Claude Opus traces your confusion to its source. It maps what you already understand, finds the specific misconception underneath, and builds personalized learning experiences around it.
 
 20 minPersonalClaude
 
@@ -12,7 +12,7 @@ Try in ClaudeCopy prompt
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-Opus 5.5 maps what you already understand before trying to explain anything. It asks diagnostic questions, finds the specific point where your reasoning breaks, and builds the explanation from that gap.
+Claude Opus maps what you already understand before trying to explain anything. It asks diagnostic questions, finds the specific point where your reasoning breaks, and builds the explanation from that gap.
 
 From a single conversation, it produces three artifacts: an interactive lesson built around your misconception, a workbook that applies the concept to your own data, and a concept map connecting forward. Describe the concept you're stuck on and what you do understand. The prompt below does three things worth copying: it pins down the exact step where understanding breaks, it says what a good explanation would let you do afterward, and it attaches the data the workbook will be built from.
 
@@ -30,16 +30,16 @@ The diagnostic works from conversation alone. Files come in only when you want t
 
 ### Required context[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-- No files needed for the diagnostic itself. If you want a personalized workbook, attach a CSV or XLSX export of your data, the way the example prompt attaches a hiring pipeline export that runs from applications through 12-month retention. Opus 5.5 scans across the full dataset and builds the analysis around your actual figures.
+- No files needed for the diagnostic itself. If you want a personalized workbook, attach a CSV or XLSX export of your data, the way the example prompt attaches a hiring pipeline export that runs from applications through 12-month retention. Opus scans across the full dataset and builds the analysis around your actual figures.
 
 ### Optional context[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
 - Your screening or pipeline data: CSV or XLSX with candidate records, interview scores, hiring decisions, and outcomes, or any data where you're using a signal to screen or sort a population
-- Thinking is always on with Opus 5.5, and a higher [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the model menu lets it think more. For a task like this, where Claude needs to reason carefully about your knowledge structure to find a hidden misconception, that extra reasoning depth makes the diagnostic more precise. You can see Claude's thinking process as it works through the problem.
+- On a paid plan, pick the latest Opus model in the model menu. A higher [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the same menu lets Claude think more. For a task like this, where Claude needs to reason carefully about your knowledge structure to find a hidden misconception, that extra reasoning depth makes the diagnostic more precise. To check what Claude finds, ask it to explain its reasoning.
 
 ## 3. What Claude creates[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-Claude asks diagnostic questions first, probing what you know until it identifies the specific misconception. Then it rebuilds from the gap and produces all three artifacts. Opus 5.5 stays persistent through this entire sequence, and its writing keeps pace: the explanation, lesson, workbook, and concept map all maintain a consistent voice calibrated to your actual comprehension level.
+Claude asks diagnostic questions first, probing what you know until it identifies the specific misconception. Then it rebuilds from the gap and produces all three artifacts. Opus stays persistent through this entire sequence, and its writing keeps pace: the explanation, lesson, workbook, and concept map all maintain a consistent voice calibrated to your actual comprehension level.
 
 Let me figure out where your understanding is solid and where it breaks.
 
@@ -79,7 +79,7 @@ Each follow-up below builds on something the first conversation produced: the si
 
 ### Test it against your own data[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-The workbook gives you the baseline. Push on the signal you most want to believe. Opus 5.5 scans across large files and datasets before responding, so it handles messy real-world numbers without oversimplifying.
+The workbook gives you the baseline. Push on the signal you most want to believe. Opus scans across large files and datasets before responding, so it handles messy real-world numbers without oversimplifying.
 
 *Walk me through which interview criteria actually predict success once you factor in the base rates. I especially want to know about our new case study exercise—we added it in Q3 and our hire quality seems better. Is the case study a real signal or are we seeing what we want to see?*
 
@@ -97,7 +97,7 @@ Open the workbook in Excel and continue the analysis with [Claude for Excel(open
 
 ### Build a longer learning sequence[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-Work through the concept map one piece at a time. Opus 5.5 carries instructions through longer conversations without drifting, so the diagnostic context holds as you move through related topics.
+Work through the concept map one piece at a time. Opus keeps to your instructions through long conversations, so the diagnostic context holds as you move through related topics.
 
 *Now that I understand base rates, I want to build out my understanding of the related concepts on the map—signal detection theory, information gain, and the prosecutor's fallacy. Can you create a learning sequence that covers them one at a time, with a workbook exercise for each?*
 
@@ -109,15 +109,15 @@ Work through the concept map one piece at a time. Opus 5.5 carries instructions 
 
 ### Front-load what you know[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-Opus 5.5 invests in understanding your knowledge structure before trying to change it. The more clearly you describe where your understanding is solid, the faster Claude can locate where it breaks. What you get out mostly reflects what you put in, so spend your effort describing your starting point rather than hunting for the perfect phrasing. “I understand basic probability but I can’t follow base rate arguments” is a sharper starting point than “I don’t understand statistics.” The gap between what clicks and what doesn’t is usually where the misconception lives.
+Opus invests in understanding your knowledge structure before trying to change it. The more clearly you describe where your understanding is solid, the faster Claude can locate where it breaks. What you get out mostly reflects what you put in, so spend your effort describing your starting point rather than hunting for the perfect phrasing. “I understand basic probability but I can’t follow base rate arguments” is a sharper starting point than “I don’t understand statistics.” The gap between what clicks and what doesn’t is usually where the misconception lives.
 
 ### Say it once[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-You don’t need to repeat your requirements or add “and remember to...” reminders. Opus 5.5 follows instructions precisely through the full diagnostic, the artifact construction, and any follow-ups. State what you want upfront and trust that it carries through.
+You don’t need to repeat your requirements or add “and remember to...” reminders. Opus follows instructions closely through the full diagnostic, the artifact construction, and any follow-ups. State what you want upfront and trust that it carries through.
 
 ### Check the workbook against your own data[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
-Before you change a screening step based on the signal audit, pick one figure from it, like the success rate behind your strongest signal, and recount it from the raw rows in your export. If your hand count matches, you can rely on the rest of the tab. If it doesn't, tell Claude which number is off and it rebuilds the calculation and shows its work.
+Before you change a screening step based on the signal audit, pick one figure from it, like the success rate behind your strongest signal, and recount it from the raw rows in your export. If your hand count matches, check one or two more figures before you rely on the tab. If a count doesn't match, tell Claude which number is off and it rebuilds the calculation and shows its work.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps)
 
@@ -135,6 +135,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

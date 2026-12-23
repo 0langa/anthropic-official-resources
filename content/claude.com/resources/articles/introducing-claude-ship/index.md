@@ -94,7 +94,29 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 18, 2026
+[Article Dec 21, 2026
+
+### Claude Opus 5.6 and Claude Sonnet 5.6
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Article Dec 18, 2026
 
 ### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
@@ -108,21 +130,7 @@ Morgan Stanley worked with Anthropic to create agents that trace information and
 
 Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
-
-### How to evaluate new models: four best practices from six teams
-
-Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
-
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
-
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)[Article Dec 17, 2026
-
-### How T-Mobile uses Claude to reimagine the customer experience
-
-From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.
-
-Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 
 View more
 

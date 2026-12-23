@@ -108,12 +108,6 @@ Learn how Claude Skills let you package proven work approaches so Claude automat
 
 ·Use case·15 min](https://academy.claude.com/use-cases/see-what-your-campaign-goal-actually-requires)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-ggft1kqa.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i7l537hu.png)
-
-### See why donor retention beats acquisition, in chat with Claude
-
-·Use case·15 min](https://academy.claude.com/use-cases/see-why-donor-retention-beats-acquisition)
-
 ## Programs and volunteers
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-c3arwr02.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hzh4q2ol.png)
@@ -170,11 +164,11 @@ Learn how Claude Skills let you package proven work approaches so Claude automat
 
 ·Use case·10 min](https://academy.claude.com/use-cases/create-a-company-newsletter)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-k5oxrrdq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-orgsju4c.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-b9tjjlgm.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c5dd1y7u.png)
 
-### Surface themes from all your feedback channels
+### Analyze patterns in user feedback
 
-·Use case·Research·15 min](https://academy.claude.com/use-cases/surface-themes-from-all-your-feedback-channels)
+·Use case·Product·15 min](https://academy.claude.com/use-cases/analyze-patterns-in-user-feedback)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-o7v3ovgz.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dqa49rlu.png)
 
@@ -208,9 +202,9 @@ Learn how Claude Skills let you package proven work approaches so Claude automat
 - [Claude for Nonprofits: Data handling and your AI use policyTutorial25 min
 
   ·Tutorial·25 min](https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy)
-- [Claude Enterprise Administrator GuideTutorial20 min
+- [Claude Enterprise Owner GuideTutorial30 min
 
-  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+  ·Tutorial·30 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 - [Generate an AI policyUse case15 min
 
   ·Use case·15 min](https://academy.claude.com/use-cases/generate-an-ai-policy)

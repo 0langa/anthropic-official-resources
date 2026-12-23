@@ -643,6 +643,7 @@ With fetching off, you can't:
 * Run [`/access`](/docs/en/commands)
 * Run [`/project` or `/tags`](/docs/en/commands)
 * Run [`/notifications`](/docs/en/commands) or turn on previews with [`showNotificationPreviews`](/docs/en/settings-reference#shownotificationpreviews)
+* [Archive a session](/docs/en/sessions#archive-a-session) from the session picker
 * Automatically sync the [skills](/docs/en/skills#where-synced-skills-load) and [plugins](/docs/en/plugins/loading#synced-plugins) enabled for your claude.ai account into your terminal sessions. If you turned fetching off with only `DISABLE_TELEMETRY` or `DO_NOT_TRACK`, you can still sync on v2.1.341 or later. Check the other sync requirements for [skills](/docs/en/skills#where-synced-skills-load) and [plugins](/docs/en/plugins/loading#sign-in-requirements-for-terminal-sync)
 * [Save an auto-compact window for cloud sessions](/docs/en/model-config#save-a-window-for-cloud-sessions) from the terminal or VS Code
 * Turn on the [You should know mod](/docs/en/interactive-mode#you-should-know-suggestions)

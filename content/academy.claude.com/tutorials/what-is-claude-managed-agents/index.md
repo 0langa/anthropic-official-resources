@@ -1,63 +1,107 @@
-# What is Claude Managed Agents?
+Lesson 11 of 13 · Claude Platform 101What are managed agents?
 
-See what Claude Managed Agents lets you build, to decide if it fits your project.
+# What are managed agents?
 
-4 minClaude Platform
+Lesson 117 min
 
-![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
+Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
-Embedded media: https://www.youtube-nocookie.com/embed/NLWiIj47IdI?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-platform-101%2Fwhat-are-managed-agents)
 
-What is Claude Managed Agents? · 4 min
+Embedded media: https://www.youtube-nocookie.com/embed/haeslvB0zpg?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-Claude Managed Agents is a suite of APIs for building and deploying agents at scale. You define agents with specific tools, personas, and capabilities. You configure sandbox environments with the right packages and network controls. You fire off sessions from your own application, and then Claude does the work inside an isolated container with full file system access, bash execution, and web search.
+What are managed agents?
 
-I have right here a Kanban board sitting on top of Managed Agents. I drag one over to the In Progress, and then that fires off a session automatically. Now, the ticket says "Optimize website performance." So my backend creates a session. It points to an environment that I configured with Lighthouse and Puppeteer pre-installed and mounts my GitHub repo into that container. Claude has the codebase, the tools, and a rubric: Lighthouse score above 90, no render-blocking resources, all images lazy loaded.
+**Claude Managed Agents** is a suite of APIs for building and deploying
+agents at scale. You define agents with specific tools, personas, and
+capabilities. You configure sandbox environments with the right packages and
+network controls. Then you fire off sessions from your own application, and
+Claude does the work inside an isolated container with full file system
+access, bash execution, and web search.
 
-And then we can see here that Claude runs the audit. It starts compressing images, inlining CSS, deferring scripts. Every tool call streams back to the board in real time through the event stream. So the rubric kicks in. A separate grader running in its own context window evaluates the output against my criteria. Claude reads that feedback, goes back in, fixes what it misses, and then resubmits. Good, we're up to 96. And note that I can drag a second ticket over while the first is still running. Two sessions, two containers, two separate tasks running in parallel.
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=haeslvB0zpg)
 
-So I have another agent here that's job is to track prices and plan changes across every SaaS tool that our company pays for and have a report ready before stand-up. Common. Claude searches the web for current pricing pages, checks for plan tier changes, flags new features that might affect your contracts. It then runs a cost analysis in Python inside of that sandbox. And then it also uses an Excel spreadsheet skill and writes an executive summary. And when the report is ready, Claude posts a link to Slack and creates a review task in Asana, both through MCP servers.
+## The agent loop, hosted for you[](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
 
-The agent also reads from and writes to a memory store. Before it starts, it checks what it found last week. After it finishes, it stores what's changed. So next Monday's report says "Cloud compute 15% lower since last week" instead of listing the same static pricing data.
+Under the hood, this is an **agent loop**: Claude reasons, calls a tool, reads the result, and repeats until the job is done. If you've built agents before, you've probably written this kind of loop yourself. Managed agents takes that same loop and hosts it on Anthropic's infrastructure, so you don't have to run it.
 
-I have an alert here that fired from my monitoring stack. A custom tool on my backend receives the alert payload and sends it into a new session as a tool result. This session uses multi-agent coordination. A coordinator agent receives the alert and delegates to three specialists, each running in their own context window on the same shared file system. The specialists report back. The coordinator synthesizes their findings into a single incident summary. And before it posts the update to Slack, the permissions policy fires. And so I see the draft on screen, approve it, and the message goes out.
+You'll find Managed Agents in its own section of the Claude Console.
 
-Memory ties all of this together. The coordinator checks past incidents in the memory store and flags a pattern: "This looks like the DNS resolution issue from two weeks ago that was caused by a misconfigured TTL." So that means that the next time a similar alert fires, the agent starts with that context instead of diagnosing from scratch.
+The best way to understand what this unlocks is to walk through a few examples.
 
-Managed Agents gives developers the tools to deliver a fully managed, stateful agent experience with agents, sessions, environments, tools, MCP, memory, outcomes, and multi-agent coordination. You define what done looks like. Claude works until it gets there.
+## Example 1: A Kanban board that does the work[](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=NLWiIj47IdI)
+Picture a Kanban board sitting on top of managed agents. You drag a ticket into the "in progress" column, and that fires off a **session** automatically. Say the ticket reads "optimize website performance." Here's what happens:
 
-Claude works until the job is done. This video demos a Kanban board that fires agent sessions on ticket drag, a weekly SaaS pricing research agent, with persistent memory, and a multi-agent incident response system with human-in-the-loop approval. Outcomes, multi-agent orchestration, and memory are part of the Claude Managed Agents beta, enabled by default for all API accounts. MCP tunnels and dreaming are in limited research preview — apply here for early access: [https://claude.com/form/claude-managed-agents(opens in new tab)](https://claude.com/form/claude-managed-agents)
+1. Your back end creates a session.
+2. The session points to an **environment** you configured with Lighthouse and Puppeteer pre-installed.
+3. Your GitHub repo gets mounted into the container.
+
+Now Claude has the codebase, the tools, and a **rubric** that defines what done looks like:
+
+- Lighthouse score above 90
+- No render-blocking resources
+- All images lazy loaded
+
+Claude runs the audit, then starts compressing images, inlining CSS, and deferring scripts. Every tool call streams back to the board in real time through the **event stream**, so you can watch the work as it happens.
+
+Then the rubric kicks in. A separate **grader**, running in its own context window, evaluates the output against your criteria. Claude reads that feedback, goes back in, fixes what it missed, and resubmits. In the demo, that loop takes the Lighthouse score up to 96.
+
+One more thing: you can drag a second ticket over while the first is still running. Two sessions, two containers, two separate tasks running in parallel.
+
+![A Kanban development board with two tickets in the In Progress column, each running its own agent session and streaming tool call events](https://academy.claude.com/assets/media/f2c489c96e8b17d074b04f4c24dfd19f290ec665bdcb5bfae3b3ea253edbf802.png)
+
+## Example 2: A recurring research agent with memory[](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
+
+Here's a different shape of agent: one whose job is to track prices and plan changes across every SaaS tool your company pays for, with a report ready before stand-up.
+
+![The Pricing Research app with a Run Weekly Report button, an empty agent activity feed, a memory panel, and a deliverables list with an Excel report and executive summary](https://academy.claude.com/assets/media/682c8b1726cb7c24d8b52430bb9e77c013fd6d6fe23ee144be57426fe75c83aa.png)
+
+On each run, the agent:
+
+- Searches the web for current pricing pages, checks for plan tier changes, and flags new features that might affect your contracts
+- Runs a cost analysis in Python inside the sandbox
+- Uses an Excel spreadsheet skill and writes an executive summary
+- Posts a link to Slack and creates a review task in Asana, both through **MCP servers**
+
+The agent also reads from and writes to a **memory store**. Before it starts, it checks what it found last week. After it finishes, it stores what changed. So next Monday's report can say "compute costs are 15% lower since last week" instead of listing the same static pricing data every time.
+
+![The memory panel listing last week's findings, including vendor pricing changes and a total monthly spend estimate the agent stored for its next run](https://academy.claude.com/assets/media/86b9b49f11ba4c0946dd95218cd5c7b5daaad4a0fada12b9a8709b258df6bfb3.png)
+
+## Example 3: Incident response with multiple agents[](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
+
+Now imagine an alert fires from your monitoring stack. Your back end receives the alert payload and sends it into a new session as a user message. If an agent needs more from your monitoring stack, it calls a **custom tool**: your back end runs it and returns the result to the same session. This session uses **multi-agent coordination**:
+
+- A **coordinator agent** receives the alert and delegates to three specialists.
+- Each specialist runs in its own context window on the same shared file system.
+- The specialists report back, and the coordinator synthesizes their findings into a single incident summary.
+
+![An incident response dashboard for an API latency spike alert, with Diagnostics, Log Analysis, and Communications specialist panels pending while a Past Incidents panel searches memory for patterns](https://academy.claude.com/assets/media/3b13fbf85dfdb9de7661bacdcf8972dfe939bc9953b06563d22dcf72a4aff403.png)
+
+Before the summary goes to Slack, the **permission policy** fires. You see the draft on screen, approve it, and the message goes out. Sensitive actions wait for a human.
+
+Memory ties all of this together. The coordinator checks past incidents in the memory store and flags a pattern: "this looks like the DNS resolution issue from two weeks ago that was caused by a misconfigured TTL." The next time a similar alert fires, the agent starts with that context instead of diagnosing from scratch.
+
+## The building blocks[](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
+
+Across these examples, managed agents gives developers the tools to deliver a fully managed, stateful agent experience built on:
+
+- **Agents** — definitions with specific tools, personas, and capabilities
+- **Sessions** — individual runs you fire off from your own application
+- **Environments** — sandboxes with the right packages and network controls
+- **Tools** — including custom tools on your back end
+- **MCP** — connections to services like Slack and Asana
+- **Memory** — a store the agent reads before starting and writes to when done
+- **Outcomes** — rubrics and graders that define and check what done looks like
+- **Multi-agent coordination** — coordinators delegating to specialists
+
+## Recap[](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
+
+- **Claude Managed Agents** is a suite of APIs for building and deploying agents at scale, hosted on Anthropic's infrastructure.
+- It runs the familiar agent loop — reason, call a tool, read the result, repeat — inside an isolated container with file system access, bash execution, and web search.
+- Sessions run in environments you configure, work in parallel, and stream tool calls back to your app in real time.
+- Rubrics and separate graders let you define success criteria; Claude iterates until it meets them.
+- Memory, MCP servers, custom tools, permission policies, and multi-agent coordination round out the stateful agent experience.
+- You define what done looks like. Claude works until it gets there.
 
 Was this helpful?
-
-## Up next
-
-- [Building effective human-agent teams (beta)
-
-  ·Course·5 lessons·1 quiz·45 min
-
-  ·Course](https://academy.claude.com/courses/building-effective-human-agent-teams)[Start Building effective human-agent teams (beta)](https://academy.claude.com/courses/building-effective-human-agent-teams)
-
-
-## Video transcript
-
-# What is Claude Managed Agents?
-
-Claude Managed Agents is a suite of APIs for building and deploying agents at scale. You define agents with specific tools, personas, and capabilities. You configure sandbox environments with the right packages and network controls. You fire off sessions from your own application, and then Claude does the work inside an isolated container with full file system access, bash execution, and web search.
-
-I have right here a Kanban board sitting on top of Managed Agents. I drag one over to the In Progress, and then that fires off a session automatically. Now, the ticket says "Optimize website performance." So my backend creates a session. It points to an environment that I configured with Lighthouse and Puppeteer pre-installed and mounts my GitHub repo into that container. Claude has the codebase, the tools, and a rubric: Lighthouse score above 90, no render-blocking resources, all images lazy loaded.
-
-And then we can see here that Claude runs the audit. It starts compressing images, inlining CSS, deferring scripts. Every tool call streams back to the board in real time through the event stream. So the rubric kicks in. A separate grader running in its own context window evaluates the output against my criteria. Claude reads that feedback, goes back in, fixes what it misses, and then resubmits. Good, we're up to 96. And note that I can drag a second ticket over while the first is still running. Two sessions, two containers, two separate tasks running in parallel.
-
-So I have another agent here that's job is to track prices and plan changes across every SaaS tool that our company pays for and have a report ready before stand-up. Common. Claude searches the web for current pricing pages, checks for plan tier changes, flags new features that might affect your contracts. It then runs a cost analysis in Python inside of that sandbox. And then it also uses an Excel spreadsheet skill and writes an executive summary. And when the report is ready, Claude posts a link to Slack and creates a review task in Asana, both through MCP servers.
-
-The agent also reads from and writes to a memory store. Before it starts, it checks what it found last week. After it finishes, it stores what's changed. So next Monday's report says "Cloud compute 15% lower since last week" instead of listing the same static pricing data.
-
-I have an alert here that fired from my monitoring stack. A custom tool on my backend receives the alert payload and sends it into a new session as a tool result. This session uses multi-agent coordination. A coordinator agent receives the alert and delegates to three specialists, each running in their own context window on the same shared file system. The specialists report back. The coordinator synthesizes their findings into a single incident summary. And before it posts the update to Slack, the permissions policy fires. And so I see the draft on screen, approve it, and the message goes out.
-
-Memory ties all of this together. The coordinator checks past incidents in the memory store and flags a pattern: "This looks like the DNS resolution issue from two weeks ago that was caused by a misconfigured TTL." So that means that the next time a similar alert fires, the agent starts with that context instead of diagnosing from scratch.
-
-Managed Agents gives developers the tools to deliver a fully managed, stateful agent experience with agents, sessions, environments, tools, MCP, memory, outcomes, and multi-agent coordination. You define what done looks like. Claude works until it gets there.
-

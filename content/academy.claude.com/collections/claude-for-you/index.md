@@ -6,9 +6,9 @@ Make Claude part of how you think, learn, and get things done, starting from you
 
 [### Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
 
-·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
+·Course·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-khg817wt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h1zlg9b3.png)
 

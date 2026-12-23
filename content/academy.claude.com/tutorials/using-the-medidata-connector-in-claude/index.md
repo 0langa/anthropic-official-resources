@@ -77,13 +77,3 @@ Technical details of the Medidata integration can be found in [Medidata’s MCP 
 - “We need to import external lab data into Data Connect. How do I do this and ensure alignment with our SOPs?”
 
 Was this helpful?
-
-## Up next
-
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-b40r1i48.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iwxson9h.png)
-
-  Using PitchBook for investment research
-
-  ·Tutorial·10 min
-
-  ·Tutorial](https://academy.claude.com/tutorials/using-pitchbook-for-investment-research)[Start Using PitchBook for investment research](https://academy.claude.com/tutorials/using-pitchbook-for-investment-research)

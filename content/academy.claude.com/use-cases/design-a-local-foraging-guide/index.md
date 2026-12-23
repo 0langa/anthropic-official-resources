@@ -1,116 +1,142 @@
-# Design a local foraging guide
+# Build interactive diagram tools
 
-Build artifacts where the map is the menu. Select your state on an interactive map browse by category and export a printable reference.
+From body systems to molecular structures, turn a detailed prompt into a working reference app with the depth and design you specify.
 
 15 minPersonalClaude
 
 Try in ClaudeCopy prompt
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-cytcoq0y.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gd5fhpr8.png)
+![](https://academy.claude.com/assets/v1/thumbnail.light-lmzl8w8i.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-b11puwfg.png)
 
-![Design a local foraging guide result](https://academy.claude.com/assets/media/ed7d8a7bb4765887219cdedc784a8fcbc6476c9d6af3c25ad483b4d756591c7e.png)[Open artifact](https://claude.ai/public/artifacts/fb72e7a7-3e0f-4f81-859b-0e7a4667cb21)
+![Build interactive diagram tools result](https://academy.claude.com/assets/media/2107a3d198dafd3f1c12baff93a767bc6d8f74e6f4a958eb986ce69640b0b616.png)[Open artifact](https://claude.ai/public/artifacts/f83ae1ec-6136-4b37-a502-4405235ebb05)
 
-## 1. Describe the task[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+## 1. Describe the task[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-Build a location-aware guide to wild plants in your region. Select your state on an interactive map, browse plants by category, see what's in season now, and export a printable field reference.
+Claude can build interactive tools that let you engage with material directly, whether that's anatomy, chemistry diagrams, or historical timelines. The precision of your prompt shapes the sophistication of the result.
 
-Tell Claude the tool's purpose, the interaction flow, and your design direction. Specific functional requirements and aesthetic cues produce more polished results.
+Describe the experience you want: what you're learning, how you want to interact with it, where the data comes from, and your aesthetic standards. Think of your prompt as a design brief.
 
-I want to build a foraging guide for someone new to wild edibles and unsure where to start.
+You don't need to start this specific. Begin with the experience you want, then fold in technical constraints like the SVG fill and UBERON notes as you discover what trips the build up.
 
-What it should do:
+Build an **interactive anatomy explorer** using @ebi-gene-expression-group/anatomogram from npm. Use homo\_sapiens.male.svg and homo\_sapiens.brain.svg. Don't generate diagrams yourself—these SVGs contain accurate illustrations with UBERON ontology IDs already embedded. Embed the SVGs directly into the HTML—no fetch requests needed.
 
-- Let users click their state on an interactive US map to see regional foraging data (fetch map data from the us-atlas TopoJSON CDN at [https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json(opens in new tab)](https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json) and render with D3's geoAlbersUsa projection)
-- Browse edible plants by category and show a 12-month season bar for each species so users see harvest windows at a glance
-- Let users tap any plant to expand details, then let users add plants to a personal foraging list and export a printable field guide with their selected species and safety reminders
+**Critical:** The SVGs style all elements with fill:none;stroke:none by default, making them invisible. After loading, apply default fills and strokes before any other styling. Also set cleanupIds: false when optimizing (the UBERON IDs are how you target elements) and remove the visibility:hidden attribute in JavaScript.
 
-Design: Quiet and organic. Warm cream, muted sage, soft olive. Think field journal meets editorial magazine—sophisticated but approachable. Smooth transitions, rounded corners, good type hierarchy.
+**Design requirements:** Restrained and sophisticated. No glows, no emojis, no neon. Warm colors over cold. Serif headings, sans-serif body, monospace for data. Think premium medical reference, not generic AI output.
+
+Add tabbed information panels, physical-feeling sound feedback, and content rich enough to actually learn from. Build to flagship quality from the start—I'll iterate until this is exceptional.
 
 
 
 Open in Claude
 
-## 2. Give Claude context[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+## 2. Give Claude context[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-Claude builds working artifacts directly in conversation. Check that Artifacts and **Create and edit files** (also called **Code execution and file creation**) are on in [Settings(opens in new tab)](https://claude.ai/settings/capabilities) so Claude can create interactive applications you can use immediately.
+The prompt above supplies its own context: the data source (the anatomogram package with its UBERON IDs), the interaction model (hover, click, tabbed body systems), and the design standard (premium medical reference, warm colors, serif headings). Claude builds from exactly what you pin down, so each of those choices shows up in the result.
 
-This lets Claude generate apps with full interactivity—maps, state management, data visualization—that render right in the chat. No deployment needed.
+### Required context[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-### Required context[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+Artifacts are standalone, interactive outputs that Claude creates in a dedicated window alongside your conversation. When you ask for an interactive tool like this anatomy explorer, Claude typically builds it as an artifact automatically, rendered and ready to use.
 
-Nothing to upload.
+### Optional context[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-## 3. What Claude creates[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+For complex multi-component apps, raise the [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the model menu, or turn on thinking if your model has that toggle, so Claude can plan architecture before building.
 
-Claude produces a complete, working foraging guide beginning with an interactive US map where clicking a state reveals regional plant data.
+## 3. What Claude creates[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-I've built your Wild Edibles Field Guide. Here's what you can do:
+Claude builds a fully functional React application with the visual design, interaction patterns, and educational content you specified, ready to use immediately in the artifact viewer.
 
-**Explore by region** — Click any highlighted state on the map. The guide currently includes data for the Pacific Northwest (Washington, Oregon, Idaho) and Northeast (Maine through Maryland). Other regions show as coming soon.
+Done! I've built your anatomy explorer with the medical-grade SVGs, proper UBERON targeting, and the restrained design system you described.
 
-**Browse by category** — Once you've selected a state, use the tabs to explore wild greens, berries, mushrooms, roots, and nuts available in your region.
+What's included:
 
-**Check seasonality** — Each plant card shows a 12-month bar indicating harvest windows. The current month is highlighted so you immediately see what's in season.
+**1. Dual-view explorer**
 
-**Dig deeper** — Tap any card to expand details: where to find it, how to prepare it, and any look-alikes to watch for. Plants with dangerous look-alikes show a warning panel.
+Toggle between full-body and brain views. The full-body view organizes systems by color (skeletal, muscular, nervous, circulatory, respiratory, digestive) with proper anatomical positioning.
 
-**Build your list** — Click the + button to add plants to your foraging list. Your selections appear in a floating panel that tracks your count.
+**2. Interactive elements**
 
-**Export a field guide** — When you're ready, export generates a printable reference with your selected species, preparation notes, and safety reminders.
+Hover any structure to see its name, UBERON ID, and primary function. Click for deeper information: clinical relevance, related structures, and quick facts. I've populated approximately 40 structures with learning-grade content.
 
-View your Field Guide
+**3. System filters**
 
-## 4. Follow up prompts[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+Tabs let you isolate individual body systems. When you select "Skeletal," non-skeletal structures fade while relevant bones gain emphasis and become interactive.
+
+**4. Sound design**
+
+Subtle audio feedback on hover and selection. Soft clicks and tones that feel physical, not digital. Muted by default; toggle in the corner.
+
+**5. Design details**
+
+Warm beige background, terracotta and slate accents, no harsh colors. Playfair Display for headings, Inter for body text, IBM Plex Mono for data. Generous whitespace, no visual clutter.
+
+## 4. Follow up prompts[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
 Continue the conversation with Claude to refine, expand, or explore further.
 
-### Swap in verified information[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+### Add self-testing[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-The guide uses sample data to demonstrate how it works. Once you're happy with how it looks and feels, ask Claude to research real species for your region—actual harvest seasons, verified identification details, up to date safety warnings.
+Layer in more functionality, like an active learning mode that reinforces retention.
 
-Replace the examples in the artifact with current foraging data for my region. Research verified harvest windows, accurate identification tips, and documented look-alikes. I want to use this in the field.
-
-
-
-Open in Claude
-
-### Identify something in the field[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
-
-Upload a photo and work backwards from what's in front of you.
-
-I've attached a photo of something I've found along the trail. Based on the image and my region, what could it be? What should I check in person—gill structure, spore print, smell—to confirm? Tell me what you can and can't determine from the photo alone.
+Add a quiz mode where I'm shown a description or function and have to identify the correct structure. Track my accuracy and show which systems I struggle with.
 
 
 
 Open in Claude
 
-## 5. Tricks, tips, and troubleshooting[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+### Add advanced features[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-### Learn from what Claude builds—or reuse it directly[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+Ask Claude to expand anatomical detail where you want more granularity.
 
-Ask Claude to walk through the logic so you understand the pattern, not just the output. Or skip the explanation and ask Claude for the code as a starting point for something new. See an example that reuses this pattern to create an [interactive gardening guide(opens in new tab)](https://claude.ai/public/artifacts/0a2e112a-90e2-4219-8d3e-5bfc12d26e2c).
+Add more body systems to the diagram. Also make the brain view more detailed.
 
-### Keep refining in the same conversation[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+
 
-Claude holds context across many exchanges, so you can iterate extensively without starting over. Add a feature, test it, notice something off, describe the issue, get a fix. This back-and-forth—sometimes dozens of rounds—is how complex tools come together. You're not bothering Claude by asking for changes; that's how the process works.
+Open in Claude
 
-### Interactive maps work best with a data source[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+### Generate companion materials from the same session[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-Claude doesn't have precise geographic boundaries memorized—state outlines, coastlines, county borders. Without a pointer to real cartographic data, it sometimes approximates with placeholder shapes instead of accurate maps. The prompt solves this by specifying a TopoJSON source (a standard format for map data). Claude fetches the real boundaries and renders them correctly. If your map looks off, check whether you've pointed to actual geographic data.
+Continue learning from different mediums. The app and study materials can share a source of truth.
 
-## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/design-a-local-foraging-guide)
+From the anatomical data in this explorer, generate a printable PDF study guide with the same structures organized by system, plus a set of Anki-compatible flashcards I can import. Keep the terminology and clinical correlations consistent with what's in the app.
 
-Create interactive tools with custom interfaces, tailored to how you like to explore and learn. Describe and refine your ideas with Claude to make tools useful for you.
+
 
-I want to build a foraging guide for someone new to wild edibles and unsure where to start.
+Open in Claude
 
-What it should do:
+## 5. Tricks, tips, and troubleshooting[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-- Let users click their state on an interactive US map to see regional foraging data (fetch map data from the us-atlas TopoJSON CDN at [https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json(opens in new tab)](https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json) and render with D3's geoAlbersUsa projection)
-- Browse edible plants by category and show a 12-month season bar for each species so users see harvest windows at a glance
-- Let users tap any plant to expand details, then let users add plants to a personal foraging list and export a printable field guide with their selected species and safety reminders
+### Paste errors directly into chat[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
 
-Design: Quiet and organic. Warm cream, muted sage, soft olive. Think field journal meets editorial magazine—sophisticated but approachable. Smooth transitions, rounded corners, good type hierarchy.
+When something breaks, like a structure that won't highlight or a system tab that stops filtering, paste the error message or describe what you're seeing. Claude can trace the logic and identify the issue so you don't need to debug the code yourself.
+
+### Long sessions compound rather than drift[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
+
+Claude maintains your design decisions and technical context across extended conversations. Your tenth iteration still remembers your original aesthetic requirements, technical constraints, and every refinement in between. You can plan for sustained building sessions rather than trying to specify everything upfront.
+
+### Include known troubleshooting upfront[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
+
+If you've hit quirks before—from previous Claude sessions or your own debugging—mention them in the prompt. This example notes that the anatomogram SVGs render invisible by default and that UBERON IDs get stripped during optimization. Without those notes, Claude writes working code that produces a blank screen, then spends iterations diagnosing.
+
+### Spot-check the panels before you study from them[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
+
+The anatomogram package supplies the accurate illustrations, but Claude writes the text in the information panels: each structure's function, clinical relevance, and quick facts. Before relying on the explorer as a study tool, click through a few structures and compare what the panels say against your textbook or lecture notes. Flag anything that doesn't match and ask Claude to correct it.
+
+### Add sources to make it yours[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
+
+Claude's context window handles substantial material. If you have a textbook chapter, lecture notes, or syllabus you want the app to cover, paste the whole thing rather than summarizing. Claude extracts structure and prioritizes content more effectively from complete sources than from your condensed version.
+
+## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/build-interactive-diagram-tools)
+
+Pick something you've been meaning to understand. Claude builds the tool; you do the learning.
+
+Build an interactive anatomy explorer using @ebi-gene-expression-group/anatomogram from npm. Use homo\_sapiens.male.svg and homo\_sapiens.brain.svg. Don't generate diagrams yourself—these SVGs contain accurate illustrations with UBERON ontology IDs already embedded. Embed the SVGs directly into the HTML—no fetch requests needed.
+
+Critical: The SVGs style all elements with fill:none;stroke:none by default, making them invisible. After loading, apply default fills and strokes before any other styling. Also set cleanupIds: false when optimizing (the UBERON IDs are how you target elements) and remove the visibility:hidden attribute in JavaScript.
+
+Design requirements: Restrained and sophisticated. No glows, no emojis, no neon. Warm colors over cold. Serif headings, sans-serif body, monospace for data. Think premium medical reference, not generic AI output.
+
+Add tabbed information panels, physical-feeling sound feedback, and content rich enough to actually learn from. Build to flagship quality from the start—I'll iterate until this is exceptional.
 
 Try in Claude
 
@@ -120,6 +146,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

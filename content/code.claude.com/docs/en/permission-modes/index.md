@@ -579,6 +579,10 @@ Pushing to any branch of the repository you're working in and creating a pull re
 
 In auto mode, Claude reads files outside your [working directories](/docs/en/permissions#working-directories) without a prompt by default, apart from files on [network paths](/docs/en/permissions#network-paths). To make Claude's file tools refuse reads outside your working directories, set [`permissions.blockReadsOutsideWorkingDirectories`](/docs/en/settings-reference#permissions-blockreadsoutsideworkingdirectories) to `true`.
 
+### Have Claude ask before using a connector tool
+
+In auto mode, Claude can use a [connector](/docs/en/mcp#use-mcp-servers-from-claude-ai) tool without asking, even if you set it to **Needs approval**. To have Claude ask first in [cloud sessions](/docs/en/claude-code-on-the-web) you start, set the tool to **Always ask** in your [connector settings](https://claude.ai/customize/connectors), if available.
+
 ### Boundaries you state in conversation
 
 The classifier treats boundaries you state in the conversation as a block signal. If you tell Claude "don't push" or "wait until I review before deploying", the classifier blocks matching actions [it reviews](#how-the-classifier-evaluates-actions) even when the default rules would allow them. A boundary stays in force until you lift it in a later message. Claude's own judgment that a condition was met does not lift it.

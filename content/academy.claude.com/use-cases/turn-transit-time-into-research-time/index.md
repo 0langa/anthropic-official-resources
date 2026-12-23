@@ -1,198 +1,185 @@
-# Turn transit time into research time
+# Use Claude Duet to proactively handle your everyday tasks
 
-Capture rough thoughts by voice on mobile, then let Claude research your ideas and produce polished deliverables at your desk. Claude maintains full context across devices, so your commute becomes productive thinking time.
+How to set up and get the most out of Claude Duet.
 
-20 minResearchClaude
+9 min
 
-Try in ClaudeCopy prompt
+![](https://academy.claude.com/assets/v1/thumbnail.light-jdyla45e.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dmr9kt8a.png)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-1w9se75n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mcqayb1y.png)
+Claude Duet is a proactive agent you message the way you’d message a trusted coworker. You can give it anything from a quick request, to a bigger task, to ongoing work it keeps moving while you’re away.
 
-![One-page meeting prep summary doc Claude creates: The Case for Simplifying Onboarding, with executive summary and current-state metrics](https://academy.claude.com/assets/media/69cf104fc2da1ffbb5d9a6864ac2c817a085d0a6c0ade03ba0c9348183785315.png)[Open artifact](https://claude.ai/public/artifacts/21643ab5-f49d-48d3-ba03-5a75676b6c22)
+## How Claude Duet is different from Claude[](https://academy.claude.com/tutorials/use-claude-duet)
 
-## 1. Describe the task[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
+Claude Duet is proactive. It checks your connected apps, comes to you first, and picks up tasks before you ask. No need to prompt it to keep work moving.
 
-Good ideas don't wait for your desk. They surface during commutes, between meetings, and on walks. But by the time you're back at your computer, you've either forgotten the thread or lost the momentum to dig in.
+You work with Claude Duet differently in a few ways:
 
-Using Claude, you can start ideas on mobile, and finish them on desktop. Start a conversation using voice to describe what you're thinking about and what you need to know. While you're still on the move, Claude searches for relevant data, pulls in documents you reference, and synthesizes what it finds. When you reach your desk, the research is done and organized, ready to become a polished deliverable.
+- **You message it like you would a person:** You can message it through typing or voice in one ongoing thread, so a quick reply and a weeklong project both start in the same place, like how you communicate with coworkers.
+- **Work continues when you step away:** It works on its own computer in the cloud, so it can keep working after you close the app. You’ll receive a notification when something is ready or needs your review.
+- **You set the limits:** Claude Duet can get things done in the apps you connect. It’s built to check with you before taking important actions, like sending an email or making a purchase. It won’t always ask first, for example when it runs a task you’ve scheduled, follows a rule you’ve set, or sends the exact words you gave it. It’s designed to ask before it pays, even in a scheduled task. You can turn off a connector’s tools in your connector settings.
 
-### [using voice, on mobile]
+## How Claude Duet works with Claude[](https://academy.claude.com/tutorials/use-claude-duet)
 
-I just had a thought for the product meeting later. I want to look into what our competitors are doing with their onboarding flows. I feel like everybody's moving towards a simpler experience.
+Claude Duet coordinates across your Claude chats, projects, and Claude Code sessions. It can start the work, keep track of it, and come back to you with what needs your attention. It’s the same Claude everywhere, with the same memory, skills, and connectors.
 
-Can you pull in our Q1 planning doc because I need to remember where we landed on roadmap priorities. I think we might be overcomplicating our onboarding flow, and I want to make sure that if I make that case in the meeting, I have the data to back it up.
+Claude Duet and the Claude app are two separate apps, and both run on your Claude account.
 
-Can you please look through the doc, do some competitor research on their onboarding flows, find any good onboarding stats, and prep me for later? Thanks.
+Diagram: Shows the Claude and Claude Duet app icons side by side, each labeled with its name, illustrating that they are two separate apps and that Claude Duet runs on your Claude account.
 
-
+![](https://academy.claude.com/assets/v1/icon-claude-bzon0al4.png)Claude
 
-Open in Claude
+![](https://academy.claude.com/assets/v1/icon-duet-cyyv5dax.png)Claude Duet
 
-## 2. Give Claude context[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
+## Put its proactivity to work[](https://academy.claude.com/tutorials/use-claude-duet)
 
-Claude saves conversations across devices, so you can start on your phone and pick up on your laptop without losing context.
+A proactive agent doesn’t have to wait to be asked to do something. It can keep an eye on your work while you’re away, which enables more ambitious or long-running asks. For instance, consider giving it the whole responsibility where you would have given it a single task.
 
-### Required context[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">From</th><th class="border-b border-strong p-sm text-left font-medium">To</th></tr></thead><tbody><tr><td class="border-b p-sm">Draft replies to the emails that are waiting on me.</td><td class="border-b p-sm">Don’t let anyone wait more than two days for a reply from me. Draft the replies and bring them to me to send.</td></tr><tr><td class="border-b p-sm">Chase down the latest overdue invoice in my Stripe, and draft the reminder for me to approve.</td><td class="border-b p-sm">Keep my invoices paid on time. Chase down anything overdue, and bring me the reminders to approve.</td></tr><tr><td class="border-b p-sm">Pull together a brief on this company before my 2 pm meeting.</td><td class="border-b p-sm">Make sure I never walk into a meeting unprepared. The evening before, compile a one-page brief across our emails, shared docs, and past notes.</td></tr></tbody></table>
 
-Enable [web search(opens in new tab)](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search): Claude can research best practices, find frameworks, and gather external information while you're still in brainstorm mode. By the time you're at your desk, the research is done. If you have the new Claude experience, there's no web search toggle. Claude searches the web when it helps.
+Claude Duet works from the context in your Claude account and the apps and tools you set up.
 
-[
+## 1. Set up Claude Duet[](https://academy.claude.com/tutorials/use-claude-duet)
 
-Web Search](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search)
+Claude Duet is included in Pro, Max, Ultra, and Team plans in [supported countries(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). On a Team plan, your admin controls whether it’s on, so ask them if you can’t open it. Some organizations can’t turn it on. To get started:
 
-## 3. What Claude creates[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
+1. **Get the app:** Claude Duet is a standalone app. Download it to your phone from the [Claude Duet page(opens in new tab)](https://claude.com/product/claude-duet), and sign in with the Claude account you already use. You can also use it on your computer, including on the web at [claude.ai/duet(opens in new tab)](https://claude.ai/duet).
+2. **Connect your tools:** Claude Duet can use the apps you’ve already connected in Claude. Start with your email and calendar. Then add the apps where your work is, such as Google Drive, HubSpot, QuickBooks, or Docusign. You can manage access in your Claude settings. It can do more for you once it knows your work, so start by connecting the tools it doesn’t have yet.
+3. **Turn on notifications:** They let Claude Duet reach you when something is ready or needs you.
+4. **Check what Claude Duet knows:** Your context is the foundation Claude Duet works from. Once your tools are connected, check that Claude Duet can access the right information and is aligned with your priorities. Ask:
 
-Claude delivers a research-backed meeting prep while you're still in transit. By the time you reach your desk, you have organized findings, relevant stats, competitor analysis, and suggested talking points ready to refine and present.
+   - *“What do you know about me and my work?”*
+   - *“Based on my last few weeks of work, what do you think my priorities are?”*
 
-I've got your Q1 planning doc in front of me. Let me pull in some fresh research on competitor onboarding flows to supplement what's already in there. I've got a solid picture now. Let me put together your meeting prep.
+   Correct what’s wrong, or fill in gaps that might help Claude Duet going forward.
 
-## Meeting Prep: The Case for Simplifying Onboarding
+   As you work, continue adding your judgment about the work or its proactivity. Claude Duet can save notes about your preferences, so over time it becomes more tuned to you. Along with your preferences, include context or your rationale, so that Claude Duet can judge future cases. For example:
 
-### Your Current State (from Q1 Doc)
+   - *“This could have waited until the morning brief. Vendor updates only matter to me when a date or a price changes.”*
 
-![Metrics table from the Q1 doc: onboarding completion 34% current vs 60% target (-26pts), time to first value 8.2 min vs under 3 min (5+ min too slow), onboarding steps 7 vs 3 (4 steps to cut), day-7 retention 41% vs 55% (-14pts)](https://academy.claude.com/assets/media/a8d8c7ca949f3ec5e7be8dba46eaa69f5f0596b558d044f51a8a2f0cd8278deb.png)
+## 2. Get something off your plate[](https://academy.claude.com/tutorials/use-claude-duet)
 
-Your doc identified three main friction points:
+Message it like you would a person. Type a message or record a voice message. Ask it for whatever is top of mind, like doing the research for a decision you need to make, or scheduling a meeting. You can have it draft replies while you’re on the go, or remind you of what’s on your to-do list with the first step already done.
 
-1. Asking for workspace name before showing any value
-2. Team invitation step causing 28% abandonment (users want to try solo first)
-3. Integration setup feels mandatory even though it's optional
+If you’re not sure where to begin, try one of these:
 
-The most common exit survey feedback: *"I just wanted to see what this does"*
+- **Start with one small task:** Pick something that is already on your list today. A small task lets you see how Claude Duet works in your apps before you give it more.
+  - *“Clear out anything in my inbox that I don’t need to read.”*
+  - *“Track replies to the invite I sent Tuesday. Check once a day, and add attendees to the event tracker doc.”*
+- **Give it your whole to-do list:** Type it or say it aloud, in any order, in one message. Claude Duet can answer the quick questions right away and turn the rest into tasks.
+- **Ask what it could take on:** Claude Duet suggests tasks from your own email and calendar, and you choose which to keep.
+  - *“What could you take on for me this week?”*
 
-### Industry Benchmarks That Support Your Case
+## 3. Hand it bigger jobs[](https://academy.claude.com/tutorials/use-claude-duet)
 
-**Completion Rates:**
+You can start a larger task the same way, with a message. Describe what you need, and Claude Duet works out which apps to use and how much effort the job takes. Bigger results come back as files you can review and edit, such as a research brief, a financial model, a slide deck, or a dashboard.
 
-- The average onboarding checklist completion rate across SaaS companies is 19.2%, with a median of 10.1%. Your 34% is actually above average, and your target of 60% moves you toward top performers.
-- Top-performing SaaS companies achieve completion rates of 70-80%.
+Try it on a task where you would otherwise open several apps and put the answer together yourself:
 
-**Time to Value:**
+- *“Find everything I’ve promised people by email and haven’t done. Start the first step of each one, and draft the quick replies for me to approve.”*
+- *“Build me one page I can check every morning. Is the business healthy, and where should I look?”*
+- *“Each evening, look at tomorrow’s calendar. For every meeting with someone outside my company, send me a one-page brief from our emails and shared docs.”*
 
-- Top performers achieve Time to Value in under 7 days, leading to trial-to-paid conversion rates of 15-30%. Your 8.2 minutes to first value action is actually measuring something different (first action vs. full value realization), but the principle holds: faster is better.
-- Customer onboarding takes less than a day for 40.43% of SaaS businesses, fast-tracking time to value.
+If you have something specific in mind, add a line to your message. You can:
 
-**The Stakes:**
+- **Tell Claude Duet where to look and which apps to use:**
+  - *“Use last month’s report in my Drive as the template.”*
+- **Say what kind of result you want back:**
+  - *“Turn what you find into a one-page summary I can forward to my team.”*
+- **Put recurring work on a schedule:**
+  - *“Do this every Friday afternoon.”*
 
-- 80% of users who don't complete onboarding disappear after day one.
+**Good to know:** Larger tasks, like building a financial model or a deck, take more steps. They use more of your plan’s limits than a quick request does. In Claude Duet’s settings, you can change the model and effort level for your messages and the tasks you start. Higher effort uses your limits faster. On a Team plan, your admin’s settings decide what you can pick.
 
-### What Competitors Are Actually Doing
+Screenshots: one phone screen shows a request to Claude Duet for a daily business-health page, and the other shows the resulting dashboard file with a chart, key numbers, and areas to check, illustrating how bigger requests come back as reviewable files.
 
-**Clovant.** Your doc says "zero-step onboarding," but the reality is more nuanced. Clovant's onboarding actually consists of 10+ steps, but it doesn't feel that many due to clean visuals and hands-on activities. Their approach: one input per step to help users set up their workspace and get started. The key insight is that Clovant makes each step feel lightweight and purposeful rather than eliminating steps entirely.
+![](https://academy.claude.com/assets/v1/duet-ask-bud3wq8h.png)![](https://academy.claude.com/assets/v1/duet-page-hudjlzps.png)
 
-**Fynch.** Fynch's onboarding flow takes less than 1 minute (around 50 seconds) for personal use and school accounts. Their strategy:
+## 4. How you will hear back[](https://academy.claude.com/tutorials/use-claude-duet)
 
-- The signup flow helps Fynch personalize the workspace according to each user's specific needs, depending on the function they'll use it for and whether they'll use individually or as a team.
-- The Getting Started page is a great example of learn-by-doing onboarding that lets new users learn how to use the product by using the product.
-- Instead of overwhelming users with the full list of templates, Fynch uses information provided during signup to offer a personalized selection of 5 templates.
+Claude Duet messages you in your main thread. With notifications on, you also see the message on your phone. It sends a few kinds of messages:
 
-**Tessract.** The moment you open up Tessract, there isn't some elaborate tutorial or seemingly endless guide to using every feature. Their philosophy: show, not tell. Customers want to jump in and experience the product rather than feel they're sitting back in a classroom. Tessract smartly gives you bite-sized tooltips and lets you explore and create right from the very beginning.
+- **A morning brief:** Each morning, it looks across your email and calendar, picks what most needs your attention, and can start the first steps, like drafting replies for you to review.
+- **Updates on your tasks:** Throughout the day, it sends updates on the work it’s doing and follows up on threads that have gone quiet.
+- **Something it noticed:** Between tasks, it checks your connected apps every few hours and messages you when something needs you.
+- **A request for your approval:** When Claude Duet checks with you before an important action, like sending an email or making a purchase, it shows you what it’s about to do and waits for your approval. If you can’t approve right away, Claude Duet finishes other parts of the task and brings the approval back to you later.
 
-### The Industry Shift Toward Adaptive Onboarding
+**Good to know:** It checks your accounts at set intervals, so something urgent can arrive between checks.
 
-The broader trend isn't just "fewer steps." It's moving away from rigid linear flows entirely.
+When a message arrives:
 
-People don't learn by following instructions step-by-step. They explore, tinker, jump around, ask questions mid-way, get distracted, and return with context. Good onboarding should reflect that. But traditional flows push users through a rigid experience where skipping a step can break the whole flow.
+- **Read before you approve:** Review drafts and approval requests before you confirm them.
+- **Check where a number came from:** When it gives you a number or a summary, it can tell you which email, file, or spreadsheet it came from. If it doesn’t, ask, then open the source to verify.
+- **Say what you want more or less of:** You can tell it what you want to hear about and how often.
+  - *“Leave newsletters out of my updates. I only want to hear about email that needs a reply from me.”*
+  - *“Good catch. Whenever a date changes, tell me, and also tell me what else it affects.”*
 
-Fynch doesn't force users down a checklist path. The minute you sign up, you land in a usable workspace with subtle prompts that adapt based on your behavior.
+Diagram: Two phone screens show a morning brief listing items needing attention, and a drafted email awaiting approval, illustrating how Claude Duet surfaces priorities and what it looks like when it checks with you before sending an email.
 
-Clovant checklists treat everyone the same. Adaptive onboarding treats users based on needs, use case, and behavior. And users notice the difference, with higher activation and more retained value.
+![](https://academy.claude.com/assets/v1/duet-brief-i5eqr108.png)![](https://academy.claude.com/assets/v1/duet-approve-gd88zyis.png)
 
-### Your Argument, Backed by Data
+## 5. Keeping track of your work[](https://academy.claude.com/tutorials/use-claude-duet)
 
-**1. Your completion rate is underperforming relative to your target, not the industry average.** You're at 34% vs. industry average of 19%. But top performers hit 70-80%. The gap isn't about being "bad" but about leaving significant upside on the table.
+The phone app has tabs at the bottom of the screen, and you can add channels for separate topics.
 
-**2. The specific friction points you identified align with industry best practices.**
+- **Chat:** Your main thread stays in one place, so Claude Duet picks up where you left off.
+- **Tasks:** The Tasks tab shows what Claude Duet is working on and highlights tasks that need your input. When Claude Duet can see that a task is over, it can close the task for you. If it closes one too soon, you can reopen it.
+- **Make:** Finished work, like a research brief, a financial model, a slide deck, or a dashboard, appears in the Make tab.
+- **Channels:** You can also start separate channels for different topics, and they share the same memory. You don’t need channels to get started. Add one when a topic keeps coming up and you want to keep it apart from your main thread. Some people keep one per client or per area of the business, such as sales, vendors, and events.
 
-- Team invites causing abandonment? Fynch and Tessract both defer collaboration setup until after users experience solo value.
-- Workspace naming before showing value? Clovant and Fynch both get users into a functional workspace first, then ask for configuration.
-- "I just wanted to see what this does"? This is the exact problem Tessract solved by dropping users straight into a canvas.
+Diagram: A phone screen showing the message box and the Chat, Tasks, and Make tabs below it, illustrating how Claude Duet organizes your main thread, in-progress work, and finished outputs.
 
-**3. The trend is toward contextual, progressive disclosure rather than just "fewer steps."** The goal isn't just cutting steps 7→3. It's restructuring so users can experience value first, then complete setup tasks contextually. Your doc already notes this with Clovant's "zero-step" approach, but the key is that setup happens *after* users see value, not before.
+![](https://academy.claude.com/assets/v1/duet-tabs-cyo404sa.png)
 
-**4. Addressing Mike's concern about personalization data.** By segmenting users based on their intended use case, Fynch creates a tailored experience that only surfaces relevant features and templates. You can still collect personalization data, just do it in a way that immediately delivers visible value (like Fynch showing relevant templates based on one question) rather than collecting data speculatively.
+## Pause it or delete its data[](https://academy.claude.com/tutorials/use-claude-duet)
 
-### Suggested Talking Points for the Meeting
+ Take a break and keep your data
 
-1. **Frame it around time-to-value, not just "simplification."** The research consistently shows that getting users to their "aha moment" faster drives retention. Your 8.2 minutes vs. <3 minute target is the real metric to focus on.
-2. **Propose a "value-first" restructure.** Instead of: signup → workspace name → team invite → integrations → product, consider: signup → immediately into a sample project (like Clovant) → contextual prompts for setup as relevant.
-3. **Address the viral growth concern directly.** The doc mentions deferring team invites might hurt viral growth. Counter: users who abandon at the team invite step (28%) never become viral advocates anyway. Users who experience value first are more likely to invite teammates with conviction.
-4. **Suggest defining "first value action."** Your doc notes this is "currently undefined." This is the first thing to lock down. What's the single simplest thing a user can do that proves your product works?
+1. Go to **Settings** in Claude Duet. On the web, select **Account**.
+2. Open **Turn off Claude Duet** if you see it.
+3. Select **Pause all scheduled tasks** or the **Pause** button beside it. Confirm if asked.
 
-Need me to dig deeper into any of these areas or put together slides?
+**What stops**: The morning brief, check-ins, and the tasks you scheduled in Claude Duet stop until you resume them.
 
-## 4. Follow up prompts[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
+**What keeps going**: You can still send messages and get one-time reminders. Work that’s already running continues, and so do routines in Claude projects and Claude Code.
 
-Continue the conversation with Claude to refine, expand, or explore further.
 
-### Continue on desktop with full context[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
 
-Pick up exactly where you left off. Claude remembers the context and is ready to produce polished output now that you have more room to review it.
+ Delete your Claude Duet data
 
-I'm at my desk now. That research is exactly what I needed. Can you create a one-page summary doc I can share with the team before the meeting? Include the key stats, the competitor examples, and my proposed talking points.
+If you use the Mac app or more than one organization, follow the [full steps in the help center(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
 
-
+1. Go to **Settings** in Claude Duet. On the web, select **Account**.
+2. Open **Turn off Claude Duet** if you see it.
+3. Select **Delete data** or the **Delete** button beside it. You can’t undo this, so read what you lose and what stays before you confirm.
+4. Keep the app or page open until the deletion finishes.
 
-Open in Claude
+**What stays**: You keep your Claude account, the memory saved to it, your saved logins, and most of your connectors. Some artifacts, files, and other data may be kept.
 
-### Dig deeper on a specific finding[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
+**What happens next**: 1Password, Link, and Shop Pay are disconnected, and **Always allow** turns off for your saved logins. If you open Claude Duet later, it can set itself up again.
 
-Ask Claude to expand on the most relevant piece of research. If one insight stood out, Claude can search for more examples, case studies, or data points to strengthen that specific angle.
+## Known limitations[](https://academy.claude.com/tutorials/use-claude-duet)
 
-The adaptive onboarding trend is interesting. Can you find more examples of companies that moved from linear checklists to contextual onboarding? I want to know what their results looked like before and after.
+Keep these limits in mind:
 
-
+- **Where it’s available:** Whether you can use Claude Duet depends on your plan and your country. The help center lists [who can get access(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+- **It can get things wrong:** It may misread a thread or miscalibrate what’s urgent, and it can miss something that arrives between checks. Read each approval before you tap it.
+- **It uses your plan’s limits:** Proactive work, like the morning brief and check-ins, counts toward your weekly limit but not your five-hour limit. You may reach your weekly limit sooner than with chat alone. Scheduled tasks count toward your usage limits, and can keep going on usage credits if you have them turned on. The help center explains [pricing and usage limits(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+- **Projects and connectors:** You choose which of your projects it can access, and access may already be on. To check, go to **Change Claude’s access** in its settings. Some connectors work with limits in Claude Duet or aren’t available. The help center’s [list of limitations(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) has examples.
+- **Off-limits actions:** It doesn’t make phone calls or send text messages to other people. Some actions are off-limits even with your approval, such as trading securities or accessing someone else’s account.
+- **It’s built around work:** We built its core functionality around work, so personal errands, such as booking tickets, aren’t quite as strong.
 
-Open in Claude
+See the [help center(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) for more. You can send feedback or report any issues directly from the chat by telling Claude Duet in plain words what happened, and it will pass your report to our team.
 
-### Pressure-test the argument[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-Strengthen your argument by understanding what the research says on the other side. Knowing the best case against your position helps you address it proactively rather than getting caught off guard.
-
-What does the research say about when longer onboarding actually works better? Are there cases where more steps improved retention? I don't want to be blindsided if someone brings up a study that contradicts my point.
-
-
-
-Open in Claude
-
-## 5. Tricks, tips, and troubleshooting[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-### Voice input doesn't need to be polished[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-Talk the way you think. Claude parses intent from rough, stream-of-consciousness input. Save the editing for desktop.
-
-### Upload reference docs from mobile[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-You can attach files on mobile just like desktop. Give Claude your planning docs, prior research, or notes so it has full context for the research task.
-
-### Be explicit about your timeline[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-Telling Claude "I have a meeting in two hours" helps it calibrate what to prioritize and how much depth to provide.
-
-### Review files on a bigger screen[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-Mobile is ideal for capture and research, and you can ask for a deck or a doc there and edit it in the app. Claude can create downloadable files like spreadsheets on mobile too. Continue on desktop when you want more room to review them.
-
-## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
-Next time an idea hits while you're away from your desk, open Claude on your phone and start talking. Capture the thought, let Claude research in the background, then pick up the same conversation when you're ready to build.
-
-I just had a thought for the product meeting later. I want to look into what our competitors are doing with their onboarding flows. I feel like everybody's moving towards a simpler experience.
-
-Can you pull in our Q1 planning doc because I need to remember where we landed on roadmap priorities. I think we might be overcomplicating our onboarding flow, and I want to make sure that if I make that case in the meeting, I have the data to back it up.
-
-Can you please look through the doc, do some competitor research on their onboarding flows, find any good onboarding stats, and prep me for later? Thanks.
-
-Try in Claude
+When you’re ready to hand off bigger goals, learn [how to make room for your best work with Claude Duet(opens in new tab)](https://academy.claude.com/tutorials/make-room-for-your-best-work-with-claude-duet).
 
 Was this helpful?
 
 ## Up next
 
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-ll0wwlky.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mjll2bxc.png)
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ek9xk3rt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dyd7oiwd.png)
 
-  Verify statistics from raw data
+  How to make room for your best work with Claude Duet, a proactive agent
 
-  ·Use case·15 min
+  ·Tutorial·8 min
 
-  ·Use case](https://academy.claude.com/use-cases/verify-statistics-from-raw-data)[Start Verify statistics from raw data](https://academy.claude.com/use-cases/verify-statistics-from-raw-data)
+  ·Tutorial](https://academy.claude.com/tutorials/make-room-for-your-best-work-with-claude-duet)[Start How to make room for your best work with Claude Duet, a proactive agent](https://academy.claude.com/tutorials/make-room-for-your-best-work-with-claude-duet)

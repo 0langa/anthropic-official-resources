@@ -23,11 +23,11 @@ Topics
 
 Related articles
 
-- Alignment
+- Policy
 
-  Nov 21, 2025
+  Dec 21, 2026
 
-  [From shortcuts to sabotage: Natural emergent misalignment from reward hacking](https://www.anthropic.com/research/emergent-misalignment-reward-hacking)
+  [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 
 [View more](https://www.anthropic.com/search?topic=alignment)
 

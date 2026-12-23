@@ -8,7 +8,11 @@ In this guide, we share how financial services firms are using Claude to compres
 
 [Read more](https://claude.com/resources/articles/deploying-claude-across-financial-services)
 
-[Article Oct 27, 2026
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Article Oct 27, 2026
 
 ### Claude for Financial Advisors
 

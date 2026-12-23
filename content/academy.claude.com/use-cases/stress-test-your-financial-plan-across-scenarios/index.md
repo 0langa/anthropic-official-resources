@@ -1,6 +1,6 @@
 # Stress-test your financial plan across scenarios
 
-Claude Opus 5.5 tests a financial plan against a full range of possible outcomes, traces how each risk cascades through the rest, and builds a working model you can adjust yourself.
+Claude Opus tests a financial plan against a full range of possible outcomes, traces how each risk cascades through the rest, and builds a working model you can adjust yourself.
 
 15 minPersonalClaude
 
@@ -12,9 +12,9 @@ Try in ClaudeCopy prompt
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Claude Opus 5.5 synthesizes across your full set of financial documents before building anything. It connects variables that most calculators treat independently — tax brackets, withdrawal sequences, Social Security timing — and reasons through how they cascade over decades.
+Claude Opus synthesizes across your full set of financial documents before building anything. It connects variables that most calculators treat independently (tax brackets, withdrawal sequences, Social Security timing) and reasons through how they cascade over decades.
 
-Describe your situation and what you want to understand. Your financial documents, covered in the next section, provide the detail. Opus 5.5 determines the approach, runs the analysis, and produces working spreadsheets and scenario explorers. From there, you can keep working in [Claude for Excel(opens in new tab)](https://claude.com/claude-for-microsoft-365).
+Describe your situation and what you want to understand. Your financial documents, covered in the next section, provide the detail. Opus determines the approach, runs the analysis, and produces working spreadsheets and scenario explorers. From there, you can keep working in [Claude for Excel(opens in new tab)](https://claude.com/claude-for-microsoft-365).
 
 I’m 52, hoping to retire at 62. My partner and I have about $1.2M across a 401(k), Roth IRA, and taxable brokerage. I make $185K, he makes $95K, we spend about $8,500/month. Mortgage is paid off in 2031. Not sure if we should be doing Roth conversions now while we’re in a lower bracket.
 
@@ -46,13 +46,13 @@ Tax ReturnPDF
 
 ### Optional context[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-For complex, interdependent variables, raise the [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the model menu.
+On a paid plan, pick the latest Opus model in the model menu. For complex, interdependent variables, raise the [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the same menu.
 
 ## 3. What Claude creates[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Opus 5.5 produces a working financial model with probability distributions across a range of modeled scenarios, an interactive scenario explorer, and a clear action plan. Keep in mind, Claude produces outputs based on the documents you provide. You should review any strategies with a qualified financial professional before acting on them. Here’s the kind of analysis you’ll get:
+Opus produces a working financial model with probability distributions across a range of modeled scenarios, an interactive scenario explorer, and a clear action plan. Keep in mind, Claude produces outputs based on the documents you provide. You should review any strategies with a qualified financial professional before acting on them. Here’s the kind of analysis you’ll get:
 
-I’ve read through all your documents. Before building anything, I want to flag something: your mortgage payoff in 2031, your peak earnings window, and the Roth conversion opportunity all overlap. That’s actually a timing advantage most calculators would miss. Here’s what I found.
+I’ve read through all your documents. Before building anything, I want to flag something: these are your peak earning years, so you may not be in a lower bracket now. Money you convert is taxed as income that year, so converting while you’re both working may cost more than waiting until you retire at 62. Here’s what I found.
 
 **Financial snapshot:** Combined income, savings by account type, monthly spending, savings rate, and estimated Social Security benefits.
 
@@ -74,7 +74,7 @@ Continue the conversation with Claude to refine, expand, or explore further.
 
 ### Stress-test a life change[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Opus 5.5 stays with the full complexity when you throw a wrench in the plan. Describe a scenario and it re-runs the entire analysis, tracing how one variable ripples through income, taxes, withdrawal sequences, and long-term success rate without simplifying away the interactions.
+Opus stays with the full complexity when you throw a wrench in the plan. Describe a scenario and it re-runs the entire analysis, tracing how one variable ripples through income, taxes, withdrawal sequences, and long-term success rate without simplifying away the interactions.
 
 What if I lose my job at 57 and can only find work at $120K? How does that change the Roth conversion window?
 
@@ -84,7 +84,7 @@ What if I lose my job at 57 and can only find work at $120K? How does that chang
 
 ### Take the model into Excel[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Opus 5.5 produces downloadable spreadsheets you can open in [Claude for Excel(opens in new tab)](https://claude.com/claude-for-microsoft-365) to keep adjusting. Change an assumption, test a new scenario, or extend the projections without rebuilding anything from scratch.
+Opus produces downloadable spreadsheets you can open in [Claude for Excel(opens in new tab)](https://claude.com/claude-for-microsoft-365) to keep adjusting. Change an assumption, test a new scenario, or extend the projections without rebuilding anything from scratch.
 
 I want to play with the inflation assumptions. What happens to the withdrawal sequence if we get a 5% inflation year in 2029?
 
@@ -94,7 +94,7 @@ I want to play with the inflation assumptions. What happens to the withdrawal se
 
 ### Ask what you’re missing[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Opus 5.5 reasons across finance and tax at domain-expert level and will surface things you didn’t think to ask about, like a narrow window for conversions created by a tax bracket transition or a withdrawal order that saves you money over decades. Push it further.
+Opus reasons across finance and tax together and can surface things you didn’t think to ask about, like a narrow window for conversions created by a tax bracket transition or a withdrawal order that saves you money over decades. Push it further.
 
 What would a financial planner flag about this plan that I haven’t asked about?
 
@@ -106,15 +106,15 @@ What would a financial planner flag about this plan that I haven’t asked about
 
 ### Start with your situation[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-If you aren't sure about the approach you'd like to take, describe your financial situation and what you want to understand. Opus 5.5 identifies an analytical approach from your context on its own.
+If you aren't sure about the approach you'd like to take, describe your financial situation and what you want to understand. Opus identifies an analytical approach from your context on its own.
 
 ### Upload everything at once[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Opus 5.5 synthesizes across your full document set before building anything, finding interactions between your tax returns, investment statements, and Social Security estimates that cascade through each other. The more complete the picture, the stronger the analysis.
+Opus synthesizes across your full document set before building anything, finding interactions between your tax returns, investment statements, and Social Security estimates that cascade through each other. The more complete the picture, the stronger the analysis.
 
 ### Run longer analyses[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-If your financial documents are already on your computer, [Claude Desktop(opens in new tab)](https://claude.com/download) can read them directly from a folder rather than uploading individually. For complex plans with many accounts, tax considerations, and interdependent variables, Claude handles longer-running analysis without hitting context limits, spinning up sub-agents to model different scenarios in parallel before synthesizing the results.
+If your financial documents are already on your computer, [Claude Desktop(opens in new tab)](https://claude.com/download) can read them directly from a folder rather than uploading individually. For complex plans with many accounts, tax considerations, and interdependent variables, Claude can split a longer analysis, using sub-agents to model different scenarios in parallel before combining the results.
 
 ### Start another task while this one runs[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
@@ -122,7 +122,7 @@ Financial modeling runs across many variables and scenarios. Start another task 
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/stress-test-your-financial-plan-across-scenarios)
 
-Try Opus 5.5 with your financial plan and see how changing one input ripples through the entire model.
+Try Opus with your financial plan and see how changing one input ripples through the entire model.
 
 I’m 52, hoping to retire at 62. My partner and I have about $1.2M across a 401(k), Roth IRA, and taxable brokerage. I make $185K, he makes $95K, we spend about $8,500/month. Mortgage is paid off in 2031. Not sure if we should be doing Roth conversions now while we’re in a lower bracket.
 
@@ -136,6 +136,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

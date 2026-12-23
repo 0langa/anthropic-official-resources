@@ -51,11 +51,15 @@ We identify a few examples of behavioral tendencies in current frontier models a
 
 04
 
-40
+41
 
 ARTICLES
 
 Most recentGrid view
+
+Dec 22, 2026![Collage of an engraved canyon landscape, orange on the right and dark green around the edges, with black scribbled squares, green squares, and thin green lines crossing it.](https://assets.claude.com/bfdd88107728f40c7f1c8dc7d89a069ab0d5ea2d.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
 
 Dec 3, 2026![Collage illustration of a black-and-white duck in flight, crossing from a torn sheet of blue paper onto cream grid paper, with its bill touching an orange circle.](https://assets.claude.com/b42888ed80adc3eca557fce76d374a7ecd6c5d40.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -73,11 +77,11 @@ Nov 16, 2026![Two-panel illustration: on the left, the edge of a yellow-tinted b
 
 ### [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
 
-Nov 6, 2026![](https://assets.claude.com/18636e2f18982e3166a613b3f028e27b196bfe2f.png?w=2560&q=70&fm=webp&fit=max)
+Nov 6, 2026![](https://assets.claude.com/1879aff529b423d8e3a8a29640a64f5d63a42504.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Project EVE: Claude plays MMORPGs](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs)
 
-Oct 27, 2026![](https://assets.claude.com/1879aff529b423d8e3a8a29640a64f5d63a42504.png?w=2560&q=70&fm=webp&fit=max)
+Oct 27, 2026![](https://assets.claude.com/1b4d87d01867d24567662c6b34f53768edb54e79.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Discovering and exploiting vulnerabilities in critical, real-world software with Claude](https://www.anthropic.com/research/discovering-vulnerabilities-with-claude)
 
@@ -85,7 +89,7 @@ Oct 22, 2026![](https://assets.claude.com/0527d779c530eef166457ec5145f51395af53f
 
 ### [LLMs are making formal software verification feasible at a much larger scale](https://www.anthropic.com/research/formal-verification)
 
-Oct 20, 2026![](https://assets.claude.com/1d9f3784dcadcfc2cec58f73b98e2a91e8431974.png?w=2560&q=70&fm=webp&fit=max)
+Oct 20, 2026![](https://assets.claude.com/1e83e15306efe0db8aba4930fc8ade41708bc4fb.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Using Claude to reduce the attack surface of code](https://www.anthropic.com/research/attack-surface-reduction)
 
@@ -149,17 +153,13 @@ Apr 7, 2026![](https://assets.claude.com/c6f8223671a5951af1f700a30a9a0f51391f16a
 
 ### [Assessing Claude Mythos Preview’s cybersecurity capabilities](https://www.anthropic.com/research/mythos-preview)
 
-Mar 6, 2026![](https://assets.claude.com/2de98bd3a82b7e3f0ccd07b98947bd8a19eda8fa.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Reverse engineering Claude's CVE-2026-2796 exploit](https://www.anthropic.com/research/exploit)
-
 See more
 
 ## Explore work from other teams
 
 [### Alignment](https://www.anthropic.com/research/team/alignment)
 
-50 posts
+51 posts
 
 Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
 
@@ -189,19 +189,19 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-23 posts
+24 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
 [### Alignment](https://www.anthropic.com/research/team/alignment)
 
-50 posts
+51 posts
 
 Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
 
@@ -231,12 +231,12 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-23 posts
+24 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.

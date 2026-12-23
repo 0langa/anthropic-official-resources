@@ -62,9 +62,57 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 134 resources
+Showing 12 of 138 resources
 
 [Webinar On demand
+
+### Claude Code for Semiconductor Teams: Live AMA with Anthropic’s Applied AI Team
+
+Join Anthropic’s Applied AI team for a session built specifically for semiconductor engineers and leadership — whether you’re in…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/daa8fbf2-8275-4674-80dd-dd409bc30268)[Webinar On demand
+
+### Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases
+
+You’ve completed your first tasks with Claude Code. You know how to give it context, review its output, and land a commit. This…
+
+Claude Code 1 more: MCPMCP
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)[Webinar On demand
+
+### Best Practices: Claude for Excel and Claude for PowerPoint
+
+This session is for professionals who are ready to move beyond one-off prompts and make Claude a reliable part of how they…
+
+Claude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/dfd8dc34-c59d-469e-aad2-3b093bd8ef86)[Webinar On demand
+
+### Claude Code in an Hour: A Developer's Intro
+
+Claude Code lets you delegate real coding work directly from your terminal — exploring codebases, writing and running tests,…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/09d55ee8-3223-481e-88df-357b3e7868c4)[Webinar On demand
+
+### From 0 to 1: How Zingage Built AI-Powered Home Care on Claude
+
+Victor Hunt, Co-founder and CEO, built Zingage from a personal mission into an AI-powered platform serving 400+ home care…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/034e5271-8c4f-41f6-947d-0d3b18878425)[Webinar On demand
+
+### Building Products on Claude Opus 4.6 — A Customer Success Story with Shortcut and Hex
+
+See what's possible when world-class product teams build on Claude Opus 4.6. Opus 4.6 changed the game for some of Anthropic’s…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/fd2a6fdb-4744-479d-838a-4c1665f9da7f)[Webinar On demand
 
 ### How to transform work with Claude for Excel and Claude for PowerPoint
 
@@ -102,43 +150,7 @@ Claude Code](https://claude.com/resources/webinars/claude-code-for-financial-ser
 
 This webinar showcases Notion's partnership with Anthropic in shaping the future of AI-assisted development. We'll explore three…
 
-Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)[Webinar On demand
-
-### Building with MCP and Claude Code: Sentry's 0 to 1 Story
-
-Discover how leading organizations are transforming their workflows with Model Context Protocol (MCP) and Claude Code. Join…
-
-MCP 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[Webinar On demand
-
-### Building with Claude in Europe: Agent Fundamentals
-
-Join Anthropic and Mesh-AI for a technical deep-dive into building production-ready AI agents with Claude. Learn the…
-
-Claude Platform](https://claude.com/resources/webinars/building-with-claude-in-europe-agent-fundamentals)[Webinar On demand
-
-### Scaling AI Agent Development at Netflix: Production Insights with Claude Sonnet 4.5
-
-Join Netflix engineering leaders and Anthropic's Applied AI team for an exclusive deep dive into how Netflix scales AI-powered…
-
-Claude Platform](https://claude.com/resources/webinars/scaling-ai-agent-development-at-netflix)[Webinar On demand
-
-### Agent Skills: Transform Claude from Assistant to Specialized Agent
-
-Learn how to turn Claude from a conversational assistant into a specialized agent that executes complex, repeatable workflows…
-
-Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/webinars/agent-skills-transform-claude-from-assistant-to-specialized-agent)[Webinar On demand
-
-### Transform Legacy Systems into Strategic Assets: Code Modernization with AI
-
-Join Anthropic and Deloitte for a webinar on how leading enterprises are using agentic AI to accelerate modernization…
-
-Claude Code](https://claude.com/resources/webinars/deloitte-code-modernization)[Webinar On demand
-
-### Advancing Claude for Financial Services
-
-Join us for an exclusive look at how leading financial services institutions are transforming their operations with Claude. See…
-
-Claude apps](https://claude.com/resources/webinars/claude-for-financial-services)
+Claude Code](https://claude.com/resources/webinars/building-with-claude-code-inside-notions-ai-development-workflow)
 
 [View more](https://claude.com/resources/webinars?page=10)[View previous](https://claude.com/resources/webinars?page=8)
 

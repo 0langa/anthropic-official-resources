@@ -1,506 +1,426 @@
-# Claude Enterprise Administrator Guide
+# Claude Enterprise Owner Guide
 
-Walk through the four phases of a successful Claude Enterprise deployment: Technical Setup, Change Management & Launch, Enablement & Training, and Scaling Adoption. Includes Claude Code seat configuration and a complete resource directory.
+This guide shows Owners and administrators how to set up and launch Claude Enterprise in five steps.
 
-20 minClaude
+30 minClaude
 
 [Open Claude](https://claude.ai/new)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+![](https://academy.claude.com/assets/v1/thumbnail.light-ff445bf4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k3ytvg0u.png)
 
-*Deployment, Configuration, and Adoption Playbook*
+*Last updated: December 2026*
 
-This guide walks you through the four phases of a successful Claude Enterprise deployment: Technical Setup, Change Management & Launch, Enablement & Training, and Scaling Adoption. It also covers Claude.ai and Claude Code access controls, configuration options, and seat management.
+## How to use this guide[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-This guide covers the steps. The course [Deploying Claude Enterprise with confidence(opens in new tab)](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence) covers the five decisions that shape your rollout and helps you record them in a rollout plan.
+This guide explains how to set up [Claude Enterprise(opens in new tab)](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan) and launch it to your teams in five steps. You'll make most changes as an Owner in [Organization settings(opens in new tab)](https://claude.ai/admin-settings). You can open those settings by clicking your initials at the lower left of claude.ai. Use the [search box(opens in new tab)](https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings) in Organization settings if you can't find a setting.
 
-## Phase 1: Technical Setup[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**Set things up with your account advisor (beta)**: [Your account advisor(opens in new tab)](https://claude.ai/admin-settings/account-advisor?source=academy) is the AI assistant in Organization settings. Links marked "Set this up in your settings" or "Check this in your settings" open the advisor on that task. The advisor isn't available to some organizations, including those that use the HIPAA configuration. You can follow the written steps and help center links if you don't have the advisor.
 
-**Complete these technical configuration steps before launching Claude to your organization.**
+**Find more admin resources**: The [admins page(opens in new tab)](https://academy.claude.com/collections/admins) on Claude Academy has more courses and guides for your rollout.
 
-### Authentication & Access[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**Work through this guide with Claude**: Upload this guide to Claude and ask questions like "What do I need from my security team first?" as you go.
 
-**Follow these steps to configure SSO:**
+## Your setup checklist[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Claude Enterprise supports SAML 2.0 and OIDC (OpenID Connect) for single sign-on (SSO). See [Setting Up SSO(opens in new tab)](https://support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso) for detailed configuration steps.
+Set up these ten things in order after you finish [Step 1](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide). The parentheses show where to start in Organization settings.
 
-1. **Verify your domain:** Single sign-on can't be configured until the domain is verified.
-2. **Test SSO:** Configure with a small pilot group before broad rollout.
-3. **Enforce SSO:** Require SSO for all access once configuration is validated.
+1. [Add a second Owner](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) so access doesn't depend on one person (Members).
+2. [Verify your domain](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) to prove your company owns it (Organization and access).
+3. [Set up single sign-on](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) so members use work accounts (Organization and access).
+4. [Choose how members are added](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) to control who joins (Organization and access).
+5. [Decide data and security settings](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) to match company policy (Data and privacy).
+6. [Set up roles and groups](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) to control what each team can use (Groups).
+7. [Choose features and models](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) that fit your teams' work (Capabilities).
+8. [Set spend limits](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) because usage is billed on top of seats (Usage).
+9. [Set up connectors](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) so Claude can reach your work apps (Connectors).
+10. [Deploy the apps and open your network](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) with IT so Claude loads for everyone.
 
-### User Provisioning Options[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+## How Claude Enterprise works[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Choose your provisioning method based on your organization's needs. See [User Provisioning Overview(opens in new tab)](https://support.claude.com/en/articles/13133195-setting-up-jit-or-scim-provisioning) for setup instructions.
+Your organization is the Claude account that holds your company's members and data. Sign-in settings like [SSO](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), [SCIM](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), and domain verification sit in a [parent organization(opens in new tab)](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning) one level above your child organization. The parent is created automatically and lets multiple child organizations share one connection to your identity provider (IdP). Your IdP is the system your company uses for employee sign-in.
 
-1. **SCIM (recommended):** System for Cross-domain Identity Management enables automatic sync from your identity provider (IdP). See [SCIM Setup Guide(opens in new tab)](https://support.claude.com/en/articles/13133195-setting-up-jit-or-scim-provisioning).
-2. **Just-in-Time (JIT):** Users are created upon first SSO login. Simple to set up but offers less control over access.
-3. **Manual:** Admin-managed invitations via the [Admin Console(opens in new tab)](https://support.claude.com/en/articles/13133750-managing-members-on-team-and-enterprise-plans). Best for small, controlled pilots.
+Loading
 
-Claiming is separate from verifying, and optional. **Decide whether to claim your domain:** Turning claiming on moves the personal accounts on your verified domain into your organization. Without it, those accounts stay outside your organization; restricted organization creation still stops new ones, so turn that setting on either way. Claiming needs restricted organization creation, enforced SSO, and SCIM or JIT provisioning, and it cannot be reversed. See [Claim and migrate accounts on your domain(opens in new tab)](https://support.claude.com/en/articles/14625619-claim-and-migrate-accounts-on-your-domain).
+Every member needs a paid license called a [seat(opens in new tab)](https://support.claude.com/en/articles/13393991-purchase-and-manage-seats-on-enterprise-plans). An Enterprise seat includes Claude for everyday work and Claude Code for writing software. [Unified Claude(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) lets members ask questions and hand off multi-step tasks in the same conversation. Some plans have [other seat types(opens in new tab)](https://support.claude.com/en/articles/13393991-purchase-and-manage-seats-on-enterprise-plans) that may not include every product.
 
-
+Every member also has one of five [roles(opens in new tab)](https://support.claude.com/en/articles/9267276-roles-and-permissions) that control what they can do:
 
-**Example: Phased Rollout with SCIM**
+- The **Primary Owner** is the one account that has every permission.
+- **Owners** manage members, roles, sign-in, billing, and features.
+- **Admins** assign seats and can invite or remove anyone who isn't an Owner or Admin. They can view all analytics except spend.
+- Users get every feature that's on for the organization but can't change Organization settings.
+- Members set to **Custom** get access only through [custom roles(opens in new tab)](https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans). A custom role is a set of permissions that you create and assign to a group of members.
 
-Many organizations use SCIM for a phased rollout approach:
+## Step 1: Gather your launch team[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-1. Start with a pilot group of 50-100 users synced via SCIM
-2. Monitor adoption and gather feedback for 2–4 weeks
-3. Gradually expand SCIM groups to include additional departments
-4. Enable organization-wide access once processes are established
+[Sign in(opens in new tab)](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) at claude.ai with the email address Anthropic invited. If the invitation went to someone else, ask that person to make you an Owner. Plan on [one organization(opens in new tab)](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/one-organization-or-many) unless part of your company must keep its contract, sign-in, or data separate. Splitting or combining organizations later means rebuilding them.
 
-### Security & Compliance[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+
 
-Claude Enterprise includes robust security and compliance features designed for enterprise environments:
+Read [Setup for regulated companies](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) now if your company will use Claude with protected health information or needs its own encryption keys. Turning on HIPAA or adding a key limits some features and can't be undone.
 
-Review security details at the [Anthropic Trust Center(opens in new tab)](https://trust.anthropic.com/) and in the [Enterprise Plan Overview(opens in new tab)](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan).
+### Send your requests[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-1. **Data retention:** Conversations are retained per your policy and exportable via the [Compliance API(opens in new tab)](https://support.claude.com/en/articles/13015708-access-the-compliance-api), which also provides activity logging for security monitoring alongside [Audit Logs(opens in new tab)](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs).
-2. **No model training:** Your organization's data is not used to train Claude models by default.
-3. **Role-based access:** Primary Owner, Owner, Admin, and User roles set each member's baseline permissions, and on Enterprise plans custom roles assigned to groups control feature access group by group. See [Member Roles Guide(opens in new tab)](https://support.claude.com/en/articles/9267276-roles-and-permissions).
+Send these requests first because later steps depend on the answers. You can use the [rollout order chart](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) to see what to work on while you wait.
 
-### Pre-Launch Checklist[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Who</th><th class="border-b border-strong p-sm text-left font-medium">What to ask for</th></tr></thead><tbody><tr><td class="border-b p-sm">Security and legal</td><td class="border-b p-sm">A <a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">security review</a> and a decision on how long to keep data. Your CTO or a senior engineer can run the review if you have no security team.</td></tr><tr><td class="border-b p-sm">IT</td><td class="border-b p-sm">Help with your domain, sign-in, network access, and the desktop app</td></tr><tr><td class="border-b p-sm">An executive sponsor</td><td class="border-b p-sm">One goal for the rollout and a starting monthly budget</td></tr><tr><td class="border-b p-sm">The administrator of each work app</td><td class="border-b p-sm">Approval to connect Claude to apps like Microsoft 365 or Slack</td></tr></tbody></table>
 
-If your organization has it, [your account advisor(opens in new tab)](https://claude.ai/admin-settings/account-advisor?source=academy), the AI assistant in your organization settings, can help you work through this list.
+### Plan your launch[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- Important considerations before setting up Identity Management — [Important Considerations(opens in new tab)](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning)
-- Domain verified, then SSO configured and tested — [Setting Up SSO(opens in new tab)](https://support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso)
-- User provisioning configured — [Provisioning Guide(opens in new tab)](https://support.claude.com/en/articles/13133195-setting-up-jit-or-scim-provisioning)
-- Security review completed with IT and information security teams
-- Data retention policies documented
-- Compliance API and Audit log access configured — [Compliance API(opens in new tab)](https://support.claude.com/en/articles/13015708-access-the-compliance-api) and [Audit Logs(opens in new tab)](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs)
-- Set up Connectors — [Information on Connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-pre-built-web-connectors-using-remote-mcp)
-- Admin roles assigned — [Member Roles(opens in new tab)](https://support.claude.com/en/articles/9267276-roles-and-permissions)
-- The unified Claude experience reviewed — [The unified Claude experience: what admins need to know(opens in new tab)](https://academy.claude.com/tutorials/unified-claude-experience-for-admins)
-- Claude Code seat configuration completed (see next section)
-- Claude desktop app pre-installed on developer machines, with Claude Code turned on in it (see next section)
+- **First group**: Choose the people who will get Claude at launch. A company with about 100 members or fewer can bring everyone on together. We suggest that larger companies start with 50 to 100 people from several departments. Include some skeptics so the feedback reflects the wider company.
+- **Champions**: These people try Claude early and [help their teammates get started(opens in new tab)](https://academy.claude.com/tutorials/scaling-workflows-with-claude-cowork-at-your-organization). Name two per department and ask their managers to set aside time each week for that work.
+- **Test member**: Pick one person in your first group to try your setup before launch. Choose someone who isn't an Owner or Admin so you see what a typical member will get.
+- **First tasks**: Ask each team leader for two or three low-risk weekly tasks where a person reviews the result. Write down how long each task takes today so you can measure the time saved later.
+- **Usage guidelines**: Work with legal and HR on guidelines that tell members what Claude is for and what information to keep out of it. The guidelines should also say [what member data your company can access](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide).
 
-### Claude Code Access & Seat Configuration[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**Done when**: You've sent your requests and chosen your first group and its tasks.
 
-#### Understanding Claude Enterprise Seat Types for Claude Code
+## Step 2: Set up sign-in[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Claude Enterprise offers different seat types depending on your pricing model. The following table summarizes the options and their Claude Code access implications:
+Work through this step with the people in IT who manage your DNS and your IdP. Companies enrolled in [Centralized Management(opens in new tab)](https://support.claude.com/en/articles/18232924-get-started-with-centralized-management) control sign-in, groups, and the Compliance API at admin.claude.com instead of in Organization settings. You need a role in the parent organization to use that site.
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Pricing Model</th><th class="border-b border-strong p-sm text-left font-medium">Seat Type</th><th class="border-b border-strong p-sm text-left font-medium">Claude Code Access</th></tr></thead><tbody><tr><td class="border-b p-sm">Seat-Based (Legacy)</td><td class="border-b p-sm">Standard</td><td class="border-b p-sm">No</td></tr><tr><td class="border-b p-sm">Seat-Based (Legacy)</td><td class="border-b p-sm">Premium</td><td class="border-b p-sm">Yes</td></tr><tr><td class="border-b p-sm">Usage-Based</td><td class="border-b p-sm">Chat</td><td class="border-b p-sm">No</td></tr><tr><td class="border-b p-sm">Usage-Based</td><td class="border-b p-sm">Chat + Code</td><td class="border-b p-sm">Yes</td></tr><tr><td class="border-b p-sm">Usage-Based</td><td class="border-b p-sm">Claude Enterprise</td><td class="border-b p-sm">Yes</td></tr></tbody></table>
+### Add a second Owner[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-#### Admin Steps to Enable Claude Code
+Add a second Owner before you change sign-in so access to settings doesn't depend on one person. You can [invite someone you trust(opens in new tab)](https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans) as an Owner in Organization settings > Members. Confirm on the same page that the right person is your [Primary Owner(opens in new tab)](https://support.claude.com/en/articles/9267276-roles-and-permissions) because only that account can turn on settings like the [Compliance API](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide).
 
-Follow these steps to enable Claude Code access for your users:
+**Set this up in your settings**: [Add a second Owner(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.add_a_second_owner&else=admin-settings.members&source=academy).
 
-1. **Go to Organization settings > Members** in your Claude Enterprise admin console.
-2. **For legacy seat-based plans:** Assign Premium seats to users who need Claude Code access. Only Owners and Primary Owners can purchase more seats; Admins and above can change a member's seat type.
-3. **For usage-based plans:** Make sure each user who needs Claude Code has a seat type that includes it; [Use Claude Code with your Team or Enterprise plan(opens in new tab)](https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan) lists which seats do. Then set spend limits for the organization, for groups, or for individual members; with none set, spend isn't capped. [See how spend limits work.(opens in new tab)](https://support.claude.com/en/articles/14782391-claude-enterprise-consumption-guide)
+### Verify your domain[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-#### Pre-install Claude Code for your developers
+You need a verified email domain before you can set up single sign-on. Verifying a domain doesn't change anyone's access. Skip the steps below if another Claude organization at your company already verified the domain. In that case you'll need help from Anthropic and that organization's Owner to [link your organization to the same parent(opens in new tab)](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning).
 
-Ask the team that manages developer devices to do two things before launch:
+**Set this up in your settings**: [Verify your email domains(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.verify_your_email_domains&else=admin-settings.organization&source=academy).
 
-- **Pre-install the Claude desktop app.** The desktop app includes Claude Code in its Code tab, so developers don't need Node.js or the CLI to start. Deploy it through your device management tool. See [Deploy Claude Desktop for macOS(opens in new tab)](https://support.claude.com/en/articles/12611117-deploy-claude-desktop-for-macos) and [Deploy Claude Desktop for Windows(opens in new tab)](https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows). On Windows, an MSIX uploaded to Intune as a line-of-business app installs per user and fails for users without admin rights, so follow the article's steps for a machine-wide install. On Ubuntu and Debian, install from the apt repository described in [Claude Desktop on Linux (beta)(opens in new tab)](https://code.claude.com/docs/en/desktop-linux).
-- **Give developers a one-command install for the terminal.** The CLI is a separate install, and the command for each operating system is in the next section. If you have a custom development environment, creating a "one click" way to install Claude Code is key to growing adoption. See [Best practices for organizations(opens in new tab)](https://code.claude.com/docs/en/third-party-integrations).
+1. Open Organization settings > Organization and access. [Add each domain(opens in new tab)](https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso) your members use for email and click Verify.
+2. Copy the verification value before you leave the screen. Claude shows the value only once.
+3. Ask IT to add the value to your DNS. The domain can take up to 48 hours to show as verified.
 
-Then check that Claude Code is turned on in the app. The Desktop setting in your [Claude Code admin settings(opens in new tab)](https://claude.ai/admin-settings/claude-code) controls whether members can use Claude Code in the desktop app. It needs to be on, and it's off by default in organizations that have HIPAA enabled. A device policy can also turn Claude Code off in the app. [Enterprise configuration for the desktop app(opens in new tab)](https://code.claude.com/docs/en/desktop) covers both.
+### Set up single sign-on (SSO)[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-#### User Authentication for Claude Code
+SSO lets members sign in to Claude through your IdP. Setting up SSO doesn't make SSO required. Leave the separate Require SSO for Claude setting off until [Step 5](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) because turning it on early can lock people out.
 
-Share the following steps with end users to connect Claude Code to their enterprise account:
+**Set this up in your settings**: [Set up single sign-on(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_up_single_sign_on&else=admin-settings.organization&source=academy).
 
-**In the Claude desktop app**
+1. Click Setup SSO in Organization settings > Organization and access. Keep the setup screen open so you can share its values with IT.
+2. Ask IT to use those values to create the Claude application in [Okta(opens in new tab)](https://support.claude.com/en/articles/13917894-okta-sso-setup), [Microsoft Entra ID(opens in new tab)](https://support.claude.com/en/articles/13917889-microsoft-entra-id-sso-setup), [Google Workspace(opens in new tab)](https://support.claude.com/en/articles/13917884-google-workspace-sso-setup), or [another IdP(opens in new tab)](https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso). The Claude application is the entry in your IdP that controls who can sign in with SSO.
+3. Have IT assign your test member and every Owner and Admin to the Claude application.
+4. Return to the setup screen and finish the test sign-in.
 
-- **Open the Claude desktop app.** If it isn't on your machine yet, [download the desktop app(opens in new tab)](https://claude.ai/claude-code/desktop-download).
-- **Sign in via Enterprise SSO** with your corporate credentials.
-- **Select the Code tab.**
+### Choose how members are added[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-**In the terminal**
+We suggest [SCIM directory sync(opens in new tab)](https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning) because it updates your members and groups from your IdP automatically. Use just-in-time (JIT) provisioning if your IdP doesn't support SCIM. JIT adds people at their first SSO sign-in. The default method is Invite only and requires you to add each person yourself. You manage groups and remove members by hand unless you use SCIM.
 
-- **Install Claude Code:** Run the command below that corresponds to your operating system to install Claude Code.
-  - **macOS / Linux / WSL:** `curl -fsSL https://claude.ai/install.sh | bash`
-  - **Windows (PowerShell):** `irm https://claude.ai/install.ps1 | iex`
-- **Start Claude Code:** Type "claude" in your terminal.
-- **Select login method:** Choose "Claude account with subscription".
-- **Authenticate via Enterprise SSO** with your corporate credentials.
-- **Your seat subscription will be linked to Claude Code** automatically upon successful authentication.
+
 
-
+Turning on SCIM removes every member who isn't assigned to the Claude application or whose email isn't on a verified domain. Only the Primary Owner is exempt. Changing a member's email in your IdP later causes SCIM to remove that member and create a new one.
 
-**Troubleshooting**
+**Set this up in your settings**: [Check your seats(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.check_your_seats&else=admin-settings.organization&source=academy) and [check members before provisioning(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.check_members_before_provisioning&else=admin-settings.members&source=academy). You can then [set up SCIM directory sync(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_up_scim_directory_sync&else=admin-settings.organization&source=academy) if you chose SCIM.
 
-- If already logged in via a different account, run `/logout` first, then `/login`
-- Run "claude update" if not seeing the enterprise auth option
-  - Restart terminal after updates
-  - Console API key users switching to access via Claude Enterprise seats: Run `/logout`, then `/login` and select "Claude account with subscription"
-- In the desktop app, if the Code tab shows a 403 error, see [authentication troubleshooting(opens in new tab)](https://code.claude.com/docs/en/desktop)
+1. Check Total seats in Organization settings > Organization and access. Current members and pending invitations each use a seat. Make sure enough seats are left for your first group and its managers.
+2. Have IT assign every current member to the Claude application. Wait to assign the rest of your first group because SCIM adds everyone who is assigned and may email them.
+3. If you chose SCIM, click Setup SCIM under User provisioning on the Organization and access page and finish the setup with IT. Sign-in can fail unless IT uses the same email attribute for SSO and SCIM.
+4. Select your method for adding members under User provisioning and leave "Enable group mappings" off. Group mappings set each member's role from their IdP group and remove anyone who isn't in a mapped group.
+5. Save your choice and read the sync preview if one appears. Cancel the sync if the preview shows changes you don't expect.
 
-#### Admin Monitoring for Claude Code
+**Done when**: You've added a second Owner, passed the test sign-in, and chosen how members are added.
 
-Monitor and manage Claude Code usage across your organization:
+## Step 3: Decide who gets what[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- Navigate to Analytics > Claude Code to view usage analytics
-- Monitor usage across all surfaces (Claude.ai + Claude Code)
+Make these choices before your first group arrives because a few are [hard to undo](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide).
 
-
+### Decide data and security settings[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-**Important**
+Work through these four decisions with security and legal. Write down who is responsible for each one so you know who agreed to what.
 
-Claude Code access requires a Premium seat (legacy model), or a Chat + Code or Claude Enterprise seat (usage-based model). Standard and Chat-only seats do NOT include Claude Code access.
+**Set this up in your settings**: [Prepare your security review(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.prepare_your_security_review&else=admin-settings.capabilities&source=academy) and [review your data settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.review_your_data_settings&else=admin-settings.data-privacy-controls&source=academy).
 
-For organizations migrating from Console/API-based Claude Code access, users must re-authenticate via Enterprise SSO to link their subscription.
+- **[Compliance API(opens in new tab)](https://support.claude.com/en/articles/13015708-access-the-compliance-api)**: This API lets your compliance tools read members' chats and a feed of their activity. The feed never includes activity from before the API was turned on. Turning on the API also means Anthropic [keeps transcripts of sessions that run on members' computers(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/compliance-sessions). The Compliance API documentation explains [how long those transcripts are kept(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/compliance-sessions). The API turns on for every organization under the same parent. Get approval from legal before the Primary Owner turns on the API in Organization settings > API. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_the_compliance_api&else=admin-settings.api-access&source=academy)
+- **[Retention period(opens in new tab)](https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans)**: Chats, projects, and artifacts are kept indefinitely by default. Setting or shortening a retention period permanently deletes chats, [projects(opens in new tab)](https://support.claude.com/en/articles/9517075-what-are-projects), and [artifacts(opens in new tab)](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans) that have been inactive for longer than the period you choose. Chats inside a project follow the project's retention period. [Exceptions(opens in new tab)](https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans) to deletion include artifacts published with a public link and content that Anthropic may keep for safety or legal reasons. Ask legal about your company's retention policy and any legal holds before you set a period in Organization settings > Data and privacy. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_data_retention&else=admin-settings.data-privacy-controls&source=academy)
+- **[Audit logs(opens in new tab)](https://support.claude.com/en/articles/9970975-access-audit-logs)**: These logs record actions in your organization without any chat content. An export can't go back more than 180 days. Choose an Owner to export the last 90 days each month from Organization settings > Data and privacy so you keep a longer record.
+- **[External sharing(opens in new tab)](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)**: Artifacts are the documents, decks, and apps that Claude makes. Members can share artifacts outside your company if you turn on "External sharing" or "Email invitations outside your organization" in Organization settings > Artifacts. We suggest leaving both settings off while your first group is learning. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_external_sharing&else=admin-settings.artifacts&source=academy)
 
-## Phase 2: Change Management & Launch[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Set up roles and groups[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-A successful Claude deployment requires thoughtful change management to drive adoption and demonstrate value.
+[Role-based access control (RBAC)(opens in new tab)](https://support.claude.com/en/articles/13930458-set-up-role-based-permissions-on-enterprise-plans) lets you choose which features each group gets by giving the group a custom role. We suggest using RBAC because giving everyone higher-usage products like Claude Code at launch can lead to [unexpected spend(opens in new tab)](https://support.claude.com/en/articles/14782391-claude-enterprise-consumption-guide). Start with four to six groups based on job functions like Engineering and Sales. Companies that give everyone every feature can leave members on the User role and create groups only for spend limits.
 
-### Define Success Metrics[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Loading
 
-Establish clear metrics to measure the success of your Claude deployment:
+
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Metric Category</th><th class="border-b border-strong p-sm text-left font-medium">Metric</th><th class="border-b border-strong p-sm text-left font-medium">Target</th><th class="border-b border-strong p-sm text-left font-medium">Measurement Method</th></tr></thead><tbody><tr><td class="border-b p-sm">Activity</td><td class="border-b p-sm">Weekly Active Users</td><td class="border-b p-sm">70% of licensed seats</td><td class="border-b p-sm">Admin Dashboard</td></tr><tr><td class="border-b p-sm">Activity</td><td class="border-b p-sm">Messages per User per Week</td><td class="border-b p-sm">25+ messages</td><td class="border-b p-sm">Usage Analytics</td></tr><tr><td class="border-b p-sm">Activity</td><td class="border-b p-sm">Feature Adoption (Projects, Artifacts)</td><td class="border-b p-sm">40% of active users</td><td class="border-b p-sm">Feature Analytics</td></tr><tr><td class="border-b p-sm">Impact</td><td class="border-b p-sm">Time Saved per User per Week</td><td class="border-b p-sm">3+ hours</td><td class="border-b p-sm">User Survey</td></tr><tr><td class="border-b p-sm">Impact</td><td class="border-b p-sm">User Satisfaction Score</td><td class="border-b p-sm">4.0+ / 5.0</td><td class="border-b p-sm">Quarterly Survey</td></tr><tr><td class="border-b p-sm">Impact</td><td class="border-b p-sm">Tasks Augmented by Claude</td><td class="border-b p-sm">5+ per week</td><td class="border-b p-sm">User Self-Report</td></tr></tbody></table>
+Keep Owners and Admins on their current roles because setting them to Custom removes their Owner or Admin access. A member set to Custom can't use Claude until one of their groups has a custom role.
 
-### Identify & Enable Champions[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**Set this up in your settings**: [Create your first groups(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.create_your_first_groups&else=admin-settings.groups&source=academy), [give each group a role(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.give_each_group_a_role&else=admin-settings.roles&source=academy), and [test a custom role(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.test_a_custom_role&else=admin-settings.members&source=academy).
 
-Champions are enthusiastic early adopters who can help drive adoption across their teams:
+1. [Create your groups(opens in new tab)](https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans) in Organization settings > Groups or have IT sync new groups through SCIM. IT manages the members of a synced group in your IdP.
+2. Invite your test member in Organization settings > Members if you use Invite only. Add your test member to one group after they sign in with SSO. Leave everyone else out of the groups for now.
+3. Create a custom role for each group in Organization settings > Roles. Review every tab before you save because new roles start with All capabilities. Anyone who can manage Identity & Access can expand their own access. Give that permission only to trusted staff.
+4. Assign each role to its group in Organization settings > Groups.
+5. Set your test member to Custom in Organization settings > Members and select View effective role to confirm what they can use.
 
-- Select 2–3 champions per department or team
-- Provide champions with early access and advanced training
-- Equip champions with talking points and demo guidance
-- Create a champions Slack channel or Teams group for peer support
-- Recognize and reward champion contributions to adoption
+Custom roles work without [group mappings(opens in new tab)](https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning). Turning on mappings later overrides each member's role (like User or Custom) and removes anyone who isn't in a mapped group. Don't turn on mappings until IT has put every member in an IdP group that you can map to their current role. Owners and Admins need a mapped group too.
 
-### Launch Communications[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Choose features and models[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Plan a multi-channel communication strategy for your launch:
+- **[Unified Claude(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization)**: This setting lets Claude take on multi-step tasks in any conversation. Look for "unified" in Organization settings > Capabilities. The setting is on by default for most organizations and for new custom roles. Members set to Custom also need the setting in their role. Read [what changes for saved memories and your reports(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) before you turn the setting on for existing members. We suggest using Unified Claude once security agrees. [Check this in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.check_chat_and_cowork_unified&else=admin-settings.capabilities&source=academy)
+- **Other features**: Compare your settings with [Recommended feature settings](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) because some defaults differ from what we suggest. The [security center(opens in new tab)](https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center) in Organization settings > Security posture checks more of your settings against Anthropic's recommendations. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.choose_which_features_are_on&else=admin-settings.capabilities&source=academy)
+- **Models**: Claude comes in several models that differ in capability and price. Choose [which models members can use(opens in new tab)](https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization) and the [default model(opens in new tab)](https://support.claude.com/en/articles/15330088-set-a-default-model-for-your-organization) in Organization settings > Models. We suggest Anthropic's recommended default because it updates automatically when new models are released. Companies that review each model change should choose a specific model instead and opt out of each update the Models page announces. By default Claude remembers a member's choice if they switch models. You can turn on [Efficient mode(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) on the same page to keep Unified Claude on the lower-priced Sonnet and Haiku models. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_a_default_model&else=admin-settings.models&source=academy)
 
-- **Pre-Launch (2 weeks before):** Communications highlighting benefits and use cases
-- **Launch Day:** Executive announcement, getting started guide, training schedule
-- **Post-Launch (Week 1):** Tips and tricks, success stories from pilot users
-- **Ongoing:** Weekly tips, monthly newsletters, quarterly business reviews
+### Set spend limits[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-## Phase 3: Enablement & Training[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+[Anthropic bills usage on top of seats(opens in new tab)](https://support.claude.com/en/articles/11526368-how-am-i-billed-for-my-enterprise-plan). Nothing caps that spending until you set a limit or run out of prepaid credits on a self-serve plan. Spending can go slightly over a limit before usage pauses. Limits on older seat-based plans cover only the usage beyond what a seat includes.
 
-Provide comprehensive training resources to help users get the most from Claude.
+Set your monthly limits in Organization settings > Usage and decide who approves requests for a higher limit. We suggest [starting low(opens in new tab)](https://support.claude.com/en/articles/14782391-claude-enterprise-consumption-guide) and raising limits once you see what members spend. Claude Code [averages $150 to $250 per developer per month(opens in new tab)](https://code.claude.com/docs/en/costs) as of December 2026.
 
-### Structured Training Programs[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Loading
 
-Deploying Claude is a technical milestone, but adoption depends on whether people know how to use it effectively. A structured training program ensures users move past initial curiosity into productive, habitual use — and reduces the support burden on your IT and champion teams.
+- **Default limit**: The default covers members who don't have their own limit or a group limit. Set an amount for any seat type that shows "Unlimited" or "Not set." [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_a_default_spend_limit&else=admin-settings.usage&source=academy)
+- **[Group limit(opens in new tab)](https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans)**: Set a limit for each group on the By group/tier tab. Enter the amount each member can spend in the field called "Individual limit" or "Member monthly limit." Clear any suggested [pooled budget(opens in new tab)](https://support.claude.com/en/articles/17005973-manage-pooled-group-budgets-on-enterprise-plans) unless you also want one shared limit for the whole group. We suggest choosing Highest limit under Spending defaults so a member of several groups gets the largest amount. Keep your default limit at or below your lowest group limit because [a higher default can override a group's limit(opens in new tab)](https://support.claude.com/en/articles/14782391-claude-enterprise-consumption-guide). [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_group_spend_limits&else=admin-settings.usage&source=academy)
+- **Organization limit**: This optional limit blocks every member once your organization reaches it. Set the amount well above what you expect to spend.
 
-- **All-Staff 101 Sessions:** Workshops (30–60 min) covering the basics — navigating the interface, writing effective prompts, and using core features like Projects and Artifacts. Run at launch and repeat for new hire cohorts.
-- **Department-Level Enablement:** Targeted sessions built around each team's actual workflows, with an executive sponsor to signal leadership support. Partner with team leads to identify high-value use cases and provide ready-to-use prompt templates. Schedule a follow-up 2–4 weeks later to address questions from real usage.
-- **Office Hours:** Weekly or biweekly drop-in sessions where users bring real work and get hands-on help from champions. Especially valuable in the first 30–60 days.
-- **LMS Integration:** If your organization uses an LMS, package Claude training into trackable courses to monitor enablement coverage and tie completion to access or feature rollout milestones.
+**Done when**: You've recorded your data decisions and confirmed that your test member has the right features and spend limit.
 
-### Self-Service Learning Resources[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+## Step 4: Connect your tools[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Direct users to these Anthropic-provided learning resources:
+You'll need help from IT and your champions for this step.
 
-- [Claude Academy(opens in new tab)](https://academy.claude.com/) — Interactive courses covering Claude fundamentals, prompt engineering, and advanced features
-- [Use Case Library(opens in new tab)](https://academy.claude.com/all) — Curated examples of Claude applications across different business functions
-- [Help Center(opens in new tab)](https://support.claude.com/) — Comprehensive documentation and FAQs on Claude Enterprise
-- [Docs Site(opens in new tab)](https://platform.claude.com/docs/en/home) — Comprehensive support for Claude Code and API use
+
 
-### Feature-Specific Guides[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Organizations that use the HIPAA configuration need to keep protected health information out of [connectors](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), [plugins](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), and desktop extensions. The same rule applies to skill names and any actions that [skills](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) take. [Your business associate agreement doesn't cover those features(opens in new tab)](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers).
 
-Ensure users understand key enterprise features:
+### Set up connectors[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-[**Projects**(opens in new tab)](https://support.claude.com/en/articles/9517075-what-are-projects)**:** Organize conversations by topic, client, or workflow. Projects maintain context across conversations and can be shared with team members.
+Connectors are one of the most important parts of your rollout. A connector lets Claude search or act in another app with each member's own permissions. A member can ask Claude to prepare for a meeting from their email and documents without pasting anything in. Set up connectors before launch because they [help drive early adoption(opens in new tab)](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/connectors).
 
-[**Artifacts**(opens in new tab)](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them)**:** Create and iterate on documents, code, analyses, and visualizations within conversations. Artifacts can be exported and shared.
+**Use auto-connect wherever you can**: [Auto-connect(opens in new tab)](https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude) (also called enterprise-managed auth) lets you authorize a connector once so members are already connected the first time they need it. More than 30 apps like Slack and Notion support auto-connect as of December 2026. Members connect Microsoft 365 and Google Workspace themselves. Auto-connect has two sign-in methods:
 
-[**Skills**(opens in new tab)](https://support.claude.com/en/articles/12512176-what-are-skills)**:** Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks.
+- **IdP-managed**: Your IdP signs members in to the app. This method needs SSO through a supported IdP like Okta. Some apps support only this method.
+- **Claude-issued**: Claude signs members in by matching their email address and needs no IdP setup. Check with security first because this method doesn't enforce SSO or multi-factor authentication. Remove departing members from both Claude and the app.
 
-[**Enterprise Search**(opens in new tab)](https://support.claude.com/en/articles/12489464-using-enterprise-search)**:** Connect internal knowledge bases and documents to Claude for organization-specific answers. Supports various file formats and integrations.
+Start with the apps your first group uses every day. A new connector appears right away for every member unless their custom roles block it. Anthropic doesn't verify [custom connectors(opens in new tab)](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). Add one only if you trust it. A custom connector with a shared credential uses that credential's access instead of each member's own permissions.
 
-### Claude Code Training Resources[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**Set this up in your settings**: [Set up a connector(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_up_a_connector&else=admin-settings.connectors&source=academy) and [turn on auto-connect(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.auto_connect_for_your_teams&else=admin-settings.connectors&source=academy).
 
-Provide these resources to help users get started with Claude Code:
+1. Check which connectors are already on in Organization settings > Connectors and [add any others you need(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
+2. Ask each app's administrator to review and approve the [Microsoft 365(opens in new tab)](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector), [Google(opens in new tab)](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), or [Slack(opens in new tab)](https://claude.com/docs/connectors/slack) connector. Read about [Claude Tag](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) before you request the Slack connector because the two features use the same Slack app. Tools that send email or edit files can be on by default. Check each connector's tools as soon as the connector is approved.
+3. Select each connector on the Connectors page and open the Tools tab shown below. Connect your own account to the app if no tools are listed. We suggest setting the Write/delete tools to Blocked at first so Claude can look things up without changing anything. Check the tab regularly and block any Write/delete tools the connector adds later.
+4. Open the Configuration tab of each supported connector and click Set up next to Auto-connect. Finish the setup with the app's administrator and choose which roles get the connector.
+5. Have your test member open Plugins or Customize in their sidebar and connect any remaining apps. Then have them ask Claude to find a document.
+6. Turn on [Let members request connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) on the Connectors page so you learn which apps to add next.
 
-- [Quick Start Guide(opens in new tab)](https://code.claude.com/docs/en/overview)
-- [Claude Code Walkthrough(opens in new tab)](https://academy.claude.com/courses/claude-code-in-action)
-- [Mastering Claude Code in 30 minutes(opens in new tab)](https://www.youtube.com/watch?v=6eBSHbLKuN0)
-- [Claude Code — DeepLearning.ai Short Course(opens in new tab)](https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/)
-- [Claude Code Best Practices(opens in new tab)](https://www.anthropic.com/engineering/claude-code-best-practices)
-- [Building and Prototyping with Claude Code(opens in new tab)](https://www.youtube.com/watch?v=DAQJvGjlgVM)
+Loading
 
-### Internal Support Channels[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Members can always choose a stricter setting for a tool than the one you set. Your settings on the Tools tab don't apply to:
 
-Establish ongoing support infrastructure for your Claude users:
+- Connectors (MCP servers) that members run on their own computers or add directly to Claude Code
+- Desktop extensions
+- The separate Microsoft 365 connector that IT can turn on in the desktop app
+- The Claude API
 
-- Dedicated Slack/Teams channel for Claude questions and tips
-- Weekly office hours with champions or power users
-- IT helpdesk integration for access and technical issues
-- Monthly user group meetings to share best practices
-- Dedicated Claude Code support channel for developer-specific questions
+### Add skills and plugins[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-## Phase 4: Scaling Adoption[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Give champions and managers early access so they can help prepare the four items below. Have IT assign those people to the Claude application in your IdP. You also need to invite them if you use Invite only. Add each person to a group after they sign in with SSO. Keep any Owners and Admins on their current roles. Find the other people whose group has a custom role and set them to Custom in Organization settings > Members. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.add_people_for_launch&else=admin-settings.members&source=academy)
 
-After initial deployment, focus on expanding usage, building internal ownership, and demonstrating sustained value across the organization.
+- **[Skills(opens in new tab)](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization)**: A skill is a set of instructions and files that teaches Claude a task your team repeats. Turn on plugins and skills in Organization settings > Library > Policy. Library is called "Plugins" or "Plugins & skills" in some organizations. Set Publishing to "Requires review" on the Policy page so you approve what members publish. Any skill you add is on for everyone by default. Have champions write and test two or three skills before you add them. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.set_up_skills_and_plugins&else=admin-settings.skills&source=academy)
+- **[Plugins(opens in new tab)](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization)**: A plugin bundles skills and connectors into one package. Review each plugin first because plugins can run commands on members' computers. You can then give the plugin to the groups that need it in Organization settings > Library > Plugins. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.give_each_group_its_plugins&else=admin-settings.plugins&source=academy)
+- **[Organization instructions(opens in new tab)](https://support.claude.com/en/articles/14546867-set-organization-instructions)**: Claude follows these instructions in chats and in Claude Code so members don't have to repeat the same context. Describe your company and its usage guidelines in Organization settings > Organization and access. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.write_organization_instructions&else=admin-settings.organization&source=academy)
+- **[Projects(opens in new tab)](https://support.claude.com/en/articles/9517075-what-are-projects)**: A project is a workspace that holds related chats and files. Ask each team leader to share one that contains the team's reference files. Have team leaders choose a classic project if you've turned on the [new version of projects(opens in new tab)](https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization) (beta). Projects on the new version can't be shared.
 
-### Expanding Across Teams[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Deploy the apps and open your network[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Prioritize teams with strong use case fit and willing champions. For each new team:
+Ask IT to allow the [required hosts(opens in new tab)](https://code.claude.com/docs/en/desktop) on your network so members don't see a blank page. IT should also allow [the hosts for Claude Code(opens in new tab)](https://code.claude.com/docs/en/network-config) and sign-in emails from @mail.anthropic.com. Members can use claude.ai with nothing installed but need the desktop app to work with files on their computer.
 
-- Conduct a brief needs assessment to identify high-value workflows
-- Provision seats (including Claude Code for developer teams) and deliver tailored onboarding
-- Appoint a local champion to drive adoption and share early wins across the organization
+Desktop extensions are add-ons that give the desktop app access to a member's computer. Members can install any extension until you turn on the [allowlist(opens in new tab)](https://claude.com/docs/connectors/custom/desktop-extensions-admin) in Organization settings > Connectors. Turning on the allowlist disables any extension that isn't on your list or was installed from a file. Add your approved extensions and turn on the allowlist before IT deploys the desktop app for [Windows(opens in new tab)](https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows) or [macOS(opens in new tab)](https://support.claude.com/en/articles/12611117-deploy-claude-desktop-for-macos). IT can also [stop the app from signing in to other organizations(opens in new tab)](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop).
 
-### Measuring Impact[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**Set this up in your settings**: [Choose allowed desktop extensions(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.choose_allowed_desktop_extensions&else=admin-settings.connectors&source=academy).
 
-Shift from tracking activity metrics to demonstrating business value. Focus on outcomes that matter to leadership:
+### Prepare Claude Code for developers[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- Track adoption (active users, department penetration, feature usage) via the Admin dashboards and API
-- Measure productivity gains (hours saved, tasks augmented) through periodic user surveys
-- Pair quantitative data with qualitative examples – short case studies from team leads illustrating real impact
-- Establish a regular reporting cadence (e.g., quarterly business reviews) to keep stakeholders informed
+This section applies if your developers will use Claude Code. Go through the [deployment wizard(opens in new tab)](https://academy.claude.com/products/code/setup/wizard) with your engineering lead and make these decisions before anyone [installs Claude Code(opens in new tab)](https://code.claude.com/docs/en/setup):
 
-### Feature Rollout & Governance[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+- **[Managed settings(opens in new tab)](https://code.claude.com/docs/en/admin-setup)**: These are company rules that control things like how developers sign in and which commands Claude can run. Sessions that use an API key are blocked once you [lock sign-in(opens in new tab)](https://code.claude.com/docs/en/authentication). Ask your engineering lead whether any pipelines use a key before you add that rule. You enter the rules in Organization settings > Claude Code > Managed settings. Have IT deploy the same settings to company devices because a developer on an unmanaged device [can get around those rules(opens in new tab)](https://code.claude.com/docs/en/server-managed-settings).
+- **[Cloud sessions(opens in new tab)](https://code.claude.com/docs/en/claude-code-on-the-web)**: These sessions run Claude Code in Anthropic's cloud instead of on a developer's computer. The Compliance API doesn't capture most of them. We suggest turning off cloud sessions in Organization settings > Claude Code until security has reviewed them.
+- **[Dynamic workflows(opens in new tab)](https://support.claude.com/en/articles/12386420-claude-code-faq)**: These workflows are on by default and let Claude Code work on one large task for hours. One run can cost more than a typical session. We suggest using Organization settings > Roles to allow workflows only for groups with a higher spend limit. That restriction applies only to members set to Custom. You can turn workflows off for everyone in Organization settings > Claude Code.
 
-Introduce advanced capabilities gradually so teams can build confidence without feeling overwhelmed. A natural progression might move from core features (Projects, Artifacts, Connectors) to intelligence features (Enterprise Search, Research) to integrations (Claude Code, Skills) and finally to automation (scheduled tasks, custom connectors).
+**Done when**: You've added your first skills and seen Claude find a document through a connector.
 
-As usage grows, revisit your governance posture:
+## Step 5: Test and launch[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- Review data retention policies, audit log cadences, and project visibility defaults
-- Maintain an allowlist of approved connectors and extensions, routing new requests through your standard IT governance process
-- Configure usage guardrails to manage consumption as the user base expands
+Start this step once your test member and champions have tried the setup.
 
-### Sustaining Momentum[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Run a readiness check[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-Long-term success depends on building internal ownership and feedback loops:
+Go through this list with your sponsor to catch gaps before members do. Delay the launch until the first four items are done.
 
-- Designate a program owner and consider forming a lightweight Center of Excellence to curate prompts, Skills, and playbooks
-- Run periodic user surveys, champion roundtables, and usage analytics reviews to surface what's working and what needs attention
-- Refresh training materials quarterly to reflect new features and lessons learned
-- Incorporate Claude onboarding into your standard new hire orientation
-- At each phase of rollout, consider a brief retrospective:
-  - What use cases emerged?
-  - What barriers remain?
-  - What should change for the next phase?
+1. Security has signed off or agreed that a small group can start during the review. [Regulated companies](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) should wait for sign-off.
+2. The Compliance API and [Require SSO for Claude](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) are on if your company needs them at launch. Read [who gets locked out](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) before you require SSO.
+3. You have enough seats and have given each group its role and spend limit.
+4. Your test member has signed in and finished a real task with a connector.
+5. You've opened a help channel where members can ask questions.
+6. You've listed your help desk as the [internal help contact(opens in new tab)](https://support.claude.com/en/articles/18559929-set-an-internal-help-contact-for-your-organization) for members. You've also selected your help desk's group under [Message the Anthropic team(opens in new tab)](https://support.claude.com/en/articles/15263885-designate-support-contacts-for-human-support) so that group can reach a person at Anthropic Support. Both settings are in Organization settings > Organization and access.
 
-## Appendix: Resource Directory[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Announce and launch[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-A comprehensive directory of support, training, and enablement resources for Claude Enterprise administrators and end users.
+Pick a launch day early in the week so help is available in the days that follow.
 
-### Getting Started[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+1. Tell managers first so they can try Claude before their teams do.
+2. Have your sponsor announce why your company chose Claude and how to sign in. The announcement should link to your usage guidelines.
+3. Ask IT to assign your first group to the Claude application in your IdP early on launch day. SCIM adds those people automatically and JIT adds them at their first sign-in. The Invite only method requires you to add them yourself in Organization settings > Members.
+4. Check that each new member is in a group in Organization settings > Groups. Keep any Owners and Admins on their current roles. Find the other new members whose group has a custom role and set them to Custom in Organization settings > Members. Those members can use every enabled feature until you make that change. Repeat this check as more people join. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.add_people_for_launch&else=admin-settings.members&source=academy)
+5. Confirm that one new member can sign in before you tell everyone that Claude is ready.
 
-**Essential resources for new deployments and first-time users:**
+### Decide whether to require SSO[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Getting started with Claude(opens in new tab)](https://support.claude.com/en/articles/8114491-getting-started-with-claude) — First steps, basic navigation, and starting your first conversation
-- [What are some things I can use Claude for?(opens in new tab)](https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for) — Common use cases including writing, analysis, coding, research, and creative tasks
-- [What is the Enterprise plan?(opens in new tab)](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan) — Enterprise features including SSO, SCIM, audit logs, custom retention, and dedicated support
-- [Release Notes(opens in new tab)](https://support.claude.com/en/articles/12138966-release-notes) — Chronological log of new features, improvements, and changes across all Claude products
-- [How to get support(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support) — Contacting Anthropic support, submitting tickets, and self-service resources
+Members can sign in by email until an Owner turns on [Require SSO for Claude(opens in new tab)](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning). We suggest leaving that setting off until IT has assigned everyone to the Claude application. You can turn the setting on sooner if your company's policy requires SSO.
 
-### Training & Enablement[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+
 
-**Resources to upskill your organization on Claude:**
+Requiring SSO locks out anyone on your domains who isn't assigned to the Claude application. The lockout includes personal and Team plan accounts on those domains. An expired IdP certificate or client secret locks out everyone while SSO is required. Work with IT to renew yours early and [update it in Claude(opens in new tab)](https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso).
 
-- [Claude Academy(opens in new tab)](https://academy.claude.com/) — Self-paced courses on prompt engineering, Claude features, and best practices
-- [Prompt Engineering Guide(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Comprehensive documentation on advanced prompt engineering techniques
-- [Introduction to Prompt Design(opens in new tab)](https://support.claude.com/en/articles/7996853-introduction-to-prompt-design) — Foundational prompt engineering principles
-- [Claude Enterprise Help Center(opens in new tab)](https://support.claude.com/) — Central hub for all Claude help articles and documentation
-- [Use Case Library(opens in new tab)](https://www.anthropic.com/customers) — Real-world examples of how organizations use Claude
+**Set this up in your settings**: [Decide whether to require SSO(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.decide_whether_to_require_sso&else=admin-settings.organization&source=academy).
 
-### Identity & Access Management[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+When you're ready to require SSO:
 
-- [Identity Management(opens in new tab)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim) — SSO setup (SAML 2.0 / OIDC), JIT and SCIM provisioning, and IdP migration
-- [Restrict access with IP allowlisting(opens in new tab)](https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting) — Network-level access control by restricting Claude to approved IP ranges
-- [Enforce Tenant Restrictions(opens in new tab)](https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions) — Prevent users from accessing unauthorized Claude organizations from your network
-- [Configuring session security settings(opens in new tab)](https://support.claude.com/en/articles/13163631-configuring-session-security-settings) — Session timeout, re-authentication, and session management policies
+1. Confirm that every Owner has signed in with SSO.
+2. Ask anyone who won't be assigned to the Claude application to [export their chats(opens in new tab)](https://support.claude.com/en/articles/9450526-export-your-claude-data).
+3. Turn on Require SSO for Claude in Organization settings > Organization and access.
 
-### User & Seat Management[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Train your teams[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Managing members on Team and Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/13133750-managing-members-on-team-and-enterprise-plans) — Inviting, removing, and managing user roles from the admin console
-- [Roles and Permissions(opens in new tab)](https://support.claude.com/en/articles/9267276-roles-and-permissions) — Primary Owner, Owner, Admin, and User permission levels
-- [Purchasing and managing seats(opens in new tab)](https://support.claude.com/en/articles/13393991-purchasing-and-managing-seats-on-enterprise-plans) — Seat allocation, scaling, and license management
-- [Find and join your organization(opens in new tab)](https://support.claude.com/en/articles/13566435-find-and-join-a-team-or-enterprise-organization) — How end users discover and join their company's Claude organization
-- [Migrating individual accounts to Enterprise(opens in new tab)](https://support.claude.com/en/articles/9267400-can-individuals-with-pro-or-max-plan-accounts-migrate-them-to-team-or-enterprise-plan-organizations) — Migration paths and data handling when transitioning plan types
-- [What happens to a user's data when removed?(opens in new tab)](https://support.claude.com/en/articles/12053672-what-happens-to-a-user-s-data-when-they-are-removed-from-a-team-or-enterprise-organization) — Data retention and cleanup policies when removing users
+Build your training around [AI fluency(opens in new tab)](https://academy.claude.com/courses/ai-fluency-framework-foundations) so members learn which work to hand Claude and how to describe that work clearly. Members also need practice checking the result and taking responsibility for it.
 
-### Governance & Compliance[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+1. Announce each session well ahead so people can make time for it.
+2. Ask your sponsor to open the first session so people know that leaders support the rollout.
+3. Have each person connect their apps and give Claude one of the team's first tasks so their a-ha moment comes from their own work. End the session by having everyone check the result against a source they trust.
+4. Have champions run a follow-up session for each department with examples from its work.
+5. Send attendees a recording of each session along with [Claude 101(opens in new tab)](https://academy.claude.com/courses/claude-101) or [Claude Code 101(opens in new tab)](https://academy.claude.com/courses/claude-code-101). Claude Academy lists [upcoming online sessions(opens in new tab)](https://academy.claude.com/webinars) for anyone who wants more.
 
-- [Exporting organization data(opens in new tab)](https://support.claude.com/en/articles/13346720-how-can-i-export-my-organization-s-data) — Bulk data export for compliance, migration, or backup
-- [Usage analytics(opens in new tab)](https://support.claude.com/en/articles/12883420-usage-analytics-for-team-and-enterprise-plans) — Dashboard for tracking adoption, usage patterns, and seat utilization
-- [Audit logs(opens in new tab)](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs) — Track user activity, conversation events, and admin changes
-- [Custom Data Retention Controls(opens in new tab)](https://support.claude.com/en/articles/10440198-custom-data-retention-controls-for-enterprise-plans) — Configure retention windows from 30 days to indefinite
-- [Compliance API(opens in new tab)](https://support.claude.com/en/articles/13015708-how-can-i-access-the-compliance-api) — Programmatic access for DLP, eDiscovery, and regulatory needs
-- [HIPAA-ready Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans) — HIPAA compliance capabilities, BAA availability, and healthcare configuration
-- [Business Associate Agreements (BAA)(opens in new tab)](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers) — How to request and execute a BAA with Anthropic
-- [Security & Compliance Overview (Trust Center)(opens in new tab)](https://trust.anthropic.com/) — Certifications (SOC 2 Type II, CSA STAR), pen test reports, and compliance documentation
+### Measure your rollout with Analytics[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-### Billing & Usage[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+[Analytics(opens in new tab)](https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans) shows who is using Claude and what that usage costs. Smart reports and surveys show what members are getting done. Use all three to find teams that need help and to show your sponsor the results.
 
-- [Enterprise billing(opens in new tab)](https://support.claude.com/en/articles/11526368-how-am-i-billed-for-my-enterprise-plan) — Billing structure, invoicing, and payment options
-- [Usage credits(opens in new tab)](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans) — Buying and tracking usage credits, and reviewing members' requests for more
-- [Usage limits and best practices(opens in new tab)](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) — Tips for staying within limits and optimizing conversation efficiency
+
 
-### Admin Controls[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Don't use this data to judge anyone's performance or make employment decisions. Smart reports and surveys aren't available with the HIPAA configuration. Smart reports are also unavailable if you use your own encryption keys or a hybrid deployment that runs Claude on your own cloud provider.
 
-- [Project visibility and sharing(opens in new tab)](https://support.claude.com/en/articles/9519189-project-visibility-and-sharing) — Admin controls for project sharing policies
-- [Control project sharing for your organization(opens in new tab)](https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization) — Turn off project sharing or public projects, for the whole organization or by role
-- [Managing user feedback settings(opens in new tab)](https://support.claude.com/en/articles/10504844-managing-user-feedback-settings-on-team-and-enterprise-plans) — Configure whether user feedback is shared with Anthropic
-- [Cowork for Enterprise(opens in new tab)](https://support.claude.com/en/articles/13455879-cowork-for-team-and-enterprise-plans) — Enabling and configuring Cowork mode for your organization
-- [Set up and manage the new unified Claude experience for your Enterprise organization(opens in new tab)](https://support.claude.com/en/articles/17444462) — Turning it on, role access, and which settings apply
-- [Visual and interactive content controls(opens in new tab)](https://support.claude.com/en/articles/13663666-visual-and-interactive-content-for-team-and-enterprise-plans) — Admin controls for visual content generation features
+### Find the right report[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-### Projects & Knowledge Management[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+[Open Analytics(opens in new tab)](https://claude.ai/analytics/overview) from the menu under your initials to see these reports:
 
-- [What are projects?(opens in new tab)](https://support.claude.com/en/articles/9517075-what-are-projects) — Persistent workspaces for grouping conversations, uploading reference files, and setting custom instructions
-- [How can I create and manage projects?(opens in new tab)](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) — Creating projects and organizing them across different roles and workflows
-- [RAG for projects(opens in new tab)](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects) — How Claude searches uploaded project files for grounded, accurate responses
-- [Chat search and memory(opens in new tab)](https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context) — Search past conversations and let Claude remember key details across sessions
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Report</th><th class="border-b border-strong p-sm text-left font-medium">What it shows</th></tr></thead><tbody><tr><td class="border-b p-sm">Overview &gt; Who's using Claude?</td><td class="border-b p-sm">Active members and assigned seats with a view by group</td></tr><tr><td class="border-b p-sm">Overview &gt; How are they using Claude?</td><td class="border-b p-sm">Adoption level and which skills and connectors get used. "Top skills" and "Top connectors" don't count Unified Claude activity as of December 2026.</td></tr><tr><td class="border-b p-sm">Overview &gt; What are the results?</td><td class="border-b p-sm">Estimated time saved and counts of work like conversations and pull requests</td></tr><tr><td class="border-b p-sm">Overview &gt; How much is Claude costing?</td><td class="border-b p-sm">Total spend and spend by model</td></tr><tr><td class="border-b p-sm">Claude Chat</td><td class="border-b p-sm">Use of chats, projects, and artifacts</td></tr><tr><td class="border-b p-sm">Unified Claude (look for "unified" under Apps)</td><td class="border-b p-sm">Daily active users. Members who have Unified Claude are counted here instead of under Claude Chat.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_1f70fcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/12157520-claude-code-usage-analytics" rel="noopener" target="_blank">Claude Code<span class="sr-only" hidden="" id="_R_1f70fcphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Developer adoption and estimated productivity gains. Pull request numbers are in beta and aren't available with zero data retention, your own encryption keys, or the HIPAA configuration. Some HIPAA configurations also turn off Claude Code usage analytics.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_1h70fcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/14729354-use-analytics-chat-to-ask-claude-about-usage" rel="noopener" target="_blank">Analytics Chat<span class="sr-only" hidden="" id="_R_1h70fcphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Answers to requests like "Show me spend by group"</td></tr></tbody></table>
 
-### Content Creation & Artifacts[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Run a smart report[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [What are artifacts?(opens in new tab)](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) — What artifacts are, the kinds Claude makes, and how to edit and share them
-- [Artifacts admin guide for Team and Enterprise plans(opens in new tab)](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans) — Which templates members can use, who can share outside the organization, and where to change each setting
-- [Create and edit files with Claude(opens in new tab)](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude) — Generate Word docs, spreadsheets, presentations, and other file types
-- [Visual and interactive content(opens in new tab)](https://support.claude.com/en/articles/13641943-visual-and-interactive-content) — Charts, diagrams, interactive web apps, and visual outputs
-- [Uploading files to Claude(opens in new tab)](https://support.claude.com/en/articles/8241126-uploading-files-to-claude) — Supported file types, size limits, and best practices
+Claude builds a [smart report(opens in new tab)](https://support.claude.com/en/articles/16893491-get-started-with-smart-reports) by reading a sample of a team's conversations from the last 28 days or less. The report shows what the team uses Claude for and what that work costs at list price. You'll also see where members get stuck and which repeated tasks could become skills. Your organization can run up to 10 reports a month at no charge.
 
-### Research & Reasoning[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+1. Check with legal and HR first because report viewers can read summaries of individual conversations. Reports show "User" instead of a member's name unless an Owner turns on "Allow attribution to individual org members." Even with that setting off, a name can still appear in a report.
+2. Turn on Smart reports in Organization settings > Capabilities. The setting is off by default.
+3. Click New report in [Analytics > Smart reports(opens in new tab)](https://claude.ai/analytics/insights) and choose one team so the findings are specific to its work. A report usually takes a few hours.
+4. Share the report with the team leader and pick one recommendation to act on. You can also [let team leaders run their own reports(opens in new tab)](https://support.claude.com/en/articles/16948886-let-team-members-run-smart-reports-for-specific-groups) if those leaders are set to Custom.
 
-- [Using Research(opens in new tab)](https://support.claude.com/en/articles/11088861-using-research-on-claude) — Deep research mode that searches the web and synthesizes findings into comprehensive reports
-- [Web search(opens in new tab)](https://support.claude.com/en/articles/10684626-enabling-and-using-web-search) — Real-time web search to supplement Claude's knowledge with current information
-- [Extended thinking(opens in new tab)](https://support.claude.com/en/articles/10574485-using-extended-thinking) — Step-by-step reasoning for complex problems
-- [When to use search vs. thinking vs. Research(opens in new tab)](https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research) — Decision guide for choosing the right tool
+### Survey your members[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-### Skills & Customization[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+A [survey(opens in new tab)](https://support.claude.com/en/articles/16764057-create-surveys-for-your-organization) appears once for each member as a small card in Claude and takes about 90 seconds to answer. We suggest running your first survey a month after launch so members have real examples to share. Don't promise anonymity because exports include each member's email address.
 
-- [What are Skills?(opens in new tab)](https://support.claude.com/en/articles/12512176-what-are-skills) — Reusable instruction sets that teach Claude specialized workflows and domain expertise
-- [How to create custom Skills(opens in new tab)](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) — Build skills through natural conversation or manual configuration
-- [Provisioning Skills for your organization(opens in new tab)](https://support.claude.com/en/articles/13119606-provisioning-and-managing-skills-for-your-organization) — Deploy skills across teams and manage the organizational skills catalog
+1. Click New survey in [Analytics > Surveys(opens in new tab)](https://claude.ai/analytics/surveys). Choose the dates and groups along with where the survey appears.
+2. Keep the four default questions or write your own. The defaults cover topics like a member's most valuable task and whether Claude saved them time.
+3. Schedule the survey and return to the same page to export the responses.
 
-### Cowork & Desktop Agent[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Record your results[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Get started with Claude Cowork(opens in new tab)](https://support.claude.com/en/articles/13345190-getting-started-with-cowork) — How Claude creates files, runs code, and automates workflows in Cowork
-- [Using Cowork safely(opens in new tab)](https://support.claude.com/en/articles/13364135-using-cowork-safely) — Safety guidelines and sandboxing details
+Agree with your sponsor on a goal you can check. One example is having every group use Claude weekly within eight weeks. Record these measures in a spreadsheet from week one:
 
-### Personalization[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Measure</th><th class="border-b border-strong p-sm text-left font-medium">What to record</th><th class="border-b border-strong p-sm text-left font-medium">Where to get it</th><th class="border-b border-strong p-sm text-left font-medium">How often</th></tr></thead><tbody><tr><td class="border-b p-sm">Adoption</td><td class="border-b p-sm">Weekly active members divided by assigned seats</td><td class="border-b p-sm">Analytics &gt; Overview</td><td class="border-b p-sm">Weekly</td></tr><tr><td class="border-b p-sm">Spend</td><td class="border-b p-sm">This month's spend against your budget</td><td class="border-b p-sm">Analytics &gt; Overview</td><td class="border-b p-sm">Weekly</td></tr><tr><td class="border-b p-sm">Depth of use</td><td class="border-b p-sm">Total messages in the "See all members" table divided by active members</td><td class="border-b p-sm">Analytics &gt; Overview</td><td class="border-b p-sm">Monthly</td></tr><tr><td class="border-b p-sm">Time saved</td><td class="border-b p-sm">Minutes saved on each task from <a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">Step 1</a> multiplied by how often the team does that task</td><td class="border-b p-sm">Team leaders</td><td class="border-b p-sm">Monthly</td></tr><tr><td class="border-b p-sm">Wins and blockers</td><td class="border-b p-sm">One result worth sharing and the top problem for each team</td><td class="border-b p-sm">Smart reports and surveys</td><td class="border-b p-sm">Monthly</td></tr></tbody></table>
 
-- [Personalization features(opens in new tab)](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features) — Memory, preferred name, and options that shape Claude's responses
-- [Language preferences(opens in new tab)](https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language) — Multilingual support and language settings
+Send your sponsor a monthly summary of what changed and what you'll do next. Talk to the team leader if a group is slow to start because [the fix is usually training(opens in new tab)](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/adoption-signals).
 
-### Enterprise Search & Data[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Click Export spend report in Analytics > Overview each month because the export goes back only 90 days. The Primary Owner can turn on the [Analytics API(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/analytics-api) in Organization settings > API if you want usage data in your own dashboards.
 
-- [Using Enterprise Search(opens in new tab)](https://support.claude.com/en/articles/12489464-using-enterprise-search) — Search across connected organizational data sources within Claude
+**Done when**: Most of your first group has finished one task and checked the result.
 
-### Integration Overview[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+## Build the habit[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [When to use desktop vs. web connectors(opens in new tab)](https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors) — Comparison of web-based (Remote MCP) and desktop connector architectures
-- [Interactive Connectors(opens in new tab)](https://support.claude.com/en/articles/13454812-using-interactive-connectors-in-claude) — Connectors that let Claude take actions (not just read data) in external tools
-- [Claude Tag(opens in new tab)](https://claude.com/docs/claude-tag/overview) — Use Claude Tag to bring Claude into Slack
+Keep supporting your first group while you prepare the next one. You can see who is using Claude by opening [Analytics(opens in new tab)](https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans) from the menu under your initials.
 
-### Pre-Built Connectors[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+- **Reach people who haven't started**: Open the Analytics Chat tab in Analytics and ask which seats haven't been used in 30 days. Each answer lists up to 20 people. Ask their managers to help them try one task. [Open Analytics(opens in new tab)](https://claude.ai/analytics/overview)
+- **Keep Claude visible**: Share short tips and recognize your champions in channels people already read. Include colleagues' results so members have something new to try. Ask your learning team to add Claude to new-hire onboarding and your learning management system.
+- **Measure results**: Review usage and spend in Analytics each week during the rollout to see which teams need help. Don't use [those numbers(opens in new tab)](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/adoption-signals) to judge anyone's performance. Have the team leaders time their first tasks each month so you can show your sponsor the time saved. [Open Analytics(opens in new tab)](https://claude.ai/analytics/overview)
+- **Build team routines**: Help your most active teams add Claude to an existing routine such as a weekly pipeline review. [Open Analytics(opens in new tab)](https://claude.ai/analytics/overview)
+- **Share what works**: Ask champions to turn successful tasks into skills that the whole team can install as a plugin. Set this up in your settings: [decide who can publish skills(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.decide_who_can_publish_skills&else=admin-settings.skills&source=academy) and [bundle skills into a plugin(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.bundle_skills_into_a_plugin&else=admin-settings.plugins&source=academy).
+- **Add the next group**: You're ready to expand once your first teams use Claude every week. Check your seats and give the next group a role and a spend limit before you repeat [Step 5](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide). Don't set Owners or Admins to Custom. [Set this up in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.add_your_next_group&else=admin-settings.groups&source=academy)
 
-**Ready-to-use integrations with popular enterprise tools:**
+Your launch team can step back once champions handle most questions. Check your settings against the [Claude changelog(opens in new tab)](https://claude.com/changelog) each quarter because defaults can change. You can [add more features](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) whenever a team has a task that needs them.
 
-- [Google Drive(opens in new tab)](https://support.claude.com/en/articles/10166901-using-the-google-drive-integration) — Access, search, and reference Google Drive files in conversations
-- [GitHub(opens in new tab)](https://support.claude.com/en/articles/10167454-using-the-github-integration) — Browse repos, review PRs, search code, and manage issues
-- [Microsoft 365(opens in new tab)](https://support.claude.com/en/articles/12542951-enabling-and-using-the-microsoft-365-connector) — Connect Outlook, OneDrive, Teams, and other M365 services
-- [Microsoft 365 Security Guide(opens in new tab)](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide) — Data handling, permissions, and security architecture for the M365 connector
-- [All pre-built web connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-pre-built-web-connectors-using-remote-mcp) — Full list of available pre-built connectors using Remote MCP
+## Get help[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-### Custom Connectors[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+Send how-to questions to your champions and access problems to your help desk.
 
-**Build your own connectors for proprietary or specialized tools:**
+- **A feature is missing**: Check that the feature is on in Organization settings > Capabilities or on its own settings page. Members set to Custom also need the feature in their role. Select View effective role in Organization settings > Members to see what their roles allow. Check this in your settings: [troubleshoot a missing feature(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.troubleshoot_a_missing_feature&else=admin-settings.capabilities&source=academy) or [check member access(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.check_member_access&else=admin-settings.members&source=academy).
+- **A member reached a spend limit**: Open Organization settings > Usage and look under "Blocked by a spend limit" to see who is affected. [Check this in your settings(opens in new tab)](https://claude.ai/admin-settings/account-advisor?subject=topic.check_who_spend_limits_block&else=admin-settings.usage&source=academy)
+- **You need help from Anthropic**: Click your initials and select Help > Get help to reach [Support(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support). If you can't sign in, open the messenger on any help center page and select "I can't login."
 
-- [Building custom connectors(opens in new tab)](https://claude.com/docs/connectors/building) — Technical guide for developing and deploying Remote MCP server connectors
-- [Building desktop extensions with MCPB(opens in new tab)](https://claude.com/docs/connectors/building/mcpb) — MCPB tooling for installable desktop extensions
+## Appendix[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-### Desktop & Browser[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Recommended feature settings[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Claude Desktop(opens in new tab)](https://support.claude.com/en/collections/16163169-claude-desktop) — Installation, enterprise deployment (Windows/macOS via MDM), managed configuration, and extension allowlists
-- [Claude in Chrome(opens in new tab)](https://support.claude.com/en/collections/18031491-claude-in-chrome) — Browser extension setup, permissions, admin controls, safety best practices, and troubleshooting
+An Owner can change each of these settings in Organization settings > Capabilities. Decide on [Unified Claude](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) first because turning on "Cloud code execution and file creation" can also turn on Unified Claude.
 
-### Mobile[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Feature</th><th class="border-b border-strong p-sm text-left font-medium">Default</th><th class="border-b border-strong p-sm text-left font-medium">What we suggest</th></tr></thead><tbody><tr><td class="border-b p-sm"><a aria-describedby="_R_538efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" rel="noopener" target="_blank">Cloud code execution and file creation<span class="sr-only" hidden="" id="_R_538efcphjeq_">(opens in new tab)</span></a> is required for skills, Unified Claude, and creating artifacts in chat.</td><td class="border-b p-sm">On for new organizations</td><td class="border-b p-sm">On<br/><a aria-describedby="_R_f38efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/admin-settings/account-advisor?subject=topic.review_code_execution_settings&amp;else=admin-settings.capabilities&amp;source=academy" rel="noopener" target="_blank">Set this up in your settings<span class="sr-only" hidden="" id="_R_f38efcphjeq_">(opens in new tab)</span></a></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_558efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/10684626-enable-and-use-web-search" rel="noopener" target="_blank">Web search<span class="sr-only" hidden="" id="_R_558efcphjeq_">(opens in new tab)</span></a> lets Claude look things up online and is required for <a aria-describedby="_R_d58efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/11088861-use-research-on-claude" rel="noopener" target="_blank">Research<span class="sr-only" hidden="" id="_R_d58efcphjeq_">(opens in new tab)</span></a>.</td><td class="border-b p-sm">On in most new organizations</td><td class="border-b p-sm">On<br/><a aria-describedby="_R_f58efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_web_search&amp;else=admin-settings.capabilities&amp;source=academy" rel="noopener" target="_blank">Set this up in your settings<span class="sr-only" hidden="" id="_R_f58efcphjeq_">(opens in new tab)</span></a></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_578efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context" rel="noopener" target="_blank">Memory<span class="sr-only" hidden="" id="_R_578efcphjeq_">(opens in new tab)</span></a> lets Claude use details from earlier conversations.</td><td class="border-b p-sm">On in most new organizations</td><td class="border-b p-sm">On<br/><a aria-describedby="_R_f78efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_memory&amp;else=admin-settings.capabilities&amp;source=academy" rel="noopener" target="_blank">Set this up in your settings<span class="sr-only" hidden="" id="_R_f78efcphjeq_">(opens in new tab)</span></a></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_598efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" rel="noopener" target="_blank">Allow network egress<span class="sr-only" hidden="" id="_R_598efcphjeq_">(opens in new tab)</span></a> gives network access to the code Claude runs.</td><td class="border-b p-sm">Off for new organizations</td><td class="border-b p-sm">Off<br/><a aria-describedby="_R_f98efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/admin-settings/account-advisor?subject=topic.review_code_execution_settings&amp;else=admin-settings.capabilities&amp;source=academy" rel="noopener" target="_blank">Set this up in your settings<span class="sr-only" hidden="" id="_R_f98efcphjeq_">(opens in new tab)</span></a></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5b8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization" rel="noopener" target="_blank">Allow "Skip all approvals" mode<span class="sr-only" hidden="" id="_R_5b8efcphjeq_">(opens in new tab)</span></a> lets members have Claude act without asking first.</td><td class="border-b p-sm">Check your setting</td><td class="border-b p-sm">Off<br/><a aria-describedby="_R_fb8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_skipping_approvals&amp;else=admin-settings.capabilities&amp;source=academy" rel="noopener" target="_blank">Set this up in your settings<span class="sr-only" hidden="" id="_R_fb8efcphjeq_">(opens in new tab)</span></a></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5d8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization" rel="noopener" target="_blank">Allow Auto mode<span class="sr-only" hidden="" id="_R_5d8efcphjeq_">(opens in new tab)</span></a> (also called "Automatically approve") lets members have Claude work without asking about each step. <a aria-describedby="_R_dd8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/docs/cowork/safety" rel="noopener" target="_blank">Automated safety checks<span class="sr-only" hidden="" id="_R_dd8efcphjeq_">(opens in new tab)</span></a> run before most actions.</td><td class="border-b p-sm">On in most organizations</td><td class="border-b p-sm">Decide with security</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5f8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls" rel="noopener" target="_blank">Claude in Chrome<span class="sr-only" hidden="" id="_R_5f8efcphjeq_">(opens in new tab)</span></a> and the <a aria-describedby="_R_df8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/16635803-set-up-browser-use-in-claude-cowork-for-team-and-enterprise-plans" rel="noopener" target="_blank">built-in browser<span class="sr-only" hidden="" id="_R_df8efcphjeq_">(opens in new tab)</span></a> let Claude act on websites.</td><td class="border-b p-sm">On unless you use HIPAA</td><td class="border-b p-sm">Decide with security<br/><a aria-describedby="_R_ff8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.ai/admin-settings/account-advisor?subject=topic.decide_on_claude_in_chrome&amp;else=admin-settings.browser-extension&amp;source=academy" rel="noopener" target="_blank">Set this up in your settings<span class="sr-only" hidden="" id="_R_ff8efcphjeq_">(opens in new tab)</span></a></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5h8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization" rel="noopener" target="_blank">Computer access<span class="sr-only" hidden="" id="_R_5h8efcphjeq_">(opens in new tab)</span></a> lets Claude use a member's linked computer for scheduled tasks and for tasks on web or mobile.</td><td class="border-b p-sm">Check your setting</td><td class="border-b p-sm">Off until security reviews it</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_5j8efcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork" rel="noopener" target="_blank">Scheduled tasks<span class="sr-only" hidden="" id="_R_5j8efcphjeq_">(opens in new tab)</span></a> let Claude run work in the cloud at set times.</td><td class="border-b p-sm">Check your setting</td><td class="border-b p-sm">Off unless a first task needs them</td></tr></tbody></table>
 
-- [Claude Mobile Apps(opens in new tab)](https://support.claude.com/en/collections/9387080-claude-mobile-apps) — iOS and Android installation, voice mode, dictation, widgets, and shortcuts
+**Why we suggest keeping network egress off**: A prompt injection attack hides malicious instructions in content that Claude reads. That kind of attack could trick Claude into sending your data to an outside server while network egress is on. Turning off network egress doesn't limit features like the ones below. Work with security to [review them(opens in new tab)](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely) for prompt injection risk:
 
-### Productivity Suites[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+- Web search and web fetch
+- Connectors and desktop extensions
+- Artifacts
+- Claude in Chrome and the built-in browser
 
-- [Claude in Excel(opens in new tab)](https://support.claude.com/en/articles/12650343-using-claude-in-excel) — AI-powered formulas, data analysis, and chart creation within Excel
-- [Claude in PowerPoint(opens in new tab)](https://support.claude.com/en/articles/13521390-using-claude-in-powerpoint) — Generate and edit slide decks directly inside PowerPoint
+We also suggest turning on [Restrict organization creation(opens in new tab)](https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning) in Organization settings > Organization and access. The setting stops people from creating new personal accounts or organizations on your verified domains.
 
-### Developer Tools[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Settings that are hard to undo[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Claude in Xcode(opens in new tab)](https://support.claude.com/en/articles/12293051-using-claude-in-xcode) — Code completion, debugging, and refactoring in Apple's Xcode IDE
-- [Claude in Microsoft Foundry(opens in new tab)](https://support.claude.com/en/articles/12864745-using-claude-in-microsoft-foundry) — Access Claude models through Microsoft Foundry
+Review this table with your sponsor and name who makes each decision.
 
-### Claude Code Setup & Configuration[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Setting or decision</th><th class="border-b border-strong p-sm text-left font-medium">Why it's hard to undo</th></tr></thead><tbody><tr><td class="border-b p-sm"><a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">HIPAA or your own encryption keys</a></td><td class="border-b p-sm">Both limit some features and can't be reversed.</td></tr><tr><td class="border-b p-sm"><a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">Turning on SCIM or group mappings</a></td><td class="border-b p-sm">SCIM removes members who aren't assigned to the Claude application or aren't on a verified domain. Group mappings remove members who aren't in a mapped group.</td></tr><tr><td class="border-b p-sm"><a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">Setting or shortening retention</a></td><td class="border-b p-sm">Claude permanently deletes most content that has been inactive for longer than your retention period.</td></tr><tr><td class="border-b p-sm"><a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">Compliance API start date</a></td><td class="border-b p-sm">The activity feed never includes earlier activity.</td></tr><tr><td class="border-b p-sm"><a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">Requiring SSO</a></td><td class="border-b p-sm">People who aren't assigned to the Claude application can't sign in while the setting is on.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_t8qfcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization" rel="noopener" target="_blank">Turning off project sharing<span class="sr-only" hidden="" id="_R_t8qfcphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Organization-wide projects become private and stay private.</td></tr><tr><td class="border-b p-sm"><a class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://academy.claude.com/tutorials/claude-enterprise-administrator-guide">Domain claim</a></td><td class="border-b p-sm">You can't reverse a claim after you start it.</td></tr></tbody></table>
 
-- [Claude Code(opens in new tab)](https://support.claude.com/en/collections/14445694-claude-code) — Team/Enterprise setup, model configuration, security reviews, and usage analytics
-- [Using Claude Code with Team or Enterprise Plan(opens in new tab)](https://support.claude.com/en/articles/11845131-using-claude-code-with-your-team-or-enterprise-plan) — Configuration and deployment for organizational plans
-- [Claude Code Usage Analytics(opens in new tab)](https://support.claude.com/en/articles/12157520-claude-code-usage-analytics) — Track adoption and usage across your organization
-- [Claude Code Troubleshooting(opens in new tab)](https://support.claude.com/en/articles/12386420-claude-code-faq) — Common issues, fixes, and debugging steps
+### For your security reviewers[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-### Claude Code Training[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+- **Documents**: Send your reviewers the [Trust Center(opens in new tab)](https://trust.anthropic.com/) and its [security best practices(opens in new tab)](https://trust.anthropic.com/resources?s=3puokpm2aa1nn24nbcp0l&name=unified-claude-security-best-practices). Reviewers should also read the [Unified Claude article(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) and the [data processing addendum(opens in new tab)](https://support.claude.com/en/articles/7996862-how-do-i-view-and-sign-your-data-processing-addendum-dpa).
+- **Model training**: By default, Anthropic [doesn't train on what members share(opens in new tab)](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training) in Claude conversations or Claude Code. Exceptions include feedback that members choose to send and the optional [Development Partner Program(opens in new tab)](https://support.claude.com/en/articles/11174108-about-the-development-partner-program).
+- **Member data your company can access**: Your company can see each member's usage in Analytics and their actions in audit logs. Conversations are available through the Compliance API or a [data export(opens in new tab)](https://support.claude.com/en/articles/13346720-export-your-organization-s-data). You can run an export if you're the Primary Owner or have a custom role that can manage Privacy settings. Claude can also read a sample of conversations if an Owner turns on [smart reports(opens in new tab)](https://support.claude.com/en/articles/16893491-get-started-with-smart-reports). An Owner can separately turn on [Smart Reports MCP(opens in new tab)](https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp) (beta) so administrators can ask Claude about usage. The Owner can also allow questions about individual conversations. Don't use it to judge anyone's performance. It isn't available with the HIPAA configuration or your own encryption keys.
+- **Monitoring**: Your endpoint detection tools can't observe tasks that run in Anthropic's cloud. Those tools need [an approved sensor(opens in new tab)](https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop) (beta) to see inside the virtual machine that Claude uses on a member's computer. Your security team can use [OpenTelemetry(opens in new tab)](https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry) and the Compliance API to see what Claude did.
 
-- [Claude Academy — Claude Code in Action(opens in new tab)](https://academy.claude.com/courses/claude-code-in-action) — Self-paced course on Claude Code workflows
+The table below shows where the Compliance API and your retention period apply. Some answers differ if you use the HIPAA configuration or zero data retention. The [Compliance API FAQ(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/compliance-faq) and the [Unified Claude article(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) have the full details.
 
-### Function-Specific Guides[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Where Claude runs</th><th class="border-b border-strong p-sm text-left font-medium">Compliance API covers it</th><th class="border-b border-strong p-sm text-left font-medium">Your retention period applies</th></tr></thead><tbody><tr><td class="border-b p-sm">Claude conversations and Unified Claude tasks</td><td class="border-b p-sm">Yes</td><td class="border-b p-sm">Yes</td></tr><tr><td class="border-b p-sm">Claude Code sessions and Claude tasks stored on a member's computer</td><td class="border-b p-sm">Only while the API is on</td><td class="border-b p-sm">Yes for transcripts the API captures, no for copies on the computer</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_n92fcphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization" rel="noopener" target="_blank">Claude cloud tasks a member starts outside a conversation<span class="sr-only" hidden="" id="_R_n92fcphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Yes</td><td class="border-b p-sm">No</td></tr><tr><td class="border-b p-sm">Scheduled tasks in the cloud (except Claude Code)</td><td class="border-b p-sm">Yes for each run</td><td class="border-b p-sm">Yes for most runs but not for the scheduled task itself</td></tr><tr><td class="border-b p-sm">Claude Code cloud sessions</td><td class="border-b p-sm">Not for most sessions</td><td class="border-b p-sm">No</td></tr></tbody></table>
 
-**Share these guides with team leads to accelerate adoption in their departments:**
+### Setup for regulated companies[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Claude for Engineering Teams(opens in new tab)](https://academy.claude.com/all) — Code review, debugging, architecture, and technical workflows
-- [Claude for Marketing Teams(opens in new tab)](https://academy.claude.com/all) — Content creation, campaign analysis, and brand voice
-- [Claude for Sales Teams(opens in new tab)](https://academy.claude.com/all) — Outreach drafting, research, and pipeline management
-- [Claude for Product Management(opens in new tab)](https://academy.claude.com/all) — PRDs, competitive analysis, and user research synthesis
-- [Claude for Human Resources(opens in new tab)](https://academy.claude.com/all) — Policy drafting, interview prep, and employee communications
+Decide on these controls with security before you start Step 3 or set a launch date. Use only test accounts and sample files until security signs off. The first three controls can restrict Unified Claude and other features that this guide suggests.
 
-### Industry Solutions[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+- **[HIPAA(opens in new tab)](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans)**: Turning on HIPAA resets certain settings and can't be reversed from Organization settings. Members can permanently lose some cloud tasks and the inactive sessions on their computers. Ask members to [back up their work(opens in new tab)](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers) before any HIPAA change. The chat-only HIPAA configuration doesn't cover Unified Claude, Claude Code, or tasks that run outside chat. Moving to a broader configuration can't be undone, and it ends zero data retention for Claude Code if you have it. No configuration covers every feature. Check [what yours covers(opens in new tab)](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers) before anyone uses protected health information. Only the Primary Owner can accept the business associate agreement and turn on HIPAA in Organization settings > Data and privacy.
+- **[Customer-managed encryption keys(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/cmek)**: This option encrypts certain stored data with a key your company controls. You can't remove or replace the key once you add it. Anthropic can't recover the data if your company deletes the key. Ask your Anthropic account team or [Sales(opens in new tab)](https://claude.com/contact-sales) to turn on the option.
+- **Zero data retention**: This option means Anthropic doesn't store Claude Code prompts or responses except where needed to comply with law or combat misuse. The option is available only on qualified accounts and doesn't cover conversations or tasks outside Claude Code. Unified Claude isn't available with zero data retention. Ask your Anthropic account team which models you can use because [some models(opens in new tab)](https://code.claude.com/docs/en/zero-data-retention) require data retention by default.
+- **[IP allowlisting(opens in new tab)](https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting)**: An IP allowlist (beta) blocks access to your organization from outside your company's IP ranges. [Some features(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/ip-allowlist) aren't covered. A missing range can lock out both members and Owners. Collect every office and VPN range from IT before you set up the list in Organization settings > Organization and access.
+- **Other controls**: Security may also ask for [tenant restrictions(opens in new tab)](https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions), [inference hooks(opens in new tab)](https://support.claude.com/en/articles/16059458-inference-hooks-overview), or [limits on verified-domain connectors(opens in new tab)](https://support.claude.com/en/articles/15402193-restrict-verified-domain-connectors-to-your-enterprise). [US-only inference(opens in new tab)](https://support.claude.com/en/articles/15422948-enable-us-only-inference-for-your-organization) is another option and is billed at a higher rate.
 
-**Specialized resources and connectors for regulated and vertical industries:**
+Security may want a stricter setup at launch. You can start with read-only connectors (or none) and turn off these settings in Organization settings > Capabilities:
 
-- [Claude for Financial Services(opens in new tab)](https://academy.claude.com/tutorials/getting-started-with-claude-for-financial-services) — Getting started, workflows, prompting strategies, skills, and market data connectors (FactSet, S&P Global, Moody's, Morningstar, PitchBook, LSEG, Aiera, Daloopa)
-- [Claude for Life Sciences(opens in new tab)](https://academy.claude.com/tutorials/getting-started-with-claude-for-life-sciences) — Getting started plus connectors for BioRender, PubMed, Benchling, Synapse.org, 10x Genomics, and Scholar Gateway
-- [Claude for Education(opens in new tab)](https://support.claude.com/en/collections/12630177-claude-for-education) — Admin deployment guide, Canvas LTI integration, FERPA-compliant data controls, and end-user FAQs
-- [Claude for Nonprofits(opens in new tab)](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits) — Getting started plus connectors for Benevity, Blackbaud, and Candid
+- Memory
+- [Allow Auto mode(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) (also called "Automatically approve")
+- Computer access
+- Claude in Chrome and the built-in browser
 
-### Privacy & Data Handling[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Features to add later[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-- [Privacy practices(opens in new tab)](https://support.claude.com/en/articles/10035659-where-can-i-learn-more-about-anthropic-s-privacy-practices) — How Anthropic handles user data, model training, and privacy controls
-- [Who can view my conversations?(opens in new tab)](https://support.claude.com/en/articles/8325621-i-would-like-to-input-sensitive-data-into-my-chats-with-claude-who-can-view-my-conversations) — Data visibility, access controls, and conversation privacy by plan type
-- [Data ownership for teams(opens in new tab)](https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team) — Data ownership policies for organizational plans
-- [Data Processor vs. Controller(opens in new tab)](https://support.claude.com/en/articles/9267385-does-anthropic-act-as-a-data-processor-or-controller) — GDPR role clarification for Anthropic's data handling
-- [Data deletion for Enterprise(opens in new tab)](https://support.claude.com/en/articles/9796617-can-you-delete-data-that-i-sent-via-team-and-enterprise-plans) — Data deletion requests and processes for organizational plans
-- [Data Processing Addendum (DPA)(opens in new tab)](https://support.claude.com/en/articles/7996862-how-do-i-view-and-sign-your-data-processing-addendum-dpa) — Where to view the DPA, which is automatically incorporated into the Commercial Terms of Service
-- [Safeguards(opens in new tab)](https://support.claude.com/en/collections/4078535-safeguards) — Usage policy, safeguard appeals, agent guidelines, content reporting, and vulnerability reporting
+**More products**: You can add [Claude for Microsoft 365(opens in new tab)](https://claude.com/docs/office-agents/overview), [Claude for Google Workspace(opens in new tab)](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides) (beta), [Claude for Intune(opens in new tab)](https://support.claude.com/en/articles/17203415-set-up-claude-for-intune), and [enterprise search(opens in new tab)](https://support.claude.com/en/articles/12489464-use-enterprise-search) after launch. Check with legal before you add Claude for Microsoft 365 or Claude for Google Workspace because both can keep data outside your retention period. Developers may also want [Code Review(opens in new tab)](https://claude.com/resources/articles/code-review-is-now-generally-available) and [Claude Security(opens in new tab)](https://support.claude.com/en/articles/14661296-use-claude-security) (beta).
 
-### Troubleshooting[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+**[Claude Tag(opens in new tab)](https://claude.com/docs/claude-tag/admins/setup-overview)**: This feature lets people hand work to @Claude in Slack channels. Launching Claude Tag with its defaults sends a message to your whole Slack workspace and lets anyone there use Claude on your bill. Those people can also have Claude use any account connected to their channel. [Claude Tag's data(opens in new tab)](https://claude.com/docs/claude-tag/concepts/data-lifecycle) can fall outside your retention period and the Compliance API. Look for a separate retention setting for Claude Tag sessions in Organization settings > Data and privacy. Plan to [restrict access(opens in new tab)](https://claude.com/docs/claude-tag/admins/restrict-access) and [set a spend limit(opens in new tab)](https://claude.com/docs/claude-tag/admins/set-spend-limit) when you set up the feature in Organization settings > Claude Tag.
 
-**Common issues and resolution guides:**
+**[Domain claim(opens in new tab)](https://support.claude.com/en/articles/14625619-claim-and-migrate-accounts-on-your-domain)**: A claim closes the personal Claude accounts on your verified domains so those people use your organization instead. You can't reverse a claim. People have 30 days from the start of the claim to move their chats and projects into your organization. They can't move that content if you use HIPAA or your own encryption keys. Closed accounts and any data left in them are deleted under Anthropic's [data retention practices(opens in new tab)](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data). Tell the account holders first and have IT assign them to the Claude application. Finish the five items below before you turn on "Migrate accounts using your domain" in Organization settings > Organization and access.
 
-- [Understanding error messages(opens in new tab)](https://support.claude.com/en/articles/12466728-understanding-claude-error-messages) — Decode common error messages and their solutions
-- [Incorrect or misleading responses(opens in new tab)](https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on) — Understanding hallucinations and how to get more accurate answers
-- [Content filtering errors(opens in new tab)](https://support.claude.com/en/articles/9205721-why-am-i-receiving-an-output-blocked-by-content-filtering-policy-error) — Why outputs may be blocked and how to adjust your approach
+Loading
 
-### Video Tutorials[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+### Rollout order chart[](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
-**Share these video walkthroughs with your team for visual, hands-on learning.**
+Each row in this chart shows one team's work from left to right. Each column is one stage of the rollout.
 
-#### Getting Started Videos
-
-- [Getting started with Claude.ai(opens in new tab)](https://support.claude.com/en/articles/12997377-getting-started-with-claude-ai) — Interface walkthrough, first conversation, and key features
-- [Collaborate with your team in Claude artifacts(opens in new tab)](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts) — Creating and using artifacts in conversations
-- [Intro to Projects(opens in new tab)](https://support.claude.com/en/articles/9945648-intro-to-projects) — Setting up and managing projects
-- [Intro to Connectors(opens in new tab)](https://support.claude.com/en/articles/13123742-intro-to-connectors) — Connecting external tools and data sources
-- [Using Research(opens in new tab)](https://support.claude.com/en/articles/11106443-using-research) — Demo of deep research capabilities
-
-#### Feature Deep Dives
-
-- [Connect your tools for a smarter AI companion(opens in new tab)](https://support.claude.com/en/articles/11817150-connect-your-tools-to-unlock-a-smarter-more-capable-ai-companion) — Setting up integrations for enhanced capabilities
-- [Create and edit files to eliminate busy work(opens in new tab)](https://support.claude.com/en/articles/12143746-create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work) — Document automation with Claude's file creation features
-- [Prototype AI apps with artifacts(opens in new tab)](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude) — Building functional app prototypes using artifacts
-- [Teach Claude your way of working using skills(opens in new tab)](https://support.claude.com/en/articles/12580051-teach-claude-your-way-of-working-using-skills) — Creating and applying skills for consistent outputs
-- [Create a skill through conversation(opens in new tab)](https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation) — Building skills via natural conversation
-- [Claude in Chrome(opens in new tab)](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome) — Walkthrough of the Claude in Chrome extension
-
-#### Integration Tutorials
-
-- [Using the GitHub integration(opens in new tab)](https://support.claude.com/en/articles/10167454-use-the-github-integration) — GitHub connector setup and usage
-- [Using the Google Docs integration(opens in new tab)](https://support.claude.com/en/articles/10166901-using-the-google-drive-integration) — Working with Google Docs in Claude
-
-#### Function & Industry Videos
-
-- [Claude for Engineering(opens in new tab)](https://academy.claude.com/all) — Code review, debugging, architecture, and technical workflows
-- [Claude for Marketing(opens in new tab)](https://academy.claude.com/all) — Content creation, campaign analysis, and brand voice
-- [Claude for Sales(opens in new tab)](https://academy.claude.com/all) — Outreach drafting, research, and pipeline management
-- [Claude for Product Management(opens in new tab)](https://academy.claude.com/all) — PRDs, competitive analysis, and user research synthesis
-- [Claude for Human Resources(opens in new tab)](https://academy.claude.com/all) — Policy drafting, interview prep, and employee communications
+Loading

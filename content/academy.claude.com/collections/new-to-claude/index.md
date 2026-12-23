@@ -2,7 +2,7 @@
 
 From your first chat to your first real task
 
-[Start with Claude 101](https://academy.claude.com/courses/claude-101/what-is-claude)Save all to your journey
+[Start with Claude 101](https://academy.claude.com/courses/claude-101/orientation)Save all to your journey
 
 ## Get the basics
 
@@ -10,9 +10,9 @@ From your first chat to your first real task
 
   Learn to use Claude for everyday work, from your first chat to projects, artifacts, and connected tools.
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
-  ·Course·13 lessons·1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101/what-is-claude)
+  ·Course·9 lessons·1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101/orientation)
 - Then try it on something real. Pick one:
 
   [![](https://academy.claude.com/assets/v1/thumbnail.light-khg817wt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h1zlg9b3.png)

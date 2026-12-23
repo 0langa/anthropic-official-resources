@@ -98,6 +98,16 @@ Take the top three pain points and show me how they differ between enterprise an
 
 Open in Claude
 
+### Count themes across your tools[](https://academy.claude.com/use-cases/analyze-patterns-in-user-feedback)
+
+If feedback also lives in Slack, your CRM, or an issue tracker, connect those tools too and ask for counts by source. A theme that shows up in every source is a stronger signal than one raised by a few vocal users. A theme with few mentions can still matter if it comes up in lost deals.
+
+Now add #customer-feedback in Slack, lost deal reasons in Salesforce, and open feature requests in Linear. For each theme, give me counts by source and a representative quote. Which themes show up in every source, and which show up in only one?
+
+
+
+Open in Claude
+
 ### Create a repeatable workflow[](https://academy.claude.com/use-cases/analyze-patterns-in-user-feedback)
 
 Turn workflows you’ve refined into reusable [skills(opens in new tab)](https://support.claude.com/en/articles/12512176-what-are-skills) that bundle your instructions, templates, and preferences. Skills eliminate repetitive explanations and ensure consistent outputs for tasks you do regularly.

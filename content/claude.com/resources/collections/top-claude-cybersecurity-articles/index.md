@@ -138,7 +138,13 @@ Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take 
 
 [Read more](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
 
-[Article Nov 23, 2026
+[Article Dec 18, 2026
+
+### Seven security projects for defenders to start now
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Nov 23, 2026
 
 ### The enterprise guide to securing coding agents
 

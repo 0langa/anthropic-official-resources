@@ -8,11 +8,25 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Webinar Dec 17, 2026
 
 ### Claude Rearview Roadmap Review: December 2026
 
 Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
+
+[Webinar On demand
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
 [Webinar On demand
 
@@ -22,39 +36,45 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
 
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-[Article Dec 17, 2026
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-### Talk instead of type with Claude in more apps and languages
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+[Article Dec 21, 2026
 
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
+### Turn ideas into physical objects with Claude 3D Builds
 
-[Webinar Upcoming | Multiple dates
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-### Unified Claude: Security and admins Q&A session
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-[Webinar Dec 17, 2026
-
-### Claude Rearview Roadmap Review: December 2026
-
-Join the Anthropic product team for a live look back at what shipped, including what each change means for your admins and users.](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)
-
-Featured resource 1 of 5: Claude Rearview Roadmap Review: December 2026
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters(1)
 
-Showing 12 of 179 resources
+Showing 12 of 181 resources
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
+
+### Claude Opus 5.6 and Claude Sonnet 5.6
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)[Article Dec 17, 2026
 
 ### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
@@ -108,16 +128,6 @@ Claude Duet
 
 ### Keep agents working while they wait for tools
 
-Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
-
-### Find and build on artifacts your coworkers share
-
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
-
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
-
-### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-
-Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
+Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/async-tools)
 
 View more

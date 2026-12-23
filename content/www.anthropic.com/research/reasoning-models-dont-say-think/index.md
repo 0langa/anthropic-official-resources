@@ -26,9 +26,9 @@ Related articles
 
 - Alignment
 
-  Nov 21, 2025
+  Dec 21, 2026
 
-  [From shortcuts to sabotage: Natural emergent misalignment from reward hacking](https://www.anthropic.com/research/emergent-misalignment-reward-hacking)
+  [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 
 [View more](https://www.anthropic.com/search?topic=reasoning)
 

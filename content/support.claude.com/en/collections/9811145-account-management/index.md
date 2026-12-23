@@ -1,6 +1,6 @@
 # Account management
 
-18 articles
+19 articles
 
 [Log in to your Claude account](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
@@ -24,7 +24,7 @@
 
 [Notice regarding consumption tax (JCT) for Japanese customers](https://support.claude.com/en/articles/14051822-notice-regarding-consumption-tax-jct-for-japanese-customers)
 
-[Configuring session security settings](https://support.claude.com/en/articles/13163631-configuring-session-security-settings)
+[Configure session security settings](https://support.claude.com/en/articles/13163631-configure-session-security-settings)
 
 [How to get support for Claude for Government](https://support.claude.com/en/articles/13047024-how-to-get-support-for-claude-for-government)
 
@@ -37,3 +37,5 @@
 [Create a Claude profile and choose a username](https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username)
 
 [Use your Claude account to sign in to other apps](https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps)
+
+[Holiday 2026 usage promotion](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)

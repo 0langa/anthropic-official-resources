@@ -1,105 +1,105 @@
 {
   "https://academy.claude.com/courses/tool-use-with-the-messages-api/**call.input": {
-    "attempts": 51,
-    "checked_at": 1797940520,
+    "attempts": 52,
+    "checked_at": 1798025865,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/courses/tool-use-with-the-messages-api/**call.input",
     "status": "gone"
   },
   "https://academy.claude.com/dashboard": {
-    "attempts": 116,
-    "checked_at": 1797940541,
+    "attempts": 117,
+    "checked_at": 1798025884,
     "http_status": null,
     "message": "Disallowed by robots.txt",
     "status": "blocked"
   },
   "https://academy.claude.com/mcp": {
-    "attempts": 117,
-    "checked_at": 1797940536,
+    "attempts": 118,
+    "checked_at": 1798025868,
     "http_status": null,
     "message": "Disallowed by robots.txt",
     "status": "blocked"
   },
   "https://academy.claude.com/products/code/webinars": {
-    "attempts": 116,
-    "checked_at": 1797940558,
+    "attempts": 117,
+    "checked_at": 1798025901,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/products/code/webinars",
     "status": "gone"
   },
   "https://claude.com/blog/cowork-research-preview": {
-    "attempts": 115,
-    "checked_at": 1797940209,
+    "attempts": 116,
+    "checked_at": 1798025925,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/product/cowork",
     "status": "out_of_scope"
   },
   "https://claude.com/blog/docx-js.md": {
-    "attempts": 115,
-    "checked_at": 1797940229,
+    "attempts": 116,
+    "checked_at": 1798025930,
     "http_status": 404,
     "message": "HTTP 404: https://claude.com/resources/articles/docx-js.md",
     "status": "gone"
   },
   "https://claude.com/blog/ooxml.md": {
-    "attempts": 115,
-    "checked_at": 1797940233,
+    "attempts": 116,
+    "checked_at": 1798025964,
     "http_status": 404,
     "message": "HTTP 404: https://claude.com/resources/articles/ooxml.md",
     "status": "gone"
   },
   "https://claude.com/blog/prompt-engineering-best-practices": {
-    "attempts": 115,
-    "checked_at": 1797940253,
+    "attempts": 116,
+    "checked_at": 1798025993,
     "http_status": 404,
     "message": "HTTP 404: https://claude.com/resources/articles/prompt-engineering-best-practices",
     "status": "gone"
   },
   "https://claude.com/resources/articles/docx-js.md": {
-    "attempts": 73,
-    "checked_at": 1797940160,
+    "attempts": 74,
+    "checked_at": 1798025885,
     "http_status": 404,
     "message": "HTTP 404: https://claude.com/resources/articles/docx-js.md",
     "status": "gone"
   },
   "https://claude.com/resources/articles/ooxml.md": {
-    "attempts": 73,
-    "checked_at": 1797940180,
+    "attempts": 74,
+    "checked_at": 1798025901,
     "http_status": 404,
     "message": "HTTP 404: https://claude.com/resources/articles/ooxml.md",
     "status": "gone"
   },
   "https://claude.com/resources/articles/seeing-like-an-agent": {
-    "attempts": 56,
-    "checked_at": 1797940154,
+    "attempts": 57,
+    "checked_at": 1798025868,
     "http_status": null,
     "message": "Request or redirect outside configured hosts",
     "status": "out_of_scope"
   },
   "https://claude.com/resources/tutorials/getting-started-with-claude-science": {
-    "attempts": 73,
-    "checked_at": 1797940204,
+    "attempts": 74,
+    "checked_at": 1798025904,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/getting-started-with-claude-science",
     "status": "gone"
   },
   "https://claude.com/resources/tutorials/using-research-and-google-workspace": {
-    "attempts": 115,
-    "checked_at": 1797940275,
+    "attempts": 116,
+    "checked_at": 1798026000,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/using-research-and-google-workspace",
     "status": "gone"
   },
   "https://code.claude.com/docs/en/examples": {
-    "attempts": 118,
-    "checked_at": 1797939997,
+    "attempts": 119,
+    "checked_at": 1798025720,
     "http_status": 404,
     "message": "HTTP 404: https://code.claude.com/docs/en/examples",
     "status": "gone"
   },
   "https://code.claude.com/docs/en/reference": {
-    "attempts": 118,
-    "checked_at": 1797940013,
+    "attempts": 119,
+    "checked_at": 1798025731,
     "http_status": 404,
     "message": "HTTP 404: https://code.claude.com/docs/en/reference",
     "status": "gone"
@@ -210,29 +210,29 @@
     "status": "blocked"
   },
   "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/reference/product": {
-    "attempts": 53,
-    "checked_at": 1797590600,
+    "attempts": 54,
+    "checked_at": 1798026737,
     "http_status": null,
     "message": "Error or challenge page: Not Found - Claude Platform Docs",
     "status": "blocked"
   },
   "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/reference/sales": {
-    "attempts": 53,
-    "checked_at": 1797590612,
+    "attempts": 54,
+    "checked_at": 1798026763,
     "http_status": null,
     "message": "Error or challenge page: Not Found - Claude Platform Docs",
     "status": "blocked"
   },
   "https://platform.claude.com/docs/en/api/sessions-retrieve": {
-    "attempts": 53,
-    "checked_at": 1797590632,
+    "attempts": 54,
+    "checked_at": 1798026772,
     "http_status": null,
     "message": "Error or challenge page: Not Found - Claude Platform Docs",
     "status": "blocked"
   },
   "https://platform.claude.com/docs/en/build-with-claude/err": {
-    "attempts": 53,
-    "checked_at": 1797590651,
+    "attempts": 54,
+    "checked_at": 1798026802,
     "http_status": null,
     "message": "Error or challenge page: Not Found - Claude Platform Docs",
     "status": "blocked"
@@ -252,8 +252,8 @@
     "status": "blocked"
   },
   "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/12": {
-    "attempts": 53,
-    "checked_at": 1797675247,
+    "attempts": 54,
+    "checked_at": 1798026818,
     "http_status": null,
     "message": "Error or challenge page: Not Found - Claude Platform Docs",
     "status": "blocked"
@@ -322,295 +322,295 @@
     "status": "blocked"
   },
   "https://support.claude.com/cdn-cgi/l/email-protection": {
-    "attempts": 85,
-    "checked_at": 1797940108,
+    "attempts": 86,
+    "checked_at": 1798025757,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/cdn-cgi/l/email-protection",
     "status": "gone"
   },
   "https://support.claude.com/en/articles": {
-    "attempts": 116,
-    "checked_at": 1797940604,
+    "attempts": 117,
+    "checked_at": 1798026346,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/en/articles",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/10389539-using-the-google-docs-integration": {
-    "attempts": 116,
-    "checked_at": 1797940150,
+    "attempts": 117,
+    "checked_at": 1798025815,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/using-the-google-docs-integration",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/11506255-get-started-with-claude-in-slack": {
-    "attempts": 116,
-    "checked_at": 1797940155,
+    "attempts": 117,
+    "checked_at": 1798025841,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/claude-tag/overview.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/11506255-getting-started-with-claude-in-slack": {
-    "attempts": 116,
-    "checked_at": 1797940176,
+    "attempts": 117,
+    "checked_at": 1798025865,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/claude-tag/overview.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/12306336-claude-for-chrome-release-notes": {
-    "attempts": 116,
-    "checked_at": 1797940185,
+    "attempts": 117,
+    "checked_at": 1798025867,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/en/articles/12306336-claude-for-chrome-release-notes",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/12461605-using-claude-in-slack": {
-    "attempts": 116,
-    "checked_at": 1797940204,
+    "attempts": 117,
+    "checked_at": 1798025883,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/claude-tag/overview.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/12650343-claude-in-excel": {
-    "attempts": 116,
-    "checked_at": 1797940224,
+    "attempts": 117,
+    "checked_at": 1798025885,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/excel.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/12650343-use-claude-for-excel": {
-    "attempts": 117,
-    "checked_at": 1797940487,
+    "attempts": 118,
+    "checked_at": 1798026178,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/excel.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/12650343-using-claude-in-excel": {
-    "attempts": 116,
-    "checked_at": 1797940230,
+    "attempts": 117,
+    "checked_at": 1798025902,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/excel.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint": {
-    "attempts": 117,
-    "checked_at": 1797940495,
+    "attempts": 118,
+    "checked_at": 1798026202,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/powerpoint.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13521390-use-claude-in-powerpoint": {
-    "attempts": 116,
-    "checked_at": 1797940249,
+    "attempts": 117,
+    "checked_at": 1798025920,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/powerpoint.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13521390-using-claude-in-powerpoint": {
-    "attempts": 116,
-    "checked_at": 1797940254,
+    "attempts": 117,
+    "checked_at": 1798025925,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/powerpoint.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13892150-work-across-apps-with-cowork": {
-    "attempts": 116,
-    "checked_at": 1797940275,
+    "attempts": 117,
+    "checked_at": 1798025957,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/work-across-apps.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13892150-work-across-excel-powerpoint-and-word": {
-    "attempts": 116,
-    "checked_at": 1797940297,
+    "attempts": 117,
+    "checked_at": 1798025972,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/work-across-apps.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps": {
-    "attempts": 117,
-    "checked_at": 1797940516,
+    "attempts": 118,
+    "checked_at": 1798026227,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/work-across-apps.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13945233-use-claude-for-microsoft-365-with-third-party-platforms": {
-    "attempts": 117,
-    "checked_at": 1797940521,
+    "attempts": 118,
+    "checked_at": 1798026238,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/third-party-platforms.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/13945233-use-claude-in-excel-and-powerpoint-with-an-llm-gateway": {
-    "attempts": 116,
-    "checked_at": 1797940304,
+    "attempts": 117,
+    "checked_at": 1798025998,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/third-party-platforms.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/14465370-use-claude-for-word": {
-    "attempts": 117,
-    "checked_at": 1797940538,
+    "attempts": 118,
+    "checked_at": 1798026262,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/word.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/14479591-use-dictation-in-office-agents": {
-    "attempts": 117,
-    "checked_at": 1797940558,
+    "attempts": 118,
+    "checked_at": 1798026277,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/dictation.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/14855664-use-claude-for-outlook": {
-    "attempts": 117,
-    "checked_at": 1797940562,
+    "attempts": 118,
+    "checked_at": 1798026312,
     "http_status": null,
     "message": "Redirect outside resource scope: https://claude.com/docs/office-agents/outlook.md",
     "status": "out_of_scope"
   },
   "https://support.claude.com/en/articles/15330089": {
-    "attempts": 108,
-    "checked_at": 1797940131,
+    "attempts": 109,
+    "checked_at": 1798025785,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/en/articles/15330089",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/15400594-claude-cowork-june-2026-usage-promotion": {
-    "attempts": 116,
-    "checked_at": 1797940325,
+    "attempts": 117,
+    "checked_at": 1798026021,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/en/articles/15400594-claude-cowork-june-2026-usage-promotion",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/7996866-how-long-do-you-store-personal-data": {
-    "attempts": 117,
-    "checked_at": 1797940592,
+    "attempts": 118,
+    "checked_at": 1798026337,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/en/articles/7996866-how-long-do-you-store-personal-data",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/9945670-using-the-github-integration": {
-    "attempts": 116,
-    "checked_at": 1797940340,
+    "attempts": 117,
+    "checked_at": 1798026035,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/using-the-github-integration",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/9945689-claude-for-engineering": {
-    "attempts": 116,
-    "checked_at": 1797940367,
+    "attempts": 117,
+    "checked_at": 1798026063,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/claude-for-engineering",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/9945697-claude-for-marketing": {
-    "attempts": 116,
-    "checked_at": 1797940393,
+    "attempts": 117,
+    "checked_at": 1798026078,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/claude-for-marketing",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/9945703-claude-for-sales": {
-    "attempts": 116,
-    "checked_at": 1797940406,
+    "attempts": 117,
+    "checked_at": 1798026104,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/claude-for-sales",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/9998942-claude-for-human-resources": {
-    "attempts": 116,
-    "checked_at": 1797940433,
+    "attempts": 117,
+    "checked_at": 1798026128,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/claude-for-human-resources",
     "status": "gone"
   },
   "https://support.claude.com/en/articles/9999062-claude-for-product-management": {
-    "attempts": 116,
-    "checked_at": 1797940444,
+    "attempts": 117,
+    "checked_at": 1798026138,
     "http_status": 404,
     "message": "HTTP 404: https://academy.claude.com/tutorials/claude-for-product-management",
     "status": "gone"
   },
   "https://support.claude.com/en/collections/13972013-claude-for-financial-services": {
-    "attempts": 116,
-    "checked_at": 1797940467,
+    "attempts": 117,
+    "checked_at": 1798026169,
     "http_status": 404,
     "message": "HTTP 404: https://support.claude.com/en/collections/13972013-claude-for-financial-services",
     "status": "gone"
   },
   "https://www.anthropic.com/building-effective-ai-agents": {
-    "attempts": 117,
-    "checked_at": 1797940230,
+    "attempts": 118,
+    "checked_at": 1798025886,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/building-effective-ai-agents",
     "status": "gone"
   },
   "https://www.anthropic.com/engineering/building-effective-mcp-servers": {
-    "attempts": 117,
-    "checked_at": 1797940256,
+    "attempts": 118,
+    "checked_at": 1798025922,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/research/building-effective-mcp-servers",
     "status": "gone"
   },
   "https://www.anthropic.com/engineering/prompt-engineering-overview": {
-    "attempts": 117,
-    "checked_at": 1797940277,
+    "attempts": 118,
+    "checked_at": 1798025927,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/research/prompt-engineering-overview",
     "status": "gone"
   },
   "https://www.anthropic.com/news/claude-for-powerpoint": {
-    "attempts": 73,
-    "checked_at": 1797940151,
+    "attempts": 74,
+    "checked_at": 1798025785,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/news/claude-for-powerpoint",
     "status": "gone"
   },
   "https://www.anthropic.com/news/max-plan": {
-    "attempts": 116,
-    "checked_at": 1797940157,
+    "attempts": 117,
+    "checked_at": 1798025817,
     "http_status": 404,
     "message": "HTTP 404: https://claude.com/resources/articles/max-plan",
     "status": "gone"
   },
   "https://www.anthropic.com/news/project-glasswing": {
-    "attempts": 116,
-    "checked_at": 1797940177,
+    "attempts": 117,
+    "checked_at": 1798025845,
     "http_status": null,
     "message": "Redirect outside resource scope: https://www.anthropic.com/glasswing",
     "status": "out_of_scope"
   },
   "https://www.anthropic.com/research/2": {
-    "attempts": 116,
-    "checked_at": 1797940185,
+    "attempts": 117,
+    "checked_at": 1798025865,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/research/2",
     "status": "gone"
   },
   "https://www.anthropic.com/research/anthropic.com/research/anthropic-economic-index-january-2026-report": {
-    "attempts": 116,
-    "checked_at": 1797940204,
+    "attempts": 117,
+    "checked_at": 1798025867,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/research/anthropic.com/research/anthropic-economic-index-january-2026-report",
     "status": "gone"
   },
   "https://www.anthropic.com/research/cqz@anthropic.com": {
-    "attempts": 116,
-    "checked_at": 1797940224,
+    "attempts": 117,
+    "checked_at": 1798025884,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/research/cqz@anthropic.com",
     "status": "gone"
   },
   "https://www.anthropic.com/research/team/alignment.anthropic.com": {
-    "attempts": 60,
-    "checked_at": 1797940131,
+    "attempts": 61,
+    "checked_at": 1798025757,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/research/team/alignment.anthropic.com",
     "status": "gone"
   },
   "https://www.anthropic.com/resources": {
-    "attempts": 117,
-    "checked_at": 1797940249,
+    "attempts": 118,
+    "checked_at": 1798025903,
     "http_status": 404,
     "message": "HTTP 404: https://www.anthropic.com/resources",
     "status": "gone"

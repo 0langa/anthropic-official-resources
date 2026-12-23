@@ -110,11 +110,11 @@ You can move a standalone chat into a project by clicking on the three-dot menu 
 
 Browse or search for the correct project in the **Move chat** modal that appears, then click on it to move the chat.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1797746400&amp;signature=c7f35dc7e8ab5d3938bf5637ee8b23ebef61509e3bee10a24c3678e4aa09550c&amp;req=dScvEsh3nYhaWPMW3nq%2BgaHJV1YElIoY8y%2BLKq4iewo2kg3ezvqRD0TZgrMo%0AvU9%2Fx%2BU0b0qzF5l%2BML7DBDdQrpA%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784190951/34dc256ccd4c0cf74976f31062e6/55365cf2-059d-41b2-ac95-4b00c4389a76?expires=1798070400&amp;signature=db3755c8d2b444cc88a85100376b0f4815a55d015747ad7e86126276031da142&amp;req=dScvEsh3nYhaWPMW3nq%2BgaHJV1YEm40b9S%2BLKq4iewrJ9q3PdTKjHwq%2BVIFk%0Axny%2BEpMFrMeuXyuNmCpQ7213g7g%3D%0A)
 
 You can also remove chats from projects, or move them between projects, using the same dropdown menu within the chat:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1797746400&amp;signature=d596a21d7b35a965d5199917ccb31f38fda18a718992c07dd8ee4d2844db8798&amp;req=dScvEsh2mIdXW%2FMW3nq%2BgcRackgj6lurDI5gXkUx%2BGHCx4qmJPJaYuh1i%2B5t%0ALuAapm5gK93WIGlp68Zs6aNjY4I%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1784185682/8625eac15b9fa452f148a6c47250/c53a1bc4-a991-4684-a789-5447ed789d35?expires=1798070400&amp;signature=10bacec511802c4aeefa753e8e4cfa3654584cea0a81484a3c4db5a213cd92e8&amp;req=dScvEsh2mIdXW%2FMW3nq%2BgcRackgj5VyoCo5gXkUx%2BGGwzyCySuULhuTK6lxe%0AK96DFzza1ba007XtZyDqXYfQSgA%3D%0A)
 
 ---
 
@@ -180,7 +180,7 @@ There are two ways to make archived project active again:
 
 ## Delete projects
 
-**Important:** Deleting a project is permanent. You can't restore a deleted project or its chats, files, and instructions. If you might need the project again, **[archive it instead](#h_b7ab8bdcf4)**. It's not possible to delete archived projects. To see the option to delete an archived project, you must unarchive it first.
+**Important:** Deleting a project is permanent. You can't restore a deleted project or its chats, files, and instructions. If you might need the project again, **[archive it instead](#h_b7ab8bdcf4)**. It's not possible to delete archived projects. To see the option to delete an archived project, you must unarchive it first. If you upgraded a project, keep the original. If you delete it, its chats are permanently deleted and disappear from the new project too.
 
 ### From the “Projects” page
 

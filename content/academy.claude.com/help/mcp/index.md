@@ -56,7 +56,7 @@ It’s a standard Streamable HTTP server. Opening [https://academy.claude.com/mc
 - “List every Academy tutorial for Claude Cowork.”
 
   list\_content
-- “Open the Academy tutorial at https://academy.claude.com/tutorials/creating-your-first-skill and walk me through it step by step.”
+- “Open the Academy tutorial at https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills and walk me through it step by step.”
 
   show\_content
 - “What does the Claude Code 101 course cover? Show me its lesson list.”
@@ -94,7 +94,7 @@ The connector only reads public learning content. Sign in at academy.claude.com 
 
 ## Privacy
 
-The connector is anonymous: there’s no account, sign-in, or token, and it doesn’t know who you are or see your conversation. It receives only the search words or page path Claude sends for a tool call and returns public Academy content. Server logs record which tool was called, the filter values used, the Academy page that was read, how many results came back or an error code, and the MCP client’s reported name and version — never the search text or who you are. Where search ranks by meaning, one of Anthropic’s service providers also processes the search words. See [What happens to what I type in search?](https://academy.claude.com/help/faq)
+The connector is anonymous: there’s no account, sign-in, or token, and it doesn’t know who you are or see your conversation. It receives only the search words or page path Claude sends for a tool call and returns public Academy content. Server logs record which tool was called, the filter values used, the Academy page that was read, how many results came back or an error code, and the MCP client’s reported name and version — never the search text or who you are. Where search ranks by meaning, one of Anthropic’s service providers may also process the search words. See [What happens to what I type in search?](https://academy.claude.com/help/faq)
 
 The card also calls the connector itself, with the page’s path and which images or exercise code it needs, and the logs record those calls the same way. What you type in an exercise isn’t saved, and the card doesn’t send it to the connector or to Claude. When you open a lesson from inside the card, the card tells Claude which lesson is open. Sometimes picking a lesson writes a message from you asking Claude to teach it instead. In some apps, your browser loads the card’s images and fonts directly from academy.claude.com.
 

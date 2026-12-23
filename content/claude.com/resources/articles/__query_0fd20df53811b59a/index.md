@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,41 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
-[Article Jul 23, 2026
+[Article Jul 24, 2026
+
+### The new rules of context engineering for Claude 5 generation models
+
+We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)[Article Jul 24, 2026
+
+### How the product designer who built Claude Design uses it to explore ideas before building them
+
+Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.
+
+Claude Design](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them)[Article Jul 23, 2026
+
+### Think through hard problems in voice mode
+
+Starting today, voice mode runs on Claude Opus, Claude Sonnet, and Claude Haiku, reaches the tools you’ve connected like Gmail and Slack, and speaks many more languages.
+
+Claude apps](https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode)[Article Jul 23, 2026
 
 ### Four role-based certifications for the people who put Claude to work for customers
 
@@ -115,22 +135,6 @@ Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-c
 
 Claude Fable 5 can carry long, complex work on its own. Here’s how to get the most out of it in Claude Cowork, starting with as little as an idea and getting to finished work.
 
-Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)[Article Jul 16, 2026
-
-### How Anthropic runs large-scale code migrations with Claude Code
-
-A step-by-step guide to running large code migrations with AI agents — including Bun's million-line Zig-to-Rust port.
-
-Claude Code](https://claude.com/resources/articles/ai-code-migration)[Article Jul 15, 2026
-
-### Working at the frontier: Why Base44 trusts Claude Fable 5 with their most challenging engineering work
-
-Yoav Orlev, Head of Product at Base44, joined the vibe coding platform as its first employee and has seen his team build on every Claude model since Sonnet 4. Here's why he thinks Claude Fable 5 is the first model that reasons about software the way a senior engineer would, and what that frees the rest of his team to build.
-
-Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work)[Article Jul 13, 2026
-
-### Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail
-
-Hebbia builds research and diligence software for financial professionals, and tests every new model against finance evals tied to expert outcomes. In testing, Claude Fable 5 posted the biggest accuracy gain its research team has recorded, and tracked complex queries that prior models kept dropping.](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail)
+Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)
 
 [View more](https://claude.com/resources/articles?page=16)[View previous](https://claude.com/resources/articles?page=14)

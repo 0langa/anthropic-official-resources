@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,39 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
 [Webinar On demand
+
+### Building Claude Commerce Agents
+
+AI is rapidly changing commerce, and consumer brands and platforms are on the move to respond. In today's webinar, Ali Shazal…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47093b0c-19ae-4e10-855d-e549d6c88763)[Webinar On demand
+
+### Maximizing Value from Claude Code
+
+The same completed task can cost two very different amounts depending on how you are using Claude Code. In this session, we'll…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/5ca27c0b-2eab-45d5-bded-b18e6a2f0d7c)[Article Sep 8, 2026
+
+### Reducing cost and improving performance with Claude Platform
+
+Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
+
+Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)[Webinar On demand
+
+### Claude in Microsoft Foundry: Tool Integrations in Practice
+
+A single well-crafted prompt only gets an agent so far. This session shows how to take agents further with tool integrations…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4e017033-014c-4089-9b6c-64ff1af7005b)[Webinar On demand
 
 ### Getting Started with Claude Design
 
@@ -113,29 +141,6 @@ A scientist's work is scattered across dozens of disconnected tools, databases, 
 
 Claude Science
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)[Article Aug 20, 2026
-
-### The Claude Code guide for startups
-
-How fast-growing startups use Claude Code to ship—five operating principles drawn from interviews with more than a dozen companies.
-
-Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[Article Aug 20, 2026
-
-### How monday.com transformed its platform into an agent-first product where humans and agents collaborate
-
-After it hit a ceiling with add-on AI features, monday rebuilt its platform around Claude. Two months and five million agent interactions later, its team shares five lessons from the transition to an agent-first product.
-
-Claude Enterprise](https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate)[Article Aug 19, 2026
-
-### Turning conversation into knowledge: how Slack builds human-agent teams
-
-A conversation with Jaime DeLanghe, Chief Product Officer at Slack.
-‍](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)[Article Aug 18, 2026
-
-### Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures
-
-An engineer on our Continuous Integration team walks through the agent he built that powers CI incident response at Anthropic.
-
-Claude Tag](https://claude.com/resources/articles/ai-ci-cd-on-call)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)
 
 [View more](https://claude.com/resources/best-practices?page=8)[View previous](https://claude.com/resources/best-practices?page=6)

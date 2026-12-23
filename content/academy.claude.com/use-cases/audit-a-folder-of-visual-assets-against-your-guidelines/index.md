@@ -1,6 +1,6 @@
 # Audit a folder of visual assets against your guidelines
 
-Claude Opus 5.5 can read a large folder of image exports at high resolution to spot off-brand colors, outdated logos, and missing legal copy. Point Claude at your assets folder and your brand guidelines, and get back a categorized list of violations with a confidence rating on each one.
+The latest Claude Opus models can read a large folder of image exports at high resolution to spot off-brand colors, outdated logos, and missing legal copy. Point Claude at your assets folder and your brand guidelines, and get back a categorized list of violations with a confidence rating on each one.
 
 15 minMarketingClaude Cowork
 
@@ -12,9 +12,9 @@ Try in ClaudeCopy prompt
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
-With Claude Opus 5.5, any folder of images can be checked against a written set of rules — brand guidelines for marketing assets, accessibility rules for UI screenshots, a style guide for a batch of design exports.
+With Claude Opus, you can check a folder of images against a written set of rules: brand guidelines for marketing assets, accessibility rules for UI screenshots, or a style guide for a batch of design exports.
 
-Opus 5.5 reads images at high resolution (up to 2,576 pixels on the long edge), so the small details that decide a match — a hex value, a logo version, a line of legal text — come through clearly. It can hold the rules document and the images together and check one against the other across the whole folder.
+The latest Opus models read images at high resolution (up to 2,576 pixels on the long edge), so the small details that decide a match (a hex value, a logo version, a line of legal text) come through clearly. Claude can hold the rules document and the images together and check one against the other across the whole folder.
 
 Here, a folder of live marketing assets gets checked against a brand-guidelines PDF and a legal-compliance sheet.
 
@@ -36,7 +36,7 @@ Group by violation type. For each one give me **filename, issue, guideline value
 
 In Claude, [point your project at the folder(opens in new tab)](https://support.claude.com/en/articles/13345190-get-started-with-cowork) that holds the brand-guidelines PDF, the legal sheet, and the asset exports.
 
-Opus 5.5's high-resolution vision helps while reading small text in the guide and matching it against the same detail across hundreds of images.
+On a paid plan, pick the latest Opus model in the model menu. Its high-resolution vision helps with reading small text in the guide and matching it against the same detail across hundreds of images.
 
 ### Required context[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
@@ -51,7 +51,7 @@ Audited 200 PNG/JPG files against **brand-meridian-2025-q2.pdf** and **legal-req
 **Logo & lockup** — 3 violations
 
 - q1-social-tile-14.png · 2024 logo still in use · high
-- partner-onepager-emea.pdf · clear space 8px (min is 20px) · high
+- partner-onepager-emea.png · clear space 8px (min is 20px) · high
 - product-hero.png · tagline reads "Better Decisions" (approved: "Always On") · high
 
 **Color** — 2 violations
@@ -61,22 +61,22 @@ Audited 200 PNG/JPG files against **brand-meridian-2025-q2.pdf** and **legal-req
 
 **Typography** — 2 violations
 
-- case-study-onepager.pdf · body is Helvetica (guide: Manrope) · high
-- q2-email-template.html · H1 at 16pt (guide: 18pt+) · high
+- case-study-onepager.png · body is Helvetica (guide: Manrope) · high
+- q2-email-template.png · H1 measures 16pt at export size (guide: 18pt+) · high
 
 **Required legal copy** — 3 violations
 
-- partner-onepager-emea.pdf · footer at 7pt (min 8pt) · high
+- partner-onepager-emea.png · footer measures 7pt at export size (min 8pt) · high
 - event-banner-sf.png · "© 2024" (should be 2025) · high
 - webinar-promo-9.png · footer missing · high
 
 **Unapproved claims** — 1 violation
 
-- product-comparison.png · "3× faster" not in approved-claims list · high
+- product-comparison.png · "3× faster" not among the guide's approved claims · high
 
 **Compliant:** 189 assets pass all checks.
 
-**Less certain:** the gold on social-tile-feb.png may be a JPG compression shift rather than the old hex; partner-deck-asia.pptx uses a green not in the guide, possibly an approved regional variant.
+**Less certain:** the gold on social-tile-feb.png may be an export color shift rather than the old hex; partner-deck-asia-cover.png uses a green not in the guide, possibly an approved regional variant.
 
 Want me to file the 10 high-confidence items as Asana tasks, or save the full report to the folder?
 
@@ -118,15 +118,15 @@ Save this as a skill called brand-compliance-audit, then schedule it to run ever
 
 ### Name the deliverable and the grouping in your prompt[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
-Tell Claude how to group the findings (Logo, Color, Legal, Claims) and what to return per item (filename, issue, guideline value, asset value, confidence). Opus 5.5 follows a format instruction like that closely, so you get a structured list you can act on rather than prose.
+Tell Claude how to group the findings (Logo, Color, Legal, Claims) and what to return per item (filename, issue, guideline value, asset value, confidence). Opus follows a format instruction like that closely, so you get a structured list you can act on rather than prose.
 
-### Opus 5.5 reads images at high resolution, and the desktop app lets it open and work through the whole folder on your computer[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
+### The latest Opus models read images at high resolution, and the desktop app lets Claude open and work through the whole folder on your computer[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
-The high-resolution reading is a property of the model. With the Claude desktop app, you can give Claude access to a folder on your computer, so the model sees assets and reference documents together and has the working context to process all 200 in one task. A handful of uploads in a [claude.ai(opens in new tab)](https://claude.ai/) conversation with Opus 5.5 selected would get the same reading quality. Folder access is what makes it practical at folder scale, and you can run it on a schedule.
+The high-resolution reading is a property of the model. With the Claude desktop app, you can give Claude access to a folder on your computer, so the model sees assets and reference documents together and has the working context to process all 200 in one task. A handful of uploads in a [claude.ai(opens in new tab)](https://claude.ai/) conversation with the latest Opus model would get the same reading quality. Folder access is what makes it practical at folder scale, and you can run it on a schedule.
 
 ### Tell Claude which rules are mandatory and which are tolerable[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
-If legal copy is non-negotiable but a hex within a few points is acceptable, say so in the prompt or the project instructions. Opus 5.5 will weight legal violations as high priority and near-miss colors as lower, and your output will already be sorted the way you'd triage it.
+If legal copy is non-negotiable but a hex within a few points is acceptable, say so in the prompt or the project instructions. Opus then weights legal violations as high priority and near-miss colors as lower, so your output comes sorted the way you'd triage it.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
@@ -150,6 +150,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

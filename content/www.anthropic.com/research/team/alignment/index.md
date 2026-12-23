@@ -11,10 +11,17 @@ Our researchers develop methods, environments, and datasets for training Claude 
 
 We test to ensure our models remain honest and harmless under a broad range of circumstances, and work to understand and manage the risks of unexpected model behavior, through work on the models themselves and the safety structures we build around them.
 
+- [![Sharing our current approach to aligning Claude](https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/aligning-claude)
 - [![Collage of a vintage lithograph of a schooner heeling in a stormy sea, layered over an aged paper folder and a blue-tinted handwritten ship passenger list.](https://assets.claude.com/14baeb6c50d25035a3981403f8e9db52a1b08a2d.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/agents-judgment-calls)
 - [![Investigating unintended model actions in our evaluations and internal use](https://assets.claude.com/2e582d4f7099801aaafa3098a8df6513f3c38338.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/investigating-unintended-model-actions)
 - [![An alignment assessment of recent cybersecurity incidents](https://assets.claude.com/1bb644b357309be8b594d707ee53c263bd92b87a.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)
 - [![The persona selection model](https://assets.claude.com/e571eb9365e575792a51ab0554603872ddfbb793.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/research/persona-selection-model)
+
+[Alignment](https://www.anthropic.com/research/team/alignment)
+
+Dec 21, 2026[## Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
+
+We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
 
 [Alignment](https://www.anthropic.com/research/team/alignment)
 
@@ -50,13 +57,17 @@ Why would AI assistants behave like they’re human? We articulate a theory—dr
 
 /
 
-04
+05
 
-50
+51
 
 ARTICLES
 
 Most recentGrid view
+
+Dec 21, 2026![](https://assets.claude.com/105d9bbc7744153eb45473e80b4918a631c4111c.png?w=2560&q=70&fm=webp&fit=max)
+
+### [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 
 Oct 27, 2026![Collage of a vintage lithograph of a schooner heeling in a stormy sea, layered over an aged paper folder and a blue-tinted handwritten ship passenger list.](https://assets.claude.com/14baeb6c50d25035a3981403f8e9db52a1b08a2d.jpg?w=2560&q=70&fm=webp&fit=max)
 
@@ -150,10 +161,6 @@ Aug 15, 2025![](https://assets.claude.com/64e615fc7cc6c0c6a2b7b31949e67151c8316f
 
 ### [Claude Opus 4 and 4.1 can now end a rare subset of conversations](https://www.anthropic.com/research/end-subset-conversations)
 
-Jun 20, 2025![A bright green grid with one small dark square embedded in the green grid.](https://assets.claude.com/0601ebcdafb2689e183a0e330566bf13307f6ee7.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [Agentic misalignment: How LLMs could be insider threats](https://www.anthropic.com/research/agentic-misalignment)
-
 See more
 
 ## Explore work from other teams
@@ -172,7 +179,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -190,13 +197,13 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-23 posts
+24 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Alignment](https://www.anthropic.com/research/team/alignment)
 
-50 posts
+51 posts
 
 Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
 
@@ -214,7 +221,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [### Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -232,12 +239,12 @@ Studies how AI affects people, both individually and collectively.
 
 [### Science](https://www.anthropic.com/science)
 
-23 posts
+24 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
 [### Alignment](https://www.anthropic.com/research/team/alignment)
 
-50 posts
+51 posts
 
 Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.

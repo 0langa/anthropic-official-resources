@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Guide 69 min read
+[Article May 22, 2026
+
+### How Anthropic's finance team uses Claude to shape the narrative behind the numbers
+
+Alice Fong, on the corporate finance and strategy team at Anthropic, shares how she uses Claude to maintain a single coherent financial narrative for the CFO and board, and free up 10 to 20 hours a week for higher-impact work.
+
+Claude apps](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers)[Article May 21, 2026
+
+### How our partners are putting Opus to work for cybersecurity
+
+Learn how companies like Wiz, Palo Alto Networks, and Accenture are using Claude Opus to find and fix vulnerabilities faster and deploy AI defense at scale.
+
+Claude Security 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)[Article May 20, 2026
+
+### How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book
+
+Travis Bryant, Head of US Mid-Market GTM at Anthropic, shares how he uses Claude Cowork to prepare customer briefs and weekly forecasts, and to run an overnight territory scoring that used to take cross-functional teams hundreds of hours.
+Travis walks through how he uses Claude Cowork to prepare customer briefs, pull weekly forecasts, and score 4,000 accounts overnight.
+
+Claude Cowork](https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book)[Article May 20, 2026
+
+### Using Claude Code: The unreasonable effectiveness of HTML
+
+How and why members of the Claude Code team use HTML instead of Markdown to produce richer, more readable, and easily shareable outputs.
+‍
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)[Guide 69 min read
 
 ### Zero Trust for AI Agents
 
@@ -114,32 +140,6 @@ CISOs are being asked to approve agentic AI use cases that didn't exist six mont
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/32154c89-1c24-419e-95ed-0bafc8cd5d05)[Article May 12, 2026
-
-### How Anthropic's cybersecurity team built a threat detection platform with Claude Code
-
-Jackie Bow, technical lead for Anthropic's Detection Platform Engineering team, shares how her team uses Claude Code to build tools that automate alert triage, accelerate investigations, and transform how security analysts work.
-
-Claude Code](https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity)[Article May 12, 2026
-
-### Claude for the legal industry
-
-Claude Cowork](https://claude.com/resources/articles/claude-for-the-legal-industry)[Webinar On demand
-
-### Claude for Financial Services: Putting agents to work
-
-A practitioner’s session on Claude capabilities specifically for financial services. We’ll show Claude taking on the analyst-…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/74ae0fc7-f591-442f-8fe1-244f409c1fb5)[Webinar On demand
-
-### Claude for Nonprofits: Moving Your Workflow Beyond Chat
-
-A live, hands-on session on what comes after chat — Projects, Skills, and Connectors — shown on real nonprofit workflows so you…
-
-Claude for Nonprofits 1 more: Claude appsClaude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a2d218a-afb7-4dc2-bc0a-57064e74bc57)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/32154c89-1c24-419e-95ed-0bafc8cd5d05)
 
 [View more](https://claude.com/resources/best-practices?page=15)[View previous](https://claude.com/resources/best-practices?page=13)

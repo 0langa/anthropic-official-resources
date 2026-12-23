@@ -126,13 +126,3 @@ The artifact's design should be offwhite with grayscale foundation with desatura
 Try in Claude
 
 Was this helpful?
-
-## Up next
-
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-cytcoq0y.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gd5fhpr8.png)
-
-  Design a local foraging guide
-
-  ·Use case·15 min
-
-  ·Use case](https://academy.claude.com/use-cases/design-a-local-foraging-guide)[Start Design a local foraging guide](https://academy.claude.com/use-cases/design-a-local-foraging-guide)

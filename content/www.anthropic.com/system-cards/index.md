@@ -8,6 +8,12 @@ Date
 
 System card
 
+Claude Opus 5.6 and Sonnet 5.6
+
+December 2026
+
+[Read system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card)
+
 Claude Fable 5.2 and Mythos 5.2
 
 November 2026

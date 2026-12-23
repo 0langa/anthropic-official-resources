@@ -381,12 +381,6 @@ GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearc
 
 ·Product·6 min](https://academy.claude.com/use-cases/prd-from-a-one-pager)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-k5oxrrdq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-orgsju4c.png)
-
-### Surface themes from all your feedback channels
-
-·Research·15 min](https://academy.claude.com/use-cases/surface-themes-from-all-your-feedback-channels)
-
 ## More ways to use Claude
 
 [View all](https://academy.claude.com/all)
@@ -970,12 +964,6 @@ GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearc
 
 ·Research·15 min](https://academy.claude.com/use-cases/plan-your-literature-review)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-1w9se75n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mcqayb1y.png)
-
-### Turn transit time into research time
-
-·Research·20 min](https://academy.claude.com/use-cases/turn-transit-time-into-research-time)
-
 [![](https://academy.claude.com/assets/v1/thumbnail.light-ll0wwlky.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-mjll2bxc.png)
 
 ### Verify statistics from raw data
@@ -987,14 +975,6 @@ GeneralMarketingProductEngineeringHRFinanceOperationsDataDesignLegalSalesResearc
 ### Work through grant options in chat
 
 ·Research·15 min](https://academy.claude.com/use-cases/work-through-grant-options-in-chat-with-claude)
-
-## Claude Cowork
-
-[![](https://academy.claude.com/assets/v1/thumbnail.light-k5oxrrdq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-orgsju4c.png)
-
-### Surface themes from all your feedback channels
-
-·Research·15 min](https://academy.claude.com/use-cases/surface-themes-from-all-your-feedback-channels)
 
 ## More ways to use Claude
 

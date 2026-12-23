@@ -52,23 +52,23 @@ Explore the benefits of moving from single-player to multiplayer AI and learn ho
 
 [View all webinars](https://academy.claude.com/webinars)
 
-[Recurring
+[Recording · Dec 15
 
 ### Claude Code: Foundations 
 
 A hands-on intro to Claude Code: install the CLI, fix a live bug, teach it your codebase with claude.md, and scale agents via MCP.
 
-·Recurring
+·Recording·Dec 15
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recurring
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recording · Dec 8
 
 ### Claude Code: Advanced 
 
-Go deep on Claude Code power skills: context engineering, MCP, hooks and permissions, and agent orchestration in a real codebase.
+Go deep on Claude Code power moves: context engineering with CLAUDE.md, MCP, permissions, hooks, and agent orchestration in a real codebase.
 
-·Recurring
+·Recording·Dec 8
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Recurring
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Recording · Dec 16
 
 ### Building your first workflow with Cowork 
 
@@ -76,6 +76,6 @@ A hands-on build-along launching your first Cowork workflow, covering connectors
 
 APSM
 
-·Recurring
+·Recording·Dec 16
 
  (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)

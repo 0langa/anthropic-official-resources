@@ -1,74 +1,106 @@
 # Roll Claude out to your team
 
-Roll Claude out and get your team using it
+Pick where you are and get your next five steps
 
-[Start with Claude Enterprise](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)Save all to your journey
+[Start Enterprise setup](https://academy.claude.com/collections/admins)Save all to your journey
 
-## Plan the rollout
+## Which plan do you have?
 
-- [Deploying Claude Enterprise with confidence: The five decisions that shape your rollout
+[How to check](https://academy.claude.com/collections/admins)
 
-  Make the five decisions in order and leave with a rollout plan.
+- Claude EnterpriseClaude TeamThird-party cloud (3P)
 
-  ·Course·14 lessons·1 quiz·2.5 hr
+  Not sure? Sign in with your Claude account to see the settings for your plan.
 
-  ·Course·14 lessons·1 quiz·2.5 hr](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)
+## Sessions and recordings
 
-## Set up each product
+[All sessions](https://academy.claude.com/collections/admins)
 
-- Start with the product you’re rolling out. Pick one:
+- - 
 
-  [![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+    Building your first workflow (recommended)At launch: New users learn to build a weekly digest.
 
-  Claude Enterprise Administrator Guide
+    [Watch: Building your first workflow](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
+  - 
 
-  ·Tutorial·20 min
+    Configuring ClaudeDuring setup: Learn to set up sign-in, roles, and connectors.
 
-  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+    MDSM
+
+    [See details: Configuring Claude: Guidance for Enterprise Admins](https://claude.com/resources/webinars/configuring-claude-guidance-for-enterprise-admins)
+  - 
+
+    Scaling Claude with Cost ControlsAs usage grows: Learn to set model defaults and track spend by member.
+
+    [Watch: Scaling Claude with Cost Controls](https://claude.com/resources/webinars/scaling-claude-with-cost-controls-sept-2026)
+
+## Just starting
+
+- [I just became an Owner
+
+  Set up Claude Enterprise and launch to your first group.
+
+  ·Path·5 steps](https://academy.claude.com/collections/admins)
+
+## Getting ready to launch
+
+- Pick the one that fits:
+
+  [IT is working on sign-in
+
+  ·Path·5 steps](https://academy.claude.com/collections/admins)
 
   or
 
-  [![](https://academy.claude.com/assets/v1/thumbnail.light-epz8s4e9.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oerjm7gu.png)
+  [Nobody is using it yet
 
-  Claude Cowork Enterprise Admin Guide
+  ·Path·5 steps](https://academy.claude.com/collections/admins)
 
-  ·Tutorial·20 min
+## Already launched
 
-  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
-- [![](https://academy.claude.com/assets/v1/thumbnail.dark-hq618sar.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hq618sar.png)
+- Pick the one that fits:
 
-  Claude Tag admin guide
+  [People have it, few use it
 
-  Pair Claude Tag with your Slack workspace, choose what it can reach, and cap what it spends.
+  ·Path·5 steps](https://academy.claude.com/collections/admins)
 
-  ·Tutorial·25 min
+  or
 
-  ·Tutorial·25 min](https://academy.claude.com/tutorials/claude-tag-admin-guide)
+  [People use it every week
 
-## Bring your team along
+  ·Path·5 steps](https://academy.claude.com/collections/admins)
 
-- [Building effective human-agent teams (beta)
+## Ready to use
 
-  What changes when AI goes from single-player to multiplayer, and how to prepare your team.
+[Sessions and training](https://academy.claude.com/collections/admins)
 
-  ·Course·5 lessons·1 quiz·45 min
+- [Setup checklist
 
-  ·Course·5 lessons·1 quiz·45 min](https://academy.claude.com/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters)
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-fibnfxv4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ov8b09q9.png)
+  See the main setup and launch topics in order.
 
-  Getting good at Claude: A research-backed curriculum
+  ·Checklist·5 sections](https://academy.claude.com/collections/admins)
+- [Launch communications
 
-  What research shows about getting better with Claude, and a curriculum model to adapt.
+  Boilerplate launch comms you can build upon to send to your organization.
 
-  ·Tutorial·6 min
+  ·Templates·17 messages](https://academy.claude.com/collections/admins)
+- [Analytics and results
 
-  ·Tutorial·6 min](https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum)
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-bvn0kt1s.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iu3pg3zz.png)
+  Track usage, run smart reports, and survey your members.
 
-  Scaling workflows with Claude at your organization 
+  ·Guide·Scorecard included](https://academy.claude.com/collections/admins)
 
-  A playbook for rolling Cowork out across your organization.
+## Help and updates
 
-  ·Tutorial·15 min
+- [Common problems
 
-  ·Tutorial·15 min](https://academy.claude.com/tutorials/scaling-workflows-with-claude-cowork-at-your-organization)
+  ·Fixes and help articles](https://academy.claude.com/collections/admins)
+
+  [Claude changelog 
+
+  ·New features and changes
+
+   (opens in new tab)](https://claude.com/changelog)
+- If your organization settings include an AI assistant called the [account advisor(opens in new tab)](https://claude.ai/admin-settings/account-advisor?source=academy) (beta), ask it about your setup. You can also browse the [Help Center(opens in new tab)](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans) or [contact Support(opens in new tab)](https://support.claude.com/en/articles/9015913-how-to-get-support).
+
+  Last updated December 21, 2026

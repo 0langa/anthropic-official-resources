@@ -2,23 +2,19 @@
 
 Latest news
 
-December 21, 2026
-
-[Science](https://www.anthropic.com/science)
-
-Dec 17, 2026
-
-Embedded media: https://assets.claude.com/8bc24cca2c48ebbbd7240a212e04b1fa28d63cc4.mp4
-
-[## Introducing Claude Conjectures
-
-Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
+December 23, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
-Dec 10, 2026[![Collage of navy dots joined by gray lines on pink ledger paper, beside yellow paper covered in small handwritten numbers.](https://assets.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/news/risk-report-updates)[### Updating the alignment and AI R&D risk assessments from our August Risk Report
+Dec 21, 2026[![Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://assets.claude.com/ba1fe722d9aab8f6fb9b56367670f34eefc08d1d.webp?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[## Introducing Claude Opus 5.6 and Claude Sonnet 5.6
 
-We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.](https://www.anthropic.com/news/risk-report-updates)
+More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+[Science](https://www.anthropic.com/science)
+
+Dec 17, 2026[![Kaleidoscope of plant cells and petals shifting from green to blue.](https://assets.claude.com/6af9b4a2fb0703fb1360e78d7875f74eaf6665be.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/conjectures)[### Introducing Claude Conjectures
+
+Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
 
 [Announcements](https://www.anthropic.com/news/announcements)
 
@@ -26,17 +22,17 @@ Dec 5, 2026[### Joint statement from Anthropic and OpenAI on recent advances in 
 
 We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
 
-[Scaling laws](https://www.anthropic.com/search?topic=scaling-laws)
+[Alignment](https://www.anthropic.com/research/team/alignment)
 
-Dec 4, 2026[### Measuring model capabilities for pacing the frontier
+Dec 21, 2026[### Sharing our current approach to aligning Claude
 
-Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.](https://www.anthropic.com/research/aligning-claude)
 
-[Announcements](https://www.anthropic.com/news/announcements)
+[Policy](https://www.anthropic.com/news/policy)
 
-Nov 9, 2026[![Introducing Claude Fable 5.2 and Claude Mythos 5.2](https://assets.claude.com/3897bb01a63f2f5c37325d6fe22af6746f1964f4.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/claude-fable-and-mythos-5-2)[### Introducing Claude Fable 5.2 and Claude Mythos 5.2
+Dec 21, 2026[![Four rows of circular cutouts on a black background reveal a sky fading from blue to orange.](https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg?w=2560&q=70&fm=webp&fit=max)](https://www.anthropic.com/news/updating-claudes-constitution)[### Updating Claude’s constitution
 
-Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.](https://www.anthropic.com/news/updating-claudes-constitution)
 
 Features
 
@@ -96,7 +92,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-294
+297
 
 ARTICLES
 
@@ -112,6 +108,45 @@ Category
 
 Date
 
+- [### Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+  [What we learned from holding a new frontier model back from capabilities research for 14 days.](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+  [Policy](https://www.anthropic.com/news/policy)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [Policy](https://www.anthropic.com/news/policy)
+
+  [### Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)[What we learned from holding a new frontier model back from capabilities research for 14 days.](https://www.anthropic.com/news/piloting-a-speed-limit)
+- [### Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+
+  [We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.](https://www.anthropic.com/news/updating-claudes-constitution)
+
+  [Policy](https://www.anthropic.com/news/policy)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [Policy](https://www.anthropic.com/news/policy)
+
+  [### Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)[We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.](https://www.anthropic.com/news/updating-claudes-constitution)
+- [### Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+  [More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  Dec 21, 2026
+
+  Dec 21, 2026
+
+  [Announcements](https://www.anthropic.com/news/announcements)
+
+  [### Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - [### Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
   [Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.](https://www.anthropic.com/news/expanding-safeguards-ai-research)
@@ -383,45 +418,6 @@ Date
   [Safeguards](https://www.anthropic.com/news/safeguards)
 
   [### Preparing for the 2026 US midterms](https://www.anthropic.com/news/2026-us-midterms)[Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.](https://www.anthropic.com/news/2026-us-midterms)
-- [### Anthropic opens Singapore office and signs MOU with the Government of Singapore](https://www.anthropic.com/news/singapore-office-opening)
-
-  [Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.](https://www.anthropic.com/news/singapore-office-opening)
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  Oct 14, 2026
-
-  Oct 14, 2026
-
-  [Announcements](https://www.anthropic.com/news/announcements)
-
-  [### Anthropic opens Singapore office and signs MOU with the Government of Singapore](https://www.anthropic.com/news/singapore-office-opening)[Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.](https://www.anthropic.com/news/singapore-office-opening)
-- [### Strengthening our defenses against distillation attacks](https://www.anthropic.com/news/distillation-defenses)
-
-  [Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.](https://www.anthropic.com/news/distillation-defenses)
-
-  [Safeguards](https://www.anthropic.com/news/safeguards)
-
-  Oct 12, 2026
-
-  Oct 12, 2026
-
-  [Safeguards](https://www.anthropic.com/news/safeguards)
-
-  [### Strengthening our defenses against distillation attacks](https://www.anthropic.com/news/distillation-defenses)[Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.](https://www.anthropic.com/news/distillation-defenses)
-- [### Introducing the Anthropic Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)
-
-  [We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.](https://www.anthropic.com/news/anthropic-cyber-mission)
-
-  [Security](https://www.anthropic.com/news/security)
-
-  Oct 8, 2026
-
-  Oct 8, 2026
-
-  [Security](https://www.anthropic.com/news/security)
-
-  [### Introducing the Anthropic Cyber Mission](https://www.anthropic.com/news/anthropic-cyber-mission)[We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.](https://www.anthropic.com/news/anthropic-cyber-mission)
 
 See more
 

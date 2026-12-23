@@ -46,7 +46,7 @@ Connect your data platforms so Claude conducts research and analysis based on cu
 
 Use [connectors(opens in new tab)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) to give Claude access to financial data providers. Browse through the connector library in your settings to find tools from [trusted financial partners(opens in new tab)](https://claude.com/partners/mcp).
 
-Enable connections to [S&P Global(opens in new tab)](https://support.claude.com/en/articles/12220135-using-s-p-global-data-for-financial-analysis), [Daloopa(opens in new tab)](https://support.claude.com/en/articles/12220011-using-daloopa-for-financial-analysis), and [Box(opens in new tab)](https://claude.ai/directory/box) so Claude can access your financial research stack.
+Enable connections to [S&P Global(opens in new tab)](https://claude.com/marketplace/plugins/s-p-global), [Daloopa(opens in new tab)](https://claude.com/marketplace/plugins/daloopa-connector), and [Box(opens in new tab)](https://claude.ai/directory/box) so Claude can access your financial research stack.
 
 ![](data:image/svg+xml,%3csvg%20width='24'%20height='25'%20viewBox='0%200%2024%2025'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3crect%20y='0.855469'%20width='24'%20height='24'%20fill='%23012060'/%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M12.7708%203.85547C14.7289%203.85547%2016.6078%204.77652%2017.2919%205.27652V7.17126H16.1077C15.8445%206.43441%2014.8129%204.96073%2012.7919%204.96073C10.5814%204.96076%2010.3552%206.47427%2010.5814%207.01336C11.6081%209.46073%2017.766%2011.5923%2017.766%2016.8818C17.766%2022.1713%2013.7397%2022.8028%2011.9239%2022.8028C10.1081%2022.8028%206.47656%2021.5397%206.47656%2016.8818C6.55551%2012.9344%209.7134%2011.3555%2011.2134%2010.8028C10.1871%209.85547%208.60814%208.51336%208.60814%207.01336C8.60814%205.27653%2010.323%203.85548%2012.7708%203.85547ZM12.2397%2011.6713C10.4239%2012.3818%208.84498%2014.1186%208.84498%2016.8818C8.84498%2019.487%209.79235%2021.7765%2011.9239%2021.7765C13.9766%2021.7765%2015.3187%2020.0397%2015.3187%2016.8818C15.3187%2014.3555%2013.266%2012.3555%2012.2397%2011.6713Z'%20fill='white'/%3e%3c/svg%3e)
 
@@ -181,6 +181,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

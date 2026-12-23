@@ -1,6 +1,6 @@
 # Evaluate a company from the science to the balance sheet
 
-Claude Opus 5.5 runs due diligence across SEC filings, clinical trial data, and patent documents at once, evaluating the science, modeling the financials, and catching where one contradicts the other.
+Claude Opus runs due diligence across SEC filings, clinical trial data, and patent documents at once, evaluating the science, modeling the financials, and catching where one contradicts the other.
 
 15 minFinanceClaude
 
@@ -12,7 +12,7 @@ Try in ClaudeCopy prompt
 
 ## 1. Describe the task[](https://academy.claude.com/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet)
 
-Opus 5.5 reads across SEC filings, trial protocols, and patent documents simultaneously, reasoning through the dependencies between them. It catches where one document contradicts another — a risk factor in the 10-K that doesn't match revenue assumptions in the 10-Q, or an undisclosed regulatory requirement that changes the timeline.
+Claude Opus reads across SEC filings, trial protocols, and patent documents simultaneously, reasoning through the dependencies between them. It catches where one document contradicts another, such as a risk factor in the 10-K that doesn't match revenue assumptions in the 10-Q. It can also find a buried regulatory requirement that changes the timeline.
 
 State the decision your analysis feeds, name the documents Claude will work from, and spell out the deliverables you expect back. The prompt below does all three, then adds a boundary: it anchors on the Phase III readout, lists the five filings, asks for a research memo and a downloadable model, and tells Claude to stay inside the uploaded documents rather than estimating around them.
 
@@ -48,11 +48,11 @@ Patent filingsPDF
 
 If your filings are already on your computer, the [Claude Desktop(opens in new tab)](https://claude.com/download) app can read them directly from a folder rather than uploading individually.
 
-The [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the model menu sets how deeply Claude reasons. For multi-document financial analysis, it's worth raising.
+On a paid plan, pick the latest Opus model in the model menu. The [effort level(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) in the same menu sets how deeply Claude reasons. For multi-document financial analysis, it's worth raising.
 
 ## 3. What Claude creates[](https://academy.claude.com/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet)
 
-Claude produces an integrated research memo, a downloadable financial model, an interactive scenario dashboard, and a patent cliff timeline. Opus 5.5 reads across all five documents simultaneously, and one finding it surfaced on its own is the kind of detail that could change the risk assessment.
+Claude produces an integrated research memo, a downloadable financial model, an interactive scenario dashboard, and a patent cliff timeline. Opus reads across all five documents simultaneously, and one finding it surfaced on its own is the kind of detail that could change the risk assessment.
 
 ### Research memo: Meridian Therapeutics
 
@@ -62,11 +62,11 @@ MRD-4420 is a selective JAK1 inhibitor targeting the IL-6/STAT3 axis in rheumato
 
 **2. Phase III risk**
 
-The superiority design (n=1200) requires wider margins than non-inferiority. At the Phase II effect size, power is ~88%. If the effect attenuates 25% (common in Phase II-to-III transitions), power drops to ~62%.
+The superiority design (n=1200, two equal arms) sets a higher bar than non-inferiority. At the Phase II effect size, power is above 99%. Effects often shrink between Phase II and Phase III. If this one halves, power drops to ~82%.
 
 **3. Buried regulatory finding**
 
-Page 187 of the 10-K discloses an FDA request for a 52-week cardiovascular safety assessment — not in the original protocol. Cross-referencing the 10-Q, R&D guidance increased $45M without explanation. This likely means an additional safety extension study: 12–18 months added to timeline, $40–50M in costs, pushing earliest revenue to late 2028 vs. management's mid-2027 guidance. At $68M quarterly burn, cash runway narrows from 14 months post-filing to roughly 8.
+Page 187 of the 10-K discloses an FDA request for a 52-week cardiovascular safety assessment — not in the original protocol. Cross-referencing the 10-Q, R&D guidance increased $45M without explanation. This likely means an additional safety extension study: 12–18 months added to timeline, $40–50M in costs, pushing earliest revenue to late 2028 vs. management's mid-2027 guidance. At $68M quarterly burn, the added cost cuts cash runway from 14 months to roughly 12, and the delay pushes revenue further past that point.
 
 **4. Scenario summary**
 
@@ -110,7 +110,7 @@ The safety-study finding is an inference Claude built from two separate disclosu
 
 ### Push the analysis further[](https://academy.claude.com/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet)
 
-Opus 5.5 holds both the science and the financials in context at once, which means it can reason through multi-step problems where a change in one domain cascades into another.
+Opus holds both the science and the financials in context at once, which means it can reason through multi-step problems where a change in one domain cascades into another.
 
 *Model what happens if Phase III misses the superiority endpoint by a narrow margin. Walk through the decision tree: does management pivot to non-inferiority? How does that cascade through the timeline, cash runway, and valuation?*
 
@@ -140,7 +140,7 @@ Match your verification effort to the cost of being wrong: a variable name in th
 
 ### Let Claude flag what you missed[](https://academy.claude.com/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet)
 
-Opus 5.5 works through more of the analysis before asking for direction, and it reads across documents in ways that catch what a surface read won't. An instruction like "flag anything that changes the investment thesis" often surfaces findings you didn't know to look for.
+Opus works through much of the analysis before asking for direction, and it reads across documents in ways that catch what a surface read won't. An instruction like "flag anything that changes the investment thesis" often surfaces findings you didn't know to look for.
 
 ## 6. Ready to try for yourself?[](https://academy.claude.com/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet)
 

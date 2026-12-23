@@ -10,7 +10,11 @@ How to run efficient sessions that get the most value from every token.
 
 [Read more](https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions)
 
-[Article Aug 4, 2026
+[Article Dec 17, 2026
+
+### How to evaluate new models: four best practices from six teams
+
+Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Aug 4, 2026
 
 ### A guide to cost visibility and control in Claude
 

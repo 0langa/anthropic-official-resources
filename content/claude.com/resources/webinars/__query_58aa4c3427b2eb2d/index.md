@@ -62,9 +62,57 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 134 resources
+Showing 12 of 138 resources
 
 [Webinar On demand
+
+### Voice and Intelligence: Building the Human Interface for Customer Experience
+
+Scripted phone systems only handle what the script anticipated. Most callers want something it didn't. Voice agents that reason…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)[Webinar On demand
+
+### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
+
+The Claude lineup is wider than it has ever been: Fable 5 for frontier reasoning and long-horizon agentic work, Opus 4.8 for…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c32e19a5-c4d7-432d-b83c-ec12c4222ab6)[Webinar On demand
+
+### Claude in Microsoft Foundry: Building agents for production
+
+Claude models are now generally available in Microsoft Foundry. This session focuses on building for production. If you are a…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47751468-ae9d-4058-9262-bf18a36cfc6c)[Webinar On demand
+
+### Claude IT Setup for Nonprofits
+
+A working session for the person who administers Claude at your nonprofit, whether that's an IT lead, Security, or the staffer…
+
+Claude for Nonprofits
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/085e21f7-e307-48b7-80ae-1161b00e8960)[Webinar On demand
+
+### How to ship and scale agents with Claude Managed Agents
+
+Build and ship a working incident-investigator agent on Anthropic's Managed Agents platform: define an Agent, Environment, and…
+
+Claude Managed Agents
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b984ba77-76c8-41b5-a527-0d6da8a7b2dd)[Webinar On demand
+
+### Evals for AI Agents: How Product Builders Get the Most Out of Every New Model
+
+Join Anthropic's Applied AI team for a session on evaluating AI agents. Most teams shipping AI agents can't tell whether a new…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2b66710b-1e1c-4f9d-abd6-f5ab4ba87662)[Webinar On demand
 
 ### Production-Grade Agents on Claude Sonnet 5: Live with Zed and ClickHouse
 
@@ -112,55 +160,7 @@ Autonomous agents can now take actions across systems, make decisions without ma
 
 Claude Agent SDK
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)[Webinar On demand
-
-### Claude Corps: How to Become a Host Organization
-
-Many nonprofits want to do more with AI, but not all have the resources or support to realize its benefits on their own. Claude…
-
-Claude for Nonprofits
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecdf6d50-231a-4874-9294-d9b40a5a1160)[Webinar On demand
-
-### Cowork Workshop: Foundations
-
-Join Anthropic's Cowork team for a hands-on introduction to Cowork — the mode of Claude that goes beyond chat to delegate real,…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2f55e61b-b93f-4d8c-b5ab-f16ab41db195)[Webinar On demand
-
-### Securing & Governing Claude: The Compliance API and Security Integrations
-
-Join Anthropic’s Product team to learn about recent launches to help you secure and govern Claude across your organization. In…
-
-Claude Enterprise 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d81d3156-fa4d-4449-8075-058399dd543e)[Webinar On demand
-
-### Building Agents with Claude Opus 4.8: Live Demos with Letta and Browserbase
-
-Join Charles, CEO and co-founder of Letta and Shrey, growth engineer at Browserbase alongside Omeed, a member of Anthropic's…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9bf5aa14-de60-4935-8c77-0f5dbbe853ce)[Webinar On demand
-
-### How Anthropic's marketing team uses Claude Cowork
-
-Austin Lau from Anthropic's growth team will share how he decides what belongs in Cowork versus chat, then demo three of the…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f2cff452-0e2c-4492-bae0-a735e7399269)[Webinar On demand
-
-### How finance teams use Claude Cowork
-
-Watch Claude take on the finance work that eats up your close and your quarter. We'll show how FP&A and controllership teams…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)
 
 [View more](https://claude.com/resources/webinars?page=7)[View previous](https://claude.com/resources/webinars?page=5)
 

@@ -8,11 +8,23 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Multiple dates
+[Article Dec 21, 2026
 
-### Unified Claude: Security and admins Q&A session
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
 [Webinar Dec 17, 2026
 
@@ -22,39 +34,43 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 [Webinar On demand
 
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Webinar On demand
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
 
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-[Article Dec 17, 2026
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-### Talk instead of type with Claude in more apps and languages
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
-
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
-
-[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
+Featured resource 1 of 5: Claude Opus 5.6 and Claude Sonnet 5.6
 
 Advanced filters
 
-Showing 12 of 194 resources
+Showing 12 of 196 resources
 
-[Article Dec 3, 2024
+[Article Mar 6, 2025
+
+### Get to production faster with the upgraded Anthropic Console](https://claude.com/resources/articles/upgraded-anthropic-console)[Webinar On demand
+
+### Claude for Work: Unlocking the power of Claude with research and the Google Workspace integration
+
+Join us for an exclusive look at Claude’s newest capabilities: Research and Google Workspace integration. In this session,…
+
+Claude apps](https://claude.com/resources/webinars/claude-for-work-research-google-integration)[Article Dec 3, 2024
 
 ### Claude 3.5 Haiku on AWS Trainium2 and model distillation in Amazon Bedrock
 
@@ -115,18 +131,6 @@ Claude Platform](https://claude.com/resources/articles/evaluate-prompts)[Article
 
 Claude now connects with external tools and APIs to perform tasks, manipulate data, and deliver more accurate responses.
 
-Claude Platform](https://claude.com/resources/articles/tool-use-ga)[Article May 20, 2024
-
-### Generate better prompts in the developer console
-
-Claude now generates production-ready prompt templates, helping developers create effective prompts faster.
-
-Claude Platform](https://claude.com/resources/articles/prompt-generator)[Article May 1, 2024
-
-### Introducing the Claude Team plan and iOS app
-
-Claude now offers a Team plan with increased usage and a free iOS app.
-
-Claude apps](https://claude.com/resources/articles/team-plan-and-ios)
+Claude Platform](https://claude.com/resources/articles/tool-use-ga)
 
 [View more](https://claude.com/resources/product-updates?page=17)[View previous](https://claude.com/resources/product-updates?page=15)

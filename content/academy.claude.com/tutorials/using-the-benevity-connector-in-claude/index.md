@@ -88,13 +88,3 @@ Benevity curates and updates its nonprofit data continuously. The connector uses
 Yes. The database includes nonprofit organizations worldwide.
 
 Was this helpful?
-
-## Up next
-
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-dxxwd12t.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqoloid9.png)
-
-  Using Aiera for earnings intelligence and market analysis
-
-  ·Tutorial·15 min
-
-  ·Tutorial](https://academy.claude.com/tutorials/using-aiera-for-earnings-intelligence-and-market-analysis)[Start Using Aiera for earnings intelligence and market analysis](https://academy.claude.com/tutorials/using-aiera-for-earnings-intelligence-and-market-analysis)
