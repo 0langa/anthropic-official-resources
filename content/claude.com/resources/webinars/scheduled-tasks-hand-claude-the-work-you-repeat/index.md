@@ -1,4 +1,4 @@
-Dec 22, 2026 — 10:00 – 11:00 AM PT
+On demand
 
 # Scheduled tasks: hand Claude the work you repeat every week
 
@@ -6,7 +6,7 @@ Join Anthropic and our partner Andela for a 60-minute live session on having Cla
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

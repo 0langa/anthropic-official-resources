@@ -3,9 +3,6 @@
 Published
 :   May 28, 2021
 
-Author
-:   - Peter McCrory
-
 Category
 :   [Announcements](https://www.anthropic.com/news/announcements)
 

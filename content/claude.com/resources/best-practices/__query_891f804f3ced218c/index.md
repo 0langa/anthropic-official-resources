@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,32 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Article Aug 17, 2026
+[Article Aug 20, 2026
+
+### The Claude Code guide for startups
+
+How fast-growing startups use Claude Code to ship—five operating principles drawn from interviews with more than a dozen companies.
+
+Claude Code](https://claude.com/resources/articles/claude-code-guide-for-startups)[Article Aug 20, 2026
+
+### How monday.com transformed its platform into an agent-first product where humans and agents collaborate
+
+After it hit a ceiling with add-on AI features, monday rebuilt its platform around Claude. Two months and five million agent interactions later, its team shares five lessons from the transition to an agent-first product.
+
+Claude Enterprise](https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate)[Article Aug 19, 2026
+
+### Turning conversation into knowledge: how Slack builds human-agent teams
+
+A conversation with Jaime DeLanghe, Chief Product Officer at Slack.
+‍](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)[Article Aug 18, 2026
+
+### Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures
+
+An engineer on our Continuous Integration team walks through the agent he built that powers CI incident response at Anthropic.
+
+Claude Tag](https://claude.com/resources/articles/ai-ci-cd-on-call)[Article Aug 17, 2026
 
 ### How ABC Legal turned every employee into a builder with Claude Managed Agents
 
@@ -109,36 +130,6 @@ Claude Code](https://claude.com/resources/articles/auto-mode-in-production)[Arti
 
 John Albert, a business development rep at Anthropic, shares how his team uses Claude to research account books, draft customer replies, and address the ad-hoc requests that used to queue behind data teams.
 
-Claude Cowork](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale)[Webinar On demand
-
-### Claude for Marketing Ops and Analytics
-
-Two members of Anthropic's marketing team, Ian Chan and Annabel Custer, will show the Claude Cowork workflows they run every…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)[Article Aug 4, 2026
-
-### A guide to cost visibility and control in Claude
-
-Learn how to optimize costs on Claude Enterprise with cost controls for IT admins.
-
-Claude Enterprise](https://claude.com/resources/articles/a-guide-to-cost-visibility-and-control-in-claude)[Webinar On demand
-
-### Startup Builds: Getting Started with Loops
-
-Join Mark Nowicki from Anthropic’s Applied AI team for a live session on the four loop patterns in Claude Code, and which one to…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)[Webinar On demand
-
-### Claude for Investing Teams
-
-Investing runs on documents: CIMs, data rooms, filings, models, memos, LP letters. This session shows investment professionals…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)
+Claude Cowork](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale)
 
 [View more](https://claude.com/resources/best-practices?page=9)[View previous](https://claude.com/resources/best-practices?page=7)

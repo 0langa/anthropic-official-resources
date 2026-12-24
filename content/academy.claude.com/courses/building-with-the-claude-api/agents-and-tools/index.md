@@ -1,5 +1,13 @@
 Lesson 65 of 67 · Building with the Claude APIAgents and tools
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Agents and tools
 
 Lesson 653 min

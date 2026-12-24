@@ -1,5 +1,13 @@
 Quiz 3 of 8 · Claude with Amazon BedrockQuiz on prompt engineering
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Quiz on prompt engineering
 
 Quiz 33 min

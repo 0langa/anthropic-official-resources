@@ -1,5 +1,13 @@
 Lesson 11 of 67 · Building with the Claude APIGenerating test datasets
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Generating test datasets
 
 Lesson 1120 min
@@ -12,7 +20,9 @@ Embedded media: https://www.youtube-nocookie.com/embed/mNcw3xvHNGU?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=mNcw3xvHNGU)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_prompt_evals.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 Building a custom prompt evaluation workflow starts with creating a solid prompt and then generating test data to see how well it performs. Let's walk through setting up an evaluation system for a prompt that helps users write AWS-specific code.
 
@@ -89,7 +99,7 @@ import json
 
 def generate_dataset():
     prompt = """
-Generate an evaluation dataset for a prompt evaluation. The dataset will be used to evaluate prompts that generate Python, JSON, or Regex specifically for AWS-related tasks. Generate an array of JSON objects, each representing task that requires Python, JSON, or a Regex to complete.
+Generate an evaluation dataset for a prompt evaluation. The dataset will be used to evaluate prompts that generate Python, JSON, or Regex specifically for AWS-related tasks. Generate an array of JSON objects, each representing a task that requires Python, JSON, or a Regex to complete.
 
 Example output:
 ```json
@@ -147,5 +157,15 @@ with open('dataset.json', 'w') as f:
 This creates a `dataset.json` file in the same directory as your notebook, containing your list of tasks ready for prompt evaluation.
 
 With this foundation in place, you now have a systematic way to generate test data for evaluating how well your prompts perform across different types of AWS-related coding tasks.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_prompt\_evals.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

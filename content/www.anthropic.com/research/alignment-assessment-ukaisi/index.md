@@ -22,11 +22,11 @@ Topics
 
 Related articles
 
-- Announcements
+- Alignment
 
-  Dec 10, 2026
+  Dec 21, 2026
 
-  [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+  [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 
 [View more](https://www.anthropic.com/search?topic=alignment)
 

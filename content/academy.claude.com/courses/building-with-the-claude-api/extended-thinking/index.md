@@ -1,5 +1,13 @@
 Lesson 39 of 67 · Building with the Claude APIExtended thinking
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Extended thinking
 
 Lesson 3910 min
@@ -10,15 +18,19 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fbuilding
 
 
 
-This lesson works with Claude Haiku 4.5, the model this course uses. Claude 4.7 and later models return an error for `budget_tokens`. On those models, use [adaptive thinking(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/extended-thinking).
+This lesson works with Claude Haiku 4.5, the model this course uses. Claude 4.7 and later models return an error for `budget_tokens`. On those models, use [adaptive thinking(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration).
 
-Extended thinking is not compatible with some other features, notably message prefilling, and it restricts how you can use temperature. See the [full list of restrictions(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/thinking).
+Extended thinking is not compatible with some other features, notably message prefilling, and it restricts how you can use temperature. See the [full list of restrictions(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration).
 
 Embedded media: https://www.youtube-nocookie.com/embed/EBBk-6fnWvA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=EBBk-6fnWvA)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_thinking.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+In the notebook's last cell, type a prompt between the empty quotes. Then follow this lesson's Implementation section to turn on extended thinking.
 
 Extended thinking is Claude's advanced reasoning feature that gives the model time to work through complex problems before generating a final response. Think of it as Claude's "scratch paper" - you can see the reasoning process that leads to the answer, which helps with transparency and often results in better quality responses.
 
@@ -108,5 +120,15 @@ chat(messages, thinking=True)
 For testing purposes, you can force Claude to return a redacted thinking block by sending a special trigger string. This helps ensure your application handles redacted responses gracefully without crashing.
 
 Extended thinking is a powerful feature when you need Claude to tackle complex reasoning tasks, but use it judiciously given the cost and latency implications. Start with standard prompting, optimize thoroughly, then add thinking when you need that extra reasoning capability.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_thinking.ipynb, the notebook for this lesson, and a completed version.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

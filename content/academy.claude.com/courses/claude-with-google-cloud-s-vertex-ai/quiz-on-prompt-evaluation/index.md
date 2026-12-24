@@ -1,5 +1,13 @@
 Quiz 2 of 9 · Claude on Google CloudQuiz on prompt evaluation
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Quiz on prompt evaluation
 
 Quiz 23 min

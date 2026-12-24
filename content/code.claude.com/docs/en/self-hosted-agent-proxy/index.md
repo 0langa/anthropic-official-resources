@@ -17,7 +17,7 @@ By default, the runner [registers](/docs/en/self-hosted-agent-proxy-deploy#how-r
 
 This diagram shows where each part runs, including the optional [orchestrator](/docs/en/self-hosted-environments-configuration#on-demand-runners) that starts on-demand runners, and what goes to Anthropic:
 
-![Diagram of a self-hosted environment with an Agent Proxy: runners and their sessions send their requests to the proxy, which checks them with Anthropic, forwards API calls to Anthropic, and forwards allowed requests to the hosts that sessions call. An optional orchestrator starts runners and polls Anthropic directly.](https://mintcdn.com/claude-code/3UF4C8bFzuw5Vn6B/images/self-hosted-agent-proxy-pieces.svg?fit=max\&auto=format\&n=3UF4C8bFzuw5Vn6B\&q=85\&s=53e747968fbd715910f74a365fdcda5c)
+![Diagram of a self-hosted environment with an Agent Proxy: runners and their sessions send their requests to the proxy, which checks them with Anthropic, forwards API calls to Anthropic, and forwards allowed requests to the hosts that sessions call. An optional orchestrator starts runners and polls Anthropic directly.](https://mintcdn.com/claude-code/YB7cfQ3GGHWloF2k/images/self-hosted-agent-proxy-pieces.svg?fit=max\&auto=format\&n=YB7cfQ3GGHWloF2k\&q=85\&s=9fdd7f88abf431cc9e306eb6ea9058b5)
 
 ### Path of a session's request through the Agent Proxy
 

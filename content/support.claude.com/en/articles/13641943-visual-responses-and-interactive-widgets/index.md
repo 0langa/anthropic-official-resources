@@ -12,13 +12,13 @@ When you ask Claude about certain topics, it may respond with visual content ins
 
 ### Weather
 
-**Note:** Visual weather content is available on web and desktop. On mobile (iOS and Android), Claude provides weather information as text in the conversation.
+**Note:** Visual weather content is available on web, desktop, and mobile. To see weather cards on mobile, update to the latest version of Claude for iOS or Claude for Android. Mobile weather cards use your phone's temperature setting and don't appear in voice mode.
 
-Claude can show current weather conditions and forecasts when you ask about the weather in a specific location. You can ask directly — "What's the weather in Tokyo?" — or more casually, like "Should I bring an umbrella today?" or "What's it like in Denver this weekend?"
+Claude can show current weather conditions and forecasts when you ask about the weather in a specific location. You can ask directly—"What's the weather in Tokyo?"—or more casually, like "Should I bring an umbrella today?" or "What's it like in Denver this weekend?"
 
-Claude automatically displays temperatures in Fahrenheit for US locations and Celsius for everywhere else.
+On web and desktop, Claude automatically displays temperatures in Fahrenheit for US locations and Celsius for everywhere else. On mobile, weather cards use your phone's temperature setting. Mobile weather cards don't appear in voice mode.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544927/3a9c695b24df387ecdd766ad308c/8be9f393-dcb0-4ff8-89e8-5fa47bedaa38?expires=1797765300&amp;signature=b061ae0ab0f6dc3487351d4080bb09fd796e64fe6b2f68a97eacfad31711d43f&amp;req=diAjFsx6mYhdXvMW1HO4zXlB7Dm90x2LdgndksVD5R1FNrCxM6G6lw2OCh%2BL%0A%2FIh%2BiMpXPwR3fe%2BmuKA%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544927/3a9c695b24df387ecdd766ad308c/8be9f393-dcb0-4ff8-89e8-5fa47bedaa38?expires=1798115400&amp;signature=9253ec23b12ad2c589bf0bec890cb2f3e44f81c34dc8b07013258f03246abb75&amp;req=diAjFsx6mYhdXvMW1HO4zXlB7Da71B2MdgndksVD5R3zY%2B%2Bg54ViGguT8xXs%0A5Ub%2Fbrd2k4%2BMpm1LrKg%3D%0A)
 
 Weather is powered by Google Maps (<https://policies.google.com/privacy>).
 
@@ -26,9 +26,9 @@ Weather is powered by Google Maps (<https://policies.google.com/privacy>).
 
 When you ask about recipes, Claude can display formatted recipe cards that are easier to follow than a block of text. Within the recipe cards, you’ll see several ways to interact: change the number of servings or the units of measurement, or click “Get cooking” to launch a step-by-step interface walking you through the recipe.
 
-**Note:** Visual recipe cards are available on web and desktop only. On mobile, Claude provides recipe information as text in the conversation.
+**Note:** Visual recipe cards are available on web, desktop, and mobile. On mobile, they don't appear in voice mode.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544929/12f4c51eda7779d65d3ea2c7ab16/d0f4a314-cff8-421a-b401-10c2bf50374e?expires=1797765300&amp;signature=31f4822ec34e533ddc6d6b9c1ebb1ea684a91dbe56a265bdded41e2bf7192f0b&amp;req=diAjFsx6mYhdUPMW1HO4zUQpercS1FGUrIPm%2FImZVg3ExftF%2BKumQ0tAbnSl%0AXtC1F4OAHpxZ5Mkjzlw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544929/12f4c51eda7779d65d3ea2c7ab16/d0f4a314-cff8-421a-b401-10c2bf50374e?expires=1798115400&amp;signature=18d8d32a72e2aa3cb589adecefdfc453aae5355f16d939c4f78a1a21b430f9d2&amp;req=diAjFsx6mYhdUPMW1HO4zUQpergU01GTrIPm%2FImZVg3w4ohrfF45NYcFI%2FU%2F%0A0p%2Biueh%2F%2FbMjNLxFoTk%3D%0A)
 
 ### Custom visuals
 
@@ -76,13 +76,11 @@ For example, if you ask Claude to help you plan a trip, it might ask you to:
 
 This content appears at the bottom of the chat. You can still type a response if you prefer.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544930/9ad066e137d11e4b559b0217e12d/9bf30d2d-1715-42b3-9da5-2a9298f41f08?expires=1797765300&amp;signature=d098da83e337ae06571340120011fe7c042499634af3f75568c83a8cc651b741&amp;req=diAjFsx6mYhcWfMW1HO4zWmF5vK5bxuhx4wz0C7CTAJgXgkB3ORGQ9nYT%2BT%2B%0AmobQqZuWSGCxlbZPx5Q%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544930/9ad066e137d11e4b559b0217e12d/9bf30d2d-1715-42b3-9da5-2a9298f41f08?expires=1798115400&amp;signature=390c79a468aa89351a2240d22a4dc56beb53bd6da8f46411776834226ff917d6&amp;req=diAjFsx6mYhcWfMW1HO4zWmF5v2%2FaBumx4wz0C7CTALl%2BCjoj8R1SURVEw1a%0Aqg9%2BuIk9A%2ByGEUncbS4%3D%0A)
 
 ---
 
 ## Limitations
-
-- Visual weather and recipe content doesn’t render on mobile (Claude for iOS and Android). You'll still see the same information, but it will be text-only.
 
 - Sports data is available as text only, not as visual content.
 
@@ -94,9 +92,9 @@ This content appears at the bottom of the chat. You can still type a response if
 
 ## Privacy
 
-- Weather content is powered by Google Maps ([Google's privacy policy](https://policies.google.com/privacy)).
+- Weather content is powered by Google Maps (**[Google's privacy policy](https://policies.google.com/privacy)**).
 
-- Recipe images are powered by Bing Image Search ([Microsoft's privacy policy](https://privacy.microsoft.com/en-us/privacystatement)).
+- Recipe images are powered by Bing Image Search (**[Microsoft's privacy policy](https://privacy.microsoft.com/en-us/privacystatement)**).
 
 - Interactive inputs don't involve third-party services.
 

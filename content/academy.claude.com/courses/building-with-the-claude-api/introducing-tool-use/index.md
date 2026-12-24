@@ -1,5 +1,13 @@
 Lesson 20 of 67 · Building with the Claude APIIntroducing tool use
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Introducing tool use
 
 Lesson 202 min

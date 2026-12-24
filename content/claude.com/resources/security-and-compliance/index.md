@@ -20,17 +20,17 @@ Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-
 
 Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)
 
-[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
 [Article Dec 18, 2026
 
 ### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
 Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
+[Webinar On demand
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
 
 [Article Dec 17, 2026
 
@@ -54,15 +54,15 @@ Showing 11 of 41 resources
 
 ### How Anthropic secures its agents
 
-Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 18, 2026
+Giving an agent real access means planning for three things: overreach, hijacking and misuse. Human approval alone won't catch all of them, so Anthropic starts from a harder assumption: any single layer can fail.](https://claude.com/resources/webinars/how-anthropic-secures-its-agents)[Article Dec 18, 2026
 
 ### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
-Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Article Dec 17, 2026
+Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)[Webinar On demand
+
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Article Dec 17, 2026
 
 ### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 

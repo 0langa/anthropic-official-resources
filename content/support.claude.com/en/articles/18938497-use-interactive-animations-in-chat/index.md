@@ -50,7 +50,7 @@ You can rename, share, and export it like any other artifact: as a ZIP of its fi
 
 ### Why don't I see an animation?
 
-You may not have animations yet, there may be none on that topic, or you may be in an incognito chat, using voice mode, or writing in another language. They appear only in chats you start after they reach you, and only with Opus 5.5, Sonnet 5.5, and Fable 5.2. They also don't appear in older app versions, on iPhones and iPads before version 26.5, in Safari before 26.2, in some Projects, with automatic model choice, or when Artifacts or Inline visualizations are off in **Settings > Capabilities**. Some cover US-specific topics and are offered mainly in the US. Claude also skips them when text fits better.
+You may not have animations yet, there may be none on that topic, or you may be in an incognito chat, using voice mode, or writing in another language. They appear only in chats you start after they reach you, and only with Fable 5.2, Opus 5.6, Opus 5.5, Sonnet 5.6, and Sonnet 5.5. They also don't appear in older app versions, on iPhones and iPads before version 26.5, in Safari before 26.2, in some Projects, with automatic model choice, or when Artifacts or Inline visualizations are off in **Settings > Capabilities**. Some cover US-specific topics and are offered mainly in the US. Claude also skips them when text fits better.
 
 ### Why won't an animation open?
 

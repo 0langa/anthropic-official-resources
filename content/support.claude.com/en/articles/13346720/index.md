@@ -30,6 +30,8 @@ Please note:
 
 - The download link will expire 24 hours after it's created, and it may work only once, so download the file right away.
 
+- If only a small file called `manifest.json` downloads, open it to find the links to your data. While you're signed in to the same account and organization, open one link at a time and let each file finish downloading.
+
 - If your link expires or won't open, you can request a new one by repeating the export process.
 
 If you're an Enterprise Primary Owner looking to export audit logs, see **[How to access audit logs](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs)**.
@@ -130,4 +132,4 @@ To turn this on:
 
 Once the setting is on, users export their data from **[Settings > Privacy](https://claude.ai/settings/data-privacy-controls)** in Claude on the web or Claude Desktop. Exports aren’t available in Claude for iOS or Claude for Android. Each export covers the user’s own chats and links to artifacts they own. It doesn’t include the contents of uploaded files. It doesn't have a separate Claude Meetings folder yet. Learn more about **[exporting your Claude data](https://support.claude.com/en/articles/9450526)**.
 
-**Note:** Primary Owners don’t see the personal "Export data" button, even when this setting is on. These roles export the whole organization’s data using the steps above.
+**Note:** Primary Owners don’t see the personal "Export data" button, even when this setting is on. They export the whole organization's data using the steps above.

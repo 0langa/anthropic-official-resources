@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,39 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
-[Article Oct 6, 2026
+[Article Oct 7, 2026
+
+### Claude Haiku 5.5
+
+Introducing Claude Haiku 5.5: the cheapest, fastest, and most capable small model we’ve ever released.
+
+(opens in new tab)](https://www.anthropic.com/claude-haiku-5-5)[Article Oct 7, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Oct 6, 2026
+
+### How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases
+
+Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.](https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases)[Article Oct 6, 2026
 
 ### Claude now works with Google Docs, Sheets, and Slides
 
@@ -116,29 +134,6 @@ Claude Platform](https://claude.com/resources/articles/how-anthropics-sales-team
 
 Claude Code CLI and Claude for Microsoft 365 also now available in early access.
 
-Claude Code](https://claude.com/resources/articles/claude-for-government-is-now-generally-available)[Article Sep 29, 2026
-
-### Agents you can coach: how Asana builds human-agent teams with Claude
-
-Arnab Bose, Chief Product Officer at Asana, on how Asana runs AI agents as teammates with scoped roles, shared memory, and work that everyone can see.
-‍
-
-Claude Platform](https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude)[Article Sep 28, 2026
-
-### Claude Sonnet 5.5
-
-Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
-
-Claude apps 1 more: Claude CodeClaude Code
-
-(opens in new tab)](https://www.anthropic.com/claude-sonnet-5-5)[Article Sep 28, 2026
-
-### Automating eval design and hillclimbing with Claude
-
-Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
-
-Claude Platform
-
-(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)
+Claude Code](https://claude.com/resources/articles/claude-for-government-is-now-generally-available)
 
 [View more](https://claude.com/resources/articles?page=10)[View previous](https://claude.com/resources/articles?page=8)

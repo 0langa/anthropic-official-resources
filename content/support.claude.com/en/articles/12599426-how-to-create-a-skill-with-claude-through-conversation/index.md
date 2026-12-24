@@ -82,7 +82,7 @@ These are executable code files that Claude can run to handle complex operations
 
 - **Data work** for tasks like cleaning data, running calculations, and creating charts or dashboards
 - **Document work** to handle file processing tasks like batch editing and applying formatting
-- **Integrations** to connect your skill to other tools you use, such fetching data from external sources
+- **Fetching public data** from the web, where your network access settings allow it (for tools you sign in to, have the skill use a [connector(opens in new tab)](https://claude.com/docs/connectors/getting-started) instead)
 - **Media processing** to transform images, edit videos, and generate audio
 
 ## Additional Resources[](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation)

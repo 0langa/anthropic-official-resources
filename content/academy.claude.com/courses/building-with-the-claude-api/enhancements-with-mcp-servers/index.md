@@ -1,5 +1,13 @@
 Lesson 60 of 67 · Building with the Claude APIAdding MCP servers to Claude Code
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Adding MCP servers to Claude Code
 
 Lesson 607 min
@@ -67,7 +75,7 @@ The MCP ecosystem includes servers for many common development tools and service
 - **[firecrawl-mcp-server(opens in new tab)](https://docs.firecrawl.dev/mcp-server)** - Adds web scraping capabilities to Claude
 - **[slack-mcp(opens in new tab)](https://docs.slack.dev/ai/slack-mcp-server/)** - Allows Claude to post messages or reply to specific threads
 
-These are project names. A package with the same name may be someone else's, so install each one only with the command on its maker's own page.
+These are project names. A package with the same name may be someone else's, so install each one only with the command on its maker's own page. Add only servers you trust, since a server can [direct Claude to run code(opens in new tab)](https://code.claude.com/docs/en/mcp).
 
 ## Building Your Development Workflow[](https://academy.claude.com/courses/building-with-the-claude-api/enhancements-with-mcp-servers)
 

@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Webinar On demand
+[Article Jul 13, 2026
+
+### Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail
+
+Hebbia builds research and diligence software for financial professionals, and tests every new model against finance evals tied to expert outcomes. In testing, Claude Fable 5 posted the biggest accuracy gain its research team has recorded, and tracked complex queries that prior models kept dropping.](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail)[Article Jul 10, 2026
+
+### Working at the frontier: How Cognition trusts Claude Fable 5 to work through the night
+
+Silas Alberti, SVP of Research at Cognition, has tested nearly every Claude model inside Devin, the company's AI software engineer. Claude Fable 5 is the first he'd trust to leave running overnight.](https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night)[Webinar On demand
+
+### Cowork for Nonprofits
+
+Cowork is Claude you can hand off work to, not just chat with: you describe what you need, point it at the source material, and…
+
+Claude for Nonprofits 1 more: Claude CoworkClaude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)[Webinar On demand
+
+### How Anthropic works with Claude Tag in Slack
+
+Anthropic has run on @Claude in Slack for the past year. It now opens roughly 65% of our pull requests and sits in channels…
+
+Claude Tag
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/529a2144-e333-47a2-8a9e-d10693853ba6)[Webinar On demand
 
 ### Claude Code: Foundations
 
@@ -109,30 +131,6 @@ Join Gagan Bhat from Anthropic's Applied AI team for a live session on how to bu
 
 Claude Managed Agents
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)[Webinar On demand
-
-### Claude on Google Cloud: Monitoring and Securing Agents at Scale
-
-Autonomous agents can now take actions across systems, make decisions without manual human review, and operate at scale. That…
-
-Claude Agent SDK
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)[Article Jun 24, 2026
-
-### Agent identity in Claude Tag: a new access model for autonomous, team-wide AI
-
-How Claude Tag’s agent identity access model works, and best practices for configuring it in your team’s workspace.
-
-Claude Tag](https://claude.com/resources/articles/agent-identity-access-model)[Article Jun 18, 2026
-
-### Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents
-
-Claude Code](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)[Guide 34 min read
-
-### The Enterprise AI Transformation Guide for Life Sciences
-
-A step-by-step guide to deploying AI in regulated science — from governance and compliance to pilots that scale.
-
-Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)
 
 [View more](https://claude.com/resources/best-practices?page=12)[View previous](https://claude.com/resources/best-practices?page=10)

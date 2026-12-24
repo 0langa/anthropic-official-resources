@@ -1,5 +1,13 @@
 Lesson 14 of 67 · Building with the Claude APICode based grading
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Code based grading
 
 Lesson 1415 min
@@ -12,7 +20,13 @@ Embedded media: https://www.youtube-nocookie.com/embed/Npo436sR4uY?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=Npo436sR4uY)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_prompt_evals_fns.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+After this lesson, you can also try `001_prompt_evals_complete.ipynb`, which gives each test case its own grading criteria. Copy that notebook from the zip to the same folder as your `.env` file.
+
+If a cell stops with a `JSONDecodeError`, Claude returned invalid JSON. Run that cell again.
 
 When evaluating AI models that generate code, you need more than just checking if the response makes sense. You also need to verify that the generated code actually has valid syntax and follows the correct format. This is where code-based grading comes in.
 
@@ -134,5 +148,15 @@ This gives equal weight to both content quality and technical correctness. You m
 ## Testing Your Implementation[](https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading)
 
 Once you've implemented code grading, run your evaluation to get a baseline score. The score itself isn't inherently good or bad - what matters is whether you can improve it by refining your prompts. This gives you a quantitative way to measure prompt engineering progress rather than relying on subjective assessment.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_prompt\_evals\_fns.ipynb, the completed notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

@@ -1,5 +1,13 @@
 Lesson 27 of 67 · Building with the Claude APIImplementing multiple turns
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Implementing multiple turns
 
 Lesson 2715 min
@@ -11,6 +19,10 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fbuilding
 Embedded media: https://www.youtube-nocookie.com/embed/58xHla-usHY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=58xHla-usHY)
+
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_tools_008.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 Building a conversation system with tools requires implementing a loop that keeps calling Claude until it stops requesting tool usage. When Claude no longer asks for tools, that signals it has a final response ready for the user.
 
@@ -154,5 +166,15 @@ The complete multi-turn conversation works like this:
 - Repeat until Claude provides a final answer
 
 This creates a seamless experience where Claude can use multiple tools across several turns to fully answer complex user requests. The conversation history maintains the complete context, allowing Claude to build upon previous tool results to provide comprehensive responses.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_tools\_008.ipynb, the completed notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

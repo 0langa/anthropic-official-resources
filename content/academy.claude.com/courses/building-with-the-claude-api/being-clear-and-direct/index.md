@@ -1,5 +1,13 @@
 Lesson 16 of 67 · Building with the Claude APIBeing clear and direct
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Being clear and direct
 
 Lesson 162 min

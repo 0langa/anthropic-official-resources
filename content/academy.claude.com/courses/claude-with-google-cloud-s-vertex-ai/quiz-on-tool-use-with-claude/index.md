@@ -1,5 +1,13 @@
 Quiz 4 of 9 · Claude on Google CloudQuiz on tool use with Claude
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Quiz on tool use with Claude
 
 Quiz 45 min

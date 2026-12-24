@@ -1,5 +1,13 @@
 Lesson 1 of 67 · Building with the Claude APIAccessing the API
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Accessing the API
 
 Lesson 13 min

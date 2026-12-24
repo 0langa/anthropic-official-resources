@@ -26,10 +26,10 @@ The feedback loop should not be confused with a verifier subagent (**Stage 3: Bu
 1. If checking the work today takes a sequence of commands and some environment knowledge, wrap it in a single target such as `make test` or `npm test` that exits non-zero on failure.
 2. In the `CLAUDE.md`'s Commands section, list each command with an example of a healthy output.
 3. State a target and make it quantifiable so Claude can check the work without asking you, for example: "All tests in `test_status.py` pass," "the screenshot matches the attached mock," or "the endpoint returns 200 with the new field."
-4. For bug fixes, write the failing test first. Ask Claude to reproduce the bug as a test, run it, and confirm it fails for the reason you expect. Commit that test. Only then ask Claude to make it pass without editing the test, with the test-file hook from the final step enforcing the restriction. A test that existed before the fix, and that the agent couldn't rewrite, is proof the bug is gone.
+4. For bug fixes, write the failing test first. Ask Claude to reproduce the bug as a test, run it, and confirm it fails for the reason you expect. Commit that test. Only then ask Claude to make it pass without editing the test, with the checks from the final step backing the restriction. A test that existed before the fix, and that the agent didn't rewrite, is proof the bug is gone.
 5. For UI work, close the loop with a visual check. Give Claude a browser or screenshot tool, give it the mock, and let it iterate. Implement, screenshot, compare, and adjust. Two or three rounds is normal, and the result should improve with each one.
 6. Make verification part of "done." The instruction lives in `CLAUDE.md`: "Run the tests before reporting a task complete, and show the output."
-7. Finally, the loop itself needs protecting, because an agent fixing code must not be able to weaken the check on that code. A hook that blocks edits to test files during a fix task does this. The alternative is to check the diff in review and reject any change that touches a test.
+7. Finally, the loop itself needs protecting, because an agent fixing code must not be able to weaken the check on that code. A hook that blocks edits to test files during a fix task covers Claude's edit tools, but [shell commands can still change the files(opens in new tab)](https://code.claude.com/docs/en/hooks-guide). So also check the diff in review and reject any change to a test after the commit in step 4.
 
 ## What it looks like[](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop)
 
@@ -50,7 +50,7 @@ If a test fails, fix the code, not the test.
 
 ## Governance considerations[](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop)
 
-- **What is enforced**: Verification before a task is reported done, and the block on the agent editing test files during a fix, both implemented as hooks where the organization wants them guaranteed.
+- **What is enforced**: Verification before a task is reported done, and the block on the agent editing test files during a fix, both implemented as hooks where the organization wants more than an instruction. Review is the check for test changes that the hook doesn't see.
 - **What the evidence is**: The literal output of `make test`, the build log, or the screenshot diff that Claude ran and pasted, so the evidence comes from the toolchain.
 - **Where it is logged**: In the session transcript, and in the PR's check run, where the reviewer and any later auditor can both see it. The OpenTelemetry export leaves out prompts, responses, and tool output by default. If the organization's observability stack needs that evidence too, review the [content logging settings(opens in new tab)](https://code.claude.com/docs/en/monitoring-usage), which can capture sensitive data and truncate long output.
 - **Who approves**: The code owner reviewing the PR, who can concentrate on intent and risk because the mechanical evidence is already attached.

@@ -1,5 +1,13 @@
 Lesson 17 of 67 · Building with the Claude APIBeing specific
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Being specific
 
 Lesson 175 min

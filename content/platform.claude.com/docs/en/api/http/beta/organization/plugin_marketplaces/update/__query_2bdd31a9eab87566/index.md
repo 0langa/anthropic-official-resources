@@ -1,0 +1,365 @@
+# Update Plugin Marketplace
+
+Set the default installation setting of one of the organization's own plugin
+marketplaces. Every Plugin in it without a setting of its own gets this default as
+its organization-wide setting, including Plugins added later.
+
+POST/v1/organizations/plugin\_marketplaces/{marketplace\_id}
+
+Requires `anthropic-beta: ce-plugins-2026-09-01`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+API versionAPI version: 2023-06-01
+
+LanguageLanguage: cURL
+
+
+
+This page documents an older API version, 2023-06-01. The page is no longer updated, but newer models and features also work with 2023-06-01. To read about them, [see this page for the latest version, 2026-10-21](https://platform.claude.com/docs/en/api/http/beta/organization/plugin_marketplaces/update).
+
+Set the default installation setting of one of the organization's own plugin
+marketplaces. Every Plugin in it without a setting of its own gets this default as
+its organization-wide setting, including Plugins added later.
+
+Pass it as `default_installation_preference`. A member's personal marketplace
+cannot be updated here (403).
+
+**Accepted credentials:** an Admin API key with the `write:plugins` scope.
+
+Every request must include the beta header `anthropic-beta: ce-plugins-2026-09-01`. A request without it returns `404`, exactly as if the endpoint did not exist. The Plugins API is in beta and is available to Claude Enterprise organizations only. It is not available to Claude Platform (Claude Console) organizations, or to organizations with HIPAA readiness enabled.
+
+##### Path parameters
+
+marketplace\_id: string
+
+ID of the plugin marketplace (prefixed `marketplace_`).
+
+##### Headers
+
+
+
+"anthropic-beta": optional array of [AnthropicBeta](https://platform.claude.com/docs/en/api/http/beta?version=2023-06-01)
+
+This endpoint is in beta: requests must send `ce-plugins-2026-09-01` in this header.
+
+One of the following:
+
+string
+
+"message-batches-2024-09-24"
+
+"prompt-caching-2024-07-31"
+
+"computer-use-2024-10-22"
+
+"computer-use-2025-01-24"
+
+"pdfs-2024-09-25"
+
+"token-counting-2024-11-01"
+
+"token-efficient-tools-2025-02-19"
+
+"output-128k-2025-02-19"
+
+"files-api-2025-04-14"
+
+"mcp-client-2025-04-04"
+
+"mcp-client-2025-11-20"
+
+"dev-full-thinking-2025-05-14"
+
+"interleaved-thinking-2025-05-14"
+
+"code-execution-2025-05-22"
+
+"extended-cache-ttl-2025-04-11"
+
+"context-1m-2025-08-07"
+
+"context-management-2025-06-27"
+
+"model-context-window-exceeded-2025-08-26"
+
+"skills-2025-10-02"
+
+"fast-mode-2026-02-01"
+
+"output-300k-2026-03-24"
+
+"user-profiles-2026-03-24"
+
+"user-profiles-2026-08-18"
+
+"user-profiles-2026-09-04"
+
+"advisor-tool-2026-03-01"
+
+"managed-agents-2026-04-01"
+
+"cache-diagnosis-2026-04-07"
+
+"dreaming-2026-04-21"
+
+"thinking-token-count-2026-05-13"
+
+"server-side-fallback-2026-06-01"
+
+"server-side-fallback-2026-07-01"
+
+"fallback-credit-2026-06-01"
+
+"fallback-credit-2026-07-01"
+
+"agent-memory-2026-07-22"
+
+"mid-conversation-tool-changes-2026-07-01"
+
+"compact-2026-01-12"
+
+"computer-use-2025-11-24"
+
+"mcp-tunnels-2026-06-22"
+
+"structured-outputs-2025-11-13"
+
+"task-budgets-2026-03-13"
+
+"thinking-display-updates-2026-08-18"
+
+"ce-user-management-2026-07-13"
+
+"mid-conversation-output-config-2026-07-01"
+
+"thinking-binding-controls-2026-08-01"
+
+"mid-conversation-system-clear-at-2026-08-21"
+
+"compact-2026-09-04"
+
+"inline-tools-2026-09-15"
+
+"mcp-client-2026-09-15"
+
+"ce-plugins-2026-09-01"
+
+"spend-limit-reads-2026-09-26"
+
+"telemetry-destinations-2026-08-11"
+
+"webhooks-2026-10-07"
+
+##### Body
+
+
+
+default\_installation\_preference: "auto\_install" or "available" or "not\_available" or "required"
+
+The organization-wide installation setting every Plugin in the marketplace without one of its own gets: one of `required`, `auto_install`, `available`, `not_available`. Once set it can be changed but not removed.
+
+One of the following:
+
+"auto\_install"
+
+"available"
+
+"not\_available"
+
+"required"
+
+##### Returns
+
+
+
+BetaPluginMarketplace object{ type: "plugin\_marketplace", id, created\_at, 7 more }
+
+
+
+type: "plugin\_marketplace"
+
+Always `plugin_marketplace`.
+
+defaultplugin\_marketplace
+
+id: string
+
+The plugin marketplace's ID, prefixed `marketplace_`.
+
+
+
+created\_at: string
+
+RFC 3339.
+
+formatdate-time
+
+
+
+default\_installation\_preference: "auto\_install" or "available" or "not\_available" or "required" or null
+
+Organization plugin marketplace: the organization-wide setting every Plugin in it with no setting of its own gets. Null for a member's personal plugin marketplace. One of `required`, `auto_install`, `available`, `not_available`; a value this API does not yet name is returned as stored.
+
+One of the following:
+
+"auto\_install"
+
+"available"
+
+"not\_available"
+
+"required"
+
+
+
+last\_sync\_ended\_at: string or null
+
+RFC 3339. When the most recent synchronization attempt to finish did so, whatever its outcome; for a repository plugin marketplace no synchronization has run on yet, when it was created. Null for a plugin marketplace that is not synchronized from a repository.
+
+formatdate-time
+
+last\_sync\_read\_sha: string or null
+
+The commit the last synchronization attempt that reached the repository read, whether or not its content was then accepted (see `sync_status`); an attempt that ends `failed_auth` or `failed_transient` leaves it unchanged. Null until an attempt has first read the repository, and for a plugin marketplace that is not synchronized from a repository.
+
+name: string
+
+Fixed for the plugin marketplace's lifetime.
+
+
+
+owner: [BetaPluginOwnerOrganization](https://platform.claude.com/docs/en/api/http/beta/organization/plugins?version=2023-06-01) or [BetaPluginOwnerUser](https://platform.claude.com/docs/en/api/http/beta/organization/plugins?version=2023-06-01)
+
+The organization, or the member whose personal plugin marketplace it is.
+
+One of the following:
+
+
+
+BetaPluginOwnerOrganization object{ type: "organization" }
+
+
+
+type: "organization"
+
+The Plugin lives in a plugin marketplace the organization owns.
+
+defaultorganization
+
+
+
+BetaPluginOwnerUser object{ type: "user", user\_id }
+
+
+
+type: "user"
+
+The Plugin lives in one member's personal plugin marketplace.
+
+defaultuser
+
+user\_id: string
+
+The member's User ID.
+
+
+
+source: "directory" or "github" or "gitlab" or 2 more
+
+Where the plugin marketplace's Plugins come from: `manual` when they are uploaded; `github`, `gitlab` or `public_git` when they are synchronized from the Git repository the owner connected, into which nothing can be uploaded; `directory` is Anthropic's own catalog, which this API does not list. A value this API does not yet name is returned as stored.
+
+One of the following:
+
+"directory"
+
+"github"
+
+"gitlab"
+
+"manual"
+
+"public\_git"
+
+
+
+sync\_status: "failed\_auth" or "failed\_content" or "failed\_limits" or 3 more or null
+
+Outcome of the plugin marketplace's most recent synchronization: one of `success`, `in_progress`, `failed_content`, `failed_transient`, `failed_auth`, `failed_limits`; a value this API does not yet name is returned as stored. Null until a synchronization is first attempted — so always for a `manual` plugin marketplace.
+
+One of the following:
+
+"failed\_auth"
+
+"failed\_content"
+
+"failed\_limits"
+
+"failed\_transient"
+
+"in\_progress"
+
+"success"
+
+Update Plugin Marketplace
+
+cURL
+
+```
+curl https://api.anthropic.com/v1/organizations/plugin_marketplaces/$MARKETPLACE_ID \
+    -H 'Content-Type: application/json' \
+    -H 'anthropic-version: 2023-06-01' \
+    -H 'anthropic-beta: ce-plugins-2026-09-01' \
+    -H "X-Api-Key: $ANTHROPIC_API_KEY" \
+    -d '{
+          "default_installation_preference": "available"
+        }'
+```
+
+Response 200
+
+
+
+```
+{
+  "id": "marketplace_01HxQ3v9KpZ2mTn8RwLc4Ys7",
+  "created_at": "2026-03-14T09:26:53.589793Z",
+  "default_installation_preference": "available",
+  "last_sync_ended_at": "2026-03-14T09:26:53.589793Z",
+  "last_sync_read_sha": "9fceb02d0ae598e95dc970b74767f19372d61af8",
+  "name": "engineering-tools",
+  "owner": {
+    "type": "organization"
+  },
+  "source": "github",
+  "sync_status": "success",
+  "type": "plugin_marketplace"
+}
+```
+
+##### Response examples
+
+Response 200
+
+
+
+```
+{
+  "id": "marketplace_01HxQ3v9KpZ2mTn8RwLc4Ys7",
+  "created_at": "2026-03-14T09:26:53.589793Z",
+  "default_installation_preference": "available",
+  "last_sync_ended_at": "2026-03-14T09:26:53.589793Z",
+  "last_sync_read_sha": "9fceb02d0ae598e95dc970b74767f19372d61af8",
+  "name": "engineering-tools",
+  "owner": {
+    "type": "organization"
+  },
+  "source": "github",
+  "sync_status": "success",
+  "type": "plugin_marketplace"
+}
+```
+
+Update Plugin Marketplace/
+
+Response examples
+
+[Discuss with Claude](https://claude.ai/new?q=Read+https%3A%2F%2Fplatform.claude.com%2Fdocs%2Fen%2Fapi%2Fhttp%2Fbeta%2Forganization%2Fplugin_marketplaces%2Fupdate+so+that+I+can+ask+you+questions+about+it&surface=chat)Share pageLink copied

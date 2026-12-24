@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,39 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
-[Article Sep 2, 2026
+[Article Sep 10, 2026
+
+### T. Rowe Price brings more of Claude to its investment process
+
+T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
+
+Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Article Sep 8, 2026
+
+### Reducing cost and improving performance with Claude Platform
+
+Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
+
+Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)[Article Sep 2, 2026
+
+### Building commerce agents with Claude
+
+Retailers running shopping agents on Claude have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase.
+
+Claude Platform](https://claude.com/resources/articles/claude-for-commerce-agents)[Article Sep 2, 2026
 
 ### A guide to the anatomy of effective commerce agents
 
@@ -114,19 +132,6 @@ Anthropic and Bain & Company are partnering to help enterprises deploy AI, build
 
 Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.
 
-Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)[Article Aug 21, 2026
-
-### The AI-native SDLC playbook
-
-How to transform your software development lifecycle with AI—stage by stage.
-‍
-
-Claude Enterprise 2 more: Claude Code and Claude TagClaude CodeClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Article Aug 21, 2026
-
-### Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders](https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders)[Article Aug 20, 2026
-
-### Build production agents with computer use, the Skills API, and the Files API
-
-Claude Platform](https://claude.com/resources/articles/computer-use-skills-api-files-api)
+Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)
 
 [View more](https://claude.com/resources/articles?page=13)[View previous](https://claude.com/resources/articles?page=11)

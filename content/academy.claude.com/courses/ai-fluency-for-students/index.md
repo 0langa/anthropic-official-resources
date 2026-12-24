@@ -8,7 +8,7 @@ Free course5 lessons · 3 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-students)
 
-[![](https://academy.claude.com/assets/v1/hero-nv46zwu4.png)Lesson 1 · Welcome to AI Fluency for students3 min](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)
+[![](https://academy.claude.com/assets/v1/hero-e8vwynhz.png)Lesson 1 · Welcome to AI Fluency for students3 min](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)
 
 ## What you’ll be able to do
 
@@ -22,15 +22,15 @@ Go in order, or jump to the one you need.
 
 ### Introduction and AI Fluency Framework
 
-[![](https://academy.claude.com/assets/v1/welcome-to-ai-fluency-for-students-j16jkkjg.png)Welcome to AI Fluency for studentsLesson 1 · Read and watch · 3 minStart](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)[![](https://academy.claude.com/assets/v1/ai-fluency-framework-fx1thdfn.png)AI Fluency FrameworkLesson 2 · Read and watch · 43 min](https://academy.claude.com/courses/ai-fluency-for-students/ai-fluency-framework)
+[![](https://academy.claude.com/assets/v1/file-document-tasks-egcoldzz.png)Welcome to AI Fluency for studentsLesson 1 · Read and watch · 3 minStart](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)[![](https://academy.claude.com/assets/v1/ai-fluency-framework-d0rrzlbc.png)AI Fluency FrameworkLesson 2 · Read and watch · 43 min](https://academy.claude.com/courses/ai-fluency-for-students/ai-fluency-framework)
 
 ### AI Fluency Framework applications for students
 
-[![](https://academy.claude.com/assets/v1/ai-as-a-learning-partner-k7a4zzb0.png)AI as a learning partnerLesson 3 · Read and watch · 42 min](https://academy.claude.com/courses/ai-fluency-for-students/ai-as-a-learning-partner)[![](https://academy.claude.com/assets/v1/ai-in-career-planning-nrxzua7f.png)AI in career planningLesson 4 · Read and watch · 42 min](https://academy.claude.com/courses/ai-fluency-for-students/ai-in-career-planning)
+[![](https://academy.claude.com/assets/v1/ai-as-a-learning-partner-byj0bjlr.png)AI as a learning partnerLesson 3 · Read and watch · 42 min](https://academy.claude.com/courses/ai-fluency-for-students/ai-as-a-learning-partner)[![](https://academy.claude.com/assets/v1/next-steps-jh99n0qg.png)AI in career planningLesson 4 · Read and watch · 42 min](https://academy.claude.com/courses/ai-fluency-for-students/ai-in-career-planning)
 
 ### Conclusion & badge
 
-[![](https://academy.claude.com/assets/v1/being-the-human-in-the-loop-jz5iq5x2.png)Being the human in the loopLesson 5 · Read and watch · 39 min](https://academy.claude.com/courses/ai-fluency-for-students/being-the-human-in-the-loop)[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-students/certificate-of-completion)
+[![](https://academy.claude.com/assets/v1/human-in-the-loop-kqu1q6qi.png)Being the human in the loopLesson 5 · Read and watch · 39 min](https://academy.claude.com/courses/ai-fluency-for-students/being-the-human-in-the-loop)[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 6 min](https://academy.claude.com/courses/ai-fluency-for-students/certificate-of-completion)
 
 ## About this course
 

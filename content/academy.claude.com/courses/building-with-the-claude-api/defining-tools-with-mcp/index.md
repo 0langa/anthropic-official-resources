@@ -1,5 +1,13 @@
 Lesson 50 of 67 · Building with the Claude APIDefining tools with MCP
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining tools with MCP
 
 Lesson 5010 min

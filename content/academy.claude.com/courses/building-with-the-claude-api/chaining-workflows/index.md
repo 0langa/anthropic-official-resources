@@ -1,5 +1,13 @@
 Lesson 63 of 67 · Building with the Claude APIChaining workflows
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Chaining workflows
 
 Lesson 633 min

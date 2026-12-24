@@ -1,5 +1,13 @@
 Lesson 42 of 67 · Building with the Claude APICitations
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Citations
 
 Lesson 427 min
@@ -12,7 +20,9 @@ Embedded media: https://www.youtube-nocookie.com/embed/0sIKuQAo6hA?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=0sIKuQAo6hA)
 
-Download `earth.zip` from the Downloads section at the end of this lesson, unzip it, and put `earth.pdf` in the same folder as your code. The PDF is an excerpt from the Wikipedia article [Earth(opens in new tab)](https://en.wikipedia.org/wiki/Earth), by Wikipedia contributors, shared under [CC BY-SA 4.0(opens in new tab)](https://creativecommons.org/licenses/by-sa/4.0/).
+Download `notebooks.zip` and `earth.zip` from the Downloads section at the end of this lesson, and unzip them. Put `002_citations_complete.ipynb` and `earth.pdf` in the same folder as your `.env` file. The PDF is an excerpt from the Wikipedia article [Earth(opens in new tab)](https://en.wikipedia.org/wiki/Earth), by Wikipedia contributors, shared under [CC BY-SA 4.0(opens in new tab)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 When Claude answers questions based on documents you provide, users might assume it's just drawing from its training data. But what if Claude could show exactly where it found specific information? That's where citations come in - a powerful feature that lets Claude reference specific parts of your source documents and show users exactly where each piece of information comes from.
 
@@ -105,6 +115,13 @@ By implementing citations, you transform Claude from a "black box" that provides
 
 ## Downloads
 
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 002\_citations\_complete.ipynb, the completed notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 - 
 
   ### Sample PDF (earth.zip)

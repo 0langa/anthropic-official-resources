@@ -10,6 +10,31 @@ The full spectrum of working with Anthropic models using the Claude API: prompti
 
 67 lessons · 8 quizzesBuilding with the Claude API
 
+
+
+## This course is retiring soon.
+
+If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+### What replaces it
+
+- [Claude Platform 101
+
+  ·13 lessons·1 quiz·1.5 hr
+
+  Start here](https://academy.claude.com/courses/claude-platform-101)
+- [Tool use with the Messages API
+
+  ·9 lessons·1 quiz·1.5 hr](https://academy.claude.com/courses/tool-use-with-the-messages-api)
+- [Introduction to evals
+
+  ·4 lessons·1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
+- [Give Claude the right context
+
+  ·11 lessons·1 quiz·2 hr](https://academy.claude.com/courses/give-claude-the-right-context)
+
+Looking for a specific topic?
+
 What you’ll learnBy the end of this course, you’ll be able to
 
 - Set up and authenticate with the Anthropic API, including API key management and request configuration

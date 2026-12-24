@@ -62,13 +62,7 @@ Advanced filters
 
 Showing 11 of 84 resources
 
-[Webinar Upcoming | Multiple dates
-
-### Building your first workflow with Cowork
-
-Join Anthropic's Customer Success Team for a step-by-step guide to launching your first workflow with Cowork. Ideal for brand…
-
-Claude Cowork](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Webinar Upcoming | Multiple dates
+[Webinar On demand
 
 ### Virtual Claude Workshop
 
@@ -86,7 +80,13 @@ Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)[Article Dec
 
 Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
 
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Article Dec 16, 2026
+Claude apps](https://claude.com/resources/articles/talk-instead-of-type)[Webinar On demand
+
+### Building your first workflow with Cowork
+
+Join Anthropic's Customer Success Team for a step-by-step guide to launching your first workflow with Cowork. Ideal for brand…
+
+Claude Cowork](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Article Dec 16, 2026
 
 ### Advancing Claude for Microsoft 365
 

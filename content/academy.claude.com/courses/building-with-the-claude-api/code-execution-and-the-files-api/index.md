@@ -1,5 +1,13 @@
 Lesson 46 of 67 · Building with the Claude APICode execution and the Files API
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Code execution and the Files API
 
 Lesson 4610 min
@@ -12,7 +20,9 @@ Embedded media: https://www.youtube-nocookie.com/embed/5gJJLsgr\_ok?enablejsapi=
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=5gJJLsgr_ok)
 
-Download `streaming.zip` from the Downloads section at the end of this lesson, unzip it, and put `streaming.csv` in the same folder as your code. The notebooks for this course aren't available here.
+Download `notebooks.zip` and `streaming.zip` from the Downloads section at the end of this lesson, and unzip them. Put `005_code_execution.ipynb` and `streaming.csv` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 The Anthropic API offers two powerful features that work exceptionally well together: the Files API and Code Execution. While they might seem separate at first, combining them opens up some really interesting possibilities for delegating complex tasks to Claude.
 
@@ -147,6 +157,13 @@ The key is that you can delegate complex, computational tasks to Claude while ma
 
 ## Downloads
 
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 005\_code\_execution.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 - 
 
   ### Sample data (streaming.zip)

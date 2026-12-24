@@ -22,9 +22,9 @@ Related articles
 
 - Science
 
-  Nov 17, 2026
+  Dec 22, 2026
 
-  [Claude solves two open problems in the physics of black holes](https://www.anthropic.com/research/claude-black-hole-physics)
+  [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
 
 [View more](https://www.anthropic.com/search?topic=discovery)
 

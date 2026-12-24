@@ -62,9 +62,45 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 134 resources
+Showing 12 of 138 resources
 
 [Webinar On demand
+
+### Building with MCP and Claude Code: Sentry's 0 to 1 Story
+
+Discover how leading organizations are transforming their workflows with Model Context Protocol (MCP) and Claude Code. Join…
+
+MCP 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/building-with-mcp-and-claude-code-sentrys-0-to-1-story)[Webinar On demand
+
+### Building with Claude in Europe: Agent Fundamentals
+
+Join Anthropic and Mesh-AI for a technical deep-dive into building production-ready AI agents with Claude. Learn the…
+
+Claude Platform](https://claude.com/resources/webinars/building-with-claude-in-europe-agent-fundamentals)[Webinar On demand
+
+### Scaling AI Agent Development at Netflix: Production Insights with Claude Sonnet 4.5
+
+Join Netflix engineering leaders and Anthropic's Applied AI team for an exclusive deep dive into how Netflix scales AI-powered…
+
+Claude Platform](https://claude.com/resources/webinars/scaling-ai-agent-development-at-netflix)[Webinar On demand
+
+### Agent Skills: Transform Claude from Assistant to Specialized Agent
+
+Learn how to turn Claude from a conversational assistant into a specialized agent that executes complex, repeatable workflows…
+
+Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/webinars/agent-skills-transform-claude-from-assistant-to-specialized-agent)[Webinar On demand
+
+### Transform Legacy Systems into Strategic Assets: Code Modernization with AI
+
+Join Anthropic and Deloitte for a webinar on how leading enterprises are using agentic AI to accelerate modernization…
+
+Claude Code](https://claude.com/resources/webinars/deloitte-code-modernization)[Webinar On demand
+
+### Advancing Claude for Financial Services
+
+Join us for an exclusive look at how leading financial services institutions are transforming their operations with Claude. See…
+
+Claude apps](https://claude.com/resources/webinars/claude-for-financial-services)[Webinar On demand
 
 ### Claude for Life Sciences: Accelerating Discovery from Hypothesis to Breakthrough
 
@@ -100,43 +136,7 @@ MCP 1 more: Claude PlatformClaude Platform](https://claude.com/resources/webinar
 
 Join Anthropic's technical leaders and our internal finance team for an exclusive deep dive into how Claude Code transforms…
 
-Claude Code](https://claude.com/resources/webinars/claude-code-financial-services)[Webinar On demand
-
-### How Anthropic and Asana transform work at scale with AI agents
-
-Discover how to transform work with Claude-powered AI agents at scale. Tony Chang, AI Studio Product Lead at Asana, will share…
-
-Claude Platform](https://claude.com/resources/webinars/how-anthropic-and-asana-transform-work-at-scale-with-ai-agents)[Webinar On demand
-
-### Mastering Async Agents: Production Insights from Cognition Labs
-
-Join Cognition and Anthropic for an exclusive technical deep dive into async agents. Learn how Cognition, the makers of the AI…
-
-Claude Platform](https://claude.com/resources/webinars/mastering-async-agents-cognition-labs)[Webinar On demand
-
-### Building the future of AI coding with MCP in VS Code and Claude
-
-Discover how VS Code's full MCP implementation unlocks powerful AI coding workflows with Claude. This technical deep dive covers…
-
-MCP](https://claude.com/resources/webinars/future-of-ai-coding-mcp-vs-code)[Webinar On demand
-
-### Scaling development with remote agents: Best practices and deep dive with Augment Code
-
-Join Augment Code and Anthropic for an exclusive technical deep dive into how remote agents are transforming software…
-
-Claude Platform](https://claude.com/resources/webinars/scaling-development-with-remote-agents-augment-code)[Webinar On demand
-
-### How Cursor is pioneering new coding frontiers with Claude Opus 4
-
-Hear how Cursor is transforming software development with their AI code editor powered by frontier models like Claude Opus 4.…
-
-Claude Platform](https://claude.com/resources/webinars/how-cursor-pioneering-coding-frontiers-claude-opus-4)[Webinar On demand
-
-### Transforming the world's largest sovereign wealth fund with Agentic AI: NBIM’s journey with Anthropic and AWS
-
-Discover how Norges Bank Investment Management (NBIM), manager of the world's largest sovereign wealth fund valued at ~$1.8…
-
-Claude Platform](https://claude.com/resources/webinars/nbim-ai-journey)
+Claude Code](https://claude.com/resources/webinars/claude-code-financial-services)
 
 [View more](https://claude.com/resources/webinars?page=11)[View previous](https://claude.com/resources/webinars?page=9)
 

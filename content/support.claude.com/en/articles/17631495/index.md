@@ -70,13 +70,13 @@ The **Tasks** tab is a to-do list you share with Claude Duet. Your active tasks,
 
 ## Manage Claude Duet on a Team plan
 
-Claude Duet turns on for Team plans in supported countries on December 17, 2026. Until then, owners can turn it on early or keep it off.
+Claude Duet is on by default for most Team plans in supported countries. Some organizations, such as those that turned off network egress or turned on trusted devices, aren't turned on automatically. Owners can change this at any time:
 
 1. Go to **Organization settings > Products > Claude Duet**.
 
-2. Select "Enable now" to turn on Claude Duet right away, or "Keep disabled" to keep it off after December 17.
+2. Turn **Enable for your organization** on or off.
 
-If an owner doesn't make a selection, Claude Duet turns on for your organization on December 17. Some organizations, such as those that turned off network egress or turned on trusted devices, aren't turned on automatically. Owners can change this in settings at any time. They can also choose whether Claude Duet can work with each user's own chats, projects, Claude Code sessions, and Cowork tasks.
+Owners can also choose whether Claude Duet can work with each user's own chats, projects, Claude Code sessions, and Cowork tasks.
 
 ---
 
@@ -126,11 +126,33 @@ To choose what it can read and act on, go to **Change Claude's access**:
 
 ---
 
+## Edit a page by voice (beta)
+
+On a Claude Duet call, you can change the artifact you have open by saying the change, like "Make the title red." This works with web pages, decks, designs, docs, Whiteboards, and Motion films.
+
+Edit by voice is available on Pro, Max, Ultra, and Team plans. You can use it on the web, in Claude Desktop, and in the latest versions of Claude Duet for Mac, iPhone, iPad, and Android. It isn't available to HIPAA-enabled organizations, or to organizations with K-12 terms or customer-managed encryption keys (CMEK).
+
+Changes save automatically. If you've shared the artifact, people with access can see them right away.
+
+You can usually take a change back by saying "undo" or selecting "Undo" on the card, until you close the tab or leave the page. After that, ask Claude to restore the earlier version. Whiteboards and Motion films don't keep earlier versions, so you can't take back a change to one after you leave it.
+
+Keep these in mind:
+
+- Anyone near your microphone can ask for a change or confirm a delete.
+
+- To stop a change that's running, say "stop" or press "Stop." If you only mute, hang up, or close the page, it still saves.
+
+- When someone starts talking, the open page and what they say are sent to Claude. In a browser, a copy of what you ask is also kept in that tab for up to a day. What's said on a call, including by people nearby, can be saved in your Claude Duet chat, so let them know before you start.
+
+- Voice edits count toward your plan's usage limits.
+
+---
+
 ## Limitations
 
 Keep these limits in mind:
 
-- On Pro plans and Team Standard seats, you can't choose a model. Claude Duet runs on Claude Opus 5.5 and decides how much effort a job needs. On Max and Ultra plans and most Team Premium seats, you can switch to Claude Fable 5.2 or choose an effort level in **Settings**. Fable and higher levels use your limits faster.
+- On Pro, Max, and Ultra plans, you can choose a model and an effort level in Settings. On Team and Enterprise plans, you can choose them if your organization's settings allow it. Your choice applies to chat and tasks you start. Briefs, check-ins, and scheduled tasks use Claude Duet's defaults. The models you see depend on your plan and your organization's settings. Claude Fable is available on Max and Ultra plans and most Team Premium seats. Fable and higher effort levels use your limits faster.
 
 - It checks your accounts at set intervals, so it might not see something urgent right away.
 
@@ -163,8 +185,6 @@ Claude Duet can also make mistakes, such as misreading a thread or misjudging wh
 - To use less, turn off the morning brief or check-ins, ask Claude Duet to stop a routine you no longer need, or pause all proactive background work in settings. You can turn it back on at any time.
 
 - Learn more about **[usage limits](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work#h_673be3815f)**.
-
-**Limit resets.** If we added limit resets to your account during the research preview, you can use them in **[Settings > Usage](https://claude.ai/settings/usage)** on the web or in Claude Desktop. Each one refills both your five-hour session and weekly limits. Unused limit resets expire on December 15, 2026. Learn more about **[limit resets](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset)**.
 
 ---
 

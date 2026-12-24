@@ -1,5 +1,13 @@
 Lesson 26 of 67 · Building with the Claude APIMulti-turn conversations with tools
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Multi-turn conversations with tools
 
 Lesson 2610 min
@@ -11,6 +19,10 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fbuilding
 Embedded media: https://www.youtube-nocookie.com/embed/rnEPe8VKvgg?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=rnEPe8VKvgg)
+
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_tools_007.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 When building applications with multiple tools, you need to handle scenarios where Claude might need to call several tools in sequence to answer a single user question. For example, if a user asks "What day is 103 days from today?", Claude needs to first get the current date, then add 103 days to it.
 
@@ -137,5 +149,15 @@ These refactoring steps prepare your code for robust tool handling:
 - **Text extraction utility** - Easy way to get readable text from complex messages
 
 With these foundations in place, you're ready to implement the conversation loop that handles multiple tool calls automatically, creating a seamless experience where Claude can use as many tools as needed to answer user questions.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_tools\_007.ipynb, the completed notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

@@ -1,5 +1,13 @@
 Lesson 36 of 67 · Building with the Claude APIImplementing the RAG flow
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Implementing the RAG flow
 
 Lesson 3615 min
@@ -12,7 +20,11 @@ Embedded media: https://www.youtube-nocookie.com/embed/ubaZc7TCg4o?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=ubaZc7TCg4o)
 
-Download `report.zip` from the Downloads section at the end of this lesson, unzip it, and put `report.md` in the same folder as your code. The notebooks for this course aren't available here.
+Download `notebooks.zip` and `report.zip` from the Downloads section at the end of this lesson, and unzip them. Put `003_vectordb.ipynb` and `report.md` in the same folder as your `.env` file.
+
+The notebook needs the VoyageAI library and API key from the Text embeddings lesson. Your search results can differ from the ones shown here, because the notebook uses a newer embedding model.
+
+Use Python 3.14 or earlier for this notebook, because the VoyageAI library doesn't support Python 3.15 yet.
 
 Now that we understand the RAG flow conceptually, let's implement it step by step. We'll walk through a complete example that demonstrates how to chunk text, generate embeddings, store them in a vector database, and perform similarity searches.
 
@@ -123,6 +135,13 @@ The key takeaway is that RAG is fundamentally about converting text to numbers (
 
 ## Downloads
 
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 003\_vectordb.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 - 
 
   ### Sample report (report.zip)

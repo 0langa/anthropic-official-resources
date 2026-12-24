@@ -36,7 +36,7 @@ We’ve designed these new safeguards specifically to defend against three conce
 
 Access grants apply to Claude Mythos, Claude Opus, Claude Sonnet, and Claude Haiku class for select models today, and to select future models as they launch.
 
-Claude Fable models aren't part of LSVP and keep their full biology safeguards. On Sonnet 5.5, LSVP relaxes biology safeguards only through the High-risk Use add-on.
+Claude Fable models aren't part of LSVP and keep their full biology safeguards. LSVP includes Claude Opus 5.6 and Claude Sonnet 5.6. On Sonnet 5.5, LSVP relaxes biology safeguards only through the High-risk Use add-on.
 
 ### Seats
 
@@ -98,7 +98,7 @@ To apply to the Life Sciences Verification Program:
 
 4. **Your organization's admin applies.** Only an Admin, Owner, or Primary Owner for your organization can submit. The application takes about 15 minutes, starting with a business verification step.
 
-5. **We review.** Decisions typically come within about three business days. We may email your admin for more details first.
+5. **We review.** Reviews can take a couple of weeks or longer. We may email your admin for more details first.
 
 6. **You set up access.** When your application is approved, your account team will let you know and send you a guide to get started for your plan. We provision the grant to your organization automatically.
 

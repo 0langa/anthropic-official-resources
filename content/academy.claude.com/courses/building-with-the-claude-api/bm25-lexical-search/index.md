@@ -1,5 +1,13 @@
 Lesson 37 of 67 · Building with the Claude APIBM25 lexical search
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # BM25 lexical search
 
 Lesson 375 min
@@ -12,7 +20,7 @@ Embedded media: https://www.youtube-nocookie.com/embed/nocfdTFbmXM?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=nocfdTFbmXM)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` and `report.zip` from the Downloads section at the end of this lesson, and unzip them. Put `004_bm25.ipynb` and `report.md` in the same folder as your `.env` file. As you follow this lesson, fill in the notebook's last three cells.
 
 When building RAG pipelines, you'll quickly discover that semantic search alone doesn't always return the best results. Sometimes you need exact term matches that semantic search might miss. The solution is to combine semantic search with lexical search using a technique called BM25.
 
@@ -93,5 +101,22 @@ BM25 excels at finding exact matches because it:
 The key insight is that both search methods have complementary strengths. Semantic search understands context and meaning, while lexical search ensures you don't miss exact term matches. By combining them, you create a more robust search system that handles both conceptual queries and specific lookups effectively.
 
 In the next step, you'll learn how to merge results from both search systems to create a unified hybrid search experience.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 004\_bm25.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
+- 
+
+  ### Sample report (report.zip)
+
+  Contains report.md, the fictional report this section searches.
+
+  [Download](https://academy.claude.com/assets/v1/report-k0tv13nc.zip)
 
 Was this helpful?

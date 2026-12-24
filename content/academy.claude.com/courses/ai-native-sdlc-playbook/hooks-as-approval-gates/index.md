@@ -10,7 +10,7 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-nativ
 
 The build phase used hooks as guardrails, allowing or blocking actions with no human involved (**Stage 3: Build**). A hook can also ask, pausing the action until the person running the session confirms it. When the approver is someone else, such as a release manager, the hook looks for their recorded approval and blocks until it exists.
 
-The play sits in **Stage 5: Deploy** because the release gate is the clearest case, but hooks are not deploy-specific: they run wherever Claude acts. For example, hooks can block edits to migrations and infra without a change ticket during **Stage 3: Build**, and stop the agent editing test files during a fix task in **Stage 4: Test**.
+The play sits in **Stage 5: Deploy** because the release gate is the clearest case, but hooks are not deploy-specific: they run wherever Claude acts. For example, hooks can block edits to migrations and infra without a change ticket during **Stage 3: Build**, and block edits to test files during a fix task in **Stage 4: Test**. A hook on Claude's edit tools doesn't see [changes made with shell commands(opens in new tab)](https://code.claude.com/docs/en/hooks-guide), so a reviewer still needs to check the diff.
 
 ## Getting started[](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates)
 
@@ -236,7 +236,7 @@ json
 - An engineer can still type a command at the `!` prompt and run it outside the sandbox, with the same access they have in any terminal outside Claude Code.
 - The [sandboxing docs(opens in new tab)](https://code.claude.com/docs/en/sandbox-admin-config) list the keys that an engineer's own settings could turn on to weaken the sandbox, such as `sandbox.network.allowAllUnixSockets`. The sample sets each of them to `false`, so an engineer's own settings can't turn any of them on.
 - An engineer's own settings can still loosen the sandbox in ways the sample doesn't lock. For example, `sandbox.excludedCommands` runs commands outside the sandbox, and `sandbox.filesystem.allowWrite` lets sandboxed commands write to more paths.
-- `credentials` covers credential files the deny rules don't name. The sample's deny rules name only `.env` files and `./secrets`, and by default a sandboxed command can read most of the machine, `~/.ssh` and `~/.aws/credentials` included. This block denies those reads and strips the listed secrets from the environment of sandboxed commands.
+- `credentials` covers credential files the deny rules don't name. The sample's deny rules name only `.env` files and `./secrets`, and by default a sandboxed command can read most of the machine. Claude Code 2.1.341 and later [hide SSH keys and AWS credentials by default(opens in new tab)](https://code.claude.com/docs/en/sandbox-reference), but older versions and some Claude Desktop sessions don't. This block denies reads of `~/.ssh` and `~/.aws/credentials` without relying on that default, and strips the listed secrets from the environment of sandboxed commands.
 - `allowManagedReadPathsOnly` stops an `allowRead` entry in an engineer's own settings from reopening the denied paths.
 
 **Hooks:**

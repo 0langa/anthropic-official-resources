@@ -8,6 +8,10 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 How banks, investors, and advisors work with Claude.
 
+[Webinar Dec 9, 2026
+
+### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)
+
 [Article Nov 9, 2026
 
 ### JPMorganChase expands Claude Code to more employees across the firm
@@ -30,33 +34,27 @@ Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)
 
-[Webinar On demand
+[Article Dec 18, 2026
 
-### Inside Claude for Financial Advisors
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
-Most advisors spend more of their week getting ready for client meetings and following up on them than sitting with clients. One…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
 
 [Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)
 
-[Article Nov 9, 2026
-
-### JPMorganChase expands Claude Code to more employees across the firm
-
-Claude Code](https://claude.com/resources/articles/jpmorganchase-expands-claude-code)
-
-Featured resource 1 of 5: JPMorganChase expands Claude Code to more employees across the firm
+Featured resource 1 of 5: Building Long-Running Agents for Finance with Rogo and Claude
 
 Advanced filters
 
-Showing 11 of 22 resources
+Showing 11 of 23 resources
 
-[Webinar Dec 9, 2026
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)[Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Article Nov 9, 2026
 
@@ -111,14 +109,6 @@ Claude Cowork
 
 ### Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail
 
-Hebbia builds research and diligence software for financial professionals, and tests every new model against finance evals tied to expert outcomes. In testing, Claude Fable 5 posted the biggest accuracy gain its research team has recorded, and tracked complex queries that prior models kept dropping.](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail)[Webinar On demand
-
-### Claude for Financial Services: Putting agents to work
-
-A practitioner’s session on Claude capabilities specifically for financial services. We’ll show Claude taking on the analyst-…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/74ae0fc7-f591-442f-8fe1-244f409c1fb5)
+Hebbia builds research and diligence software for financial professionals, and tests every new model against finance evals tied to expert outcomes. In testing, Claude Fable 5 posted the biggest accuracy gain its research team has recorded, and tracked complex queries that prior models kept dropping.](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail)
 
 [View more](https://claude.com/resources/financial-services?page=2)

@@ -8,7 +8,7 @@ Free course4 lessons · 1.5 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-educators)
 
-[![](https://academy.claude.com/assets/v1/hero-n7g30hrj.png)Lesson 1 · Introduction to AI Fluency for Educators17 min](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
+[![](https://academy.claude.com/assets/v1/hero-guvqlugg.png)Lesson 1 · Introduction to AI Fluency for Educators17 min](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
 
 ## What you’ll be able to do
 
@@ -22,15 +22,15 @@ Go in order, or jump to the one you need.
 
 ### Introduction and AI Fluency Framework
 
-[![](https://academy.claude.com/assets/v1/introduction-to-ai-fluency-for-educators-ipdy4cav.png)Introduction to AI Fluency for EducatorsLesson 1 · Read and watch · 17 minStart](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[![](https://academy.claude.com/assets/v1/ai-fluency-framework-review-j9miqj3k.png)AI Fluency Framework reviewLesson 2 · Read and watch · 10 min](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review)
+[![](https://academy.claude.com/assets/v1/introduction-to-ai-fluency-for-educators-hhk4hm7r.png)Introduction to AI Fluency for EducatorsLesson 1 · Read and watch · 17 minStart](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[![](https://academy.claude.com/assets/v1/the-4d-framework-nonp6wpy.png)AI Fluency Framework reviewLesson 2 · Read and watch · 10 min](https://academy.claude.com/courses/ai-fluency-for-educators/ai-fluency-framework-review)
 
 ### AI Fluency applications for educators
 
-[![](https://academy.claude.com/assets/v1/applying-ai-fluency-to-course-design-and-learning-outcomes-iwcfdss5.png)Applying AI Fluency to course design and learning outcomesLesson 3 · Read and watch · 22 min](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)[![](https://academy.claude.com/assets/v1/applying-ai-fluency-to-learning-materials-and-assignments-ln3s690j.png)Applying AI Fluency to learning materials and assignmentsLesson 4 · Read and watch · 24 min](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
+[![](https://academy.claude.com/assets/v1/applying-ai-fluency-to-course-design-and-learning-outcomes-byqlm361.png)Applying AI Fluency to course design and learning outcomesLesson 3 · Read and watch · 22 min](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes)[![](https://academy.claude.com/assets/v1/applying-ai-fluency-to-learning-materials-and-assignments-htzpskel.png)Applying AI Fluency to learning materials and assignmentsLesson 4 · Read and watch · 24 min](https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 5 min](https://academy.claude.com/courses/ai-fluency-for-educators/certificate-of-completion)
+[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 5 min](https://academy.claude.com/courses/ai-fluency-for-educators/certificate-of-completion)
 
 ## About this course
 

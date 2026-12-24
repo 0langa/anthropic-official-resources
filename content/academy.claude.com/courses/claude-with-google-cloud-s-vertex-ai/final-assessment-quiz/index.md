@@ -1,5 +1,13 @@
 Quiz 9 of 9 · Claude on Google CloudFinal assessment quiz
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Final assessment quiz
 
 Quiz 920 min

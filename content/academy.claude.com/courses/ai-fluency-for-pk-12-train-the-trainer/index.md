@@ -8,7 +8,7 @@ Free course4 lessons · 45 minNo completion badge
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-pk-12-train-the-trainer)
 
-[![](https://academy.claude.com/assets/v1/hero-muu1a6z5.png)Lesson 1 · Introduction: From learner to trainer2 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
+[![](https://academy.claude.com/assets/v1/hero-cndb6xpy.png)Lesson 1 · Introduction: From learner to trainer2 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
 
 ## What you’ll be able to do
 
@@ -22,11 +22,11 @@ Go in order, or jump to the one you need.
 
 ### Welcome
 
-[![](https://academy.claude.com/assets/v1/introduction-from-learner-to-trainer-icmk8ywe.png)Introduction: From learner to trainerLesson 1 · Read · 2 minStart](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
+[![](https://academy.claude.com/assets/v1/introduction-from-learner-to-trainer-dv352j79.png)Introduction: From learner to trainerLesson 1 · Read · 2 minStart](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
 
 ### pK-12 Train the Trainer Kit
 
-[![](https://academy.claude.com/assets/v1/how-to-use-the-kit-gyl2pze7.png)How to use the kitLesson 2 · Read · 1 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/how-to-use-the-kit)[![](https://academy.claude.com/assets/v1/deck-and-facilitator-guide-lg2gur1a.png)Deck and facilitator guideLesson 3 · Read · 30 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/deck-and-facilitator-guide)[![](https://academy.claude.com/assets/v1/learner-workbook-ieefd98i.png)Learner workbookLesson 4 · Practice · 15 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/learner-workbook)
+[![](https://academy.claude.com/assets/v1/how-to-use-the-kit-kx55ceta.png)How to use the kitLesson 2 · Read · 1 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/how-to-use-the-kit)[![](https://academy.claude.com/assets/v1/push-visualization-xd2y6tzv.png)Deck and facilitator guideLesson 3 · Read · 30 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/deck-and-facilitator-guide)[![](https://academy.claude.com/assets/v1/t10-fymsvjki.png)Learner workbookLesson 4 · Practice · 15 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/learner-workbook)
 
 ## About this course
 

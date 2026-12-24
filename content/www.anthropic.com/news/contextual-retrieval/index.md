@@ -213,4 +213,4 @@ See [Appendix II](https://assets.anthropic.com/m/1632cded0a125333/original/Conte
 
 ## Acknowledgments
 
-Research and writing by Daniel Ford. Thanks to Orowa Sikder, Gautam Mittal, and Kenneth Lien for critical feedback, Samuel Flamini for implementing the cookbooks, Lauren Polansky for project coordination and Alex Albert, Susan Payne, Stuart Ritchie, and Brad Abrams for shaping this blog post.
+Research and writing by Daniel Ford. Thanks to Orowa Sikder, Gautam Mittal, and Kenneth for critical feedback, Samuel Flamini for implementing the cookbooks, Lauren Polansky for project coordination and Alex Albert, Susan Payne, Stuart Ritchie, and Brad Abrams for shaping this blog post.

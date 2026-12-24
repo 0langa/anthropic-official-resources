@@ -1,5 +1,13 @@
 Lesson 40 of 67 · Building with the Claude APIImage support
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Image support
 
 Lesson 4010 min
@@ -12,7 +20,11 @@ Embedded media: https://www.youtube-nocookie.com/embed/YKjCxFVbm3A?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=YKjCxFVbm3A)
 
-Download `images.zip` from the Downloads section at the end of this lesson, unzip it, and put the `images` folder in the same folder as your code. The notebooks for this course aren't available here.
+Download `notebooks.zip` and `images.zip` from the Downloads section at the end of this lesson, and unzip them. Put `002_images.ipynb` and the `images` folder in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+To try this lesson's Python code, paste it into the notebook's last cell. Then replace `image.png` with the path to a sample image, such as `images/prop7.png`.
 
 Claude's vision capabilities let you include images in your messages and ask Claude to analyze them in countless ways. You can ask Claude to describe what's in an image, compare multiple images, count objects, or perform complex visual analysis tasks.
 
@@ -39,6 +51,8 @@ import base64
 with open("image.png", "rb") as f:
     image_bytes = base64.standard_b64encode(f.read()).decode("utf-8")
 
+messages = []
+
 add_user_message(messages, [
     # Image Block
     {
@@ -55,6 +69,8 @@ add_user_message(messages, [
         "text": "What do you see in this image?"
     }
 ])
+
+chat(messages)
 ```
 
 ## Message Flow[](https://academy.claude.com/courses/building-with-the-claude-api/image-support)
@@ -150,6 +166,13 @@ Remember: the same prompting techniques that work for text apply to images. Inve
 
 ## Downloads
 
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 002\_images.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 - 
 
   ### Sample images (images.zip)

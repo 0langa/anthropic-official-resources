@@ -10,170 +10,7 @@ ProductAll
 
 RoleAll
 
-448 resources
-
-[## AI capabilities and limitations
-
-Build an accurate mental model of what large language models can and cannot do: next-token prediction, knowledge, working memory, steerability, and context limits.
-
-·Course·13 lessons · 1 quiz·3.5 hr](https://academy.claude.com/courses/ai-capabilities-and-limitations)
-
-[## AI Fluency for builders
-
-This course empowers builders to develop AI fluency — increasing impact and efficiency while staying true to what it means to own the full arc from problem to shipped solution.
-
-·Course·9 lessons · 1 quiz·3 hr](https://academy.claude.com/courses/ai-fluency-for-builders)
-
-[## AI Fluency for creative work
-
-This course empowers creative professionals to develop AI fluency, making intentional, analysis-driven decisions about AI use in their creative practice while protecting what makes their work theirs.
-
-·Course·8 lessons · 1 quiz·5 hr](https://academy.claude.com/courses/ai-fluency-for-creative-work)
-
-[## AI Fluency for educators
-
-Helps faculty, instructional designers, and education leaders apply the 4D AI Fluency framework to course design, learning materials, and teaching practice.
-
-·Course·4 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/ai-fluency-for-educators)
-
-[## AI Fluency for nonprofits
-
-Build practical AI collaboration skills for nonprofit work using the 4D Framework: Delegation, Description, Discernment, and Diligence. Covers research, writing, data analysis, and organization-wide AI adoption while staying true to your mission and values.
-
-·Course·9 lessons · 1 quiz·4 hr](https://academy.claude.com/courses/ai-fluency-for-nonprofits)
-
-[## AI Fluency for pK-12 Train the Trainer
-
-This course empowers pK–12 educators to lead AI fluency training for their colleagues — equipping them with a ready-to-run workshop kit grounded in the 4D Framework, while staying true to educators' mission and values.
-
-·Course·4 lessons·45 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer)
-
-[## AI Fluency for pK–12 educators
-
-Helps pK-12 educators build practical AI fluency through the 4D Framework, supporting student learning while staying true to their mission and values. Created in partnership with Teach For America.
-
-·Course·10 lessons · 1 quiz·3 hr](https://academy.claude.com/courses/ai-fluency-for-k-12-educators)
-
-[## AI Fluency for Scientists (beta)
-
-A structured program that teaches you how to approach your work in an AI-fluent way.
-
-·Course·40 lessons·3 hr](https://academy.claude.com/courses/ai-fluency-for-scientists)
-
-[## AI Fluency for small businesses
-
-Helps small business owners and staff build practical AI collaboration skills using the 4D Framework: Delegation, Description, Discernment, and Diligence. Applies the framework to everyday business tasks like research, customer data, and operations while staying true to your mission and values.
-
-·Course·8 lessons · 1 quiz·3.5 hr](https://academy.claude.com/courses/ai-fluency-for-small-businesses)
-
-[## AI Fluency for students
-
-Helps students build AI fluency skills for learning, career planning, and academic success through responsible AI collaboration. Applies the 4D framework (delegation, description, discernment, diligence) to student life.
-
-·Course·5 lessons · 1 quiz·3 hr](https://academy.claude.com/courses/ai-fluency-for-students)
-
-[## AI Fluency: Framework and foundations
-
-Learn to collaborate with AI effectively, efficiently, ethically, and safely using the 4D framework: Delegation, Description, Discernment, and Diligence.
-
-·Course·14 lessons · 1 quiz·4 hr](https://academy.claude.com/courses/ai-fluency-framework-foundations)
-
-[## Building effective human-agent teams (beta)
-
-Explore the benefits of moving from single-player to multiplayer AI and learn how to prepare your team for the shift.
-
-·Course·5 lessons · 1 quiz·45 min](https://academy.claude.com/courses/building-effective-human-agent-teams)
-
-[## Building with the Claude API
-
-The full spectrum of working with Anthropic models using the Claude API: prompting, tool use, RAG, agents, MCP, and production patterns.
-
-·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
-
-[## Claude 101
-
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
-
-·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
-
-[## Claude Code 101
-
-Use Claude Code on your codebase, so tasks that took an afternoon can fit in one session.
-
-·Course·12 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-code-101)
-
-[## Claude Code in action
-
-Run long, hands-off Claude Code sessions you can trust: steer, configure, automate, and verify
-
-·Course·9 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/claude-code-in-action)
-
-[## Claude on Google Cloud
-
-Working with Anthropic models through Google Cloud's Agent Platform: setup, prompting, tool use, RAG, agents, and production deployment patterns.
-
-·Course·66 lessons · 9 quizzes·8.5 hr](https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai)
-
-[## Claude Platform 101
-
-Build on the Claude Platform from your first API call, so Claude can become part of your product.
-
-·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
-
-[## Claude with Amazon Bedrock
-
-Integrating and deploying Claude through Amazon Bedrock: API implementation, tool use, RAG pipelines, agents, and production-ready applications on AWS.
-
-·Course·65 lessons · 8 quizzes·8 hr](https://academy.claude.com/courses/claude-with-amazon-bedrock)
-
-[## Deploying Claude Enterprise with confidence: The five decisions that shape your rollout
-
-Make the five decisions that shape how Claude works for your organization — Structure & Identity, Access, Governance, Spend, Visibility — and record them in the rollout plan you keep.
-
-·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence)
-
-[## Introduction to agent skills
-
-Teach Claude Code your standards once with skills, so it applies them consistently.
-
-·Course·6 lessons·1 hr](https://academy.claude.com/courses/introduction-to-agent-skills)
-
-[## Introduction to Claude Cowork
-
-Delegate multi-step work to Claude in Cowork: set up workspaces, give context, run task loops, and use plugins for research, documents, and browser tasks.
-
-·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-cowork)
-
-[## Introduction to Claude Tag
-
-Claude Tag brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
-
-·Course·11 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-tag)
-
-[## Introduction to evals
-
-Build a small eval on your own data to choose a Claude model and prompt from evidence.
-
-·Course·4 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
-
-Load more
-
-
-## All
-
-# All resources
-
-Every use case, tutorial, and course in Claude Academy, in one place.
-
-AllCoursesTutorialsUse casesWebinars
-
-
-
-ProductAll
-
-RoleAll
-
-448 resources
+437 resources
 
 [## AI capabilities and limitations
 
@@ -241,6 +78,12 @@ Learn to collaborate with AI effectively, efficiently, ethically, and safely usi
 
 ·Course·14 lessons · 1 quiz·4 hr](https://academy.claude.com/courses/ai-fluency-framework-foundations)
 
+[## Build an MCP server
+
+Build an MCP server that connects Claude to an API, so Claude can look up information and take actions for you. Then host your MCP server so other people can use it too.
+
+·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/build-an-mcp-server)
+
 [## Building effective human-agent teams (beta)
 
 Explore the benefits of moving from single-player to multiplayer AI and learn how to prepare your team for the shift.
@@ -255,9 +98,9 @@ The full spectrum of working with Anthropic models using the Claude API: prompti
 
 [## Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
 
-·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
+·Course·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101)
 
 [## Claude Code 101
 
@@ -295,6 +138,12 @@ Make the five decisions that shape how Claude works for your organization — St
 
 ·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence)
 
+[## Give Claude the right context
+
+Use the Messages API to put files, documents, and retrieved passages in front of Claude, see what they cost, and keep a long-running agent inside its context window.
+
+·Course·11 lessons · 1 quiz·2 hr](https://academy.claude.com/courses/give-claude-the-right-context)
+
 [## Introduction to agent skills
 
 Teach Claude Code your standards once with skills, so it applies them consistently.
@@ -306,18 +155,6 @@ Teach Claude Code your standards once with skills, so it applies them consistent
 Delegate multi-step work to Claude in Cowork: set up workspaces, give context, run task loops, and use plugins for research, documents, and browser tasks.
 
 ·Course·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-cowork)
-
-[## Introduction to Claude Tag
-
-Claude Tag brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
-
-·Course·11 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-tag)
-
-[## Introduction to evals
-
-Build a small eval on your own data to choose a Claude model and prompt from evidence.
-
-·Course·4 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
 
 Load more
 
@@ -336,7 +173,7 @@ ProductAll
 
 RoleAll
 
-30 courses
+32 courses
 
 [## AI capabilities and limitations
 
@@ -404,6 +241,12 @@ Learn to collaborate with AI effectively, efficiently, ethically, and safely usi
 
 ·14 lessons · 1 quiz·4 hr](https://academy.claude.com/courses/ai-fluency-framework-foundations)
 
+[## Build an MCP server
+
+Build an MCP server that connects Claude to an API, so Claude can look up information and take actions for you. Then host your MCP server so other people can use it too.
+
+·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/build-an-mcp-server)
+
 [## Building effective human-agent teams (beta)
 
 Explore the benefits of moving from single-player to multiplayer AI and learn how to prepare your team for the shift.
@@ -418,9 +261,9 @@ The full spectrum of working with Anthropic models using the Claude API: prompti
 
 [## Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
 
-·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
+·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101)
 
 [## Claude Code 101
 
@@ -458,6 +301,12 @@ Make the five decisions that shape how Claude works for your organization — St
 
 ·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence)
 
+[## Give Claude the right context
+
+Use the Messages API to put files, documents, and retrieved passages in front of Claude, see what they cost, and keep a long-running agent inside its context window.
+
+·11 lessons · 1 quiz·2 hr](https://academy.claude.com/courses/give-claude-the-right-context)
+
 [## Introduction to agent skills
 
 Teach Claude Code your standards once with skills, so it applies them consistently.
@@ -469,18 +318,6 @@ Teach Claude Code your standards once with skills, so it applies them consistent
 Delegate multi-step work to Claude in Cowork: set up workspaces, give context, run task loops, and use plugins for research, documents, and browser tasks.
 
 ·14 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-cowork)
-
-[## Introduction to Claude Tag
-
-Claude Tag brings Claude into your team's Slack workspace. Learn where to hand it work, how to steer and correct it, and the habits that help you and your team get more from it over time.
-
-·11 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/introduction-to-claude-tag)
-
-[## Introduction to evals
-
-Build a small eval on your own data to choose a Claude model and prompt from evidence.
-
-·4 lessons · 1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
 
 Load more
 
@@ -499,7 +336,7 @@ ProductAll
 
 RoleAll
 
-146 tutorials
+131 tutorials
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-blskv34c.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-bv9w6wt2.png)
 
@@ -508,6 +345,14 @@ RoleAll
 Explore how to build AI Fluency within your organization
 
 ·10 min](https://academy.claude.com/tutorials/a-discussion-guide-for-the-ai-fluency-index)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)
+
+## Add examples to a prompt
+
+Put a few examples in your prompt to show Claude the format and tone you want.
+
+·7 min](https://academy.claude.com/tutorials/add-examples-to-a-prompt)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-cu6wjiio.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-omuj02iu.png)
 
@@ -611,13 +456,13 @@ Claude Cowork brings Claude’s agentic capabilities to Claude.ai and the Claude
 
 ·20 min](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-ff445bf4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k3ytvg0u.png)
 
-## Claude Enterprise Administrator Guide
+## Claude Enterprise Owner Guide
 
-Walk through the four phases of a successful Claude Enterprise deployment: Technical Setup, Change Management & Launch, Enablement & Training, and Scaling Adoption. Includes Claude Code seat configuration and a complete resource directory.
+This guide shows Owners and administrators how to set up and launch Claude Enterprise in five steps.
 
-·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+·30 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-np12e57m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-90cwpf8h.png)
 
@@ -681,14 +526,6 @@ Create and share artifacts in Claude so your team can edit docs, trackers, and d
 
 ·3 min](https://academy.claude.com/tutorials/collaborate-on-artifacts-in-claude)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-bbsyvsy0.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-cyg3k7ot.png)
-
-## Collaborate with your team in Claude artifacts
-
-Build a doc, a deck, a design, a spreadsheet, a whiteboard, a dashboard, or an animation with Claude, then share it so your team can work on it too.
-
-·8 min](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts)
-
 Load more
 
 
@@ -706,7 +543,7 @@ ProductAll
 
 RoleAll
 
-155 use cases
+151 use cases
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-mtc5a1pi.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ha2dvss7.png)
 
@@ -728,7 +565,7 @@ Account health in green/yellow/red with this week's two moves.
 
 ## Adapt a standard textbook page to every reading level
 
-Claude Opus 5.5 reads a single source page in detail and returns a finished file for each audience that needs it. Here, one textbook spread becomes a slide deck and reading handouts at three levels.
+Claude Opus reads a single source page in detail and returns a finished file for each audience that needs it. Here, one textbook spread becomes a slide deck and reading handouts at three levels.
 
 ·Education·15 min](https://academy.claude.com/use-cases/adapt-a-standard-textbook-page-to-every-reading-level)
 
@@ -792,7 +629,7 @@ Claude builds a blank scatter right in the conversation — you place the points
 
 ## Audit a folder of visual assets against your guidelines
 
-Claude Opus 5.5 can read a large folder of image exports at high resolution to spot off-brand colors, outdated logos, and missing legal copy. Point Claude at your assets folder and your brand guidelines, and get back a categorized list of violations with a confidence rating on each one.
+The latest Claude Opus models can read a large folder of image exports at high resolution to spot off-brand colors, outdated logos, and missing legal copy. Point Claude at your assets folder and your brand guidelines, and get back a categorized list of violations with a confidence rating on each one.
 
 ·Marketing·15 min](https://academy.claude.com/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines)
 
@@ -917,21 +754,9 @@ ProductAll
 
 StatusAll
 
-117 webinars
+123 webinars
 
 [Upcoming
-
-## Scheduled tasks: hand Claude the work you repeat every week 
-
-See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
-
-CHEA
-
-·Dec 22·10:00 AM PT
-
-·Upcoming·Dec 22·10:00 AM PT
-
- (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Upcoming
 
 ## Best Practices for Government: Expanding Claude Across Your Department 
 
@@ -967,6 +792,52 @@ MCOALF
 
  (opens in new tab)](https://claude.com/resources/webinars/best-practices-government-cyber-defense)[Recording
 
+## Scheduled tasks: hand Claude the work you repeat every week 
+
+See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
+
+CHEA
+
+·Dec 22
+
+·Recording·Dec 22
+
+ (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Recording
+
+## Virtual Claude Workshop 
+
+Hands-on workshop showing Claude, Claude for Excel and PowerPoint, and connectors tackle a real business workday and build tools for your role.
+
+·Dec 21
+
+·Recording·Dec 21
+
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Recording
+
+## Connectors: put Claude to work in the tools you use every day 
+
+See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
+
+CHEA
+
+·Dec 18
+
+·Recording·Dec 18
+
+ (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Recording
+
+## Unified Claude: Security and admins Q&A session 
+
+Guidance for admins and security teams on migrating your org to unified Claude, including governance, security review, and rollout timeline.
+
+APAR
+
+·Dec 17
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Recording
+
 ## Meet Claude Duet: Your Proactive Agent for Work 
 
 Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
@@ -991,6 +862,28 @@ LCRK
 
  (opens in new tab)](https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc)[Recording
 
+## Building your first workflow with Cowork 
+
+A hands-on build-along launching your first Cowork workflow, covering connectors, skills, permissions, and a scheduled weekly digest.
+
+APSM
+
+·Dec 16
+
+·Recording·Dec 16
+
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)[Recording
+
+## Claude Code: Foundations 
+
+A hands-on intro to Claude Code: install the CLI, fix a live bug, teach it your codebase with claude.md, and scale agents via MCP.
+
+·Dec 15
+
+·Recording·Dec 15
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recording
+
 ## How legal teams can get started with Claude 
 
 See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
@@ -1002,6 +895,16 @@ RM
 ·Recording·Dec 15
 
  (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Recording
+
+## Claude Code: Advanced 
+
+Go deep on Claude Code power moves: context engineering with CLAUDE.md, MCP, permissions, hooks, and agent orchestration in a real codebase.
+
+·Dec 8
+
+·Recording·Dec 8
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Recording
 
 ## Best Practices for Government: IT Modernization with Claude 
 
@@ -1133,72 +1036,4 @@ DF
 
 ·Recording·Oct 20
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-financial-advisors-cowork-security-qa)[Recording
-
-## Claude Tag on-call: A new teammate in your incident channel 
-
-See how Claude Tag works as a teammate in your Slack incident channel, from reading logs to drafting fixes, with setup you can do yourself.
-
-·Oct 15
-
-·Recording·Oct 15
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-tag-on-call-a-new-teammate-in-your-incident-channel)[Recording
-
-## Inside the Cyber Verification Program: Tiers, Migration, and Best Practices 
-
-A walkthrough of the Cyber Verification Program, its three access tiers, verification, and migration for security teams.
-
-·Oct 14
-
-·Recording·Oct 14
-
- (opens in new tab)](https://claude.com/resources/webinars/inside-the-cyber-verification-program)[Recording
-
-## Measuring AI Fluency at Your Organization 
-
-A practical framework for measuring AI Fluency across your organization beyond usage numbers, and turning findings into an enablement plan.
-
-KSSMBP
-
-·Oct 13
-
-·Recording·Oct 13
-
- (opens in new tab)](https://claude.com/resources/webinars/measuring-ai-fluency-at-your-organization)[Recording
-
-## AI as an Engineering Leadership Multiplier 
-
-Practical ways to use AI as an engineering leadership multiplier without outsourcing judgment, accountability, or the human work.
-
-SA
-
-·Oct 8
-
-·Recording·Oct 8
-
- (opens in new tab)](https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier)[Recording
-
-## Claude Corps Cohort 2: How to Become a Host Organization 
-
-A walkthrough of the Claude Corps Cohort 2 timeline, revised intake interview, selection and matching, and host organization grants and contracts.
-
-CMCCJE
-
-·Oct 8
-
-·Recording·Oct 8
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-corps-cohort-2-how-to-become-a-host-organization)[Recording
-
-## Building with the Claude 5.5 Family: Choosing the Right Model and Getting More from Every Token 
-
-How the Claude 5.5 models were built, how to pick the right one with evals, and cut cost per task with caching and orchestration.
-
-LGBL
-
-·Oct 1
-
-·Recording·Oct 1
-
- (opens in new tab)](https://claude.com/resources/webinars/building-with-the-claude-5-5-family-choosing-the-right-model-and-getting-more-from-every-token)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/claude-financial-advisors-cowork-security-qa)Load more

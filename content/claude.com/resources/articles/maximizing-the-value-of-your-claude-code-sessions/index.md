@@ -12,7 +12,7 @@ How to run efficient sessions that get the most value from every token.
 ## TL;DR
 
 - **Run `/clear` between tasks.** This prevents prior irrelevant context from being sent back to the model, which can reduce token usage.
-- **Set your model and effort level before you start.** Changing either one mid-conversation can bust your prompt cache, which can increase token cost.
+- **Set your model and effort level before you start.** Changing either one mid-conversation can [bust your prompt cache](https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/), which can increase token cost.
 - **@-mention files instead of naming them.** The file gets attached to your message directly, which saves a Read call, or a search if Claude has to go find it.
 - **Add quiet flags to noisy commands, or run them in a subagent.** Command output is added to the conversation just like a file, and stays there for the rest of the session.
 - **Run `/context` once in a fresh session.** It shows what's loaded (`CLAUDE.md`, MCP tool definitions), so you can cut out anything unnecessary.
@@ -168,7 +168,15 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 18, 2026
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
 
@@ -196,13 +204,7 @@ Our best practices moved from the prompt to your setup. Here’s how to set up l
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 14, 2026
-
-### Don't let infrastructure slow down your agent build
-
-Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
-
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 View more
 

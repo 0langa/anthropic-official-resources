@@ -1,5 +1,13 @@
 Lesson 59 of 67 · Building with the Claude APIClaude Code in action
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Claude Code in action
 
 Lesson 596 min
@@ -12,7 +20,7 @@ Embedded media: https://www.youtube-nocookie.com/embed/FJTSUsIgvzk?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=FJTSUsIgvzk)
 
-The files mentioned in this video aren't available here.
+Download `app_starter.zip` from the Downloads section at the end of this lesson, and unzip it into a new folder. [Install uv(opens in new tab)](https://docs.astral.sh/uv/getting-started/installation/) if you don't have it. Follow the setup steps in the project's `README.md`, then start Claude Code in the project's folder.
 
 Claude Code isn't just a tool for writing code - it's designed to work alongside you throughout every phase of a software project. Think of it as another engineer on your team who can handle everything from initial setup to deployment and support.
 
@@ -107,5 +115,15 @@ Claude Code includes several helpful commands:
 Claude can also handle routine development tasks like staging and committing changes to git, running tests, and managing dependencies. Instead of switching between your editor and terminal, you can ask Claude to handle these tasks while you focus on the bigger picture.
 
 The key to success with Claude Code is remembering that it's designed to be a collaborative partner, not just a code generator. The more context and structure you provide, the more effectively Claude can help you build and maintain your projects.
+
+## Downloads
+
+- 
+
+  ### Starter project (app\_starter.zip)
+
+  Contains the Python project for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/app_starter-d6m4umxy.zip)
 
 Was this helpful?

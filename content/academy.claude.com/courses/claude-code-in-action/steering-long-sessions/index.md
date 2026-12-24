@@ -55,6 +55,8 @@ From the rewind menu you get a few options:
 - **Summarize from here** - summarizes everything after the checkpoint. Great if you had a side conversation and just want to free up some space.
 - **Summarize up to here** - summarizes everything before the checkpoint. Great when you had a long setup phase you want to compress, but you want to keep the implementation parts intact.
 
+Restoring code can also [discard your own later changes(opens in new tab)](https://code.claude.com/docs/en/checkpointing) to a file Claude edited. Commit or copy that file before you restore.
+
 ## Let Claude run more autonomously[](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 
 Everything so far assumes you're hands-on, watching and correcting. If you want something more autonomous, there's goal and loop.
@@ -73,7 +75,7 @@ To cancel it, run `/goal clear`. One important constraint: the evaluator only re
 
 Loop runs a prompt on an interval between turns, either fixed or self-paced. Use it to poll something external, like a CI run or a deploy, and act when the state changes.
 
-To stop a self-paced loop while it waits for its next run, press escape. A loop on a fixed interval keeps running until you ask Claude to cancel it or seven days pass.
+To stop a self-paced loop while it waits for its next run, press escape. While the session stays open, a loop on a fixed interval keeps running until you ask Claude to cancel it or 30 days pass.
 
 ## Run parallel work with worktrees[](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 
@@ -83,9 +85,9 @@ That's where worktrees come in. Instead of sessions stepping on each other, each
 
 `claude --worktree feature-auth`
 
-Because each agent has its own tree, they can't clobber each other's changes. When a session exits, a clean worktree is removed automatically. If you named the session, Claude asks you first.
+Because each agent has its own tree, they can't clobber each other's changes. When a session exits, a clean worktree is removed automatically. If you named the session, Claude asks you first. Git-ignored files [don't count as changes(opens in new tab)](https://code.claude.com/docs/en/worktrees), so they can be deleted with the worktree. Copy out any you need before you exit.
 
-There's one helpful file to know about. A `.worktreeinclude` file at the repo root lists git-ignored files to copy into each worktree. This is useful for things like an environment variable file or a local config that you need in every worktree but don't want to commit to version control.
+There's one helpful file to know about. A `.worktreeinclude` file at the repo root lists git-ignored files to copy into each worktree. This is useful for things like an environment variable file or a local config that you need in every worktree but don't want to commit to version control. The copy is made when the worktree is created, so later changes to the original don't reach it.
 
 ## Putting it together[](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 

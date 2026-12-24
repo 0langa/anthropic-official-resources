@@ -25,9 +25,9 @@ Related articles
 
 - Policy
 
-  May 19, 2026
+  Dec 21, 2026
 
-  [Widening the conversation on frontier AI](https://www.anthropic.com/news/widening-conversation-ai)
+  [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 
 [View more](https://www.anthropic.com/search?topic=constitutional-ai)
 

@@ -1,5 +1,13 @@
 Lesson 53 of 67 · Building with the Claude APIDefining resources
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining resources
 
 Lesson 5310 min

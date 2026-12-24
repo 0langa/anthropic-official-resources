@@ -36,7 +36,7 @@ Members no longer choose between chat and Cowork before they start. Conversation
 - **Pricing stays usage-based** on usage-based Enterprise plans, and the spend controls you have today apply. Depending on the task, agentic work can use more tokens than a quick chat; admins have controls for managing this usage.
 - **Spend limits** can be set at the organization, group, and member level, and pooled group budgets give a group one shared monthly amount to draw from.
 - **Model access** settings apply to unified Claude. Turn models on or off for the whole organization on the `Models` page, or for specific custom roles.
-- **`Efficient mode`** keeps unified Claude on Sonnet and Haiku models, and new sessions start on Claude Sonnet 5.5 at low effort. Turn it on for the whole organization on the `Models` page, or for specific custom roles. Other products aren't affected.
+- **`Efficient mode`** keeps unified Claude on Sonnet and Haiku models, and new sessions start on a lower-cost model and effort level that Anthropic may update. Turn it on for the whole organization on the `Models` page, or for specific custom roles. Other products aren't affected.
 
 
 
@@ -97,7 +97,8 @@ The Compliance API, the Analytics API, including its cost and usage endpoints, a
 ### Data retention[](https://academy.claude.com/tutorials/unified-claude-experience-for-admins)
 
 - **Conversations,** and the cloud sessions started in them, follow member deletion or your custom retention setting (30-day minimum), [per our data retention practices(opens in new tab)](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data).
-- **Not covered by custom retention:** standalone Cowork cloud sessions, scheduled task runs, Cowork history stored on a member's computer, and memory of members who have left your organization.
+- Custom retention deletes [many scheduled task runs(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization) in the cloud, including the files stored in them.
+- **Not covered by custom retention:** standalone Cowork cloud sessions, Cowork history stored on a member's computer, and memory of members who have left your organization.
 
 
 

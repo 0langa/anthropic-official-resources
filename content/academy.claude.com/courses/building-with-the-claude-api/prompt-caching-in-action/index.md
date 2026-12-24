@@ -1,5 +1,13 @@
 Lesson 45 of 67 · Building with the Claude APIPrompt caching in action
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Prompt caching in action
 
 Lesson 457 min
@@ -12,7 +20,11 @@ Embedded media: https://www.youtube-nocookie.com/embed/TXePgw\_s9Qw?enablejsapi=
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=TXePgw_s9Qw)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `003_caching.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+To test caching, fill in the two TODOs in the notebook's `chat` function with this lesson's code. Then run `chat(messages, tools=tools, system=code_prompt)`. You need the system prompt because the tools alone are under the 4,096-token minimum for caching on Claude Haiku 4.5.
 
 Prompt caching is a powerful optimization feature that makes your API requests both faster and cheaper when you're repeatedly sending the same content to Claude. Let's explore how to implement it effectively in your applications.
 
@@ -91,5 +103,15 @@ Prompt caching is most effective when you have:
 - Applications that make multiple requests with similar context
 
 Remember that the default cache lasts 5 minutes (refreshed on each use), with a 1-hour option available at additional cost, so it's designed for applications with relatively frequent API usage rather than long-term storage.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 003\_caching.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

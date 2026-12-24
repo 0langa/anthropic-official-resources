@@ -1,5 +1,13 @@
 Lesson 38 of 67 · Building with the Claude APIA Multi-Index RAG pipeline
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # A Multi-Index RAG pipeline
 
 Lesson 388 min
@@ -12,7 +20,13 @@ Embedded media: https://www.youtube-nocookie.com/embed/yz85LBlFL\_M?enablejsapi=
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=yz85LBlFL_M)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` and `report.zip` from the Downloads section at the end of this lesson, and unzip them. Put `005_hybrid.ipynb` and `report.md` in the same folder as your `.env` file.
+
+The notebook needs the VoyageAI library and API key from the Text embeddings lesson. Your search results can differ from the ones shown here, because the notebook uses a newer embedding model.
+
+Use Python 3.14 or earlier for this notebook, because the VoyageAI library doesn't support Python 3.15 yet.
+
+To try this lesson's search, run `retriever.search("what happened with INC-2023-Q4-011?", 3)` in the notebook's last cell.
 
 We've built separate implementations for semantic search (using vector embeddings) and lexical search (using BM25). Now it's time to combine them into a unified search pipeline that leverages the strengths of both approaches.
 
@@ -111,5 +125,22 @@ The beauty of this architecture is its extensibility. Since all indexes implemen
 Want to add a keyword-based index? A graph-based search? A specialized domain index? Just implement the same interface and the Retriever will automatically incorporate it into the fusion process.
 
 This modular approach keeps each search implementation focused and testable while providing a clean way to combine their strengths in the final system.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 005\_hybrid.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
+- 
+
+  ### Sample report (report.zip)
+
+  Contains report.md, the fictional report this section searches.
+
+  [Download](https://academy.claude.com/assets/v1/report-k0tv13nc.zip)
 
 Was this helpful?

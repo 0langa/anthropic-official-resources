@@ -8,7 +8,7 @@ Free course14 lessons · 1.5 hrNo completion badge
 
 [Start course](https://academy.claude.com/courses/ai-native-sdlc-playbook/introduction)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-native-sdlc-playbook)
 
-[![](https://academy.claude.com/assets/v1/hero-e67qr3st.png)Lesson 1 · What changes and where to start3 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/introduction)
+[![](https://academy.claude.com/assets/v1/hero-f4ktkzh2.png)Lesson 1 · What changes and where to start3 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/introduction)
 
 ## What you’ll be able to do
 
@@ -22,35 +22,35 @@ Go in order, or jump to the one you need.
 
 ### Introduction
 
-[![](https://academy.claude.com/assets/v1/introduction-ffbi3dst.png)What changes and where to startLesson 1 · Read · 3 minStart](https://academy.claude.com/courses/ai-native-sdlc-playbook/introduction)
+[![](https://academy.claude.com/assets/v1/introduction-mlgpm6bf.png)What changes and where to startLesson 1 · Read · 3 minStart](https://academy.claude.com/courses/ai-native-sdlc-playbook/introduction)
 
 ### Stage 1: Plan
 
-[![](https://academy.claude.com/assets/v1/capture-intent-hry037eg.png)Capture as intent.mdLesson 2 · Read · 4 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/capture-intent)
+[![](https://academy.claude.com/assets/v1/capture-intent-dv5dc2uv.png)Capture as intent.mdLesson 2 · Read · 4 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/capture-intent)
 
 ### Stage 2: Design
 
-[![](https://academy.claude.com/assets/v1/requirements-and-design-gtxqx5r7.png)Requirements and designLesson 3 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/requirements-and-design)
+[![](https://academy.claude.com/assets/v1/requirements-and-design-m12bxz6c.png)Requirements and designLesson 3 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/requirements-and-design)
 
 ### Stage 3: Build
 
-[![](https://academy.claude.com/assets/v1/plan-mode-b76m3dcm.png)Claude Code plan mode as the default starting pointLesson 4 · Read · 6 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/plan-mode)[![](https://academy.claude.com/assets/v1/claude-md-f0x7wqys.png)The CLAUDE.mdLesson 5 · Read · 3 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/claude-md)[![](https://academy.claude.com/assets/v1/skills-as-institutional-knowledge-bj16cusq.png)Skills as institutional knowledgeLesson 6 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge)[![](https://academy.claude.com/assets/v1/parallel-sessions-and-subagents-c50uw7j0.png)Parallel sessions and subagentsLesson 7 · Read · 4 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents)
+[![](https://academy.claude.com/assets/v1/plan-mode-ipv7367k.png)Claude Code plan mode as the default starting pointLesson 4 · Read · 6 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/plan-mode)[![](https://academy.claude.com/assets/v1/claude-md-d4e8o7zy.png)The CLAUDE.mdLesson 5 · Read · 3 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/claude-md)[![](https://academy.claude.com/assets/v1/skills-as-institutional-knowledge-kgwvr3ci.png)Skills as institutional knowledgeLesson 6 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge)[![](https://academy.claude.com/assets/v1/parallel-sessions-and-subagents-gpq8eayv.png)Parallel sessions and subagentsLesson 7 · Read · 4 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents)
 
 ### Stage 4: Test
 
-[![](https://academy.claude.com/assets/v1/give-claude-a-feedback-loop-ix39gekg.png)Give Claude a feedback loopLesson 8 · Read · 4 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop)[![](https://academy.claude.com/assets/v1/continuous-evals-in-ci-i8ed2bmb.png)Continuous evals in CILesson 9 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/continuous-evals-in-ci)
+[![](https://academy.claude.com/assets/v1/t2-csmr28lb.png)Give Claude a feedback loopLesson 8 · Read · 4 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop)[![](https://academy.claude.com/assets/v1/continuous-evals-in-ci-pbpnkuf5.png)Continuous evals in CILesson 9 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/continuous-evals-in-ci)
 
 ### Stage 5: Deploy
 
-[![](https://academy.claude.com/assets/v1/ai-in-the-pr-review-loop-mvk9b49o.png)AI in the PR review loopLesson 10 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop)[![](https://academy.claude.com/assets/v1/hooks-as-approval-gates-gyiikcss.png)Hooks as approval gatesLesson 11 · Read · 14 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates)[![](https://academy.claude.com/assets/v1/ci-cd-integration-and-deployment-fqi5usry.png)CI/CD integration and deploymentLesson 12 · Read · 6 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment)
+[![](https://academy.claude.com/assets/v1/ai-in-the-pr-review-loop-nm66nx1s.png)AI in the PR review loopLesson 10 · Read · 5 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop)[![](https://academy.claude.com/assets/v1/hooks-as-approval-gates-bi400dmg.png)Hooks as approval gatesLesson 11 · Read · 14 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/hooks-as-approval-gates)[![](https://academy.claude.com/assets/v1/ci-cd-integration-and-deployment-gjyhh0me.png)CI/CD integration and deploymentLesson 12 · Read · 6 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment)
 
 ### Stage 6: Maintain
 
-[![](https://academy.claude.com/assets/v1/closing-the-loop-on-metrics-o8xvt023.png)Closing the loop on metricsLesson 13 · Read · 9 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics)
+[![](https://academy.claude.com/assets/v1/closing-the-loop-on-metrics-mjlt9gul.png)Closing the loop on metricsLesson 13 · Read · 9 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics)
 
 ### Closing
 
-[![](https://academy.claude.com/assets/v1/closing-thoughts-and-resources-dyr9we83.png)Closing thoughts and resourcesLesson 14 · Read · 2 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources)
+[![](https://academy.claude.com/assets/v1/l13-lai4z0zb.png)Closing thoughts and resourcesLesson 14 · Read · 2 min](https://academy.claude.com/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources)
 
 ## About this course
 

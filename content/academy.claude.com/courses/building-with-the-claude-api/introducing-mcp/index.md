@@ -1,5 +1,13 @@
 Lesson 47 of 67 · Building with the Claude APIIntroducing MCP
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Introducing MCP
 
 Lesson 472 min

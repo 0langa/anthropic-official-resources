@@ -1,5 +1,13 @@
 Lesson 29 of 67 · Building with the Claude APIFine grained tool calling
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Fine grained tool calling
 
 Lesson 2915 min
@@ -12,7 +20,11 @@ Embedded media: https://www.youtube-nocookie.com/embed/1R75P\_XZJRE?enablejsapi=
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=1R75P_XZJRE)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `003_tool_streaming.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+To try fine-grained tool calling, replace the `run_conversation` call in the notebook's last cell with the one in this lesson.
 
 When you combine tool use with streaming in Claude, you get real-time updates as the AI generates tool arguments. This creates a more responsive user experience, but there are some important details to understand about how it works behind the scenes.
 
@@ -129,5 +141,15 @@ Consider enabling fine-grained tool calling when:
 - You're comfortable implementing robust JSON error handling
 
 For most applications, the default behavior with validation is perfectly adequate. But when you need that extra responsiveness, fine-grained tool calling gives you the control to get chunks as fast as Claude can generate them.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 003\_tool\_streaming.ipynb, the notebook for this lesson, and a completed version.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

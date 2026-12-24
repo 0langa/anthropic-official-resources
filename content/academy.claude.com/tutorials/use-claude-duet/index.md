@@ -10,14 +10,19 @@ Claude Duet is a proactive agent you message the way you’d message a trusted c
 
 ## How Claude Duet is different from Claude[](https://academy.claude.com/tutorials/use-claude-duet)
 
-Claude Duet and the Claude app are two separate apps, and it’s the same Claude in both. Claude Duet runs on your Claude account, so it has access to the memory, skills, and connectors you’ve already set up in Claude.
+Claude Duet is proactive. It checks your connected apps, comes to you first, and picks up tasks before you ask. No need to prompt it to keep work moving.
 
 You work with Claude Duet differently in a few ways:
 
-- **It comes to you:** The Claude app waits for you to open a chat, and you work on something alongside Claude. Claude Duet comes to you. Each morning, it sends you a short brief on the most important items in your email and calendar. Throughout the day, it keeps tabs on your connected apps, and it messages you when something needs your attention.
 - **You message it like you would a person:** You can message it through typing or voice in one ongoing thread, so a quick reply and a weeklong project both start in the same place, like how you communicate with coworkers.
 - **Work continues when you step away:** It works on its own computer in the cloud, so it can keep working after you close the app. You’ll receive a notification when something is ready or needs your review.
 - **You set the limits:** Claude Duet can get things done in the apps you connect. It’s built to check with you before taking important actions, like sending an email or making a purchase. It won’t always ask first, for example when it runs a task you’ve scheduled, follows a rule you’ve set, or sends the exact words you gave it. It’s designed to ask before it pays, even in a scheduled task. You can turn off a connector’s tools in your connector settings.
+
+## How Claude Duet works with Claude[](https://academy.claude.com/tutorials/use-claude-duet)
+
+Claude Duet coordinates across your Claude chats, projects, and Claude Code sessions. It can start the work, keep track of it, and come back to you with what needs your attention. It’s the same Claude everywhere, with the same memory, skills, and connectors.
+
+Claude Duet and the Claude app are two separate apps, and both run on your Claude account.
 
 Diagram: Shows the Claude and Claude Duet app icons side by side, each labeled with its name, illustrating that they are two separate apps and that Claude Duet runs on your Claude account.
 
@@ -59,7 +64,7 @@ If you’re not sure where to begin, try one of these:
 
 - **Start with one small task:** Pick something that is already on your list today. A small task lets you see how Claude Duet works in your apps before you give it more.
   - *“Clear out anything in my inbox that I don’t need to read.”*
-  - *“Track replies to the invite I sent Tuesday, and add attendees to the event tracker doc.”*
+  - *“Track replies to the invite I sent Tuesday. Check once a day, and add attendees to the event tracker doc.”*
 - **Give it your whole to-do list:** Type it or say it aloud, in any order, in one message. Claude Duet can answer the quick questions right away and turn the rest into tasks.
 - **Ask what it could take on:** Claude Duet suggests tasks from your own email and calendar, and you choose which to keep.
   - *“What could you take on for me this week?”*
@@ -83,7 +88,7 @@ If you have something specific in mind, add a line to your message. You can:
 - **Put recurring work on a schedule:**
   - *“Do this every Friday afternoon.”*
 
-**Good to know:** Larger tasks, like building a financial model or a deck, take more steps. They use more of your plan’s limits than a quick request does.
+**Good to know:** Larger tasks, like building a financial model or a deck, take more steps. They use more of your plan’s limits than a quick request does. In Claude Duet’s settings, you can change the model and effort level for your messages and the tasks you start. Higher effort uses your limits faster. On a Team plan, your admin’s settings decide what you can pick.
 
 Screenshots: one phone screen shows a request to Claude Duet for a daily business-health page, and the other shows the resulting dashboard file with a chart, key numbers, and areas to check, illustrating how bigger requests come back as reviewable files.
 
@@ -125,10 +130,32 @@ Diagram: A phone screen showing the message box and the Chat, Tasks, and Make ta
 
 ![](https://academy.claude.com/assets/v1/duet-tabs-cyo404sa.png)
 
-## 6. Pause it or delete its data[](https://academy.claude.com/tutorials/use-claude-duet)
+## Pause it or delete its data[](https://academy.claude.com/tutorials/use-claude-duet)
 
-- **Take a break:** In Claude Duet’s settings (under **Account** on the web), find **Pause all scheduled tasks**. If you don’t see it, open **Turn off Claude Duet** first. Check-ins, the morning brief, and the tasks you scheduled in Claude Duet stop until you resume them. Routines in Claude projects and Claude Code keep running. You can still message Claude Duet, work that’s already running keeps going, and one-time reminders still arrive.
-- **Delete its data:** On the web or your phone, open **Turn off Claude Duet** in the same settings if you see it, then select **Delete data**. You can’t undo this, so read the confirmation first. It says what you lose and what stays. Your Claude account, the memory Claude saved to it, and most of your connectors stay, and some artifacts and files may be kept. If you use 1Password, Link, or Shop Pay, expect to connect them again. If you open Claude Duet again, it can set itself up again.
+ Take a break and keep your data
+
+1. Go to **Settings** in Claude Duet. On the web, select **Account**.
+2. Open **Turn off Claude Duet** if you see it.
+3. Select **Pause all scheduled tasks** or the **Pause** button beside it. Confirm if asked.
+
+**What stops**: The morning brief, check-ins, and the tasks you scheduled in Claude Duet stop until you resume them.
+
+**What keeps going**: You can still send messages and get one-time reminders. Work that’s already running continues, and so do routines in Claude projects and Claude Code.
+
+
+
+ Delete your Claude Duet data
+
+If you use the Mac app or more than one organization, follow the [full steps in the help center(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+
+1. Go to **Settings** in Claude Duet. On the web, select **Account**.
+2. Open **Turn off Claude Duet** if you see it.
+3. Select **Delete data** or the **Delete** button beside it. You can’t undo this, so read what you lose and what stays before you confirm.
+4. Keep the app or page open until the deletion finishes.
+
+**What stays**: You keep your Claude account, the memory saved to it, your saved logins, and most of your connectors. Some artifacts, files, and other data may be kept.
+
+**What happens next**: 1Password, Link, and Shop Pay are disconnected, and **Always allow** turns off for your saved logins. If you open Claude Duet later, it can set itself up again.
 
 ## Known limitations[](https://academy.claude.com/tutorials/use-claude-duet)
 
@@ -136,19 +163,23 @@ Keep these limits in mind:
 
 - **Where it’s available:** Whether you can use Claude Duet depends on your plan and your country. The help center lists [who can get access(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
 - **It can get things wrong:** It may misread a thread or miscalibrate what’s urgent, and it can miss something that arrives between checks. Read each approval before you tap it.
-- **It uses your plan’s limits:** Work it does in the background can also count, so you may reach your limits sooner than with chat alone. The help center explains [pricing and usage limits(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+- **It uses your plan’s limits:** Proactive work, like the morning brief and check-ins, counts toward your weekly limit but not your five-hour limit. You may reach your weekly limit sooner than with chat alone. Scheduled tasks count toward your usage limits, and can keep going on usage credits if you have them turned on. The help center explains [pricing and usage limits(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
 - **Projects and connectors:** You choose which of your projects it can access, and access may already be on. To check, go to **Change Claude’s access** in its settings. Some connectors work with limits in Claude Duet or aren’t available. The help center’s [list of limitations(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) has examples.
 - **Off-limits actions:** It doesn’t make phone calls or send text messages to other people. Some actions are off-limits even with your approval, such as trading securities or accessing someone else’s account.
 - **It’s built around work:** We built its core functionality around work, so personal errands, such as booking tickets, aren’t quite as strong.
 
 See the [help center(opens in new tab)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) for more. You can send feedback or report any issues directly from the chat by telling Claude Duet in plain words what happened, and it will pass your report to our team.
 
+When you’re ready to hand off bigger goals, learn [how to make room for your best work with Claude Duet(opens in new tab)](https://academy.claude.com/tutorials/make-room-for-your-best-work-with-claude-duet).
+
 Was this helpful?
 
 ## Up next
 
-- [Claude 101
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ek9xk3rt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-dyd7oiwd.png)
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  How to make room for your best work with Claude Duet, a proactive agent
 
-  ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)
+  ·Tutorial·8 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/make-room-for-your-best-work-with-claude-duet)[Start How to make room for your best work with Claude Duet, a proactive agent](https://academy.claude.com/tutorials/make-room-for-your-best-work-with-claude-duet)
