@@ -1,5 +1,13 @@
 Lesson 35 of 67 · Building with the Claude APIThe full RAG flow
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # The full RAG flow
 
 Lesson 356 min

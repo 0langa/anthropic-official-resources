@@ -1,248 +1,474 @@
-Lesson 12 of 13 · Claude 101Other ways to work with Claude
+Lesson 8 of 9 · Claude 101Use Claude wherever you work
 
-# Other ways to work with Claude
+# Use Claude wherever you work
 
-Lesson 1215 min
+Lesson 89 min
 
 In this lessonBy the end, you’ll be able to
 
-- Understand when to use Claude Code, Claude Tag, Claude Design, Claude for Microsoft 365, and Claude in Chrome
+- Identify where you can work with Claude, including in apps you already use
+- Choose the best place to work with Claude for what you need
+- Understand what Claude can see and do in each place you use it
 
 Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101%2Fother-ways-to-work-with-claude)
 
-As we mentioned at the start of this course, Claude is an intelligence. [Claude.ai(opens in new tab)](https://claude.ai/) is just one way of working with it.
+## Bring Claude to your work[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
 
-Claude is also available in several specialized tools designed to meet you where you already work. This lesson introduces additional ways to work with Claude, each tailored to specific workflows and use cases.
+So far, you've brought your work to Claude, but Claude can also come to your work. Say a new client sends you a long form on their website. Claude can read the questions on the page, find the answers in your files, and fill in the form with you. Once you review, the form is ready to submit. That's what it means to bring Claude to your work: You stay in the tools you already know, and Claude works right there beside you.
 
-## Claude Code[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Watch a regional manager, a website manager, and an events lead each work with Claude on the desktop app, in their browser, and in their team app, respectively.
 
-Embedded media: https://www.youtube-nocookie.com/embed/s-avRazvmLg?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Embedded media: https://www.youtube-nocookie.com/embed/pdRNHOlKKDc?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-Claude Code
+Use Claude wherever you work · 4 min
 
-SummaryTranscript
+Think about where your work lives. Some of it is on your computer. Some of it is behind the websites you sign in to. And some of it is in message threads with your team. When you want to take that work to Claude, you might wonder: "How would I bring all of it into a chat?" In many instances, you actually don’t have to. You can meet Claude where the work is instead. Claude is built into many of the places where people already work with tools that fit the job in each place. So the rule is simple. Look at where the work lives, then choose the place where Claude can work with it most directly.
 
-Claude Code is an agentic coding tool that works where you work — in your
-terminal, IDE, browser, or even in Slack. It understands your codebase,
-executes commands, and handles entire development workflows through natural
-language.
+First, your desktop. Dev is a regional manager for a chain of bookstores. Part of his job is keeping window displays up to the chain’s standards. So every month, each store sends him a photo. He’s working with Claude to review each store’s window display against those standards. What Claude needs is on his laptop: a folder with photos of all 16 window displays. He works with Claude in the desktop app because that’s where it can work directly with the files and the folders you connect on your computer. It can open them, edit them, organize them, and even create new ones. He already has a skill he created, so Claude knows the rubric he uses to assess displays, and Claude can use it here, too.
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=s-avRazvmLg)
+Dev points Claude to the folder and asks for a review of each window. Claude looks at every photo and compares it to his rubric. It moves the photos into two new folders as he asked: the ones that meet the rubric and the ones that need a second look. Dev reads the summary, reviews the flagged displays, and makes the final call himself. He met Claude where his photos already were: on his desktop.
 
-**When to use Claude Code:**
+Next, your browser. Kyle runs the website for a university’s admissions office. He’s working with Claude to revise six "How to Apply" pages after a major update to the online application. What Claude needs is in two places. The updated versions are already in his team’s shared drive. The live pages are on the admissions website in an editor he signs in to through his browser. The editor is clunky and hard to navigate, so he uses Claude’s browser extension. From there, Claude can work directly with many of the websites that require a sign-in. It can see what you see, click, type, and move from page to page. Because Claude is reading the page and taking action on it, start with websites you trust and check its work.
 
-- You want to build features by describing what you need in plain English, and have Claude write the code, run tests, and create commits
-- You need to debug issues by pasting error messages and having Claude analyze your codebase to identify and fix problems
-- You're navigating an unfamiliar codebase and want to ask questions about how different parts work together
-- You want to automate tedious tasks like fixing lint errors, resolving merge conflicts, or writing release notes
-- You prefer working in your terminal alongside your existing IDE and development tools rather than switching to a separate interface
+Kyle points Claude to the latest files and asks it to make the updates directly on the site. Claude opens the first file from the shared drive, then opens the live page in the editor. It types the changes into the page, saves a draft, and moves on to the next page. Then it lists what it changed in each one for Kyle’s review. Kyle reads the list, opens each draft to make sure it’s correct, and publishes all six himself. Kyle met Claude where his systems already were: in his browser.
 
-## Claude Tag[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Last, your team’s chat. Linh runs events for her company. She’s working with Claude to build the schedule for a customer conference. What Claude needs is in her team’s chat. Linh and her team have been messaging back and forth all week about confirmed speakers, available rooms, and session times. Linh works with Claude in her team’s channel because Claude can work directly with the messages and channels you’ve added it to. It can read what the team has already said, and it replies where everyone can see.
 
-Embedded media: https://www.youtube-nocookie.com/embed/VojDzHaciKQ?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Linh points Claude to those messages and asks for the schedule. Claude reviews the team’s back-and-forth and pulls out the final decisions. Then it replies with a link to the schedule for the team’s review. Linh reads through the schedule and signs off on it. Linh met Claude where her team’s decisions already were: in their chat.
 
-Claude Tag
+Those are three examples of the same idea: meeting Claude where the work is in the flow of what you’re already doing. There are many more places you can work with Claude, and the same rule holds for all of them. Whatever you’re working on next, start by considering where it lives, and work with Claude there. You’ll spend less time gathering it up and more time on what you set out to do.
 
-SummaryTranscript
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=pdRNHOlKKDc)
 
-Claude Tag brings Claude directly into Slack, allowing you to get help in
-channels and threads or bring Slack context into your Claude conversations —
-just tag Claude in any thread.
+Here's what the video showed about bringing Claude to your work:
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=VojDzHaciKQ)
+- In the desktop app, Claude can work with folders on your computer. Dev had Claude sort his photos with a skill he'd already created.
+- In your browser, Claude can work on the websites you use. Kyle had Claude update six site pages and save them as drafts.
+- In your team's chat, Claude can work from what everyone has already said. Linh had Claude build a conference schedule from a week of messages.
 
-**When to use [Claude Tag(opens in new tab)](https://claude.com/product/tag):**
+## One Claude, many places[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
 
-- You want to draft responses to messages, summarize lengthy threads, or break down complex discussions without leaving Slack
-- You need to prepare for meetings by having Claude pull together relevant conversations and shared documents from your workspace
-- You're onboarding to a new team and want help understanding ongoing projects by reviewing channel history
-- You want to hand off coding tasks directly from a bug report or feature discussion—just tag Claude and it can spin up a Claude Code session using the surrounding context
-- You need to quickly get answers about industry trends, technical concepts, or company information during a conversation
+Claude is built into many of the places where you already work, often with special tools and capabilities purpose-built for the work you already do there. Here's what you can do when Claude is right beside your work:
 
-## Claude Design[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+- **Collaborate with the same Claude:** Claude's models power each experience, so you get the same brilliant collaborator in the tools where your work lives.
+- **Skip the clipboard travel:** Claude works right there with you, so you don't have to copy your work back and forth.
+- **Use what you've set up:** Claude can bring your skills and connectors to many of these places, so a skill you saved for editing drafts can help with a document in Word. What you can use in each place depends on your plan and your organization's settings.
 
-Claude Design turns ideas into working interfaces. Describe what you want in plain language — or start from a sketch or screenshot — and Claude builds an interactive prototype as an artifact you can edit directly, share with your team, or hand to Claude Code to build. It works inside any conversation with Claude and in the Artifacts tab.
+You already know how to work with Claude. Now you can choose where.
 
-**When to use Claude Design:**
+## Choose where to work with Claude[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
 
-- You want to go from a written brief, sketch, or reference screenshot to a working UI prototype without writing code
-- You're exploring design directions and want to generate and compare several variations quickly
-- You need to iterate on layout, copy, or interactions without editing markup — on the canvas, with a comment, or by asking (the "Creating with artifacts" lesson covers the mechanics)
-- You want a prototype that uses your team's design system, so what you hand off matches what engineering will build
+You may be most familiar with collaborating with Claude in your browser. You can also work with Claude in these places:
+
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Place</th><th class="border-b border-strong p-sm text-left font-medium">What you can do there</th></tr></thead><tbody><tr><td class="border-b p-sm"><strong>Claude's own apps</strong></td><td class="border-b p-sm"></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_99j6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/download" rel="noopener" target="_blank">Claude mobile app<span class="sr-only" hidden="" id="_R_99j6ncphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Talk through an idea out loud, snap a photo for Claude to work from, or hand off a task from wherever you are.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_9pj6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/download" rel="noopener" target="_blank">Claude desktop app<span class="sr-only" hidden="" id="_R_9pj6ncphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Have Claude work directly with the files and folders you choose. Claude gets the files it needs from the folders you connect, so you don't have to attach them one by one.</td></tr><tr><td class="border-b p-sm"><strong>Apps you already use</strong></td><td class="border-b p-sm"></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_apj6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/chrome" rel="noopener" target="_blank">Claude in Chrome<span class="sr-only" hidden="" id="_R_apj6ncphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Have Claude read the page you're on, fill out forms, and complete tasks for you. That's especially helpful in an app that doesn't have a connector.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_1b9j6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/claude-for-microsoft-365" rel="noopener" target="_blank">Claude for Microsoft 365<span class="sr-only" hidden="" id="_R_1b9j6ncphjeq_">(opens in new tab)</span></a> and <a aria-describedby="_R_3b9j6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/claude-for-google-workspace" rel="noopener" target="_blank">Claude for Google Workspace<span class="sr-only" hidden="" id="_R_3b9j6ncphjeq_">(opens in new tab)</span></a> (beta)</td><td class="border-b p-sm">Work with Claude inside Word, Excel, PowerPoint, and Outlook, or in Docs, Sheets, and Slides. Claude can draft and edit right in the file or email you have open.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_bpj6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/product/tag" rel="noopener" target="_blank">Claude Tag<span class="sr-only" hidden="" id="_R_bpj6ncphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Tag Claude in your team's Slack to hand off a task. Claude can use what your team has already discussed.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_1c9j6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://support.claude.com/en/articles/18325154-use-claude-meetings" rel="noopener" target="_blank">Claude Meetings<span class="sr-only" hidden="" id="_R_1c9j6ncphjeq_">(opens in new tab)</span></a> (beta)</td><td class="border-b p-sm">Add Claude to a Google Meet call to take notes, answer questions, and build artifacts with you while you talk.</td></tr><tr><td class="border-b p-sm"><strong>Specific kinds of work</strong></td><td class="border-b p-sm"></td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_d9j6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/product/claude-code" rel="noopener" target="_blank">Claude Code<span class="sr-only" hidden="" id="_R_d9j6ncphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Describe the website, app, or other software you want. Claude can plan the work, write the code, and run tests.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_1dpj6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/product/claude-science" rel="noopener" target="_blank">Claude Science<span class="sr-only" hidden="" id="_R_1dpj6ncphjeq_">(opens in new tab)</span></a> (beta)</td><td class="border-b p-sm">Work on scientific research with Claude. Claude can search scientific databases, run analyses, and show the steps behind each result.</td></tr><tr><td class="border-b p-sm"><a aria-describedby="_R_e9j6ncphjeq_" class="cds-reset cds-text-link cds-text-link-underline inline cursor-pointer text-primary break-words" data-cds="TextLink" href="https://claude.com/product/claude-duet" rel="noopener" target="_blank">Claude Duet<span class="sr-only" hidden="" id="_R_e9j6ncphjeq_">(opens in new tab)</span></a></td><td class="border-b p-sm">Let Claude come to you first. Claude can check your email and calendar, start tasks before you ask, and tell you when something needs a decision. Claude Duet is available in supported countries.</td></tr></tbody></table>
 
 
 
-Availability
+Plan availability
 
-Claude Design inside your conversations is available on every plan,
-including Free. On Team an admin can turn it off, and on Enterprise an admin
-manages it in Organization settings > Artifacts. The "Creating with
-artifacts" lesson covers how it fits alongside Claude Slides and Claude Docs.
+Most of these, and connecting a folder, need a paid plan. Claude Tag and Claude Meetings (beta) need Team or Enterprise. To learn how Claude works in each place and what's available on your plan, see the links above or visit the [Help Center(opens in new tab)](https://support.claude.com/).
 
-## Claude for Excel[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Working with Claude looks a little different in each place. Explore the interactive below to see what it's like.
 
-Embedded media: https://www.youtube-nocookie.com/embed/8ZRTSIRWLu4?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Explorer: tabs show mock-ups of Claude working inside Chrome, Microsoft 365 or Google Workspace, Slack, Google Meet, and Claude Duet, each with a sample request, illustrating how its capabilities differ by tool.
 
-Claude for Excel
+See Claude in the places you work
 
-SummaryTranscript
+ChromeOfficeSlackMeetBetaDuet
 
-Claude for Excel brings Claude directly into Microsoft Excel through a
-sidebar, allowing you to analyze, understand, and modify spreadsheets
-through conversation.
+Reset
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=8ZRTSIRWLu4)
+Claude in Chrome: It can read the page you’re on, fill out forms, and complete tasks for you.
 
-**When to use Claude for Excel:**
+Try asking: “*Fill out this conference speaker form with my bio and talk summary, and let me check it before it’s sent.*”
 
-- You're working with a complex multi-tab workbook and want to understand how specific formulas or calculation flows work across sheets
-- You need to update assumptions or inputs across your model while preserving formula dependencies and relationships
-- You're debugging spreadsheet errors like #REF!, #VALUE!, or circular references and want Claude to trace them to their source and suggest fixes
-- You want to create new spreadsheets or populate existing templates with data while maintaining proper formula structure
-- You need to quickly build pivot tables or charts to visualize your data
+Reset
 
-## Claude for PowerPoint[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Microsoft 365 and Google Workspace: Open Claude beside your work, without copying it back and forth. Google Workspace is in beta.
 
-Claude for PowerPoint brings Claude into Microsoft PowerPoint as a sidebar, so you can draft, edit, and restructure presentations through conversation while keeping your existing template and brand styling intact.
+Try asking: “*Can you help me work through these comments and reconcile the ones that conflict?*”
 
-**When to use Claude for PowerPoint:**
+Reset
 
-- You want to turn an outline, document, or set of notes into a first-draft slide deck without building each slide by hand
-- You need to rewrite or tighten slide copy — shortening bullets, adding speaker notes, or adjusting tone for a specific audience
-- You're restructuring an existing deck and want help reordering sections, splitting dense slides, or merging overlapping ones
-- You want consistent formatting applied across the deck — titles, bullet styles, and layouts — without manually fixing each slide
-- You'd like quick visual suggestions for a slide, such as which layout or chart type best fits the point you're making
+Claude Tag: Tag it to hand off a task, and it can use what your team has already discussed.
 
-## Claude for Word[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Try asking: “*@Claude can you turn the questions in this channel into an FAQ?*”
 
-Claude for Word brings Claude into Microsoft Word as a sidebar, so you can draft, revise, and restructure the document you have open — working with tracked changes and comments, and pulling context from connected sources to ground what you write.
+Reset
 
-**When to use Claude for Word:**
+Claude Meetings (beta): It can take notes, answer questions, and build artifacts with you while you talk.
 
-- You want to turn an outline or rough notes into a structured first draft in your team's template
-- You need to revise a section — tighten the writing, adjust the tone for a specific reader, or rework the structure — without leaving the document
-- You're responding to reviewer comments and tracked changes and want help working through them in place
-- You want the draft grounded in source material you've connected, so claims in the document trace back to where they came from
+Try asking: “*Claude, can you sort our ideas into groups?*”
 
-## Claude for Outlook[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Reset
 
-Claude for Outlook brings Claude into your inbox as a sidebar, so you can triage mail, draft replies with context from related threads and your calendar, and turn a long email chain into a clear summary or a set of next steps.
+Claude Duet: It can look through your email and calendar, flag what needs you, and draft replies for you to review.
 
-
+Try asking: “*Can you flag what needs me today and draft replies?*”
 
-Setup
+Speaker formInbox
 
-Claude for Outlook is installed from its own Microsoft AppSource listing. See
-[Claude for Outlook(opens in new tab)](https://support.claude.com/en/articles/14855664-use-claude-for-outlook)
-for the steps.
+riverbendsummit.example/speakers
 
-## Claude in Chrome[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+Riverbend Summit: speaker form
 
-Embedded media: https://www.youtube-nocookie.com/embed/IypXvHej9eY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Name
 
-Claude in Chrome
+Talk title
 
-SummaryTranscript
+Bio
 
-Claude in Chrome is a browser extension that adds Claude as a sidebar in
-Google Chrome. It can observe what you're working on and take actions
-directly within your browser.
+Talk summary
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=IypXvHej9eY)
+Submit
 
-**When to use Claude in Chrome:**
+Claude
 
-- You want to summarize articles, research papers, or web pages while browsing
-- You need help drafting email responses or managing your inbox
-- You're filling out repetitive forms and want to automate the process
-- You want to test website features or navigate multi-step workflows without manually clicking through each step
-- You need a browsing assistant that maintains context as you move between tabs and tasks. This makes it great for pulling context from niche internal tools, CRMs, or dashboards.
+Reply
 
-
+Manually approve ▾
 
-Important note
+Examples are fictional. These are illustrations, not exact product screens, and may be simplified for clarity, so what you see may look different. Features and availability vary by plan and your organization's settings.
 
-Claude in Chrome is available on all paid plans (Pro, Max, Ultra, Team,
-and Enterprise); it isn't available on the Free plan. On Team and Enterprise
-plans, admins can turn it on or off for the whole organization and limit
-which sites it can access. Anthropic recommends using it for low-risk tasks
-on trusted websites. How often Claude asks before it acts depends on
-the permission mode you choose, and if you skip all approvals it doesn't
-pause to ask. It cannot access certain types of high-risk websites. See
-[Use Claude in Chrome safely(opens in new tab)](https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely).
+To decide where to open Claude, look at where your work lives. Then choose the place where Claude can work with it most directly.
 
+## Open Claude somewhere new[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
 
+The desktop app lets Claude work directly with the files in folders you connect. Here's how to get started:
 
----
+1. **Install the app:** Download [Claude Desktop(opens in new tab)](https://claude.com/download), and sign in with your Claude account.
+2. **Connect a folder:** Start a conversation, and choose the folder you want Claude to work in.
+3. **Ask for what you need:** Tell Claude what you'd like to do with the files. Claude can read them, change them, and make new ones.
+4. **Open the folder:** Your finished work is right there on your computer, with nothing to download.
 
-## Summary[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+What Claude can see and do depends on where you open it. Here's what to keep in mind when you're working:
 
-Each of these tools extends Claude's capabilities into the specific environments where you work:
+- **In a folder on your computer:** Claude can read and change files in the folders you connect, so start with the one you need. The files Claude opens are processed on Anthropic's servers.
+- **On a website:** Claude can see what's in the tabs where it's working, so start with websites you trust, avoid pages that show sensitive information, and check Claude's work. To learn more, read [Use Claude in Chrome safely(opens in new tab)](https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely).
+- **In a Slack channel:** Everyone in the channel can see Claude's replies, so send Claude a direct message when a request is just for you. In a channel, Claude asks before it starts using your own connectors. In a direct message, they're already available.
+- **On a Google Meet call:** Claude transcribes what people say, so make sure everyone agrees before you add Claude.
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Tool</th><th class="border-b border-strong p-sm text-left font-medium">Best for</th><th class="border-b border-strong p-sm text-left font-medium">Where it runs</th></tr></thead><tbody><tr><td class="border-b p-sm">Claude.ai</td><td class="border-b p-sm">General tasks, research, writing, analysis, file creation</td><td class="border-b p-sm">Web, desktop, and mobile apps</td></tr><tr><td class="border-b p-sm">Claude Code</td><td class="border-b p-sm">Software development, codebase navigation, git workflows</td><td class="border-b p-sm">Terminal/command line, IDE, or your browser</td></tr><tr><td class="border-b p-sm">Claude Cowork</td><td class="border-b p-sm">Complex, multi-step tasks: research briefs, document creation, file organization, data analysis</td><td class="border-b p-sm">Desktop (plus web and mobile — on Pro, Max, Ultra, and Team plans, in beta on Team, and on Enterprise plans where an Owner has enabled it)</td></tr><tr><td class="border-b p-sm">Claude Tag</td><td class="border-b p-sm">Team collaboration, meeting prep, quick answers in context</td><td class="border-b p-sm">Slack workspace</td></tr><tr><td class="border-b p-sm">Claude Design</td><td class="border-b p-sm">UI prototypes, design exploration, design-system-aware mockups</td><td class="border-b p-sm">Any conversation with Claude</td></tr><tr><td class="border-b p-sm">Claude for Microsoft 365</td><td class="border-b p-sm">Editing in place and carrying context across documents</td><td class="border-b p-sm">Excel, PowerPoint, Word, and Outlook sidebars</td></tr><tr><td class="border-b p-sm">Claude in Chrome</td><td class="border-b p-sm">Web research, email management, browser automation</td><td class="border-b p-sm">Chrome browser sidebar</td></tr></tbody></table>
+## Try it[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
+
+Now that you have the desktop app, connect a folder of screenshots. Then start with a prompt like this:
+
+Give every screenshot in this folder a name I'll recognize, then sort them into folders by category. Don't delete anything.
+
+
+
+Open in Claude
+
+When Claude finishes, open the folder on your computer and see how it looks. If you'd like a different name or group, ask Claude to change it.
+
+You could also open Claude:
+
+- **On your phone:** Sketch a slide on paper, take a photo of it, and ask Claude to build the slide.
+- **In a spreadsheet:** Open one that someone else built, and ask Claude to walk you through how it works.
+- **On a website:** Pull up a few hotels for a work trip, and ask Claude which one fits your dates and budget.
 
 ## What's next[](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)
 
-Wrap up with a short recap of this course and a quiz to earn your completion badge that you can share on LinkedIn, and with your team.
+You can now use Claude wherever you work. Next, you'll bring everything together, so you can take on the work you came here to do.
 
 Was this helpful?
 
 
+## Office
+
+Reset
+
+Claude in Chrome: It can read the page you’re on, fill out forms, and complete tasks for you.
+
+Try asking: “*Fill out this conference speaker form with my bio and talk summary, and let me check it before it’s sent.*”
+
+Reset
+
+Microsoft 365 and Google Workspace: Open Claude beside your work, without copying it back and forth. Google Workspace is in beta.
+
+Try asking: “*Can you help me work through these comments and reconcile the ones that conflict?*”
+
+Reset
+
+Claude Tag: Tag it to hand off a task, and it can use what your team has already discussed.
+
+Try asking: “*@Claude can you turn the questions in this channel into an FAQ?*”
+
+Reset
+
+Claude Meetings (beta): It can take notes, answer questions, and build artifacts with you while you talk.
+
+Try asking: “*Claude, can you sort our ideas into groups?*”
+
+Reset
+
+Claude Duet: It can look through your email and calendar, flag what needs you, and draft replies for you to review.
+
+Try asking: “*Can you flag what needs me today and draft replies?*”
+
+WordHandbook.docx
+
+HomeInsertLayoutReview
+
+1
+
+2
+
+3
+
+PPriya
+
+KKyle
+
+LLinh
+
+Claude
+
+Reply
+
+
+## Slack
+
+Reset
+
+Claude in Chrome: It can read the page you’re on, fill out forms, and complete tasks for you.
+
+Try asking: “*Fill out this conference speaker form with my bio and talk summary, and let me check it before it’s sent.*”
+
+Reset
+
+Microsoft 365 and Google Workspace: Open Claude beside your work, without copying it back and forth. Google Workspace is in beta.
+
+Try asking: “*Can you help me work through these comments and reconcile the ones that conflict?*”
+
+Reset
+
+Claude Tag: Tag it to hand off a task, and it can use what your team has already discussed.
+
+Try asking: “*@Claude can you turn the questions in this channel into an FAQ?*”
+
+Reset
+
+Claude Meetings (beta): It can take notes, answer questions, and build artifacts with you while you talk.
+
+Try asking: “*Claude, can you sort our ideas into groups?*”
+
+Reset
+
+Claude Duet: It can look through your email and calendar, flag what needs you, and draft replies for you to review.
+
+Try asking: “*Can you flag what needs me today and draft replies?*”
+
+Search Your team
+
+Your team
+
+# general
+
+# team-planning
+
+# site-visits
+
+Direct messages
+
+Priya
+
+Kyle
+
+Thread # team-planning
+
+P
+
+Priya
+
+?
+
+3 replies
+
+K
+
+Kyle
+
+?
+
+L
+
+Linh
+
+@Claude can you turn the questions in this channel into an FAQ?
+
+Claude APP
+
+I made an FAQ from the questions in this channel.
+
+Team FAQ
+
+Doc in Claude
+
+Reply…
+
+
+## Meet
+Beta
+
+Reset
+
+Claude in Chrome: It can read the page you’re on, fill out forms, and complete tasks for you.
+
+Try asking: “*Fill out this conference speaker form with my bio and talk summary, and let me check it before it’s sent.*”
+
+Reset
+
+Microsoft 365 and Google Workspace: Open Claude beside your work, without copying it back and forth. Google Workspace is in beta.
+
+Try asking: “*Can you help me work through these comments and reconcile the ones that conflict?*”
+
+Reset
+
+Claude Tag: Tag it to hand off a task, and it can use what your team has already discussed.
+
+Try asking: “*@Claude can you turn the questions in this channel into an FAQ?*”
+
+Reset
+
+Claude Meetings (beta): It can take notes, answer questions, and build artifacts with you while you talk.
+
+Try asking: “*Claude, can you sort our ideas into groups?*”
+
+Reset
+
+Claude Duet: It can look through your email and calendar, flag what needs you, and draft replies for you to review.
+
+Try asking: “*Can you flag what needs me today and draft replies?*”
+
+meet.google.com
+
+Editing board
+
+Claude
+
+P
+
+Priya
+
+L
+
+Linh
+
+D
+
+Dev
+
+Claude is presenting
+
+Timing
+
+Pick a date
+
+Claude
+
+Book the room
+
+Claude
+
+Budget
+
+Travel costs
+
+Claude
+
+Snacks
+
+Claude
+
+Roles
+
+Who hosts
+
+Claude
+
+Share agenda
+
+Claude
+
+Meet chat
+
+Priya
+
+Claude, can you sort our ideas into groups?
+
+Claude
+
+Sorting them now.
+
+Send a message
+
+
+## Duet
+
+Reset
+
+Claude in Chrome: It can read the page you’re on, fill out forms, and complete tasks for you.
+
+Try asking: “*Fill out this conference speaker form with my bio and talk summary, and let me check it before it’s sent.*”
+
+Reset
+
+Microsoft 365 and Google Workspace: Open Claude beside your work, without copying it back and forth. Google Workspace is in beta.
+
+Try asking: “*Can you help me work through these comments and reconcile the ones that conflict?*”
+
+Reset
+
+Claude Tag: Tag it to hand off a task, and it can use what your team has already discussed.
+
+Try asking: “*@Claude can you turn the questions in this channel into an FAQ?*”
+
+Reset
+
+Claude Meetings (beta): It can take notes, answer questions, and build artifacts with you while you talk.
+
+Try asking: “*Claude, can you sort our ideas into groups?*”
+
+Reset
+
+Claude Duet: It can look through your email and calendar, flag what needs you, and draft replies for you to review.
+
+Try asking: “*Can you flag what needs me today and draft replies?*”
+
+Can you flag what needs me today and draft replies?
+
+2 things need you. Here’s the first reply.
+
+Email
+
+To: Priya
+
+Not now
+
+Send
+
++Message
+
+
 ## Video transcript
 
-# Claude Code
+# Use Claude wherever you work
 
-This lesson's video contains no spoken narration (screen demonstration with background audio only).
+Think about where your work lives. Some of it is on your computer. Some of it is behind the websites you sign in to. And some of it is in message threads with your team. When you want to take that work to Claude, you might wonder: "How would I bring all of it into a chat?" In many instances, you actually don’t have to. You can meet Claude where the work is instead. Claude is built into many of the places where people already work with tools that fit the job in each place. So the rule is simple. Look at where the work lives, then choose the place where Claude can work with it most directly.
 
+First, your desktop. Dev is a regional manager for a chain of bookstores. Part of his job is keeping window displays up to the chain’s standards. So every month, each store sends him a photo. He’s working with Claude to review each store’s window display against those standards. What Claude needs is on his laptop: a folder with photos of all 16 window displays. He works with Claude in the desktop app because that’s where it can work directly with the files and the folders you connect on your computer. It can open them, edit them, organize them, and even create new ones. He already has a skill he created, so Claude knows the rubric he uses to assess displays, and Claude can use it here, too.
 
+Dev points Claude to the folder and asks for a review of each window. Claude looks at every photo and compares it to his rubric. It moves the photos into two new folders as he asked: the ones that meet the rubric and the ones that need a second look. Dev reads the summary, reviews the flagged displays, and makes the final call himself. He met Claude where his photos already were: on his desktop.
 
-## Video transcript
+Next, your browser. Kyle runs the website for a university’s admissions office. He’s working with Claude to revise six "How to Apply" pages after a major update to the online application. What Claude needs is in two places. The updated versions are already in his team’s shared drive. The live pages are on the admissions website in an editor he signs in to through his browser. The editor is clunky and hard to navigate, so he uses Claude’s browser extension. From there, Claude can work directly with many of the websites that require a sign-in. It can see what you see, click, type, and move from page to page. Because Claude is reading the page and taking action on it, start with websites you trust and check its work.
 
-# Claude Tag
+Kyle points Claude to the latest files and asks it to make the updates directly on the site. Claude opens the first file from the shared drive, then opens the live page in the editor. It types the changes into the page, saves a draft, and moves on to the next page. Then it lists what it changed in each one for Kyle’s review. Kyle reads the list, opens each draft to make sure it’s correct, and publishes all six himself. Kyle met Claude where his systems already were: in his browser.
 
-This lesson's video contains no spoken narration (screen demonstration with background audio only).
+Last, your team’s chat. Linh runs events for her company. She’s working with Claude to build the schedule for a customer conference. What Claude needs is in her team’s chat. Linh and her team have been messaging back and forth all week about confirmed speakers, available rooms, and session times. Linh works with Claude in her team’s channel because Claude can work directly with the messages and channels you’ve added it to. It can read what the team has already said, and it replies where everyone can see.
 
+Linh points Claude to those messages and asks for the schedule. Claude reviews the team’s back-and-forth and pulls out the final decisions. Then it replies with a link to the schedule for the team’s review. Linh reads through the schedule and signs off on it. Linh met Claude where her team’s decisions already were: in their chat.
 
-
-## Video transcript
-
-# Claude for Excel
-
-This is Claude for Excel. So you may be familiar with Claude in other contexts. Claude has a mobile app and a desktop application, as well as our website Claude.ai and even Claude Code. But Claude is also available inside the environment that you use the most, inside your Excel workbooks. And I wanna show you today what that looks like.
-
-So here I've got an HR headcount plan. Let's say you just inherited this headcount planning model from a colleague. It's got multiple tabs, formulas linking everywhere, and you need to get up to speed. But instead of clicking through each sheet trying to piece it together, let's just ask Claude.
-
-So the first thing I'm going to do is open Claude from the upper right. I'm going to make it a little bit bigger so we can see it a little bit better. And then I'm going to start asking it questions. So the first question I have here is really just about context. Walk me through this workbook. What's on each tab and how do they connect?
-
-And what you'll see Claude doing is starting to explore the workbook. It's not just listing the tabs. It's explaining the data flow. It's reading everything and understanding how everything links together. And you can see here it's talking about how assumptions is the place where the central inputs come in that affect the model. And then that links into headcount, which feeds into compensation, which ultimately rolls up into a summary tab. So in seconds, you can understand how the whole model works. This is exactly the kind of analysis that you could get from the person who created the model in the first place. But in this case, Claude is really just doing it for you inside your context.
-
-Now you can see here, something interesting came up. It's found an error. There's a ref error in the headcount tab. And we can go over here to the headcount tab to take a look at that. So you can see, yep, there's at least one, maybe several ref errors here. The first one is in E15. And so Claude is offering to investigate and fix the references that are cascading throughout this workbook. So let's do that.
-
-So we'll tell Claude there's a ref error in cell E15 on the headcount tab. You know, can you diagnose and can you fix this? And what Claude will do is trace the error. It already understands a fair amount of the specific context from its initial analysis. And here it can see the issue, right? It can see what's going on. It understands what the broken problem is.
-
-Now, it's giving you a choice. It's saying, well, my recommendation would be to replace the formula with zero, and there's other ways to do this. You could set it to one if you are planning to hire someone, or it could be a different value you specify. So in this case, I'm actually just gonna say to Claude, use your best judgment. I could give it a specific answer to the question, saying zero, one, or other, but in this case, I wanna see what Claude does. And so Claude is going to analyze and decide essentially as it recommended to set the planned hires to zero. So now you can see that on the left, the problem has been fixed, the ref errors have gone away. And in fact, the cascade has already happened through the rest of the sheets, you know, creating the appropriate data.
-
-So now let's look at something like a scenario model, which is exactly what this model was designed for. And here's where Claude really shines. So let's say leadership asks, what if attrition runs higher than expected this year? So instead of manually updating cells and hoping you didn't break anything, you just say what you want. So I'll go back to the assumptions tab, take a look at this. I've got 10% as my attrition rate. Let's say instead that I want to update my plan to assume 15% attrition instead of 10%. Show me what changes.
-
-And what you'll see here is that Claude will make the edit and then give you an analysis across the other tabs of what actually has changed. This will also be reflected in the model itself so you can go and look at it on your own, but Claude is gonna give you a walkthrough and it's gonna help you understand what actually changed. Now the headcount projections, compensation costs, all of those things recalculated correctly because the formulas are helping to do that. It's not just individual cells. And some of this is purely built into Excel. Other things are things that Claude is able to pull out for you and also help you recalculate based on those relationships.
-
-So now let's try to visualize this data. Let's say that leadership wants a visual breakdown of headcount by department and level. We'll go over to the summary tab because that's probably the most logical place to put it. So now what we really want, let's just say a pivot table and a chart would be really helpful. So we'll give Claude that direction. And let's see what Claude does. So you can see Claude is planning to create a pivot table from the headcount data, and it's also gonna create a bar chart to go with it. And you can see this is the pivot table right here. And it managed to produce that pretty quickly. And then it's gonna create a stacked bar chart. That sounds like the right basic visual. And you can see down here, yep, that's exactly what I get. I could have given it more specific direction on formatting or on exactly how to produce this, but that really seems just about right to me. And so you can see over here, you know, essentially it's giving me the option of continuing to adjust the formatting. But there's no digging through menus. There's no formatting headaches. You just tell Claude what you need and it builds it.
-
-All right, one last thing. Let's say that you wanna add a new calculation that doesn't exist yet. So if I scroll over a little bit here, you'll see I have base salary as my last item in here. And what I'd really like is something like fully loaded cost. So let's add that. Let's add a column that calculates the fully loaded cost per employee using the rates on the assumptions tab, but in the context in this case of the headcount tab. So Claude's gonna add this column and it's gonna use a formula that references the assumptions tab, right? It's not just copying the numbers, it's building formulas. These are the things that you would need to ultimately maintain this model yourself. And so you can see here, it's putting in place fully loaded costs. And it's going to, again, calculate this based on the various things that it knows are going on in this worksheet, and then gives you a fully loaded cost for your team.
-
-So that's Claude for Excel. Whether you're exploring an unfamiliar model, debugging errors, running scenarios, or building visualizations, Claude's working alongside you. It's helping to analyze the work and actually working within your frameworks rather than giving you something that you have to copy and paste. Claude works alongside you, right in your spreadsheet. Thanks.
-
-
-
-## Video transcript
-
-# Claude in Chrome
-
-Claude for Chrome brings the power of Sonnet 4.5, our state-of-the-art model for computer use, directly to your browser. In this example, Claude is helping with a home renovation. It will organize your renovation budget, which is currently spread across a planning doc and several contractor email exchanges.
-
-Once prompted, Claude gets to work to collect the right context. In this case, finding all the relevant emails and receipts you've requested. Claude uses what it learns and actively works with your spreadsheet, tracking down the missing numbers and updating your budget in real time. Finally, Claude makes it easy for you to share your plans with your partner by drafting an email for you. But don't worry, you're still in control of the final edits before you send that email.
-
-We took many steps to build this product with safety and security at its core. For example, you control what actions Claude can take through granular permissions. We've also implemented protection against prompt injection attacks and added restrictions around what websites Claude can use. And it always asks before taking sensitive actions like making purchases. Bring Claude to your browser today.
+Those are three examples of the same idea: meeting Claude where the work is in the flow of what you’re already doing. There are many more places you can work with Claude, and the same rule holds for all of them. Whatever you’re working on next, start by considering where it lives, and work with Claude there. You’ll spend less time gathering it up and more time on what you set out to do.
 

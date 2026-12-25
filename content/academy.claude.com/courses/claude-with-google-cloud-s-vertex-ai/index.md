@@ -10,6 +10,47 @@ Working with Anthropic models through Google Cloud's Agent Platform: setup, prom
 
 66 lessons · 9 quizzesClaude on Google Cloud
 
+
+
+## This course is retiring soon.
+
+If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+### What replaces it
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-kjpsqj14.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-kjpsqj14.png)
+
+  Set up Claude on Google Cloud (Google managed)
+
+  Keep using Claude through Google Cloud’s Agent Platform, formerly Vertex AI.
+
+  ·Tutorial·20 min
+
+  Start here](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)
+- [![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)
+
+  Set up Claude on Google Cloud (Anthropic managed)
+
+  Call the Claude API, run by Anthropic, and pay through Google Cloud.
+
+  ·Tutorial·30 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed)
+- [Claude Platform 101
+
+  ·13 lessons·1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
+- [Tool use with the Messages API
+
+  ·9 lessons·1 quiz·1.5 hr](https://academy.claude.com/courses/tool-use-with-the-messages-api)
+- [Introduction to evals
+
+  ·4 lessons·1 quiz·1 hr](https://academy.claude.com/courses/introduction-to-evals)
+- [Give Claude the right context
+
+  ·11 lessons·1 quiz·2 hr](https://academy.claude.com/courses/give-claude-the-right-context)
+
+Some lessons in these courses use features that the Google managed option doesn’t support, such as code execution.
+
+Looking for a specific topic?
+
 What you’ll learnBy the end of this course, you’ll be able to
 
 - Set up and configure Claude models through Google Cloud's Agent Platform

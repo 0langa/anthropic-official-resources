@@ -1,5 +1,13 @@
 Lesson 30 of 67 · Building with the Claude APIThe text edit tool
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # The text edit tool
 
 Lesson 305 min
@@ -8,13 +16,17 @@ Sign in to save your progressYou can keep reading without an account, but comple
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fbuilding-with-the-claude-api%2Fthe-text-edit-tool)
 
-**Important Note: Tool version strings can for all model versions can be found here: [https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool)**
+**Important Note: Tool version strings for all model versions can be found here: [https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool)**
 
 Embedded media: https://www.youtube-nocookie.com/embed/uK7s4jXNZrE?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=uK7s4jXNZrE)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `005_text_editor_tool.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+To try this lesson's examples, create `main.py` in the notebook's folder and add a few lines of Python to the file. Then paste one of the example prompts between the triple quotes in the notebook's last cell.
 
 Claude comes with one built-in tool that you don't need to create from scratch: the text editor tool. This tool gives Claude the ability to work with files and directories just like you would in a standard text editor.
 
@@ -91,5 +103,15 @@ You might wonder why this tool exists when modern code editors already have AI a
 - You want to integrate file editing capabilities directly into your Claude-powered applications
 
 Essentially, the text editor tool lets you replicate much of the functionality of a fancy AI-powered code editor within your own applications, giving you fine-grained control over how Claude interacts with your file system.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 005\_text\_editor\_tool.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

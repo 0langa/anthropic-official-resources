@@ -50,7 +50,7 @@ You can also create one from inside Claude Code without leaving your terminal. J
 
 `/schedule daily dependency audit at 9am`
 
-Same idea, either entry point. Pick whichever fits your flow.
+Same idea, either entry point. Pick whichever fits your flow. Either way, check the connectors. A new task [includes all of your connected connectors by default(opens in new tab)](https://code.claude.com/docs/en/routines), and Claude can use them to write as well as read. Remove the ones the task doesn't need.
 
 ## Three things to know before you rely on cloud scheduled tasks[](https://academy.claude.com/courses/claude-code-in-action/routines-and-headless)
 

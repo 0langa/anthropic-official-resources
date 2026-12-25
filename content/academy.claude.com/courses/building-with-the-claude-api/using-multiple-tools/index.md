@@ -1,5 +1,13 @@
 Lesson 28 of 67 · Building with the Claude APIUsing multiple tools
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Using multiple tools
 
 Lesson 287 min
@@ -11,6 +19,10 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fbuilding
 Embedded media: https://www.youtube-nocookie.com/embed/vTExj1kCI5g?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=vTExj1kCI5g)
+
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_tools_009.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 Adding multiple tools to your Claude implementation becomes straightforward once you have the core tool-handling infrastructure in place. This tutorial shows how to integrate additional tools by following a simple pattern.
 
@@ -96,5 +108,15 @@ Once you have the core tool infrastructure, adding new tools follows this patter
 4. Add a case for the tool in `run_tool`
 
 This modular approach makes it easy to expand your AI assistant's capabilities without restructuring existing code. Each new tool integrates seamlessly with the existing conversation flow and tool-handling logic.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_tools\_009.ipynb, the completed notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

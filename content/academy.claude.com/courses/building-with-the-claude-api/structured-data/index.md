@@ -1,5 +1,13 @@
 Lesson 8 of 67 · Building with the Claude APIStructured data
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Structured data
 
 Lesson 815 min

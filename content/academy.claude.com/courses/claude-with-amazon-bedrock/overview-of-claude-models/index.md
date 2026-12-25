@@ -1,5 +1,13 @@
 Lesson 1 of 65 · Claude with Amazon BedrockOverview of Claude Models
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Overview of Claude Models
 
 Lesson 12 min

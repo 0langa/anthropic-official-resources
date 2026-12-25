@@ -1,5 +1,13 @@
 Lesson 22 of 67 · Building with the Claude APITool functions
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Tool functions
 
 Lesson 227 min
@@ -12,7 +20,9 @@ Embedded media: https://www.youtube-nocookie.com/embed/EaIpUid5lL8?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=EaIpUid5lL8)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `001_tools.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
 
 When building AI applications with Claude, you'll often need to give it access to real-time information or the ability to perform actions. This is where tool functions come in - they're Python functions that Claude can call when it needs additional data to help users.
 
@@ -72,5 +82,15 @@ The validation check ensures Claude can't pass an empty string for the date form
 ## Next Steps[](https://academy.claude.com/courses/building-with-the-claude-api/tool-functions)
 
 Creating the function is just the first step. Next, you'll need to write a JSON schema that describes the function to Claude, then integrate it into your chat system. This tool function approach gives Claude powerful capabilities while keeping your code organized and maintainable.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_tools.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,7 +56,7 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 11 of 254 resources
+Showing 11 of 258 resources
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -70,13 +68,37 @@ Cyber incidents are on the rise, and defenders need to move faster than ever.](h
 
 You can access Claude through your cloud provider, and now you want to bring it to your teams. Where do you start?
 
-Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)[Webinar Upcoming | Dec 22, 2026
+Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)[Webinar Upcoming | Multiple dates
+
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
+
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)[Webinar Upcoming | Multiple dates
+
+### Claude Code, Level 2: From One Change to Whole Projects
+
+90-minute virtual workshop where you take one engineering project from plan to reviewed pull request, with Claude Code doing the heavy lifting.
+
+Claude Code](https://claude.com/resources/webinars/claude-code-level-2)[Webinar Upcoming | Multiple dates
+
+### Claude Code, Level 1: From Ticket to Pull Request
+
+90-minute virtual workshop puts you in Claude Code on a real codebase, not a to-do app: a fintech merchant console you've never seen and a real ticket.
+
+Claude Code](https://claude.com/resources/webinars/claude-code-level-1)[Webinar On demand
 
 ### Scheduled tasks: hand Claude the work you repeat every week
 
 A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Webinar Dec 18, 2026
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Webinar On demand
 
 ### Connectors: put Claude to work in the tools you use every day
 
@@ -98,30 +120,6 @@ Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals fro
 
 The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
 
-Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)[Article Dec 16, 2026
-
-### How the Claude Code team uses Artifacts
-
-Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
-
-### Rethinking Claude Code best practices
-
-Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Video 6 min watch
-
-### Hill climbing with Claude Code
-
-An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)[Webinar Dec 14, 2026
-
-### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
-
-A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
 
 [View more](https://claude.com/resources/best-practices?page=2)

@@ -1,5 +1,13 @@
 Lesson 8 of 65 · Claude with Amazon BedrockControlling model output
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Controlling model output
 
 Lesson 810 min

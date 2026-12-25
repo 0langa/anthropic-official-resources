@@ -1,5 +1,13 @@
 Lesson 62 of 66 · Claude on Google CloudChaining workflows
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Chaining workflows
 
 Lesson 623 min

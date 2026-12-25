@@ -1,5 +1,13 @@
 Lesson 3 of 65 · Claude with Amazon BedrockMaking a request
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Making a request
 
 Lesson 310 min

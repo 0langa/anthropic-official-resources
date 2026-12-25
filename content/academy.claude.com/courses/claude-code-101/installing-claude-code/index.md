@@ -49,7 +49,7 @@ You'll go through some initial setup steps like choosing your color theme and si
 
 ![Claude Code login method selection: subscription, API, or third-party platform](https://academy.claude.com/assets/media/6000796786763c8a1862b6cbfbcb1d7b99a61503fd9faf6c39f6e2b98d644119.jpg)
 
-Whatever directory you run `claude` in, it will have access to that directory and all of its subfolders.
+Whatever directory you run `claude` in, it will have access to that directory and all of its subfolders. Depending on your [permission mode(opens in new tab)](https://code.claude.com/docs/en/permission-modes), Claude can also work with files outside that directory without asking.
 
 ## Visual Studio Code[](https://academy.claude.com/courses/claude-code-101/installing-claude-code)
 

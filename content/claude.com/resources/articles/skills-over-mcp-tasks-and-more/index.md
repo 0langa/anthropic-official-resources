@@ -6,6 +6,8 @@
 - Reading time 6 min
 - ShareCopy link
 
+***Update, December 18, 2026:** Skills over MCP is now generally available. [Learn more](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available).*
+
 Skills over MCP is now in public beta in Claude, so MCP servers can ship skills alongside their tools. We're also giving servers ways to handle longer, more interactive work with Claude: Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.
 
 Two years ago, Anthropic [launched the Model Context Protocol (MCP)](https://www.anthropic.com/news/model-context-protocol) as a new standard for connecting AI agents to the systems where data lives. The spec has kept evolving to meet the connectivity needs of agents in production, and is becoming foundational for agentic messaging and orchestration.
@@ -23,7 +25,7 @@ Skills can cover best practices, step-by-step workflows, or even playbooks tailo
 - [Atlassian](https://claude.com/marketplace/connectors/atlassian) helps Claude draw on deep organizational context for insights and work analysis.
 - [Carta](https://claude.com/marketplace/connectors/carta) will help Claude draft and issue equity from an uploaded document (coming soon).
 
-Skills over MCP is in public beta in Claude and Claude Code, on by default for Pro, Max, and Ultra plans and available to Team plans once an admin enables it. Coming soon to Enterprise.
+Skills over MCP is generally available in Claude and Claude Code, on by default for Pro, Max, and Ultra plans. On Team and Enterprise plans, it is off by default, and your organization can turn it on.
 
 ![Skills over MCP (beta): an MCP server ships three layers to Claude. Skills carry domain knowledge tailored to each user or org, tools are actions Claude can take, and resources are context Claude can pull in. Skills load only when needed and update with the server.](https://assets.claude.com/c801d50355ebd35519eb1d82598a4c903298e966.png)
 
@@ -72,7 +74,21 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
+
+### Claude Opus 5.6 and Claude Sonnet 5.6
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)[Article Dec 17, 2026
 
 ### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
 
@@ -92,19 +108,7 @@ Claude apps](https://claude.com/resources/articles/connect-plugins-with-claude-a
 
 ### Advancing Claude for Microsoft 365
 
-Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)[Article Dec 15, 2026
-
-### Making Claude Science easier to use and share
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
-Claude Science](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)[Article Dec 15, 2026
-
-### Bringing Salesforce into Claude
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.
-
-Claude Enterprise](https://claude.com/resources/articles/salesforce-in-claude)
+Claude Enterprise](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
 
 View more
 

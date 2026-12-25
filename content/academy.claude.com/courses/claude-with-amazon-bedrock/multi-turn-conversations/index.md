@@ -1,5 +1,13 @@
 Lesson 4 of 65 · Claude with Amazon BedrockMulti-Turn conversations
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Multi-Turn conversations
 
 Lesson 47 min

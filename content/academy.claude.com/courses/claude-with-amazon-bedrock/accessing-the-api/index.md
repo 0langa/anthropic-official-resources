@@ -1,5 +1,13 @@
 Lesson 2 of 65 · Claude with Amazon BedrockAccessing the API
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Accessing the API
 
 Lesson 21 min

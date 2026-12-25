@@ -1,5 +1,13 @@
 Lesson 18 of 67 · Building with the Claude APIStructure with XML tags
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Structure with XML tags
 
 Lesson 184 min

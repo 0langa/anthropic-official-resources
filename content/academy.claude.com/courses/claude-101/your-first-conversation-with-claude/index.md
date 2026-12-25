@@ -1,211 +1,180 @@
-Lesson 2 of 13 · Claude 101Your first conversation with Claude
+Lesson 2 of 9 · Claude 101Start your first conversation
 
-# Your first conversation with Claude
+# Start your first conversation
 
-Lesson 215 min
+Lesson 29 min
 
 In this lessonBy the end, you’ll be able to
 
-- Start a new conversation with Claude and navigate the interface
-- Write effective prompts using clear, specific language
-- Upload files and images to provide Claude with additional context
-- Use follow-up messages to iterate and refine Claude's responses
+- Work with Claude on a real task to go from a message to a finished result
+- Set a clear goal and give Claude the context it needs to do the work well
+- Refine what Claude drafts, and verify it before you use it
 
 Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101%2Fyour-first-conversation-with-claude)
 
-## Video: Getting started with Claude.ai[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+## Your direction shapes the result[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
 
-Embedded media: https://www.youtube-nocookie.com/embed/0vZ\_UVLhSQQ?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Hand off a task, and Claude can take it from your first message to finished work. Share 200 survey responses, and get a memo on what to fix first. Hand over a year of expenses, and get a budget that shows where you can save. Talk through a rough idea, and get a proposal you can pitch tomorrow. Claude takes on the complex work, while you make the decisions that shape the result.
 
-Getting started with Claude.ai
+Watch Rosa, a facilities manager, walk through her first conversation with Claude to prepare for a quarterly review with her repair company.
 
-Imagine this: you're looking at a blank page, wrestling with a big, complex project, and not sure where to start. What if you had a partner who could help you break it down? Claude is a powerful, intelligent collaborator that amplifies your capabilities across all of your work. Claude brings AI intelligence, but you bring the context and expertise that makes the work meaningful.
+Embedded media: https://www.youtube-nocookie.com/embed/-\_774bvJu5s?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-Let's explore chatting with Claude, beginning with the sidebar. Here you will encounter icons for creating new chats and jumping back into old ones. There are options for projects where you can organize your conversations with persistent context and custom instructions, and then artifacts which allow you to turn ideas into shareable apps, tools, or content. No matter what you hope to accomplish, Claude offers support to achieve your goals.
+Start your first conversation · 4 min
 
-All interactions with Claude begin with a prompt, and these prompts, combined with other context, impact its response. The best approach when speaking to Claude is like you would a coworker: naturally, concisely, and conversational. But you may ask, what is a good prompt?
+Rosa is a facilities manager at a grocery chain. On Thursday, she has a big quarterly review with the company that repairs her store’s fridges and freezers. Before she can think about what to say in the meeting, she has to do a lot of work to prepare. First, she tracks down the material: a quarter’s worth of notes and meetings, the repair spreadsheet, and the contract. Then she goes through it all: what was promised and what actually happened. Then she writes the prep note: one structured page. Last comes the real thinking: how she’ll negotiate once she’s in the room.
 
-Before your next conversation with Claude, consider a few things. One, setting the stage. What is your role and what are your objectives? Is there context about your work that Claude should know about? Two, defining the task. What action do you want Claude to take? Do you want Claude to write, analyze, build, etc.? Three, specifying rules. Is there a style or tone you want Claude to use? Are there examples that you can attach to show Claude?
+Now, watch what happens when she tries it with Claude. She’ll set the goal, bring the context, refine the draft, and verify the result.
 
-Let's review this prompt below. First, we're setting the stage by telling Claude this is for an investor pitch deck for a new indie streaming app. That's the context and the objective. Then, we define the task clearly by providing relevant details. Finally, we specify the rules by using current web research with citations, structuring it as a professional report, which tells Claude exactly what style and format we need. Perfect.
+First, Rosa sets the goal. She says what she wants: a prep note that shows where the repair company met the contract and where it fell short. And she describes what good looks like. One page, last quarter’s promises first, then this quarter’s numbers, how fast a technician showed up against what the contract says. Then, the open problems.
 
-With your basic prompt in place, now comes the real power move: adding your specific context to make Claude's response truly tailored to your needs. When you upload relevant documents or background information into a specific chat, Claude considers that context in its response, whether that's company documents, project files, or background research. Think of it as a shortcut so that Claude can understand what your needs are. Claude can intake and output many file types such as PDF, CSV, docs, and more.
+In her message to Claude, Rosa brings the context. Some of it lives only in her head. What this review is for isn’t written down anywhere. The contract is up for renewal, and she wants to walk out with her asks agreed. The rest is in her files, scattered across folders in her drive. And she mentions that too. Claude can’t reach her drive yet, so it offers to connect. Rosa gives Claude permission. Claude searches her drive, finds all 53 files, and reads them. For Rosa, that would have been an afternoon of digging.
 
-In the search and tools menu, you can level up your experience yet again by giving Claude access to more tools, to pull in more context, and it will pull in these tools as needed while solving your request. You might toggle on options like web search to let Claude research current market data, or use connected data sources to pull from Google Drive, allowing access to real-time information. Claude will choose the right approach.
+Before it writes anything, Claude comes back with a question: "Should the note focus on emergency repairs or routine ones?" Rosa answers: "Both, but lead with emergencies. Those are the ones that cost us stock." With her answer, Claude writes a first draft of the prep note. It’s one page, in the order Rosa asked for. In the first section, last quarter’s promises, Claude flagged one that was never kept: a second technician on call for nights and weekends. Rosa had forgotten about that, so she asks: "Where was that promised?" Claude points her to the notes from last quarter’s meeting. The numbers lead with emergencies. Eighteen calls, but only 13 met the contract’s required response time.
 
-While those options directly impact the information Claude has access to, there are a few more ways to customize how Claude responds. You could choose the best Claude model for your task. To use the model selector, start chatting with Claude or open an existing chat. The selected model will appear under your text input. To change it, click on the model name and choose which model of Claude you'd like to chat with instead. Changing the model will result in a new chat.
+The note may look finished, but it only says what happened. It doesn’t yet say what she wants. So it’s a first draft. Claude did the digging, so Rosa’s time now goes to the thinking. For each open problem, Rosa tells Claude what she’ll ask for, and she adds a problem that isn’t in her files yet. A freezer that failed again yesterday just a few weeks after its last repair. Claude works it all in and trims the rest, so the note still fits on one page. Now the note is what Rosa will press for on Thursday.
 
-Claude currently supports numerous models with distinct capabilities intended to meet specific user's needs. Use the Claude Opus model for your most complex tasks. It's the largest scale model with hybrid reasoning capabilities, for example, running a multi-step financial analysis. Claude Sonnet is the best choice for everyday users and is our recommended default model. It balances sophisticated capabilities with cost effectiveness. Think of it like choosing the right tool for the job. You can always switch models based on what you're trying to accomplish.
+Finally, Rosa gives everything a last review. Before she trusts the numbers, she spot-checks one herself against the source: the slowest emergency call, 9 hours and 40 minutes at Store 4. She finds that row in the repair spreadsheet. It matches. She makes sure because she knows that on Thursday, she’ll be quoting these numbers across the table.
 
-Extended thinking mode is particularly valuable for complex thinking and analysis, though it increases latency and may not be necessary for simple questions and everyday conversations. To get the fastest output for more straightforward tasks, you can start with Sonnet models and leave thinking mode off. If you need more support, you can change the model or turn on thinking mode.
+When Thursday comes in, she walks in with her asks and a note that backs up every one of them. In one conversation with Claude, Rosa went from a pile of sources to a note she can stand behind. Claude did the digging; her time went to the thinking only she could do.
 
-Claude Sonnet enables Claude to conduct systematic multi-angle investigations by automatically breaking down complex questions and exploring hundreds of sources to deliver comprehensive, cited reports in five to 45 minutes. Claude does the research for you while you focus on other high-value work.
+So in your own first conversation, take the same four steps Rosa did. Set the goal: Define for Claude what you want and what good looks like. Bring the context: Tell Claude the information that only you know, and ensure it has access to the data and files it needs. Refine the draft: Give Claude feedback on what works and what needs to change. Verify the result: Review Claude’s work. And know that the more that’s riding on the output, the closer you should check.
 
-Now just wait as Claude delivers to you a well-crafted response that effectively accomplishes your task. But the real power of Claude comes with continued and frequent communication, not just one-off prompts. The more you interact with Claude, the better it becomes at understanding your communication style and preferences for future conversations.
+In the rest of this course, we’ll unpack some of the other aspects of what you saw. Such as how to connect Claude to your tools. How to build a document with it. And other ways to make it a valuable collaborator. In the meantime, you can still give this a try. Pick one real job from your week and start the conversation.
 
-Working with Claude, you have a great partner and a powerful intelligent collaborator that amplifies your capabilities across everything you work on. Claude brings AI intelligence to your work. You bring the context and expertise that makes the work meaningful.
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=-_774bvJu5s)
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=0vZ_UVLhSQQ)
+Here's what Rosa's conversation showed about directing Claude:
 
-*This video was published in December 2025, and parts of Claude have changed since:*
+- Tell Claude what you're looking for. Rosa asked for a one-page note in three parts, and the draft followed her order.
+- Share the background and files Claude needs. Rosa explained the contract renewal, then let Claude search her drive.
+- Refine the draft with your ideas and expertise. Rosa added her asks and the latest freezer failure to a note that reported the quarter.
+- Check key facts against the source. Rosa compared one of the document's numbers to the original spreadsheet before quoting it to her repair company.
 
-- The "Use style" menu is gone.
-- Most options in the search and tools menu are now under the **+** button in the message box. On some accounts, the connectors you've added are listed there under **Plugins**.
-- In the [new Claude experience(opens in new tab)](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude), there's no web search switch. Claude searches when it helps (on Team and Enterprise plans, once an Owner has turned web search on).
-- The long, cited reports come from Research, a feature of paid plans that lesson 10 covers.
-- To change how much Claude thinks, click the model name, then **Effort**. On the newest models thinking is always on, so choose a lower effort for a faster answer. Some older models have a **Thinking** or **Extended** switch, under **Effort** or directly in the model menu.
-- The model list has changed, not every model is on every plan, and you can now switch models in the middle of a chat. See [Change the model, effort, and thinking settings(opens in new tab)](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings).
+## Choose how to ask[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
 
-## Key takeaways[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+Claude collaborates with you in conversation. It can answer a quick question, and it can also complete a task from start to finish. The way you ask decides what you get back:
 
-- Claude is a powerful, intelligent collaborator that amplifies your capabilities across all of your work. Claude brings intelligence, but you bring the context and expertise that make the work meaningful.
-- The best approach is to speak to Claude like you would speak to a coworker: naturally, concisely, and conversationally.
-- Before your next conversation with Claude, consider: **setting the stage** (your role, objectives, and context), **defining the task** (what action you want Claude to take), and **specifying rules** (style, tone, and examples).
-- When you upload relevant documents or background information into a chat, Claude considers that content in its response—think of it as a shortcut so Claude can understand what your needs are.
-- The real power of Claude comes with continued and frequent communication, not just one-off prompts.
+- **Ask a question:** "How should I analyze customer feedback?" gets you advice to act on.
+- **Hand off a task:** "Analyze these 200 survey responses and write up what we should fix first" gets you a memo you can take to your team.
+- **Think it through first:** "Talk this through with me before you make anything" gets you a conversation about your options.
 
-## Starting your first conversation[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+As Claude works, you can follow its progress and redirect it, so you don't have to wait for a finished draft to change course.
 
-When you open Claude.ai, you'll see a clean interface with a message box.
+## Set the goal[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
 
-Your prompts can range from simple questions (like brainstorming code names for a new feature) to complex requests to co-create files.
+A conversation with Claude starts with a prompt, the message that tells Claude what you need. Claude can take one prompt in many different directions, so set a clear goal by telling it:
 
-## Writing effective prompts[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+- **What you want:** Name the result and what it has to achieve. You can say, "Write a memo that helps leadership decide what to fix first."
+- **What good looks like:** Describe the standards you'll judge the result by, such as its length or its order. You can say, "Keep it to one page, and start with the recommendation."
 
-All interactions with Claude begin with a prompt, and these prompts, combined with other context, impact Claude's response. Write your prompt as if you were talking to a coworker.
+When Claude knows both, the first draft can start close to the work you have in mind, and you can measure it against your standards.
 
-But you may ask, what is a good prompt? Before your next conversation with Claude, consider a few things:
+
 
-1. **Setting the stage:** What is your role and what are your objectives? Is there context about your work that Claude should know about?
-2. **Defining the task:** What action do you want Claude to take? Do you want Claude to write, analyze, build, or something else?
-3. **Specifying rules:** What's the style or tone you want Claude to use? Are there examples that you can attach to show Claude what you're looking for?
+Not sure what you want yet?
 
-### Putting it together[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+Ask Claude to help you work it out. You can say, "Ask me a few questions to help me set a goal."
 
-Here's an example prompt that uses all three elements:
+## Bring the context[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
 
-I'm the marketing lead at an indie streaming startup, and we're preparing an investor pitch deck for Series A investors. Can you research the current state of the independent film streaming market and identify key trends, competitor positioning, and growth opportunities? Use current web research with citations and structure it as a professional report of up to 5 pages, with an executive summary, market analysis, competitive landscape, and growth opportunities.
+Your goal tells Claude what to build, and context supplies the facts and priorities behind it. Bring two kinds of context:
+
+- **What's in your files:** Attach your files, or connect the app that holds them. Claude can work across many files, and you don't need to sort them.
+- **What only you know:** Tell Claude what isn't written down, such as why the work matters now. Even one sentence can help Claude give you what you're looking for.
+
+Claude may also ask questions that draw out more of what you know. Together, you arrive at a fuller picture than either could bring alone.
+
+## Refine the draft[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+
+Treat what Claude produces as a first draft, even when it looks complete. You can shape the next version in any of these ways:
+
+- **Ask a follow-up question:** Get more detail, a different angle, or the reasoning behind a choice. You can ask, "Which responses mention hold times?"
+- **Give feedback:** Share what's working as well as what isn't, so Claude has an example to follow. You can say, "The first section works because it quotes a customer, so do the same for the others."
+- **Add new information:** Tell Claude what you've decided or learned since you started. You can say, "The support team agreed to the new schedule, so add the next steps."
+
+Expect to iterate when you work with Claude. That back-and-forth is how the draft comes to reflect your expertise and judgment.
+
+## Verify the result[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+
+Refining shapes the work to your goal, and verifying confirms you can rely on it. Like any AI model, Claude can make mistakes, even in work that looks polished. Before you use the work, review it from start to finish for:
+
+- **Accuracy:** Facts, numbers, dates, names, and quotes should match a current source, since details like prices and policies tend to change. Ask Claude where a detail came from, then open that source and compare the two yourself.
+- **Completeness:** The work should cover what you asked for. Ask Claude what it left out or couldn't find.
+- **Reasoning:** Conclusions should follow from the facts. Ask Claude how it reached them and what it assumed, then decide whether you agree.
+
+Check more closely when more is riding on the work, so you can share it and answer questions about it with confidence.
+
+Setting a goal, bringing context, refining, and verifying all shape the result. Put them together below to see how a request becomes a printer guide your office can use.
+
+Walkthrough: build a message to Claude by adding a goal and context, then watch Claude draft a one-page printer guide, refine it with feedback, and verify it before sharing, showing how these steps combine in one conversation.
+
+Make a printer guide with Claude
+
+Write a message…
+
+Set the goal
+
+What you wantWhat good looks like
+
+Bring the context
+
+What only you knowWhat’s in your files
+
+Reset
+
+Examples are fictional. These are illustrations, not exact product screens, and may be simplified for clarity, so what you see may look different. Features and availability vary by plan and your organization's settings.
+
+## Try it[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
+
+Choose a task to hand to Claude, and direct it to a result you're ready to use. Start with work you know well enough to check and refine.
+
+Below is a prompt you can try to help you get started. Replace anything in brackets to add your own details:
+
+Create [a project update] for [our leadership team], so they can [decide whether to move our deadline]. Make it short enough to read in two minutes, and start with the decision we need. I've attached my notes and our project plan. For context, [their biggest concern is the budget].
 
 
 
 Open in Claude
 
-In this prompt:
+When the draft comes back, refine it until it meets your goal. Then check the details before you use it.
 
-Prompt
+Here are three more tasks you could hand off:
 
-**Setting the stage.** We tell Claude this is for an investor pitch deck
-for an indie streaming startup. That's the context and objective.
-
-Prompt
-
-**Defining the task.** We provide the specific action (research the
-market) with relevant details (trends, competitors, opportunities).
-
-Prompt
-
-**Specifying rules.** We ask for current web research with citations,
-structured as a professional report—telling Claude exactly what style and
-format we need.
-
-**Want to go deeper?** This prompt framework is adapted from the **4D Framework for AI Fluency**, developed through research collaboration between Professor Rick Dakan (Ringling College of Art and Design) and Professor Joseph Feller (University College Cork). The framework identifies four core competencies—Delegation, Description, Discernment, and Diligence—that enable effective collaboration with AI.
-
-[Take our free AI Fluency course(opens in new tab)](https://academy.claude.com/courses/ai-fluency-framework-foundations) to learn how all four competencies work together to enable efficient, effective, ethical, and safe AI use.
-
-## Adding context[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
-
-Uploads, connectors, and custom preferences offer ways to give Claude even more context about your work.
-
-Claude can analyze both text and visual elements (like images, charts, and graphics) in PDFs and other documents. Supported file types include PDF, DOCX, CSV, TXT, and common image formats like PNG and JPEG.
-
-Some practical ways to use file uploads:
-
-- Upload a document and ask Claude to summarize the key points
-- Share an image and ask Claude to describe or analyze what it sees
-- Attach a spreadsheet and ask Claude to identify trends in the data
-- Upload code and ask Claude to explain how it works or find bugs
-
-Once uploaded, Claude will automatically attempt to parse the file's content. In the chat, the file appears as an attachment and you can then prompt Claude about it.
-
-
-
-Pro tip
-
-If you'd like Claude to consider specific preferences in every response, click
-your name or initials in the lower left corner, choose **Settings**, and
-search for **Instructions**. What you write there applies to every
-conversation. In a phone browser, open the menu at the top left to find your
-name. Settings has no search box there, so choose the **Your Claude** tab
-(**Account** in the older Settings layout).
-
-## Iterating on Claude's responses[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
-
-Conversations with Claude are meant to be iterative. Chaining bite-sized prompts together allows for a natural dialogue where you guide the conversation based on Claude's replies.
-
-If Claude's first response isn't quite what you wanted, you have several options:
-
-**Ask follow-up questions**: Build on Claude's response by asking for more detail, a different angle, or clarification. For example: "Can you expand on the second point?" or "That's helpful, but can you make it more concise?"
-
-**Provide feedback**: Tell Claude what you liked and didn't like about its response. "This is good, but the tone is too formal. Can you make it more conversational?"
-
-**Redirect or restart:** If Claude went in a different direction than you intended, simply steer it back. "Actually, I was asking about X, not Y. Let me clarify...". Worst case, restart your conversation in a new chat to fully refresh the context.
-
-
-
-Pro tip
-
-You can also click the pencil icon on any of your messages to edit and
-resubmit your prompt — useful when you want to refine your request rather
-than add a new message.
-
-## Personalizing Claude[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
-
-There are two features that help Claude work better for you over time to increase the power of your prompts.
-
-**Memory** automatically saves key context from your conversations (your role, preferences, past decisions, and working style) so you don't have to repeat yourself every time you start a new chat. For example, if you tell Claude you work in marketing at a B2B company, it'll remember that context going forward. To turn memory on or off, or to review, edit, or delete anything Claude remembers, open Settings and search for **Memory** (in a phone browser, look under **Your Claude** or **Memory**). The on/off switch is **Generate memory from chats**. Memory syncs across all your devices. On Free, Pro, Max, and Ultra plans, check that it's on if you want Claude to remember. On Team and Enterprise plans, it may start on or off, [depending on your organization(opens in new tab)](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context), and you can change it yourself unless it's turned off for your organization.
-
-**Skills** are reusable sets of instructions that teach Claude how to approach specific tasks and workflows. They can encode your preferences for everything from how you write and the output formats you want to the specific processes you follow, the expertise you want applied, or how you like different types of work handled. Claude applies them automatically whenever they're relevant. Lesson 7, Working with skills, shows you how to enable and create them; for a quick overview, visit the [Anthropic Help Center(opens in new tab)](https://support.claude.com/en/articles/12512176-what-are-skills).
-
-## Put it into practice[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
-
-Before moving on, try prompting Claude with a question or task. If you need an idea to get started, feel free to explore our [use-case gallery(opens in new tab)](https://academy.claude.com/all).
+- **Draft an onboarding plan:** Share what the role involves, and tell Claude what helped you most when you were new.
+- **Rewrite a confusing policy:** Share the policy, and tell Claude where people get stuck.
+- **Plan a volunteer day:** Share your budget and group size, and tell Claude which causes your team cares about.
 
 ## What's next[](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
 
-In the next lesson, we'll explore how to give Claude direction—adjusting its tone, format, and approach to match exactly what you need.
+You can now take a task from your first message to finished work. Next, you'll extend what Claude can do by connecting it to your apps like email or your drive so you can take on more complex work together.
 
 Was this helpful?
 
 
 ## Video transcript
 
-# Your first conversation with Claude
+# Start your first conversation
 
-Imagine this: you're looking at a blank page, wrestling with a big, complex project, and not sure where to start. What if you had a partner who could help you break it down? Claude is a powerful, intelligent collaborator that amplifies your capabilities across all of your work. Claude brings AI intelligence, but you bring the context and expertise that makes the work meaningful.
+Rosa is a facilities manager at a grocery chain. On Thursday, she has a big quarterly review with the company that repairs her store’s fridges and freezers. Before she can think about what to say in the meeting, she has to do a lot of work to prepare. First, she tracks down the material: a quarter’s worth of notes and meetings, the repair spreadsheet, and the contract. Then she goes through it all: what was promised and what actually happened. Then she writes the prep note: one structured page. Last comes the real thinking: how she’ll negotiate once she’s in the room.
 
-Let's explore chatting with Claude, beginning with the sidebar. Here you will encounter icons for creating new chats and jumping back into old ones. There are options for projects where you can organize your conversations with persistent context and custom instructions, and then artifacts which allow you to turn ideas into shareable apps, tools, or content. No matter what you hope to accomplish, Claude offers support to achieve your goals.
+Now, watch what happens when she tries it with Claude. She’ll set the goal, bring the context, refine the draft, and verify the result.
 
-All interactions with Claude begin with a prompt, and these prompts, combined with other context, impact its response. The best approach when speaking to Claude is like you would a coworker: naturally, concisely, and conversational. But you may ask, what is a good prompt?
+First, Rosa sets the goal. She says what she wants: a prep note that shows where the repair company met the contract and where it fell short. And she describes what good looks like. One page, last quarter’s promises first, then this quarter’s numbers, how fast a technician showed up against what the contract says. Then, the open problems.
 
-Before your next conversation with Claude, consider a few things. One, setting the stage. What is your role and what are your objectives? Is there context about your work that Claude should know about? Two, defining the task. What action do you want Claude to take? Do you want Claude to write, analyze, build, etc.? Three, specifying rules. Is there a style or tone you want Claude to use? Are there examples that you can attach to show Claude?
+In her message to Claude, Rosa brings the context. Some of it lives only in her head. What this review is for isn’t written down anywhere. The contract is up for renewal, and she wants to walk out with her asks agreed. The rest is in her files, scattered across folders in her drive. And she mentions that too. Claude can’t reach her drive yet, so it offers to connect. Rosa gives Claude permission. Claude searches her drive, finds all 53 files, and reads them. For Rosa, that would have been an afternoon of digging.
 
-Let's review this prompt below. First, we're setting the stage by telling Claude this is for an investor pitch deck for a new indie streaming app. That's the context and the objective. Then, we define the task clearly by providing relevant details. Finally, we specify the rules by using current web research with citations, structuring it as a professional report, which tells Claude exactly what style and format we need. Perfect.
+Before it writes anything, Claude comes back with a question: "Should the note focus on emergency repairs or routine ones?" Rosa answers: "Both, but lead with emergencies. Those are the ones that cost us stock." With her answer, Claude writes a first draft of the prep note. It’s one page, in the order Rosa asked for. In the first section, last quarter’s promises, Claude flagged one that was never kept: a second technician on call for nights and weekends. Rosa had forgotten about that, so she asks: "Where was that promised?" Claude points her to the notes from last quarter’s meeting. The numbers lead with emergencies. Eighteen calls, but only 13 met the contract’s required response time.
 
-With your basic prompt in place, now comes the real power move: adding your specific context to make Claude's response truly tailored to your needs. When you upload relevant documents or background information into a specific chat, Claude considers that context in its response, whether that's company documents, project files, or background research. Think of it as a shortcut so that Claude can understand what your needs are. Claude can intake and output many file types such as PDF, CSV, docs, and more.
+The note may look finished, but it only says what happened. It doesn’t yet say what she wants. So it’s a first draft. Claude did the digging, so Rosa’s time now goes to the thinking. For each open problem, Rosa tells Claude what she’ll ask for, and she adds a problem that isn’t in her files yet. A freezer that failed again yesterday just a few weeks after its last repair. Claude works it all in and trims the rest, so the note still fits on one page. Now the note is what Rosa will press for on Thursday.
 
-In the search and tools menu, you can level up your experience yet again by giving Claude access to more tools, to pull in more context, and it will pull in these tools as needed while solving your request. You might toggle on options like web search to let Claude research current market data, or use connected data sources to pull from Google Drive, allowing access to real-time information. Claude will choose the right approach.
+Finally, Rosa gives everything a last review. Before she trusts the numbers, she spot-checks one herself against the source: the slowest emergency call, 9 hours and 40 minutes at Store 4. She finds that row in the repair spreadsheet. It matches. She makes sure because she knows that on Thursday, she’ll be quoting these numbers across the table.
 
-While those options directly impact the information Claude has access to, there are a few more ways to customize how Claude responds. You could choose the best Claude model for your task. To use the model selector, start chatting with Claude or open an existing chat. The selected model will appear under your text input. To change it, click on the model name and choose which model of Claude you'd like to chat with instead. Changing the model will result in a new chat.
+When Thursday comes in, she walks in with her asks and a note that backs up every one of them. In one conversation with Claude, Rosa went from a pile of sources to a note she can stand behind. Claude did the digging; her time went to the thinking only she could do.
 
-Claude currently supports numerous models with distinct capabilities intended to meet specific user's needs. Use the Claude Opus model for your most complex tasks. It's the largest scale model with hybrid reasoning capabilities, for example, running a multi-step financial analysis. Claude Sonnet is the best choice for everyday users and is our recommended default model. It balances sophisticated capabilities with cost effectiveness. Think of it like choosing the right tool for the job. You can always switch models based on what you're trying to accomplish.
+So in your own first conversation, take the same four steps Rosa did. Set the goal: Define for Claude what you want and what good looks like. Bring the context: Tell Claude the information that only you know, and ensure it has access to the data and files it needs. Refine the draft: Give Claude feedback on what works and what needs to change. Verify the result: Review Claude’s work. And know that the more that’s riding on the output, the closer you should check.
 
-Extended thinking mode is particularly valuable for complex thinking and analysis, though it increases latency and may not be necessary for simple questions and everyday conversations. To get the fastest output for more straightforward tasks, you can start with Sonnet models and leave thinking mode off. If you need more support, you can change the model or turn on thinking mode.
-
-Claude Sonnet enables Claude to conduct systematic multi-angle investigations by automatically breaking down complex questions and exploring hundreds of sources to deliver comprehensive, cited reports in five to 45 minutes. Claude does the research for you while you focus on other high-value work.
-
-Now just wait as Claude delivers to you a well-crafted response that effectively accomplishes your task. But the real power of Claude comes with continued and frequent communication, not just one-off prompts. The more you interact with Claude, the better it becomes at understanding your communication style and preferences for future conversations.
-
-Working with Claude, you have a great partner and a powerful intelligent collaborator that amplifies your capabilities across everything you work on. Claude brings AI intelligence to your work. You bring the context and expertise that makes the work meaningful.
+In the rest of this course, we’ll unpack some of the other aspects of what you saw. Such as how to connect Claude to your tools. How to build a document with it. And other ways to make it a valuable collaborator. In the meantime, you can still give this a try. Pick one real job from your week and start the conversation.
 

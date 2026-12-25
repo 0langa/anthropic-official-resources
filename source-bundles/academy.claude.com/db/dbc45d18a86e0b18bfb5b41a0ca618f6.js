@@ -1,0 +1,5 @@
+import{n as e,r as t}from"../../../react-m2eh7lvh.js";var n=t();function r(t){let r={h2:"h2",p:"p",...e(),...t.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.p,{children:"Collaborate with Claude on work you care about, from your first message to a result you're ready to share."}),`
+`,(0,n.jsx)(r.h2,{id:"before-you-start",children:"Before you start"}),`
+`,(0,n.jsx)(r.p,{children:"A free Claude account gets you started. Some features depend on your plan and your organization's settings."}),`
+`,(0,n.jsx)(r.h2,{id:"who-this-course-is-for",children:"Who this course is for"}),`
+`,(0,n.jsx)(r.p,{children:"Anyone who wants to get more from Claude, at work or at home, whether you're new to AI or already use it."})]})}function i(t={}){let{wrapper:i}={...e(),...t.components};return i?(0,n.jsx)(i,{...t,children:(0,n.jsx)(r,{...t})}):r(t)}export{i as default};

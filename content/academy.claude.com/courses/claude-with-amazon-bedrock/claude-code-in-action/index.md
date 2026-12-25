@@ -1,5 +1,13 @@
 Lesson 59 of 65 · Claude with Amazon BedrockClaude Code in action
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Claude Code in action
 
 Lesson 592 min

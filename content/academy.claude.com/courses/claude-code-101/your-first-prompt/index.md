@@ -19,13 +19,20 @@ prompt, here are some things to consider that can both protect you and make
 things easier.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=gbetp6D7J_Q)
+
+
+Permission modes and plan mode have changed since this video was recorded.
+Terminal sessions start in auto mode by default, so Claude edits files and
+runs most commands without asking. To follow along in plan mode, run
+`claude --permission-mode plan`. Commands that Claude runs while planning can
+still change your files.
 
 ## Choosing a Permission Mode[](https://academy.claude.com/courses/claude-code-101/your-first-prompt)
 
 You can choose how much oversight to keep while Claude works. Terminal sessions [start in auto mode(opens in new tab)](https://code.claude.com/docs/en/permission-modes) by default. Press `Shift + Tab` to cycle between modes.
 
 - **Manual mode:** Claude asks permission before it edits a file or runs a command, apart from a built-in set of read-only commands like `ls` and `git status`.
-- **Accept edits mode:** File edits and common filesystem commands like `mkdir`, `mv`, and `rm` are automatically approved, but other commands ask as they do in manual mode.
+- **Accept edits mode:** File edits and common filesystem commands like `mkdir`, `cp`, and `rm` are automatically approved. On your computer, other commands ask as they do in manual mode. In most cloud sessions, such as Claude Code on the web, [most commands run without asking(opens in new tab)](https://code.claude.com/docs/en/desktop).
 - **Auto mode:** Claude works without routine permission prompts while a background safety check screens most actions; when something is blocked, Claude usually finds a safer approach or asks you for the go-ahead.
 
 There's no right or wrong answer — it's whatever you're comfortable with.
@@ -34,7 +41,7 @@ There's no right or wrong answer — it's whatever you're comfortable with.
 
 ## Plan Mode[](https://academy.claude.com/courses/claude-code-101/your-first-prompt)
 
-Within the `Shift + Tab` menu is **Plan Mode**. Plan mode takes your prompt, then reads files and runs shell commands to analyze your codebase and research your suggested implementation, without editing your source files. It will ask clarifying questions along the way, then return a detailed plan it can execute.
+Within the `Shift + Tab` menu is **Plan Mode**. Plan mode takes your prompt, then reads files and runs shell commands to analyze your codebase and research your suggested implementation. Claude is told not to edit your source files. It will ask clarifying questions along the way, then return a detailed plan it can execute. By default, where auto mode is available, [shell commands(opens in new tab)](https://code.claude.com/docs/en/permission-modes) that pass its safety check run without asking.
 
 Plan mode is great for planning complex changes or doing a safe code review. Many times you'll be asking Claude to handle multi-step implementations toward a feature, and this is exactly where Plan Mode excels.
 
@@ -69,13 +76,13 @@ Was this helpful?
 
 # Your first prompt
 
-Correction: The video says Auto Accept mode asks before every command. It doesn't. The words in brackets, at 0:26, correct what the video says.
+Correction: The video says Auto Accept mode asks before every command. It doesn't. The words in brackets, at 0:26, correct what the video says. At 0:43, the video also says plan mode uses read-only tools. Plan mode isn't limited to those. By default, other commands and some edits run without asking once auto mode's safety check approves them.
 
 You talk to Claude Code like you would talk to any AI assistant. When entering your prompt, here are some things that you can consider that can both protect and make things easier for you.
 
-You can choose whether Claude auto accepts every file change it suggests or require it to ask you for explicit permission each time. With Shift plus Tab, you can cycle between both modes. In Auto Accept mode, it will automatically approve an edit or creation of a file, [and common filesystem commands like mkdir, mv, and rm. It still asks for other commands, apart from a built-in set of read-only ones like ls and git status]. There isn't a right or wrong way. It's just whatever you feel the most comfortable with.
+You can choose whether Claude auto accepts every file change it suggests or require it to ask you for explicit permission each time. With Shift plus Tab, you can cycle between both modes. In Auto Accept mode, it will automatically approve an edit or creation of a file, [and common filesystem commands like mkdir, cp, and rm. On your computer, it still asks for other commands, apart from a built-in set of read-only ones like ls and git status]. There isn't a right or wrong way. It's just whatever you feel the most comfortable with.
 
-Within this shift tab menu is the plan mode. Plan mode takes your prompt and uses read-only tools to analyze your code base and do research on your suggested implementation. It will also ask you questions on items that it wants clarification on. It then returns to you a long detailed plan that it can execute on in more detail. Plan mode works great for planning complex changes or doing a safe code review. A lot of the time, you're asking Claude to do multi-step implementations towards a feature, and this is exactly what plan mode excels at.
+Within this shift tab menu is the plan mode. Plan mode takes your prompt and uses read-only tools to analyze your code base and do research on your suggested implementation. [Correction: Plan mode isn't limited to read-only tools. By default, other commands and some edits run without asking once auto mode's safety check approves them.] It will also ask you questions on items that it wants clarification on. It then returns to you a long detailed plan that it can execute on in more detail. Plan mode works great for planning complex changes or doing a safe code review. A lot of the time, you're asking Claude to do multi-step implementations towards a feature, and this is exactly what plan mode excels at.
 
 So, why don't we give it a try? I have an application here that desperately needs a dark mode toggle. So I'm going to use Claude Code to implement this for me. So I'm in the root directory of my project. I'm going to hit the shift tab a couple times to go into plan mode. Then let's write out the prompt. My app needs a dark mode implemented across the entire app. Can you create a toggle switch on the header that allows user to toggle between light mode and dark mode? I need you to find a good contrast color that works based on my existing light theme.
 

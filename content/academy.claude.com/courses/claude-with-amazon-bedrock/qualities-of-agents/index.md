@@ -1,5 +1,13 @@
 Lesson 65 of 65 · Claude with Amazon BedrockQualities of agents
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Qualities of agents
 
 Lesson 653 min

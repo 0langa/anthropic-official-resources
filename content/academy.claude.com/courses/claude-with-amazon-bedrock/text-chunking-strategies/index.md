@@ -1,5 +1,13 @@
 Lesson 34 of 65 · Claude with Amazon BedrockText chunking strategies
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Text chunking strategies
 
 Lesson 3410 min

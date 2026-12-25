@@ -20,6 +20,13 @@ to help you get things done faster. It's available in your terminal, Visual
 Studio Code, the Claude Desktop app, on the web, and in JetBrains IDEs.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=fl1DSmwQKKY)
+
+
+The video's part on permissions is out of date. By default, terminal and VS
+Code sessions now start in auto mode, where Claude edits files and runs most
+commands without asking you. A background safety check blocks actions that
+look risky. If you want Claude to ask first,
+[switch to Manual mode(opens in new tab)](https://code.claude.com/docs/en/permission-modes).
 
 ## What Separates Claude Code from Claude?[](https://academy.claude.com/courses/claude-code-101/what-is-claude-code)
 

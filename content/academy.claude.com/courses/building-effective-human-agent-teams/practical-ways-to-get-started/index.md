@@ -54,8 +54,8 @@ A short checklist for your first two weeks, with links to go deeper. Start soon,
   For engineering teams: an agent that works with your GitHub repositories from Slack.
 - **[Docs: Agent Skills overview(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)** ↗  
   The technical reference behind skills, for whoever sets the agent up.
-- **[Academy tutorial: What is Claude Managed Agents?(opens in new tab)](https://academy.claude.com/tutorials/what-is-claude-managed-agents)** ↗  
-  For whoever will build your team's agent: a four-minute look at how Claude can run an agent with its own tools and memory.
+- **[Academy lesson: What are managed agents?(opens in new tab)](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)** ↗  
+  For whoever will build your team's agent: a short lesson on how Claude can run an agent with its own tools and memory.
 
 ## What's next[](https://academy.claude.com/courses/building-effective-human-agent-teams/practical-ways-to-get-started)
 

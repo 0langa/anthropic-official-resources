@@ -18,9 +18,9 @@ Helps students build AI fluency skills for learning, career planning, and academ
 
 [### Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
 
-·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
+·Course·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101)
 
 ## Work smarter with Claude
 
@@ -196,9 +196,9 @@ Research on 74,000 educator conversations shows how faculty use Claude for teach
 
 ## For admins and IT
 
-- [Claude Enterprise Administrator GuideTutorial20 min
+- [Claude Enterprise Owner GuideTutorial30 min
 
-  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+  ·Tutorial·30 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 - [Generate an AI policyUse case15 min
 
   ·Use case·15 min](https://academy.claude.com/use-cases/generate-an-ai-policy)

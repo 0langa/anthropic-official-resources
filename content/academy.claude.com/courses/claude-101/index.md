@@ -1,32 +1,70 @@
+[All courses](https://academy.claude.com/courses)
+
 # Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you’re ready to share.
 
-13 lessons2.5 hr1 quizCompletion badge
+Free course9 lessons · 1.5 hr
 
-[Start course](https://academy.claude.com/courses/claude-101/what-is-claude)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101)
+[Start course](https://academy.claude.com/courses/claude-101/orientation)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101)
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-o2csvx0g.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-no82k858.png)
+[![](https://academy.claude.com/assets/v1/hero-fovf3fda.png)Orientation](https://academy.claude.com/courses/claude-101/orientation)
 
-13 lessons · 1 quizClaude 101
+## What you’ll be able to do
 
-What you’ll learnBy the end of this course, you’ll be able to
+[01Finish a real task with ClaudeSet the goal, share what Claude needs to know, refine the draft, and verify the result.Lessons 1–2Start at lesson 1](https://academy.claude.com/courses/claude-101/what-is-claude)[02Extend what Claude can doConnect your apps, then create docs, decks, and designs with Claude.Lessons 3–4Start at lesson 3](https://academy.claude.com/courses/claude-101/connecting-your-tools)[03Take on bigger goals, your wayWork toward a goal in a project, and use a skill to teach Claude your way of working.Lessons 5–6Start at lesson 5](https://academy.claude.com/courses/claude-101/introduction-to-projects)[04Make Claude part of your workSteer toward better results, and use Claude where you already work.Lessons 7–8Start at lesson 7](https://academy.claude.com/courses/claude-101/getting-better-results)
 
-- Explain what Claude is and have an effective first conversation with it
-- Write clear prompts, refine them when results miss, and apply the AI Fluency framework to get better outcomes
-- Distinguish the three shapes of work in the Claude desktop app — working turn by turn, handing work off, and building software — and recognize which one a task calls for
-- Use Projects and Skills to give Claude reusable context, and create and share your work — designs, decks, and documents — as artifacts
-- Connect your tools, company knowledge, and the web with Connectors, Enterprise Search, and Research
-- Apply Claude to tasks across common roles and explore Claude Code, Claude Tag, Claude Design, Claude for Microsoft 365, and Claude in Chrome
+LessonsLessonsAbout this courseAbout this course
 
-Claude 101 is the starting point for anyone bringing Claude into their everyday work. You'll go from your first conversation and the basics of effective prompting through to projects, artifacts, and skills, then on to Connectors, Enterprise Search, and Research for working with your tools, your company's knowledge, and the web. Along the way you'll see how Chat, Cowork, and Code in the desktop app fit different kinds of tasks, and you'll finish with role-based use cases and a tour of Claude Code, Claude Tag, Claude Design, Claude for Microsoft 365, and Claude in Chrome.
+## Lessons
 
-## **Prerequisites**[](https://academy.claude.com/courses/claude-101)
+Go in order, or jump to the one you need.
 
-- A Claude account on any plan (Free, Pro, Max, Ultra, Team, or Enterprise)
-- No prior experience with Claude or other AI assistants needed
-- A few features covered here require a paid plan to try hands-on: Cowork and Research (Pro, Max, Ultra, Team, and Enterprise plans) and Enterprise Search (Team and Enterprise plans). On Team and Enterprise, your admin controls whether designs, decks, and documents are available. Each lesson notes where this applies.
+### Collaborate with Claude effectively
 
-## **Who this course is for**[](https://academy.claude.com/courses/claude-101)
+[![](https://academy.claude.com/assets/v1/explore-m11m1h8g.png)OrientationRead and watch · 5 minStart](https://academy.claude.com/courses/claude-101/orientation)[![](https://academy.claude.com/assets/v1/what-is-claude-fg5ie2dp.png)What is Claude?Lesson 1 · Read and watch · 11 min](https://academy.claude.com/courses/claude-101/what-is-claude)[![](https://academy.claude.com/assets/v1/your-first-conversation-with-claude-hfrusakd.png)Start your first conversationLesson 2 · Read and watch · 9 min](https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude)
 
-Anyone getting started with Claude at work. New users who want a guided path from first message to confident daily use, and existing users who want a structured tour of projects, artifacts, skills, Connectors, Enterprise Search, and Research.
+### Extend Claude's capabilities
+
+[![](https://academy.claude.com/assets/v1/mcp-aip0wjsg.png)Connect Claude to your appsLesson 3 · Read and watch · 10 min](https://academy.claude.com/courses/claude-101/connecting-your-tools)[![](https://academy.claude.com/assets/v1/creating-with-artifacts-idnnyju0.png)Create artifacts with ClaudeLesson 4 · Read and watch · 9 min](https://academy.claude.com/courses/claude-101/creating-with-artifacts)[![](https://academy.claude.com/assets/v1/introduction-to-projects-jn6ra2kn.png)Reach your goals with projectsLesson 5 · Read and watch · 10 min](https://academy.claude.com/courses/claude-101/introduction-to-projects)[![](https://academy.claude.com/assets/v1/t10-fymsvjki.png)Do tasks your way with skillsLesson 6 · Read and watch · 9 min](https://academy.claude.com/courses/claude-101/working-with-skills)
+
+### Make Claude part of your work
+
+[![](https://academy.claude.com/assets/v1/getting-better-results-9p3z270v.png)Getting better resultsLesson 7 · Read and watch · 9 min](https://academy.claude.com/courses/claude-101/getting-better-results)[![](https://academy.claude.com/assets/v1/other-ways-to-work-with-claude-ina2chkf.png)Use Claude wherever you workLesson 8 · Read and watch · 9 min](https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude)[![](https://academy.claude.com/assets/v1/what-s-next-mu3nrdxy.png)What's nextLesson 9 · Read and watch · 4 min](https://academy.claude.com/courses/claude-101/what-s-next)[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 8 min](https://academy.claude.com/courses/claude-101/certificate-of-completion)
+
+## About this course
+
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
+
+## Before you start
+
+A free Claude account gets you started. Some features depend on your plan and your organization's settings.
+
+## Who this course is for
+
+Anyone who wants to get more from Claude, at work or at home, whether you're new to AI or already use it.
+
+## What you’ll learn
+
+By the end of this course, you’ll be able to
+
+- Finish a real task with Claude: set the goal, share what Claude needs to know, refine the draft, and verify the result
+- Extend what Claude can do: connect your apps, then create docs, decks, and designs with Claude
+- Take on bigger goals, your way: work toward a goal in a project, and use a skill to teach Claude your way of working
+- Make Claude part of your work: steer toward better results, and use Claude where you already work
+
+## Who this is for
+
+Anyone who wants to get more from Claude, at work or at home, whether you’re new to AI or already use it.
+
+## Before you start
+
+A free Claude account gets you started. Some features depend on your plan and your organization’s settings.
+
+## Who this is for
+
+Anyone who wants to get more from Claude, at work or at home, whether you’re new to AI or already use it.
+
+## Before you start
+
+A free Claude account gets you started. Some features depend on your plan and your organization’s settings.

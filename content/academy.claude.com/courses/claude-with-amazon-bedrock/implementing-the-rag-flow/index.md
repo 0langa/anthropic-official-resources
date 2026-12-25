@@ -1,5 +1,13 @@
 Lesson 37 of 65 · Claude with Amazon BedrockImplementing the RAG flow
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Implementing the RAG flow
 
 Lesson 3715 min

@@ -118,7 +118,15 @@ Explore more product news and best practices for teams building with Claude.
 
 [Explore all resources](https://claude.com/resources)
 
-[Article Dec 18, 2026
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
 
@@ -146,13 +154,7 @@ Our best practices moved from the prompt to your setup. Here’s how to set up l
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Article Dec 14, 2026
-
-### Don't let infrastructure slow down your agent build
-
-Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.
-
-Claude Platform](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 View more
 

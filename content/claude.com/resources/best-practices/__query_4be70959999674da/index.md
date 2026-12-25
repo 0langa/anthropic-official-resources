@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Webinar On demand
+[Article Oct 6, 2026
+
+### Claude Code in the cloud: a field guide to cloud sessions
+
+What changes when Claude Code runs on its own machine, the workflows where that pays off, and how to connect GitHub on the first try.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/claude-code-in-the-cloud/)[Article Oct 5, 2026
+
+### How Cresta turned CX expertise into an agent builder on the Claude Agent SDK
+
+See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.
+
+Claude Platform](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk)[Webinar On demand
+
+### How to control costs and show ROI for Claude Code on Google Cloud
+
+Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/235c7e08-cbdc-48f6-944b-af9bebfc80ac)[Article Oct 1, 2026
+
+### Getting started with Claude Code mods
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/getting-started-with-claude-code-mods/)[Webinar On demand
 
 ### Enterprise Transformation with Claude on AWS: Paths to Production
 
@@ -121,34 +147,6 @@ The same token price can cost very different amounts per task. Learn what Claude
 
 Claude Code
 
-(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)[Webinar On demand
-
-### Modernizing Legacy Code with Claude Code
-
-Most modernization programs stall before the new system ships. Legacy code is poorly documented, the people who wrote it have…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469d1790-a41b-41a7-9c91-06ec75627396)[Article Sep 24, 2026
-
-### Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind.
-
-Our latest Opus model is priced and trained to optimize costs for how developers code now.
-
-Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)[Article Sep 23, 2026
-
-### How we made claude.ai 3x faster in two weeks
-
-Inside our performance sprint: the benchmarks Claude built, the loop each Slack thread ran, and the guardrails that let us ship 3,000 changes safely.
-
-Claude apps
-
-(opens in new tab)](https://claude.dev/blog/how-we-made-claude-ai-faster/)[Article Sep 23, 2026
-
-### How to prepare for AI-driven code modernization projects
-
-How to organize AI-driven modernization projects for critical systems and regulated enterprises.
-
-Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)
+(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)
 
 [View more](https://claude.com/resources/best-practices?page=6)[View previous](https://claude.com/resources/best-practices?page=4)

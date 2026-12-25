@@ -8,6 +8,12 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 How banks, investors, and advisors work with Claude.
 
+[Article Dec 18, 2026
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
+
 [Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)
@@ -34,27 +40,27 @@ Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
 
 (opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)
 
-[Webinar On demand
+[Article Dec 18, 2026
 
-### Inside Claude for Financial Advisors
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
-Most advisors spend more of their week getting ready for client meetings and following up on them than sitting with clients. One…
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
 
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/94d88402-155c-4f2c-9621-8d6ef0cb754f)
-
-[Webinar Dec 9, 2026
-
-### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)
-
-Featured resource 1 of 5: Building Long-Running Agents for Finance with Rogo and Claude
+Featured resource 1 of 5: Morgan Stanley works with Claude to investigate financial differences and help fund administration
 
 Advanced filters
 
-Showing 11 of 22 resources
+Showing 12 of 23 resources
 
-[Article May 5, 2026
+[Webinar On demand
+
+### Claude for Financial Services: Putting agents to work
+
+A practitioner’s session on Claude capabilities specifically for financial services. We’ll show Claude taking on the analyst-…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/74ae0fc7-f591-442f-8fe1-244f409c1fb5)[Article May 5, 2026
 
 ### Deploying Claude across financial services
 
@@ -123,6 +129,6 @@ Discover how Norges Bank Investment Management (NBIM), manager of the world's la
 
 Claude Platform](https://claude.com/resources/webinars/nbim-ai-journey)
 
-Showing 11 of 22 resources
+Showing 12 of 23 resources
 
 [View previous](https://claude.com/resources/financial-services)

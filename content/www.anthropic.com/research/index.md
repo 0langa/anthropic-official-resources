@@ -20,7 +20,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [## Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -38,7 +38,7 @@ Studies how AI affects people, both individually and collectively.
 
 [## Science](https://www.anthropic.com/science)
 
-23 posts
+25 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -62,7 +62,7 @@ Builds the infrastructure and systems that make Claude reliable and trustworthy.
 
 [## Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
 
-40 posts
+41 posts
 
 Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
 
@@ -80,7 +80,7 @@ Studies how AI affects people, both individually and collectively.
 
 [## Science](https://www.anthropic.com/science)
 
-23 posts
+25 posts
 
 Explores how AI can increase the pace of scientific progress through both research and collaborations.
 
@@ -119,13 +119,29 @@ In October 2026, we interviewed nearly 500,000 people about what they wanted fro
 
 04
 
-228
+230
 
 ARTICLES
 
 Filter
 
 Most recentGallery view
+
+[Science](https://www.anthropic.com/science)
+
+Dec 23, 2026![](https://assets.claude.com/8d8905f722a8bea512dfb703d638784f04924608.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library)
+
+Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.
+
+[Science](https://www.anthropic.com/science)
+
+Dec 22, 2026![Collage of a white wave running across two panels: curved grid lines on black at left, and a cream-colored ring on dotted blue at right.](https://assets.claude.com/8cb2ed67a300f73ba83a1580f25614b495d57870.jpg?w=2560&q=70&fm=webp&fit=max)
+
+### [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
+
+In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
 
 [Alignment](https://www.anthropic.com/research/team/alignment)
 
@@ -217,7 +233,7 @@ Dec 7, 2026![](https://assets.claude.com/0f8ee5a000a068894b6fb3310821888f7681eca
 
 We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.
 
-Dec 4, 2026![](https://assets.claude.com/244796357e806e5422a99ba2791eca7cff8484b4.png?w=2560&q=70&fm=webp&fit=max)
+Dec 4, 2026![](https://assets.claude.com/2bb9489fe8338640c332a178265e3213b046f7ad.png?w=2560&q=70&fm=webp&fit=max)
 
 ### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 
@@ -292,21 +308,5 @@ Nov 6, 2026![Collage of a looping black line drawn across a pink grid, continuin
 ### [Teaching AI to build scientific models](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models)
 
 In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.
-
-[Engineering](https://www.anthropic.com/engineering)
-
-Nov 6, 2026![Illustration of two offset half circles with a grid pattern, one green and one pink, facing each other across a gap on a light blue background.](https://assets.claude.com/8d3836735b8659a7c39c9c9b5b795d579195bde1.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
-
-For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.
-
-[Economics](https://www.anthropic.com/research/team/economics)
-
-Nov 5, 2026![](https://assets.claude.com/9d315a59f7b617b4f71fc0727a02b4e77dd84160.jpg?w=2560&q=70&fm=webp&fit=max)
-
-### [AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude)
-
-We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.
 
 See more

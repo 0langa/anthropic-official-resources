@@ -16,7 +16,7 @@ Getting Claude Cowork running is a one-time setup, but the first session is wher
 
 ## How to install
 
-1. Install the [Claude desktop app (opens in new tab)](https://claude.ai/redirect/claude_com.v1.5c014dbb-dbaf-447a-beed-864a2afb6ab6/download/).
+1. Install the [Claude desktop app (opens in new tab)](https://claude.ai/redirect/claude_com.v1.d9431c23-5374-4ce4-bd75-ff5a2f88dd17/download/).
 2. Sign in. If you're on a Team or Enterprise plan, your admin may need to enable Claude Cowork for your org. See the Claude Cowork IT admin guide.
 3. Switch into Claude Cowork mode from the desktop app.
 

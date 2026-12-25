@@ -1,5 +1,13 @@
 Lesson 33 of 67 · Building with the Claude APIText chunking strategies
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Text chunking strategies
 
 Lesson 3310 min
@@ -12,7 +20,7 @@ Embedded media: https://www.youtube-nocookie.com/embed/\_qUlhTDkp8Q?enablejsapi=
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=_qUlhTDkp8Q)
 
-Download `report.zip` from the Downloads section at the end of this lesson, unzip it, and put `report.md` in the same folder as your code. The notebooks for this course aren't available here.
+Download `notebooks.zip` and `report.zip` from the Downloads section at the end of this lesson, and unzip them. Put `001_chunking.ipynb` and `report.md` in the same folder as your `.env` file.
 
 Text chunking is one of the most critical steps in building a RAG (Retrieval Augmented Generation) pipeline. How you break up your documents directly impacts the quality of your entire system. A poor chunking strategy can lead to irrelevant context being inserted into your prompts, causing your AI to give completely wrong answers.
 
@@ -131,6 +139,13 @@ Remember: there's no single "best" chunking strategy. The right approach depends
 
 ## Downloads
 
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 001\_chunking.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 - 
 
   ### Sample report (report.zip)

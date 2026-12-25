@@ -36,14 +36,15 @@ Common use cases include:
 Hooks are configured in your `settings.json`. You pick an event, optionally set a matcher for which tools it applies to, and provide a command to run. Some of the most common events are:
 
 - **PreToolUse** — runs before a tool call
-- **PostToolUse** — runs after a tool call completes
+- **PostToolUse** — runs after a tool call succeeds
+- **PostToolUseFailure** — runs after a tool call fails
 - **UserPromptSubmit** — runs when you submit a prompt, before Claude processes it
 - **Stop** — runs when Claude finishes responding
 - **Notification** — runs when Claude sends a notification
 
 These are just a few of the events you can hook into — Claude Code supports many more. See the [hooks reference(opens in new tab)](https://code.claude.com/docs/en/hooks) for the full list.
 
-You configure them by editing `settings.json` directly. The `/hooks` command inside Claude Code opens a read-only list of your configured hooks, so you can check that a new one shows up.
+You configure them by editing `settings.json` directly. The `/hooks` command in the terminal opens a read-only list of your configured hooks, so you can check that a new one shows up.
 
 ![The settings.json file inside the .claude directory with hooks configuration](https://academy.claude.com/assets/media/de2ac2dab9f24bb445af53ec3f2dbb17f4399fb472247165532f814f350126d5.jpg)
 
@@ -93,7 +94,7 @@ In the terminal, start each session in your project's top folder. Claude Code [d
 
 ## Recap[](https://academy.claude.com/courses/claude-code-101/hooks)
 
-Hooks give you deterministic control over Claude Code's behavior. Use PostToolUse for auto-formatting and logging. Use PreToolUse to block dangerous operations. Configure them in `settings.json` and view them with `/hooks`. And check them into your repo so your team gets them too.
+Hooks give you deterministic control over Claude Code's behavior. Use PostToolUse for auto-formatting and logging, and add PostToolUseFailure to log failed calls too. Use PreToolUse to block dangerous operations. Configure them in `settings.json` and view them with `/hooks`. And check them into your repo so your team gets them too.
 
 If something needs to happen every time without fail, don't put it in a prompt. Put it in a hook.
 
@@ -104,19 +105,19 @@ Was this helpful?
 
 # Hooks
 
-Correction: The video says a hook runs after every file edit with no exceptions. It runs whenever its event happens, and edits made with shell commands like sed don't trigger an edit hook. The words in brackets, at 0:30, correct what the video says.
+Correction: The video says a hook runs after every file edit with no exceptions. It runs whenever its event happens, and edits made with shell commands like sed don't trigger an edit hook. The video also says post-tool use runs after a call completes. It runs only after a call succeeds. In the terminal, the /hooks menu shows your hooks but can't change them. The words in brackets, at 0:30, 1:12, 1:29, 1:32, 2:55, and 3:01, correct what the video says.
 
 Hooks let you run commands at different points in Claude Code's life cycle. The key difference between hooks and everything else we've covered is that hooks are deterministic. They always run. So put it this way: you can tell Claude in your CLAUDE.md file to run Prettier after every file edit, and most of the time it will do that, but sometimes it won't. It's not perfect. But a hook makes it happen [whenever the event it's set up for happens].
 
 Use cases could include auto-formatting after file edits, logging all executed commands for compliance, blocking dangerous operations like modifying production files, and sending yourself notifications when Claude finishes a task.
 
-Hooks are configured in your settings.json file. You pick an event, optionally set a matcher for which tools it applies to, and provide a command to run. User prompt submit runs when you submit a prompt before Claude processes it. Pre-tool use runs before a tool call. Post-tool use runs after a tool call completes. Notification runs when Claude sends a notification. And stop runs when Claude finishes responding.
+Hooks are configured in your settings.json file. You pick an event, optionally set a matcher for which tools it applies to, and provide a command to run. User prompt submit runs when you submit a prompt before Claude processes it. Pre-tool use runs before a tool call. Post-tool use runs after a tool call [succeeds]. Notification runs when Claude sends a notification. And stop runs when Claude finishes responding.
 
-The most common hook: auto-formatting after edits. You set a post-tool use hook with a matcher of edit or multi-edit, right? So it fires whenever Claude modifies a file. The command checks the file extension and runs the appropriate formatter. This could be Prettier for TypeScript, go format for Go, Ruff for Python, whatever your project uses.
+The most common hook: auto-formatting after edits. You set a post-tool use hook with a matcher of edit or [write], right? So it fires [after Claude uses the Edit or Write tool]. The command checks the file extension and runs the appropriate formatter. This could be Prettier for TypeScript, go format for Go, Ruff for Python, whatever your project uses.
 
 Pre-tool use hooks can block tool calls before they execute. So your hook receives a tool name and input as JSON on STDIN. If it exits with code 2, the action is blocked, and the STDERR message gets fed back to Claude as feedback, so Claude knows why it was blocked and can adjust. Exit code 0 means proceed, exit code 2 means block. This is how you enforce hard rules. Block writes to a production config directory, block bash commands that contain rm -rf, block commits to main, whatever your team needs to be guaranteed, not suggested.
 
 Hooks configured in .claude/settings.json are project level and can be checked into your repo. This means that your entire team gets the same hooks automatically. Use the CLAUDE_PROJECT_DIR environment variable in your commands to reference scripts stored in your project so they work regardless of Claude's current working directory.
 
-Hooks give you deterministic control over Claude Code behavior. Use post-tool use for auto-formatting and logging. Use pre-tool use to block dangerous operations. Configure them in /hooks or in settings.json and check them into your repository so your team gets them too. If something needs to happen every time without fail, don't put it in a prompt. Put it in a hook.
+Hooks give you deterministic control over Claude Code behavior. Use post-tool use for auto-formatting and logging [of calls that succeed, and post-tool use failure to log the ones that fail]. Use pre-tool use to block dangerous operations. Configure them [in settings.json, view them with /hooks,] and check them into your repository so your team gets them too. If something needs to happen every time without fail, don't put it in a prompt. Put it in a hook.
 

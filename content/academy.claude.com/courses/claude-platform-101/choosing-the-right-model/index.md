@@ -64,7 +64,7 @@ typescript
 
 ```
 const response = await client.messages.create({
-  model: "claude-opus-5-5", // change the model here
+  model: "claude-opus-5-6", // change the model here
   output_config: { effort: "medium" }, // try "low" or "high"
   max_tokens: 16000,
   system: "Find the most likely cause of the bug in the customer's ticket.",

@@ -10,27 +10,21 @@ Writing, reviewing, and shipping software with Claude.
 
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
-
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
-
-[Webinar Upcoming | Multiple dates
-
-### Claude Code: Advanced
-
-You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-workshop-advanced)
-
-[Webinar Upcoming | Multiple dates
-
 ### Virtual Claude Code Workshop
 
 This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
 
 Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
+
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 
 [Webinar On demand
 
@@ -48,21 +42,33 @@ From launching new wireless experiences to tackling complex engineering challeng
 
 Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
+[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
+### Virtual Claude Code Workshop
 
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
+This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
 
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
+Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
 
-Featured resource 1 of 5: Claude Code: Foundations
+Featured resource 1 of 5: Virtual Claude Code Workshop
 
 Advanced filters
 
-Showing 12 of 149 resources
+Showing 12 of 150 resources
 
-[Article Dec 3, 2026
+[Webinar Dec 3, 2026
+
+### Engineers, agents, and Black Friday: what Shopify learned at peak
+
+As part of our Guest Lecture Series, Farhan Thawar, VP and Head of Engineering, shares what the weekend showed about Shopify’s systems, people, and agents.](https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak)[Article Dec 3, 2026
 
 ### Understanding the business value of Claude Code
 
@@ -136,14 +142,6 @@ As merges to Anthropic's monorepo grew from about 2,500 to more than 30,000 a da
 
 Claude Code
 
-(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)[Article Oct 16, 2026
-
-### How the Claude Code team does code review
-
-How do you review code at the volume agents produce it? The Claude Code team shares its review process, from Claude verifying its own work to risk-tiered human approval, plus a checklist for adopting it.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/solving-code-review-at-anthropic/)
+(opens in new tab)](https://www.anthropic.com/engineering/redesigning-source-control)
 
 [View more](https://claude.com/resources/coding?page=3)[View previous](https://claude.com/resources/coding)

@@ -1,5 +1,13 @@
 Lesson 11 of 65 · Claude with Amazon BedrockA typical eval workflow
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # A typical eval workflow
 
 Lesson 118 min

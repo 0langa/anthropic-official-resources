@@ -10,27 +10,21 @@ Writing, reviewing, and shipping software with Claude.
 
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
-
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
-
-[Webinar Upcoming | Multiple dates
-
-### Claude Code: Advanced
-
-You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-workshop-advanced)
-
-[Webinar Upcoming | Multiple dates
-
 ### Virtual Claude Code Workshop
 
 This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
 
 Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
+
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 
 [Webinar On demand
 
@@ -48,21 +42,35 @@ From launching new wireless experiences to tackling complex engineering challeng
 
 Claude Code](https://claude.com/resources/articles/how-t-mobile-uses-claude)
 
+[Article Dec 17, 2026
+
+### The path to an AI-native SDLC: where and how to start
+
+The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
+
+Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+
 [Webinar Upcoming | Multiple dates
 
-### Claude Code: Foundations
+### Virtual Claude Code Workshop
 
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
+This Claude Code workshop, presented with Tenex, is a 1.5 hour product experience for engineers who ship in codebases they did…
 
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
+Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
 
-Featured resource 1 of 5: Claude Code: Foundations
+Featured resource 1 of 5: Virtual Claude Code Workshop
 
 Advanced filters
 
-Showing 12 of 149 resources
+Showing 12 of 150 resources
 
-[Article Aug 14, 2026
+[Article Aug 18, 2026
+
+### Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures
+
+An engineer on our Continuous Integration team walks through the agent he built that powers CI incident response at Anthropic.
+
+Claude Tag](https://claude.com/resources/articles/ai-ci-cd-on-call)[Article Aug 14, 2026
 
 ### Maximizing the value of your Claude Code sessions
 
@@ -132,12 +140,6 @@ Claude Code](https://claude.com/resources/articles/how-datadog-built-a-universal
 
 Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
 
-Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 20, 2026
-
-### Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5
-
-Yusuke Kaji, General Manager of AI for Business at Rakuten, has been testing Claude models since Sep 2024. Here’s why he thinks Claude Fable 5 is a step change for long-running enterprise agents.
-
-Claude Code 2 more: Claude Cowork and Claude PlatformClaude CoworkClaude Platform](https://claude.com/resources/articles/working-at-the-frontier-rakuten)
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)
 
 [View more](https://claude.com/resources/coding?page=6)[View previous](https://claude.com/resources/coding?page=4)

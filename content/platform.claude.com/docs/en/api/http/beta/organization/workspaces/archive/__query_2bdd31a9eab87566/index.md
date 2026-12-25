@@ -1,0 +1,216 @@
+# Archive Workspace
+
+POST/v1/organizations/workspaces/{workspace\_id}/archive
+
+API versionAPI version: 2023-06-01
+
+StabilityStability: Beta
+
+LanguageLanguage: cURL
+
+
+
+This page documents an older API version, 2023-06-01. The page is no longer updated, but newer models and features also work with 2023-06-01. To read about them, [see this page for the latest version, 2026-10-21](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/archive).
+
+##### Path parameters
+
+workspace\_id: string
+
+##### Headers
+
+
+
+"anthropic-version": optional string
+
+The version of the Claude API you want to use.
+
+Read more about versioning and our version history [here](https://platform.claude.com/docs/en/api/versioning?version=2023-06-01).
+
+##### Returns
+
+
+
+BetaWorkspace object{ type: "workspace", id, archived\_at, 7 more }
+
+
+
+type: "workspace"
+
+Object type.
+
+For Workspaces, this is always `"workspace"`.
+
+defaultworkspace
+
+id: string
+
+ID of the Workspace.
+
+
+
+archived\_at: string or null
+
+RFC 3339 datetime string indicating when the Workspace was archived, or `null` if the Workspace is not archived.
+
+formatdate-time
+
+compartment\_id: string
+
+Identifier for this Workspace's encryption compartment. When you configure a
+customer-managed encryption key (CMEK) on AWS, reference this value in your
+KMS key-policy condition so the key is scoped to this compartment. On GCP and
+Azure, Anthropic enforces the compartment binding automatically; you do not
+need to reference this value in your key configuration. See the CMEK
+integration guide for the required key configuration; unless your organization
+is on Claude Platform on AWS, it includes a separate value used during key
+validation. On Claude Platform on AWS there is no separate validation value:
+the key is validated against this Workspace's own value when it is attached, so
+if your key policy uses the compartment condition, add this value to it before
+attaching the key.
+
+
+
+created\_at: string
+
+RFC 3339 datetime string indicating when the Workspace was created.
+
+formatdate-time
+
+
+
+data\_residency: [BetaDataResidency](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01) { allowed\_inference\_geos, default\_inference\_geo, workspace\_geo }
+
+Data residency configuration.
+
+
+
+allowed\_inference\_geos: array of [BetaAllowedInferenceGeo](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01) or "unrestricted"
+
+Permitted inference geo values. 'unrestricted' means all geos are allowed.
+
+One of the following:
+
+
+
+Geos = array of [BetaAllowedInferenceGeo](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01)
+
+One of the following:
+
+"global"
+
+"us"
+
+"unrestricted"
+
+
+
+default\_inference\_geo: "global" or "us"
+
+Default inference geo applied when requests omit the parameter.
+
+One of the following:
+
+"global"
+
+"us"
+
+workspace\_geo: "us"
+
+Geographic region for workspace data storage. Immutable after creation.
+
+display\_color: string
+
+Hex color code representing the Workspace in the Anthropic Console.
+
+external\_key\_id: string or null
+
+ID of the customer-managed encryption key (CMEK) configuration to use for this
+Workspace. Setting this field requires CMEK to be enabled for your
+organization. When set, data stored for this Workspace is encrypted with the
+referenced key. Create key configurations with the External Keys API. On
+Claude Platform on AWS the value is the AWS KMS key ARN, and the key must be a
+single-Region key in the same AWS account and Region as the Workspace. On that
+platform the key is validated against this Workspace when it is attached, so a
+key-policy problem is reported as an error on this request. This field is write-once:
+once a key is attached to a Workspace it cannot be detached or replaced. To
+rotate key material, rotate the underlying key on your cloud KMS; the
+`external_key_id` stays the same.
+
+name: string
+
+Name of the Workspace.
+
+tags: map[string]
+
+User-defined tags as string key-value pairs. Keys may not begin with `anthropic`.
+
+Archive Workspace
+
+cURL
+
+```
+curl https://api.anthropic.com/v1/organizations/workspaces/$WORKSPACE_ID/archive \
+    -X POST \
+    -H 'anthropic-version: 2023-06-01' \
+    -H "X-Api-Key: $ANTHROPIC_API_KEY"
+```
+
+Response 200
+
+
+
+```
+{
+  "id": "wrkspc_01AbCdEfGhJkLmNpQrStUvWx",
+  "archived_at": "2024-11-01T23:59:27.427722Z",
+  "compartment_id": "f8a7b6c5-4d3e-4f1a-8b9c-0d1e2f3a4b5c",
+  "created_at": "2024-10-30T23:58:27.427722Z",
+  "data_residency": {
+    "allowed_inference_geos": "unrestricted",
+    "default_inference_geo": "global",
+    "workspace_geo": "us"
+  },
+  "display_color": "#6C5BB9",
+  "external_key_id": "ekey_01SDCCSbTxrXDpWc1phhtcfK",
+  "name": "Workspace Name",
+  "tags": {
+    "env": "prod",
+    "team": "platform"
+  },
+  "type": "workspace"
+}
+```
+
+##### Response examples
+
+Response 200
+
+
+
+```
+{
+  "id": "wrkspc_01AbCdEfGhJkLmNpQrStUvWx",
+  "archived_at": "2024-11-01T23:59:27.427722Z",
+  "compartment_id": "f8a7b6c5-4d3e-4f1a-8b9c-0d1e2f3a4b5c",
+  "created_at": "2024-10-30T23:58:27.427722Z",
+  "data_residency": {
+    "allowed_inference_geos": "unrestricted",
+    "default_inference_geo": "global",
+    "workspace_geo": "us"
+  },
+  "display_color": "#6C5BB9",
+  "external_key_id": "ekey_01SDCCSbTxrXDpWc1phhtcfK",
+  "name": "Workspace Name",
+  "tags": {
+    "env": "prod",
+    "team": "platform"
+  },
+  "type": "workspace"
+}
+```
+
+Archive Workspace/
+
+Response examples
+
+[Discuss with Claude](https://claude.ai/new?q=Read+https%3A%2F%2Fplatform.claude.com%2Fdocs%2Fen%2Fapi%2Fhttp%2Fbeta%2Forganization%2Fworkspaces%2Farchive+so+that+I+can+ask+you+questions+about+it&surface=chat)Share pageLink copied

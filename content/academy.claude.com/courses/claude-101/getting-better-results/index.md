@@ -1,138 +1,118 @@
-Lesson 3 of 13 · Claude 101Getting better results
+Lesson 7 of 9 · Claude 101Getting better results
 
 # Getting better results
 
-Lesson 310 min
+Lesson 79 min
 
 In this lessonBy the end, you’ll be able to
 
-- Recognize common challenges when starting out with AI and use troubleshooting techniques to overcome them
-- Define AI Fluency and know where to go to learn more about working with AI in a fluent way
-- Explain how you might set up evals to better understand how Claude might perform with your unique workflows
+- Figure out what to change when a result you get from Claude isn't what you had in mind
+- Write follow-ups that steer Claude toward the result you want
+- Use other techniques to improve your results with Claude
 
 Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101%2Fgetting-better-results)
 
-## Common challenges and how to fix them[](https://academy.claude.com/courses/claude-101/getting-better-results)
+## Steer toward a better result[](https://academy.claude.com/courses/claude-101/getting-better-results)
 
-As you start working with Claude, you'll likely encounter moments where the response isn't quite what you expected. This is normal—and it's an opportunity to refine your approach. Here are some of the most common challenges and how to address them.
+When a result isn't what you had in mind, you don't have to start over or give up. If a report you make with Claude is too dense, ask it to lead with the bottom line and use bullets. If a plan is too ambitious, ask it to cut the plan to what you can finish this quarter. If an email sounds generic, share one or two you've written and ask it to match your tone. Guiding Claude this way is called steering, and it's how you bring your results closer to what you need.
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Challenge</th><th class="border-b border-strong p-sm text-left font-medium">What's happening</th><th class="border-b border-strong p-sm text-left font-medium">Try this</th></tr></thead><tbody><tr><td class="border-b p-sm"><strong>Claude's response is too generic</strong></td><td class="border-b p-sm">Your prompt didn't include enough context about your specific situation</td><td class="border-b p-sm">Add details about your audience, role, or constraints. Instead of "Write an email about the project delay," try "Write an email to our enterprise client explaining that the software integration will be delayed by two weeks. They've been patient so far but this is the second delay. Keep it professional but apologetic."</td></tr><tr><td class="border-b p-sm"><strong>The response is too long (or too short)</strong></td><td class="border-b p-sm">Claude is guessing at appropriate length</td><td class="border-b p-sm">Be explicit: "Give me a two-paragraph summary" or "Keep this under 100 words" or "I need a comprehensive analysis—length isn't a concern."</td></tr><tr><td class="border-b p-sm"><strong>Claude didn't follow my format</strong></td><td class="border-b p-sm">Claude understood <em>what</em> you want but not <em>how</em> you want it presented</td><td class="border-b p-sm">Show, don't just tell. Provide an example of the format, or describe the structure explicitly: "Use bullet points with bold headers for each section."</td></tr><tr><td class="border-b p-sm"><strong>I got confident-sounding information that turned out to be wrong</strong></td><td class="border-b p-sm">Claude occasionally generates plausible but incorrect information, especially with specific facts or niche topics</td><td class="border-b p-sm">For high-stakes work, verify key facts independently. Ask Claude to cite sources or indicate confidence level. Use web search to ground responses in current information.</td></tr><tr><td class="border-b p-sm"><strong>The tone isn't right</strong></td><td class="border-b p-sm">Claude defaults to helpful and professional, which may not match your needs</td><td class="border-b p-sm">Describe the tone in plain language: "Make this more conversational" or "This should sound authoritative and formal." Provide an example of writing in the style you want.</td></tr></tbody></table>
+Watch Abeba, Lucia, Kenji, and Farid each steer Claude from a poor result to the work they need.
 
-## The iteration mindset[](https://academy.claude.com/courses/claude-101/getting-better-results)
+Embedded media: https://www.youtube-nocookie.com/embed/Fpbw1STKD2g?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-One of the most important shifts when working with Claude is recognizing that your first prompt rarely produces a perfect result—and that's okay. Think of your initial prompt as the start of a conversation, not a one-shot request.
+Getting better results · 6 min
 
-Effective Claude users:
+Have you ever asked Claude for something, and what came back was not what you were looking for? Maybe it was too generic. Maybe it was in the wrong format. Maybe it sounded right but was inaccurate. Or maybe the tone was off. So you asked again, a little louder this time. Or you started a new chat. Or you gave up thinking AI just couldn’t do what you asked.
 
-- **Treat first drafts as starting points.** Review what Claude produces, identify what's working and what isn't, then refine.
-- **Give specific feedback.** "Make it shorter" is fine, but "Cut the first two paragraphs and make the conclusion more action-oriented" is better.
-- **Know when to start fresh.** If a conversation has gone off track, sometimes it's faster to open a new chat with a clearer prompt than to try to redirect.
+This happens to everyone who works with AI, and there are two main reasons. The first is how AI models work. They generate each response fresh. Ask for something open-ended, like a draft or a plan, and you’ll get a different version each time, some closer to what you wanted than others. It’s also why they occasionally hallucinate, which is when they state something false as if it were true. You can learn how to handle both of those limitations in other resources on Claude Academy.
 
-## What is AI Fluency?[](https://academy.claude.com/courses/claude-101/getting-better-results)
+The second reason is what we’ll cover here. Claude works from what you give it, and sometimes it just doesn’t have enough to work with. The good news is that that part is in your hands. It all comes down to how you steer Claude. Steering well takes four habits: delegation, description, discernment, and diligence. Together, they’re called the four Ds of AI Fluency.
 
-AI Fluency is the ability to collaborate effectively with AI tools—not just knowing which buttons to click, but developing the judgment to use AI well across different situations.
+Delegation is the first habit. This is about deciding what you hand to Claude and what stays with you. Abeba is working with Claude on a proposal for a mentoring program. What comes back is generic: a program for all employees that could belong to almost any company. When a response is that generic, Claude is usually filling the gaps with general knowledge. But Abeba has actually already decided who the program is for, and what it should achieve. She wants to support first-time managers and increase retention. She meant for Claude to write up that plan, but without realizing it, she’d asked Claude to come up with one. So Abeba steers Claude with a follow-up. She gives Claude her decisions, and Claude turns them into a written proposal she can take to her leadership team. This time, what comes back is the write-up that Abeba needs.
 
-The **4D Framework for AI Fluency**, developed through research collaboration between Professor Rick Dakan (Ringling College of Art and Design) and Professor Joseph Feller (University College Cork), identifies four core competencies that, when combined, can help you make the most of your AI interactions:
+Description is the second habit. This is about telling Claude the goal, the background, and what good looks like. Lucia is working with Claude on a briefing for her company’s staff about laptop upgrades. What comes back is in the wrong format, a page of paragraphs when each person only needs the date of their upgrade. When a response misses like this, Claude is usually missing something that’s in your head or in your materials. That’s called context. You could think of context as a bridge between what Claude knows and what you know. Claude has a lot of general knowledge, but you have insight and details it can’t see. So Lucia steers Claude with a follow-up. The goal: everyone finds out when their laptop is being replaced. The background: the upgrade schedule in the shared drive. What good looks like: a table, one row per person with the date. This time, the briefing is the simple table that Lucia needs.
 
-- **Delegation:** Deciding on what work should be done by humans, what work should be done by AI, and how to distribute tasks between them. Includes understanding your goals, AI capabilities, and making strategic choices about collaboration.
-- **Description:** Effectively communicating with AI systems. Includes clearly defining outputs, guiding AI processes, and specifying desired AI behaviors and interactions.
-- **Discernment:** Thoughtfully and critically evaluating AI outputs, processes, behaviors and interactions. Includes assessing quality, accuracy, appropriateness, and determining areas for improvement.
-- **Diligence:** Using AI responsibly and ethically. Includes making thoughtful choices about AI systems and interactions, maintaining transparency, and taking accountability for AI-assisted work.
+Discernment is the third habit. This is about evaluating what Claude gives you. Kenji is working with Claude on an FAQ about his company’s new vacation policy. What comes back sounds right but is off. One answer tells employees they can carry over five unused vacation days. Under the new policy, it’s seven. Kenji only caught it because he read every answer. He asks Claude where that one came from. Turns out it was last year’s handbook. When a response sounds right but is wrong, the source is the first place to look. So Kenji steers Claude with a follow-up. He adds the new handbook and points Claude to it. This time, Kenji’s FAQ matches the new policy.
 
-You've already been practicing these skills throughout this course. The prompt framework from Lesson 2 (setting the stage, defining the task, specifying rules) is rooted in Description. The troubleshooting techniques above draw on Discernment and Diligence.
+Diligence is the fourth habit. This is about owning the work. It’s yours to answer for, so you make sure you can stand behind it. Farid is working with Claude on an announcement to his credit union’s members. What comes back sounds polished, but it promises more than mobile deposit can deliver. It will go out with his name on it, so he asks himself one question first: "Can I stand behind every line?" His credit union’s brand guidelines are clear about avoiding exaggerated claims. If members feel oversold, Farid is the one who’ll have to answer for it. When a response claims more than you can back up, it’s yours to catch before it goes out. So Farid steers Claude with a follow-up. He points out the claims he can’t stand behind and asks Claude to keep it plain, specific, and measured. This time, Farid can stand behind every line, and he’s ready to share it with the broader team for review.
 
-To learn more, check out our free [AI Fluency course(opens in new tab)](https://academy.claude.com/courses/ai-fluency-framework-foundations) that explores all four competencies in depth, with practical exercises and real-world applications.
+You’ve just seen all four habits at work. To get a better output, Abeba, Lucia, Kenji, and Farid steered Claude toward what they wanted. A response that isn’t what you wanted is a cue to steer. Ask yourself: Did I hand over a decision that’s mine? Delegation. Did I tell Claude what it needs to know? Description. Did I review what came back? Discernment. Am I ready to answer for it? Diligence.
 
-## Evaluating Claude for your workflows[](https://academy.claude.com/courses/claude-101/getting-better-results)
+As you steer Claude, you’ll lean on some habits more than others, depending on the task. The next time you get a result that isn’t what you expect, come back to these four questions, find the habit that was missing, and start there. The more you practice them, the more you’ll understand what to give Claude up front, and the better your results will be.
 
-As you start integrating Claude into more of your work, you might wonder: how do I know if Claude is actually good at this particular task?
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=Fpbw1STKD2g)
 
-This is where Discernment becomes essential. Evals (short for evaluations) are a way to develop intuition for assessing Claude's outputs on the tasks that matter to you. They're systematic ways to test how well Claude performs on specific types of tasks that matter to you.
+Here's what the video showed about the four habits of steering Claude:
 
-### Why evals matter[](https://academy.claude.com/courses/claude-101/getting-better-results)
+- Some decisions are yours to make. Abeba shared hers, and a generic mentoring proposal became a write-up of her plan.
+- Claude needs to know what you know. Lucia added her goal, schedule, and format, and a page of paragraphs became a table.
+- A response can sound right and be wrong. Kenji traced a vacation rule to last year's handbook, then pointed Claude to the new one.
+- You answer for what you share. Farid flagged claims he couldn't back up before his announcement went to review.
 
-Your work is unique. Claude might excel at drafting marketing copy but need more guidance for technical documentation in your specific domain. Running simple evals helps you:
+## Use four habits to steer[](https://academy.claude.com/courses/claude-101/getting-better-results)
 
-- Understand where Claude adds the most value in your workflow
-- Identify tasks where you'll need to provide more context or examples
-- Build confidence in Claude's outputs for recurring tasks
+Steering well takes four habits, called the four Ds of AI fluency. AI fluency is the ability to collaborate effectively with AI and the judgment to use it well. Here's what each habit means and how it helps you steer Claude:
 
-### A simple eval approach[](https://academy.claude.com/courses/claude-101/getting-better-results)
+- **Delegation:** Decide what Claude handles and what stays with you. If you decide to do a task with Claude, share what you've already handled, so Claude builds on your contributions.
+- **Description:** Communicate clearly what you need and how you want Claude to approach it. Share your objective and what a good result looks like, so Claude knows what it's working toward.
+- **Discernment:** Evaluate what Claude gives back before acting on it. Check whether it's accurate and right for your goal, so you know what to keep and what to change.
+- **Diligence:** Take responsibility for how you use Claude. Before you share what you make with it, make sure you can stand behind it.
 
-You don't need complex infrastructure to evaluate Claude. Here's a practical approach:
+When a result isn't what you had in mind, these habits help you work out what to tell Claude next. To go deeper into AI fluency, you can see our other [AI fluency resources(opens in new tab)](https://academy.claude.com/collections/ai-fluency) on Claude Academy.
 
-1. **Gather examples.** Collect 5-10 examples of a task you do regularly—emails you've written, reports you've created, analyses you've done.
-2. **Create test prompts.** Write prompts that would generate similar outputs. Include the context you'd naturally have when doing this work.
-3. **Compare outputs.** Run your prompts and compare Claude's responses to your examples. Ask yourself:
-   - Does Claude capture the key information?
-   - Is the tone and style appropriate?
-   - What's missing or could be improved?
-4. **Refine your approach.** Based on what you learn, adjust your prompts, add examples to show Claude what good looks like, or identify where human review is essential.
+## Other ways to improve your results[](https://academy.claude.com/courses/claude-101/getting-better-results)
 
-### Example: Using Claude for data analysis[](https://academy.claude.com/courses/claude-101/getting-better-results)
+Here are other ways to get closer to the result you want:
 
-Embedded media: https://www.youtube-nocookie.com/embed/Zzn-g8lvLMA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+- **Compare a few versions:** It's important to have an objective in mind for your work with Claude. But when you aren't sure about what a good result looks like, ask Claude for a few versions. Share both positive and critical feedback to shape the next version.
+- **Ask for sources:** When a result includes names, dates, or numbers, ask where each one came from, and open the source to check. Claude can hallucinate, which means it states something false as if it were true. To learn more, watch [Why do AI models hallucinate?(opens in new tab)](https://academy.claude.com/tutorials/why-do-ai-models-hallucinate)
+- **Have Claude ask you questions:** Claude can ask about the assumptions it's making and the context it's missing, and your answers bring the result closer to what you had in mind.
+- **Save your feedback:** If you keep asking for the same types of changes, ask Claude to turn that feedback into a skill you can apply to future work.
 
-Getting better results
+The more you steer Claude, the more you'll know what to share up front, so your first drafts can get better too.
 
-In our last lesson, we dealt with data privacy and security—what you absolutely need to protect and how to do it. So now, let's talk about the question that's probably stopped you from using AI for data analysis in the first place: How can I trust the results?
+You should consider any output you get from Claude as a first draft. Select each habit below to steer Claude and get a slide ready for a board presentation.
 
-Today's lesson is about the delegation diligence loop, specifically building confidence in AI's analytical capabilities for your specific work by systematically testing it against data you already understand. By doing this, you can better understand how AI will support your specific circumstances.
+Exercise: select four prompts, each representing a habit of steering Claude, to watch a rough slide draft change as you apply Delegation, Description, Discernment, and Diligence together.
 
-The process starts with delegation. Here's how this works. First, identify a specific analytical task you do regularly that you want to delegate to AI. Find past data where you already completed the analysis, and then work with AI to reproduce what you did, evaluating what works and what doesn't. Refine your approach and test again. If AI can match your known results, you know how to use it and trust it for similar future tasks. And if not, you've learned that this task is something you shouldn't delegate.
+Turn a first draft into a finished slide
 
-So let me show you what this looks like in practice, and then we'll talk through what to do if you're not that data savvy to begin with.
+Reset
 
-Meet Rio, the program director at Valley Veterans Services. Every quarter, he analyzes program attendance alongside employment outcomes, calculating participation rates, tracking monthly changes, and determining whether attendance correlates with job placement success. This analysis consistently takes him hours.
+New lights cut our energy costsJanFebMarAprMayJunNew lights next: the main office
 
-Considering delegation, Rio knows he wants to continue using the results of this analysis to improve his program. He wants to interpret the results himself, but he could do without the data cleaning and formula mayhem he usually finds himself in to do the actual analysis. So in order to test whether AI is appropriate in this scenario, he's going to evaluate it using last quarter's data. He knows exactly what this data showed after he analyzed it without AI, and he has the raw messy data from before he started. This is his test case.
+DescriptionMake the main point clear from the back of the room.DiscernmentJune looks low. Is that the whole month?DelegationI’ve decided the warehouse gets new lights next.DiligenceI checked the bills, and it’s not clear whether it was the lights. Just say costs are down.
 
-Rio uploads the data and starts to work with AI, using description and discernment to perform his analysis. Only each time AI responds, Rio is going to check the results against what he knows to be true and jot down potential gaps in AI's reasoning. Sometimes additional description helps AI get the outcome he's looking for. In these cases, Rio knows he has to include that kind of information for future data analysis tasks. Other times, Rio might find legitimate capability gaps. This is the delegation diligence loop in action. Rio's diligence to evaluate the model's capabilities can change what he chooses to delegate to AI in the future.
+Back
 
-His first attempt might look like: "I'm sharing attendance data and employment outcome data from our job training program last quarter. Please analyze the participation patterns across the three months and graph the correlations between attendance levels and employment success. I'm particularly interested in understanding whether consistent attendance predicts better job placement outcomes."
+Examples are fictional. These are illustrations, not exact product screens, and may be simplified for clarity, so what you see may look different. Features and availability vary by plan and your organization's settings.
 
-AI responds with a summary. But rather than assuming this is fact, Rio checks this against his records and notes what's good and what's not. AI correctly identified the correlation between program attendance and job placement, but it missed a critical insight around the combined housing assistance and job placement program. So Rio refines his description, asking AI to try again but pay special attention to the program type. This time AI catches its mistake. So Rio notes that for future quarters, he'll need to specifically request the AI to consider the program type when performing its analysis.
+## Try it[](https://academy.claude.com/courses/claude-101/getting-better-results)
 
-Then he does something harder: "Can you also look at this based on when participants enrolled?" AI responds as Rio observes that despite not knowing the enrollment data, AI could help extract it. He makes a note to cross-reference these results later on.
+Choose something you've made with Claude that you'd like to improve, and steer it closer to what you had in mind.
 
-By going through this process, Rio has systematically validated what AI can and can't do for his quarterly reporting. He's learned that with the right description, AI can accurately reproduce the analysis he used to do manually. But he's also identified clear limitations and areas for follow-up. AI needs enrollment dates in the data to do cohort analysis; otherwise it'll try to infer them, which he doesn't want. And most importantly, Rio now has a tested approach that he can confidently use with this quarter's data and clear notes about what information he needs to include and what context he still needs to add himself.
+Open the conversation where you made it, and follow up with a prompt like this. Replace anything in brackets to add your own details:
 
-When Rio uses this validated approach with new data, his diligence continues. He'll check whether numbers make sense based on what he knows about his programs. He'll take accountability for the final report, and he'll be transparent about AI's role if asked. But now he's working from validated confidence, not guesswork.
+This [proposal] is for [a director who'll have five minutes to read it]. Make it [scannable], and put [the bottom line] up front. Before you revise it, ask me about anything that's unclear.
 
-So here's the framework. Identify a specific analytical task that you want to delegate. Be precise about what you need. Then find past data where you already completed that analysis. You need the right answers to evaluate whether AI can arrive at them. Work with AI to reproduce your past analysis and systematically evaluate the results. What did AI produce? How did it approach the task? How did it communicate findings? Identify gaps, refine your delegation, and then test again. If you can validate that AI produces correct results, you've built an approach that you can confidently use on new data. But if you can't get there after several refinements, you've learned that this isn't a task you should delegate.
+
 
-So this is all great, but what if you're not very comfortable with the data to begin with and wouldn't be able to spot those process gaps yourself? AI can also be a useful tool to brainstorm and implement solutions you might not have thought of on your own. Because AI models are uniquely good at coding, they can help with things like writing Excel formulas, reformatting messy data, and more. In these cases, you can simply bring your question or idea to AI and specifically ask for help understanding what a solution could look like, just like how you would work with a data analyst on your team. As you work with AI, just keep asking for clarifications and explanations so that you can follow the process and understand the final output.
+Open in Claude
 
-Just remember, validation builds confidence, but it doesn't eliminate responsibility. You're still accountable for checking that these results make sense and being transparent about AI's role in your analysis process.
+Answer Claude's questions, and see how the next version changes. Then keep improving it, one habit at a time:
 
-This testing works for any analytical task you're considering: donor analysis, budget forecasting, survey synthesis, outcome tracking. Test first, validate what works, then apply with more confidence, or learn what you shouldn't delegate at all.
-
-In our next lesson, we'll look at workflow augmentation and how to apply these same principles when AI handles routine tasks on your behalf.
-
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=Zzn-g8lvLMA)
-
-The video above is taken from our [AI Fluency for nonprofits(opens in new tab)](https://academy.claude.com/courses/ai-fluency-for-nonprofits) course, but the example is relevant for anyone working with data in AI. To evaluate how Claude might work with your data:
-
-- Find a dataset you've manually analyzed
-- Create prompts that request Claude to do the analysis on your behalf
-- Compare Claude's results to your originals
-- Note patterns and refine your prompt accordingly: Maybe Claude gets the right numbers but misses the overall patterns
-
-This kind of lightweight evaluation helps you develop intuition for how to work with Claude on tasks that matter to you—and where to focus your review and refinement energy.
-
-## Lesson reflection[](https://academy.claude.com/courses/claude-101/getting-better-results)
-
-Before moving on, consider:
-
-- Which of the common challenges have you already encountered? What techniques might you try next time?
-- Where in your work would a simple eval help you understand if Claude is a good fit for a recurring task?
-- How might the 4D Framework help you think about your collaboration with Claude?
+- **Delegation:** Find a decision Claude made that should be yours, and tell Claude what you'd choose.
+- **Description:** Share an example of a good result, and tell Claude what makes it good.
+- **Discernment:** Choose one fact or number, and ask Claude where it came from.
+- **Diligence:** Find a line you wouldn't put your name on, and work with Claude to fix it.
 
 ## What's next[](https://academy.claude.com/courses/claude-101/getting-better-results)
 
-In the next lesson, you'll explore the Claude desktop app and the three ways you'll work with Claude there — turn by turn (Chat), handing work off (Cowork), and building software (Claude Code).
+You now have four habits to steer Claude toward the result you want. Next, you'll take them into your browser, spreadsheets, and phone, so you can open Claude right where your work is.
+
+*Copyright 2025 Rick Dakan, Joseph Feller, and Anthropic. Released under the CC BY-NC-SA 4.0 license. This lesson is based on The AI Fluency Framework by Dakan and Feller. Supported in part by the Higher Education Authority, Ireland, through the National Forum for the Enhancement of Teaching and Learning.*
 
 Was this helpful?
 
@@ -141,37 +121,21 @@ Was this helpful?
 
 # Getting better results
 
-In our last lesson, we dealt with data privacy and security—what you absolutely need to protect and how to do it. So now, let's talk about the question that's probably stopped you from using AI for data analysis in the first place: How can I trust the results?
+Have you ever asked Claude for something, and what came back was not what you were looking for? Maybe it was too generic. Maybe it was in the wrong format. Maybe it sounded right but was inaccurate. Or maybe the tone was off. So you asked again, a little louder this time. Or you started a new chat. Or you gave up thinking AI just couldn’t do what you asked.
 
-Today's lesson is about the delegation diligence loop, specifically building confidence in AI's analytical capabilities for your specific work by systematically testing it against data you already understand. By doing this, you can better understand how AI will support your specific circumstances.
+This happens to everyone who works with AI, and there are two main reasons. The first is how AI models work. They generate each response fresh. Ask for something open-ended, like a draft or a plan, and you’ll get a different version each time, some closer to what you wanted than others. It’s also why they occasionally hallucinate, which is when they state something false as if it were true. You can learn how to handle both of those limitations in other resources on Claude Academy.
 
-The process starts with delegation. Here's how this works. First, identify a specific analytical task you do regularly that you want to delegate to AI. Find past data where you already completed the analysis, and then work with AI to reproduce what you did, evaluating what works and what doesn't. Refine your approach and test again. If AI can match your known results, you know how to use it and trust it for similar future tasks. And if not, you've learned that this task is something you shouldn't delegate.
+The second reason is what we’ll cover here. Claude works from what you give it, and sometimes it just doesn’t have enough to work with. The good news is that that part is in your hands. It all comes down to how you steer Claude. Steering well takes four habits: delegation, description, discernment, and diligence. Together, they’re called the four Ds of AI Fluency.
 
-So let me show you what this looks like in practice, and then we'll talk through what to do if you're not that data savvy to begin with.
+Delegation is the first habit. This is about deciding what you hand to Claude and what stays with you. Abeba is working with Claude on a proposal for a mentoring program. What comes back is generic: a program for all employees that could belong to almost any company. When a response is that generic, Claude is usually filling the gaps with general knowledge. But Abeba has actually already decided who the program is for, and what it should achieve. She wants to support first-time managers and increase retention. She meant for Claude to write up that plan, but without realizing it, she’d asked Claude to come up with one. So Abeba steers Claude with a follow-up. She gives Claude her decisions, and Claude turns them into a written proposal she can take to her leadership team. This time, what comes back is the write-up that Abeba needs.
 
-Meet Rio, the program director at Valley Veterans Services. Every quarter, he analyzes program attendance alongside employment outcomes, calculating participation rates, tracking monthly changes, and determining whether attendance correlates with job placement success. This analysis consistently takes him hours.
+Description is the second habit. This is about telling Claude the goal, the background, and what good looks like. Lucia is working with Claude on a briefing for her company’s staff about laptop upgrades. What comes back is in the wrong format, a page of paragraphs when each person only needs the date of their upgrade. When a response misses like this, Claude is usually missing something that’s in your head or in your materials. That’s called context. You could think of context as a bridge between what Claude knows and what you know. Claude has a lot of general knowledge, but you have insight and details it can’t see. So Lucia steers Claude with a follow-up. The goal: everyone finds out when their laptop is being replaced. The background: the upgrade schedule in the shared drive. What good looks like: a table, one row per person with the date. This time, the briefing is the simple table that Lucia needs.
 
-Considering delegation, Rio knows he wants to continue using the results of this analysis to improve his program. He wants to interpret the results himself, but he could do without the data cleaning and formula mayhem he usually finds himself in to do the actual analysis. So in order to test whether AI is appropriate in this scenario, he's going to evaluate it using last quarter's data. He knows exactly what this data showed after he analyzed it without AI, and he has the raw messy data from before he started. This is his test case.
+Discernment is the third habit. This is about evaluating what Claude gives you. Kenji is working with Claude on an FAQ about his company’s new vacation policy. What comes back sounds right but is off. One answer tells employees they can carry over five unused vacation days. Under the new policy, it’s seven. Kenji only caught it because he read every answer. He asks Claude where that one came from. Turns out it was last year’s handbook. When a response sounds right but is wrong, the source is the first place to look. So Kenji steers Claude with a follow-up. He adds the new handbook and points Claude to it. This time, Kenji’s FAQ matches the new policy.
 
-Rio uploads the data and starts to work with AI, using description and discernment to perform his analysis. Only each time AI responds, Rio is going to check the results against what he knows to be true and jot down potential gaps in AI's reasoning. Sometimes additional description helps AI get the outcome he's looking for. In these cases, Rio knows he has to include that kind of information for future data analysis tasks. Other times, Rio might find legitimate capability gaps. This is the delegation diligence loop in action. Rio's diligence to evaluate the model's capabilities can change what he chooses to delegate to AI in the future.
+Diligence is the fourth habit. This is about owning the work. It’s yours to answer for, so you make sure you can stand behind it. Farid is working with Claude on an announcement to his credit union’s members. What comes back sounds polished, but it promises more than mobile deposit can deliver. It will go out with his name on it, so he asks himself one question first: "Can I stand behind every line?" His credit union’s brand guidelines are clear about avoiding exaggerated claims. If members feel oversold, Farid is the one who’ll have to answer for it. When a response claims more than you can back up, it’s yours to catch before it goes out. So Farid steers Claude with a follow-up. He points out the claims he can’t stand behind and asks Claude to keep it plain, specific, and measured. This time, Farid can stand behind every line, and he’s ready to share it with the broader team for review.
 
-His first attempt might look like: "I'm sharing attendance data and employment outcome data from our job training program last quarter. Please analyze the participation patterns across the three months and graph the correlations between attendance levels and employment success. I'm particularly interested in understanding whether consistent attendance predicts better job placement outcomes."
+You’ve just seen all four habits at work. To get a better output, Abeba, Lucia, Kenji, and Farid steered Claude toward what they wanted. A response that isn’t what you wanted is a cue to steer. Ask yourself: Did I hand over a decision that’s mine? Delegation. Did I tell Claude what it needs to know? Description. Did I review what came back? Discernment. Am I ready to answer for it? Diligence.
 
-AI responds with a summary. But rather than assuming this is fact, Rio checks this against his records and notes what's good and what's not. AI correctly identified the correlation between program attendance and job placement, but it missed a critical insight around the combined housing assistance and job placement program. So Rio refines his description, asking AI to try again but pay special attention to the program type. This time AI catches its mistake. So Rio notes that for future quarters, he'll need to specifically request the AI to consider the program type when performing its analysis.
-
-Then he does something harder: "Can you also look at this based on when participants enrolled?" AI responds as Rio observes that despite not knowing the enrollment data, AI could help extract it. He makes a note to cross-reference these results later on.
-
-By going through this process, Rio has systematically validated what AI can and can't do for his quarterly reporting. He's learned that with the right description, AI can accurately reproduce the analysis he used to do manually. But he's also identified clear limitations and areas for follow-up. AI needs enrollment dates in the data to do cohort analysis; otherwise it'll try to infer them, which he doesn't want. And most importantly, Rio now has a tested approach that he can confidently use with this quarter's data and clear notes about what information he needs to include and what context he still needs to add himself.
-
-When Rio uses this validated approach with new data, his diligence continues. He'll check whether numbers make sense based on what he knows about his programs. He'll take accountability for the final report, and he'll be transparent about AI's role if asked. But now he's working from validated confidence, not guesswork.
-
-So here's the framework. Identify a specific analytical task that you want to delegate. Be precise about what you need. Then find past data where you already completed that analysis. You need the right answers to evaluate whether AI can arrive at them. Work with AI to reproduce your past analysis and systematically evaluate the results. What did AI produce? How did it approach the task? How did it communicate findings? Identify gaps, refine your delegation, and then test again. If you can validate that AI produces correct results, you've built an approach that you can confidently use on new data. But if you can't get there after several refinements, you've learned that this isn't a task you should delegate.
-
-So this is all great, but what if you're not very comfortable with the data to begin with and wouldn't be able to spot those process gaps yourself? AI can also be a useful tool to brainstorm and implement solutions you might not have thought of on your own. Because AI models are uniquely good at coding, they can help with things like writing Excel formulas, reformatting messy data, and more. In these cases, you can simply bring your question or idea to AI and specifically ask for help understanding what a solution could look like, just like how you would work with a data analyst on your team. As you work with AI, just keep asking for clarifications and explanations so that you can follow the process and understand the final output.
-
-Just remember, validation builds confidence, but it doesn't eliminate responsibility. You're still accountable for checking that these results make sense and being transparent about AI's role in your analysis process.
-
-This testing works for any analytical task you're considering: donor analysis, budget forecasting, survey synthesis, outcome tracking. Test first, validate what works, then apply with more confidence, or learn what you shouldn't delegate at all.
-
-In our next lesson, we'll look at workflow augmentation and how to apply these same principles when AI handles routine tasks on your behalf.
+As you steer Claude, you’ll lean on some habits more than others, depending on the task. The next time you get a result that isn’t what you expect, come back to these four questions, find the habit that was missing, and start there. The more you practice them, the more you’ll understand what to give Claude up front, and the better your results will be.
 

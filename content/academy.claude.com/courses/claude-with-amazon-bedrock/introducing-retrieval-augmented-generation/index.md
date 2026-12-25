@@ -1,5 +1,13 @@
 Lesson 33 of 65 · Claude with Amazon BedrockIntroducing Retrieval Augmented Generation
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Introducing Retrieval Augmented Generation
 
 Lesson 333 min

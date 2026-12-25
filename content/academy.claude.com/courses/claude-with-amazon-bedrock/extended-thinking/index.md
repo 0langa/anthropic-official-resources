@@ -1,5 +1,13 @@
 Lesson 42 of 65 · Claude with Amazon BedrockExtended thinking
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Extended thinking
 
 Lesson 427 min

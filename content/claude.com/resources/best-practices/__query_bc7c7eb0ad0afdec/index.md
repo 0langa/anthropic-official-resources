@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Article Dec 14, 2026
+[Article Dec 16, 2026
+
+### How the Claude Code team uses Artifacts
+
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Article Dec 16, 2026
+
+### Rethinking Claude Code best practices
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)[Video 6 min watch
+
+### Hill climbing with Claude Code
+
+An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)[Webinar Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Article Dec 14, 2026
 
 ### Don't let infrastructure slow down your agent build
 
@@ -116,36 +138,6 @@ Claude Platform
 
 How security and technical leaders can understand and bound risk as they scale Claude Code
 
-Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)[Webinar On demand
-
-### How the Claude Code team does code review
-
-When agents write the code, pull requests pile up faster than anyone can read them.
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469060fe-0d95-4f43-8c9d-789fd12392c9)[Webinar Nov 17, 2026
-
-### Build Agents with Claude Models on Google Cloud
-
-The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
-
-Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[Article Nov 17, 2026
-
-### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
-
-How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
-
-Claude Code 1 more: Claude appsClaude apps
-
-(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[Article Nov 16, 2026
-
-### How the Claude Code team thinks about verification
-
-How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+Claude Code](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)
 
 [View more](https://claude.com/resources/best-practices?page=3)[View previous](https://claude.com/resources/best-practices)

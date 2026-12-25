@@ -1,5 +1,13 @@
 Lesson 44 of 65 · Claude with Amazon BedrockPDF support
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # PDF support
 
 Lesson 446 min

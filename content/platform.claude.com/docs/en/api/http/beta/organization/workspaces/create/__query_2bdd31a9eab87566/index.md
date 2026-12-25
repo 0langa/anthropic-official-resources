@@ -1,0 +1,417 @@
+# Create Workspace
+
+POST/v1/organizations/workspaces
+
+API versionAPI version: 2023-06-01
+
+StabilityStability: Beta
+
+LanguageLanguage: cURL
+
+
+
+This page documents an older API version, 2023-06-01. The page is no longer updated, but newer models and features also work with 2023-06-01. To read about them, [see this page for the latest version, 2026-10-21](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/create).
+
+##### Headers
+
+
+
+"anthropic-version": optional string
+
+The version of the Claude API you want to use.
+
+Read more about versioning and our version history [here](https://platform.claude.com/docs/en/api/versioning?version=2023-06-01).
+
+
+
+"anthropic-beta": optional array of [AnthropicBeta](https://platform.claude.com/docs/en/api/http/beta?version=2023-06-01)
+
+Optional header to specify the beta version(s) you want to use.
+
+One of the following:
+
+string
+
+"message-batches-2024-09-24"
+
+"prompt-caching-2024-07-31"
+
+"computer-use-2024-10-22"
+
+"computer-use-2025-01-24"
+
+"pdfs-2024-09-25"
+
+"token-counting-2024-11-01"
+
+"token-efficient-tools-2025-02-19"
+
+"output-128k-2025-02-19"
+
+"files-api-2025-04-14"
+
+"mcp-client-2025-04-04"
+
+"mcp-client-2025-11-20"
+
+"dev-full-thinking-2025-05-14"
+
+"interleaved-thinking-2025-05-14"
+
+"code-execution-2025-05-22"
+
+"extended-cache-ttl-2025-04-11"
+
+"context-1m-2025-08-07"
+
+"context-management-2025-06-27"
+
+"model-context-window-exceeded-2025-08-26"
+
+"skills-2025-10-02"
+
+"fast-mode-2026-02-01"
+
+"output-300k-2026-03-24"
+
+"user-profiles-2026-03-24"
+
+"user-profiles-2026-08-18"
+
+"user-profiles-2026-09-04"
+
+"advisor-tool-2026-03-01"
+
+"managed-agents-2026-04-01"
+
+"cache-diagnosis-2026-04-07"
+
+"dreaming-2026-04-21"
+
+"thinking-token-count-2026-05-13"
+
+"server-side-fallback-2026-06-01"
+
+"server-side-fallback-2026-07-01"
+
+"fallback-credit-2026-06-01"
+
+"fallback-credit-2026-07-01"
+
+"agent-memory-2026-07-22"
+
+"mid-conversation-tool-changes-2026-07-01"
+
+"compact-2026-01-12"
+
+"computer-use-2025-11-24"
+
+"mcp-tunnels-2026-06-22"
+
+"structured-outputs-2025-11-13"
+
+"task-budgets-2026-03-13"
+
+"thinking-display-updates-2026-08-18"
+
+"ce-user-management-2026-07-13"
+
+"mid-conversation-output-config-2026-07-01"
+
+"thinking-binding-controls-2026-08-01"
+
+"mid-conversation-system-clear-at-2026-08-21"
+
+"compact-2026-09-04"
+
+"inline-tools-2026-09-15"
+
+"mcp-client-2026-09-15"
+
+"ce-plugins-2026-09-01"
+
+"spend-limit-reads-2026-09-26"
+
+"telemetry-destinations-2026-08-11"
+
+"webhooks-2026-10-07"
+
+##### Body
+
+
+
+name: string
+
+Name of the Workspace.
+
+minLength1
+
+maxLength255
+
+
+
+data\_residency: optional [BetaDataResidencyCreateConfig](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01) { allowed\_inference\_geos, default\_inference\_geo, workspace\_geo } or null
+
+Data residency configuration for the workspace. If omitted, defaults to `workspace_geo: "us"`, `allowed_inference_geos: "unrestricted"`, and `default_inference_geo: "global"`.
+
+
+
+allowed\_inference\_geos: optional array of [BetaAllowedInferenceGeo](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01) or "unrestricted" or null
+
+Permitted inference geo values. Defaults to 'unrestricted' if omitted, which allows all geos. Use the string 'unrestricted' to allow all geos, or a list of specific geos.
+
+One of the following:
+
+
+
+Geos = array of [BetaAllowedInferenceGeo](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01)
+
+One of the following:
+
+"global"
+
+"us"
+
+"unrestricted"
+
+
+
+default\_inference\_geo: optional "global" or "us" or null
+
+Default inference geo applied when requests omit the parameter. Defaults to 'global' if omitted. Must be a member of `allowed_inference_geos` unless `allowed_inference_geos` is `"unrestricted"`.
+
+One of the following:
+
+"global"
+
+"us"
+
+workspace\_geo: optional "us" or null
+
+Geographic region for workspace data storage. Immutable after creation. Defaults to 'us' if omitted.
+
+
+
+display\_color: optional string or null
+
+Hex color code representing the Workspace in the Anthropic Console.
+
+maxLength7
+
+pattern^#[0-9A-Fa-f]{6}$
+
+external\_key\_id: optional string or null
+
+ID of the customer-managed encryption key (CMEK) configuration to use for this
+Workspace. Setting this field requires CMEK to be enabled for your
+organization. When set, data stored for this Workspace is encrypted with the
+referenced key. Create key configurations with the External Keys API. On
+Claude Platform on AWS the value is the AWS KMS key ARN, and the key must be a
+single-Region key in the same AWS account and Region as the Workspace. On that
+platform the key is validated against this Workspace when it is attached, so a
+key-policy problem is reported as an error on this request. This field is write-once:
+once a key is attached to a Workspace it cannot be detached or replaced. To
+rotate key material, rotate the underlying key on your cloud KMS; the
+`external_key_id` stays the same.
+
+tags: optional map[string] or null
+
+User-defined tags as string key-value pairs. Keys may not begin with `anthropic`.
+
+##### Returns
+
+
+
+BetaWorkspace object{ type: "workspace", id, archived\_at, 7 more }
+
+
+
+type: "workspace"
+
+Object type.
+
+For Workspaces, this is always `"workspace"`.
+
+defaultworkspace
+
+id: string
+
+ID of the Workspace.
+
+
+
+archived\_at: string or null
+
+RFC 3339 datetime string indicating when the Workspace was archived, or `null` if the Workspace is not archived.
+
+formatdate-time
+
+compartment\_id: string
+
+Identifier for this Workspace's encryption compartment. When you configure a
+customer-managed encryption key (CMEK) on AWS, reference this value in your
+KMS key-policy condition so the key is scoped to this compartment. On GCP and
+Azure, Anthropic enforces the compartment binding automatically; you do not
+need to reference this value in your key configuration. See the CMEK
+integration guide for the required key configuration; unless your organization
+is on Claude Platform on AWS, it includes a separate value used during key
+validation. On Claude Platform on AWS there is no separate validation value:
+the key is validated against this Workspace's own value when it is attached, so
+if your key policy uses the compartment condition, add this value to it before
+attaching the key.
+
+
+
+created\_at: string
+
+RFC 3339 datetime string indicating when the Workspace was created.
+
+formatdate-time
+
+
+
+data\_residency: [BetaDataResidency](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01) { allowed\_inference\_geos, default\_inference\_geo, workspace\_geo }
+
+Data residency configuration.
+
+
+
+allowed\_inference\_geos: array of [BetaAllowedInferenceGeo](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01) or "unrestricted"
+
+Permitted inference geo values. 'unrestricted' means all geos are allowed.
+
+One of the following:
+
+
+
+Geos = array of [BetaAllowedInferenceGeo](https://platform.claude.com/docs/en/api/http/beta/organization/workspaces?version=2023-06-01)
+
+One of the following:
+
+"global"
+
+"us"
+
+"unrestricted"
+
+
+
+default\_inference\_geo: "global" or "us"
+
+Default inference geo applied when requests omit the parameter.
+
+One of the following:
+
+"global"
+
+"us"
+
+workspace\_geo: "us"
+
+Geographic region for workspace data storage. Immutable after creation.
+
+display\_color: string
+
+Hex color code representing the Workspace in the Anthropic Console.
+
+external\_key\_id: string or null
+
+ID of the customer-managed encryption key (CMEK) configuration to use for this
+Workspace. Setting this field requires CMEK to be enabled for your
+organization. When set, data stored for this Workspace is encrypted with the
+referenced key. Create key configurations with the External Keys API. On
+Claude Platform on AWS the value is the AWS KMS key ARN, and the key must be a
+single-Region key in the same AWS account and Region as the Workspace. On that
+platform the key is validated against this Workspace when it is attached, so a
+key-policy problem is reported as an error on this request. This field is write-once:
+once a key is attached to a Workspace it cannot be detached or replaced. To
+rotate key material, rotate the underlying key on your cloud KMS; the
+`external_key_id` stays the same.
+
+name: string
+
+Name of the Workspace.
+
+tags: map[string]
+
+User-defined tags as string key-value pairs. Keys may not begin with `anthropic`.
+
+Create Workspace
+
+cURL
+
+```
+curl https://api.anthropic.com/v1/organizations/workspaces \
+    -H 'Content-Type: application/json' \
+    -H 'anthropic-version: 2023-06-01' \
+    -H "X-Api-Key: $ANTHROPIC_API_KEY" \
+    -d '{
+          "name": "x",
+          "display_color": "#6C5BB9",
+          "external_key_id": "ekey_01SDCCSbTxrXDpWc1phhtcfK",
+          "tags": {
+            "env": "prod",
+            "team": "platform"
+          }
+        }'
+```
+
+Response 200
+
+
+
+```
+{
+  "id": "wrkspc_01AbCdEfGhJkLmNpQrStUvWx",
+  "archived_at": "2024-11-01T23:59:27.427722Z",
+  "compartment_id": "f8a7b6c5-4d3e-4f1a-8b9c-0d1e2f3a4b5c",
+  "created_at": "2024-10-30T23:58:27.427722Z",
+  "data_residency": {
+    "allowed_inference_geos": "unrestricted",
+    "default_inference_geo": "global",
+    "workspace_geo": "us"
+  },
+  "display_color": "#6C5BB9",
+  "external_key_id": "ekey_01SDCCSbTxrXDpWc1phhtcfK",
+  "name": "Workspace Name",
+  "tags": {
+    "env": "prod",
+    "team": "platform"
+  },
+  "type": "workspace"
+}
+```
+
+##### Response examples
+
+Response 200
+
+
+
+```
+{
+  "id": "wrkspc_01AbCdEfGhJkLmNpQrStUvWx",
+  "archived_at": "2024-11-01T23:59:27.427722Z",
+  "compartment_id": "f8a7b6c5-4d3e-4f1a-8b9c-0d1e2f3a4b5c",
+  "created_at": "2024-10-30T23:58:27.427722Z",
+  "data_residency": {
+    "allowed_inference_geos": "unrestricted",
+    "default_inference_geo": "global",
+    "workspace_geo": "us"
+  },
+  "display_color": "#6C5BB9",
+  "external_key_id": "ekey_01SDCCSbTxrXDpWc1phhtcfK",
+  "name": "Workspace Name",
+  "tags": {
+    "env": "prod",
+    "team": "platform"
+  },
+  "type": "workspace"
+}
+```
+
+Create Workspace/
+
+Response examples
+
+[Discuss with Claude](https://claude.ai/new?q=Read+https%3A%2F%2Fplatform.claude.com%2Fdocs%2Fen%2Fapi%2Fhttp%2Fbeta%2Forganization%2Fworkspaces%2Fcreate+so+that+I+can+ask+you+questions+about+it&surface=chat)Share pageLink copied

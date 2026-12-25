@@ -1,115 +1,261 @@
-Lesson 4 of 13 · Claude 101How you'll work with Claude on your desktop
+# Navigating the Claude desktop app
 
-# How you'll work with Claude on your desktop
+Learn what changes when you use Claude in the desktop app, and what it can do across your computer and tools.
 
-Lesson 410 min
+6 minClaude
 
-In this lessonBy the end, you’ll be able to
+[Open Claude](https://claude.ai/new)
 
-- Distinguish the ways you work with Claude on the desktop — working with Claude turn by turn, handing whole tasks off for Claude to run, and building software in your codebase
-- Recognize which shape of work a task calls for before you start it
-- Find where each way of working lives in the desktop app today
+![](https://academy.claude.com/assets/v1/thumbnail.light-bihkt81p.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iz3gsf7e.png)
 
-Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
+The [Claude desktop app(opens in new tab)](https://claude.com/download) puts Claude on your computer. That lets Claude open from any app with a shortcut, work in more of your apps and websites, and directly read, edit, or save files in your folders to carry a task further from start to finish.
 
-Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101%2Fclaude-desktop-app-chat-cowork-code)
+Working in code? See the [Claude Code desktop docs(opens in new tab)](https://code.claude.com/docs/en/desktop).
 
-## Working with Claude on your desktop[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+In this guide
 
-The Claude desktop app is your home base for working with Claude — from a quick question mid-meeting to a report Claude assembles from six sources while you do something else. The work sorts into three shapes, and knowing which one you're in is the whole skill of this lesson:
+1. [1. Claude is one shortcut awayYou want Claude without switching windows](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+2. [2. Claude can work in your files, apps, and websitesThe work is in your files, an app on your computer, or a website](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+3. [3. Claude can keep going while you're awayA task takes a while and needs your computer](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+4. [Get startedSet up Claude on a real piece of your work](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
 
-- **Working with Claude, turn by turn.** You and Claude go back and forth. You ask, Claude answers, you steer, it revises. The thinking happens in the exchange.
-- **Handing work off to Claude.** You describe an outcome — a finished brief, a formatted deliverable, a task that runs every Monday — and Claude plans it, does it, and comes back with the result. You review the plan and the output; you don't stitch the steps together yourself.
-- **Building software with Claude Code.** Claude works directly in a codebase: reading it, writing and testing code, running commands. Built for developers, and worth knowing about even if you never open it.
+*Conversations, projects, memory, skills, uploads, voice, and your connectors (email, calendar, Slack, Drive) work the same on the web, your phone, and the desktop app.*
 
-The first two are where most knowledge workers spend their day; the third is the developer's workspace. The rest of this lesson makes the difference concrete, then shows where each one lives in the app today.
+## 1. Claude is one shortcut away[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
 
-**In the product today.** All three live in the Claude desktop app. To see which layout you have, start a new chat and look at the message box. If it shows "Chat" and "Cowork" options, turn-by-turn work happens in Chat and work you hand off runs in Cowork. On Pro, Max, and Ultra plans, if it doesn't show them, you have the [new Claude experience(opens in new tab)](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude): both kinds of work happen in any conversation, and you hand work off by describing the task. On Team and Enterprise plans, your organization decides whether you have the new experience and whether Cowork is on, so ask your admin if you're not sure. In the new experience, read Chat and Cowork in this course as two kinds of work rather than two places. Handing work off needs a paid plan, and local folders, the app's built-in browser, and computer use need the desktop app open. Building software happens in the Code tab.
+In the [Claude desktop app(opens in new tab)](https://claude.com/download), quick entry is a small Claude window that opens on top of whatever app you're in. Reach it a few ways:
 
-## Working with Claude, turn by turn[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+- **Type:** Double-tap Option on a Mac, or use the shortcut you set in [Settings(opens in new tab)](https://claude.ai/desktop/settings/desktop) on Windows or Linux (beta), then type your question.
+- **Speak (Mac):** Press Caps Lock, talk, then press it again (turn it on in Settings).
+- **Menu bar or system tray:** Click the Claude icon in the menu bar (Mac) or system tray (Windows). Turn it on or off with the **Menu bar** or **System tray** setting in [Settings(opens in new tab)](https://claude.ai/desktop/settings/desktop).
 
-This is Claude as a thinking partner: the shape of work where the value is in the exchange itself. You bring a half-formed idea, an unfamiliar dashboard, a paragraph that isn't landing — and you work it out together, one turn at a time.
+On a Mac you can also show your screen. Hover over a window to send a screenshot of it, or drag to capture part of the screen (the first time, choose **Turn on screenshots**). To attach a file, drag it onto the app icon or open it with Claude.
 
-**Reach for this when:**
+Voice, dictation, and uploads work on the web, your phone, and the desktop app (dictation isn't available on Linux yet); the desktop app lets you reach these features in Claude quickly, from whatever app you're in.
 
-- **The answer changes what you ask next.** You're brainstorming, and each response opens the next question. You couldn't have written the whole request up front, because you didn't know yet.
-- **You want to stay in it.** Drafting, editing, thinking out loud — the point is your judgment on every turn, not a finished thing at the end.
-- **It's quick.** A question, a rewrite, a "what does this mean?" — small enough that setting up a whole task would be overhead.
+Things to ask with a screenshot:
 
-**Try it out when:**
+- *What do these numbers mean, and which one should I keep an eye on?*
+- *Summarize what's on my screen right now.*
+- *Help me word a reply to this message.*
 
-- You're staring at an unfamiliar dashboard. Screenshot it and ask "what do these metrics mean?" Claude explains, and your follow-up ("okay, which of these should I actually worry about?") is the next turn.
-- You're between meetings and need to structure a presentation. Talk it through by voice; Claude drafts an outline from what you said; you push back on section three; it revises. Four turns, done before your next call.
-- You've been jotting product-launch ideas across Apple Notes for weeks. Ask Claude to pull together everything about the launch, figure out what you left half-finished, and check your other connected tools for gaps. Then work the gaps together.
+Diagram: three views show how to bring up Claude's quick entry window over any app on a Mac, by pressing Option twice, speaking after pressing Caps Lock, or selecting the Claude icon in the menu bar.
 
-**In the product today.** In the desktop app this is Chat — the same Claude you know from claude.ai, plus a few things that come from running natively on your computer:
+TypeSpeakMenu bar
 
-- **Quick entry.** Double-tap the Option key (Mac) to pull Claude up over whatever you're working on. Type your message there, and the chat opens in the main Claude window.
-- **Screenshots and window sharing.** Capture a screenshot or share a window so Claude sees what you see. (Mac)
-- **Dictation.** Talk through a problem instead of typing. (Mac)
-- **Desktop connectors.** Connect local tools and services so Claude can work with what's on your machine.
+option
 
-## Handing work off to Claude[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+option
 
-Working agentically with Claude is a new way of working for many people. Instead of asking a question, you hand Claude the whole piece of work — gather the context, do the analysis, produce the finished thing — and it comes back done. You're delegating, not just chatting.
+
 
-**Reach for this when:**
+What can I help you with today?New Chat
 
-- **The task has several steps you'd normally do in sequence.** Pull the figures, compare them, draft the summary, format the doc. Handed off, that's one instruction, not four errands.
-- **The output is finished files, where you need them.** A batch of renamed files, a spreadsheet saved into the right folder, a formatted PDF on your desktop — delivered to your file system, not handed back for you to file away. (A deck or doc on its own doesn't need a hand-off: you can make those as artifacts in any conversation — see the "Creating with artifacts" lesson.)
-- **The work spans your tools.** Meeting notes in one place, the thread in Slack, last quarter's numbers in a spreadsheet. Set up a Friday roll-up as a scheduled task and Claude gathers all three itself every time it runs — nothing for you to round up first.
-- **It should happen on a schedule, or while you're doing something else.** A Friday review of what shipped. A Monday briefing that preps you for your next meeting.
+Edit these shortcuts in [Settings](https://claude.ai/desktop/settings/desktop).
 
-Handing work off doesn't mean stepping back from it. Before Claude starts, it may ask a few questions to pin down scope and format, and it shows you the plan. As it works, you can watch the task take shape — the sources it's drawing from, the files forming, its progress through the plan — and steer at any point. And when Claude is set to ask before acting, it stops for your approval on the actions that matter, like sending an email or sharing a file. You stay in control of what leaves your desk.
+
 
-**Try it out when:**
+Good to know
 
-- You want to query all your tools like a database. "Review what we decided about pricing last quarter across meeting notes, Slack, and email, then update the Q3 deck with the findings." Claude finds the answer across all of them and updates the deck. Hand it off, keep working, check the result.
-- You have a folder of 50+ project documents — contracts, financial reports, meeting transcripts. Ask Claude to find the ones most relevant to your initiative and produce a summary memo. It reads every page and pulls out the patterns that only emerge from reading all of them. Review fifty like you'd review five.
-- You do the same work every Monday morning — check messages, assemble a status update, prep for the day's meetings. Set it up once as a scheduled task, and start Monday with answers instead of admin.
+- Screenshots from quick entry and speaking with Caps Lock are Mac-only. On Windows and Linux, a keyboard shortcut brings up Claude.
+- The Linux app is in beta.
 
-**In the product today.** In the desktop app, you can hand off tasks in Cowork. What that gives you today:
+See [Use quick entry on Mac(opens in new tab)](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac) and [Claude for Linux (beta)(opens in new tab)](https://code.claude.com/docs/en/desktop-linux).
 
-- **Local folder access.** Point Claude at a folder; it reads what's there and saves finished work back to the same place. This is the concrete difference from turn-by-turn Chat, which can read what you upload but hands finished files back as downloads rather than saving them into your folder.
-- **Scheduled tasks.** Set a task once — a daily briefing, a weekly roundup, a morning inbox triage — and Claude runs it on the cadence you set. Scheduled tasks run remotely, so they run even when your computer is asleep or the app is closed. If a task uses files on your computer, keep the desktop app open so Claude can reach them.
-- **Subagents.** For a big job, Claude splits the work across background workers running in parallel, each with its own context, and hands you one finished deliverable.
-- **Projects.** Group related tasks into a workspace with its own files, instructions, and memory — like projects in Chat, but built around the tasks you run.
-- **Browser use.** With Claude in Chrome, Claude navigates websites and pulls what it finds straight into the task — competitor pricing across ten sites, data from pages with no API.
-- **Computer use.** When there's no connector for what you need, Claude can operate your computer directly — clicking, typing, opening apps — asking permission before each app it touches, with a blocklist for anything off-limits. Check [Let Claude use your computer(opens in new tab)](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork) to see whether your plan includes it.
-- **Plugins.** Ready-made bundles of skills, connectors, and agents built for a specific kind of work — a sales plugin, a finance one, a legal one — so Claude works the way that role works. Browse and add them on the [plugins page(opens in new tab)](https://claude.ai/desktop/customize/plugins).
+## 2. Claude can work in your files, apps, and websites[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
 
-Cowork is available to Pro, Max, Ultra, Team, and Enterprise users, with new capabilities added regularly.
+On the desktop app, Claude can work directly in the files, apps, and websites where your work already is. Instead of carrying material to Claude and results away, you let Claude handle the whole task in place. You can give Claude access to folders, apps, websites, or your screen.
 
-## Building software with Claude Code[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+### Folders[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
 
-If you write code, the desktop app gives you a full development environment. Claude works directly in your codebase — reading what's there, writing and modifying code, running commands. Visual diffs show what changed, a built-in terminal shows commands as they run, and git tracks every version so you can always roll back. If you're not a developer, the takeaway is just this: it's a separate tab, and this course doesn't need it — [Claude Code in Action(opens in new tab)](https://academy.claude.com/courses/claude-code-in-action) covers it in depth.
+On the web you might upload or drag in files. On the desktop app, Claude can go directly to your folders to read and edit what it needs and save finished work back to them.
 
-You choose where the work happens:
+To give access:
 
-- **Local.** Select a folder on your computer and Claude works directly with those files — reading your project, using local tools, and running a development server you can preview in your browser.
-- **Cloud.** Connect a GitHub repository and Claude works in a cloud environment. Sessions continue even if you close the app, so you can start a big refactor and check back later. Good for larger codebases, or when you want to keep the work off your machine. You can run Cowork in the cloud (on Pro, Max, Ultra, and Team plans, in beta on Team, and on Enterprise plans where an Owner has enabled it) in the same spirit — see [Cowork in the cloud(opens in new tab)](https://academy.claude.com/courses/introduction-to-claude-cowork) in the Introduction to Claude Cowork course.
+1. From the message box, add a folder.
+2. Allow Claude to edit the files in it.
 
-You also choose how much Claude does on its own, with settings including:
+With that permission, Claude reads what it needs from the folder and saves finished work back to it.
 
-- **Manually approve.** Claude proposes every change and waits for your approval.
-- **Accept edits.** Claude applies file edits automatically.
-- **Plan.** Claude creates a plan before making changes.
+Once Claude can see a folder, you can ask Claude to:
 
-**In the product today.** This lives in the Code tab of the desktop app, available on Pro, Max, Ultra, Team, and Enterprise plans. You can run multiple sessions across projects and group and sort them from the sidebar.
+- *Pull the numbers from a folder of PDF invoices into one spreadsheet.*
+- *Sort a cluttered Downloads folder into clearly named subfolders.*
+- *Each month, add the new invoices to that same spreadsheet, building a running record.*
 
-## Choosing the right shape for the task[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+A task like that can later [run on a schedule(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork).
 
-You won't pick a tab first — you'll notice what kind of work is in front of you, and the tab follows. Here's the whole lesson in one table.
+### Apps[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">You're about to…</th><th class="border-b border-strong p-sm text-left font-medium">The shape it takes</th><th class="border-b border-strong p-sm text-left font-medium">Where it lives today</th></tr></thead><tbody><tr><td class="border-b p-sm">Ask, brainstorm, draft, or think something through, turn by turn</td><td class="border-b p-sm">Working with Claude, turn by turn</td><td class="border-b p-sm">Chat (quick entry, dictation, screenshots)</td></tr><tr><td class="border-b p-sm">Hand off a multi-step task that ends in a finished deliverable, spans your tools, or runs on a schedule</td><td class="border-b p-sm">Handing work off</td><td class="border-b p-sm">Cowork (folder access, connectors, scheduled tasks, subagents)</td></tr><tr><td class="border-b p-sm">Write, test, run, and ship code in a codebase</td><td class="border-b p-sm">Building software</td><td class="border-b p-sm">The Code tab (Local or Cloud)</td></tr></tbody></table>
+[Connectors(opens in new tab)](https://claude.ai/directory) are available wherever you use Claude and connect tools like your email, docs, and CRM. In addition to those, the desktop app lets you add extensions like Apple Notes or Messages on a Mac. Add them from [Extensions in the desktop app(opens in new tab)](https://claude.ai/desktop/settings/desktop/extensions). See the [extensions guide(opens in new tab)](https://support.claude.com/en/collections/17879657-desktop-extensions).
 
-## Lesson reflection[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+Things to ask:
 
-- Think about how you used Claude this week. Which requests were turn-by-turn thinking, and which were really whole tasks you fed in one question at a time because that's the habit?
-- Take the task you'd most like off your plate. Is it multi-step, does it need files saved and organized on your computer, does it span your tools? If yes to any, it's a hand-off — write down the outcome you'd describe to Claude, not the first question you'd ask.
+- *Turn the action items from this thread into a new Apple note.*
+- *Text Sam that I'm running ten minutes late.*
+- *Pull my notes on the Rivera account into a summary I can send.*
 
-## What's next[](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)
+### Websites[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
 
-In the next module, you'll learn how to organize your work and knowledge using projects.
+The built-in browser is a browser panel inside the desktop app, next to your task. Claude can open sites, read pages, click, type, and fill forms in it, and you watch each step as it happens. It has its own tabs and history, separate from your own browser, so your Chrome stays free for you while Claude works in its own window.
+
+1. In Settings, set the built-in browser as your preferred browser.
+2. Ask Claude to use a website.
+3. The first time Claude acts on that site, you choose to allow it once, allow it always for that site, or deny it. In [Auto mode(opens in new tab)](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), Claude acts on most sites without asking first.
+
+Things to ask:
+
+- *Find the opening hours and phone number on this restaurant's site.*
+- *Fill out this online form using the details in my folder.*
+- *Check whether this part is in stock on the supplier's site.*
+
+Illustration: the desktop app's built-in browser open beside a conversation, with Claude reading a statistics site. It shows that this browser is Claude's own, separate from yours, with its own tabs and history.
+
+Open FRED and add real GDP growth for the same quarters next to the revenue figures from the board decks in this folder.
+
+I’ll pull the quarterly series from FRED in the built-in browser, then add a GDP column to revenue-vs-macro.xlsx.
+
+Reading fred.stlouisfed.org
+
+
+
+fred.stlouisfed.org/series/A191RL1Q225SBEA
+
+
+
+FRED · Economic Data · St. Louis Fed
+
+Real Gross Domestic Product
+
+Percent change from preceding period, seasonally adjusted annual rate · Quarterly
+
+Q4 2025:2.3
+
+0%2%4%202320242025
+
+In the desktop app the built-in browser opens beside the task. It has its own tabs and history, separate from your own browser. You choose which sites to sign in to.
+
+A task in Claude, on the web or the desktop app, can also work in your own Chrome through the [Claude in Chrome(opens in new tab)](https://claude.com/chrome) browser extension. The same extension opens Claude in Chrome next to the page you're on.
+
+
+
+Some pages carry hidden text meant to mislead an AI, and safety checks reduce that risk without removing it. Start with sites you trust, and handle anything sensitive yourself, like bank accounts or health records. See [Use Claude in Chrome safely(opens in new tab)](https://support.claude.com/en/articles/12902428-using-claude-for-chrome-safely) and [Use the built-in browser(opens in new tab)](https://support.claude.com/en/articles/16607400).
+
+### Your screen, through computer use[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+
+For work that isn't in your files, connected tools, or on the web, computer use lets Claude work in other apps and programs by using your screen, mouse, and keyboard. Claude usually tries a connector first, then the built-in browser, and turns to computer use when neither fits, because clicking through one step at a time is the slowest of the three.
+
+Computer use suits installed software with no connector, like an accounting program, a design tool, or an internal company app, and work that moves between apps, such as taking figures from one program into another.
+
+If your plan includes computer use and it isn't on yet, turn it on in Settings. Claude then uses it when a task needs it, or when you ask for it directly. Depending on your computer, your settings, and the task, Claude either works in background windows, so you can keep using your computer, or takes over the cursor and keyboard.
+
+Things to ask:
+
+- *Enter the receipts in this folder into my accounting app.*
+- *Copy the figures from this spreadsheet into our internal ordering system.*
+- *Resize these images in my photo editor and export them to this folder.*
+
+
+
+By default, Claude asks before it uses an app. Once you approve, it can keep using that app in the same session without asking again, and you can stop Claude at any time. Through the apps you approve, Claude can open, change, or delete files outside the folders you've connected, and it may delete a file without asking you first. Claude can see what's on your screen while it works, so close anything sensitive first. See [Let Claude use your computer(opens in new tab)](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork).
+
+### Record a skill[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+
+[Skills(opens in new tab)](https://support.claude.com/en/articles/12512176-what-are-skills) are saved instructions that let Claude repeat a workflow the way you do it, whenever that work comes up. Some workflows are easier to show than to write down, so you can record one instead.
+
+1. Start it from the plus menu in the message box.
+2. Do the task once, saying what you're doing as you go.
+3. Choose **Done**, then review the skill Claude proposes and save it.
+
+The skill is then available in Claude. While recording, don't type passwords or secrets, or show sensitive information or private conversations.
+
+Things to record:
+
+- *Pull each store's weekly sales from its dashboard into our shared sheet.*
+- *Copy new leads from the form into the CRM the way I do it.*
+- *File each week's reports into the right folders by client.*
+
+Diagram: two still frames show recording a skill, starting from the plus menu under the message box, then the small recording bar that appears while Claude captures the task, with the choices Discard and Done.
+
+1
+
+Add files or photos
+
+Add folder
+
+Record a skill
+
+Skills
+
+Connectors
+
+Plugins
+
+
+
+
+
+2
+
+CapturingDiscardDone
+
+Start from the plus menu, then do the task while Claude records.
+
+
+
+Good to know
+
+Working in your folders, the built-in browser, computer use, and Record a skill need a paid plan:
+
+- Folders come with every paid plan.
+- The built-in browser is on Pro, Max, Ultra, Team, and Enterprise. On Team and Enterprise plans, your admin controls whether it's available.
+- Computer use is on Mac and Windows. Check [Let Claude use your computer(opens in new tab)](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork) to see whether your plan includes it. On Team and Enterprise plans, it's in beta, and your admin decides whether to turn it on.
+- Record a skill is on Pro, Max, Ultra, and Team, on Mac.
+
+On Team and Enterprise plans, your admin can limit which extensions are allowed. See [Install Claude Desktop(opens in new tab)](https://support.claude.com/en/articles/10065433-install-claude-desktop).
+
+### All of it together[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+
+The desktop app lets a single task draw on your local files, your [connectors(opens in new tab)](https://support.claude.com/en/collections/15399129-connectors), and the web together. Uploading and connectors already work everywhere; here they combine with Claude's ability to view, edit, and save files directly on your computer.
+
+Try prompts like:
+
+- *Read my resume in my Downloads folder and my project files in Google Drive, then look through job sites for roles that fit and shortlist the best ones.*
+- *Compare the invoices in my Vendors folder against the bills in Gmail, then check each vendor's website for current pricing.*
+- *Read the deck in my Pitch folder, check my calendar for the client meeting, and look up their latest news on their website.*
+
+## 3. Claude can keep going while you're away[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+
+Start a big task and step away. It keeps going after you close the window, and you can check on it or answer its questions from the web or the mobile app.
+
+When the task is working in a folder, an app, or the browser on your computer, that computer is part of the task, so keep it on and awake with the desktop app open. **Keep computer awake** in Settings stops it from idle-sleeping while the app is open. The display can still turn off, and closing the laptop lid still puts it to sleep.
+
+
+
+Working in code?
+
+If you write software, everything on this page applies to code work too, and the desktop app adds Claude Code, a visual coding workbench. See the [Claude Code desktop guide(opens in new tab)](https://code.claude.com/docs/en/desktop) to get started.
+
+## Get started[](https://academy.claude.com/tutorials/navigating-the-claude-desktop-app)
+
+Exercise: choose where a real piece of your work is, such as files, a program, a website, or email, and what you need to do. You get an editable prompt for the desktop app and a matching setup checklist.
+
+Build a prompt for a real piece of your work. Fill the blanks for Fill the blanks forI'll fill these in myselfI'll fill these in myselfSalesMarketingRecruitingFinanceResearchProduct.
+
+1Where is the work?
+
+Files on my computerFoldersA program I useExtensions, or computer useA websiteThe built-in browserEmail, calendar, DriveConnectors
+
+[Download the desktop app(opens in new tab)](https://claude.com/download) for Mac, Windows, or Linux (beta).
 
 Was this helpful?
+
+## Up next
+
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-khg817wt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h1zlg9b3.png)
+
+  Getting started with Claude
+
+  ·Tutorial·5 min
+
+  ·Tutorial](https://academy.claude.com/tutorials/getting-started-with-claude)[Start Getting started with Claude](https://academy.claude.com/tutorials/getting-started-with-claude)

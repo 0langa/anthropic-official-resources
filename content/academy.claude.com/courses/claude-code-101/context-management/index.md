@@ -81,6 +81,8 @@ Was this helpful?
 
 # Context management
 
+Correction: The video says MCP servers load all of their tools into context by default. By default, only tool names and server instructions load at the start. The words in brackets, at 2:26 and 2:38, correct what the video says.
+
 Context is Claude's working memory. Every file it reads, every command it runs, every message you send, it all takes up space in the context window.
 
 Think of the context window as the amount of space that Claude can hold in its memory. Whenever you enter a prompt, Claude reads a file, runs a tool call, gets a tool call result. This is adding on to the context window. And since there's only a finite amount you can put in the context window, it becomes extremely important to optimize this as much as possible.
@@ -93,7 +95,7 @@ A general rule of thumb is when you're working on a specific feature and are goi
 
 Be specific. The irony behind writing a smaller prompt is that in the long run, it will take up more context. Without being explicit, Claude is forced to look around your codebase more and do its own thinking, which takes up a lot more context window space than if you were just a little bit more clear with a sentence or two.
 
-MCP servers load all of the tools available into context by default. So if you have a lot of MCP servers for things that are unrelated to the project, it might be worth turning them off. You can also try out skills, which works similarly to MCP servers, but doesn't put the entire thing into context, saving you space.
+[By default, an MCP server loads only its tool names and instructions into context, but each server still takes some space.] So if you have a lot of MCP servers for things that are unrelated to the project, it might be worth turning them off. You can also try out skills, which [load only a name and description until Claude needs them], saving you space.
 
 Subagents run in parallel with your main agent but have a completely separate context window. So for tasks that require an answer without the journey, like where is the authentication endpoint located, you can have the subagent do the work and return just a summary to your main agent.
 

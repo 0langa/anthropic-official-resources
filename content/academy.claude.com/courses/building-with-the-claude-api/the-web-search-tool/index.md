@@ -1,5 +1,13 @@
 Lesson 31 of 67 · Building with the Claude APIThe web search tool
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # The web search tool
 
 Lesson 317 min
@@ -14,7 +22,15 @@ Embedded media: https://www.youtube-nocookie.com/embed/Yb0xWR3EdEA?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=Yb0xWR3EdEA)
 
-The notebooks for this course aren't available here.
+Download `notebooks.zip` from the Downloads section at the end of this lesson, and unzip it. Put `006_web_search.ipynb` in the same folder as your `.env` file.
+
+The notebook needs an older version of the Anthropic Python SDK. To install that version, run `%pip install "anthropic<1" python-dotenv` in a new cell, then restart the notebook's kernel.
+
+To run a search, make three changes to the notebook's last cell:
+
+1. Paste this lesson's first code block at the top.
+2. Type a prompt between the triple quotes, such as `Search the web for the best exercise for gaining leg muscle`.
+3. Change `chat(messages)` to `chat(messages, tools=[web_search_schema])`.
 
 Claude includes a built-in web search tool that lets it search the internet for current or specialized information to answer user questions. Unlike other tools where you need to provide the implementation, Claude handles the entire search process automatically - you just need to provide a simple schema to enable it.
 
@@ -91,5 +107,15 @@ The web search tool works best for:
 - Research tasks requiring up-to-date information
 
 Simply include the schema in your tools array when making API calls, and Claude will automatically decide when a web search would help answer the user's question.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 006\_web\_search.ipynb, the notebook for this lesson, and a completed version.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
 
 Was this helpful?

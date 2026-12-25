@@ -17,8 +17,9 @@ stopping to ask you. Instead of approving every action one prompt at a
 time, you pick a mode that matches the job and let Claude work at the level
 of trust you're comfortable with.
 
-You've already met a few of these modes. Every time you hit shift-tab, you
-cycle through them: manual, accept edits, and plan. Those cover the
+You've already met a few of these modes. Hit shift-tab to
+cycle through them: manual, accept edits, plan, and auto. The first three
+cover the
 everyday, hands-on work. The rest of the modes are where hands-off Claude
 Code really lives, and the one to reach for there is auto.
 
@@ -28,11 +29,11 @@ Code really lives, and the one to reach for there is auto.
 
 Here's the full set. Each mode draws a different line between what runs freely and what needs your sign-off.
 
-- **Manual** reads only, without prompting. Everything else asks first.
-- **Accept edits** runs reads, file edits, and common file system bash commands without asking. This is for iterating on code that you review after the fact.
-- **Plan** researches and proposes changes without editing anything. Reads run freely, and when auto mode is available, auto's classifier reviews the commands Claude runs to explore and lets the approved ones run without a prompt.
+- **Manual** runs file reads inside your working directories and [some other actions(opens in new tab)](https://code.claude.com/docs/en/tools-reference) without prompting. See [which actions need approval(opens in new tab)](https://code.claude.com/docs/en/permissions).
+- **Accept edits** runs reads, file edits, and common file system bash commands without asking (in most cloud sessions, [most other shell commands too(opens in new tab)](https://code.claude.com/docs/en/desktop)). This is for iterating on code that you review after the fact.
+- **Plan** tells Claude to research and propose changes without making them. Reads run freely, and when auto mode is available, auto's classifier reviews the commands Claude runs to explore and lets the approved ones run without a prompt.
 - **Auto** accepts everything, with a separate classifier model reviewing most actions before they run.
-- **Don't ask** allows file reads inside your working directories and pre-approved tools. Anything that would prompt is auto-denied.
+- **Don't ask** allows file reads inside your working directories and pre-approved tools. Anything that would prompt is usually auto-denied, though what a session loads, such as a [mod(opens in new tab)](https://code.claude.com/docs/en/permissions), a [skill(opens in new tab)](https://code.claude.com/docs/en/skills), or a [subagent with its own mode(opens in new tab)](https://code.claude.com/docs/en/sub-agents), can still let some actions run.
 - **Bypass permissions** skips permission prompts, apart from a few actions that no mode approves on its own. This is the equivalent of the dangerously-skip-permissions flag. Only run it inside an isolated container or virtual machine.
 
 ## Cycling with shift-tab[](https://academy.claude.com/courses/claude-code-in-action/permission-modes)
@@ -65,11 +66,13 @@ One guards intent before most actions, the other guards correctness after. Auto 
 
 ## Don't ask, for unattended runs[](https://academy.claude.com/courses/claude-code-in-action/permission-modes)
 
-Don't ask is the right move whenever no human is around to approve prompts: CI pipelines, scheduled jobs, overnight batches. Claude still runs what needs no approval in Manual mode, such as file reads inside your working directories, plus the tools you pre-approved. Anything that would otherwise prompt gets auto-denied. That's the whole point. Your pipeline keeps moving instead of hanging on an approval no one is there to give.
+Don't ask is the right move when no human is around to approve prompts: CI pipelines, scheduled scripts, overnight batches. Claude still runs what needs no approval in Manual mode, such as file reads inside your working directories, plus the tools you pre-approved. Anything that would otherwise prompt is usually auto-denied. What a session loads, such as an [installed mod(opens in new tab)](https://code.claude.com/docs/en/permissions) or a [subagent with its own mode(opens in new tab)](https://code.claude.com/docs/en/sub-agents), can still let some actions run. Your pipeline keeps moving instead of hanging on an approval no one is there to give.
 
 Don't ask isn't in the shift-tab cycle. Turn it on when you start Claude Code:
 
 `claude --permission-mode dontAsk`
+
+Cloud sessions ignore a `dontAsk` default in your settings files, so check [how cloud scheduled tasks handle permission prompts(opens in new tab)](https://code.claude.com/docs/en/routines) before you schedule one.
 
 ## Match the mode to the job[](https://academy.claude.com/courses/claude-code-in-action/permission-modes)
 

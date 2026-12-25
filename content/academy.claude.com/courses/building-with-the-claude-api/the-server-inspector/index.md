@@ -1,5 +1,13 @@
 Lesson 51 of 67 · Building with the Claude APIThe server inspector
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # The server inspector
 
 Lesson 514 min

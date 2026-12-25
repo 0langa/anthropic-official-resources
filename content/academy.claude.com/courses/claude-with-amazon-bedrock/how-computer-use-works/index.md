@@ -1,5 +1,13 @@
 Lesson 64 of 65 · Claude with Amazon BedrockHow Computer Use works
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # How Computer Use works
 
 Lesson 643 min

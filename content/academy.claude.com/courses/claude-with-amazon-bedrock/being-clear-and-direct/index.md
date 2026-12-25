@@ -1,5 +1,13 @@
 Lesson 17 of 65 · Claude with Amazon BedrockBeing clear and direct
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Being clear and direct
 
 Lesson 172 min

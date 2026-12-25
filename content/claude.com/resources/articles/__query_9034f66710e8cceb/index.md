@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,35 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
+
+Advanced filters
+
+Showing 12 of 370 resources
+
 [Article Dec 9, 2026
+
+### Keep agents working while they wait for tools
+
+Claude Platform 1 more: Claude Managed AgentsClaude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026
 
 ### Find and build on artifacts your coworkers share
 
 A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026
 
-[Article Dec 18, 2026
+### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
 
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
-
-Advanced filters
-
-Showing 12 of 367 resources
-
-[Article Dec 9, 2026
+Claude Enterprise 1 more: Claude appsClaude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 9, 2026
 
 ### The political economy of multi-agent governance
 
@@ -124,24 +138,6 @@ Claude Enterprise
 
 We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.
 
-Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Dec 2, 2026
-
-### New ways to build with Claude on AWS
-
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.
-
-Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Dec 2, 2026
-
-### Claude Managed Agents for Amazon Bedrock is now available in public preview
-
-Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.
-
-Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[Article Dec 2, 2026
-
-### Run Claude on premises via AWS AI Factories
-
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
-
-Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
+Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 
 [View more](https://claude.com/resources/articles?page=4)[View previous](https://claude.com/resources/articles?page=2)

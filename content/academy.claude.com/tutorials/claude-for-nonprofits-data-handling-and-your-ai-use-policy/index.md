@@ -18,7 +18,7 @@ By the end, you'll have:
 2. **Written a one-page AI use policy** that leadership has signed and that gives staff clear guardrails around AI use.
 3. **Invited every staff member to your organization's Claude account** and told them what the policy allows and what it doesn't. AI use moves off personal accounts and onto the account you govern.
 
-This isn't product training or a settings walk-through: for those see [Claude Academy(opens in new tab)](https://academy.claude.com/collections/nonprofits) and the [Claude Enterprise Administrator Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), and if you haven't set up your account yet, start with [Getting started with Claude for nonprofits(opens in new tab)](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits).
+This isn't product training or a settings walk-through: for those see [Claude Academy(opens in new tab)](https://academy.claude.com/collections/nonprofits) and the [Claude Enterprise Owner Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), and if you haven't set up your account yet, start with [Getting started with Claude for nonprofits(opens in new tab)](https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits).
 
 This tutorial covers both Enterprise and Team plans. It's written for Team. Where Enterprise differs, an **On Enterprise** callout says so.
 
@@ -318,7 +318,7 @@ On Enterprise
 
 On HIPAA-ready Enterprise plans, the BAA covers Claude Code only in specific setups, so keep PHI out of it until you've read [Use Claude Code and Claude Cowork (local mode) on a HIPAA-ready Enterprise plan(opens in new tab)](https://support.claude.com/en/articles/17318731-use-claude-code-local-mode-and-claude-cowork-local-mode-on-a-hipaa-ready-enterprise-plan).
 
-**Enterprise only:** set the retention period from question 4 now if you haven't. Audit logs, the Compliance API, SCIM provisioning and custom roles can follow the invitations below. From here the [Claude Enterprise Administrator Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) takes over, with links to the setup articles.
+**Enterprise only:** set the retention period from question 4 now if you haven't. Audit logs, the Compliance API, SCIM provisioning and custom roles can follow the invitations below. From here the [Claude Enterprise Owner Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) takes over, with links to the setup articles.
 
 ### Step 2. Tell staff[](https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy)
 
@@ -326,7 +326,7 @@ On HIPAA-ready Enterprise plans, the BAA covers Claude Code only in specific set
 
 - Each invitation takes up a seat the moment you send it, so check your count under Organization settings > Organization and access (Total seats) first (see purchase and manage seats on [Team(opens in new tab)](https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans) or [Enterprise(opens in new tab)](https://support.claude.com/en/articles/13393991-purchase-and-manage-seats-on-enterprise-plans) plans, or on Enterprise ask your Anthropic contact).
 - Fewer seats than staff? Invite in waves: start with the teams whose check-in answers showed the most use, tell everyone else when their turn comes, and keep the policy organization-wide from day one.
-- For a structured pilot, the [launch section of the Enterprise Administrator Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) covers champions and phased rollout.
+- For a structured pilot, the [launch section of the Enterprise Owner Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) covers champions and your first group.
 - Send the invitations and the note today; the domain work below can follow when IT is ready.
 - **Both plans:** two ways to add people, and they differ when seats run out.
   - By email (Organization settings > Members): each pending invitation uses one of your purchased seats.
@@ -365,7 +365,7 @@ A week after the invitations go out, open Organization settings > Members: resen
 
 ## What's next[](https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy)
 
-Enterprise admins: continue with the Claude Enterprise Administrator Guide for configuration in depth. Everyone: send staff the Claude for Nonprofits session for staff, [A Staff Guide to Making Claude Useful on Day One(opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one), along with the note above. The on-demand session for admins, [An Admin's Guide to Data Handling and AI Use Policy(opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy), walks through this tutorial.
+Enterprise admins: continue with the Claude Enterprise Owner Guide for configuration in depth. Everyone: send staff the Claude for Nonprofits session for staff, [A Staff Guide to Making Claude Useful on Day One(opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one), along with the note above. The on-demand session for admins, [An Admin's Guide to Data Handling and AI Use Policy(opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy), walks through this tutorial.
 
 ## Learn more[](https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy)
 

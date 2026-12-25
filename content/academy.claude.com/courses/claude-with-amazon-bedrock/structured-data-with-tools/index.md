@@ -1,5 +1,13 @@
 Lesson 30 of 65 · Claude with Amazon BedrockStructured data with tools
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Structured data with tools
 
 Lesson 308 min

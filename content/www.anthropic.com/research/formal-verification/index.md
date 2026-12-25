@@ -22,9 +22,9 @@ Related articles
 
 - Frontier Red Team
 
-  Oct 20, 2026
+  Dec 22, 2026
 
-  [Using Claude to reduce the attack surface of code](https://www.anthropic.com/research/attack-surface-reduction)
+  [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

@@ -8,7 +8,7 @@ Free course9 lessons · 1 hr
 
 [Start course](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-code-in-action)
 
-[![](https://academy.claude.com/assets/v1/hero-ojomtuoz.png)Lesson 1 · Steering long sessions6 min](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
+[![](https://academy.claude.com/assets/v1/hero-j4lwsveh.png)Lesson 1 · Steering long sessions6 min](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 
 ## What you’ll be able to do
 
@@ -22,23 +22,23 @@ Go in order, or jump to the one you need.
 
 ### 01 Steer the work
 
-[![](https://academy.claude.com/assets/v1/steering-long-sessions-l4ysssa5.png)Steering long sessionsLesson 1 · Read and watch · 6 minStart](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
+[![](https://academy.claude.com/assets/v1/steering-long-sessions-ci3c563s.png)Steering long sessionsLesson 1 · Read and watch · 6 minStart](https://academy.claude.com/courses/claude-code-in-action/steering-long-sessions)
 
 ### 02 Configure Claude
 
-[![](https://academy.claude.com/assets/v1/a-claude-md-that-follows-cotsnjrp.png)Writing a CLAUDE.md that Claude actually followsLesson 2 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/a-claude-md-that-follows)[![](https://academy.claude.com/assets/v1/verification-skills-nyb18sgx.png)Verification skillsLesson 3 · Read and watch · 5 min](https://academy.claude.com/courses/claude-code-in-action/verification-skills)[![](https://academy.claude.com/assets/v1/permission-modes-d0d3xfox.png)Permission modesLesson 4 · Read and watch · 5 min](https://academy.claude.com/courses/claude-code-in-action/permission-modes)[![](https://academy.claude.com/assets/v1/hooks-k17rosv2.png)HooksLesson 5 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/hooks)
+[![](https://academy.claude.com/assets/v1/a-claude-md-that-follows-c6nu110e.png)Writing a CLAUDE.md that Claude actually followsLesson 2 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/a-claude-md-that-follows)[![](https://academy.claude.com/assets/v1/verification-skills-g4tham9f.png)Verification skillsLesson 3 · Read and watch · 5 min](https://academy.claude.com/courses/claude-code-in-action/verification-skills)[![](https://academy.claude.com/assets/v1/permission-modes-dp3iad4o.png)Permission modesLesson 4 · Read and watch · 5 min](https://academy.claude.com/courses/claude-code-in-action/permission-modes)[![](https://academy.claude.com/assets/v1/t12-kmu6shsp.png)HooksLesson 5 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/hooks)
 
 ### 03 Automate repeat work
 
-[![](https://academy.claude.com/assets/v1/routines-and-headless-emeymcmm.png)Scheduled tasks and headlessLesson 6 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/routines-and-headless)[![](https://academy.claude.com/assets/v1/github-actions-and-code-review-dv5p58to.png)GitHub Actions and Code ReviewLesson 7 · Read and watch · 6 min](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
+[![](https://academy.claude.com/assets/v1/routines-and-headless-lxo0u8fg.png)Scheduled tasks and headlessLesson 6 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/routines-and-headless)[![](https://academy.claude.com/assets/v1/discernment-for-code-f6ajwi90.png)GitHub Actions and Code ReviewLesson 7 · Read and watch · 6 min](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
 
 ### 04 Verify and share
 
-[![](https://academy.claude.com/assets/v1/trust-it-verifying-unsupervised-runs-mh28fl3t.png)Trust it: Verifying unsupervised runsLesson 8 · Read and watch · 5 min](https://academy.claude.com/courses/claude-code-in-action/trust-it-verifying-unsupervised-runs)[![](https://academy.claude.com/assets/v1/plugins-fsfp0fzw.png)PluginsLesson 9 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/plugins)
+[![](https://academy.claude.com/assets/v1/trust-it-verifying-unsupervised-runs-fol36gy3.png)Trust it: Verifying unsupervised runsLesson 8 · Read and watch · 5 min](https://academy.claude.com/courses/claude-code-in-action/trust-it-verifying-unsupervised-runs)[![](https://academy.claude.com/assets/v1/plugins-nmq0cc78.png)PluginsLesson 9 · Read and watch · 7 min](https://academy.claude.com/courses/claude-code-in-action/plugins)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/t13-c8nl6syh.png)Course quizQuiz · 3 min](https://academy.claude.com/courses/claude-code-in-action/course-quiz)
+[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 3 min](https://academy.claude.com/courses/claude-code-in-action/course-quiz)
 
 ## About this course
 

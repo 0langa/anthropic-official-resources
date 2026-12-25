@@ -1,5 +1,13 @@
 Lesson 34 of 67 · Building with the Claude APIText embeddings
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Text embeddings
 
 Lesson 349 min
@@ -12,7 +20,11 @@ Embedded media: https://www.youtube-nocookie.com/embed/vUUc6Jt7hag?enablejsapi=1
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=vUUc6Jt7hag)
 
-The files mentioned in this video aren't available here.
+Download `notebooks.zip` and `report.zip` from the Downloads section at the end of this lesson, and unzip them. Put `002_embeddings.ipynb` and `report.md` in the same folder as your `.env` file.
+
+The PDF mentioned in the video isn't available here. To get a VoyageAI API key, follow the [setup steps in the Claude docs(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/embeddings), which use a MongoDB Atlas account.
+
+Use Python 3.14 or earlier for this notebook, because the VoyageAI library doesn't support Python 3.15 yet.
 
 After breaking a document into chunks, the next step in a RAG pipeline is finding which chunks are most relevant to a user's question. This is essentially a search problem - you need to look through all your text chunks and identify the ones that relate to what the user is asking about.
 
@@ -96,5 +108,22 @@ When you run this function on a text chunk, you'll get back a list of floating-p
 ![Notebook cell embedding the first chunk of report.md; the output is a long list of decimals starting -0.054, 0.015.](https://academy.claude.com/assets/media/6cdd71446c9d39fbdfd455c4b73f032d4b70a713a03f9dcfb0d5c4ce2c2ac52d.jpg)
 
 The next step is learning how to compare embeddings to determine which chunks are most similar to a user's question, which forms the core of the semantic search process.
+
+## Downloads
+
+- 
+
+  ### Notebooks (notebooks.zip)
+
+  Includes 002\_embeddings.ipynb, the notebook for this lesson.
+
+  [Download](https://academy.claude.com/assets/v1/notebooks-gcmbb3fl.zip)
+- 
+
+  ### Sample report (report.zip)
+
+  Contains report.md, the fictional report this section searches.
+
+  [Download](https://academy.claude.com/assets/v1/report-k0tv13nc.zip)
 
 Was this helpful?

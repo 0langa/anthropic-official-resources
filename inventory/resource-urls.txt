@@ -304,6 +304,8 @@ https://academy.claude.com/courses/claude-101/orientation
 https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude
 https://academy.claude.com/courses/claude-101/research-mode-for-deep-dives
 https://academy.claude.com/courses/claude-101/what-is-claude
+https://academy.claude.com/courses/claude-101/what-is-claude?ask=My%20goal%3A%20%5Byour%20goal%5D.%20Suggest%20three%20small%20tasks%20I%20could%20do%20with%20Claude%2C%20and%20tell%20me%20which%20to%20start%20with%20in%20the%20next%20lesson
+https://academy.claude.com/courses/claude-101/what-is-claude?ask=My%20goal%3A%20%5Byour%20goal%5D.%20Suggest%20three%20small%20tasks%20I%20could%20do%20with%20Claude%2C%20and%20tell%20me%20which%20to%20start%20with%20in%20the%20next%20lesson.
 https://academy.claude.com/courses/claude-101/what-s-next
 https://academy.claude.com/courses/claude-101/working-with-skills
 https://academy.claude.com/courses/claude-101/your-first-conversation-with-claude
@@ -1257,6 +1259,7 @@ https://claude.com/blog/your-thinking-partner
 https://claude.com/blog/zero-trust-for-ai-agents
 https://claude.com/resources
 https://claude.com/resources/agents
+https://claude.com/resources/agents?page=10
 https://claude.com/resources/agents?page=2
 https://claude.com/resources/agents?page=3
 https://claude.com/resources/agents?page=4
@@ -1613,6 +1616,7 @@ https://claude.com/resources/articles?page=18
 https://claude.com/resources/articles?page=19
 https://claude.com/resources/articles?page=2
 https://claude.com/resources/articles?page=20
+https://claude.com/resources/articles?page=21
 https://claude.com/resources/articles?page=3
 https://claude.com/resources/articles?page=4
 https://claude.com/resources/articles?page=5
@@ -1635,6 +1639,7 @@ https://claude.com/resources/best-practices?page=17
 https://claude.com/resources/best-practices?page=18
 https://claude.com/resources/best-practices?page=19
 https://claude.com/resources/best-practices?page=2
+https://claude.com/resources/best-practices?page=20
 https://claude.com/resources/best-practices?page=3
 https://claude.com/resources/best-practices?page=4
 https://claude.com/resources/best-practices?page=5
@@ -1644,6 +1649,7 @@ https://claude.com/resources/best-practices?page=8
 https://claude.com/resources/best-practices?page=9
 https://claude.com/resources/best-practices?types=article
 https://claude.com/resources/coding
+https://claude.com/resources/coding?page=10
 https://claude.com/resources/coding?page=2
 https://claude.com/resources/coding?page=3
 https://claude.com/resources/coding?page=4
@@ -3306,6 +3312,7 @@ https://platform.claude.com/docs/en/api/beta/sessions/events
 https://platform.claude.com/docs/en/api/beta/sessions/events/list
 https://platform.claude.com/docs/en/api/beta/sessions/events/list?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/sessions/events/list?sdk_languages=http
+https://platform.claude.com/docs/en/api/beta/sessions/events/list?version=2023-06-01
 https://platform.claude.com/docs/en/api/beta/sessions/events/send
 https://platform.claude.com/docs/en/api/beta/sessions/events/send?sdk_languages=curl
 https://platform.claude.com/docs/en/api/beta/sessions/events/stream
@@ -3398,11 +3405,13 @@ https://platform.claude.com/docs/en/api/beta/vaults/credentials/archive
 https://platform.claude.com/docs/en/api/beta/vaults/credentials/create
 https://platform.claude.com/docs/en/api/beta/vaults/credentials/delete
 https://platform.claude.com/docs/en/api/beta/vaults/credentials/list
+https://platform.claude.com/docs/en/api/beta/vaults/credentials/list?version=2023-06-01
 https://platform.claude.com/docs/en/api/beta/vaults/credentials/mcp_oauth_validate
 https://platform.claude.com/docs/en/api/beta/vaults/credentials/retrieve
 https://platform.claude.com/docs/en/api/beta/vaults/credentials/update
 https://platform.claude.com/docs/en/api/beta/vaults/delete
 https://platform.claude.com/docs/en/api/beta/vaults/list
+https://platform.claude.com/docs/en/api/beta/vaults/list?version=2023-06-01
 https://platform.claude.com/docs/en/api/beta/vaults/retrieve
 https://platform.claude.com/docs/en/api/beta/vaults/update
 https://platform.claude.com/docs/en/api/beta/webhooks
@@ -4136,6 +4145,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits
 https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/create
 https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/delete
 https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/delete?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/effective
 https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/effective/list
 https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/effective/list?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/spend_limits/effective?version=2023-06-01
@@ -4170,6 +4180,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destina
 https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/test?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/update
 https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/update?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces
 https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces/add
 https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces/add?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces/list
@@ -4195,6 +4206,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/users/sign_out
 https://platform.claude.com/docs/en/api/http/beta/organization/users/update
 https://platform.claude.com/docs/en/api/http/beta/organization/users/update?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/users?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/beta/organization/webhooks
 https://platform.claude.com/docs/en/api/http/beta/organization/webhooks/create
 https://platform.claude.com/docs/en/api/http/beta/organization/webhooks/create?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/webhooks/delete
@@ -4230,6 +4242,7 @@ https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/member
 https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits
 https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits/list
 https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits/list?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits/update
 https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits/update?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/retrieve
@@ -4345,6 +4358,8 @@ https://platform.claude.com/docs/en/api/http/beta/tunnels/rotate_token
 https://platform.claude.com/docs/en/api/http/beta/tunnels/rotate_token?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/tunnels?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/user_profiles
+https://platform.claude.com/docs/en/api/http/beta/user_profiles/action_urls
+https://platform.claude.com/docs/en/api/http/beta/user_profiles/action_urls/create
 https://platform.claude.com/docs/en/api/http/beta/user_profiles/action_urls/create?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/user_profiles/action_urls?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/beta/user_profiles/create
@@ -4690,6 +4705,7 @@ https://platform.claude.com/docs/en/api/http/organization/service_accounts/works
 https://platform.claude.com/docs/en/api/http/organization/service_accounts/workspaces/remove?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/organization/service_accounts/workspaces?version=2023-06-01
 https://platform.claude.com/docs/en/api/http/organization/service_accounts?version=2023-06-01
+https://platform.claude.com/docs/en/api/http/organization/spend_limits
 https://platform.claude.com/docs/en/api/http/organization/spend_limits/effective/list
 https://platform.claude.com/docs/en/api/http/organization/spend_limits/increase_requests/approve
 https://platform.claude.com/docs/en/api/http/organization/spend_limits/increase_requests/deny

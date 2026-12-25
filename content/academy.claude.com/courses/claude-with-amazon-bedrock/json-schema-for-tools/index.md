@@ -1,5 +1,13 @@
 Lesson 23 of 65 · Claude with Amazon BedrockJSON Schema for tools
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # JSON Schema for tools
 
 Lesson 235 min

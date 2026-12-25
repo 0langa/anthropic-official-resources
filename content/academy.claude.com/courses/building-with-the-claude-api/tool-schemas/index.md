@@ -1,5 +1,13 @@
 Lesson 23 of 67 · Building with the Claude APITool schemas
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Tool schemas
 
 Lesson 237 min

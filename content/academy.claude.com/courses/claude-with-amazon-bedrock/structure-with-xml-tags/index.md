@@ -1,5 +1,13 @@
 Lesson 19 of 65 · Claude with Amazon BedrockStructure with XML tags
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Structure with XML tags
 
 Lesson 199 min

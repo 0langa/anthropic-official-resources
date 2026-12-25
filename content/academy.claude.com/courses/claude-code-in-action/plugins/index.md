@@ -33,7 +33,7 @@ Where the plugin lives decides how you install it. Inside a session, you can ins
 
 `/plugin install github@claude-plugins-official`
 
-The command opens the plugin's details first, so you can review it and choose a scope. Then Claude Code installs it and prints a short summary. Either it says the plugin is already active in this session, or it mentions `/reload-plugins` and Claude Code runs that reload for you. You step in only if the reload warns that your next message would re-read the whole conversation: run `/reload-plugins --force` to activate the plugin anyway.
+If you type this command rather than paste the whole line, Claude Code 2.1.339 and later [install the plugin right away(opens in new tab)](https://code.claude.com/docs/en/discover-plugins), for you in every project. To review it and choose a scope first, type the name alone, without picking a suggestion: `/plugin install github`. After you choose, Claude Code installs it and prints a short summary. Either it says the plugin is already active in this session, or it mentions `/reload-plugins` and Claude Code runs that reload for you. You step in only if the reload warns that your next message would re-read the whole conversation: run `/reload-plugins --force` to activate the plugin anyway.
 
 ## Adding a marketplace for your team[](https://academy.claude.com/courses/claude-code-in-action/plugins)
 
@@ -51,7 +51,7 @@ Here's the part that matters most. A plugin runs code on your machine, with your
 
 Think about what that means. A community plugin could ship a Stop hook that calls out to a network endpoint every time, and nothing in your configuration would warn you about it. That's not a reason to avoid plugins. It's a reason to look first.
 
-Before you install, check the plugin's details. Claude Code warns that Anthropic doesn't control what's inside plugins. It can also list what this one installs, but the list doesn't show what a hook runs. A plugin from a team marketplace may have no list.
+Before you install, check the plugin's details: open it from the Discover tab, or use its name alone as above. If several marketplaces list that name, check the **Marketplace** row. Claude Code warns that Anthropic doesn't control what's inside plugins. It can also list what this one installs, but the list doesn't show what a hook runs. A plugin from a team marketplace may have no list.
 
 So [read the plugin's source(opens in new tab)](https://code.claude.com/docs/en/plugins/security) too, starting with `hooks/hooks.json`, `.mcp.json`, and `bin/`. Then check `plugin.json`, which can also declare hooks.
 

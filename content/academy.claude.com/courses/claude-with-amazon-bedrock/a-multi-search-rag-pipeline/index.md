@@ -1,5 +1,13 @@
 Lesson 39 of 65 · Claude with Amazon BedrockA multi-search RAG pipeline
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # A multi-search RAG pipeline
 
 Lesson 397 min

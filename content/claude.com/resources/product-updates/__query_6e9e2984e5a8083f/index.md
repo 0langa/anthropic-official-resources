@@ -8,11 +8,23 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Multiple dates
+[Article Dec 21, 2026
 
-### Unified Claude: Security and admins Q&A session
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
 [Webinar Dec 17, 2026
 
@@ -22,39 +34,47 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 [Webinar On demand
 
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Webinar On demand
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
 
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-[Article Dec 17, 2026
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-### Talk instead of type with Claude in more apps and languages
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
-
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
-
-[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
+Featured resource 1 of 5: Claude Opus 5.6 and Claude Sonnet 5.6
 
 Advanced filters
 
-Showing 12 of 194 resources
+Showing 12 of 196 resources
 
-[Article Sep 29, 2025
+[Article Oct 8, 2025
+
+### Beyond permission prompts: making Claude Code more secure and autonomous
+
+In Claude Code, Claude writes, tests, and debugs code alongside you, navigating your codebase, editing multiple files, and running commands to verify its work. Giving Claude this much access to your codebase and files can introduce risks, especially in the case of prompt injection, such as Claude deleting files you didn't intend.
+
+Claude Code](https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous)[Article Oct 1, 2025
+
+### Claude and Slack
+
+Access Claude directly in Slack so you can get help in channels and threads, or connect your Slack workspace to Claude for searching conversations and pulling context when you need it.
+
+Claude Enterprise](https://claude.com/resources/articles/claude-and-slack)[Article Sep 29, 2025
 
 ### Managing context on the Claude Developer Platform
 
@@ -110,19 +130,6 @@ Claude Code](https://claude.com/resources/articles/automate-security-reviews-wit
 Build and share AI-powered apps directly in Claude.
 ‍
 
-Claude apps](https://claude.com/resources/articles/claude-powered-artifacts)[Article Jul 14, 2025
-
-### Discover tools that work with Claude
-
-Browse and connect Claude to your favorite apps and tools with one click.
-‍
-
-Claude apps](https://claude.com/resources/articles/connectors-directory)[Article Jun 25, 2025
-
-### Turn ideas into interactive AI-powered apps
-
-Turn ideas into interactive AI-powered apps through conversation—no coding required—with artifacts.
-
-Claude apps](https://claude.com/resources/articles/build-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-powered-artifacts)
 
 [View more](https://claude.com/resources/product-updates?page=15)[View previous](https://claude.com/resources/product-updates?page=13)

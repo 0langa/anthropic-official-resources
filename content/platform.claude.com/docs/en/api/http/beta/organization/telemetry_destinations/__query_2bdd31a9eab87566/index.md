@@ -1,0 +1,959 @@
+# Telemetry Destinations
+
+API versionAPI version: 2023-06-01
+
+LanguageLanguage: cURL
+
+
+
+This page documents an older API version, 2023-06-01. The page is no longer updated, but newer models and features also work with 2023-06-01. To read about them, [see this page for the latest version, 2026-10-21](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations).
+
+##### Endpoints
+
+##### [Create a Telemetry Destination](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/create?version=2023-06-01)
+
+POST/v1/organizations/telemetry\_destinations
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Register an OpenTelemetry destination for the organization.
+
+##### [List Telemetry Destinations](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/list?version=2023-06-01)
+
+GET/v1/organizations/telemetry\_destinations
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+List the organization's destinations, newest first, optionally only those that cover given workspaces.
+
+##### [Retrieve a Telemetry Destination](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/retrieve?version=2023-06-01)
+
+GET/v1/organizations/telemetry\_destinations/{destination\_id}
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Read a destination's configuration, state, and most recent delivery results.
+
+##### [Update a Telemetry Destination](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/update?version=2023-06-01)
+
+POST/v1/organizations/telemetry\_destinations/{destination\_id}
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Change a telemetry destination's settings, its state, or which workspaces it covers.
+
+##### [Delete a Telemetry Destination](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/delete?version=2023-06-01)
+
+DELETE/v1/organizations/telemetry\_destinations/{destination\_id}
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Delete a destination and its workspace list.
+
+##### [Test a Telemetry Destination](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/test?version=2023-06-01)
+
+POST/v1/organizations/telemetry\_destinations/{destination\_id}/test
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Send one test span, named `anthropic.test`, to the destination with its registered headers, once and without retries, and report the destination's answer. The response is 200 whether or not the destination answered with a 2xx status: its `result` has the type `success`, or the type `failure` and the reason in `error`. The destination's configuration, `state` and `delivery_health` do not change. A disabled destination can be tested too. Wait 10 seconds between tests of one destination; a request that comes sooner may be answered with status 429.
+
+##### Models
+
+
+
+BetaDeletedTelemetryDestination object{ type: "telemetry\_destination\_deleted", id }
+
+Confirmation that a destination was deleted.
+
+type: "telemetry\_destination\_deleted"
+
+id: string
+
+ID of the deleted destination (`tdst_...`).
+
+
+
+BetaTelemetryDestination object{ type: "telemetry\_destination", id, created\_at, 8 more }
+
+An OpenTelemetry destination: an OTLP/HTTP endpoint, the request headers sent with every delivery to it, what the exported spans contain, and which workspaces it covers. A destination belongs to an organization. A workspace's spans go to every enabled destination that covers it.
+
+type: "telemetry\_destination"
+
+id: string
+
+The unique ID of the destination (`tdst_...`).
+
+
+
+created\_at: string
+
+Time the destination was created.
+
+formatdate-time
+
+
+
+delivery\_health: [BetaTelemetryDestinationDeliveryHealth](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) { last\_error, last\_error\_at, last\_success\_at }
+
+The most recent delivery results for this destination.
+
+
+
+last\_error: string or null
+
+A message that describes the most recent failed delivery to the destination, or `null` if no delivery has failed yet.
+
+Examples are `temporary DNS failure`, `TLS failure`, `timeout`, `connection failure`, `invalid address`, `HTTP error (status 503)`, and `redirect (status 301)`. The message is `invalid address` both for a hostname that doesn't exist and for an address that isn't publicly routable. It never contains the endpoint's response body, a header value, a network address, or TLS details.
+
+`last_error` and `last_error_at` always change together. A later successful delivery doesn't clear them. If `last_success_at` is later than `last_error_at`, a delivery has succeeded since this failure.
+
+See the [OpenTelemetry export guide](https://platform.claude.com/docs/en/manage-claude/opentelemetry) to learn the likely cause of each error.
+
+
+
+last\_error\_at: string or null
+
+Time of the failure that `last_error` describes. Changes together with `last_error`. Null until a delivery first fails.
+
+formatdate-time
+
+
+
+last\_success\_at: string or null
+
+Time of the most recent successful delivery to the destination, or `null` if no delivery has succeeded yet.
+
+formatdate-time
+
+display\_name: string or null
+
+Human-readable name for the destination. Null when none was set.
+
+
+
+endpoint\_url: string
+
+The base URL of the destination's OTLP/HTTP endpoint, exactly as registered.
+
+The API appends the per-signal path, such as `/v1/traces`, on delivery, unless `traces.endpoint_url` is set.
+
+header\_names: array of string
+
+Names of the registered request headers. Header values are write-only and are never returned.
+
+
+
+state: [BetaTelemetryDestinationState](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Whether the destination receives deliveries.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationStateEnabled object{ type: "enabled" }
+
+The telemetry destination receives the spans of the workspaces that it covers.
+
+type: "enabled"
+
+
+
+BetaTelemetryDestinationStateDisabled object{ type: "disabled", reason }
+
+The API doesn't deliver anything to the telemetry destination.
+
+Spans produced while it is disabled aren't delivered later.
+
+type: "disabled"
+
+
+
+reason: [BetaTelemetryDestinationDisabledReason](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Whether a caller or the API disabled the destination and, when the API did, why. Read-only.
+
+One of the following:
+
+
+
+traces: [BetaTelemetryDestinationTraces](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) { content\_mode, enabled, endpoint\_url, max\_content\_bytes }
+
+The destination's settings for the traces it receives.
+
+
+
+content\_mode: [BetaTelemetryDestinationContentMode](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+What the exported spans contain.
+
+One of the following:
+
+"metadata\_only"
+
+The spans contain identifiers, timing, status, token counts, and similar metadata. They don't contain prompt text, completion text, or tool inputs and outputs.
+
+
+
+"content"
+
+The spans contain the same metadata as `metadata_only`, plus message and tool content.
+
+An organization with a data-handling restriction, such as under HIPAA, can't choose this mode. The API exports only metadata for such an organization, even to a destination that already has `content`.
+
+enabled: boolean
+
+Whether the destination receives traces. A destination whose `enabled` is false keeps its other settings.
+
+
+
+endpoint\_url: string or null
+
+The full URL that the API posts traces to, exactly as registered, or `null` if the destination doesn't have one.
+
+When it is `null`, the API posts traces to `endpoint_url` with `/v1/traces` appended.
+
+
+
+max\_content\_bytes: number or null
+
+The most bytes of content that one exported span can contain, or `null` if only the API's maximum applies.
+
+Content means model prompts and responses, and tool inputs and outputs. The API shortens longer content to this size before it delivers the span. A destination whose `content_mode` is `metadata_only` keeps this value. It applies once `content_mode` is `content`.
+
+formatint32
+
+
+
+updated\_at: string
+
+Time of the last change to the destination's configuration or state. Changes to `delivery_health` don't change it.
+
+An update that sets a header value always changes it, even when the value is the same as before. Adding or removing a single workspace on the destination's list doesn't change it. An update that changes the list does.
+
+formatdate-time
+
+
+
+workspaces: [BetaTelemetryDestinationWorkspaces](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Which of the organization's workspaces the destination covers.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationWorkspacesAll object{ type: "all" }
+
+The destination covers every workspace of the organization, including the default workspace, archived workspaces, and workspaces created later. It doesn't have a list.
+
+type: "all"
+
+
+
+BetaTelemetryDestinationWorkspacesInclude object{ type: "include" }
+
+The destination covers the workspaces on its list, and no others.
+
+type: "include"
+
+
+
+BetaTelemetryDestinationWorkspacesExclude object{ type: "exclude" }
+
+The destination covers every workspace of the organization except the workspaces on its list. A workspace created later is covered until it is added to the list.
+
+type: "exclude"
+
+
+
+BetaTelemetryDestinationContentMode = "metadata\_only" or "content"
+
+What the spans that the API exports to a telemetry destination contain.
+
+See the [OpenTelemetry export guide](https://platform.claude.com/docs/en/manage-claude/opentelemetry) to learn what the spans contain in each content mode.
+
+One of the following:
+
+"metadata\_only"
+
+The spans contain identifiers, timing, status, token counts, and similar metadata. They don't contain prompt text, completion text, or tool inputs and outputs.
+
+
+
+"content"
+
+The spans contain the same metadata as `metadata_only`, plus message and tool content.
+
+An organization with a data-handling restriction, such as under HIPAA, can't choose this mode. The API exports only metadata for such an organization, even to a destination that already has `content`.
+
+
+
+BetaTelemetryDestinationDeliveryHealth object{ last\_error, last\_error\_at, last\_success\_at }
+
+The most recent delivery results that the API records for a telemetry destination.
+
+Changes to the destination's configuration or state don't reset these fields. Changes to these fields don't change `updated_at`. The values can lag behind the latest deliveries.
+
+See the [OpenTelemetry export guide](https://platform.claude.com/docs/en/manage-claude/opentelemetry) to learn how the API delivers spans and when it disables a destination.
+
+
+
+last\_error: string or null
+
+A message that describes the most recent failed delivery to the destination, or `null` if no delivery has failed yet.
+
+Examples are `temporary DNS failure`, `TLS failure`, `timeout`, `connection failure`, `invalid address`, `HTTP error (status 503)`, and `redirect (status 301)`. The message is `invalid address` both for a hostname that doesn't exist and for an address that isn't publicly routable. It never contains the endpoint's response body, a header value, a network address, or TLS details.
+
+`last_error` and `last_error_at` always change together. A later successful delivery doesn't clear them. If `last_success_at` is later than `last_error_at`, a delivery has succeeded since this failure.
+
+See the [OpenTelemetry export guide](https://platform.claude.com/docs/en/manage-claude/opentelemetry) to learn the likely cause of each error.
+
+
+
+last\_error\_at: string or null
+
+Time of the failure that `last_error` describes. Changes together with `last_error`. Null until a delivery first fails.
+
+formatdate-time
+
+
+
+last\_success\_at: string or null
+
+Time of the most recent successful delivery to the destination, or `null` if no delivery has succeeded yet.
+
+formatdate-time
+
+
+
+BetaTelemetryDestinationDisabledReason = [BetaTelemetryDestinationDisabledReasonCaller](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationDisabledReasonSustainedFailure](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationDisabledReasonInvalidAddress](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationDisabledReasonRedirect](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Why the destination is disabled: `caller` when a caller disabled it, or the reason the API disabled it automatically (`sustained_failure`, `invalid_address`, or `redirect`). Every automatic disable is reversible with an update that sets `state` to `enabled`. An update that sets `disabled` on a destination that is already disabled keeps its reason.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationDisabledReasonCaller object{ type: "caller" }
+
+A caller disabled the destination with an update that set `state` to `disabled`.
+
+type: "caller"
+
+
+
+BetaTelemetryDestinationDisabledReasonSustainedFailure object{ type: "sustained\_failure" }
+
+The API disabled the destination because deliveries to it failed, with no successful delivery in between, for longer than a threshold that Anthropic configures and that is not part of this contract. The reason is `invalid_address` instead when the most recent failed delivery failed with an invalid address.
+
+type: "sustained\_failure"
+
+
+
+BetaTelemetryDestinationDisabledReasonInvalidAddress object{ type: "invalid\_address" }
+
+The API disabled the destination because deliveries to it failed for longer than the same threshold as for `sustained_failure`, and the most recent failed delivery failed with an invalid address: the DNS answer says that the endpoint's hostname doesn't exist or doesn't have an address, or the address that the API would connect to isn't publicly routable or is reserved, for example a loopback, link-local, private-network, or cloud-metadata address. The API doesn't connect to such an address, and retries the delivery a bounded number of times as it does after a timeout. A timeout or a server failure of the DNS lookup is a temporary DNS failure instead, not an invalid address.
+
+type: "invalid\_address"
+
+
+
+BetaTelemetryDestinationDisabledReasonRedirect object{ type: "redirect" }
+
+The API disabled the destination because the endpoint answered a delivery with a 3xx status. Redirects are never followed, and one such answer disables the destination at once.
+
+type: "redirect"
+
+
+
+BetaTelemetryDestinationDisabledReasonCaller object{ type: "caller" }
+
+A caller disabled the destination with an update that set `state` to `disabled`.
+
+type: "caller"
+
+
+
+BetaTelemetryDestinationDisabledReasonInvalidAddress object{ type: "invalid\_address" }
+
+The API disabled the destination because deliveries to it failed for longer than the same threshold as for `sustained_failure`, and the most recent failed delivery failed with an invalid address: the DNS answer says that the endpoint's hostname doesn't exist or doesn't have an address, or the address that the API would connect to isn't publicly routable or is reserved, for example a loopback, link-local, private-network, or cloud-metadata address. The API doesn't connect to such an address, and retries the delivery a bounded number of times as it does after a timeout. A timeout or a server failure of the DNS lookup is a temporary DNS failure instead, not an invalid address.
+
+type: "invalid\_address"
+
+
+
+BetaTelemetryDestinationDisabledReasonRedirect object{ type: "redirect" }
+
+The API disabled the destination because the endpoint answered a delivery with a 3xx status. Redirects are never followed, and one such answer disables the destination at once.
+
+type: "redirect"
+
+
+
+BetaTelemetryDestinationDisabledReasonSustainedFailure object{ type: "sustained\_failure" }
+
+The API disabled the destination because deliveries to it failed, with no successful delivery in between, for longer than a threshold that Anthropic configures and that is not part of this contract. The reason is `invalid_address` instead when the most recent failed delivery failed with an invalid address.
+
+type: "sustained\_failure"
+
+
+
+BetaTelemetryDestinationState = [BetaTelemetryDestinationStateEnabled](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationStateDisabled](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Whether a telemetry destination receives deliveries.
+
+A caller can set either state. The API also disables an enabled destination on its own in some cases. The `reason` of the disabled state says whether a caller or the API disabled the destination and, when the API did, why.
+
+See the [OpenTelemetry export guide](https://platform.claude.com/docs/en/manage-claude/opentelemetry) to learn when the API disables a destination.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationStateEnabled object{ type: "enabled" }
+
+The telemetry destination receives the spans of the workspaces that it covers.
+
+type: "enabled"
+
+
+
+BetaTelemetryDestinationStateDisabled object{ type: "disabled", reason }
+
+The API doesn't deliver anything to the telemetry destination.
+
+Spans produced while it is disabled aren't delivered later.
+
+type: "disabled"
+
+
+
+reason: [BetaTelemetryDestinationDisabledReason](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Whether a caller or the API disabled the destination and, when the API did, why. Read-only.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationDisabledReasonCaller object{ type: "caller" }
+
+A caller disabled the destination with an update that set `state` to `disabled`.
+
+type: "caller"
+
+
+
+BetaTelemetryDestinationDisabledReasonSustainedFailure object{ type: "sustained\_failure" }
+
+The API disabled the destination because deliveries to it failed, with no successful delivery in between, for longer than a threshold that Anthropic configures and that is not part of this contract. The reason is `invalid_address` instead when the most recent failed delivery failed with an invalid address.
+
+type: "sustained\_failure"
+
+
+
+BetaTelemetryDestinationDisabledReasonInvalidAddress object{ type: "invalid\_address" }
+
+The API disabled the destination because deliveries to it failed for longer than the same threshold as for `sustained_failure`, and the most recent failed delivery failed with an invalid address: the DNS answer says that the endpoint's hostname doesn't exist or doesn't have an address, or the address that the API would connect to isn't publicly routable or is reserved, for example a loopback, link-local, private-network, or cloud-metadata address. The API doesn't connect to such an address, and retries the delivery a bounded number of times as it does after a timeout. A timeout or a server failure of the DNS lookup is a temporary DNS failure instead, not an invalid address.
+
+type: "invalid\_address"
+
+
+
+BetaTelemetryDestinationDisabledReasonRedirect object{ type: "redirect" }
+
+The API disabled the destination because the endpoint answered a delivery with a 3xx status. Redirects are never followed, and one such answer disables the destination at once.
+
+type: "redirect"
+
+
+
+BetaTelemetryDestinationStateDisabled object{ type: "disabled", reason }
+
+The API doesn't deliver anything to the telemetry destination.
+
+Spans produced while it is disabled aren't delivered later.
+
+type: "disabled"
+
+
+
+reason: [BetaTelemetryDestinationDisabledReason](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Whether a caller or the API disabled the destination and, when the API did, why. Read-only.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationDisabledReasonCaller object{ type: "caller" }
+
+A caller disabled the destination with an update that set `state` to `disabled`.
+
+type: "caller"
+
+
+
+BetaTelemetryDestinationDisabledReasonSustainedFailure object{ type: "sustained\_failure" }
+
+The API disabled the destination because deliveries to it failed, with no successful delivery in between, for longer than a threshold that Anthropic configures and that is not part of this contract. The reason is `invalid_address` instead when the most recent failed delivery failed with an invalid address.
+
+type: "sustained\_failure"
+
+
+
+BetaTelemetryDestinationDisabledReasonInvalidAddress object{ type: "invalid\_address" }
+
+The API disabled the destination because deliveries to it failed for longer than the same threshold as for `sustained_failure`, and the most recent failed delivery failed with an invalid address: the DNS answer says that the endpoint's hostname doesn't exist or doesn't have an address, or the address that the API would connect to isn't publicly routable or is reserved, for example a loopback, link-local, private-network, or cloud-metadata address. The API doesn't connect to such an address, and retries the delivery a bounded number of times as it does after a timeout. A timeout or a server failure of the DNS lookup is a temporary DNS failure instead, not an invalid address.
+
+type: "invalid\_address"
+
+
+
+BetaTelemetryDestinationDisabledReasonRedirect object{ type: "redirect" }
+
+The API disabled the destination because the endpoint answered a delivery with a 3xx status. Redirects are never followed, and one such answer disables the destination at once.
+
+type: "redirect"
+
+
+
+BetaTelemetryDestinationStateDisabledParams object{ type: "disabled" }
+
+Stop deliveries to the telemetry destination.
+
+Spans produced while it is disabled aren't delivered later. A destination that is already disabled keeps its `reason`.
+
+type: "disabled"
+
+
+
+BetaTelemetryDestinationStateEnabled object{ type: "enabled" }
+
+The telemetry destination receives the spans of the workspaces that it covers.
+
+type: "enabled"
+
+
+
+BetaTelemetryDestinationStateEnabledParams object{ type: "enabled" }
+
+Start deliveries to the telemetry destination again.
+
+This doesn't reset `delivery_health`.
+
+type: "enabled"
+
+
+
+BetaTelemetryDestinationStateParams = [BetaTelemetryDestinationStateEnabledParams](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationStateDisabledParams](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+The state to set on a telemetry destination, by `type` alone.
+
+A caller can't set the `reason` of a disabled state. Only the API sets it.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationStateEnabledParams object{ type: "enabled" }
+
+Start deliveries to the telemetry destination again.
+
+This doesn't reset `delivery_health`.
+
+type: "enabled"
+
+
+
+BetaTelemetryDestinationStateDisabledParams object{ type: "disabled" }
+
+Stop deliveries to the telemetry destination.
+
+Spans produced while it is disabled aren't delivered later. A destination that is already disabled keeps its `reason`.
+
+type: "disabled"
+
+
+
+BetaTelemetryDestinationTestFailure object{ type: "failure", error }
+
+The test span was not delivered.
+
+type: "failure"
+
+error: string
+
+A message that describes why the test span was not delivered, including the HTTP status code when the destination returned one. Examples: `HTTP error (status 403)`, `timeout`, `TLS failure`. It has the same form as the destination's `delivery_health.last_error` and never contains the destination's response body, any header value, a network address, or TLS details.
+
+
+
+BetaTelemetryDestinationTestResponse object{ type: "telemetry\_destination\_test", result }
+
+The result of one test span sent to a destination.
+
+type: "telemetry\_destination\_test"
+
+
+
+result: [BetaTelemetryDestinationTestResult](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+How the test went: `success` when the destination answered with a 2xx status, else `failure` with the reason.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationTestSuccess object{ type: "success" }
+
+The destination answered the test span with a 2xx status.
+
+type: "success"
+
+
+
+BetaTelemetryDestinationTestFailure object{ type: "failure", error }
+
+The test span was not delivered.
+
+type: "failure"
+
+error: string
+
+A message that describes why the test span was not delivered, including the HTTP status code when the destination returned one. Examples: `HTTP error (status 403)`, `timeout`, `TLS failure`. It has the same form as the destination's `delivery_health.last_error` and never contains the destination's response body, any header value, a network address, or TLS details.
+
+
+
+BetaTelemetryDestinationTestResult = [BetaTelemetryDestinationTestSuccess](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationTestFailure](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+The outcome of a test: `success`, or `failure` with the reason.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationTestSuccess object{ type: "success" }
+
+The destination answered the test span with a 2xx status.
+
+type: "success"
+
+
+
+BetaTelemetryDestinationTestFailure object{ type: "failure", error }
+
+The test span was not delivered.
+
+type: "failure"
+
+error: string
+
+A message that describes why the test span was not delivered, including the HTTP status code when the destination returned one. Examples: `HTTP error (status 403)`, `timeout`, `TLS failure`. It has the same form as the destination's `delivery_health.last_error` and never contains the destination's response body, any header value, a network address, or TLS details.
+
+
+
+BetaTelemetryDestinationTestSuccess object{ type: "success" }
+
+The destination answered the test span with a 2xx status.
+
+type: "success"
+
+
+
+BetaTelemetryDestinationTraces object{ content\_mode, enabled, endpoint\_url, max\_content\_bytes }
+
+A telemetry destination's settings for the traces it receives.
+
+
+
+content\_mode: [BetaTelemetryDestinationContentMode](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+What the exported spans contain.
+
+One of the following:
+
+"metadata\_only"
+
+The spans contain identifiers, timing, status, token counts, and similar metadata. They don't contain prompt text, completion text, or tool inputs and outputs.
+
+
+
+"content"
+
+The spans contain the same metadata as `metadata_only`, plus message and tool content.
+
+An organization with a data-handling restriction, such as under HIPAA, can't choose this mode. The API exports only metadata for such an organization, even to a destination that already has `content`.
+
+enabled: boolean
+
+Whether the destination receives traces. A destination whose `enabled` is false keeps its other settings.
+
+
+
+endpoint\_url: string or null
+
+The full URL that the API posts traces to, exactly as registered, or `null` if the destination doesn't have one.
+
+When it is `null`, the API posts traces to `endpoint_url` with `/v1/traces` appended.
+
+
+
+max\_content\_bytes: number or null
+
+The most bytes of content that one exported span can contain, or `null` if only the API's maximum applies.
+
+Content means model prompts and responses, and tool inputs and outputs. The API shortens longer content to this size before it delivers the span. A destination whose `content_mode` is `metadata_only` keeps this value. It applies once `content_mode` is `content`.
+
+formatint32
+
+
+
+BetaTelemetryDestinationTracesParams object{ content\_mode, enabled, endpoint\_url, max\_content\_bytes }
+
+The settings for the traces that a telemetry destination receives, as a create or update request sets them. An omitted field takes its default on create and keeps its stored value on update.
+
+
+
+content\_mode: optional [BetaTelemetryDestinationContentMode](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or null
+
+What the exported spans contain. Defaults to `metadata_only` on create.
+
+On update, `null` sets `metadata_only`.
+
+One of the following:
+
+"metadata\_only"
+
+The spans contain identifiers, timing, status, token counts, and similar metadata. They don't contain prompt text, completion text, or tool inputs and outputs.
+
+
+
+"content"
+
+The spans contain the same metadata as `metadata_only`, plus message and tool content.
+
+An organization with a data-handling restriction, such as under HIPAA, can't choose this mode. The API exports only metadata for such an organization, even to a destination that already has `content`.
+
+enabled: optional boolean
+
+Whether the destination receives traces. Defaults to true on create. It cannot be null.
+
+
+
+endpoint\_url: optional string or null
+
+The full URL of your collector's traces endpoint, for a collector that takes traces on a path other than `/v1/traces`. The API posts traces to it exactly as given and appends nothing.
+
+The same rules as for `endpoint_url` apply, except that any path is allowed. It must have the same scheme, host, and port as `endpoint_url`. At most 2,048 characters.
+
+On create, `null` is the same as leaving it out. On update, `null` removes it. The API then posts traces to `endpoint_url` with `/v1/traces` appended. A change of this URL alone keeps the registered headers.
+
+maxLength2048
+
+
+
+max\_content\_bytes: optional number or null
+
+The most bytes of content that one exported span can contain, from 1 up to the API's maximum. `null` sets no bound, so only the API's maximum applies.
+
+On create, leaving it out is the same as `null`. The error for a value above the maximum states the maximum.
+
+formatint32
+
+
+
+BetaTelemetryDestinationWorkspaces = [BetaTelemetryDestinationWorkspacesAll](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationWorkspacesInclude](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationWorkspacesExclude](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Which of the organization's workspaces a telemetry destination covers.
+
+Several destinations can cover the same workspace. Each of them receives the workspace's spans while it is enabled.
+
+The workspace list of an `include` or `exclude` destination isn't part of the destination object. List the destination's workspaces to read it. Add or remove one workspace at a time, or replace the whole list with an update. A list holds at most 1,000 workspaces.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationWorkspacesAll object{ type: "all" }
+
+The destination covers every workspace of the organization, including the default workspace, archived workspaces, and workspaces created later. It doesn't have a list.
+
+type: "all"
+
+
+
+BetaTelemetryDestinationWorkspacesInclude object{ type: "include" }
+
+The destination covers the workspaces on its list, and no others.
+
+type: "include"
+
+
+
+BetaTelemetryDestinationWorkspacesExclude object{ type: "exclude" }
+
+The destination covers every workspace of the organization except the workspaces on its list. A workspace created later is covered until it is added to the list.
+
+type: "exclude"
+
+
+
+BetaTelemetryDestinationWorkspacesAll object{ type: "all" }
+
+The destination covers every workspace of the organization, including the default workspace, archived workspaces, and workspaces created later. It doesn't have a list.
+
+type: "all"
+
+
+
+BetaTelemetryDestinationWorkspacesAllParams object{ type: "all" }
+
+Cover every workspace of the organization. Doesn't take `workspace_ids`.
+
+An update that sets `all` empties the destination's workspace list.
+
+type: "all"
+
+
+
+BetaTelemetryDestinationWorkspacesExclude object{ type: "exclude" }
+
+The destination covers every workspace of the organization except the workspaces on its list. A workspace created later is covered until it is added to the list.
+
+type: "exclude"
+
+
+
+BetaTelemetryDestinationWorkspacesExcludeParams object{ type: "exclude", workspace\_ids }
+
+Cover every workspace of the organization except the workspaces on the list.
+
+type: "exclude"
+
+
+
+workspace\_ids: optional array of string
+
+The IDs of the workspaces on the destination's list (`wrkspc_...`). At most 100 per request.
+
+On create, these workspaces become the destination's list. If you leave `workspace_ids` out, the list starts empty. If the API refuses one of the IDs, it doesn't create the destination.
+
+On update, `workspace_ids` replaces the whole list. A workspace that stays on the list keeps its entry and its `created_at`. An empty array empties the list. If you leave `workspace_ids` out and the type stays the same, the list doesn't change. If you leave it out and the type changes, the new list starts empty. After a change to `include` without `workspace_ids`, the destination doesn't cover any workspace until one is added. After a change to `exclude` without `workspace_ids`, it covers every workspace.
+
+An ID sent more than once is added once. An archived workspace can't be added to a list. An update can keep an archived workspace that is already on the list.
+
+
+
+BetaTelemetryDestinationWorkspacesInclude object{ type: "include" }
+
+The destination covers the workspaces on its list, and no others.
+
+type: "include"
+
+
+
+BetaTelemetryDestinationWorkspacesIncludeParams object{ type: "include", workspace\_ids }
+
+Cover only the workspaces on the list.
+
+type: "include"
+
+
+
+workspace\_ids: optional array of string
+
+The IDs of the workspaces on the destination's list (`wrkspc_...`). At most 100 per request.
+
+On create, these workspaces become the destination's list. If you leave `workspace_ids` out, the list starts empty. If the API refuses one of the IDs, it doesn't create the destination.
+
+On update, `workspace_ids` replaces the whole list. A workspace that stays on the list keeps its entry and its `created_at`. An empty array empties the list. If you leave `workspace_ids` out and the type stays the same, the list doesn't change. If you leave it out and the type changes, the new list starts empty. After a change to `include` without `workspace_ids`, the destination doesn't cover any workspace until one is added. After a change to `exclude` without `workspace_ids`, it covers every workspace.
+
+An ID sent more than once is added once. An archived workspace can't be added to a list. An update can keep an archived workspace that is already on the list.
+
+
+
+BetaTelemetryDestinationWorkspacesParams = [BetaTelemetryDestinationWorkspacesAllParams](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationWorkspacesIncludeParams](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01) or [BetaTelemetryDestinationWorkspacesExcludeParams](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations?version=2023-06-01)
+
+Which of the organization's workspaces a telemetry destination covers, as a create or update request sets it.
+
+One of the following:
+
+
+
+BetaTelemetryDestinationWorkspacesAllParams object{ type: "all" }
+
+Cover every workspace of the organization. Doesn't take `workspace_ids`.
+
+An update that sets `all` empties the destination's workspace list.
+
+type: "all"
+
+
+
+BetaTelemetryDestinationWorkspacesIncludeParams object{ type: "include", workspace\_ids }
+
+Cover only the workspaces on the list.
+
+type: "include"
+
+
+
+workspace\_ids: optional array of string
+
+The IDs of the workspaces on the destination's list (`wrkspc_...`). At most 100 per request.
+
+On create, these workspaces become the destination's list. If you leave `workspace_ids` out, the list starts empty. If the API refuses one of the IDs, it doesn't create the destination.
+
+On update, `workspace_ids` replaces the whole list. A workspace that stays on the list keeps its entry and its `created_at`. An empty array empties the list. If you leave `workspace_ids` out and the type stays the same, the list doesn't change. If you leave it out and the type changes, the new list starts empty. After a change to `include` without `workspace_ids`, the destination doesn't cover any workspace until one is added. After a change to `exclude` without `workspace_ids`, it covers every workspace.
+
+An ID sent more than once is added once. An archived workspace can't be added to a list. An update can keep an archived workspace that is already on the list.
+
+
+
+BetaTelemetryDestinationWorkspacesExcludeParams object{ type: "exclude", workspace\_ids }
+
+Cover every workspace of the organization except the workspaces on the list.
+
+type: "exclude"
+
+
+
+workspace\_ids: optional array of string
+
+The IDs of the workspaces on the destination's list (`wrkspc_...`). At most 100 per request.
+
+On create, these workspaces become the destination's list. If you leave `workspace_ids` out, the list starts empty. If the API refuses one of the IDs, it doesn't create the destination.
+
+On update, `workspace_ids` replaces the whole list. A workspace that stays on the list keeps its entry and its `created_at`. An empty array empties the list. If you leave `workspace_ids` out and the type stays the same, the list doesn't change. If you leave it out and the type changes, the new list starts empty. After a change to `include` without `workspace_ids`, the destination doesn't cover any workspace until one is added. After a change to `exclude` without `workspace_ids`, it covers every workspace.
+
+An ID sent more than once is added once. An archived workspace can't be added to a list. An update can keep an archived workspace that is already on the list.
+
+#### Telemetry Destinations[Workspaces](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces?version=2023-06-01)
+
+##### [List Telemetry Destination Workspaces](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces/list?version=2023-06-01)
+
+GET/v1/organizations/telemetry\_destinations/{destination\_id}/workspaces
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+List the workspaces on a destination's workspace list, newest entry first.
+
+##### [Add a Telemetry Destination Workspace](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces/add?version=2023-06-01)
+
+POST/v1/organizations/telemetry\_destinations/{destination\_id}/workspaces/{workspace\_id}
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Add one workspace to a destination's workspace list.
+
+##### [Remove a Telemetry Destination Workspace](https://platform.claude.com/docs/en/api/http/beta/organization/telemetry_destinations/workspaces/remove?version=2023-06-01)
+
+DELETE/v1/organizations/telemetry\_destinations/{destination\_id}/workspaces/{workspace\_id}
+
+Requires `anthropic-beta: telemetry-destinations-2026-08-11`. Learn [how to send beta headers](https://platform.claude.com/docs/en/api/beta-headers).
+
+Remove one workspace from a destination's workspace list.
+
+[Discuss with Claude](https://claude.ai/new?q=Read+https%3A%2F%2Fplatform.claude.com%2Fdocs%2Fen%2Fapi%2Fhttp%2Fbeta%2Forganization%2Ftelemetry_destinations+so+that+I+can+ask+you+questions+about+it&surface=chat)Share pageLink copied

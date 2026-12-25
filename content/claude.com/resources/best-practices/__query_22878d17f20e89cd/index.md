@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Article Jun 10, 2026
+[Webinar On demand
+
+### Claude on Google Cloud: Monitoring and Securing Agents at Scale
+
+Autonomous agents can now take actions across systems, make decisions without manual human review, and operate at scale. That…
+
+Claude Agent SDK
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/cb955779-9d60-44ff-bfec-f1574d711b5b)[Article Jun 24, 2026
+
+### Agent identity in Claude Tag: a new access model for autonomous, team-wide AI
+
+How Claude Tag’s agent identity access model works, and best practices for configuring it in your team’s workspace.
+
+Claude Tag](https://claude.com/resources/articles/agent-identity-access-model)[Article Jun 18, 2026
+
+### Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents
+
+Claude Code](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)[Guide 34 min read
+
+### The Enterprise AI Transformation Guide for Life Sciences
+
+A step-by-step guide to deploying AI in regulated science — from governance and compliance to pilots that scale.
+
+Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences)[Article Jun 10, 2026
 
 ### The evolution of agentic surfaces: building with Claude Managed Agents
 
@@ -116,32 +138,6 @@ Claude Cowork
 
 At Code w/ Claude SF 2026, Director of Engineering for Claude Code and Claude Cowork Fiona Fung walked through how the team’s processes and structure changed once agentic coding became the default way of working.
 
-Claude Code](https://claude.com/resources/articles/running-an-ai-native-engineering-org)[Article Jun 3, 2026
-
-### Best practices for getting started with Claude Cowork
-
-Austin Lau, growth marketing lead at Anthropic, explains when to use Claude Cowork, how to decide what workflows to delegate, and concrete steps to get started. On June 4, Austin will share how he uses Claude Cowork for marketing.
-
-Claude Cowork](https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork)[Article Jun 3, 2026
-
-### Lessons from building Claude Code: How we use skills
-
-What we learned building and scaling hundreds of skills internally at Anthropic.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)[Article Jun 3, 2026
-
-### How Anthropic enables self-service data analytics with Claude
-
-Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)[Webinar On demand
-
-### How finance teams use Claude Cowork
-
-Watch Claude take on the finance work that eats up your close and your quarter. We'll show how FP&A and controllership teams…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/bb248461-9b1b-489a-94f9-53ca3aeddc71)
+Claude Code](https://claude.com/resources/articles/running-an-ai-native-engineering-org)
 
 [View more](https://claude.com/resources/best-practices?page=13)[View previous](https://claude.com/resources/best-practices?page=11)

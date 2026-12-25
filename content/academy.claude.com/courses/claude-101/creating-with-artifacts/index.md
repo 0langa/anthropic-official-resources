@@ -1,119 +1,482 @@
-Lesson 6 of 13 · Claude 101Creating with artifacts
+Lesson 4 of 9 · Claude 101Create artifacts with Claude
 
-# Creating with artifacts
+# Create artifacts with Claude
 
-Lesson 610 min
+Lesson 49 min
 
 In this lessonBy the end, you’ll be able to
 
-- Explain what artifacts are and where your outputs live
-- Create designs, decks, and living documents as artifacts
-- Edit an artifact directly, with a comment, or by asking in the conversation
-- Share an artifact and control who can see and edit it
+- Create a doc, deck, design, or other artifact with Claude
+- Edit an artifact with Claude or on your own
+- Understand what people can see and do when you share an artifact
 
 Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101%2Fcreating-with-artifacts)
 
-## What are artifacts?[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+## From conversation to real work[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
 
-[Artifacts(opens in new tab)](https://claude.com/features/artifacts) are the outputs you create with Claude: a document, a deck, a design, a dashboard, a prototype. Instead of getting a long block of code or text buried in the chat, you see the real thing take shape in a dedicated window alongside your conversation, ready to use and refine.
+An idea you work through with Claude can become real work in the same conversation. Describe how you close out an event, and Claude can build a dynamic, interactive checklist. Explain a confusing process, and Claude can map it as a flow chart. Talk through the costs of a project, and Claude can build a model that shows what happens if plans change. These outputs are all artifacts, work that you and Claude build together.
 
-Claude creates an artifact when you ask for something that stands on its own — something you'll want to edit, reuse, or share rather than just read once. If you want to ensure Claude creates an artifact, just say so: "Create this as an artifact."
+Watch Janelle, a consultant, turn a six-week pilot into a launch deck with Claude, then reshape it to share the latest with her team and client.
 
-An artifact isn't tied to the conversation that created it: everything you make is saved in the Artifacts tab, so you can come back to it later, keep editing it, and share it with others. Think of the conversation as where you create, and the Artifacts tab as where your outputs live.
+Embedded media: https://www.youtube-nocookie.com/embed/UbteDmuo9dY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-## Designs, decks, and living documents[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+Create artifacts with Claude · 5 min
 
-Claude has a dedicated way to make each of the most common work deliverables:
+Think about the work you put in front of other people. The memo that makes your case. The diagram that explains how a process works. The mockup that shows what you mean better than words can. The thinking behind them is yours, but what people actually see is the doc, the deck, or the design. Claude can build that kind of work with you. Something you’d put in front of someone, built from your own material, is an artifact. You can edit it, share it, and come back to it when the work changes.
 
-- **Claude Design** creates visual work — landing pages, one-pagers, product mockups, interface prototypes. You can bring in your design system so drafts come back in your brand, and edit directly on the canvas: drag, resize, and align anything.
-- **Claude Slides** creates presentations. Share the notes, report, or conversation you already have, and Claude outlines, writes, and lays out every slide. You can edit any slide directly, add your own images, and present without leaving Claude — or export to PowerPoint, Google Slides, or PDF when you're ready.
-- **Claude Docs** creates living documents — rich-text pages you and Claude write together. Claude drafts in front of you, asks clarifying questions, and explains its choices in comments. You and your colleagues can edit the same doc at the same time, and changes save as you go. Claude can also pull data from your connected tools into charts and diagrams right in the page — a snapshot, not a live feed; ask Claude to refresh it when you need the latest. Export to Google Docs or as a .docx file anytime.
+Janelle is a consultant. Her client, a regional insurance company, wants to pay out simple claims faster. Last month, she wrapped up a six-week pilot of a new claims process with one of its offices. Now, it’s time to launch that process across the company. It’s Wednesday. On Tuesday, she brings the client’s working group together: adjusters, claims managers, finance, and customer service. She wants one deck that lays out the vision for this launch, so everyone starts from the same place.
 
-These work together in one conversation, and you can ask for one from another: "turn this doc into a deck," or "make a one-pager from this deck."
+The work behind the launch is done. The process design, the pilot numbers, and Janelle’s notes from 12 customer interviews. It all sits in her team’s shared drive, and Claude has access to it with the connector. Janelle doesn’t have to start from a blank slide. Claude can build a first version from all of it, and she can refine it before she shares it with the team.
+
+Janelle asks for a six-slide deck in three parts: what they’re launching, what pilot customers told them, and how they’ll introduce it. Before it starts, Claude asks her one question: "What does the team most need to walk away knowing?" She answers that they need to know what gets a claim paid faster. Then Claude starts building the deck slide by slide. The deck is an artifact. It’s built from the work she’s already done and stays open while she works. Claude fills the slides with findings from Janelle’s drive, the points customers raised most in her interviews with key supporting quotes. And because of her answer, one slide is devoted to what gets a claim paid faster.
+
+Claude made the first version, but Janelle has the final say. She reviews the deck and wants three changes, and she’ll make each in the way that fits its size. First, the structure. The last slide covers the next steps for all four teams, and it isn’t detailed enough. That changes the shape of the deck, so she asks Claude right there, and Claude builds a slide for each team. Six slides become nine.
+
+Second, the quote slide. The type on some of the quotes is too small, and the layout isn’t aligned the way she’d like. The change is to one slide, so she leaves Claude a comment right on it, and Claude makes the changes. As she scans, she catches something off. One slide title says, "Implementation roadmap." It’s a consultant’s phrase from her firm’s template. The client’s team uses the term "launch." That’s an easy fix, so she types it herself.
+
+With her changes made, Janelle is almost ready to send the deck. It looks polished, but before it goes out, Janelle double-checks each quote against her notes and each number against the pilot data. Then she shares it straight from Claude with the other consultants on her team so they can each review.
+
+On Friday, one of the consultants leaves a comment on the deck. The system that texts customers their status is delayed. It was a priority for the pilot group, so Janelle decides to plan the launch two weeks later. She asks Claude to shift all four dates in the plan, and to add the texting system to what they’re launching. Claude makes the update, and the team sees the new dates in the same deck. On Tuesday, Janelle is confident and ready to present the plan. She never started from a blank slide, and she was never stuck figuring out the first draft.
+
+As we saw with Janelle, artifacts expand what Claude can produce with you, which helps you in three ways. Never a blank page: Claude builds a first version from your plan and the work you’ve already done. Janelle’s deck started from her three-part ask and her interview notes. Edits of any size: Claude takes on anything from a new structure to a comment on one slide. Janelle asked for both and fixed one title herself. One version that stays current: Claude keeps the work in one place, so you can come back and update it when plans change. Janelle moved her dates in the same deck her team already had. Always check it before you share.
+
+Next time you need a doc or deck, make it with Claude and share it straight from there. When your thinking moves on, come back to it and keep building with Claude.
+
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=UbteDmuo9dY)
+
+Here's what Janelle's work on the deck showed about artifacts:
+
+- You set the direction, and Claude builds the artifact. Claude asked what the team most needed to know, and Janelle's answer informed the structure.
+- Edit artifacts yourself or with Claude. Janelle worked through some edits with Claude and made others herself.
+- Review an artifact before you rely on it. Janelle checked the quotes and numbers against her files before sharing.
+- Collaborate with others and Claude on one up-to-date artifact. When a colleague flagged a delay, Claude shifted the dates in the deck the team already had.
+
+## What an artifact is, and what it makes possible[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+
+An artifact opens beside your conversation, so you can edit it, come back to it, and share it. Claude builds it from your conversation, your files, and the apps you've connected. Here's how artifacts enhance your collaboration with Claude:
+
+- **A first version based on your context:** You get a draft built from what you give Claude, so you start with something to react to.
+- **Edits without starting over:** You can fix one detail or rework the whole structure, so you can keep improving what you have.
+- **Work you can come back to:** You can revise the artifact together when you have new information or results.
+
+You don't need a finished idea to begin. You can start with a rough one and build on it with Claude.
+
+## What you can create[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+
+To turn an idea into an artifact, describe what you want in any conversation with Claude. Here are some of the types you can make:
+
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Type</th><th class="border-b border-strong p-sm text-left font-medium">Try asking</th><th class="border-b border-strong p-sm text-left font-medium">What you get</th></tr></thead><tbody><tr><td class="border-b p-sm"><strong>Docs</strong></td><td class="border-b p-sm">"Write up what we decided as a doc."</td><td class="border-b p-sm">A draft built from your previous work</td></tr><tr><td class="border-b p-sm"><strong>Slides</strong></td><td class="border-b p-sm">"Turn that doc into five slides."</td><td class="border-b p-sm">A deck you can refine and present</td></tr><tr><td class="border-b p-sm"><strong>Design</strong></td><td class="border-b p-sm">"Mock up the booking page we just described."</td><td class="border-b p-sm">A design you can click through like the real page</td></tr><tr><td class="border-b p-sm"><strong>Data</strong></td><td class="border-b p-sm">"Build a dashboard of our open orders."</td><td class="border-b p-sm">A set of charts you can refresh as orders come in</td></tr><tr><td class="border-b p-sm"><strong>Sheets</strong></td><td class="border-b p-sm">"Turn last year's expenses into a budget for next year."</td><td class="border-b p-sm">A spreadsheet you can update as costs change</td></tr><tr><td class="border-b p-sm"><strong>Whiteboards</strong></td><td class="border-b p-sm">"Sort our ideas into themes on a whiteboard."</td><td class="border-b p-sm">A board your team can use for brainstorming</td></tr></tbody></table>
+
+To learn more about other kinds, such as animations, and what your plan includes, read [What are artifacts and how do I use them?(opens in new tab)](https://support.claude.com/en/articles/17153992)
+
+Your artifacts are saved in [one place(opens in new tab)](https://claude.ai/artifacts), so you build a library of work you can pick up again with Claude.
+
+## Choose how to edit[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+
+Whichever kind of artifact you create, changing it doesn't take a full redo, because you and Claude work on the same copy. You can edit in three ways, and you should match how you edit to the size of the change. You can ask Claude for a change in the conversation, leave a comment on a specific place for Claude to respond to, or make edits yourself, as shown in the figure below.
+
+Diagram: Three versions of a sample welcome guide show different ways to edit an artifact, asking Claude in conversation, leaving a comment, or editing text directly, teaching that the method depends on the change's size.
+
+Welcome
+
+Parking
+
+Reception
+
+8:00 to 5:00
+
+Wi-Fi
+
+“Reorganize this in the order a visitor needs it.”
+
+### Ask in the conversation
+
+Claude can carry the change through each section.
+
+Welcome
+
+Parking
+
+“Turn this into numbered steps.”
+
+Reception
+
+8:00 to 5:00
+
+Wi-Fi
+
+### Leave Claude a comment
+
+The comment marks exactly where you mean.
+
+Welcome
+
+Parking
+
+Reception
+
+8:00 to 4:00
+
+Wi-Fi
+
+### Edit it yourself
+
+You skip describing the change.
+
+When you're making several changes, start with the largest, because a sentence you polish early may move or disappear when the structure changes.
+
+## Share your artifact and come back to it[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+
+An artifact stays private until you share it. When you do, people open the same page and see the current version, so your team can build on each other's work.
+
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Access you can give</th><th class="border-b border-strong p-sm text-left font-medium">Pro, Max, or Ultra</th><th class="border-b border-strong p-sm text-left font-medium">Team or Enterprise</th></tr></thead><tbody><tr><td class="border-b p-sm"><strong>View</strong></td><td class="border-b p-sm">Anyone with the link</td><td class="border-b p-sm">People in your organization you share it with</td></tr><tr><td class="border-b p-sm"><strong>Comment or edit</strong></td><td class="border-b p-sm">People you invite by email (beta)</td><td class="border-b p-sm">People in your organization you give Commenter or Editor access</td></tr><tr><td class="border-b p-sm"><strong>Add or change its data</strong></td><td class="border-b p-sm">Not available</td><td class="border-b p-sm">People in your organization you give Contributor access, in artifacts that save data</td></tr><tr><td class="border-b p-sm"><strong>Ask Claude for changes</strong></td><td class="border-b p-sm">People you give Editor access, in docs and sheets</td><td class="border-b p-sm">People in your organization you give Editor access</td></tr></tbody></table>
+
+On the Free plan, you can share docs, slides, and sheets with anyone who has the link, once your account is 30 days old.
 
 
 
-Plan availability
+On a Team or Enterprise plan?
 
-Claude Design, Claude Slides, and Claude Docs are available on every plan,
-including Free. On Team an admin can turn them off, and on Enterprise an
-admin manages them in Organization settings > Artifacts. If you're on Team
-or Enterprise and don't see them, ask your admin, who also controls whether
-artifacts are on for your organization.
+When you share an artifact with everyone in your organization, you can choose whether it shows up on Explore, if your organization has Explore turned on. If your organization allows it, you can also share and collaborate on artifacts with people outside it.
 
-## Artifacts on every plan[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+When you share an artifact, people can see the artifact and its comments, but not your conversation with Claude. People who open it by link from outside your organization, or without signing in, see the artifact but not its comments. To learn more about working on an artifact together, read [Collaborate with your team in Claude artifacts(opens in new tab)](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts).
 
-Not everything needs Claude Design, Claude Slides, or Claude Docs. Ask for a chart of your team's numbers, a flowchart of your onboarding process, an interactive page, or working code, and Claude builds it as an artifact right in the conversation — on every plan, including Free.
+With some older artifacts on Team and Enterprise plans, though, people can also open the files from your conversation, so check those files before you share. To see which older artifacts share your files and how sharing works on your plan, read [Share artifacts(opens in new tab)](https://support.claude.com/en/articles/9547008).
 
-Artifacts are different from Claude's file creation, which produces downloadable Word documents, Excel spreadsheets, PowerPoint presentations, and PDF files. The practical difference: an artifact opens and updates right in Claude and is shared by link, while file creation hands you a file to download and open in other apps.
+In addition to sharing directly from Claude, you can export work that's going to live in another app. The formats depend on the artifact: A doc can become a Word file or a Google Doc, and a deck can become a PowerPoint file. To see every format for an artifact, open the menu by its title and select `Export`. Keep in mind that an export is a copy, so later changes in Claude won't appear in it.
 
-## Creating your first artifact[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+When you're working on an artifact, you and Claude can keep making it better. Explore the interactive below to see how your feedback changes a doc, a deck, a design, and a spreadsheet.
 
-Creating an artifact is as simple as having a conversation. Describe what you want in any conversation with Claude, or start from the Artifacts tab, where you can pick a design, a deck, or a doc and describe what you need.
+Simulation: switch between a doc, slide deck, design mockup, and spreadsheet, and improve each by sending Claude a chat message or editing it directly, showing both paths update the same shared artifact.
 
-For example, you might say (on Team and Enterprise, the first three assume your admin has Claude Design, Claude Slides, and Claude Docs turned on):
+Improve an artifact with Claude
 
-- “Turn these meeting notes into a five-slide deck for my team meeting”Creates a deck you can edit slide by slide and present.
-- “Draft a one-page project brief for the onboarding revamp as a doc I can share with the team”Creates a living doc your team can edit with you.
-- “Design a landing page for a productivity app with a hero section and feature list”Creates a design on an editable canvas.
-- “Build an interactive quiz that tests me on the twenty vocabulary words in this list”Creates an interactive tool you can use right away.
+DocsSlidesDesignSheets
 
-When the artifact appears, you can copy it or download it — and keep going: everything stays editable.
+Try asking: “*Turn our meeting notes into a one-page plan.*”
 
-Whatever you ask for, Claude uses the context it already has — the files you've shared, the conversation so far, your project knowledge, and your connected tools — so you don't have to feed it everything. If you've just worked through an analysis together, the deck starts from that thinking.
+Reset
 
-## Working on an artifact[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+Select the comment or send the message.
 
-Once an artifact exists, you have three ways to change it — and you can mix them freely (editing directly and commenting are part of the design, deck, and doc experiences):
+Shorter checkout lines
 
-- **Edit it directly.** Type straight into a doc, edit any slide, or drag and resize elements on a design canvas. Your edits and Claude's can land side by side.
-- **Comment for Claude.** Leave a comment on the exact element, slide, or passage you want changed, and Claude makes the change there. In a doc, @-mention Claude in a comment and it replies explaining what it changed and why.
-- **Just ask.** Keep talking in the conversation and Claude takes the next pass on the artifact, showing you every change it makes.
+Claude: Here’s your plan.
 
-Fixing a typo or nudging a logo yourself means you don't have to describe the change and wait for a rewrite. You can also edit a doc, deck, or design in the Claude mobile app. To change who it's shared with, use desktop or web.
+People will skim this. Can you put the plan first?
 
-## Sharing your work[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+Shorter checkout lines
 
-Your artifacts are private until you share them. For designs, decks, and docs, add people by name or email and choose what each person can do — view, comment, or edit (docs offer view and edit) — or share a link with everyone in your organization. People you add and people in your organization need a Claude account to open the artifact. Most artifacts shared with anyone who has the link open without one.
+What’s happening
 
-- **On Pro and Max plans**, you choose between keeping an artifact to yourself or sharing it with anyone who has the link. Only the artifact is shared — your conversation stays private.
-- **On Team and Enterprise plans**, your admin decides whether you can share outside the organization, by link or by email invitation. Either one may already be on, so check who has access in **Share** before you send a link.
+Last week, 600 of our 3,000 customers waited more than 10 minutes to pay.
 
-When the work needs to leave Claude, export it. Artifacts export to files that match what you've made: a deck to .pptx, Google Slides, or .pdf, a design to .pptx, .pdf, or .html, a doc to Google Docs or .docx.
+When it happens
 
-## Tips for getting the most from artifacts[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+Y
 
-**Ask for the deliverable, not just the content.** "Summarize our Q3 results" gets you a chat reply; "turn our Q3 results into a one-page doc for the leadership team" gets you an artifact you can share and keep working on.
+Saturday is the slowest, at 30%. Friday is next at 20%, then Sunday at 15%, and Thursday at 7%.
 
-**Be specific about what you want.** "Build a budget tracker" is good, but "Build a monthly budget tracker where I can input expenses by category, see a pie chart breakdown, and get a warning when I'm over budget" is better.
+The plan
 
-**Describe the end user.** Telling Claude who will use the artifact helps it make appropriate design choices. "This flowchart is for new employees" leads to different results than "This flowchart is for the engineering team."
+Let people order ahead and choose a pickup time.
 
-**Build on work you've already done.** The best artifacts come at the end of a conversation, when Claude already understands the problem.
+Examples are fictional. These are illustrations, not exact product screens, and may be simplified for clarity, so what you see may look different. Features and availability vary by plan and your organization's settings.
 
-**Refresh data when you need it current.** Charts and diagrams embedded in a doc don't update on their own — when you want the latest numbers, ask Claude to pull fresh data from your connected tools and update the chart.
+## Try it[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
 
-## Lesson reflection[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
+Continue your conversation from the last lesson, and turn what Claude found into an artifact. If you'd rather start fresh, ask Claude to find one of the last docs you wrote or received and turn it into a deck.
 
-Before moving on, consider:
+Here's an example prompt. Replace anything in brackets to add your own details:
 
-- What's the deliverable you most often build by hand — a status doc, a team deck, a one-pager — that could start as an artifact instead?
-- What recurring work could benefit from having an interactive artifact you can reuse?
-- Who would you share your next piece of work with, and what should they be able to do — view it, comment on it, or edit it with you?
+Look in the [Q4 planning] folder in my [OneDrive], and turn the most recent doc into a deck for [Monday's team meeting].
+
+
+
+Open in Claude
+
+When the deck opens, try making changes to it with Claude and on your own. Ask Claude to change the storyline, rearrange the slides, or add animations or new colors.
+
+Here are three ready-made artifacts you can open and make your own:
+
+- **[A project tracker(opens in new tab)](https://claude.ai/artifact/RNAMt86KpUsAvbbQQsuZVu):** a page that shows who's doing what, and counts down the days to launch.
+- **[An app prototype(opens in new tab)](https://claude.ai/artifact/XBbtCSP2K7GWKmE2qdXg86):** phone screens you can click through to try out an app idea.
+- **[A research report(opens in new tab)](https://claude.ai/artifact/MjTwyDrq43fFuM3oxCCRuC):** a doc that compares a product with its competitors, feature by feature.
 
 ## What's next[](https://academy.claude.com/courses/claude-101/creating-with-artifacts)
 
-In the next lesson, you'll learn about Skills — reusable instruction sets that teach Claude specialized workflows.
-
-To do more with artifacts, try one of these tutorials:
-
-- **An overview of what you can make:** [Collaborate with your team in Claude artifacts(opens in new tab)](https://academy.claude.com/tutorials/collaborate-with-your-team-in-claude-artifacts)
-- **A short video on editing together:** [Collaborate on artifacts in Claude(opens in new tab)](https://academy.claude.com/tutorials/collaborate-on-artifacts-in-claude)
-- **Decks:** [Making slides and presentations with Claude(opens in new tab)](https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks)
-- **Prototypes:** [Using Claude for prototypes and UX(opens in new tab)](https://academy.claude.com/tutorials/using-claude-design-for-prototypes-and-ux)
-- **Decks and designs that match your brand:** [Setting up a design system in Claude(opens in new tab)](https://academy.claude.com/tutorials/create-a-design-system-with-claude)
-- **Quizzes, planners, and other tools:** [Build and share tools in Claude with custom artifacts(opens in new tab)](https://academy.claude.com/tutorials/build-custom-artifacts-with-claude)
+You can now turn a conversation into work you can keep building and share. Next, you'll give Claude one place to keep that work together, so you can take on goals too big for one conversation.
 
 Was this helpful?
+
+
+## Slides
+
+Claude: Here’s your plan.
+
+People will skim this. Can you put the plan first?
+
+Shorter checkout lines
+
+What’s happening
+
+Last week, 600 of our 3,000 customers waited more than 10 minutes to pay.
+
+When it happens
+
+Y
+
+Saturday is the slowest, at 30%. Friday is next at 20%, then Sunday at 15%, and Thursday at 7%.
+
+The plan
+
+Let people order ahead and choose a pickup time.
+
+Claude: Your deck’s ready.
+
+There are a lot of numbers here. Can you make it more visual, like a chart?
+
+1 in 5 people waited over 10 minutes
+
+- Saturday: 30%
+- Friday: 20%
+- Sunday: 15%
+- Thursday: 7%
+
+Shorter checkout lines
+
+Our plan for spring
+
+1 in 5 people waited over 10 minutes
+
+- Saturday: 30%
+- Friday: 20%
+- Sunday: 15%
+- Thursday: 7%
+
+They could order ahead instead
+
+Skip the line! Your order will be ready Thursday at 2:00.
+
+Order ahead, walk right up
+
+Let’s try it in March
+
+- Week 1: One store
+- Week 3: Every store
+
+
+## Design
+
+Claude: Here’s your plan.
+
+People will skim this. Can you put the plan first?
+
+Shorter checkout lines
+
+What’s happening
+
+Last week, 600 of our 3,000 customers waited more than 10 minutes to pay.
+
+When it happens
+
+Y
+
+Saturday is the slowest, at 30%. Friday is next at 20%, then Sunday at 15%, and Thursday at 7%.
+
+The plan
+
+Let people order ahead and choose a pickup time.
+
+Claude: Your deck’s ready.
+
+There are a lot of numbers here. Can you make it more visual, like a chart?
+
+1 in 5 people waited over 10 minutes
+
+- Saturday: 30%
+- Friday: 20%
+- Sunday: 15%
+- Thursday: 7%
+
+Shorter checkout lines
+
+Our plan for spring
+
+1 in 5 people waited over 10 minutes
+
+- Saturday: 30%
+- Friday: 20%
+- Sunday: 15%
+- Thursday: 7%
+
+They could order ahead instead
+
+Skip the line! Your order will be ready Thursday at 2:00.
+
+Order ahead, walk right up
+
+Let’s try it in March
+
+- Week 1: One store
+- Week 3: Every store
+
+Claude: Here are your screens.
+
+Actually, most of our customers use Android. Can I also see it in dark mode?
+
+9:41
+
+Your order
+
+Hi Rosa! Skip the line. Your order will be ready Thursday at 2:00.
+
+Change time
+
+9:41
+
+New time
+
+ThuFri
+
+1:002:003:004:00
+
+Save
+
+
+## Sheets
+
+Claude: Here’s your plan.
+
+People will skim this. Can you put the plan first?
+
+Shorter checkout lines
+
+What’s happening
+
+Last week, 600 of our 3,000 customers waited more than 10 minutes to pay.
+
+When it happens
+
+Y
+
+Saturday is the slowest, at 30%. Friday is next at 20%, then Sunday at 15%, and Thursday at 7%.
+
+The plan
+
+Let people order ahead and choose a pickup time.
+
+Claude: Your deck’s ready.
+
+There are a lot of numbers here. Can you make it more visual, like a chart?
+
+1 in 5 people waited over 10 minutes
+
+- Saturday: 30%
+- Friday: 20%
+- Sunday: 15%
+- Thursday: 7%
+
+Shorter checkout lines
+
+Our plan for spring
+
+1 in 5 people waited over 10 minutes
+
+- Saturday: 30%
+- Friday: 20%
+- Sunday: 15%
+- Thursday: 7%
+
+They could order ahead instead
+
+Skip the line! Your order will be ready Thursday at 2:00.
+
+Order ahead, walk right up
+
+Let’s try it in March
+
+- Week 1: One store
+- Week 3: Every store
+
+Claude: Here are your screens.
+
+Actually, most of our customers use Android. Can I also see it in dark mode?
+
+9:41
+
+Your order
+
+Hi Rosa! Skip the line. Your order will be ready Thursday at 2:00.
+
+Change time
+
+9:41
+
+New time
+
+ThuFri
+
+1:002:003:004:00
+
+Save
+
+Claude: Here’s your sheet. Sunday’s number is missing.
+
+I want to see which day is worst. Can you add a pie chart?
+
+fx
+
+ABCDE
+
+1DayCustomersLong waitsRate
+
+2Thursday500357%
+
+3Friday80016020%
+
+4Saturday1,00030030%
+
+5Sunday700
+
+6Total3,00049517%
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+
+## Video transcript
+
+# Create artifacts with Claude
+
+Think about the work you put in front of other people. The memo that makes your case. The diagram that explains how a process works. The mockup that shows what you mean better than words can. The thinking behind them is yours, but what people actually see is the doc, the deck, or the design. Claude can build that kind of work with you. Something you’d put in front of someone, built from your own material, is an artifact. You can edit it, share it, and come back to it when the work changes.
+
+Janelle is a consultant. Her client, a regional insurance company, wants to pay out simple claims faster. Last month, she wrapped up a six-week pilot of a new claims process with one of its offices. Now, it’s time to launch that process across the company. It’s Wednesday. On Tuesday, she brings the client’s working group together: adjusters, claims managers, finance, and customer service. She wants one deck that lays out the vision for this launch, so everyone starts from the same place.
+
+The work behind the launch is done. The process design, the pilot numbers, and Janelle’s notes from 12 customer interviews. It all sits in her team’s shared drive, and Claude has access to it with the connector. Janelle doesn’t have to start from a blank slide. Claude can build a first version from all of it, and she can refine it before she shares it with the team.
+
+Janelle asks for a six-slide deck in three parts: what they’re launching, what pilot customers told them, and how they’ll introduce it. Before it starts, Claude asks her one question: "What does the team most need to walk away knowing?" She answers that they need to know what gets a claim paid faster. Then Claude starts building the deck slide by slide. The deck is an artifact. It’s built from the work she’s already done and stays open while she works. Claude fills the slides with findings from Janelle’s drive, the points customers raised most in her interviews with key supporting quotes. And because of her answer, one slide is devoted to what gets a claim paid faster.
+
+Claude made the first version, but Janelle has the final say. She reviews the deck and wants three changes, and she’ll make each in the way that fits its size. First, the structure. The last slide covers the next steps for all four teams, and it isn’t detailed enough. That changes the shape of the deck, so she asks Claude right there, and Claude builds a slide for each team. Six slides become nine.
+
+Second, the quote slide. The type on some of the quotes is too small, and the layout isn’t aligned the way she’d like. The change is to one slide, so she leaves Claude a comment right on it, and Claude makes the changes. As she scans, she catches something off. One slide title says, "Implementation roadmap." It’s a consultant’s phrase from her firm’s template. The client’s team uses the term "launch." That’s an easy fix, so she types it herself.
+
+With her changes made, Janelle is almost ready to send the deck. It looks polished, but before it goes out, Janelle double-checks each quote against her notes and each number against the pilot data. Then she shares it straight from Claude with the other consultants on her team so they can each review.
+
+On Friday, one of the consultants leaves a comment on the deck. The system that texts customers their status is delayed. It was a priority for the pilot group, so Janelle decides to plan the launch two weeks later. She asks Claude to shift all four dates in the plan, and to add the texting system to what they’re launching. Claude makes the update, and the team sees the new dates in the same deck. On Tuesday, Janelle is confident and ready to present the plan. She never started from a blank slide, and she was never stuck figuring out the first draft.
+
+As we saw with Janelle, artifacts expand what Claude can produce with you, which helps you in three ways. Never a blank page: Claude builds a first version from your plan and the work you’ve already done. Janelle’s deck started from her three-part ask and her interview notes. Edits of any size: Claude takes on anything from a new structure to a comment on one slide. Janelle asked for both and fixed one title herself. One version that stays current: Claude keeps the work in one place, so you can come back and update it when plans change. Janelle moved her dates in the same deck her team already had. Always check it before you share.
+
+Next time you need a doc or deck, make it with Claude and share it straight from there. When your thinking moves on, come back to it and keep building with Claude.
+

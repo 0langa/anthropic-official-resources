@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,35 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Article May 5, 2026
+[Article May 12, 2026
+
+### How Anthropic's cybersecurity team built a threat detection platform with Claude Code
+
+Jackie Bow, technical lead for Anthropic's Detection Platform Engineering team, shares how her team uses Claude Code to build tools that automate alert triage, accelerate investigations, and transform how security analysts work.
+
+Claude Code](https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity)[Article May 12, 2026
+
+### Claude for the legal industry
+
+Claude Cowork](https://claude.com/resources/articles/claude-for-the-legal-industry)[Webinar On demand
+
+### Claude for Financial Services: Putting agents to work
+
+A practitioner’s session on Claude capabilities specifically for financial services. We’ll show Claude taking on the analyst-…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/74ae0fc7-f591-442f-8fe1-244f409c1fb5)[Webinar On demand
+
+### Claude for Nonprofits: Moving Your Workflow Beyond Chat
+
+A live, hands-on session on what comes after chat — Projects, Skills, and Connectors — shown on real nonprofit workflows so you…
+
+Claude for Nonprofits 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a2d218a-afb7-4dc2-bc0a-57064e74bc57)[Article May 5, 2026
 
 ### Deploying Claude across financial services
 
@@ -114,34 +138,6 @@ Claude Code
 
 Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.
 
-Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)[Article Apr 29, 2026
-
-### Deploying agentic AI across the enterprise with Claude Cowork
-
-Learn how organizations are using Claude Cowork to transform their day-to-day work, including use cases and best practices from Anthropic’s own teams.
-
-Claude Cowork](https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork)[Webinar On demand
-
-### Long Running Agents: How Outtake built a cyber investigator on Claude
-
-AI is making it cheaper and faster for bad actors to operate online. In response, Outtake built a fleet of cyber agents to fight…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d508adb2-979f-4efb-bbec-abd3ad285000)[Article Apr 28, 2026
-
-### Onboarding Claude Code like a new developer: Lessons from 17 years of development
-
-The methodology that onboards new developers to MacCoss Lab's 700,000-line codebase works on Claude Code, too. Here's how Brendan MacLean, a Claude Developer Ambassador whose lab is part of our Claude for Open Source program, did it.
-
-Claude Code](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development)[Webinar On demand
-
-### Claude Code for Healthcare: How Physicians Build with AI
-
-Healthcare workers are using Claude Code to build tools for patient care. See what they've made, and get your questions answered…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ee5e1e18-1ace-4c7f-a20f-c4a69bb7247f)
+Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
 [View more](https://claude.com/resources/best-practices?page=16)[View previous](https://claude.com/resources/best-practices?page=14)

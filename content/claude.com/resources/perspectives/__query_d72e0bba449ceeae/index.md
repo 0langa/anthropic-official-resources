@@ -16,11 +16,29 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
 [Article Dec 18, 2026
 
 ### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
 Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
 
 [Video 9 min watch
 
@@ -29,22 +47,6 @@ Salesforce's Chief Trust and Infrastructure Officer on protecting more than two 
 At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
-[Article Nov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
-
-[Video 3 min watch
-
-### A season on the farm with AI
-
-Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.
-
-(opens in new tab)](https://www.youtube.com/watch?v=RRj07Hc3ikU)
 
 [Article Apr 29, 2026
 
@@ -58,9 +60,21 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 12 of 70 resources
+Showing 12 of 72 resources
 
-[Article Jun 24, 2026
+[Article Jun 30, 2026
+
+### Loop engineering: Getting started with loops
+
+Learn how the Claude Code team defines agentic loops, with practical guidance on progressing from turn-based to goal-based, time-based, and proactive loops—and when to use each.
+
+Claude Code](https://claude.com/resources/articles/getting-started-with-loops)[Article Jun 24, 2026
+
+### Agent identity in Claude Tag: a new access model for autonomous, team-wide AI
+
+How Claude Tag’s agent identity access model works, and best practices for configuring it in your team’s workspace.
+
+Claude Tag](https://claude.com/resources/articles/agent-identity-access-model)[Article Jun 24, 2026
 
 ### Building effective human-agent teams
 
@@ -130,18 +144,6 @@ Claude Code 1 more: Claude PlatformClaude Platform
 
 Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.
 
-Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)[Article Apr 28, 2026
-
-### Onboarding Claude Code like a new developer: Lessons from 17 years of development
-
-The methodology that onboards new developers to MacCoss Lab's 700,000-line codebase works on Claude Code, too. Here's how Brendan MacLean, a Claude Developer Ambassador whose lab is part of our Claude for Open Source program, did it.
-
-Claude Code](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development)[Article Apr 10, 2026
-
-### Preparing your security program for AI-accelerated offense
-
-AI is changing the speed at which vulnerabilities are found and exploited. We're publishing an initial set of recommendations to shore up your defenses based on our own findings and security practices.
-
-Claude Enterprise](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense)
+Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
 [View more](https://claude.com/resources/perspectives?page=5)[View previous](https://claude.com/resources/perspectives?page=3)

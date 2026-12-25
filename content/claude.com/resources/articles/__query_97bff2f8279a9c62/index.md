@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,37 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
-[Article Jul 10, 2026
+[Article Jul 16, 2026
+
+### How Anthropic runs large-scale code migrations with Claude Code
+
+A step-by-step guide to running large code migrations with AI agents — including Bun's million-line Zig-to-Rust port.
+
+Claude Code](https://claude.com/resources/articles/ai-code-migration)[Article Jul 15, 2026
+
+### Working at the frontier: Why Base44 trusts Claude Fable 5 with their most challenging engineering work
+
+Yoav Orlev, Head of Product at Base44, joined the vibe coding platform as its first employee and has seen his team build on every Claude model since Sonnet 4. Here's why he thinks Claude Fable 5 is the first model that reasons about software the way a senior engineer would, and what that frees the rest of his team to build.
+
+Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work)[Article Jul 13, 2026
+
+### Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail
+
+Hebbia builds research and diligence software for financial professionals, and tests every new model against finance evals tied to expert outcomes. In testing, Claude Fable 5 posted the biggest accuracy gain its research team has recorded, and tracked complex queries that prior models kept dropping.](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail)[Article Jul 10, 2026
 
 ### Working at the frontier: How Cognition trusts Claude Fable 5 to work through the night
 
@@ -111,20 +127,6 @@ Claude Code](https://claude.com/resources/articles/a-field-guide-to-claude-fable
 
 New analytics and cost controls are available for Claude Enterprise.
 
-Claude Enterprise](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)[Article Jun 30, 2026
-
-### Loop engineering: Getting started with loops
-
-Learn how the Claude Code team defines agentic loops, with practical guidance on progressing from turn-based to goal-based, time-based, and proactive loops—and when to use each.
-
-Claude Code](https://claude.com/resources/articles/getting-started-with-loops)[Article Jun 29, 2026
-
-### Claude in Microsoft Foundry is now generally available
-
-Claude Platform](https://claude.com/resources/articles/claude-in-microsoft-foundry)[Article Jun 29, 2026
-
-### Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud
-
-Claude Code](https://claude.com/resources/articles/introducing-the-claude-apps-gateway)
+Claude Enterprise](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)
 
 [View more](https://claude.com/resources/articles?page=17)[View previous](https://claude.com/resources/articles?page=15)

@@ -1,21 +1,12 @@
-Multiple dates
+On demand
 
 # Unified Claude: Security and admins Q&A session
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org to unified Claude before the deprecation of the separate chat and Cowork experience. Leave knowing why one unified Claude is simpler for your team and easier for you to govern, and exactly how to make the switch. Please submit questions when you register and we’ll also leave time for live Q&A at the end.
-
-Pick the date that works for you in the registration form. Upcoming sessions (all at 11am PT):
-
-- Thursday, Nov. 19
-- Thursday, Dec. 3
-- Thursday, Dec. 10
-- Thursday, Dec. 17
-
-Want answers sooner? Watch our recording of our first unified Claude webinar for security teams and admins [here](https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins) or review our setup and governance [guide](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization).
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org to unified Claude before the deprecation of the separate chat and Cowork experience. Leave knowing why one unified Claude is simpler for your team and easier for you to govern, and exactly how to make the switch.
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

@@ -18,6 +18,24 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
+
 [Video 14 min watch
 
 ### Migrating the Messages API from Python to Rust
@@ -38,24 +56,6 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
-[Video 3 min watch
-
-### How to get the most out of Claude Duet
-
-Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
-
-Claude Duet
-
-(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
-
-[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -70,9 +70,25 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 63 resources
+Showing 12 of 65 resources
 
-[Video 1 min watch
+[Video 2 min watch
+
+### Building Enterprise Frontier Safeguards with our customers
+
+The most capable AI models raise the stakes for the businesses that deploy them.
+
+Claude Enterprise
+
+(opens in new tab)](https://www.youtube.com/watch?v=FoteuzPpx7E)[Video 1 min watch
+
+### Claude Fable 5.1 builds the ops review in Slack
+
+Claude Fable 5.1 can take a job from a folder of raw data to a finished deck, and it checks the numbers as it goes.
+
+Claude Tag
+
+(opens in new tab)](https://www.youtube.com/watch?v=G3vwVsh9RtU)[Video 1 min watch
 
 ### Claude codes turn-by-turn directions for the Moon
 
@@ -138,20 +154,6 @@ Claude sees the page you're already signed in to and works on it: it reads, clic
 
 Claude Cowork
 
-(opens in new tab)](https://www.youtube.com/watch?v=C-5wF6tkQ2Q)[Video 5 min watch
-
-### Can you trust what AI tells you?
-
-How much you can trust an AI depends on what you’re asking.
-
-(opens in new tab)](https://www.youtube.com/watch?v=cIMlBw2nqfA)[Video 22 min watch
-
-### How Ramp engineers work with AI agents at every step
-
-Ramp runs AI agents across its engineering lifecycle: writing code, reviewing it, watching production, and root-causing incidents.
-
-Claude Code
-
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
+(opens in new tab)](https://www.youtube.com/watch?v=C-5wF6tkQ2Q)
 
 [View more](https://claude.com/resources/videos?page=5)[View previous](https://claude.com/resources/videos?page=3)

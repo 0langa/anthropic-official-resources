@@ -464,9 +464,11 @@ https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2Fz
 https://www.anthropic.com/_next/image?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FzrcCS9oHjtI%2Fsddefault.jpg&w=3840&q=75
 https://www.youtube-nocookie.com/channel/UCV03SRZXJEz-hchIAogeJOg
 https://www.youtube-nocookie.com/embed/
+https://www.youtube-nocookie.com/embed/-
 https://www.youtube-nocookie.com/embed/-AkiUPvAqbU?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/-EAEc4LiTyo?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/-INveHwbRz4?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
+https://www.youtube-nocookie.com/embed/-_774bvJu5s?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/-lBZ-kX3wDg?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/-xRtmqcSNSA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/005JLRt3gXI?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
@@ -487,6 +489,7 @@ https://www.youtube-nocookie.com/embed/1mM5EzYiMzA?enablejsapi=1&origin=https%3A
 https://www.youtube-nocookie.com/embed/2Qx4i3pV81M?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/2YCaBqP8muw?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/2c7bwPxmAQs?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/2zcYcl0Y1LI?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/31wdJdLXflc?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/36b3CsWvcIw?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/3ezXeNIqP6E?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
@@ -587,6 +590,7 @@ https://www.youtube-nocookie.com/embed/FWtxyIlkIGc?enablejsapi=1&origin=https%3A
 https://www.youtube-nocookie.com/embed/Fb-68zqcSVs?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/Fjg4O-ZcRSU?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/FpOAn6Dh44k?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/Fpbw1STKD2g?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/Fpmd9Z7bpHs?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/GJ
 https://www.youtube-nocookie.com/embed/GJ5jTgcbRHA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
@@ -615,12 +619,14 @@ https://www.youtube-nocookie.com/embed/IoqpBKrNaZI?autoplay=0&mute=0&controls=1&
 https://www.youtube-nocookie.com/embed/IoqpBKrNaZI?autoplay=0&mute=0&controls=1&origin=https%3A%2F%2Fwww.anthropic.com&playsinline=1&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&enablejsapi=1&widgetid=1&forigin=https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fskills&aoriginsup=1&vf=1
 https://www.youtube-nocookie.com/embed/IoqpBKrNaZI?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/IoqpBKrNaZI?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
+https://www.youtube-nocookie.com/embed/Iv8cddwNbRo?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/IypXvHej9eY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/JPDMo4M3kME?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/JhipXUs1Y98?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/Jp83
 https://www.youtube-nocookie.com/embed/Jp83_JMK74o?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/JpGtOfSgR-c?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/JqPJZCg7BkE?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/Jzf8phQoD4U?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/K14-tbSfqqw?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/KCSBAAQJp5Y?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
@@ -700,6 +706,7 @@ https://www.youtube-nocookie.com/embed/UAmKyyZ-b9E?enablejsapi=1&origin=https%3A
 https://www.youtube-nocookie.com/embed/UCD7Hnx
 https://www.youtube-nocookie.com/embed/UCD7Hnx_THQ?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/UE8QZlaPr2E?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/UbteDmuo9dY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/UiC4gbDGnoU?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/UlkRm95PmXg?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/Ump68Pn5hPE?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
@@ -867,6 +874,7 @@ https://www.youtube-nocookie.com/embed/mCj4kx
 https://www.youtube-nocookie.com/embed/mCj4kx_P2Ak?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/mMaB-DRKGGI?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/mNcw3xvHNGU?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/mTb7DbOynIc?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/mZSdc4XWI6w?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/muW1UpOmmAw?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/n4ZxEznNaIY?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
@@ -883,6 +891,7 @@ https://www.youtube-nocookie.com/embed/oGRaaBuCWWI?enablejsapi=1&origin=https%3A
 https://www.youtube-nocookie.com/embed/oMpb-u6HZBQ?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
 https://www.youtube-nocookie.com/embed/p-j2xKehTK4?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/pWcxmn4xjtw?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
+https://www.youtube-nocookie.com/embed/pdRNHOlKKDc?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/pgOedJTCow4?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/pm8iwdSIs3M?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/qLuGU4PQNss?enablejsapi=1&rel=0&playsinline=1&modestbranding=1
@@ -890,6 +899,7 @@ https://www.youtube-nocookie.com/embed/qMUf-jwSpMo?enablejsapi=1&rel=0&playsinli
 https://www.youtube-nocookie.com/embed/qpSyAg0
 https://www.youtube-nocookie.com/embed/qpSyAg0_lHY?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/qrhPJNbRT-Q?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+https://www.youtube-nocookie.com/embed/r5Z8EiAE-qU?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/rJOmCMeYTuo?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/rPBbrFJLDR4?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 https://www.youtube-nocookie.com/embed/rTgwSrcrTZQ?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
@@ -1099,6 +1109,7 @@ https://www.youtube.com/live/EvtPBaaykdo
 https://www.youtube.com/live/EvtPBaaykdo?t=3478s
 https://www.youtube.com/live/OFDm3T7pVlc?si=Z_RENcJSqm8H79aj
 https://www.youtube.com/playlist?list=PLmWCw1CzcFim2obQ-w3ohbULOfwp5lApR
+https://www.youtube.com/watch?v=-_774bvJu5s
 https://www.youtube.com/watch?v=-xRtmqcSNSA
 https://www.youtube.com/watch?v=005JLRt3gXI
 https://www.youtube.com/watch?v=0h--5Mj1mBQ
@@ -1115,6 +1126,7 @@ https://www.youtube.com/watch?v=1m0huCacWPs
 https://www.youtube.com/watch?v=1mM5EzYiMzA
 https://www.youtube.com/watch?v=2YCaBqP8muw
 https://www.youtube.com/watch?v=2c7bwPxmAQs
+https://www.youtube.com/watch?v=2zcYcl0Y1LI
 https://www.youtube.com/watch?v=31wdJdLXflc
 https://www.youtube.com/watch?v=36b3CsWvcIw
 https://www.youtube.com/watch?v=3TJ9vWl0Ewo
@@ -1204,6 +1216,7 @@ https://www.youtube.com/watch?v=FWtxyIlkIGc
 https://www.youtube.com/watch?v=Fjg4O-ZcRSU
 https://www.youtube.com/watch?v=FoteuzPpx7E
 https://www.youtube.com/watch?v=FpOAn6Dh44k
+https://www.youtube.com/watch?v=Fpbw1STKD2g
 https://www.youtube.com/watch?v=Fpmd9Z7bpHs
 https://www.youtube.com/watch?v=G3vwVsh9RtU
 https://www.youtube.com/watch?v=GFCrXehS1DE
@@ -1225,9 +1238,11 @@ https://www.youtube.com/watch?v=IgNN4v0BJdU
 https://www.youtube.com/watch?v=Ii99RU3mOJM
 https://www.youtube.com/watch?v=IkaPHiMDazM
 https://www.youtube.com/watch?v=IoqpBKrNaZI
+https://www.youtube.com/watch?v=Iv8cddwNbRo
 https://www.youtube.com/watch?v=IypXvHej9eY
 https://www.youtube.com/watch?v=JPDMo4M3kME
 https://www.youtube.com/watch?v=JpGtOfSgR-c
+https://www.youtube.com/watch?v=JqPJZCg7BkE
 https://www.youtube.com/watch?v=Jzf8phQoD4U
 https://www.youtube.com/watch?v=K-pgPNFcAj4
 https://www.youtube.com/watch?v=K2IxihMHFZ8
@@ -1301,6 +1316,7 @@ https://www.youtube.com/watch?v=U3ws82x8eKk
 https://www.youtube.com/watch?v=UAeTSBsK71A
 https://www.youtube.com/watch?v=UAmKyyZ-b9E
 https://www.youtube.com/watch?v=UE8QZlaPr2E
+https://www.youtube.com/watch?v=UbteDmuo9dY
 https://www.youtube.com/watch?v=UiC4gbDGnoU
 https://www.youtube.com/watch?v=UlkRm95PmXg
 https://www.youtube.com/watch?v=Ump68Pn5hPE
@@ -1442,6 +1458,7 @@ https://www.youtube.com/watch?v=m6kmqI6C-Mc
 https://www.youtube.com/watch?v=mMaB-DRKGGI
 https://www.youtube.com/watch?v=mNcw3xvHNGU
 https://www.youtube.com/watch?v=mQZB0l-rhxE
+https://www.youtube.com/watch?v=mTb7DbOynIc
 https://www.youtube.com/watch?v=mZSdc4XWI6w
 https://www.youtube.com/watch?v=muW1UpOmmAw
 https://www.youtube.com/watch?v=n5LoKZ8Oa-A
@@ -1457,11 +1474,13 @@ https://www.youtube.com/watch?v=oVsHikXgK9Y
 https://www.youtube.com/watch?v=oZgcAsfvS_g
 https://www.youtube.com/watch?v=p-j2xKehTK4
 https://www.youtube.com/watch?v=pRTTdlgDd8g
+https://www.youtube.com/watch?v=pdRNHOlKKDc
 https://www.youtube.com/watch?v=pgOedJTCow4
 https://www.youtube.com/watch?v=pm8iwdSIs3M
 https://www.youtube.com/watch?v=qMUf-jwSpMo
 https://www.youtube.com/watch?v=qpSyAg0_lHY
 https://www.youtube.com/watch?v=qrhPJNbRT-Q
+https://www.youtube.com/watch?v=r5Z8EiAE-qU
 https://www.youtube.com/watch?v=r7b_EsFgeyM
 https://www.youtube.com/watch?v=rJOmCMeYTuo
 https://www.youtube.com/watch?v=rPBbrFJLDR4

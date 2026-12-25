@@ -8,7 +8,7 @@ Free course13 lessons · 1.5 hr
 
 [Start course](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-platform-101)
 
-[![](https://academy.claude.com/assets/v1/hero-g80qwh4e.png)Lesson 1 · What is the Claude Platform?6 min](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)
+[![](https://academy.claude.com/assets/v1/hero-d11afxeg.png)Lesson 1 · What is the Claude Platform?6 min](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)
 
 ## What you’ll be able to do
 
@@ -22,27 +22,27 @@ Go in order, or jump to the one you need.
 
 ### What is the Claude Platform?
 
-[![](https://academy.claude.com/assets/v1/what-is-the-claude-platform-bcwbwq6q.png)What is the Claude Platform?Lesson 1 · Read and watch · 6 minStart](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)[![](https://academy.claude.com/assets/v1/your-first-api-call-ihjcxn1r.png)Your first API callLesson 2 · Read and watch · 5 min](https://academy.claude.com/courses/claude-platform-101/your-first-api-call)[![](https://academy.claude.com/assets/v1/choosing-the-right-model-n9bbf7se.png)Choose the right Claude model for each taskLesson 3 · Read · 5 min](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+[![](https://academy.claude.com/assets/v1/ai-fluency-framework-d0rrzlbc.png)What is the Claude Platform?Lesson 1 · Read and watch · 6 minStart](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)[![](https://academy.claude.com/assets/v1/your-first-api-call-pe4b9ll0.png)Your first API callLesson 2 · Read and watch · 5 min](https://academy.claude.com/courses/claude-platform-101/your-first-api-call)[![](https://academy.claude.com/assets/v1/when-to-use-what-model-lvm0wmwr.png)Choose the right Claude model for each taskLesson 3 · Read · 5 min](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
 
 ### Teaching your agent
 
-[![](https://academy.claude.com/assets/v1/the-agent-loop-explained-jtw9z1zu.png)The agent loop explainedLesson 4 · Read and watch · 7 min](https://academy.claude.com/courses/claude-platform-101/the-agent-loop-explained)[![](https://academy.claude.com/assets/v1/what-is-tool-use-cjfr6quu.png)What is tool use?Lesson 5 · Read and watch · 8 min](https://academy.claude.com/courses/claude-platform-101/what-is-tool-use)[![](https://academy.claude.com/assets/v1/what-is-thinking-h9sdjv4j.png)What is thinking?Lesson 6 · Read and watch · 5 min](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
+[![](https://academy.claude.com/assets/v1/t2-csmr28lb.png)The agent loop explainedLesson 4 · Read and watch · 7 min](https://academy.claude.com/courses/claude-platform-101/the-agent-loop-explained)[![](https://academy.claude.com/assets/v1/what-is-tool-use-k5ji4pmj.png)What is tool use?Lesson 5 · Read and watch · 8 min](https://academy.claude.com/courses/claude-platform-101/what-is-tool-use)[![](https://academy.claude.com/assets/v1/what-is-thinking-jdr8tavv.png)What is thinking?Lesson 6 · Read and watch · 5 min](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
 
 ### Extending your agent
 
-[![](https://academy.claude.com/assets/v1/built-in-tools-fj3wm5zh.png)Built-in toolsLesson 7 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/built-in-tools)[![](https://academy.claude.com/assets/v1/t10-hxxj8cb1.png)SkillsLesson 8 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/skills)[![](https://academy.claude.com/assets/v1/mcp-8i0lhj47.png)MCPLesson 9 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/mcp)[![](https://academy.claude.com/assets/v1/t6-m5s3yink.png)Context managementLesson 10 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/context-management)
+[![](https://academy.claude.com/assets/v1/built-in-tools-ehiy4170.png)Built-in toolsLesson 7 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/built-in-tools)[![](https://academy.claude.com/assets/v1/t10-fymsvjki.png)SkillsLesson 8 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/skills)[![](https://academy.claude.com/assets/v1/mcp-aip0wjsg.png)MCPLesson 9 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/mcp)[![](https://academy.claude.com/assets/v1/t6-j4bq5cl0.png)Context managementLesson 10 · Read and watch · 6 min](https://academy.claude.com/courses/claude-platform-101/context-management)
 
 ### Managed Agents
 
-[![](https://academy.claude.com/assets/v1/what-are-managed-agents-iw5yplr8.png)What are managed agents?Lesson 11 · Read and watch · 7 min](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)[![](https://academy.claude.com/assets/v1/building-your-first-managed-agent-j8pxgofl.png)Building your first managed agentLesson 12 · Read and watch · 8 min](https://academy.claude.com/courses/claude-platform-101/building-your-first-managed-agent)
+[![](https://academy.claude.com/assets/v1/what-are-managed-agents-eb8q3wsf.png)What are managed agents?Lesson 11 · Read and watch · 7 min](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)[![](https://academy.claude.com/assets/v1/building-your-first-managed-agent-o2lipya9.png)Building your first managed agentLesson 12 · Read and watch · 8 min](https://academy.claude.com/courses/claude-platform-101/building-your-first-managed-agent)
 
 ### Building with Claude Code
 
-[![](https://academy.claude.com/assets/v1/building-with-claude-code-mp6mqqk0.png)Building with Claude CodeLesson 13 · Read and watch · 5 min](https://academy.claude.com/courses/claude-platform-101/building-with-claude-code)
+[![](https://academy.claude.com/assets/v1/t1-dpsuhk7r.png)Building with Claude CodeLesson 13 · Read and watch · 5 min](https://academy.claude.com/courses/claude-platform-101/building-with-claude-code)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/t13-c8nl6syh.png)Claude Platform 101 quizQuiz · 3 min](https://academy.claude.com/courses/claude-platform-101/claude-platform-101-quiz)
+[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Claude Platform 101 quizQuiz · 3 min](https://academy.claude.com/courses/claude-platform-101/claude-platform-101-quiz)
 
 ## About this course
 

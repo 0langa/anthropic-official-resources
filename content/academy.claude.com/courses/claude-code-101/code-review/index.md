@@ -80,7 +80,7 @@ src/config.ts+2−1Flag
 
 **If the whole change is wrong, run `/rewind`.** You can also press `Esc` twice on an empty prompt. Pick the prompt that produced the change, then choose "Restore code and conversation."
 
-Rewind rolls back the files Claude edited with its file editing tools in your conversation. It also undoes changes that shell commands made to those files afterward. It doesn't roll back files changed only by shell commands, such as a package install.
+Rewind rolls back the files Claude edited with its file editing tools in your conversation. It also undoes changes that you or shell commands made to those files afterward. It doesn't roll back files changed only by shell commands, such as a package install.
 
 ## Ask for a second opinion[](https://academy.claude.com/courses/claude-code-101/code-review)
 

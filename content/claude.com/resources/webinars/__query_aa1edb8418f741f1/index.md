@@ -62,9 +62,45 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 3 of 134 resources
+Showing 9 of 138 resources
 
 [Webinar On demand
+
+### How Anthropic and Asana transform work at scale with AI agents
+
+Discover how to transform work with Claude-powered AI agents at scale. Tony Chang, AI Studio Product Lead at Asana, will share…
+
+Claude Platform](https://claude.com/resources/webinars/how-anthropic-and-asana-transform-work-at-scale-with-ai-agents)[Webinar On demand
+
+### Mastering Async Agents: Production Insights from Cognition Labs
+
+Join Cognition and Anthropic for an exclusive technical deep dive into async agents. Learn how Cognition, the makers of the AI…
+
+Claude Platform](https://claude.com/resources/webinars/mastering-async-agents-cognition-labs)[Webinar On demand
+
+### Building the future of AI coding with MCP in VS Code and Claude
+
+Discover how VS Code's full MCP implementation unlocks powerful AI coding workflows with Claude. This technical deep dive covers…
+
+MCP](https://claude.com/resources/webinars/future-of-ai-coding-mcp-vs-code)[Webinar On demand
+
+### Scaling development with remote agents: Best practices and deep dive with Augment Code
+
+Join Augment Code and Anthropic for an exclusive technical deep dive into how remote agents are transforming software…
+
+Claude Platform](https://claude.com/resources/webinars/scaling-development-with-remote-agents-augment-code)[Webinar On demand
+
+### How Cursor is pioneering new coding frontiers with Claude Opus 4
+
+Hear how Cursor is transforming software development with their AI code editor powered by frontier models like Claude Opus 4.…
+
+Claude Platform](https://claude.com/resources/webinars/how-cursor-pioneering-coding-frontiers-claude-opus-4)[Webinar On demand
+
+### Transforming the world's largest sovereign wealth fund with Agentic AI: NBIM’s journey with Anthropic and AWS
+
+Discover how Norges Bank Investment Management (NBIM), manager of the world's largest sovereign wealth fund valued at ~$1.8…
+
+Claude Platform](https://claude.com/resources/webinars/nbim-ai-journey)[Webinar On demand
 
 ### Claude Code Live: Origin story, live demos, & best practices
 
@@ -84,7 +120,7 @@ Join us for an exclusive look at Claude’s newest capabilities: Research and Go
 
 Claude apps](https://claude.com/resources/webinars/claude-for-work-research-google-integration)
 
-Showing 3 of 134 resources
+Showing 9 of 138 resources
 
 [View previous](https://claude.com/resources/webinars?page=10)
 

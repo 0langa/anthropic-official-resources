@@ -1,5 +1,13 @@
 Lesson 5 of 67 · Building with the Claude APISystem prompts
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # System prompts
 
 Lesson 59 min

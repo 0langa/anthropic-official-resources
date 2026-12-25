@@ -1,256 +1,188 @@
-Lesson 5 of 13 · Claude 101Introduction to projects
+Lesson 5 of 9 · Claude 101Reach your goals with projects
 
-# Introduction to projects
+# Reach your goals with projects
 
-Lesson 515 min
+Lesson 510 min
 
 In this lessonBy the end, you’ll be able to
 
-- Explain what projects are and when to use them
-- Create a new project with a name, description, and visibility settings
-- Add documents and files to your project's knowledge base
-- Write effective project instructions to guide Claude's behavior
-- Share projects with teammates (for Claude for Work (Team and Enterprise plan) users)
+- Start a project for work you'll keep coming back to
+- Use a project to work with Claude toward a goal that takes weeks or months
+- Manage a project's context, memory, and sharing as you work
 
 Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
 Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-101%2Fintroduction-to-projects)
 
-## Video[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+## Work toward bigger goals together[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
 
-Embedded media: https://www.youtube-nocookie.com/embed/GJ5jTgcbRHA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Some goals take months to reach, and Claude can work toward them with you the whole way. For instance, you could work with Claude on your professional development. Tell Claude how your one-on-one went, and it can update your development plan, add a follow-up to next week's agenda, and save any wins for your promotion case. A project keeps all of that work in one place, so the context for your goal builds as you go.
 
-Introduction to projects
+Watch Misha, a hotel group's director of operations, plan the rollout of a new booking system over the course of a few months with Claude.
 
-What are projects and how do they improve working with Claude? With projects, Claude users can create self-contained environments with their own chat histories, specific knowledge bases, and customized settings. We are going to provide an overview of projects, what they are used for, how to create them, and some advanced features.
+Embedded media: https://www.youtube-nocookie.com/embed/2zcYcl0Y1LI?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 
-Let's talk about a few of the key features of projects. Project knowledge enhances Claude's understanding by allowing you to upload relevant documents within each project. Every time you chat with Claude inside of a project, this knowledge is automatically considered alongside your prompt. This contextual information enables Claude to deliver more informed, project-specific responses that align with your team's goals, terminology, and background.
+Reach your goals with projects · 5 min
 
-Projects can handle much more content without running into limits. Projects with lots of information are automatically processed using retrieval-augmented generation, enabling Claude to use more context to help you.
+Some work you keep coming back to: running a client engagement, preparing the quarterly board update, or researching a new market. There’s always more than one piece in motion, and keeping track of all of it can feel like a job in itself. Claude can keep that work together in one place. That’s called a project.
 
-When setting up a project, you can define project instructions for each project to further tailor Claude's responses. Like context, these are considered every time you chat with Claude. It's a good space to guide the way Claude responds. For example, you can ask Claude to use a more formal tone, or answer questions from a specific perspective, targeting a specific industry.
+Each project is its own space. You start by giving it context, like your goals and your files, which informs all of the work that gets done there. Over time, Claude can build memory about the project, which adds to that foundation. In a project, Claude coordinates the work you bring it. It breaks the work into pieces and can spin up subagents to take on different parts as needed. Then, it brings decisions back to you. Let’s see how it works.
 
-If you're on a Claude for Work plan, you can share projects with other members of your organization, enabling powerful collaboration and knowledge sharing capabilities. For example, a brand team can create a project with voice and tone guidelines that helps anyone at their company write like a marketer.
+Misha is director of operations at a hotel group, and she’s leading its move to a new booking system. All six hotels are switching over, one every two weeks. Misha plans the date each hotel starts on the new system, and lines up the training its front desk staff get beforehand. A rollout like this has dozens of moving parts and runs for months. This time, Misha wants to manage it with Claude. She can explain it once and build from there by setting up her first project, so she has one place to bring every request.
 
-Okay, let's get started by creating your first project in three simple steps. Click New Project and give it a name. Next, describe your project and what you are hoping to achieve. Like, I would like to make brand guidelines to write a series of case study blogs for my flower business. Click Create Project.
+She creates a project and shares her goal. Every hotel on the new system with no delays and no lost bookings. She connects her drive, because all the work will draw on the plans and documents in it. She makes sure her project is set up for Claude to coordinate the work.
 
-To the right of the project title, you see a few menu items. You can star this project for quicker access and edit project details and archive or delete the project. Provide Claude with relevant instructions and information for the chats within the project. This will work alongside user preferences and the selected style.
+She starts with the first job she wants to tackle. The group confirmed today that its two newest hotels are joining the rollout. She puts it all in one message. Both hotels have to be added to the rollout plan in her drive. That makes eight hotels. And the group’s trainer can’t reach every front desk shift himself, so he’ll train the managers. She asks Claude to turn the training materials into a guide they can use. And she asks Claude to help her think about what else in the plan might be at risk.
 
-Choose visibility for your project. You can choose private for personal use or public for team collaboration. From here, provide project instructions and information for the chats within the project. This will work alongside the user preferences and the selected style.
+Claude splits her message into three pieces of work: the plan, the guide, and the risks. Each piece runs on its own, then reports back in the main conversation. They all run at once, and Misha stays right there while Claude gives her updates on the work and what needs her. She adds one more request. Pennivale Lodge, one of the newest hotels, checks in large tour groups, so the guide should cover that. It belongs with work that’s already running, so Claude passes it along.
 
-Click on instructions to define how Claude should respond. Within this space, you can specify tone, expertise level, response style, and desired outcomes, or simply give more context on what you're trying to achieve with this project. For instance, when providing the brand guidelines, explain the thought process and highlight tone and brand application. Once done providing instructions, click Save Instructions. This will apply to every chat in the project.
+When the work is ready, Claude reports back. The plan and the guide are ready for her review. The risk check has stopped on a question only Misha can answer. To judge what’s at risk, Claude needs each hotel’s busiest week, and the plan doesn’t say. Misha knows this from working with the hotels’ managers, but it’s not written down anywhere. She answers Claude right there. Claude comes back with one risk. Tarnwick Hotel is due to start in Regatta Week with all 72 rooms booked. Nobody wants a front desk learning a new system with a line out the door. Misha tells Claude to move Tarnwick Hotel to a quieter week, and Claude revises the plan.
 
-You'll find the files menu on the right side of your project's main page. Anything you upload to this space will be used across all of your chats within this project. Click on the plus button to add content to the project. You can upload PDFs, documents, CSVs, text files, or connect to Google Drive. Now Claude can instantly reference this content in any conversation. Claude will process this information and use it as context in your chats within the project.
+Then Misha tells Claude: "Remember each hotel’s busiest week and that we never switch a hotel over in it." Claude saves that to the project’s memory. With the plan and the risks settled, Misha turns her attention to the training guide. Reviewing it will take the trainer time, and it’s the part that needs her most. Claude coordinates the work, and Misha keeps making the calls.
 
-For example, if you are working on creating new brand guidelines for a specific client, you can upload their existing branded materials, and Claude will reference that file in its response. Note that context is not shared across disparate chats within a project unless the information is added into the project knowledge base.
+It’s the week before the first hotel goes online. The general manager at Pennivale Lodge, one of the new hotels, has asked to bring its start forward by five weeks. Misha brings the request to Claude. Claude checks the project’s memory. Seven weeks ago, Misha said that week 8 is Pennivale Lodge’s busiest. Claude suggests one of the two open weeks on either side, and Misha picks one. Misha didn’t repeat the rule or look at Pennivale Lodge’s calendar. She said each of them once weeks ago, and the project held on to both.
 
-Sometimes your project knowledge will approach the context window limit. Claude will automatically enable RAG mode to expand your project's capacity.
+As we saw with Misha, a project builds up what Claude can work from over time, which gives you three advantages: A running start. Claude begins each piece of work with your goal and your files already in hand. Misha shared her rollout plan once, and Claude worked from it every time. Many pieces, coordinated. Claude splits up your request, works on the pieces side by side, and brings you whatever needs your decision. That’s how Misha’s plan, guide, and risks all moved at once. You review what comes back and make the calls yourself. Decisions that stick. Claude can keep what you ask it to remember in the project’s memory. Seven weeks later, it brought up Misha’s busiest-week rule without a reminder.
 
-Once your project is set up, you can initiate chats with Claude within the project. You can learn more about best practices for chatting in Claude by reviewing one of our other videos. You can make chats public so teammates can view and build onto your work.
+Choose the work you keep coming back to and start it in a project. Lay out the work for Claude first and keep bringing it each new request. The longer you work in it, the more it holds, and the better Claude can help you coordinate your work.
 
-There are three permission levels that control who can do what in your projects. Can view members can view project contents, access knowledge, and chat, but can't make changes. Think read-only access with discussion rights. Can edit members have full collaboration power. They can modify instructions, update knowledge, manage members, and actively contribute to the project. Project creators control everything. Plus, they decide who sees the project. They can share with specific people or make private projects visible to the entire organization. The right permissions keep your project secure while enabling smooth collaboration, so pick the options that work best for your team.
+[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=2zcYcl0Y1LI)
 
-Here are some of Claude's collaboration features. Check out the Shared with Me tab to easily find projects that others have shared with you. You will receive email notifications when someone shares a project with you. And project creators can modify permissions or remove access as needed. Multiple members can contribute documents, create chats, and work together within the same project environment, making projects ideal for team collaboration.
+Here's what Misha's rollout showed about projects:
 
-Sometimes you need to use content without adding it to your project's knowledge base. No problem. Simply upload it during the conversation and it stays separate from your project knowledge. It's a perfect way to share context or examples without cluttering the knowledge base.
+- Start a project with your goal and context. Misha shared her goal and connected the drive that held her plans.
+- Claude can coordinate all your requests in the main chat. Claude split Misha's message into the plan, the guide, and the risks.
+- Claude tracks every thread and brings you what needs your attention. Claude found a hotel starting in its busiest week, and Misha moved the date.
+- Claude's context on your project grows as you work. Claude checked a new date against a hotel's busiest week without a reminder.
 
-Here are some examples of projects you can create. You can create a new product for market, like managing the development process of a new product from ideation to launch, like an eco-friendly water bottle. Useful for keeping all product related information in one place, using Claude for creative ideation, and tracking the evolution of the product design. Claude can streamline the content creation process by generating content ideas, providing writing assistance, and maintaining consistency across platforms.
+## Give your work its own space[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
 
-You can design and develop an educational course like Anthropic's AI Fluency coursework. In projects, you can organize course materials, use Claude to help explain complex concepts, and iteratively improve the course content.
+In a project, you say what you want to work on and share context, such as your files, so every conversation starts with it, and Claude can build memory as you go. Here's what a project adds to your conversations with Claude:
 
-You can create a project to track, analyze, and plan personal finances for your personal financial goals and budget. Keeping all financial information in one secure place, Claude can analyze spending patterns and help with financial calculations and planning.
+- **Context that carries over:** You can start a new task without explaining the background again.
+- **Memory that grows:** With memory on, Claude can remember details, decisions, and your preferences, so what you work on today can shape what you make weeks later.
+- **One place to come back to:** Claude can pick up where you left off, so you can collaborate for as long as it takes.
 
-Or you can plan and manage a home renovation, like updating a kitchen space. Centralize all project information, use Claude to help with the design idea and budget calculations, and keep track of all decisions and communications.
+Over time, each new conversation can start further along than the last.
 
-These examples demonstrate the flexibility of what can be done with projects in Claude. Whether you're working on professional tasks, personal goals, or collaborative efforts, projects can help you organize information, generate ideas, and streamline your work process. Remember, you can customize each project to fit your specific needs and workflow. For more information on getting started with projects, check out our Help Center article.
+## Start your first project[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=GJ5jTgcbRHA)
+Consider building a project for work that:
 
-*The "selected style" this video mentions came from the "Use style" menu, which has since been deprecated. Skills, covered later in this course, now do that job. The video also shows an earlier project page: you now pin a project instead of starring it, and you should follow the steps below where they differ from the video.*
+- Comes up every week
+- Takes more than one conversation to finish
+- Is ongoing and builds on the same notes, files, and past work
 
-## Key takeaways[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+You can create a project in a few steps:
 
-- **Projects are self-contained workspaces** with their own memory, chat histories, knowledge bases, and customized instructions. Think of them as dedicated environments for specific work streams.
-- **Project knowledge enhances Claude's understanding** by letting you upload relevant documents that Claude references across all chats within that project. No more re-uploading the same files each time.
-- **Project instructions guide Claude's behavior**—you can specify tone, expertise level, response style, and more. These instructions apply to every conversation within the project.
-- **Projects scale automatically.** When your knowledge base approaches context limits, Claude switches to searching your project knowledge and pulling in only what's relevant, expanding capacity by up to 10x while maintaining response quality.
-- **For Claude for Work users, projects enable collaboration.** Share projects with teammates so everyone benefits from the same context, instructions, and accumulated knowledge.
+1. **Start a new project:** Open [Projects(opens in new tab)](https://claude.ai/projects) in Claude, start a new one, and give it a name, such as "Annual report."
+2. **Enter what you want to work on:** Describe your goal. You can write, "Publish our annual report this spring."
+3. **Add context:** Give Claude access to the specific context you want it to reference. Add the files or folders your work depends on, or connect a folder from your drive. You can always rely on your connectors, but adding the files that matter most gives every conversation the right starting point. For the report, that could be last year's documents and each department's results.
 
-## What are Projects?[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+Once your project is created, tell Claude what you'd like to work on first.
 
-Projects are ideal for storing knowledge Claude should reference, organizing related chats around a specific topic or work area, and collaborating with team members who need access to the same shared context.
+Here's how to manage your project as you work:
 
-### When to use Projects[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+- **Keep your context up to date:** Claude uses the context in your project each time you work together. If a file you uploaded changes, replace it with the new version. If a detail Claude remembers is out of date, tell Claude what's changed.
+- **Turn on memory:** A project follows your account's memory setting, so turn it on in your settings if you want Claude to use memory in your project. On Team and Enterprise plans, your Owner decides whether memory is available. To learn more about memory, read [Use Claude's chat search and memory to build on previous context(opens in new tab)](https://support.claude.com/en/articles/11817273).
+- **Share it with your team:** To learn when and how you can share a project, read [Manage project visibility and sharing(opens in new tab)](https://support.claude.com/en/articles/9519189).
 
-Projects are particularly valuable when you're working on something ongoing—not just a one-off question. Consider creating a project when you have a workflow with:
+## Have Claude coordinate the work[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
 
-- **Reference materials you'll use repeatedly** (meeting notes, survey results, reports, historical data, etc.)
-- **Consistent requirements** for how Claude should respond (always use formal language, always cite sources, always follow our template)
-- **Team collaboration needs** where multiple people should work from the same foundation
+In a project, you coordinate the work yourself, one conversation at a time. With the project coordinator (beta), Claude coordinates it for you. Claude splits up the work, runs tasks side by side, and keeps going in the background. That's how Claude worked on Misha's plan, guide, and risks at the same time, and came to her for the decisions needed to keep the work moving forward. Here's how the project coordinator helps you and Claude take on more together:
 
-## Creating your first project[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+- **Bigger goals:** Claude can coordinate many tasks at once, so you can take on work with more moving parts.
+- **Progress in the background:** Claude can keep going after you close your laptop, so the work can be further along when you come back.
+- **Your attention where it counts:** You hear what's ready and what needs a decision, so you can steer the whole goal without tracking every task.
 
-Setting up a project takes just a few minutes. Here's how to get started:
+You stay focused on where the goal is headed, and Claude helps keep every piece moving toward it.
 
-### Step 1: Set up your project[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+The next time you create a project, leave the project coordinator on if you see it. With the coordinator on, tell Claude what you'd like to get done, and Claude can coordinate the tasks. Claude may also suggest helpful tasks. Tasks usually run in Auto, so Claude can take most actions without asking you.
 
-1. Hover over the left sidebar and click "Projects," or go straight to your [projects page(opens in new tab)](https://claude.ai/projects)
-2. Click "+ New Project" in the upper right corner
-3. Give your project a descriptive name (e.g., "Q4 Marketing Campaign" or "Product Documentation")
-4. Add a brief description of what you're working on. While Claude doesn't see this description directly, it helps you and your teammates understand the project's purpose.
-5. Choose your visibility settings: keep it private or share with your organization (for Claude for Work users)
+
 
-### Step 2: Add project instructions[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+Don't see the project coordinator?
 
-Project instructions tell Claude how to behave across all conversations in this project. Click "Add" or "+" next to "Instructions" to open the instructions panel.
+It may already be on, even if you don't see a switch. To see if it's available on your plan, read [What are projects?(opens in new tab)](https://support.claude.com/en/articles/9517075) If it isn't, you can still use everything else in this lesson.
 
-Good project instructions typically include:
+The project coordinator changes how Claude works in your project. Switch it on and off below to compare.
 
-- **Context about what you're working on:** "This project is for creating marketing content for our B2B software product."
-- **Process instructions:** "First consider a blog structure that will entice this audience, then write the draft."
-- **Tone and style preferences:** "Use a professional but conversational tone. Avoid jargon when possible."
-- **Specific requirements:** "Always include a call-to-action at the end of marketing copy."
+Simulation: toggle the project coordinator off and on to compare working one task at a time in a single chat with having Claude run multiple tasks in parallel, leaving the learner to review progress and make decisions.
 
-Once you've written your instructions, click "Save instructions." These will apply to every chat in this project and work alongside any user preferences you've set.
+See who coordinates the work
 
-You can also use project instructions to automate workflows — for example, "When I upload a meeting transcript, create a structured summary using this template." Think of instructions as programming Claude's behavior for this project.
+Reset
 
-### Step 3: Build your knowledge base[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+Project coordinatorBeta
 
-Your project's knowledge base is where you upload documents that Claude should reference. You'll find it on the right side of your project's main page, under "Context" or "Files."
+OffOn
 
-Click "Add" or "+" there to add content. You can upload various file types including PDF, DOCX, CSV, TXT, HTML, and more. You can add Google Drive files from this menu once you've connected Drive, and only in private projects. The "Connecting your tools" lesson shows how to connect a service like Drive. On Team and Enterprise plans, an Owner has to enable it first.
+### Space exhibit
 
-**What to upload:**
+New chat in Space exhibit
 
-- Reference documents (brand guidelines, style guides, templates)
-- Background materials (research reports, meeting notes, requirements docs)
-- Examples of work you want Claude to emulate
-- Technical documentation or specifications
+- Opening nightToday
+- Field tripsYesterday
+- BudgetMonday
 
-
+Context
 
-Pro tip
+- Exhibit plan
+- Last year’s costs
+- Visitor survey
 
-Name your files descriptively. Claude uses file names to understand and
-retrieve the right information, so "Q4-2024-Brand-Guidelines.pdf" is more
-helpful than "document1.pdf."
+Examples are fictional. These are illustrations, not exact product screens, and may be simplified for clarity, so what you see may look different. Features and availability vary by plan and your organization's settings.
 
-### How projects handle large knowledge bases[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+## Try it[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
 
-You might wonder what happens when you upload a lot of content. Projects automatically scale to handle large amounts through a process called Retrieval Augmented Generation (RAG). At a high level, this means that Claude can automatically find and use the most relevant parts of your uploaded documents when answering, without you needing to tell it which file to look at.
+Choose work you'll keep coming back to, and create a project for it. Add the context that matters most, then tell Claude where you'd like to start.
 
-When your project knowledge approaches the context window limit, Claude stops loading everything at once and instead searches your project's files, retrieving only what's relevant to your question. This expands your project's capacity by up to 10x while maintaining response quality.
+For example, if you're launching a website, add your notes and plan, then start with a prompt like this. Replace anything in brackets to add your own details:
 
-You may see a visual indicator when your project is RAG-enabled, but the experience should feel the same: you can still upload documents, chat with Claude, and get context-aware responses.
+I'm working toward [launching our new website in March]. Use [my notes and the project plan] to show me what's left to do, and suggest where to start.
 
-## Working within your project[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+
 
-Once your project is set up, you can start chatting with Claude. Each conversation within the project automatically has access to your knowledge base and follows your project instructions.
+Open in Claude
 
-## Collaboration features[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
+Then tell Claude what you'd like to get done first.
 
-For users on Claude for Work (Team and Enterprise) plans, projects become even more powerful through collaboration features.
+You could also start a project for:
 
-### Permission levels[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
-
-A shared project has three permission levels:
-
-1. **Can view:** Members can see project contents, access knowledge, and chat—but can't make changes. Think of this as read-only access with discussion rights.
-2. **Can edit:** Members have full collaboration power. They can modify instructions, update knowledge, manage other members, and actively contribute to the project.
-3. **Owner:** Project creators control everything, including who sees the project. They can share with specific people or make projects visible to the entire organization.
-
-### Sharing your project[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
-
-To share a project:
-
-- Open the project you want to share
-- Click the "Share" button to the right of the project name
-- Add individual members using their name or email, or copy and paste a list of email addresses for bulk sharing (in this case, the project will show up in their "Shared with you" section)
-- Or, share with "Everyone at [your organization]" to make your project discoverable in the "Organization" tab
-
-Team members will receive email notifications when you share a project with them, and they can find shared projects in their "Shared with you" tab.
-
-## Example projects to inspire you[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
-
-Not sure where to start? Here are some common project types across different functions:
-
-- **Q4 product launch:** Upload your product specs, competitive analysis, and messaging brainstorming notes. Claude will have this context top of mind for any inquiry or document draft.
-- **Research support:** Centralize your competitive review, user research data, and customer feedback. Claude can help you synthesize sources, draft reports, and maintain consistency across recommendations.
-- **Client account hub:** Keep your client's brand guidelines, past deliverables, and communication history in one place. Set instructions so Claude matches their tone and references their specific context when creating proposals or reports.
-- **Event planning workspace:** Upload venue contracts, speaker bios, and attendee data. Claude can help generate run-of-show documents, attendee communications, and post-event reports that stay consistent with your event's theme.
-- **Job description generator:** Gather past job descriptions, team charters, and internal headcount request docs. Work with Claude to draft job descriptions that reflect your team's actual work and culture.
-
-## Best practices for projects[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
-
-To get the most out of projects:
-
-- **Start focused, then expand.** Begin with a specific use case rather than trying to create one project for everything. You can always add more content as you go.
-- **Keep your knowledge base current.** Outdated documents can lead to outdated responses. Review and update your project knowledge periodically.
-- **Write clear instructions.** Be specific about what you want. Vague instructions lead to inconsistent results.
-- **Name your documents descriptively.** Choose "Q4-2025-Sales-Report.pdf" over "report.pdf" and keep related files in the same project, which helps Claude draw connections between them.
-- **Reference documents by name.** When asking questions, you can mention specific documents to help Claude focus its search: "Based on our Q3 report, what were the top customer concerns?"
-
-## Lesson reflection[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
-
-Before moving on, consider:
-
-- What ongoing work could benefit from having a dedicated project with persistent context?
-- What documents do you expect you'll be re-uploading or re-explaining to Claude on a regular basis?
-- If you're on a team, are there projects that would benefit from shared knowledge and instructions?
+- **A client you work with:** Add your meeting transcripts, past decks, and what they've shared with you, and work with Claude to prepare for meetings, build and deliver pilots, and turn insights into new decks.
+- **Your first 90 days:** Build your 30-60-90 day plan, and work with Claude to track your progress, prepare for check-ins, and decide what to learn next.
+- **Your product strategy:** Add customer feedback, market research, and past plans, and work with Claude to find opportunities, weigh your options, and decide what to build next.
 
 ## What's next[](https://academy.claude.com/courses/claude-101/introduction-to-projects)
 
-In the next lesson, we'll learn about artifacts — the designs, decks, documents, and interactive pages Claude builds with you, saved so you can keep editing and sharing them.
-
-For more information on getting started with projects, visit the [Anthropic Help Center(opens in new tab)](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects).
+You've learned how to work toward bigger goals in a project. Next, you'll teach Claude to do tasks your way, so you don't have to repeat yourself as the work grows.
 
 Was this helpful?
 
 
 ## Video transcript
 
-# Introduction to projects
+# Reach your goals with projects
 
-What are projects and how do they improve working with Claude? With projects, Claude users can create self-contained environments with their own chat histories, specific knowledge bases, and customized settings. We are going to provide an overview of projects, what they are used for, how to create them, and some advanced features.
+Some work you keep coming back to: running a client engagement, preparing the quarterly board update, or researching a new market. There’s always more than one piece in motion, and keeping track of all of it can feel like a job in itself. Claude can keep that work together in one place. That’s called a project.
 
-Let's talk about a few of the key features of projects. Project knowledge enhances Claude's understanding by allowing you to upload relevant documents within each project. Every time you chat with Claude inside of a project, this knowledge is automatically considered alongside your prompt. This contextual information enables Claude to deliver more informed, project-specific responses that align with your team's goals, terminology, and background.
+Each project is its own space. You start by giving it context, like your goals and your files, which informs all of the work that gets done there. Over time, Claude can build memory about the project, which adds to that foundation. In a project, Claude coordinates the work you bring it. It breaks the work into pieces and can spin up subagents to take on different parts as needed. Then, it brings decisions back to you. Let’s see how it works.
 
-Projects can handle much more content without running into limits. Projects with lots of information are automatically processed using retrieval-augmented generation, enabling Claude to use more context to help you.
+Misha is director of operations at a hotel group, and she’s leading its move to a new booking system. All six hotels are switching over, one every two weeks. Misha plans the date each hotel starts on the new system, and lines up the training its front desk staff get beforehand. A rollout like this has dozens of moving parts and runs for months. This time, Misha wants to manage it with Claude. She can explain it once and build from there by setting up her first project, so she has one place to bring every request.
 
-When setting up a project, you can define project instructions for each project to further tailor Claude's responses. Like context, these are considered every time you chat with Claude. It's a good space to guide the way Claude responds. For example, you can ask Claude to use a more formal tone, or answer questions from a specific perspective, targeting a specific industry.
+She creates a project and shares her goal. Every hotel on the new system with no delays and no lost bookings. She connects her drive, because all the work will draw on the plans and documents in it. She makes sure her project is set up for Claude to coordinate the work.
 
-If you're on a Claude for Work plan, you can share projects with other members of your organization, enabling powerful collaboration and knowledge sharing capabilities. For example, a brand team can create a project with voice and tone guidelines that helps anyone at their company write like a marketer.
+She starts with the first job she wants to tackle. The group confirmed today that its two newest hotels are joining the rollout. She puts it all in one message. Both hotels have to be added to the rollout plan in her drive. That makes eight hotels. And the group’s trainer can’t reach every front desk shift himself, so he’ll train the managers. She asks Claude to turn the training materials into a guide they can use. And she asks Claude to help her think about what else in the plan might be at risk.
 
-Okay, let's get started by creating your first project in three simple steps. Click New Project and give it a name. Next, describe your project and what you are hoping to achieve. Like, I would like to make brand guidelines to write a series of case study blogs for my flower business. Click Create Project.
+Claude splits her message into three pieces of work: the plan, the guide, and the risks. Each piece runs on its own, then reports back in the main conversation. They all run at once, and Misha stays right there while Claude gives her updates on the work and what needs her. She adds one more request. Pennivale Lodge, one of the newest hotels, checks in large tour groups, so the guide should cover that. It belongs with work that’s already running, so Claude passes it along.
 
-To the right of the project title, you see a few menu items. You can star this project for quicker access and edit project details and archive or delete the project. Provide Claude with relevant instructions and information for the chats within the project. This will work alongside user preferences and the selected style.
+When the work is ready, Claude reports back. The plan and the guide are ready for her review. The risk check has stopped on a question only Misha can answer. To judge what’s at risk, Claude needs each hotel’s busiest week, and the plan doesn’t say. Misha knows this from working with the hotels’ managers, but it’s not written down anywhere. She answers Claude right there. Claude comes back with one risk. Tarnwick Hotel is due to start in Regatta Week with all 72 rooms booked. Nobody wants a front desk learning a new system with a line out the door. Misha tells Claude to move Tarnwick Hotel to a quieter week, and Claude revises the plan.
 
-Choose visibility for your project. You can choose private for personal use or public for team collaboration. From here, provide project instructions and information for the chats within the project. This will work alongside the user preferences and the selected style.
+Then Misha tells Claude: "Remember each hotel’s busiest week and that we never switch a hotel over in it." Claude saves that to the project’s memory. With the plan and the risks settled, Misha turns her attention to the training guide. Reviewing it will take the trainer time, and it’s the part that needs her most. Claude coordinates the work, and Misha keeps making the calls.
 
-Click on instructions to define how Claude should respond. Within this space, you can specify tone, expertise level, response style, and desired outcomes, or simply give more context on what you're trying to achieve with this project. For instance, when providing the brand guidelines, explain the thought process and highlight tone and brand application. Once done providing instructions, click Save Instructions. This will apply to every chat in the project.
+It’s the week before the first hotel goes online. The general manager at Pennivale Lodge, one of the new hotels, has asked to bring its start forward by five weeks. Misha brings the request to Claude. Claude checks the project’s memory. Seven weeks ago, Misha said that week 8 is Pennivale Lodge’s busiest. Claude suggests one of the two open weeks on either side, and Misha picks one. Misha didn’t repeat the rule or look at Pennivale Lodge’s calendar. She said each of them once weeks ago, and the project held on to both.
 
-You'll find the files menu on the right side of your project's main page. Anything you upload to this space will be used across all of your chats within this project. Click on the plus button to add content to the project. You can upload PDFs, documents, CSVs, text files, or connect to Google Drive. Now Claude can instantly reference this content in any conversation. Claude will process this information and use it as context in your chats within the project.
+As we saw with Misha, a project builds up what Claude can work from over time, which gives you three advantages: A running start. Claude begins each piece of work with your goal and your files already in hand. Misha shared her rollout plan once, and Claude worked from it every time. Many pieces, coordinated. Claude splits up your request, works on the pieces side by side, and brings you whatever needs your decision. That’s how Misha’s plan, guide, and risks all moved at once. You review what comes back and make the calls yourself. Decisions that stick. Claude can keep what you ask it to remember in the project’s memory. Seven weeks later, it brought up Misha’s busiest-week rule without a reminder.
 
-For example, if you are working on creating new brand guidelines for a specific client, you can upload their existing branded materials, and Claude will reference that file in its response. Note that context is not shared across disparate chats within a project unless the information is added into the project knowledge base.
-
-Sometimes your project knowledge will approach the context window limit. Claude will automatically enable RAG mode to expand your project's capacity.
-
-Once your project is set up, you can initiate chats with Claude within the project. You can learn more about best practices for chatting in Claude by reviewing one of our other videos. You can make chats public so teammates can view and build onto your work.
-
-There are three permission levels that control who can do what in your projects. Can view members can view project contents, access knowledge, and chat, but can't make changes. Think read-only access with discussion rights. Can edit members have full collaboration power. They can modify instructions, update knowledge, manage members, and actively contribute to the project. Project creators control everything. Plus, they decide who sees the project. They can share with specific people or make private projects visible to the entire organization. The right permissions keep your project secure while enabling smooth collaboration, so pick the options that work best for your team.
-
-Here are some of Claude's collaboration features. Check out the Shared with Me tab to easily find projects that others have shared with you. You will receive email notifications when someone shares a project with you. And project creators can modify permissions or remove access as needed. Multiple members can contribute documents, create chats, and work together within the same project environment, making projects ideal for team collaboration.
-
-Sometimes you need to use content without adding it to your project's knowledge base. No problem. Simply upload it during the conversation and it stays separate from your project knowledge. It's a perfect way to share context or examples without cluttering the knowledge base.
-
-Here are some examples of projects you can create. You can create a new product for market, like managing the development process of a new product from ideation to launch, like an eco-friendly water bottle. Useful for keeping all product related information in one place, using Claude for creative ideation, and tracking the evolution of the product design. Claude can streamline the content creation process by generating content ideas, providing writing assistance, and maintaining consistency across platforms.
-
-You can design and develop an educational course like Anthropic's AI Fluency coursework. In projects, you can organize course materials, use Claude to help explain complex concepts, and iteratively improve the course content.
-
-You can create a project to track, analyze, and plan personal finances for your personal financial goals and budget. Keeping all financial information in one secure place, Claude can analyze spending patterns and help with financial calculations and planning.
-
-Or you can plan and manage a home renovation, like updating a kitchen space. Centralize all project information, use Claude to help with the design idea and budget calculations, and keep track of all decisions and communications.
-
-These examples demonstrate the flexibility of what can be done with projects in Claude. Whether you're working on professional tasks, personal goals, or collaborative efforts, projects can help you organize information, generate ideas, and streamline your work process. Remember, you can customize each project to fit your specific needs and workflow. For more information on getting started with projects, check out our Help Center article.
+Choose the work you keep coming back to and start it in a project. Lay out the work for Claude first and keep bringing it each new request. The longer you work in it, the more it holds, and the better Claude can help you coordinate your work.
 
