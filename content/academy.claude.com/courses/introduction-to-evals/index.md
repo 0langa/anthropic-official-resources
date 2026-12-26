@@ -8,7 +8,7 @@ Free course4 lessons · 1 hr
 
 [Start course](https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fintroduction-to-evals)
 
-[![](https://academy.claude.com/assets/v1/hero-febiom3m.png)Lesson 1 · When to use what model12 min](https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model)
+[![](https://academy.claude.com/assets/v1/hero-o1gyx4qd.png)Lesson 1 · When to use what model12 min](https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model)
 
 ## What you’ll be able to do
 
@@ -22,15 +22,15 @@ Go in order, or jump to the one you need.
 
 ### Before launch
 
-[![](https://academy.claude.com/assets/v1/when-to-use-what-model-j6ti3pij.png)When to use what modelLesson 1 · Read and watch · 12 minStart](https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model)[![](https://academy.claude.com/assets/v1/build-a-minimum-viable-eval-jte2oun8.png)Build a minimum viable evalLesson 2 · Read and watch · 14 min](https://academy.claude.com/courses/introduction-to-evals/build-a-minimum-viable-eval)[![](https://academy.claude.com/assets/v1/iterate-the-prompt-before-you-upgrade-the-model-c2m373sa.png)Iterate the prompt before you upgrade the modelLesson 3 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model)
+[![](https://academy.claude.com/assets/v1/when-to-use-what-model-lvm0wmwr.png)When to use what modelLesson 1 · Read and watch · 12 minStart](https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model)[![](https://academy.claude.com/assets/v1/build-a-minimum-viable-eval-fzn1jv99.png)Build a minimum viable evalLesson 2 · Read and watch · 14 min](https://academy.claude.com/courses/introduction-to-evals/build-a-minimum-viable-eval)[![](https://academy.claude.com/assets/v1/iterate-the-prompt-before-you-upgrade-the-model-ehdk7c54.png)Iterate the prompt before you upgrade the modelLesson 3 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model)
 
 ### After launch
 
-[![](https://academy.claude.com/assets/v1/evals-in-production-h64o1704.png)Evals in production: CI, batch, and driftLesson 4 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-evals/evals-in-production)
+[![](https://academy.claude.com/assets/v1/evals-in-production-e7cy1nfq.png)Evals in production: CI, batch, and driftLesson 4 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-evals/evals-in-production)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/t13-c8nl6syh.png)Course quizQuiz · 12 min](https://academy.claude.com/courses/introduction-to-evals/course-quiz)
+[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 12 min](https://academy.claude.com/courses/introduction-to-evals/course-quiz)
 
 ## About this course
 

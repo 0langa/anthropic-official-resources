@@ -62,9 +62,57 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 134 resources
+Showing 12 of 138 resources
 
 [Webinar On demand
+
+### Claude for Financial Services: Putting agents to work
+
+A practitioner’s session on Claude capabilities specifically for financial services. We’ll show Claude taking on the analyst-…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/74ae0fc7-f591-442f-8fe1-244f409c1fb5)[Webinar On demand
+
+### Claude for Nonprofits: Moving Your Workflow Beyond Chat
+
+A live, hands-on session on what comes after chat — Projects, Skills, and Connectors — shown on real nonprofit workflows so you…
+
+Claude for Nonprofits 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a2d218a-afb7-4dc2-bc0a-57064e74bc57)[Webinar On demand
+
+### Building Products on Claude Opus 4.7 — A Customer Success Story with Solve Intelligence and Blitzy
+
+Join founders and product leaders from Solve Intelligence and Blitzy — alongside a member of Anthropic's team — for an inside…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e7a2eb89-fd47-4108-a3b8-978e02db9ddc)[Webinar On demand
+
+### Ship Code Faster with Claude Code on Vertex AI
+
+Explore how to build and access Claude Code on Vertex AI to accelerate your development workflows. In this technical webinar,…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8ece3570-86d5-4165-bfbe-f9a221c7502d)[Webinar On demand
+
+### Long Running Agents: How Outtake built a cyber investigator on Claude
+
+AI is making it cheaper and faster for bad actors to operate online. In response, Outtake built a fleet of cyber agents to fight…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d508adb2-979f-4efb-bbec-abd3ad285000)[Webinar On demand
+
+### Claude Code for Healthcare: How Physicians Build with AI
+
+Healthcare workers are using Claude Code to build tools for patient care. See what they've made, and get your questions answered…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ee5e1e18-1ace-4c7f-a20f-c4a69bb7247f)[Webinar On demand
 
 ### Claude for Legal teams
 
@@ -112,55 +160,7 @@ You've heard what Claude Cowork can do. You've maybe even opened it. And then, n
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36bd8160-a713-4bfe-9fb0-f9df696a3835)[Webinar On demand
-
-### Claude Code for Semiconductor Teams: Live AMA with Anthropic’s Applied AI Team
-
-Join Anthropic’s Applied AI team for a session built specifically for semiconductor engineers and leadership — whether you’re in…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/daa8fbf2-8275-4674-80dd-dd409bc30268)[Webinar On demand
-
-### Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases
-
-You’ve completed your first tasks with Claude Code. You know how to give it context, review its output, and land a commit. This…
-
-Claude Code 1 more: MCPMCP
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)[Webinar On demand
-
-### Best Practices: Claude for Excel and Claude for PowerPoint
-
-This session is for professionals who are ready to move beyond one-off prompts and make Claude a reliable part of how they…
-
-Claude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/dfd8dc34-c59d-469e-aad2-3b093bd8ef86)[Webinar On demand
-
-### Claude Code in an Hour: A Developer's Intro
-
-Claude Code lets you delegate real coding work directly from your terminal — exploring codebases, writing and running tests,…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/09d55ee8-3223-481e-88df-357b3e7868c4)[Webinar On demand
-
-### From 0 to 1: How Zingage Built AI-Powered Home Care on Claude
-
-Victor Hunt, Co-founder and CEO, built Zingage from a personal mission into an AI-powered platform serving 400+ home care…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/034e5271-8c4f-41f6-947d-0d3b18878425)[Webinar On demand
-
-### Building Products on Claude Opus 4.6 — A Customer Success Story with Shortcut and Hex
-
-See what's possible when world-class product teams build on Claude Opus 4.6. Opus 4.6 changed the game for some of Anthropic’s…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/fd2a6fdb-4744-479d-838a-4c1665f9da7f)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36bd8160-a713-4bfe-9fb0-f9df696a3835)
 
 [View more](https://claude.com/resources/webinars?page=9)[View previous](https://claude.com/resources/webinars?page=7)
 

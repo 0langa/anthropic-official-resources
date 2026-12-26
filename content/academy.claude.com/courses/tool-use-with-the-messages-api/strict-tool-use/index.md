@@ -29,9 +29,23 @@ Strict tool use fixes this. **One flag, `strict: true`, makes the input Claude w
 
 At Meridian, an assistant uses the `queue_stamp_request` tool to queue drawing sets for a licensed engineer's stamp. Meridian's validator is the code that checks every tool call. With strict off, it rejects 79 of 100 requests. With strict on and the schema generated from the validator, it rejects none.
 
+
+
+Strict tool use works differently on models later than Claude 5.5
+
+On [later models(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models), such as Claude Opus 5.6, Claude might fail to write a tool call that matches your schema. You can still use `strict: true`, but your code needs to check for this failure before running the tool.
+
+To check, read [`stop_reason`(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons), the field in the API response that says why Claude stopped writing:
+
+- If `stop_reason` is `tool_use`, Claude wrote a tool call that matches your schema, so your code can run the tool.
+- If `stop_reason` is `schema_enforcement_failed`, Claude's tool call didn't match your schema. Discard the response without running any tools, and [send the request again(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches). If the second try also fails, check that your prompt and your schema ask for the same fields and values.
+- If `stop_reason` is anything else, don't run the tool, because Claude might not have finished writing the tool call.
+
+Checking `stop_reason` doesn't catch every failure. If Claude can't make a tool call match your schema, that tool call can be [missing from the response(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use), with no error. For example, if a user asks to queue two drawing sets but one has an invalid ID, the response might have a tool call for only the valid set.
+
 ## How strict tool use works[](https://academy.claude.com/courses/tool-use-with-the-messages-api/strict-tool-use)
 
-With `strict: true`, the API first compiles your JSON Schema into a grammar. **A grammar is a set of rules that says which tokens may come next at each point in the input.** Then, each time Claude picks the next token of the tool call, it can pick only a token that the grammar allows. This is called [grammar-constrained sampling(opens in new tab)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use).
+With `strict: true` on Claude 5.5 and earlier models, the API first compiles your JSON Schema into a grammar. **A grammar is a set of rules that says which tokens may come next at each point in the input.** Then, each time Claude picks the next token of the tool call, it can pick only a token that the grammar allows. This is called grammar-constrained sampling.
 
 ![The schema says revision is an integer, and Claude has written up to "revision":. Without strict, five next tokens can be picked: 3, "3", three, 3.0, and null. With strict: true, only 3 can be picked and the other four are crossed out.](https://academy.claude.com/assets/media/796f0b3bedcc2d444dfcce85e2ddf7bee88b74effaf958d100a2756b9df2c429.png)
 
@@ -186,20 +200,22 @@ Strict controls the input's shape but can't supply a fact the request never gave
 
 ## Limits of strict tool use[](https://academy.claude.com/courses/tool-use-with-the-messages-api/strict-tool-use)
 
-Six things to know, as of November 2026:
+Six things to know, as of December 2026:
 
 1. **Keep protected health information (PHI) out.** Compiled schemas don't get the same PHI protections as prompts and responses, so leave PHI out of property names, `enum` values, `const` values, and `pattern` expressions.
-2. **Bounds aren't supported.** A request whose schema uses `minimum`, `maximum`, `minLength`, or `maxLength` returns a 400 error. Check bounds in a validator function, such as Pydantic's `@field_validator`, and state them in the field's description.
-3. **Limits add up across tools.** One request can hold at most [20 strict tools(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/structured-outputs). Across those tools, it can hold at most 24 optional parameters. It can also hold at most 16 parameters that use `anyOf` or a type array, which is what a nullable field like `str | None` generates.
-4. **Input can still fail to match the schema.** This happens after a refusal, when a response is cut off at `max_tokens`, or when an `enum` or `const` string comes back in different capitalization.
-5. **Some models reject a forced tool call.** Setting `tool_choice` to `any` or `tool` forces a tool call. That returns a 400 error on Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, and Claude Mythos 5.1. On those models, leave `tool_choice` on `auto`, its default.
+2. **Bounds aren't supported.** A request whose schema uses `minimum` or `maximum` returns a 400 error. The API accepts `minLength` and `maxLength` but doesn't enforce them. Check bounds in a validator function, such as Pydantic's `@field_validator`, and state them in the field's description.
+3. **Limits add up across tools.** On Claude 5.5 and earlier models, one request can hold at most [20 strict tools(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules). Across those tools, it can hold at most 24 optional parameters. It can also hold at most 16 parameters that use `anyOf` or a type array, which is what a nullable field like `str | None` generates. On later models, one request can hold at most 256 strict tools, and the limits of 24 and 16 parameters don't apply.
+4. **Input can still fail to match the schema.** A mismatch can happen whenever `stop_reason` isn't `tool_use`, such as when Claude refuses a request or when a response is cut off at `max_tokens`. On Claude 5.5 and earlier models, an `enum` or `const` string can also come back in different capitalization, even when `stop_reason` is `tool_use`.
+5. **Some models reject a forced tool call.** Setting `tool_choice` to `any` or `tool` forces a tool call. A forced tool call returns a 400 error on Claude Opus 5.6, Claude Sonnet 5.6, Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.1, and Claude Mythos 5.1. On those models, leave `tool_choice` on `auto`, its default.
 6. **Programmatic tool calling can't use strict tools.** In programmatic tool calling, Claude writes code that calls your tools. Lesson 8 covers it.
 
 ## Key takeaways[](https://academy.claude.com/courses/tool-use-with-the-messages-api/strict-tool-use)
 
-- `strict: true` makes tool input match your schema, except after a refusal or a cut-off response, or when an `enum` or `const` string changes case.
+- `strict: true` makes tool input match your schema when `stop_reason` is `tool_use`. On Claude 5.5 and earlier models, an `enum` or `const` string can still change case.
+- With strict on, models later than Claude 5.5 might return fewer tool calls than you expect.
 - Generate the schema from your validator, such as a Pydantic class.
-- Keep bounds out of the schema, and count tools, optional parameters, and nullable parameters across the whole request.
+- Keep bounds out of the schema.
+- Check how many strict tools and parameters your model allows in one request.
 
 Was this helpful?
 

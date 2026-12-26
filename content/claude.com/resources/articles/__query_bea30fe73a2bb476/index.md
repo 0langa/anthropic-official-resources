@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,44 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
-[Article Sep 28, 2026
+[Article Sep 29, 2026
+
+### Agents you can coach: how Asana builds human-agent teams with Claude
+
+Arnab Bose, Chief Product Officer at Asana, on how Asana runs AI agents as teammates with scoped roles, shared memory, and work that everyone can see.
+‍
+
+Claude Platform](https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude)[Article Sep 28, 2026
+
+### Claude Sonnet 5.5
+
+Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
+
+Claude apps 1 more: Claude CodeClaude Code
+
+(opens in new tab)](https://www.anthropic.com/claude-sonnet-5-5)[Article Sep 28, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Sep 28, 2026
 
 ### Building with Claude Sonnet 5.5
 
@@ -126,26 +149,6 @@ Claude apps
 
 Find the tools and services to do more with Claude, or list what you've built to grow alongside Claude customers.
 
-Claude Platform](https://claude.com/resources/articles/claude-marketplace)[Article Sep 23, 2026
-
-### How to prepare for AI-driven code modernization projects
-
-How to organize AI-driven modernization projects for critical systems and regulated enterprises.
-
-Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 23, 2026
-
-### How CodeRabbit, Power Digital, and ThoughtSpot scale with Snowflake and Vercel on Claude Marketplace
-
-CodeRabbit expanded its Vercel plan through Claude Marketplace, and Power Digital and ThoughtSpot expanded their Snowflake capacity using their existing Anthropic commitment.
-
-Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace)[Article Sep 22, 2026
-
-### Getting the most out of Opus 5.5 in Claude and Claude Code
-
-How to prompt Opus 5.5, steer a long run, and check your results in Claude apps and Claude Code.
-
-Claude Code 1 more: Claude appsClaude apps
-
-(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)
+Claude Platform](https://claude.com/resources/articles/claude-marketplace)
 
 [View more](https://claude.com/resources/articles?page=11)[View previous](https://claude.com/resources/articles?page=9)

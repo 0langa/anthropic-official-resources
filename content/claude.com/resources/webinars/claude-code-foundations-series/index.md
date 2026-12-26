@@ -1,4 +1,4 @@
-Multiple dates
+On demand
 
 # Claude Code: Foundations
 
@@ -8,7 +8,7 @@ Join Anthropic's Claude Code specialist team for a hands-on introduction to Clau
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

@@ -28,9 +28,16 @@ organization. This video covers the three main distribution methods —
 repository commits, plugins, and enterprise managed settings — and explains
 how to configure custom subagents to use skills. You'll learn which
 approach fits which scenario and how to handle an important gotcha:
-subagents don't inherit skills automatically.
+subagents don't see the skills you've already invoked.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=OCBi3eScNLk)
+
+
+Three corrections to the video
+
+- **Enterprise skills (1:36):** They override personal and project skills, but not plugin skills. A plugin skill with the same name stays available as `/plugin-name:skill-name`.
+- **Subagents (1:56):** By default, subagents can find and invoke your skills on their own. That includes built-in subagents like Explore and Plan. The `skills` field sets which skills load when a custom subagent starts. It doesn't limit which skills the subagent can use.
+- **Subagent creator (2:37):** This feature has been removed. Ask Claude to create the subagent, or write its file yourself in `.claude/agents`.
 
 ## Key takeaways[](https://academy.claude.com/courses/introduction-to-agent-skills/sharing-skills)
 
@@ -99,7 +106,7 @@ There are important distinctions to understand:
 - **Custom subagents** you define can preload the skills you list in their `skills` field. If you give one a `tools` list, keep `Skill` in it so the subagent can still invoke unlisted skills
 - Preloaded skills are loaded in full when the subagent starts, not on demand like in the main conversation
 
-To create a custom subagent with skills, add an agent markdown file in `.claude/agents`. You can write the file yourself or ask Claude to create it for you. If `.claude/agents` didn't exist when your session started, restart Claude Code to load the new subagent. The screenshot below shows the `/agents` wizard, which was removed in Claude Code v2.1.198.
+To create a custom subagent with skills, add an agent markdown file in `.claude/agents`. You can write the file yourself or ask Claude to create it for you. If Claude can't find the new subagent, restart Claude Code and try again. The screenshot below shows the `/agents` wizard, which was removed in Claude Code v2.1.198.
 
 ![Claude Code new agent prompt, typed text starting "I want you to review the frontend for any issues with accessibility".](https://academy.claude.com/assets/media/dc6b8b0e1a6076788a757058dc8e5af5ef8de682b5e2102d7ff72e6c774d845e.png)
 
@@ -142,7 +149,7 @@ Was this helpful?
 
 # Sharing skills
 
-Correction: The video says built-in subagents can't use skills, and that custom subagents can use only the skills you list. A subagent that has the Skill tool can find and invoke skills. The words in brackets, at 1:56 and 2:04, correct what the video says.
+Correction: The video says built-in subagents can't use skills, and that custom subagents can use only the skills you list. A subagent that has the Skill tool can find and invoke skills. The video also says enterprise skills override plugin skills. Both skills load. The /agents wizard it uses was removed in Claude Code v2.1.198. The words in brackets, at 1:36, 1:56, 2:04, 2:37, 3:30, and 3:36, correct what the video says.
 
 Skills become more valuable when shared. A PR review skill that only you use is helpful. The same skill shared across your team standardizes code review and provides a consistent experience amongst your organization, which is much better. Here are ways you can share your skills.
 
@@ -150,13 +157,13 @@ Now, the simplest sharing method is committing skills to your repository. Place 
 
 Another way you can distribute your skills is through plugins. Think of plugins as ways to extend Claude Code with custom functionality, but designed to be shared across teams and projects. In your plugin project, create a directory called skills. This will then follow a similar file structure to the .claude directory in our project with the name of the skill with a SKILL.md file. And after you distribute your plugin to a marketplace, other users can download it into Claude Code for themselves to use. This is best if your skills have functionality that isn't too project-specific and can be used by community members.
 
-Administrators can deploy skills organization-wide through managed settings. Enterprise skills take highest priority. Like we discussed before, they override personal project and plugin skills with the same name. This is for mandatory standards, security requirements, compliance workflows, coding practices that must be consistent across the organization. Keyword must.
+Administrators can deploy skills organization-wide through managed settings. Enterprise skills take highest priority. Like we discussed before, they override [personal and project skills] with the same name. This is for mandatory standards, security requirements, compliance workflows, coding practices that must be consistent across the organization. Keyword must.
 
 Here's something that surprises people. [Subagents don't see the skills you've already invoked.] Yeah. When you delegate a task to a subagent, it starts with a fresh, clean context. [Built-in agents like Explore and Plan don't preload skills, but a subagent that has the Skill tool can still find and invoke them. Only custom subagents you define can preload skills, and only the ones you list.]
 
-To create a custom subagent with skills, add an agent.md file in .claude/agents. The skills field lists which skills to load. These skills are loaded when the subagent starts, not on demand like in the main conversation. So take that into consideration. First ensure these skills exist. Okay, it exists. Then create the subagent using the Claude Code subagent creator. If you have a subagent that you want to add these skills to already, just go to the existing agent.md file. Then after that, create the skills field and add your skills. When you delegate to the subagent, it has both skills loaded and applies them to every single review.
+To create a custom subagent with skills, add an agent.md file in .claude/agents. The skills field lists which skills to load. These skills are loaded when the subagent starts, not on demand like in the main conversation. So take that into consideration. First ensure these skills exist. Okay, it exists. [Then write the subagent file yourself, or ask Claude to create it.] If you have a subagent that you want to add these skills to already, just go to the existing agent.md file. Then after that, create the skills field and add your skills. When you delegate to the subagent, it has both skills loaded and applies them to every single review.
 
 Now, this pattern works really well when you want isolated task delegation with specific expertise. Different subagents need different skills, front-end reviewer versus back-end reviewer. You want to enforce standards in delegated work without relying on prompts. Only list skills that are always relevant to the subagent's purpose.
 
-Share skills through project directories for team access, plugins for cross-repository distribution, or enterprise deployment for organization-wide standards. Subagents don't inherit skills automatically, so list them explicitly in the subagent's skills field. Built-in agents can't access skills. Only custom subagents can in your .claude/agents. Skills load when the subagent starts, so only list skills that are always relevant to its purpose.
+Share skills through project directories for team access, plugins for cross-repository distribution, or enterprise deployment for organization-wide standards. [To preload skills into a subagent], list them explicitly in the subagent's skills field. [Built-in agents don't preload skills.] Only custom subagents can in your .claude/agents. Skills load when the subagent starts, so only list skills that are always relevant to its purpose.
 

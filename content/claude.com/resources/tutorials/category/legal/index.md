@@ -64,47 +64,15 @@ Build your skills with written guides and video lessons, from quick tasks to com
 
 ## Claude Code
 
-[View all](https://academy.claude.com/all)
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i0lrj1mq.png)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-lzqcyhxd.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-f2wg51kz.png)
+### Choosing the right effort level in Claude Code
 
-### What are skills?
+·15 min](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)[![](https://academy.claude.com/assets/v1/thumbnail.dark-gpqo6sfe.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-gpqo6sfe.png)
 
-·3 min](https://academy.claude.com/tutorials/what-are-skills)[![](https://academy.claude.com/assets/v1/thumbnail.light-os6jojba.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o6rqr00h.png)
+### Choose between a cloud session and Remote Control for a long task
 
-### Creating your first skill
-
-·4 min](https://academy.claude.com/tutorials/creating-your-first-skill)[![](https://academy.claude.com/assets/v1/thumbnail.light-ctra72zy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ktlv28wr.png)
-
-### Configuration and multi-file skills
-
-·4 min](https://academy.claude.com/tutorials/configuration-and-multi-file-skills)[![](https://academy.claude.com/assets/v1/thumbnail.light-ivqu4vft.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j4y0w23v.png)
-
-### Sharing skills
-
-·4 min](https://academy.claude.com/tutorials/sharing-skills)[![](https://academy.claude.com/assets/v1/thumbnail.light-k7saeu8d.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-jqgq95g9.png)
-
-### Troubleshooting skills
-
-·4 min](https://academy.claude.com/tutorials/troubleshooting-skills)[![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-oiww3nbb.png)
-
-### Using Claude Code Remote Control
-
-·3 min](https://academy.claude.com/tutorials/using-claude-code-remote-control)
-
-## Claude Platform
-
-[View all](https://academy.claude.com/all)
-
-[![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
-
-### One request, a workflow, or an agent
-
-·10 min](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)[![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)
-
-### Set up Claude in Amazon Bedrock
-
-·25 min](https://academy.claude.com/tutorials/set-up-claude-in-amazon-bedrock)[![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)
+·10 min](https://academy.claude.com/tutorials/cloud-session-or-remote-control)[![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-c7j6fik2.png)
 
 ### Set up Claude on Google Cloud (Anthropic managed)
 
@@ -112,15 +80,41 @@ Build your skills with written guides and video lessons, from quick tasks to com
 
 ### Set up Claude on Google Cloud (Google managed)
 
-·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)[![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)
+·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)[![](https://academy.claude.com/assets/v1/thumbnail.dark-ledsvfzb.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ledsvfzb.png)
+
+### How to use the FHIR Developer agent skill with Claude Code
+
+·3 min](https://academy.claude.com/tutorials/how-to-use-the-fhir-developer-agent-skill-with-claude-code)
+
+## Claude Platform
+
+[View all](https://academy.claude.com/all)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)
+
+### Add examples to a prompt
+
+·7 min](https://academy.claude.com/tutorials/add-examples-to-a-prompt)[![](https://academy.claude.com/assets/v1/thumbnail.dark-i892kb8s.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i892kb8s.png)
+
+### Get reliable JSON output from Claude
+
+·8 min](https://academy.claude.com/tutorials/get-reliable-json-output-from-claude)[![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
+
+### One request, a workflow, or an agent
+
+·10 min](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)[![](https://academy.claude.com/assets/v1/thumbnail.dark-iicqprit.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iicqprit.png)
+
+### Send Claude the whole conversation with each new message
+
+·5 min](https://academy.claude.com/tutorials/send-claude-the-whole-conversation)[![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)
+
+### Set up Claude in Amazon Bedrock
+
+·25 min](https://academy.claude.com/tutorials/set-up-claude-in-amazon-bedrock)[![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ngr3lujj.png)
 
 ### Stream Claude's replies into your app
 
-·10 min](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)[![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
-
-### What is Claude Managed Agents?
-
-·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
+·10 min](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
 
 ## How AI works
 

@@ -1,5 +1,13 @@
 Lesson 3 of 10 · Introduction to Model Context ProtocolDefining tools with MCP
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining tools with MCP
 
 Lesson 310 min

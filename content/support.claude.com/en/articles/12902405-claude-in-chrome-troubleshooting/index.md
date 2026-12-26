@@ -52,7 +52,7 @@ If you're on an Enterprise plan, the Cowork side panel requires your admin to en
 
 - Check that you've granted permission for the site (see **[Claude in Chrome permissions guide](https://support.claude.com/en/articles/12902446-claude-for-chrome-permissions-guide)**).
 
-- The site may be in Claude's default blocked categories (financial services, banking, investment platforms, cryptocurrency exchanges, adult content, pirated content).
+- The site may be in Claude's default blocked categories, such as adult content or pirated content.
 
 - If you're on a Team or Enterprise plan, your admin may have restricted access to this site. Contact your admin for more information.
 
@@ -82,7 +82,7 @@ Your feedback directly shapes how we improve Claude's browser capabilities and s
 
 - **Report suspected prompt injection** if Claude behaves unexpectedly.
 
-  - **Email <usersafety@anthropic.com>** to report any safety issues or unexpected behaviors.
+  - **Email <usersafety@anthropic.com>** to report any safety issues.
 
 - **[Contact Support](https://support.claude.com/en/articles/9015913-how-to-get-support)** for technical issues or account problems.
 

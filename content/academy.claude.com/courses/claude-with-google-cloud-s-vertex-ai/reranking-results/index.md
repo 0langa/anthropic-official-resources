@@ -1,5 +1,13 @@
 Lesson 41 of 66 · Claude on Google CloudReranking results
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Reranking results
 
 Lesson 4110 min

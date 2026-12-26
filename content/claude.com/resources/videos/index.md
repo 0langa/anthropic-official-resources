@@ -18,6 +18,24 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
+
 [Video 14 min watch
 
 ### Migrating the Messages API from Python to Rust
@@ -38,24 +56,6 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
-[Video 3 min watch
-
-### How to get the most out of Claude Duet
-
-Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
-
-Claude Duet
-
-(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
-
-[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -70,9 +70,23 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 11 of 63 resources
+Showing 11 of 65 resources
 
-[Video 14 min watch
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)[Video 14 min watch
 
 ### Migrating the Messages API from Python to Rust
 
@@ -140,20 +154,6 @@ Boris sat down with Austin Ray and Rahul Sengottuvelu of Ramp to talk about how 
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video 10 min watch
-
-### How Factory is building autonomous software with Claude
-
-Factory is bringing autonomy to software engineering with Droids, AI coding agents that handle enterprise work. In this conversation, Co-founder and CEO Matan Grinberg sits down with Anthropic's Kai Gill to talk about his journey founding Factory, how Claude's frontier models handle long-horizon tasks across large codebases so teams can trust agent plans with less oversight, and what it will take to build a fully autonomous "dark factory" for software.
-
-Claude Platform
-
-(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)[Video 12 min watch
-
-### Inside Shopify's AI strategy with CTO Mikhail Parakhin
-
-In this conversation with Boris, Shopify's CTO explains why the real value of working with Claude is in building things that weren't possible before. He describes solving a problem he'd worked on for seven years, how Shopify built a digital twin of the company, and the unique barbell strategy he recommends for getting the most out of Claude.
-
-(opens in new tab)](https://www.youtube.com/watch?v=9GtcbnmldcY)
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)
 
 [View more](https://claude.com/resources/videos?page=2)

@@ -14,6 +14,14 @@ Copy feed link
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+
 [Article Dec 18, 2026
 
 ### Seven security projects for defenders to start now
@@ -42,29 +50,39 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Claude apps](https://claude.com/resources/articles/make-widgets)
 
-[Article Dec 9, 2026
+[Article Dec 21, 2026
 
-### Find and build on artifacts your coworkers share
+### Turn ideas into physical objects with Claude 3D Builds
 
-A new Explore page helps your team find what coworkers share, plus a public page for ideas
+Go from idea to 3D model with Claude 3D Builds, now in beta.
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-
-Featured resource 1 of 5: Seven security projects for defenders to start now
+Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 367 resources
+Showing 12 of 370 resources
 
-[Article Oct 28, 2026
+[Article Nov 2, 2026
+
+### Make long-running agents faster with message threads
+
+New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.
+
+Claude Platform](https://claude.com/resources/articles/message-threads)[Article Oct 28, 2026
+
+### Smart reports, surveys, and pooled group budgets for Claude Enterprise
+
+In many organizations, members have identified the unique work that Claude can unlock. The next step is expanding that work to every team.
+
+Claude Enterprise](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets)[Article Oct 28, 2026
+
+### IDC brings Quanta into Claude and adopts Claude across the company
+
+IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
+
+Claude Cowork 2 more: Claude Code and Claude EnterpriseClaude CodeClaude Enterprise](https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company)[Article Oct 28, 2026
 
 ### Introducing artifacts for legal work
 
@@ -110,22 +128,6 @@ We need ways to prove that code is free of bugs. Formal software verification co
 
 Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.
 
-Claude Platform](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed)[Article Oct 21, 2026
-
-### HCLTech joins the Claude Partner Network as a Global Premier partner
-
-HCLTech will bring Claude into the solutions it provides for banks, hospitals, telecom companies, and manufacturers.](https://claude.com/resources/articles/hcltech-joins-claude-partner-network)[Article Oct 21, 2026
-
-### Introducing Claude Duet
-
-Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
-
-![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)[Article Oct 21, 2026
-
-### Claude Security now scans continuously and tracks fixes
-
-Claude Security now keeps up with your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.
-
-Claude Security](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes)
+Claude Platform](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed)
 
 [View more](https://claude.com/resources/articles?page=8)[View previous](https://claude.com/resources/articles?page=6)

@@ -1,5 +1,13 @@
 Lesson 32 of 66 · Claude on Google CloudThe text edit tool
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # The text edit tool
 
 Lesson 325 min

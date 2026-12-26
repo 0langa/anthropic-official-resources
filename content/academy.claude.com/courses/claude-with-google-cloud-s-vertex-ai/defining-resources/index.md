@@ -1,5 +1,13 @@
 Lesson 55 of 66 · Claude on Google CloudDefining resources
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining resources
 
 Lesson 555 min

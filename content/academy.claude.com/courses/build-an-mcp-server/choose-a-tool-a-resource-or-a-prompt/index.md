@@ -35,7 +35,7 @@ The [MCP specification(opens in new tab)](https://modelcontextprotocol.io/specif
 - **A person attaches resources.** The person types `@` and picks a resource, and Claude Code adds the resource's contents to the message.
 - **A person sends prompts.** The person types `/` and picks a prompt from the list of commands, and Claude Code adds the saved message to the conversation. A prompt can also have blanks for short values, such as a date.
 
-There's one exception: Claude can also find and read resources itself, because Claude Code has built-in tools for listing and reading them. Attaching a resource is how you make sure Claude has it.
+There's one exception: Claude can also find and read resources itself, because Claude Code has built-in tools for listing and reading them. But when a person attaches a resource, Claude doesn't have to look for it.
 
 
 

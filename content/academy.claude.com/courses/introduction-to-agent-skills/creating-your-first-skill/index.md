@@ -24,7 +24,7 @@ Creating your first skill · 4 min
 SummaryTranscript
 
 This video walks through building a skill from scratch — a personal PR
-description skill that works across all your projects. You'll see exactly
+description skill that works in all your projects on this machine. You'll see exactly
 how to structure the SKILL.md file, test it, and understand how Claude Code
 discovers and matches skills to your requests. The video also covers the
 priority hierarchy that determines which skill wins when names conflict.
@@ -37,13 +37,13 @@ priority hierarchy that determines which skill wins when names conflict.
 - Claude loads **only skill names and descriptions at startup**, then matches incoming requests against those descriptions using semantic matching
 - On a match, a skill with only a name, description, and instructions **loads in full without asking you**. If a skill pre-approves tools or adds hooks, Claude Code may ask for your approval first
 - Priority for name conflicts: **Enterprise → Personal → Project**. Plugin skills are namespaced, so they load alongside a skill with the same name
-- To update a skill, edit its `SKILL.md`. To remove one, delete its directory. Claude Code **picks up the change in the current session**, without a restart. If `~/.claude/skills` is new in this session, run `/reload-skills` after each change
+- To update a skill, edit its `SKILL.md`. To remove one, delete its directory. Claude Code **picks up the change in the current session**, without a restart. If the change doesn't show up, run `/reload-skills`
 
 Let's walk through creating a skill from scratch, then look at how Claude Code actually loads and matches skills behind the scenes.
 
 ## Creating a Skill[](https://academy.claude.com/courses/introduction-to-agent-skills/creating-your-first-skill)
 
-We'll build a personal skill that teaches Claude how to write PR descriptions in a consistent format. Since it's a personal skill, it lives in your home directory and works across all your projects.
+We'll build a personal skill that teaches Claude how to write PR descriptions in a consistent format. Since it's a personal skill, it lives in your home directory and works in all your projects on this machine.
 
 First, create a directory for your skill inside the skills folder. The directory name should match your skill name:
 
@@ -112,7 +112,7 @@ To avoid conflicts, use descriptive names. Instead of just "review," use somethi
 
 ## Updating and Removing Skills[](https://academy.claude.com/courses/introduction-to-agent-skills/creating-your-first-skill)
 
-To update a skill, edit its `SKILL.md` file. To remove one, delete its directory. Claude Code picks up the change in the current session, so you don't need to restart. If you ran `/reload-skills` earlier in this session because `~/.claude/skills` was new, run it again after each change.
+To update a skill, edit its `SKILL.md` file. To remove one, delete its directory. Claude Code picks up the change in the current session, so you don't need to restart. If the change doesn't show up, run `/reload-skills`.
 
 ## Lesson reflection[](https://academy.claude.com/courses/introduction-to-agent-skills/creating-your-first-skill)
 
@@ -130,19 +130,21 @@ Was this helpful?
 
 # Creating your first skill
 
+Correction: The video says you restart Claude Code after a skill changes, that Claude asks before loading a skill, and that plugin skills rank last when names conflict. Claude Code picks up skill changes in the current session, a skill like this one loads without asking, and plugin skills load alongside a skill with the same name. The words in brackets, at 0:52, 1:50, 2:24, 3:00, 3:13, 3:30, and 3:32, correct what the video says.
+
 So let's create a skill. This skill will teach Claude how we would like it to explain code using visual diagrams and analogies. Then we'll look at what happens under the hood when Claude uses it.
 
 First, let's create a directory for your skill. We're going to be making a personal skill so it'll live in many projects. So it will go in your home directory. Take into consideration that we're creating a directory with the skill name inside of the skills directory.
 
 Now create the skill. The name identifies your skill. The description tells Claude when to use it. This is the matching criteria. And then everything after the second dashes is the instructions that Claude follows.
 
-Claude Code loads skills at startup, so restart your session. Then verify it's available. You should see PR description in the list. Now test it. Make some changes on a branch and say, write a PR description for my changes. Claude will then show you that it's using the PR description skill. After that, it'll check your diff and write a description following your template. Same format every single time.
+[Claude Code picks up a new skill in the current session, without a restart. If it doesn't show up, run /reload-skills.] Then verify it's available. You should see PR description in the list. Now test it. Make some changes on a branch and say, write a PR description for my changes. Claude will then show you that it's using the PR description skill. After that, it'll check your diff and write a description following your template. Same format every single time.
 
-When Claude Code starts, it scans four locations for skills. Enterprise paths, your personal Claude skills, the project's Claude skills, and installed plugins. It loads only the name and description of each skill, not the full content. This is important later. When you send a request, Claude compares it to the descriptions of your skills. Explain what this function does matches a skill described as explain code with visual diagrams, because the intent overlaps. It will then ask you to confirm loading up the skill. This confirmation step keeps you aware of what context Claude is using. After you confirm, Claude reads the complete file and follows its instructions.
+When Claude Code starts, it scans four locations for skills. Enterprise paths, your personal Claude skills, the project's Claude skills, and installed plugins. It loads only the name and description of each skill, not the full content. This is important later. When you send a request, Claude compares it to the descriptions of your skills. Explain what this function does matches a skill described as explain code with visual diagrams, because the intent overlaps. [A skill with only a name, description, and instructions loads without asking you. If a skill pre-approves tools or adds hooks, Claude Code may ask for your approval first. Then] Claude reads the complete file and follows its instructions.
 
-Now let's say you clone a Git repository and have an overlapping skill name. Well, which one wins? Here's the priority list. The highest is Enterprise, which lives in the managed settings. Two is the personal, which lives in your root directory configuration like we're doing right now. Three is the project, which is the .claude directory inside of your repository. And the lowest is the plugins, where you store your plugins that you got online. This lets organizations enforce standards while allowing individual customization through differently named skills. If your company has an enterprise code review skill, and you create a personal code review skill, the enterprise version of that takes precedence. To avoid conflicts, use descriptive names. Instead of review, use frontend PR review or security review.
+Now let's say you clone a Git repository and have an overlapping skill name. Well, which one wins? Here's the priority list. The highest is Enterprise, which lives in the managed settings. Two is the personal, which lives in your root directory configuration like we're doing right now. Three is the project, which is the .claude directory inside of your repository. [Plugin skills sit outside this order. They're namespaced as /plugin-name:skill-name, so a plugin skill and another skill with the same name both load. The priority order] lets organizations enforce standards while allowing individual customization through differently named skills. If your company has an enterprise code review skill, and you create a personal code review skill, the enterprise version of that takes precedence. To avoid conflicts, use descriptive names. Instead of review, use frontend PR review or security review.
 
-To update a skill, edit its SKILL.md file. Simple. To remove one, delete its directory. Restart Claude Code after changes for them to take effect.
+To update a skill, edit its SKILL.md file. Simple. To remove one, delete its directory. [Claude Code picks up the change in the current session, without a restart.]
 
-Creating a skill means making a directory with a SKILL.md file containing metadata and instructions. Claude loads skill names and descriptions at startup, matches incoming requests against those descriptions, and asks for confirmation before loading the full content. Priority rules handle name conflicts. Enterprise overrides personal. Personal overrides project. Project overrides plugins. Edit the SKILL.md file to update a skill and restart Claude Code for changes to take effect.
+Creating a skill means making a directory with a SKILL.md file containing metadata and instructions. Claude loads skill names and descriptions at startup, matches incoming requests against those descriptions, and [loads the full content on a match]. Priority rules handle name conflicts. Enterprise overrides personal. Personal overrides project. [Plugin skills load alongside a skill with the same name.] Edit the SKILL.md file to update a skill, [with no restart needed].
 

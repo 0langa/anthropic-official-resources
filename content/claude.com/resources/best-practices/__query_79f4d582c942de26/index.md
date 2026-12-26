@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,39 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Article Jul 24, 2026
+[Webinar On demand
+
+### Claude for Marketing Ops and Analytics
+
+Two members of Anthropic's marketing team, Ian Chan and Annabel Custer, will show the Claude Cowork workflows they run every…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/59a61f82-01ca-438d-aa3c-7974b5edae9e)[Article Aug 4, 2026
+
+### A guide to cost visibility and control in Claude
+
+Learn how to optimize costs on Claude Enterprise with cost controls for IT admins.
+
+Claude Enterprise](https://claude.com/resources/articles/a-guide-to-cost-visibility-and-control-in-claude)[Webinar On demand
+
+### Startup Builds: Getting Started with Loops
+
+Join Mark Nowicki from Anthropic’s Applied AI team for a live session on the four loop patterns in Claude Code, and which one to…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0dc79613-f360-435c-bde3-fa88e32d44ff)[Webinar On demand
+
+### Claude for Investing Teams
+
+Investing runs on documents: CIMs, data rooms, filings, models, memos, LP letters. This session shows investment professionals…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)[Article Jul 24, 2026
 
 ### Claude models explained: choosing the best model for your use case
 
@@ -114,29 +142,6 @@ Claude models are now generally available in Microsoft Foundry. This session foc
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47751468-ae9d-4058-9262-bf18a36cfc6c)[Article Jul 21, 2026
-
-### How Datadog built a “universal machine tool” for Claude Code
-
-Datadog has an agent write specifications for a deterministic kernel to write application code.
-‍
-
-Claude Code](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)[Article Jul 21, 2026
-
-### How Anthropic secures its AI-native software development lifecycle
-
-Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
-
-Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 20, 2026
-
-### Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5
-
-Yusuke Kaji, General Manager of AI for Business at Rakuten, has been testing Claude models since Sep 2024. Here’s why he thinks Claude Fable 5 is a step change for long-running enterprise agents.
-
-Claude Code 2 more: Claude Cowork and Claude PlatformClaude CoworkClaude Platform](https://claude.com/resources/articles/working-at-the-frontier-rakuten)[Article Jul 17, 2026
-
-### Zero risk isn't the job: a CISO's guide to agentic AI
-
-Anthropic's Deputy CISO, Jason Clinton, shares his team's lessons learned adopting agentic AI, and the risk assessment framework they've developed for building and deploying agents securely.](https://claude.com/resources/articles/ciso-guide-to-agentic-ai)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47751468-ae9d-4058-9262-bf18a36cfc6c)
 
 [View more](https://claude.com/resources/best-practices?page=10)[View previous](https://claude.com/resources/best-practices?page=8)

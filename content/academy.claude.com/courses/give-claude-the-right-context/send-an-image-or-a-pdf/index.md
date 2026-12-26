@@ -176,6 +176,8 @@ Claude Platform on AWS and Claude Models on Google Cloud (Anthropic managed) als
 
 Your organization's admin can use the Claude Console to [turn off sending images and PDFs by URL(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/vision). If sending by URL is turned off, send the file as base64 or by file ID.
 
+If your organization has a [zero data retention agreement(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) with Anthropic, that agreement doesn't cover the Files API, because Anthropic stores the files you upload.
+
 Quick check
 
 Your app lets lawyers ask Claude questions about contracts. Each contract is a private 80-page PDF on your server. A lawyer asks many questions about the same contract. How should your app send the contract?

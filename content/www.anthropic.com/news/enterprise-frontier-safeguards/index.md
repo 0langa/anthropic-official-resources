@@ -174,7 +174,7 @@ Matthew Kemelhar
 
 Head of Security
 
-![Rogo logo](https://assets.claude.com/ba8796f04e9670ab7e564e4cade9014e816419b9.svg)
+![Rogo logo](https://assets.claude.com/66a80d1b3afbd910e5065510a5acc304645ac015.svg)
 
 > “Rogo’s customers expect access to the best intelligence available, but never at the expense of security and guardrails around their data. Enterprise Frontier Safeguards will bring the most capable models to financial institutions while meeting the institutional-grade data requirements they demand. That combination of frontier intelligence and enterprise-grade controls is critical to deploying AI across financial services.”
 

@@ -134,7 +134,7 @@ Below are some additional miscellaneous tips for multi-agent systems.
 
 ### Contributors
 
-Written by Jeremy Hadfield, Barry Zhang, Kenneth Lien, Florian Scholz, Jeremy Fox, and Daniel Ford.
+Written by Jeremy Hadfield, Barry Zhang, Kenneth, Florian Scholz, Jeremy Fox, and Daniel Ford.
 
 ### Acknowledgments
 

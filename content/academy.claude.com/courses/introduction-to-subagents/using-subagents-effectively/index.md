@@ -54,11 +54,11 @@ A reviewer subagent sees the changes in a separate context. It runs `git diff`, 
 
 ## Custom System Prompts[](https://academy.claude.com/courses/introduction-to-subagents/using-subagents-effectively)
 
-Claude Code's default system prompt emphasizes concise, code-focused responses. That works great for coding, but not for everything.
+Claude Code's default system prompt is written for software engineering tasks. That works great for coding, but not for everything.
 
 Here are two cases where a custom system prompt makes the subagent genuinely better than the main thread:
 
-- **Copywriting subagent** -- Give it instructions about tone, audience, and style. Claude Code's default prompt tends toward concise technical writing, which really isn't what you want for a landing page or email campaign. A copywriting subagent can have completely different instructions about voice and structure.
+- **Copywriting subagent** -- Give it instructions about tone, audience, and style. Claude Code's default prompt doesn't know your brand's voice, which a landing page or email campaign needs. A copywriting subagent can have completely different instructions about voice and structure.
 - **Styling subagent** -- Tell it in its system prompt to read your design system files first, so it knows your color variables, spacing conventions, and component patterns before it starts writing any CSS.
 
 ## When Subagents Hurt[](https://academy.claude.com/courses/introduction-to-subagents/using-subagents-effectively)
@@ -102,6 +102,8 @@ Was this helpful?
 
 # Using subagents effectively
 
+Correction: The video says files that a subagent @mentions load into its context automatically. They don't. It says the default system prompt asks for concise replies, which isn't always so. It also mentions the /agents wizard, which was removed in Claude Code v2.1.198. The words in brackets, at 2:00, 2:19, 2:34, 2:43, and 4:13, correct what the video says.
+
 You know how to create subagents and design them well. Now, let's cover when they actually help and when they get in the way.
 
 Simply put, the difference comes down to whether the intermediate work matters to your main thread. When exploration is separate from execution, subagents shine. When each step depends on what the previous step discovered, well, information gets lost in the handoff process.
@@ -110,9 +112,9 @@ Subagents excel at research tasks where you just need an answer, not the journey
 
 Code reviews work more effectively when the code is presented as being authored by someone else. If you build a feature over many turns with your main thread, asking the main thread to then review it often doesn't give the best feedback. Claude was involved in creating it, so it has trouble seeing it with fresh eyes. A reviewer subagent sees the changes in a separate context. It runs git diff, reads the modified files, and applies its specialized review criteria without the history of how the code was written. And this separation also lets you encode project-specific review standards in the subagent system prompt, ensuring consistent review criteria across the team.
 
-Claude Code's default system prompt emphasizes concise, code-focused responses. And this works great for coding, but not for everything. So run a copywriting subagent with instructions about tone, audience, and style. This will produce better marketing text than the main thread would. Claude Code's default prompt tends towards concise, technical writing, which really isn't what you want for a landing page or email campaign, unless you want to put your customers to sleep. A copywriting subagent can have completely different instructions about voice and structure.
+Claude Code's default system prompt [is written for software engineering tasks]. And this works great for coding, but not for everything. So run a copywriting subagent with instructions about tone, audience, and style. This will produce better marketing text than the main thread would. Claude Code's default prompt [is built for coding], which really isn't what you want for a landing page or email campaign, unless you want to put your customers to sleep. A copywriting subagent can have completely different instructions about voice and structure.
 
-A styling subagent that @mentions your design system files will apply consistent CSS patterns. When the subagent runs, those files load into the context automatically, so it knows your color variables, spacing conventions, and component patterns before it even starts writing any CSS.
+A styling subagent that [reads] your design system files will apply consistent CSS patterns. [Tell it in its system prompt to read those files first], so it knows your color variables, spacing conventions, and component patterns before it even starts writing any CSS.
 
 Subagents that claim expertise rarely help. Prompts like "you are a Python expert" or "you are a Kubernetes specialist" add no value because Claude already has that knowledge. The overhead of launching a subagent, losing visibility into its work, and compressing its findings into a summary only makes sense when the subagent does something that the main thread can't—like applying a custom system prompt or keeping exploratory work isolated.
 
@@ -120,7 +122,7 @@ Sequential subagent pipelines create problems. Consider a three-agent flow: one 
 
 Test-runner subagents tend to hide information you need. When tests fail, you want the full output to diagnose issues. A subagent that returns "tests failed" forces you to create additional debug scripts to get details that would have been visible in direct output. Testing has shown that the test-runner pattern performed worst among all configurations.
 
-Across the series, we covered how subagents work as isolated threads that return summaries, how to create them with the /agents command, and how to design them with structured outputs and specific descriptions. Use them for research, reviews, and tasks needing custom system prompts. But avoid them for expert claims, multi-step pipelines, and test runners.
+Across the series, we covered how subagents work as isolated threads that return summaries, how to create them [by asking Claude to write the file], and how to design them with structured outputs and specific descriptions. Use them for research, reviews, and tasks needing custom system prompts. But avoid them for expert claims, multi-step pipelines, and test runners.
 
 The key question: does the intermediate work matter? If not, then delegate it.
 

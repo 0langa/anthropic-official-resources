@@ -1,14 +1,12 @@
-Multiple dates
+On demand
 
 # Claude Code: Advanced
-
-**Multiple sessions available. Choose your preferred date and time on the form.**
 
 You already use Claude Code every day. This is the session that turns you into the person your team asks how you did that. In 90 hands-on minutes with Anthropic's Claude Code specialists, we go deep on the two things that separate casual users from power users: engineering the context Claude works with, and multiplying yourself through agent orchestration — subagents, parallel sessions, and agents that finish long-running work while you're in a meeting. You'll work in a real codebase the whole time and leave with configurations you can commit to your repos that same afternoon.
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

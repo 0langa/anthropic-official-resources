@@ -1,5 +1,13 @@
 Lesson 61 of 66 · Claude on Google CloudParallelization workflows
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Parallelization workflows
 
 Lesson 613 min

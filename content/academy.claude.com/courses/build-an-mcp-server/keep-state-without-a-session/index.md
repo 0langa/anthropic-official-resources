@@ -111,7 +111,11 @@ When you host a real MCP server that uses handles, follow three rules:
 
 The setting prevents that error by turning off MCP sessions. As a result, apps on an older version of MCP lose a few features, such as canceling a running tool.
 
-If a tool's own code [pauses to ask the person a question(opens in new tab)](https://py.sdk.modelcontextprotocol.io/handlers/elicitation/), don't add `stateless_http=True`. The setting would make that tool fail in apps on an older version of MCP. Follow the MCP Python SDK's [deployment guide(opens in new tab)](https://py.sdk.modelcontextprotocol.io/run/deploy/) instead.
+If your code [pauses a tool to ask the person a question(opens in new tab)](https://py.sdk.modelcontextprotocol.io/handlers/elicitation/), you need a different setup:
+
+- Don't add `stateless_http=True`. The setting would make that tool fail in apps on an older version of MCP. Instead, set up [sticky sessions(opens in new tab)](https://py.sdk.modelcontextprotocol.io/run/deploy/) where you host your MCP server, so every request in an MCP session goes to the same copy.
+- Ask with a [resolver(opens in new tab)](https://py.sdk.modelcontextprotocol.io/handlers/elicitation/), which is a function you write that returns the question. Even if you run only one copy, don't use the SDK's `ctx.elicit()` method, which fails in Claude Code and other apps on the current version of MCP.
+- Give every copy of your MCP server [the same secret key(opens in new tab)](https://py.sdk.modelcontextprotocol.io/run/deploy/), using the SDK's `request_state_security` setting. Otherwise, the tool fails when one copy asks the question and a different copy gets the answer.
 
 Quick check
 

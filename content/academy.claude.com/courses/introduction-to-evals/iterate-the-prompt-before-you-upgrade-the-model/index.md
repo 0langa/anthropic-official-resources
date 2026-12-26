@@ -18,7 +18,7 @@ lifts the cheapest of three Claude models Meridian tested from 84% to 100%.
 
 [Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=4czF_ac02ic)
 
-*The demo in this video was recorded in August 2026. It ran on Claude Haiku 4.5, Claude Sonnet 5, and Claude Opus 5, and the scores and costs on this page come from that demo. Results will differ on newer models. The newest Haiku, Sonnet, and Opus models are Claude Haiku 5.5, Claude Sonnet 5.5, and Claude Opus 5.5. Each lesson's demo is a separate eval run, so its scores and costs won't match those in other lessons.*
+*The demo in this video was recorded in August 2026. It ran on Claude Haiku 4.5, Claude Sonnet 5, and Claude Opus 5, and the scores and costs on this page come from that demo. Results will differ on newer models. The [Models overview(opens in new tab)](https://platform.claude.com/docs/en/models/overview) compares the current lineup. Each lesson's demo is a separate eval run, so its scores and costs won't match those in other lessons.*
 
 **A low eval score says a model got too many cases wrong, but not whether the model or your prompt is to blame.**
 

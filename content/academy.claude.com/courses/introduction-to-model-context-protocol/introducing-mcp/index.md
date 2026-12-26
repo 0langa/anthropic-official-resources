@@ -1,5 +1,13 @@
 Lesson 1 of 10 · Introduction to Model Context ProtocolIntroducing MCP
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Introducing MCP
 
 Lesson 12 min

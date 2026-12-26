@@ -8,7 +8,7 @@ Free course14 lessons · 2.5 hr
 
 [Start course](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fdeploying-claude-enterprise-with-confidence)
 
-[![](https://academy.claude.com/assets/v1/hero-cw738i5s.png)Lesson 1 · Five decisions and the frame8 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)
+[![](https://academy.claude.com/assets/v1/hero-l4r5gx5g.png)Lesson 1 · Five decisions and the frame8 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)
 
 ## What you’ll be able to do
 
@@ -22,31 +22,31 @@ Go in order, or jump to the one you need.
 
 ### The plan
 
-[![](https://academy.claude.com/assets/v1/five-decisions-and-the-frame-m63y3477.png)Five decisions and the frameLesson 1 · Read · 8 minStart](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)[![](https://academy.claude.com/assets/v1/owners-and-intake-lpcera5g.png)Owners and intakeLesson 2 · Read · 6 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/owners-and-intake)[![](https://academy.claude.com/assets/v1/prerequisites-gjleplyi.png)PrerequisitesLesson 3 · Read · 10 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/prerequisites)
+[![](https://academy.claude.com/assets/v1/five-decisions-and-the-frame-gy4uudox.png)Five decisions and the frameLesson 1 · Read · 8 minStart](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame)[![](https://academy.claude.com/assets/v1/owners-and-intake-gvr4b4v2.png)Owners and intakeLesson 2 · Read · 6 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/owners-and-intake)[![](https://academy.claude.com/assets/v1/prerequisites-mynylrjk.png)PrerequisitesLesson 3 · Read · 10 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/prerequisites)
 
 ### Structure & Identity
 
-[![](https://academy.claude.com/assets/v1/one-organization-or-many-lq5f15j4.png)One organization or manyLesson 4 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/one-organization-or-many)[![](https://academy.claude.com/assets/v1/your-groups-he804uj4.png)Your groupsLesson 5 · Read · 9 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/your-groups)
+[![](https://academy.claude.com/assets/v1/one-organization-or-many-bfssesjs.png)One organization or manyLesson 4 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/one-organization-or-many)[![](https://academy.claude.com/assets/v1/your-groups-o6vwo61z.png)Your groupsLesson 5 · Read · 9 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/your-groups)
 
 ### Access
 
-[![](https://academy.claude.com/assets/v1/surfaces-each-group-gets-mcs2nxax.png)Surfaces each group getsLesson 6 · Read · 12 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/surfaces-each-group-gets)[![](https://academy.claude.com/assets/v1/connectors-m707eaz0.png)ConnectorsLesson 7 · Read · 10 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/connectors)
+[![](https://academy.claude.com/assets/v1/surfaces-each-group-gets-nkoxwf8g.png)Surfaces each group getsLesson 6 · Read · 12 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/surfaces-each-group-gets)[![](https://academy.claude.com/assets/v1/mcp-aip0wjsg.png)ConnectorsLesson 7 · Read · 10 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/connectors)
 
 ### Governance
 
-[![](https://academy.claude.com/assets/v1/governing-customizations-etmjspyd.png)Governing customizationsLesson 8 · Read · 11 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/governing-customizations)
+[![](https://academy.claude.com/assets/v1/governing-customizations-n3n6yozb.png)Governing customizationsLesson 8 · Read · 11 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/governing-customizations)
 
 ### Spend
 
-[![](https://academy.claude.com/assets/v1/spend-caps-mg0tlkyv.png)Spend capsLesson 9 · Read · 9 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/spend-caps)[![](https://academy.claude.com/assets/v1/managing-spend-fj3t0s4r.png)Managing spendLesson 10 · Read · 11 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/managing-spend)
+[![](https://academy.claude.com/assets/v1/spend-caps-lc8sdrj2.png)Spend capsLesson 9 · Read · 9 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/spend-caps)[![](https://academy.claude.com/assets/v1/managing-spend-kc3ws9fg.png)Managing spendLesson 10 · Read · 11 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/managing-spend)
 
 ### Visibility
 
-[![](https://academy.claude.com/assets/v1/visibility-what-you-can-measure-cy19k9r4.png)Visibility: what you can measureLesson 11 · Read · 11 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/visibility-what-you-can-measure)[![](https://academy.claude.com/assets/v1/adoption-signals-mfpfteze.png)Adoption signalsLesson 12 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/adoption-signals)
+[![](https://academy.claude.com/assets/v1/push-visualization-xd2y6tzv.png)Visibility: what you can measureLesson 11 · Read · 11 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/visibility-what-you-can-measure)[![](https://academy.claude.com/assets/v1/adoption-signals-ijonkb7d.png)Adoption signalsLesson 12 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/adoption-signals)
 
 ### Your rollout
 
-[![](https://academy.claude.com/assets/v1/how-the-decisions-connect-i6iulvzi.png)How the decisions connectLesson 13 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/how-the-decisions-connect)[![](https://academy.claude.com/assets/v1/when-a-new-product-arrives-ou3qz37t.png)When a new product arrivesLesson 14 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/when-a-new-product-arrives)[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 10 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/certificate-quiz)
+[![](https://academy.claude.com/assets/v1/putting-it-all-together-j2nts6b5.png)How the decisions connectLesson 13 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/how-the-decisions-connect)[![](https://academy.claude.com/assets/v1/when-a-new-product-arrives-m04n3qls.png)When a new product arrivesLesson 14 · Read · 7 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/when-a-new-product-arrives)[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 10 min](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/certificate-quiz)
 
 ## About this course
 

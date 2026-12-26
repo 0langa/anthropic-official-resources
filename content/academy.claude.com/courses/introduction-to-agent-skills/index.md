@@ -8,7 +8,7 @@ Free course6 lessons · 1 hrNo completion badge
 
 [Start course](https://academy.claude.com/courses/introduction-to-agent-skills/what-are-skills)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fintroduction-to-agent-skills)
 
-[![](https://academy.claude.com/assets/v1/hero-nngx1rc0.png)Lesson 1 · What are skills?9 min](https://academy.claude.com/courses/introduction-to-agent-skills/what-are-skills)
+[![](https://academy.claude.com/assets/v1/hero-ok2y5i3r.png)Lesson 1 · What are skills?9 min](https://academy.claude.com/courses/introduction-to-agent-skills/what-are-skills)
 
 ## What you’ll be able to do
 
@@ -20,7 +20,7 @@ LessonsLessonsAbout this courseAbout this course
 
 Go in order, or jump to the one you need.
 
-[![](https://academy.claude.com/assets/v1/what-are-skills-hoshjedd.png)What are skills?Lesson 1 · Read and watch · 9 minStart](https://academy.claude.com/courses/introduction-to-agent-skills/what-are-skills)[![](https://academy.claude.com/assets/v1/creating-your-first-skill-cx65p0yg.png)Creating your first skillLesson 2 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-agent-skills/creating-your-first-skill)[![](https://academy.claude.com/assets/v1/configuration-and-multi-file-skills-l4e3670a.png)Configuration and multi-file skillsLesson 3 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)[![](https://academy.claude.com/assets/v1/skills-vs-other-claude-code-features-eunxb432.png)Skills vs. other Claude Code featuresLesson 4 · Read and watch · 6 min](https://academy.claude.com/courses/introduction-to-agent-skills/skills-vs-other-claude-code-features)[![](https://academy.claude.com/assets/v1/sharing-skills-cb141xpb.png)Sharing skillsLesson 5 · Read and watch · 13 min](https://academy.claude.com/courses/introduction-to-agent-skills/sharing-skills)[![](https://academy.claude.com/assets/v1/troubleshooting-skills-idger929.png)Troubleshooting skillsLesson 6 · Read and watch · 8 min](https://academy.claude.com/courses/introduction-to-agent-skills/troubleshooting-skills)
+[![](https://academy.claude.com/assets/v1/t10-fymsvjki.png)What are skills?Lesson 1 · Read and watch · 9 minStart](https://academy.claude.com/courses/introduction-to-agent-skills/what-are-skills)[![](https://academy.claude.com/assets/v1/creating-your-first-skill-kl4c0avu.png)Creating your first skillLesson 2 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-agent-skills/creating-your-first-skill)[![](https://academy.claude.com/assets/v1/try-it-out-q7hdjm9twcbt-kbnwcc8l.png)Configuration and multi-file skillsLesson 3 · Read · 7 min](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)[![](https://academy.claude.com/assets/v1/skills-vs-other-claude-code-features-cujmq5h6.png)Skills vs. other Claude Code featuresLesson 4 · Read and watch · 6 min](https://academy.claude.com/courses/introduction-to-agent-skills/skills-vs-other-claude-code-features)[![](https://academy.claude.com/assets/v1/sharing-skills-f5kofkt6.png)Sharing skillsLesson 5 · Read and watch · 13 min](https://academy.claude.com/courses/introduction-to-agent-skills/sharing-skills)[![](https://academy.claude.com/assets/v1/troubleshooting-skills-eb960g2d.png)Troubleshooting skillsLesson 6 · Read and watch · 8 min](https://academy.claude.com/courses/introduction-to-agent-skills/troubleshooting-skills)
 
 ## About this course
 

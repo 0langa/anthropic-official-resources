@@ -44,7 +44,7 @@ Retention is how long conversation content is kept before deletion. Left at the 
 Activity feed events and session transcripts reached through the Compliance API follow their own retention model:
 
 - Activity feed: six years regardless of the window you set.
-- Remote session transcripts (Cowork sessions started on claude.ai on the web or mobile, which run in the cloud in Anthropic-managed environments, and each run of a Cowork scheduled task in the cloud): no default retention period. A session Claude starts from a chat is deleted with that chat, including when the window you set deletes it.
+- Remote session transcripts (Cowork sessions started on claude.ai on the web or mobile, which run in the cloud in Anthropic-managed environments, and each run of a Cowork scheduled task in the cloud): no default retention period. A session Claude starts from a chat is deleted with that chat, including when the window you set deletes it. That window also deletes [many scheduled task runs(opens in new tab)](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization), so export any transcripts you need to keep.
 - Local session transcripts from Cowork and Claude Code: your custom window when you set a finite one, or six years when you don’t; in organizations with HIPAA readiness enabled, 30 days from capture, even if your custom window is longer.
 
 Chat, file, and project content follows the window you set, so a short window limits what members keep and what the Compliance API can return.
@@ -145,14 +145,14 @@ This is one of the two decisions that usually escalates, so the companion sectio
 
   The editable Word version of the rollout plan you fill in lesson by lesson.
 
-  [Download](https://academy.claude.com/assets/v1/work-along-companion-bk4suxux.docx)
+  [Download](https://academy.claude.com/assets/v1/work-along-companion-l928pjew.docx)
 - 
 
   ### Work-along companion (PDF)
 
   The same rollout plan as a fillable PDF.
 
-  [Download](https://academy.claude.com/assets/v1/work-along-companion-c5lkvz0n.pdf)
+  [Download](https://academy.claude.com/assets/v1/work-along-companion-cmpk7hqr.pdf)
 
 ## What’s next[](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/visibility-what-you-can-measure)
 

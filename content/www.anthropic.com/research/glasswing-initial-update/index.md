@@ -20,9 +20,9 @@ Related articles
 
 - Frontier Red Team
 
-  Oct 22, 2026
+  Dec 22, 2026
 
-  [LLMs are making formal software verification feasible at a much larger scale](https://www.anthropic.com/research/formal-verification)
+  [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
 
 [View more](https://www.anthropic.com/search?topic=cybersecurity)
 

@@ -1,5 +1,13 @@
 Lesson 65 of 66 · Claude on Google CloudEnvironment inspection
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Environment inspection
 
 Lesson 652 min

@@ -10,6 +10,22 @@ Build MCP servers and clients from scratch with the Python SDK, covering the thr
 
 10 lessons · 1 quizIntroduction to Model Context Protocol
 
+
+
+## This course is retiring soon.
+
+If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+### What replaces it
+
+- [Build an MCP server
+
+  See how to connect Claude to an API with tools, resources, and prompts, then host the server so other people can use it.
+
+  ·13 lessons·1 quiz·2.5 hr
+
+  Start here](https://academy.claude.com/courses/build-an-mcp-server)
+
 What you’ll learnBy the end of this course, you’ll be able to
 
 - Understand MCP architecture and how it shifts tool definition and execution burden from your server to specialized MCP servers

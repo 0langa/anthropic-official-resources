@@ -82,7 +82,7 @@ To share a skill:
 
 4. Choose who to share with:
 
-  - **Specific people:** Enter names or emails to share directly. Sharing creates a link that opens the item for anyone it's shared with. The skill appears in each recipient's skills list, grayed out until they enable it, and shows your name as the owner.
+  - **Specific people:** Enter names or emails to share directly. Sharing creates a link that opens the item for anyone it's shared with. The skill appears in each recipient's skills list and shows your name as the owner. It's grayed out until they enable it, unless it arrives already turned on (Enterprise plans only).
 
   - **A group (Enterprise plans only):** Share with a group your organization has already set up. The skill appears in every group member's skills list, grayed out until they enable it. Requires the **Share with groups** toggle.
 
@@ -118,7 +118,7 @@ On Team and Enterprise plans, **[your skills list](https://claude.ai/customize/s
 
 - **Personal skills:** Skills you've created or uploaded yourself.
 
-- **Shared with you:** Skills colleagues have shared with you directly. These stay off until you turn them on.
+- **Shared with you:** Skills colleagues have shared with you. These stay off until you turn them on, but on Enterprise plans, some arrive already turned on.
 
 - **Organization skills:** Skills published to your organization and skills your owner has provisioned. You install these from the directory rather than enabling them from the list.
 
@@ -129,6 +129,8 @@ On Team and Enterprise plans, **[your skills list](https://claude.ai/customize/s
 2. Toggle it on.
 
 You can toggle the skill off again at any time, or delete it from your list entirely if you don't want it.
+
+On Enterprise plans, a skill that a colleague shares directly with you can arrive already turned on if it passes our automated checks. You'll see a notice, where you can click "Turn off" or "View." If the skill changes later, it may turn off until you review it and turn it back on.
 
 ### Install a skill from your organization's directory
 
@@ -214,7 +216,7 @@ To remove a custom skill you've uploaded:
 
 4. To delete the custom skill entirely, click the "..." button next to the toggle, then select "Delete":
 
-  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1797858900&amp;signature=e44f15655789279e0f5a18474f4811a9c9c35cd6e765a8cd8434d89e1646a16c&amp;req=diEnE8p3nINYWvMW1HO4zSOgDiwgx%2B6kH%2BdCnFXB0uj1XwiE8pDS5uTPAQXB%0ADA2N%0A)
+  ![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2105391273/8359cbf8be20dce0f1cd3fd40e6f/CleanShot-2B2026-02-25-2Bat-2B15_50_16.png?expires=1798286400&amp;signature=c7bf53d85a7d3d851a69dcb2b9339581f04c6773630cfec68b7f858d4bb8ca03&amp;req=diEnE8p3nINYWvMW1HO4zSOgDiMqyuCpH%2BdCnFXB0ug5Onxmf%2BI8L9obgSF0%0AoFp6%0A)
 
 5. Click "Delete" in the confirmation prompt.
 

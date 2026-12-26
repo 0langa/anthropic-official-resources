@@ -141,7 +141,7 @@ Tell Claude which details to save, such as each venue requirement  Edit compacti
 - Details saved in memory survive a compaction, because memory is outside the conversation.
 - The memory tool does no work by itself, so your code saves and reads every note.
 - Check every path in every memory command, because a path can lead out of the memory folder to your other files.
-- You don't need to resend notes after a compaction, because the API tells Claude to view the memory folder first.
+- Claude knows to look for its notes after a compaction, because the API tells Claude to view the memory folder first.
 - Memory can bring back only what was saved, so tell Claude which details to save.
 
 Was this helpful?

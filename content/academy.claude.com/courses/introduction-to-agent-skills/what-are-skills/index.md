@@ -36,7 +36,7 @@ compare to other Claude Code customization options.
 
 - **Skills are folders of instructions** that Claude Code can discover and use to handle tasks more accurately. Each skill lives in a `SKILL.md` file with a name and description in its frontmatter
 - **Claude uses the description to match skills to requests.** When you ask Claude to do something, it compares your request against available skill descriptions and activates the ones that match
-- **Personal skills** go in `~/.claude/skills` and follow you across all projects. **Project skills** go in `.claude/skills` inside a repository and are shared with anyone who clones it
+- **Personal skills** go in `~/.claude/skills` and work in all your projects on this machine. **Project skills** go in `.claude/skills` inside a repository and are shared with anyone who clones it
 - **Skills load on demand**: unlike CLAUDE.md (which loads into every conversation), skills activate automatically when Claude recognizes the situation
 - If you find yourself **explaining the same thing to Claude repeatedly**, that's a skill waiting to be written
 
@@ -69,7 +69,7 @@ Below the frontmatter, you write the actual instructions — your review checkli
 
 You can store skills in different places depending on who needs them:
 
-- **Personal skills** go in `~/.claude/skills` (your home directory). These follow you across all your projects — your commit message style, your documentation format, how you like code explained.
+- **Personal skills** go in `~/.claude/skills` (your home directory). These work in all your projects on this machine — your commit message style, your documentation format, how you like code explained. Cowork and cloud sessions don't read this folder. To use a skill there, [enable it for your claude.ai account(opens in new tab)](https://code.claude.com/docs/en/skills). For cloud sessions, you can commit it as a project skill instead.
 - **Project skills** go in `.claude/skills` inside the root directory of your repository. Anyone who clones the repo gets these skills automatically. This is where team standards live, like your company's brand guidelines, preferred fonts, and colors for web design.
 
 On Windows, personal skills live in `C:/Users/<your-user>/.claude/skills`.

@@ -1,5 +1,13 @@
 Lesson 57 of 66 · Claude on Google CloudDefining prompts
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining prompts
 
 Lesson 579 min

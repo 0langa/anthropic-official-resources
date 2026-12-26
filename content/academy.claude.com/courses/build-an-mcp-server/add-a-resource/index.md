@@ -70,6 +70,8 @@ To find out who's asking, call `get_access_token()` and read the `subject` field
 
 If your MCP server runs on your computer, Claude Code launches it with each session, so after you add the function, start a new Claude Code session. If your MCP server runs elsewhere, deploy the new code. Then type `@`, and the MCP server's resources show up next to your files. Pick one, and Claude Code attaches it to your message.
 
+If your function fails, for example because an API is down, Claude Code sends your message without the resource and doesn't show an error. So after you send the message, check your terminal for a line that starts with `Read MCP resource`. That line means Claude has the resource.
+
 Quick check
 
 The planners update the spring workshop agenda in the booking system, moving the design talk from 10:30 to 11:00. Then someone in Claude Code attaches the agenda. What time does Claude see for the design talk?

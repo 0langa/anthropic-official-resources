@@ -1,5 +1,13 @@
 Lesson 2 of 66 · Claude on Google CloudVertex AI Setup
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Vertex AI Setup
 
 Lesson 26 min

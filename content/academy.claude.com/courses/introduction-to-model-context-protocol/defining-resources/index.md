@@ -1,5 +1,13 @@
 Lesson 6 of 10 · Introduction to Model Context ProtocolDefining resources
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining resources
 
 Lesson 68 min

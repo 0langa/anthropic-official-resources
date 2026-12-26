@@ -102,8 +102,7 @@ json
       "people": {"type": "integer", "default": 1}
     },
     "required": ["day", "hour"]
-  },
-  "annotations": {"readOnlyHint": true}
+  }
 }
 ```
 
@@ -151,7 +150,7 @@ To guard against problems like this, any tool that changes data needs three thin
 
 1. **An error message that tells Claude not to retry.** When the API doesn't reply, `book_room` can't tell whether the booking went through. So the error message from `book_room` says the booking may or may not have gone through. The error message also asks Claude not to try again and to have the person check.
 2. **A real error.** Raising `ToolError` marks the result as failed. A message returned as a plain string would come back as a successful result.
-3. **Annotations that say it changes data.** `read_only_hint=False` tells Claude the tool changes data, so Claude may ask the person to confirm each booking. `destructive_hint=False` says the tool only adds new data. A tool that edits or deletes existing data would get `destructive_hint=True`.
+3. **Annotations that say it changes data.** Annotations are hints for the Claude app or any other app that connects to your MCP server. `read_only_hint=False` tells the app that the tool changes data, so the app may ask the person to confirm each booking. `destructive_hint=False` says the tool only adds new data. A tool that edits or deletes existing data would get `destructive_hint=True`.
 
 Here is how `book_room` does all three, with the call to the API left out:
 
@@ -187,7 +186,9 @@ A status code of 500 or higher means the API failed, possibly after saving the b
 
 
 
-**Annotations help Claude decide when to ask the person using Claude to confirm, and the server's own checks keep each tool safe to use.** Claude reads annotations as hints about what a tool does, and nothing makes a tool match its hints. So every tool still needs the protections in the next section.
+**Annotations help an app decide when to ask the person using Claude to confirm, and the server's own checks keep each tool safe to use.** The app reads annotations as hints about what a tool does, and nothing makes a tool match its hints. And depending on the person's settings, the app might not ask the person to confirm, even when a tool changes data. So every tool still needs the protections in the next section.
+
+You can make Claude Code [ask the person to confirm every call to a specific tool(opens in new tab)](https://code.claude.com/docs/en/mcp), such as `book_room`. For that tool, add `meta={"anthropic/requiresUserInteraction": True}` as an argument to `@mcp.tool()`.
 
 Quick check
 
@@ -214,7 +215,7 @@ If the API needs a key, keep the key in an environment variable that the server 
 - Return only the fields Claude needs, because everything a tool returns goes into Claude's context.
 - On a stdio server, log with `logging` instead of `print()` because only MCP messages can go to standard output.
 - When a tool that changes data can't tell whether the change went through, say so in the error message and ask Claude not to retry.
-- Give every tool annotations that say whether it changes data, so Claude can decide when to ask the person using Claude to confirm.
+- Give every tool annotations that say whether it changes data, so an app that connects to your MCP server can decide when to ask the person using Claude to confirm.
 - Before real users connect, make the server validate inputs, control access, rate limit tool calls and sanitize outputs.
 
 Was this helpful?

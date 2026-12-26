@@ -1,5 +1,13 @@
 Lesson 13 of 66 · Claude on Google CloudRunning the eval
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Running the eval
 
 Lesson 1315 min

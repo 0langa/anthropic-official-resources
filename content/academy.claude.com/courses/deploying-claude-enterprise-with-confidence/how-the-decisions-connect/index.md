@@ -109,14 +109,14 @@ Three more steps turn your companion into the rollout plan you bring to your sta
 
   The editable Word version of the rollout plan you fill in lesson by lesson.
 
-  [Download](https://academy.claude.com/assets/v1/work-along-companion-bk4suxux.docx)
+  [Download](https://academy.claude.com/assets/v1/work-along-companion-l928pjew.docx)
 - 
 
   ### Work-along companion (PDF)
 
   The same rollout plan as a fillable PDF.
 
-  [Download](https://academy.claude.com/assets/v1/work-along-companion-c5lkvz0n.pdf)
+  [Download](https://academy.claude.com/assets/v1/work-along-companion-cmpk7hqr.pdf)
 
 ## What’s next[](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence/how-the-decisions-connect)
 

@@ -1,5 +1,13 @@
 Lesson 35 of 66 · Claude on Google CloudText chunking strategies
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Text chunking strategies
 
 Lesson 3510 min

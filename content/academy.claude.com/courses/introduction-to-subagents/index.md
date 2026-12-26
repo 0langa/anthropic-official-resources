@@ -4,11 +4,11 @@
 
 Delegate tasks to subagents in Claude Code, so your main conversation stays focused.
 
-Free course4 lessons · 45 minNo completion badge
+Free course4 lessons · 30 minNo completion badge
 
 [Start course](https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fintroduction-to-subagents)
 
-[![](https://academy.claude.com/assets/v1/hero-pmaxjjyj.png)Lesson 1 · What are subagents?5 min](https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents)
+[![](https://academy.claude.com/assets/v1/hero-krruzth5.png)Lesson 1 · What are subagents?5 min](https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents)
 
 ## What you’ll be able to do
 
@@ -20,7 +20,7 @@ LessonsLessonsAbout this courseAbout this course
 
 Go in order, or jump to the one you need.
 
-[![](https://academy.claude.com/assets/v1/t9-hl54adgr.png)What are subagents?Lesson 1 · Read and watch · 5 minStart](https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents)[![](https://academy.claude.com/assets/v1/creating-a-subagent-ev7v11go.png)Creating a subagentLesson 2 · Read and watch · 12 min](https://academy.claude.com/courses/introduction-to-subagents/creating-a-subagent)[![](https://academy.claude.com/assets/v1/designing-effective-subagents-f0028e9e.png)Designing effective subagentsLesson 3 · Read and watch · 12 min](https://academy.claude.com/courses/introduction-to-subagents/designing-effective-subagents)[![](https://academy.claude.com/assets/v1/using-subagents-effectively-il95axft.png)Using subagents effectivelyLesson 4 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-subagents/using-subagents-effectively)
+[![](https://academy.claude.com/assets/v1/t9-b2jagtvj.png)What are subagents?Lesson 1 · Read and watch · 5 minStart](https://academy.claude.com/courses/introduction-to-subagents/what-are-subagents)[![](https://academy.claude.com/assets/v1/creating-a-subagent-kq4iri28.png)Creating a subagentLesson 2 · Read · 8 min](https://academy.claude.com/courses/introduction-to-subagents/creating-a-subagent)[![](https://academy.claude.com/assets/v1/designing-effective-subagents-b0o0xhl8.png)Designing effective subagentsLesson 3 · Read and watch · 12 min](https://academy.claude.com/courses/introduction-to-subagents/designing-effective-subagents)[![](https://academy.claude.com/assets/v1/using-subagents-effectively-c2fqerph.png)Using subagents effectivelyLesson 4 · Read and watch · 11 min](https://academy.claude.com/courses/introduction-to-subagents/using-subagents-effectively)
 
 ## About this course
 

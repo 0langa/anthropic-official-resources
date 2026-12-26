@@ -74,7 +74,7 @@ If Claude uses the wrong skill or seems confused between skills, your descriptio
 
 ## Skill Priority Conflicts[](https://academy.claude.com/courses/introduction-to-agent-skills/troubleshooting-skills)
 
-If your personal skill is being ignored, an enterprise or higher-priority skill might have the same name.
+If your personal skill is being ignored, an enterprise or higher-priority skill might have the same name. The image below ranks plugins last, but plugin skills are namespaced, so they load alongside a skill with the same name.
 
 ![The skill priority hierarchy — Enterprise highlighted above Personal, Project, and Plugins — alongside the managed-settings.json file name](https://academy.claude.com/assets/media/75bd17ace918ad6549313137a838e24a2767a349914def59ee6edf0be1bf5972.png)
 
@@ -99,8 +99,8 @@ The skill loads but fails during execution. A few common causes:
 
 ## Quick Troubleshooting Checklist[](https://academy.claude.com/courses/introduction-to-agent-skills/troubleshooting-skills)
 
-- **Not triggering?** Improve your description and add trigger phrases.
-- **Not loading?** Check your path, file name, and YAML syntax.
+- **Not triggering?** Check your YAML syntax, then improve your description and add trigger phrases.
+- **Not loading?** Check your path and file name.
 - **Wrong skill used?** Make descriptions more distinct from each other.
 - **Being shadowed?** Check the priority hierarchy and rename if needed.
 - **Plugin skills missing?** Check `/plugin` for errors, then run `/reload-plugins`.
@@ -122,17 +122,19 @@ Was this helpful?
 
 # Troubleshooting skills
 
+Correction: The video doesn't say that claude --debug writes to a log file, or that a clashing skill needs a new directory name. The words in brackets, at 1:40 and 2:23, correct what the video says.
+
 When skills don't work, the problem usually falls into one of a few categories. The skill doesn't trigger, doesn't load, has conflicts, or fails at runtime. But, good news, most fixes are pretty straightforward. Here's some of them.
 
 First thing we can do is try the AgentSkillsVerifier command. Depending on your operating system, installation steps will differ, but we recommend using uv as it's the easiest way to get it installed fast. Once installed, either navigate to your skill directory or run this command from anywhere.
 
 Your skill exists, it passes the validator, but Claude isn't using it when expected. Hmm. Well, the cause is almost always the description. Claude uses semantic matching, so your request needs to overlap with the description's meaning. If there's not enough overlap... No match. Check your description against how you're phrasing requests. Add trigger phrases users would actually say. Test with variations. Help me profile this. Why is this slow? Make this faster. If any failed to trigger, add those keywords to your description.
 
-If your skill doesn't appear when you ask Claude what skills are available, well, check these things. Skills must be in the right location with the right structure. The SKILL.md file must be inside of a named directory, not at a skills root. The file name must be exactly SKILL.md, all caps on the skill, lowercase md. Just crossing things off the list here, okay? Just crossing them off. Run claude --debug to see loading errors. Look for messages mentioning your skill name. Sometimes this will just solve the problem for you.
+If your skill doesn't appear when you ask Claude what skills are available, well, check these things. Skills must be in the right location with the right structure. The SKILL.md file must be inside of a named directory, not at a skills root. The file name must be exactly SKILL.md, all caps on the skill, lowercase md. Just crossing things off the list here, okay? Just crossing them off. Run claude --debug, [then open the newest log in ~/.claude/debug/ to see loading errors. Search it for your skill's directory name. The log doesn't list a file in the wrong place or with the wrong name]. Sometimes this will just solve the problem for you.
 
 If Claude uses the wrong skill or seems confused, your descriptions are probably too similar. Make them distinct. Remember, being as specific as possible doesn't just help with Claude deciding when to use your skill, but not conflicting with other similar sounding skills.
 
-If your personal skill is being ignored, an enterprise or higher priority skill might have the same name. So investigate that. If you see an enterprise code review and you also have a personal code review, well, the enterprise one will win every time. So your solution is to rename your skill to something a little bit more distinct. Talk to your admin about the enterprise skill, but you'll have a better chance with number one probably.
+If your personal skill is being ignored, an enterprise or higher priority skill might have the same name. So investigate that. If you see an enterprise code review and you also have a personal code review, well, the enterprise one will win every time. So your solution is to rename [your skill's directory] to something a little bit more distinct, [then update the name field to match]. Talk to your admin about the enterprise skill, but you'll have a better chance with number one probably.
 
 Install the plugin but can't see its skills? Well, clear the cache. Restart Claude Code and reinstall. If skills still don't appear, the plugin structure just might be wrong. This is when the validator tool makes sense.
 

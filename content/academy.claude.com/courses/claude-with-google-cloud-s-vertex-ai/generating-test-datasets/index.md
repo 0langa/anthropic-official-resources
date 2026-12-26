@@ -1,5 +1,13 @@
 Lesson 12 of 66 · Claude on Google CloudGenerating test datasets
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Generating test datasets
 
 Lesson 1215 min

@@ -34,11 +34,11 @@ Go in order, or jump to the one you need.
 
 ### 04 Keep an agent inside its context window
 
-[![](https://academy.claude.com/assets/v1/find-where-an-agents-tokens-go-lhjj99w4.png)Use tokens efficiently so your AI agent can finish long tasksLesson 9 · Read · 10 min](https://academy.claude.com/courses/give-claude-the-right-context/find-where-an-agents-tokens-go)[![](https://academy.claude.com/assets/v1/add-compaction-to-a-long-running-agent-j4bq5cl0.png)Use server-side compaction to keep your AI agent working on long tasksLesson 10 · Read · 10 min](https://academy.claude.com/courses/give-claude-the-right-context/add-compaction-to-a-long-running-agent)[![](https://academy.claude.com/assets/v1/add-the-memory-tool-to-a-long-running-agent-hfnv834r.png)Use the memory tool to save details your AI agent needs laterLesson 11 · Read · 12 min](https://academy.claude.com/courses/give-claude-the-right-context/add-the-memory-tool-to-a-long-running-agent)
+[![](https://academy.claude.com/assets/v1/find-where-an-agents-tokens-go-lhjj99w4.png)Use tokens efficiently so your AI agent can finish long tasksLesson 9 · Read · 10 min](https://academy.claude.com/courses/give-claude-the-right-context/find-where-an-agents-tokens-go)[![](https://academy.claude.com/assets/v1/t6-j4bq5cl0.png)Use server-side compaction to keep your AI agent working on long tasksLesson 10 · Read · 10 min](https://academy.claude.com/courses/give-claude-the-right-context/add-compaction-to-a-long-running-agent)[![](https://academy.claude.com/assets/v1/add-the-memory-tool-to-a-long-running-agent-hfnv834r.png)Use the memory tool to save details your AI agent needs laterLesson 11 · Read · 12 min](https://academy.claude.com/courses/give-claude-the-right-context/add-the-memory-tool-to-a-long-running-agent)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/course-quiz-ge7m46ro.png)Course quizQuiz · 12 min](https://academy.claude.com/courses/give-claude-the-right-context/course-quiz)
+[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 12 min](https://academy.claude.com/courses/give-claude-the-right-context/course-quiz)
 
 ## About this course
 

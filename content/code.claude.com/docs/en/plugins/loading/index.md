@@ -85,7 +85,7 @@ For how to write `--plugin-dir` and skills-directory plugins, see [Create plugin
 If a plugin in your repository's `.claude/skills/` doesn't load, check for these causes:
 
 * **In a subdirectory**: a plugin at the repository root doesn't load. Claude Code reads the `.claude/skills/` of the session's [primary working directory](/docs/en/permissions#working-directories) and, unlike plain skills and commands, doesn't [search parent directories](/docs/en/skills#discovery-from-parent-and-nested-directories) for plugins. Launch from the repository root instead, or [move the session there with `/cd`](/docs/en/permissions#move-the-session-to-another-directory) on v2.1.246 or later
-* **From the desktop app, in a worktree**: the plugin loads from the main checkout's `.claude/skills/` rather than the worktree's. See [What worktrees share with the main checkout](/docs/en/worktrees#what-worktrees-share-with-the-main-checkout)
+* **From the desktop app, in a worktree**: the plugin may load from the main checkout's `.claude/skills/` rather than the worktree's. See [Worktree sessions from the desktop app](/docs/en/worktrees#worktree-sessions-from-the-desktop-app)
 * **In a folder you haven't trusted**: the plugin loads only after you accept the [workspace trust dialog](/docs/en/permissions#what-runs-before-you-trust-a-folder) for that folder
 * **In an organization that manages Claude Code**: see [Skills-directory plugins blocked by managed settings](#skills-directory-plugins-blocked-by-managed-settings)
 

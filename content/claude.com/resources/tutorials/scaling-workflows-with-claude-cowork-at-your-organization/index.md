@@ -111,7 +111,7 @@ The organizations that see the fastest, deepest value invest in readiness, curat
 - **Champion network first**: Every team needs someone who can demo, troubleshoot, and evangelize.
 - **Governance defined upfront**: Connector approval, skill creation, and access policies from Day 1.
 
-Here's what a typical rollout looks like. Adapt the pace to your org. Note that the phases below assume Setup and Configuration steps from the [Claude Enterprise Administrator Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) are complete.
+Here's what a typical rollout looks like. Adapt the pace to your org. Note that the phases below assume Setup and Configuration steps from the [Claude Enterprise Owner Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) are complete.
 
 ### Phase 1: Pilot[](https://academy.claude.com/tutorials/scaling-workflows-with-claude-cowork-at-your-organization)
 
@@ -253,6 +253,6 @@ Lasting adoption means Claude is already running when users sit down in the morn
 
 **What's the difference between a skill and a scheduled task?** A skill runs when someone triggers it. A scheduled task is a saved prompt that Claude runs automatically on a schedule, with the same access as any other task. Users set one up by giving a prompt and picking a schedule under **Scheduled** in the sidebar, or by asking Claude. A natural-language request like "every day at 6am" is enough to create one, and most scheduled tasks get created that way. Common use: a daily pipeline digest that runs every morning at 8am and posts to Slack.
 
-**Where do I go for help with desktop app installation or connector setup?** See the [Claude Enterprise Administrator Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), which links to the desktop app deployment and connector setup articles.
+**Where do I go for help with desktop app installation or connector setup?** See the [Claude Enterprise Owner Guide(opens in new tab)](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), which links to the desktop app deployment and connector setup articles.
 
 *Further reading:* [*Claude Cowork Enterprise Admin Guide*(opens in new tab)](https://academy.claude.com/tutorials/claude-cowork-enterprise-administrator-guide) *·*[*Provision and manage Skills for your organization*(opens in new tab)](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization) *·* [*Manage plugins for your organization*(opens in new tab)](https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization) *·* [*Schedule recurring tasks in Claude Cowork*(opens in new tab)](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork) *·* [*Deploying Claude Enterprise with confidence*(opens in new tab)](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence)

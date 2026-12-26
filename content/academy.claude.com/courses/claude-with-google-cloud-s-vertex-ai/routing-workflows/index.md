@@ -1,5 +1,13 @@
 Lesson 63 of 66 · Claude on Google CloudRouting workflows
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Routing workflows
 
 Lesson 632 min

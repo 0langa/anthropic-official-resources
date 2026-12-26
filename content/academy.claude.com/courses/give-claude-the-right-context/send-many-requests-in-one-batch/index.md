@@ -22,6 +22,10 @@ Send a Message Batch when your app can wait for Claude's replies. Most batches f
 
 The Message Batches API works on the Claude API, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). It isn't available on Amazon Bedrock, Microsoft Foundry, or Claude Models on Google Cloud (Google managed). Amazon Bedrock and Google Cloud each have their own way to send requests as a batch.
 
+
+
+If your organization has a [zero data retention agreement(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) with Anthropic, that agreement doesn't cover the Message Batches API, because Anthropic stores the requests and results in each batch.
+
 Quick check
 
 Which of these should your app send as a Message Batch?
@@ -111,7 +115,7 @@ You don't pay for `errored`, `expired`, or `canceled` requests. Two kinds of res
 
 1. **A refusal.** Claude Opus 5.5 has [safety classifiers(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback) that can decline a request in some areas, such as cybersecurity and biology. A declined request still comes back as `succeeded`, so check that its `stop_reason` isn't `"refusal"` before you use the reply.
 2. **An error.** Each `errored` result includes an error type.
-   - If the error type is `invalid_request_error`, something in the request's format or content isn't valid, such as a missing `max_tokens` or a field that batches don't support, like `stream`. Fix the request before you send it again.
+   - If the error type is `invalid_request_error`, read the error message in the result. Usually, something in the request's format or content isn't valid, such as a missing `max_tokens` or a field that batches don't support, like `stream`. But the error message might instead say that your account reached a spend limit that you set. Fix the problem before you send the request again.
    - If the error type is `api_error` or `overloaded_error`, the problem was on Anthropic's side, so send the request again unchanged.
    - For any other error type, such as `not_found_error` or `billing_error`, [look up what the error means(opens in new tab)](https://platform.claude.com/docs/en/api/errors). Then check the request and your account settings before you send the request again.
 
@@ -129,6 +133,6 @@ Check the type of each result  Look for requests with no result  Check the batch
 - A batch can take up to 24 hours, so check its status and get the results once it has ended.
 - The batch returns one result for every request, so check each result's type to find the requests that failed.
 - A refusal still comes back as `succeeded`, so check `stop_reason` before you use a reply.
-- Fix a request that failed with `invalid_request_error` before you send it again in a new batch.
+- Fix the cause of an `invalid_request_error` before you send the request again in a new batch.
 
 Was this helpful?

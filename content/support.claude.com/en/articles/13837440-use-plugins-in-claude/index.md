@@ -58,7 +58,7 @@ If your message box shows "Chat" and "Cowork" options and you want to use Cowork
 
 You can also upload a custom plugin file if you built one yourself. On Team and Enterprise plans, a colleague can share a plugin with you directly instead of sending you the file. See **[Use a plugin shared with you](#h_ef985546b4)** below. Plugins you add in Claude on the web or in Claude Desktop are saved to your account, not to your computer, so they follow you to chat, Cowork, and Claude Code.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2100409211/fc01614dde1a616fa31ffaa9cb04/47bacf5b-a810-45b5-a468-9769f1a58ef8?expires=1797859800&amp;signature=a862cda5c89ff4999f01aef49b27ee8107b0fea99acdda778d399fbc5ee4ee50&amp;req=diEnFs1%2BlINeWPMW1HO4zZF3IxLVNvxdxakFVfq5WwyyCff1cYqOpt%2FvBQJe%0AAEwHrZCjfe331GzNlsw%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2100409211/fc01614dde1a616fa31ffaa9cb04/47bacf5b-a810-45b5-a468-9769f1a58ef8?expires=1798288200&amp;signature=745482811afd5d36b9206033fe4e3cc112b6affaef71dcaa161c9b8f37c1175f&amp;req=diEnFs1%2BlINeWPMW1HO4zZF3Ix3fO%2F1XxakFVfq5Www5uUR6g7BnLTkzDI1Q%0AnOw%2BoxnA5K2aXq%2FOlkc%3D%0A)
 
 If you're on the Enterprise plan and your organization has skill scanning turned on, plugins are checked for malicious content when they're installed or updated. A plugin with malicious content is blocked, and one that may carry risk shows a caution banner. Learn more about **[skill and plugin scanning](https://support.claude.com/en/articles/15927065)**.
 
@@ -68,7 +68,7 @@ If you're on the Enterprise plan and your organization has skill scanning turned
 
 Each plugin you add brings skills and commands you can use while working with Claude. Type "/" or click the "+" button to see the available skills from your plugins, in chat and in Cowork. In Cowork, you can also run a plugin's command by typing `/plugin-name:command`. Click any skill to see its details.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1797859800&amp;signature=ee5f6dc214475ed2d876d5400ea988b698b6e5ae84111eb1487e9c6599dcb737&amp;req=diEiEcp3m4lbXfMW1HO4zf4NBfH0hkmcmKUxugP2BQsfi7mg8bWBmLmpk4w2%0ANvfzxS4lllHJZl8T42E%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2157396844/4a790e10f5b88df770783df1d7e9/image.png?expires=1798288200&amp;signature=93a276c6d3e2663c420ac9dc74b00125df03580afa076060c860dd1429007ef7&amp;req=diEiEcp3m4lbXfMW1HO4zf4NBf7%2Bi0iWmKUxugP2BQvNzRDEr5rvxKwQenF5%0AfQ2kJ84ZurCbs%2F2ji2A%3D%0A)
 
 ---
 

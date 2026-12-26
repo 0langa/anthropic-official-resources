@@ -1,5 +1,13 @@
 Lesson 8 of 10 · Introduction to Model Context ProtocolDefining prompts
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Defining prompts
 
 Lesson 85 min

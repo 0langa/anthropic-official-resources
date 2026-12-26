@@ -1,10 +1,10 @@
-# Configuring session security settings
+# Configure session security settings
 
 This feature is available to Owners, Primary Owners, and members with a custom role that has the Identity & Access permission set to "Can manage" on Enterprise plans. It is also available to Console Admins.
 
 Session duration controls allow you to set a maximum session length for all users in your organization. When enabled, users will need to sign in again after the specified period, even if they've been actively using Claude. This helps protect your organization by limiting how long a compromised session could remain valid.
 
-## Enabling session length settings
+## Enable session length settings
 
 ### For Enterprise Admins
 
@@ -12,7 +12,7 @@ Session duration controls allow you to set a maximum session length for all user
 
 2. Navigate to **[Organization settings > Organization and access](https://claude.ai/admin-settings/organization)**.
 
-3. Locate the **Session security** section.
+3. Locate the **Security** section.
 
 4. Click "Enable" next to **Shortened session length**, then select a duration from the dropdown: 1 day, 7 days, 14 days, or 28 days.
 
@@ -22,9 +22,9 @@ Session duration controls allow you to set a maximum session length for all user
 
 1. Log in to your Console account as an Admin.
 
-2. Navigate to **[Settings > Organization and access](https://platform.claude.com/settings/organization)**.
+2. Go to the **[Security](https://platform.claude.com/settings/security)** page.
 
-3. Locate the **Session security** section.
+3. Locate the **Policies** section.
 
 4. Click "Enable" next to **Shortened session length**, then select a duration from the dropdown: 1 day, 3 days, or 7 days.
 
@@ -38,7 +38,7 @@ Session duration controls allow you to set a maximum session length for all user
 
 - Users whose sessions expire will be directed to sign in again.
 
-## Updating session duration
+## Update session duration
 
 You can change the session duration at any time by selecting a new value from the dropdown. If you select a shorter duration:
 
@@ -46,7 +46,7 @@ You can change the session duration at any time by selecting a new value from th
 
 - Sessions scheduled to expire beyond the new duration will have their expiration shortened accordingly.
 
-## Disabling session length settings
+## Disable session length settings
 
 To disable session duration, select "Disable" next to **Shortened session length**. Existing active sessions will continue to expire at their scheduled time. New sessions will return to default behavior, where sessions remain active as long as the user stays active.
 

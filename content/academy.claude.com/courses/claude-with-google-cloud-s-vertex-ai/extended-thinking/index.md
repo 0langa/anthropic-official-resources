@@ -1,5 +1,13 @@
 Lesson 43 of 66 · Claude on Google CloudExtended thinking
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Extended thinking
 
 Lesson 4310 min
@@ -10,7 +18,7 @@ Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fclaude-w
 
 
 
-This lesson works with Claude Haiku 4.5, the model this course uses. Claude 4.7 and later models return an error for `budget_tokens`. On those models, use [adaptive thinking(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/extended-thinking).
+This lesson works with Claude Haiku 4.5, the model this course uses. Claude 4.7 and later models return an error for `budget_tokens`. On those models, use [adaptive thinking(opens in new tab)](https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration).
 
 Embedded media: https://www.youtube-nocookie.com/embed/EBBk-6fnWvA?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
 

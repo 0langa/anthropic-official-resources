@@ -42,6 +42,8 @@ The Files API doesn't know which of your app's users uploaded a file. So if your
 
 The Files API works on the Claude API, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). It isn't available on Amazon Bedrock or on Claude Models on Google Cloud (Google managed). On Microsoft Foundry, the Files API needs a deployment hosted on Anthropic.
 
+If your organization has a [zero data retention agreement(opens in new tab)](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) with Anthropic, that agreement doesn't cover the Files API, because Anthropic stores the files you upload.
+
 ## Send the file ID in place of the file[](https://academy.claude.com/courses/give-claude-the-right-context/reuse-a-file-by-its-id)
 
 To use the handbook in a request, send the handbook's file ID in a document block. A document block is a block with `type` set to `"document"`. In the document block's `source`, set `type` to `"file"` and `file_id` to the handbook's file ID. The `ask()` function below sends any question with the handbook's file ID:
