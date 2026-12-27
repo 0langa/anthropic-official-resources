@@ -1,5 +1,13 @@
 Lesson 8 of 11 · Model Context Protocol: Advanced topicsThe STDIO transport
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # The STDIO transport
 
 Lesson 82 min

@@ -20,18 +20,18 @@ You'll need a Pro, Max, Ultra, Team, or Enterprise plan. You can add the plugin 
 2. Find **Small Business** and add it.
 3. On the plugin's page, find **Connectors** and connect the tools you use. On Team and Enterprise plans, an Owner may need to add a connector first.
 
-After you add the plugin, you'll have all of the [skills(opens in new tab)](https://academy.claude.com/tutorials/what-are-skills) listed below available. To tailor the plugin to your business and workflow, see the *Customize the plugin for your business* section of this guide.
+After you add the plugin, you'll have all of the [skills(opens in new tab)](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills) listed below available. To tailor the plugin to your business and workflow, see the *Customize the plugin for your business* section of this guide.
 
 #### To run a skill
 
 - Type `/` in the chat bar and pick it from the list, or
 - Describe the job in plain English and Claude picks the skill that fits.
 
-Either way, Claude follows the skill's instructions for that task. To learn more, see [What are skills(opens in new tab)](https://academy.claude.com/tutorials/what-are-skills) and [Use plugins in Claude(opens in new tab)](https://support.claude.com/en/articles/13837440-use-plugins-in-claude-cowork).
+Either way, Claude follows the skill's instructions for that task. To learn more, see [What are skills(opens in new tab)](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills) and [Use plugins in Claude(opens in new tab)](https://support.claude.com/en/articles/13837440-use-plugins-in-claude-cowork).
 
 ## What's in the plugin[](https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin)
 
-A [plugin(opens in new tab)](https://support.claude.com/en/articles/13837440-use-plugins-in-claude-cowork) bundles a set of [skills(opens in new tab)](https://academy.claude.com/tutorials/what-are-skills) and the connectors they read from. Each skill is a set of instructions for a specific task. With the plugin installed, Claude already knows the steps for a range of tasks, so when you prompt for one it only has to be a few words.
+A [plugin(opens in new tab)](https://support.claude.com/en/articles/13837440-use-plugins-in-claude-cowork) bundles a set of [skills(opens in new tab)](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills) and the connectors they read from. Each skill is a set of instructions for a specific task. With the plugin installed, Claude already knows the steps for a range of tasks, so when you prompt for one it only has to be a few words.
 
 Some skills in this plugin run a few of the others in sequence, asking for your decision between steps, so a bigger job is still one ask. The table lists each skill, what it does, and the tools it reads from.
 
@@ -122,7 +122,7 @@ The habit to keep: describe the job, let Claude pick the skill, and check the re
 - [Introducing Claude for Small Business(opens in new tab)](https://www.anthropic.com/news/claude-for-small-business) — the launch announcement
 - [Using Claude for your small business(opens in new tab)](https://academy.claude.com/tutorials/using-claude-for-your-small-business) — workflows the plugin runs end to end
 - [How to customize plugins in Claude(opens in new tab)](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork) — make the skills run from your context
-- [What are skills(opens in new tab)](https://academy.claude.com/tutorials/what-are-skills) — how skills work in Claude
+- [What are skills(opens in new tab)](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills) — how skills work in Claude
 
 Was this helpful?
 

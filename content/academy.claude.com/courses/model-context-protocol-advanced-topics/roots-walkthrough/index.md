@@ -1,5 +1,13 @@
 Lesson 6 of 11 · Model Context Protocol: Advanced topicsRoots walkthrough
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Roots walkthrough
 
 Lesson 615 min

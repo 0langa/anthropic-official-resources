@@ -153,7 +153,7 @@ A 30-day cash chart, a ranked overdue list with payment history, a reminder for 
 - [Introducing Claude for Small Business(opens in new tab)](https://www.anthropic.com/news/claude-for-small-business) — the launch announcement
 - [How to install and use the Claude for Small Business plugin(opens in new tab)](https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin) — install the plugin, browse what's in it, and run your first task
 - [How to customize plugins in Claude(opens in new tab)](https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork) — make the skills run from your context
-- [What are skills(opens in new tab)](https://academy.claude.com/tutorials/what-are-skills) — how skills work in Claude
+- [What are skills(opens in new tab)](https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills) — how skills work in Claude
 - [AI Fluency for Small Business(opens in new tab)](https://academy.claude.com/courses/ai-fluency-for-small-businesses) — a free course on running a small business with AI
 
 Was this helpful?

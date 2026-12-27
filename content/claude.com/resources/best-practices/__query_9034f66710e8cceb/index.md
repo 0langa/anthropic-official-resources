@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,39 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 254 resources
+Showing 12 of 258 resources
 
-[Article Nov 13, 2026
+[Webinar On demand
+
+### How the Claude Code team does code review
+
+When agents write the code, pull requests pile up faster than anyone can read them.
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/469060fe-0d95-4f43-8c9d-789fd12392c9)[Webinar Nov 17, 2026
+
+### Build Agents with Claude Models on Google Cloud
+
+The full Claude Platform is now on Google Cloud — build agents from the Google Cloud account you already run.
+
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud)[Article Nov 17, 2026
+
+### Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests
+
+How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.
+
+Claude Code 1 more: Claude appsClaude apps
+
+(opens in new tab)](https://claude.dev/blog/chaos-loop-claude-docs-launch/)[Article Nov 16, 2026
+
+### How the Claude Code team thinks about verification
+
+How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)[Article Nov 13, 2026
 
 ### Building always-on agents
 
@@ -112,34 +140,6 @@ Chat and Cowork are coming together into a single, simpler Claude experience acr
 
 Claude Enterprise 2 more: Claude Cowork and Claude appsClaude CoworkClaude apps
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)[Article Oct 27, 2026
-
-### Manage costs and demonstrate ROI for Claude Code on Google Cloud
-
-Best practices for managing costs and measuring return on investment for Claude Code on Google Cloud.
-
-Claude Code](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud)[Webinar On demand
-
-### Claude Rearview Roadmap Review: October 2026
-
-Your rollout plan depends on knowing what's changed and what matters the most.
-
-Claude Code 4 more: Claude Platform, Claude Cowork, Claude apps, and Claude EnterpriseClaude PlatformClaude CoworkClaude appsClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/93382d9c-795b-4053-9e0f-bcf3e2765258)[Article Oct 22, 2026
-
-### Building agents: When to fold subagents into your main agent loop
-
-When building agents in Claude Platform, using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency. Here’s when and how to migrate.
-
-Claude Platform](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)[Webinar On demand
-
-### Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered
-
-Your advisors want to use Claude for Financial Advisors. Before you turn on Cowork, you need to know how client data is handled.
-
-Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/1ca88184-6d7b-4558-94e0-691d4a625140)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)
 
 [View more](https://claude.com/resources/best-practices?page=4)[View previous](https://claude.com/resources/best-practices?page=2)

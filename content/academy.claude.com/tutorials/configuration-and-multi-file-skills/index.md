@@ -1,70 +1,110 @@
+Lesson 3 of 6 · Introduction to agent skillsConfiguration and multi-file skills
+
 # Configuration and multi-file skills
 
-Split a large Claude Code skill across supporting files, to save context window space.
+Lesson 37 min
 
-4 minClaude Code
+In this lessonBy the end, you’ll be able to
 
-Watch
+- Configure advanced skill metadata fields including allowed-tools and model
+- Write effective skill descriptions that reliably trigger on the right requests
+- Use allowed-tools to pre-approve the tools a skill needs without limiting Claude to them
+- Organize complex skills using progressive disclosure and multi-file structures
 
-![](https://academy.claude.com/assets/v1/thumbnail.light-ctra72zy.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-ktlv28wr.png)
+Sign in to save your progressYou can keep reading without an account, but completed lessons won’t be saved.
 
-Embedded media: https://www.youtube-nocookie.com/embed/98KaK\_rn5rQ?enablejsapi=1&origin=https%3A%2F%2Facademy.claude.com&rel=0
+Not now[Sign in](https://academy.claude.com/login?returnTo=%2Fcourses%2Fintroduction-to-agent-skills%2Fconfiguration-and-multi-file-skills)
 
-Configuration and multi-file skills · 4 min
+## Key takeaways[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
 
-Correction: The video says allowed-tools restricts which tools Claude can use. It doesn't. The words in brackets, at 0:40, 1:20, and 3:35, correct what the video says.
+- **Every frontmatter field is optional in Claude Code**, and only `description` is recommended. `allowed-tools` and `model` are two of the most useful additions
+- A good description **answers two questions**: What does the skill do? When should Claude use it?
+- **`allowed-tools`** pre-approves the listed tools while the skill is active, so Claude can use them without asking, and it doesn't limit Claude to those tools
+- **Progressive disclosure**: keep SKILL.md under 500 lines and link to supporting files (references, scripts, assets) that Claude reads only when needed
+- **Scripts execute without loading their contents into context** — only the output consumes tokens, keeping context efficient
 
-A basic skill works with just a name and description, but here are some other advanced tips that can make your skills really effective in Claude Code. The agentskills.io open standard has many available fields. We already went over the name, which identifies your skill, uses lowercase letters, numbers, and hyphens only, a maximum of 64 characters and should match your directory name, a description, which is also required, which tells Claude when to use the skill. This is a maximum of 1,024 characters and is the most important field. Claude uses this for matching, but we can also add other optional fields. One of them is the allowed tools field, [which pre-approves tools so Claude can use them without asking during the turn that invokes the skill]. The model field, which specifies which Claude model to use for the skill.
+A basic skill works with just a name and description, but there are several advanced techniques that can make your skills much more effective in Claude Code. Let's walk through the key fields, best practices for descriptions, tool permissions, and how to structure larger skills.
 
-Try to be explicit with your instructions. For example, if someone told me my job was to help with docs, I wouldn't know what to do. So we have to assume Claude would think the same way. A good description answers two questions. What does this skill do? And when should Claude use it? Now, if this job description was given to me, I'd feel a little bit more confident that I could get the job done. If your skill isn't triggering, add more keywords that match how you phrase requests.
+## Skill Metadata Fields[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
 
-[Some skills use the same few tools every run, and you don't want to approve each call. The allowed-tools field pre-approves them. Claude can still use other tools, and those follow your normal permission settings. To take a tool away, use a different field, disallowed-tools. If you omit allowed-tools,] Claude uses its normal permission model.
+The agent skills open standard defines the core fields in the SKILL.md frontmatter, and Claude Code adds many of its own, such as `model`. In Claude Code, all fields are optional, and only `description` is recommended. These four are a good place to start (the [frontmatter reference(opens in new tab)](https://code.claude.com/docs/en/skills) lists the rest):
 
-Skills share Claude's context window with your conversation. When Claude wants to use a skill, it will decide to load the contents of that skill into context. However, sometimes you'll need some references, examples, or some utility scripts that are required by the skill. But cramming it all into one 2000 line text file means you take up a lot of space in the context window. And let's be real here, it's just not a lot of fun to maintain that. This is where progressive disclosure comes in. Put your essential instructions in SKILL.md and detailed reference material in separate files that Claude reads only when needed.
+- **name** (optional) — Identifies your skill. Defaults to the directory name. If you upload the skill to Claude.ai or the Claude API, it's required and limited to lowercase letters, numbers, and hyphens, up to 64 characters.
+- **description** (recommended) — Tells Claude when to use the skill. If you upload the skill to Claude.ai or the Claude API, it's required and capped at 1,024 characters. This is the most important field because Claude uses it for matching.
+- **allowed-tools** (optional) — Pre-approves the listed tools, so Claude can use them without asking permission while the skill is active.
+- **model** (optional) — Sets the Claude model for one turn, when you start a message with `/skill-name`. When Claude runs the skill on its own, the session keeps its model. Even when you type the name, the session can keep its model. That can happen in plan mode, in auto mode, or when your organization or settings restrict models.
 
-The open standard also suggests having a scripts folder for executable code, references for additional documentation, and assets for images, templates, or other data files that would be relevant for that skill. Then, in SKILL.md, link to the supporting files. Here, Claude reads architecture.md only when someone asks about system design. If they're asking where to add a component, let's say, it just never loads. It's like having a table of contents in the context window rather than fitting the whole entire document in there. Keep SKILL.md under 500 lines. If you're exceeding that, then maybe consider, should this be split up into different content?
+## Writing Effective Descriptions[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
 
-Scripts in your skill directory can run without loading their contents into context. The script executes and only the output consumes tokens. Tell Claude to run the script, not read it. This is very useful for environment validation, data transformations that need to be consistent, operations that are more reliable as tested code than generated code.
+Be explicit with your instructions. If someone told you "your job is to help with docs," you wouldn't know what to do — and Claude thinks the same way.
 
-Skills support metadata fields. Name and description, which are required. [Allowed tools pre-approves tools.] And model specifies which Claude model to use. Descriptions need specific actions and trigger phrases to match for reliability. For larger skills, use progressive disclosure. Keep your SKILL.md file under 500 lines and link to the supporting files that load only when needed. Scripts can execute without loading their contents, keeping context efficient.
+A good description answers two questions:
 
-[Watch on YouTube(opens in new tab)](https://www.youtube.com/watch?v=98KaK_rn5rQ)
-
+1. What does the skill do?
+2. When should Claude use it?
 
-Correction
+If your skill isn't triggering when you expect it to, try adding more keywords that match how you actually phrase your requests. The description is what Claude uses to decide whether a skill is relevant, so the language matters.
 
-At 0:40, 1:20, and 3:35, the video says `allowed-tools` restricts which tools Claude can use. It doesn't. It pre-approves the tools you list, so Claude can use them without asking until you send your next message. Claude can still use other tools, under your normal permission settings. To take tools away while a skill is active, use `disallowed-tools`. See [Pre-approve tools for a skill(opens in new tab)](https://code.claude.com/docs/en/skills).
+## Pre-approving tools with allowed-tools[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
+
+Sometimes a skill relies on the same handful of tools every time it runs, and you don't want to approve each call by hand. The `allowed-tools` field pre-approves the tools you list, so Claude can use them without a permission prompt for the rest of the turn that invoked the skill. The grant clears when you send your next message.
+
+![The codebase-onboarding SKILL.md in an editor with the allowed-tools line highlighted, shown in the code block below.](https://academy.claude.com/assets/media/621465b21ab002652a474badb3067969c4a1d8d41ba549845efb08df03a59c41.png)
+
+In this example, the `allowed-tools` field is set to `Read, Grep, Glob, Bash`. When this skill is active, Claude can use those four tools without asking permission. It doesn't lose access to anything else: if the skill's instructions lead Claude to edit or write a file, that goes through your normal permission settings like any other tool call. One caution: listing `Bash` on its own pre-approves shell commands in general, so reserve that for skills you trust, or narrow it to a pattern such as `Bash(git status *)`.
+
+yaml
+
+```
+---
+name: codebase-onboarding
+description: Helps new developers understand how the system works.
+allowed-tools: Read, Grep, Glob, Bash
+model: sonnet
+---
+```
+
+If you omit `allowed-tools` entirely, nothing is pre-approved and Claude uses its normal permission model for every tool. To go the other way and take tools away while a skill is active, use a separate Claude Code frontmatter field, `disallowed-tools`, which removes the tools you list from the set Claude can use.
+
+## Progressive Disclosure[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
+
+Skills share Claude's context window with your conversation. When Claude activates a skill, it loads the contents of that SKILL.md into context. But sometimes you need references, examples, or utility scripts that the skill depends on.
+
+Cramming everything into one 2,000-line file has two problems: it takes up a lot of context window space, and it's not fun to maintain.
+
+Progressive disclosure solves this. Keep essential instructions in SKILL.md and put detailed reference material in separate files that Claude reads only when needed.
+
+The open standard suggests organizing your skill directory with:
+
+- **scripts/** — Executable code
+- **references/** — Additional documentation
+- **assets/** — Images, templates, or other data files
+
+Then in SKILL.md, link to the supporting files with clear instructions about when to load them:
+
+![SKILL.md Level 2 and Level 3 sections link to architecture-guide.md and deep-dive-guide.md, to load only when requested.](https://academy.claude.com/assets/media/eb7c2e2da1af718a5bd29c2cbaec5cf809dfd5a0e21769d49861997d98199328.png)
+
+In this example, Claude reads `architecture-guide.md` only when someone asks about system design. If they're asking where to add a component, it never loads that file. It's like having a table of contents in the context window rather than the entire document.
+
+A good rule of thumb: **keep SKILL.md under 500 lines**. If you're exceeding that, consider whether the content should be split into separate reference files.
+
+## Using Scripts Efficiently[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
+
+Scripts in your skill directory can run without loading their contents into context. The script executes and only the output consumes tokens. The key instruction to include in your SKILL.md is to tell Claude to *run* the script, not *read* it.
+
+This is particularly useful for:
+
+- Environment validation
+- Data transformations that need to be consistent
+- Operations that are more reliable as tested code than generated code
+
+## Lesson reflection[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
+
+- Think about a skill you'd like to build that involves multiple files. How would you structure the SKILL.md versus supporting reference files?
+- For a skill your team shares, which tools would you pre-approve with `allowed-tools`, and which would you rather Claude keep asking about?
+
+## What's next[](https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills)
+
+In the next lesson, we'll compare skills to the other ways you can customize Claude Code — CLAUDE.md, subagents, hooks, and MCP servers — so you can choose the right tool for each situation.
 
 Was this helpful?
-
-## Up next
-
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-ivqu4vft.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-j4y0w23v.png)
-
-  Sharing skills
-
-  ·Tutorial·4 min
-
-  ·Tutorial](https://academy.claude.com/tutorials/sharing-skills)[Start Sharing skills](https://academy.claude.com/tutorials/sharing-skills)
-
-
-## Video transcript
-
-# Configuration and multi-file skills
-
-Correction: The video says allowed-tools restricts which tools Claude can use. It doesn't. The words in brackets, at 0:40, 1:20, and 3:35, correct what the video says.
-
-A basic skill works with just a name and description, but here are some other advanced tips that can make your skills really effective in Claude Code. The agentskills.io open standard has many available fields. We already went over the name, which identifies your skill, uses lowercase letters, numbers, and hyphens only, a maximum of 64 characters and should match your directory name, a description, which is also required, which tells Claude when to use the skill. This is a maximum of 1,024 characters and is the most important field. Claude uses this for matching, but we can also add other optional fields. One of them is the allowed tools field, [which pre-approves tools so Claude can use them without asking during the turn that invokes the skill]. The model field, which specifies which Claude model to use for the skill.
-
-Try to be explicit with your instructions. For example, if someone told me my job was to help with docs, I wouldn't know what to do. So we have to assume Claude would think the same way. A good description answers two questions. What does this skill do? And when should Claude use it? Now, if this job description was given to me, I'd feel a little bit more confident that I could get the job done. If your skill isn't triggering, add more keywords that match how you phrase requests.
-
-[Some skills use the same few tools every run, and you don't want to approve each call. The allowed-tools field pre-approves them. Claude can still use other tools, and those follow your normal permission settings. To take a tool away, use a different field, disallowed-tools. If you omit allowed-tools,] Claude uses its normal permission model.
-
-Skills share Claude's context window with your conversation. When Claude wants to use a skill, it will decide to load the contents of that skill into context. However, sometimes you'll need some references, examples, or some utility scripts that are required by the skill. But cramming it all into one 2000 line text file means you take up a lot of space in the context window. And let's be real here, it's just not a lot of fun to maintain that. This is where progressive disclosure comes in. Put your essential instructions in SKILL.md and detailed reference material in separate files that Claude reads only when needed.
-
-The open standard also suggests having a scripts folder for executable code, references for additional documentation, and assets for images, templates, or other data files that would be relevant for that skill. Then, in SKILL.md, link to the supporting files. Here, Claude reads architecture.md only when someone asks about system design. If they're asking where to add a component, let's say, it just never loads. It's like having a table of contents in the context window rather than fitting the whole entire document in there. Keep SKILL.md under 500 lines. If you're exceeding that, then maybe consider, should this be split up into different content?
-
-Scripts in your skill directory can run without loading their contents into context. The script executes and only the output consumes tokens. Tell Claude to run the script, not read it. This is very useful for environment validation, data transformations that need to be consistent, operations that are more reliable as tested code than generated code.
-
-Skills support metadata fields. Name and description, which are required. [Allowed tools pre-approves tools.] And model specifies which Claude model to use. Descriptions need specific actions and trigger phrases to match for reliability. For larger skills, use progressive disclosure. Keep your SKILL.md file under 500 lines and link to the supporting files that load only when needed. Scripts can execute without loading their contents, keeping context efficient.
-

@@ -8,7 +8,7 @@ Free course7 lessons · 4.5 hr
 
 [Start course](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fteaching-ai-fluency)
 
-[![](https://academy.claude.com/assets/v1/hero-e1af5cob.png)Lesson 1 · Welcome & approaches to teaching AI Fluency32 min](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)
+[![](https://academy.claude.com/assets/v1/hero-oyybcpa9.png)Lesson 1 · Welcome & approaches to teaching AI Fluency32 min](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)
 
 ## What you’ll be able to do
 
@@ -22,19 +22,19 @@ Go in order, or jump to the one you need.
 
 ### Introduction and approaches to teaching AI Fluency
 
-[![](https://academy.claude.com/assets/v1/welcome-approaches-to-teaching-ai-fluency-clsfw4f5.png)Welcome & approaches to teaching AI FluencyLesson 1 · Read and watch · 32 minStart](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)[![](https://academy.claude.com/assets/v1/the-delegation-diligence-loop-fu2zcomf.png)The Delegation-Diligence loopLesson 2 · Read and watch · 31 min](https://academy.claude.com/courses/teaching-ai-fluency/the-delegation-diligence-loop)[![](https://academy.claude.com/assets/v1/the-description-discernment-loop-hd00zljs.png)The Description-Discernment loopLesson 3 · Read and watch · 35 min](https://academy.claude.com/courses/teaching-ai-fluency/the-description-discernment-loop)
+[![](https://academy.claude.com/assets/v1/welcome-approaches-to-teaching-ai-fluency-neej2662.png)Welcome & approaches to teaching AI FluencyLesson 1 · Read and watch · 32 minStart](https://academy.claude.com/courses/teaching-ai-fluency/welcome-approaches-to-teaching-ai-fluency)[![](https://academy.claude.com/assets/v1/the-delegation-diligence-loop-mvt54m1y.png)The Delegation-Diligence loopLesson 2 · Read and watch · 31 min](https://academy.claude.com/courses/teaching-ai-fluency/the-delegation-diligence-loop)[![](https://academy.claude.com/assets/v1/learn-what-an-agent-is-pb82nna5.png)The Description-Discernment loopLesson 3 · Read and watch · 35 min](https://academy.claude.com/courses/teaching-ai-fluency/the-description-discernment-loop)
 
 ### Assessing AI Fluency
 
-[![](https://academy.claude.com/assets/v1/how-do-we-assess-the-4ds-elv0yvr4.png)How do we assess the 4Ds?Lesson 4 · Read and watch · 51 min](https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)[![](https://academy.claude.com/assets/v1/designing-assignments-for-ai-fluency-zcfb8lz2.png)Designing assignments for AI FluencyLesson 5 · Read and watch · 41 min](https://academy.claude.com/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency)
+[![](https://academy.claude.com/assets/v1/how-do-we-assess-the-4ds-e0ufbviw.png)How do we assess the 4Ds?Lesson 4 · Read and watch · 51 min](https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds)[![](https://academy.claude.com/assets/v1/treat-the-first-output-as-a-draft-c7j4v754.png)Designing assignments for AI FluencyLesson 5 · Read and watch · 41 min](https://academy.claude.com/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency)
 
 ### AI's Impact on disciplinary content
 
-[![](https://academy.claude.com/assets/v1/ai-s-impact-and-your-discipline-cubw660w.png)AI's impact and your disciplineLesson 6 · Read and watch · 53 min](https://academy.claude.com/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)[![](https://academy.claude.com/assets/v1/applying-discipline-expertise-to-ai-fluency-lg5s1m0g.png)Applying discipline expertise to AI FluencyLesson 7 · Read and watch · 24 min](https://academy.claude.com/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency)
+[![](https://academy.claude.com/assets/v1/ai-s-impact-and-your-discipline-j4c0yemh.png)AI's impact and your disciplineLesson 6 · Read and watch · 53 min](https://academy.claude.com/courses/teaching-ai-fluency/ai-s-impact-and-your-discipline)[![](https://academy.claude.com/assets/v1/applying-discipline-expertise-to-ai-fluency-klpd4bly.png)Applying discipline expertise to AI FluencyLesson 7 · Read and watch · 24 min](https://academy.claude.com/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency)
 
 ### Finish
 
-[![](https://academy.claude.com/assets/v1/course-quiz-obiuwd2d.png)Course quizQuiz · 9 min](https://academy.claude.com/courses/teaching-ai-fluency/certificate-of-completion)
+[![](https://academy.claude.com/assets/v1/l14-ge7m46ro.png)Course quizQuiz · 9 min](https://academy.claude.com/courses/teaching-ai-fluency/certificate-of-completion)
 
 ## About this course
 

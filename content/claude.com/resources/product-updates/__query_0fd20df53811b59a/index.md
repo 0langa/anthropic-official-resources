@@ -10,6 +10,16 @@ The latest news about Claude, including new products, features, and updates.
 
 [Article Dec 21, 2026
 
+### Claude Opus 5.6 and Claude Sonnet 5.6
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+[Article Dec 21, 2026
+
 ### Turn ideas into physical objects with Claude 3D Builds
 
 Go from idea to 3D model with Claude 3D Builds, now in beta.
@@ -36,27 +46,30 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 17, 2026
-
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
-
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
-
 [Article Dec 21, 2026
 
-### Turn ideas into physical objects with Claude 3D Builds
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Go from idea to 3D model with Claude 3D Builds, now in beta.
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+Featured resource 1 of 5: Claude Opus 5.6 and Claude Sonnet 5.6
 
 Advanced filters
 
-Showing 12 of 195 resources
+Showing 12 of 196 resources
 
-[Article Jun 25, 2025
+[Article Jul 14, 2025
+
+### Discover tools that work with Claude
+
+Browse and connect Claude to your favorite apps and tools with one click.
+‍
+
+Claude apps](https://claude.com/resources/articles/connectors-directory)[Article Jun 25, 2025
 
 ### Turn ideas into interactive AI-powered apps
 
@@ -124,8 +137,6 @@ Claude Platform](https://claude.com/resources/articles/web-search)[Article Mar 1
 
 Claude now offers cache-aware rate limits, simplified prompt caching, and token-efficient tool use to help developers increase throughput and cut costs.
 
-Claude Platform](https://claude.com/resources/articles/token-saving-updates)[Article Mar 6, 2025
-
-### Get to production faster with the upgraded Anthropic Console](https://claude.com/resources/articles/upgraded-anthropic-console)
+Claude Platform](https://claude.com/resources/articles/token-saving-updates)
 
 [View more](https://claude.com/resources/product-updates?page=16)[View previous](https://claude.com/resources/product-updates?page=14)

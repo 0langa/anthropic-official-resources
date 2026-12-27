@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,27 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 255 resources
+Showing 12 of 258 resources
 
-[Webinar On demand
+[Article Jun 3, 2026
+
+### Best practices for getting started with Claude Cowork
+
+Austin Lau, growth marketing lead at Anthropic, explains when to use Claude Cowork, how to decide what workflows to delegate, and concrete steps to get started. On June 4, Austin will share how he uses Claude Cowork for marketing.
+
+Claude Cowork](https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork)[Article Jun 3, 2026
+
+### Lessons from building Claude Code: How we use skills
+
+What we learned building and scaling hundreds of skills internally at Anthropic.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)[Article Jun 3, 2026
+
+### How Anthropic enables self-service data analytics with Claude
+
+Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)[Webinar On demand
 
 ### How finance teams use Claude Cowork
 
@@ -123,25 +139,6 @@ A live, demo-first session on how SLED IT and digital services teams are using C
 
 Claude Code
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/026eae32-e421-4721-86c6-5dc4e8615436)[Article May 22, 2026
-
-### How Anthropic's finance team uses Claude to shape the narrative behind the numbers
-
-Alice Fong, on the corporate finance and strategy team at Anthropic, shares how she uses Claude to maintain a single coherent financial narrative for the CFO and board, and free up 10 to 20 hours a week for higher-impact work.
-
-Claude apps](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers)[Article May 21, 2026
-
-### How our partners are putting Opus to work for cybersecurity
-
-Learn how companies like Wiz, Palo Alto Networks, and Accenture are using Claude Opus to find and fix vulnerabilities faster and deploy AI defense at scale.
-
-Claude Security 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)[Article May 20, 2026
-
-### How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book
-
-Travis Bryant, Head of US Mid-Market GTM at Anthropic, shares how he uses Claude Cowork to prepare customer briefs and weekly forecasts, and to run an overnight territory scoring that used to take cross-functional teams hundreds of hours.
-Travis walks through how he uses Claude Cowork to prepare customer briefs, pull weekly forecasts, and score 4,000 accounts overnight.
-
-Claude Cowork](https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/026eae32-e421-4721-86c6-5dc4e8615436)
 
 [View more](https://claude.com/resources/best-practices?page=14)[View previous](https://claude.com/resources/best-practices?page=12)

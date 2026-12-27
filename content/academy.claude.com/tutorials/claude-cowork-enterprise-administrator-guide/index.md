@@ -321,10 +321,10 @@ Was this helpful?
 
 ## Up next
 
-- [![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+- [![](https://academy.claude.com/assets/v1/thumbnail.light-ff445bf4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k3ytvg0u.png)
 
-  Claude Enterprise Administrator Guide
+  Claude Enterprise Owner Guide
 
-  ·Tutorial·20 min
+  ·Tutorial·30 min
 
-  ·Tutorial](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[Start Claude Enterprise Administrator Guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+  ·Tutorial](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[Start Claude Enterprise Owner Guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)

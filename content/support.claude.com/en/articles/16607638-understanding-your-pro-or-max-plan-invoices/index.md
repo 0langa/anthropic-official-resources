@@ -40,7 +40,7 @@ You can also open any invoice from your account:
 
 **Amount due.** The invoice total minus any applied balance. This is what your payment method was charged.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2629072970/c514f489b65072ccad08e803864f/e8c7a7de-905f-4a40-815f-c9c66edcdbf6?expires=1797944400&amp;signature=e214f5f927558b8181bb7c2f87d8db8a19690c1fe6ea4aa7e213a41dfc03c87c&amp;req=diYlH8l5n4hYWfMW1HO4zdWraRY26lAaPZYKVlMiWEVNVTzdRQa0NuZw8TWT%0ASHL1WOe3dmA%2FwCRBBdM%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2629072970/c514f489b65072ccad08e803864f/e8c7a7de-905f-4a40-815f-c9c66edcdbf6?expires=1798374600&amp;signature=c7f0f51f1660bff6a351c5006207e843a9d1cf6ada643dd4c8a195c09e5b9d24&amp;req=diYlH8l5n4hYWfMW1HO4zdWraRk86VAYPZYKVlMiWEWdWzlw%2FUuEoPYjwxJX%0AnQXTLyBEHrNuR5uAOw4%3D%0A)
 
 ## Billing details on your invoice
 
@@ -72,4 +72,4 @@ Some subscribers pay their subscriptions using a different currency than the cur
 
 ### Where can I see my monthly API credits?
 
-In the Claude Console. All credits appear under **[Settings > Billing](https://platform.claude.com/settings/billing)** in your linked Console organization, with their amount and expiry date. Usage is never charged to your Claude plan. Learn more about **[monthly API credits for Max, Ultra, and Team plans](https://support.claude.com/en/articles/17154008)**.
+In the Claude Console. All credits appear on the **[Billing page](https://platform.claude.com/spending/billing)** in your linked Console organization, with their amount and expiry date. Usage is never charged to your Claude plan. Learn more about **[monthly API credits for Max, Ultra, and Team plans](https://support.claude.com/en/articles/17154008)**.

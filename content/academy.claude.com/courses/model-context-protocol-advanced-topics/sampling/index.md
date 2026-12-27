@@ -1,5 +1,13 @@
 Lesson 1 of 11 · Model Context Protocol: Advanced topicsSampling
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Sampling
 
 Lesson 19 min

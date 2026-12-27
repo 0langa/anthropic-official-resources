@@ -8,11 +8,23 @@ By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](
 
 The latest news about Claude, including new products, features, and updates.
 
-[Webinar Upcoming | Multiple dates
+[Article Dec 21, 2026
 
-### Unified Claude: Security and admins Q&A session
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+[Article Dec 21, 2026
+
+### Turn ideas into physical objects with Claude 3D Builds
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
 [Webinar Dec 17, 2026
 
@@ -22,39 +34,47 @@ Join the Anthropic product team for a live look back at what shipped, including 
 
 [Webinar On demand
 
+### Unified Claude: Security and admins Q&A session
+
+We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
+
+[Webinar On demand
+
 ### Meet Claude Duet: Your Proactive Agent for Work
 
 Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Claude comes to you first as a proactive agent.
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 17, 2026
+[Article Dec 21, 2026
 
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-[Article Dec 17, 2026
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-### Talk instead of type with Claude in more apps and languages
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
-Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
-
-Claude apps](https://claude.com/resources/articles/talk-instead-of-type)
-
-[Webinar Upcoming | Multiple dates
-
-### Unified Claude: Security and admins Q&A session
-
-We invite admins and security teams to join Anthropic’s team for guidance on how to migrate your org before the deprecation of the separate chat and Cowork experience.](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)
-
-Featured resource 1 of 5: Unified Claude: Security and admins Q&A session
+Featured resource 1 of 5: Claude Opus 5.6 and Claude Sonnet 5.6
 
 Advanced filters
 
-Showing 12 of 194 resources
+Showing 12 of 196 resources
 
-[Article Oct 21, 2026
+[Article Oct 22, 2026
+
+### The full Claude Platform, available on Google Cloud
+
+Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.
+
+Claude Platform](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed)[Article Oct 21, 2026
+
+### Introducing Claude Duet
+
+Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.
+
+![](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)[Article Oct 21, 2026
 
 ### Claude Security now scans continuously and tracks fixes
 
@@ -110,20 +130,6 @@ Claude Design
 
 Change how Claude Code behaves and looks with a few lines of TypeScript.
 
-Claude Code](https://claude.com/resources/articles/claude-code-mods)[Article Sep 30, 2026
-
-### Claude for Government is now generally available
-
-Claude Code CLI and Claude for Microsoft 365 also now available in early access.
-
-Claude Code](https://claude.com/resources/articles/claude-for-government-is-now-generally-available)[Article Sep 28, 2026
-
-### Claude Sonnet 5.5
-
-Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
-
-Claude apps 1 more: Claude CodeClaude Code
-
-(opens in new tab)](https://www.anthropic.com/claude-sonnet-5-5)
+Claude Code](https://claude.com/resources/articles/claude-code-mods)
 
 [View more](https://claude.com/resources/product-updates?page=6)[View previous](https://claude.com/resources/product-updates?page=4)

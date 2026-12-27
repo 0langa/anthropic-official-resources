@@ -10,11 +10,11 @@ Build on the Claude Platform from your first API call, so Claude can become part
 
 ·Course·13 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-platform-101)
 
-[### Building with the Claude API
+[### Tool use with the Messages API
 
-The full spectrum of working with Anthropic models using the Claude API: prompting, tool use, RAG, agents, MCP, and production patterns.
+Take tool use that already works and make it reliable, responsive, and cheaper to run, then add the tools Anthropic provides.
 
-·Course·67 lessons · 8 quizzes·9 hr](https://academy.claude.com/courses/building-with-the-claude-api)
+·Course·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/tool-use-with-the-messages-api)
 
 [### Build an MCP server
 
@@ -26,21 +26,21 @@ Build an MCP server that connects Claude to an API, so Claude can look up inform
 
 [View all](https://academy.claude.com/all)
 
-- [Tool use with the Messages APICourse9 lessons · 1 quiz
+- [Give Claude the right contextCourse11 lessons · 1 quiz
 
-  ·Course·9 lessons · 1 quiz](https://academy.claude.com/courses/tool-use-with-the-messages-api)
+  ·Course·11 lessons · 1 quiz](https://academy.claude.com/courses/give-claude-the-right-context)
 - [Introduction to evalsCourse4 lessons · 1 quiz
 
   ·Course·4 lessons · 1 quiz](https://academy.claude.com/courses/introduction-to-evals)
-- [Model Context Protocol: Advanced topicsCourse11 lessons · 1 quiz
+- [Set up Claude in Amazon BedrockTutorial25 min
 
-  ·Course·11 lessons · 1 quiz](https://academy.claude.com/courses/model-context-protocol-advanced-topics)
-- [Claude with Amazon BedrockCourse65 lessons · 8 quizzes
+  ·Tutorial·25 min](https://academy.claude.com/tutorials/set-up-claude-in-amazon-bedrock)
+- [Set up Claude on Google Cloud (Google managed)Tutorial20 min
 
-  ·Course·65 lessons · 8 quizzes](https://academy.claude.com/courses/claude-with-amazon-bedrock)
-- [Claude on Google CloudCourse66 lessons · 9 quizzes
+  ·Tutorial·20 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed)
+- [Set up Claude on Google Cloud (Anthropic managed)Tutorial30 min
 
-  ·Course·66 lessons · 9 quizzes](https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai)
+  ·Tutorial·30 min](https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed)
 - [Building effective agents www.anthropic.com—
 
   ·www.anthropic.com
@@ -108,4 +108,4 @@ AWASAV
 
 ## Browse it all
 
-[Tutorials8 tutorials](https://academy.claude.com/all)[Courses10 courses](https://academy.claude.com/all)[API reference docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/api/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Tutorials10 tutorials](https://academy.claude.com/all)[Courses10 courses](https://academy.claude.com/all)[API reference docs platform.claude.com (opens in new tab)](https://platform.claude.com/docs/en/api/overview)[Claude cookbooks platform.claude.com (opens in new tab)](https://platform.claude.com/cookbook)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

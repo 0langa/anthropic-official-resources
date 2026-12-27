@@ -62,9 +62,19 @@ Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 368 resources
+Showing 12 of 370 resources
 
-[Article Aug 11, 2026
+[Article Aug 13, 2026
+
+### Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
+
+Claude Tag](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)[Article Aug 12, 2026
+
+### The Claude in Chrome side panel is now Claude Cowork
+
+Give Claude a task in your browser, work across tabs, and continue the conversation in the desktop, mobile, and web apps.
+
+Claude Cowork 1 more: Claude appsClaude apps](https://claude.com/resources/articles/cowork-chrome-side-panel)[Article Aug 11, 2026
 
 ### Compliance API coverage extends to Claude Cowork and Claude Code
 
@@ -112,20 +122,6 @@ Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources
 
 ### Claude models explained: choosing the best model for your use case
 
-Claude Code 4 more: Claude Cowork, Claude Design, Claude Enterprise, and Claude PlatformClaude CoworkClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)[Article Jul 24, 2026
-
-### The new rules of context engineering for Claude 5 generation models
-
-We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
-
-Claude Code 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)[Article Jul 24, 2026
-
-### How the product designer who built Claude Design uses it to explore ideas before building them
-
-Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.
-
-Claude Design](https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them)
+Claude Code 4 more: Claude Cowork, Claude Design, Claude Enterprise, and Claude PlatformClaude CoworkClaude DesignClaude EnterpriseClaude Platform](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)
 
 [View more](https://claude.com/resources/articles?page=15)[View previous](https://claude.com/resources/articles?page=13)

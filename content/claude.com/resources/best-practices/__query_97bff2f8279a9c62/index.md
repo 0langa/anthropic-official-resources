@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,29 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 255 resources
+Showing 12 of 258 resources
 
-[Webinar On demand
+[Article Apr 29, 2026
+
+### Deploying agentic AI across the enterprise with Claude Cowork
+
+Learn how organizations are using Claude Cowork to transform their day-to-day work, including use cases and best practices from Anthropic’s own teams.
+
+Claude Cowork](https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork)[Webinar On demand
+
+### Long Running Agents: How Outtake built a cyber investigator on Claude
+
+AI is making it cheaper and faster for bad actors to operate online. In response, Outtake built a fleet of cyber agents to fight…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d508adb2-979f-4efb-bbec-abd3ad285000)[Article Apr 28, 2026
+
+### Onboarding Claude Code like a new developer: Lessons from 17 years of development
+
+The methodology that onboards new developers to MacCoss Lab's 700,000-line codebase works on Claude Code, too. Here's how Brendan MacLean, a Claude Developer Ambassador whose lab is part of our Claude for Open Source program, did it.
+
+Claude Code](https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development)[Webinar On demand
 
 ### Claude Code for Healthcare: How Physicians Build with AI
 
@@ -118,28 +136,6 @@ Claude Code](https://claude.com/resources/articles/using-claude-code-session-man
 
 Five multi-agent coordination patterns, their trade-offs, and when to evolve from one to another.
 
-Claude Platform](https://claude.com/resources/articles/multi-agent-coordination-patterns)[Article Apr 10, 2026
-
-### Seeing like an agent: how we design tools in Claude Code
-
-Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model's point of view.
-
-Claude Code 1 more: Claude PlatformClaude Platform
-
-(opens in new tab)](https://claude.dev/blog/seeing-like-an-agent/)[Article Apr 10, 2026
-
-### Preparing your security program for AI-accelerated offense
-
-AI is changing the speed at which vulnerabilities are found and exploited. We're publishing an initial set of recommendations to shore up your defenses based on our own findings and security practices.
-
-Claude Enterprise](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense)[Webinar On demand
-
-### Plan First, Ship Faster: How CodeRabbit Built Agent Orchestration on Claude
-
-AI coding tools helped engineering teams ship faster, but faster doesn't mean aligned. CodeRabbit saw this firsthand across…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/90b5f908-1202-448f-a85e-185adfa521cd)
+Claude Platform](https://claude.com/resources/articles/multi-agent-coordination-patterns)
 
 [View more](https://claude.com/resources/best-practices?page=17)[View previous](https://claude.com/resources/best-practices?page=15)

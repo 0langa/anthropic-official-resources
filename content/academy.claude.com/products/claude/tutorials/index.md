@@ -2,7 +2,7 @@
 
 
 
-90 tutorials
+79 tutorials
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-oi1gl21n.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-nqg67vsk.png)
 
@@ -26,13 +26,13 @@ What each Claude model is for, which one to start with, and how to tell when a d
 
 ·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.light-din0sfxj.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-lul6z3c2.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.light-ff445bf4.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-k3ytvg0u.png)
 
-## Claude Enterprise Administrator Guide
+## Claude Enterprise Owner Guide
 
-Walk through the four phases of a successful Claude Enterprise deployment: Technical Setup, Change Management & Launch, Enablement & Training, and Scaling Adoption. Includes Claude Code seat configuration and a complete resource directory.
+This guide shows Owners and administrators how to set up and launch Claude Enterprise in five steps.
 
-·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+·30 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-np12e57m.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-90cwpf8h.png)
 

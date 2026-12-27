@@ -1,6 +1,6 @@
 # What are artifacts and how do I use them?
 
-Updated today
+Updated this week
 
 Copy for LLM
 
@@ -269,7 +269,7 @@ Disappointed ReactionNeutral ReactionSmiley Reaction
 
 ## Related Articles
 
-- [Share artifacts](https://support.claude.com/en/articles/9547008-share-artifacts)
+- [Set up your design system in Claude Design](https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design)
 - [Get started with Claude Design](https://support.claude.com/en/articles/14604416-get-started-with-claude-design)
 - [Get started with Claude Docs](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs)
 - [Use artifacts with a keyboard or screen reader](https://support.claude.com/en/articles/17457950-use-artifacts-with-a-keyboard-or-screen-reader)

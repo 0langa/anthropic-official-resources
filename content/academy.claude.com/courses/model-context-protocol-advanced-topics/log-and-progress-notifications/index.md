@@ -1,5 +1,13 @@
 Lesson 3 of 11 · Model Context Protocol: Advanced topicsLog and progress notifications
 
+
+
+**This course is retiring soon.**If you’re just starting, we recommend a newer course.Pass its quizzes before it retires to earn the badge.Your badge will stay valid.
+
+See newer courses
+
+
+
 # Log and progress notifications
 
 Lesson 37 min

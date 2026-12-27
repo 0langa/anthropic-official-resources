@@ -12,9 +12,9 @@ Open wizard](https://academy.claude.com/products/code/setup/wizard)
 
 ## Start here
 
-[### Read the enterprise admin guide
+[### Read the Enterprise Owner Guide
 
-The four phases of an Enterprise plan rollout: technical setup, launch, enablement, and scaling adoption.
+Five steps for an Enterprise plan rollout, from gathering your launch team to measuring the results.
 
 Open the guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[### Enterprise billing
 

@@ -10,6 +10,16 @@ The latest news about Claude, including new products, features, and updates.
 
 [Article Dec 21, 2026
 
+### Claude Opus 5.6 and Claude Sonnet 5.6
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+[Article Dec 21, 2026
+
 ### Turn ideas into physical objects with Claude 3D Builds
 
 Go from idea to 3D model with Claude 3D Builds, now in beta.
@@ -36,27 +46,29 @@ Work has a new rhythm. Meet Claude Duet, an app for busy professionals where Cla
 
 Claude Duet](https://claude.com/resources/webinars/meet-claude-duet)
 
-[Article Dec 17, 2026
-
-### Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
-
-Claude Platform](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
-
 [Article Dec 21, 2026
 
-### Turn ideas into physical objects with Claude 3D Builds
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Go from idea to 3D model with Claude 3D Builds, now in beta.
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
 
-Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
+(opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+Featured resource 1 of 5: Claude Opus 5.6 and Claude Sonnet 5.6
 
 Advanced filters
 
-Showing 12 of 195 resources
+Showing 12 of 196 resources
 
-[Article Feb 24, 2026
+[Article Mar 3, 2026
+
+### Improving skill-creator: Test, measure, and refine Agent Skills
+
+Skill authors can now verify that their skills work, catch regressions, and improve descriptions.
+
+Claude Code](https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills)[Article Feb 24, 2026
 
 ### Cowork and plugins for teams across the enterprise
 
@@ -121,12 +133,6 @@ Claude Code](https://claude.com/resources/articles/contribution-metrics)[Article
 
 ### Updates to Claude Team
 
-Claude apps](https://claude.com/resources/articles/claude-team-updates)[Article Jan 26, 2026
-
-### Your favorite work tools are now interactive connectors inside Claude
-
-Open Asana, Slack, Figma, and more in chat with MCP Apps
-
-Claude apps](https://claude.com/resources/articles/interactive-tools-in-claude)
+Claude apps](https://claude.com/resources/articles/claude-team-updates)
 
 [View more](https://claude.com/resources/product-updates?page=13)[View previous](https://claude.com/resources/product-updates?page=11)

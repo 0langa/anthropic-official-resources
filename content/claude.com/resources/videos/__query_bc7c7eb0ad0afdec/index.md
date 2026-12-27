@@ -18,6 +18,14 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
 [Video 12 min watch
 
 ### Running agents across Uber
@@ -48,16 +56,6 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
-[Video 3 min watch
-
-### How to get the most out of Claude Duet
-
-Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
-
-Claude Duet
-
-(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -72,9 +70,17 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 64 resources
+Showing 12 of 65 resources
 
-[Video 12 min watch
+[Video 10 min watch
+
+### How Factory is building autonomous software with Claude
+
+Factory is bringing autonomy to software engineering with Droids, AI coding agents that handle enterprise work. In this conversation, Co-founder and CEO Matan Grinberg sits down with Anthropic's Kai Gill to talk about his journey founding Factory, how Claude's frontier models handle long-horizon tasks across large codebases so teams can trust agent plans with less oversight, and what it will take to build a fully autonomous "dark factory" for software.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=N6FkmdL0Lg0)[Video 12 min watch
 
 ### Inside Shopify's AI strategy with CTO Mikhail Parakhin
 
@@ -152,12 +158,6 @@ The satellites never hear a word from your phone.
 
 Claude traced 2,781 points along the Moon's horizon in the 1968 Earthrise photo to rebuild the moment it was taken.
 
-(opens in new tab)](https://www.youtube.com/watch?v=Ov-B6K1EsaI)[Video 1 min watch
-
-### Claude Opus 5.5 builds daydreams that hold together
-
-Describe a model or drop in a photo, and Claude designs it in bricks where every piece connects, with a step-by-step manual.
-
-(opens in new tab)](https://www.youtube.com/watch?v=lCR9epzSNGc)
+(opens in new tab)](https://www.youtube.com/watch?v=Ov-B6K1EsaI)
 
 [View more](https://claude.com/resources/videos?page=3)[View previous](https://claude.com/resources/videos)

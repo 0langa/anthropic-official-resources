@@ -2,7 +2,7 @@
 
 Explore what’s new, learn the workflows, and evaluate what Claude can do for your team, all in one place.
 
-Search AI agent`⌘K`
+Search AI age`⌘K`
 
 - [Article Aug 21, 2026
 
@@ -36,9 +36,11 @@ Search AI agent`⌘K`
   Claude Code](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)
 - [Article Dec 21, 2026
 
-  ### Turn ideas into physical objects with Claude 3D Builds
+  ### Claude Opus 5.6 and Claude Sonnet 5.6
 
-  Claude apps](https://claude.com/resources/articles/claude-3d-builds)
+  Claude apps 2 more: Claude Code and Claude PlatformClaude CodeClaude Platform
+
+  (opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
 By topicBy use case
 
@@ -54,15 +56,15 @@ The latest news about Claude, including new products, features, and updates.
 
 [See more](https://claude.com/resources/product-updates)
 
-![Diagram of Claude Ship in three steps: Review with Code Review, Fix with PR Steward, and Approve with Claude Approvals, taking a pull request from findings to fixes to ready to merge.](https://assets.claude.com/661fd2a607b0192047ecec819716174113fd5443.gif)
+![Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://i.ytimg.com/vi/hSEQpCT99fA/maxresdefault.jpg)
 
 Article
 
-### Introducing Claude Ship
+### Claude Opus 5.6 and Claude Sonnet 5.6
 
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
 
-[Learn more](https://claude.com/resources/articles/introducing-claude-ship)
+[Learn more (opens in new tab)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
 [Article Dec 10, 2026
 
@@ -144,19 +146,21 @@ Recurring webinars
 - [Building your first workflow with Cowork Webinar](https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork)
 - [Claude Code: Foundations Webinar](https://claude.com/resources/webinars/claude-code-foundations-series)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar On demand
 
 ### Scheduled tasks: hand Claude the work you repeat every week
 
 A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
 
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Webinar Dec 18, 2026
+Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Article Dec 21, 2026
 
-### Connectors: put Claude to work in the tools you use every day
+### Getting the most out of Opus 5.6
 
-A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
 
-Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 
 ## Perspectives
 
@@ -172,7 +176,13 @@ Video
 
 Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request. Arvin Aminpour and Bharat Mediratta discuss how they directed Claude through this large scale Rust rewrite.
 
-[Article Dec 18, 2026
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)[Article Dec 18, 2026
 
 ### Salesforce’s Meir Amiel on why safeguards belong in architecture
 
@@ -184,13 +194,7 @@ Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen
 
 Claude Code
 
-(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
 
 ## Insights
 
@@ -276,7 +280,15 @@ Our best practices moved from the prompt to your setup. Here’s how to set up l
 
 [Learn more (opens in new tab)](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
-[Webinar On demand
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Webinar On demand
 
 ### From Claude Code to an AI-native SDLC
 
@@ -298,13 +310,7 @@ Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc
 
 ### How the Claude Code team uses Artifacts
 
-Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)[Webinar On demand
-
-### Claude Code: Foundations
-
-New to Claude Code? You’re in the right place. Join Anthropic's Claude Code specialist team for a hands-on introduction to…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-foundations-series)
+Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)
 
 ## Knowledge work
 

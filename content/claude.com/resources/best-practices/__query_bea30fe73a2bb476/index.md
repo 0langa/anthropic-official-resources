@@ -38,13 +38,11 @@ You can access Claude through your cloud provider, and now you want to bring it 
 
 Claude Code](https://claude.com/resources/webinars/best-practices-for-government-expanding-claude)
 
-[Webinar Upcoming | Dec 22, 2026
+[Webinar Upcoming | Multiple dates
 
-### Scheduled tasks: hand Claude the work you repeat every week
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-A live session with Andela on having Claude run your recurring work on a schedule while you’re away.
-
-Claude apps](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,28 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 255 resources
+Showing 12 of 258 resources
 
-[Article Jul 17, 2026
+[Article Jul 21, 2026
+
+### How Datadog built a “universal machine tool” for Claude Code
+
+Datadog has an agent write specifications for a deterministic kernel to write application code.
+‍
+
+Claude Code](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)[Article Jul 21, 2026
+
+### How Anthropic secures its AI-native software development lifecycle
+
+Anthropic Deputy CISO, Jason Clinton, details how the Security Engineering team secures a SDLC that has AI authoring 80% of merged code.
+
+Claude Code 2 more: Claude Tag and Claude EnterpriseClaude TagClaude Enterprise](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)[Article Jul 20, 2026
+
+### Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5
+
+Yusuke Kaji, General Manager of AI for Business at Rakuten, has been testing Claude models since Sep 2024. Here’s why he thinks Claude Fable 5 is a step change for long-running enterprise agents.
+
+Claude Code 2 more: Claude Cowork and Claude PlatformClaude CoworkClaude Platform](https://claude.com/resources/articles/working-at-the-frontier-rakuten)[Article Jul 17, 2026
 
 ### Zero risk isn't the job: a CISO's guide to agentic AI
 
@@ -120,22 +137,6 @@ Join Neel at Zed, and Ryadh at ClickHouse, alongside Musa, a member of Anthropic
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)[Article Jul 13, 2026
-
-### Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail
-
-Hebbia builds research and diligence software for financial professionals, and tests every new model against finance evals tied to expert outcomes. In testing, Claude Fable 5 posted the biggest accuracy gain its research team has recorded, and tracked complex queries that prior models kept dropping.](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail)[Article Jul 10, 2026
-
-### Working at the frontier: How Cognition trusts Claude Fable 5 to work through the night
-
-Silas Alberti, SVP of Research at Cognition, has tested nearly every Claude model inside Devin, the company's AI software engineer. Claude Fable 5 is the first he'd trust to leave running overnight.](https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night)[Webinar On demand
-
-### Cowork for Nonprofits
-
-Cowork is Claude you can hand off work to, not just chat with: you describe what you need, point it at the source material, and…
-
-Claude for Nonprofits 1 more: Claude CoworkClaude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/6fe9000c-3a48-42dd-a0aa-6b8c8d7811bb)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)
 
 [View more](https://claude.com/resources/best-practices?page=11)[View previous](https://claude.com/resources/best-practices?page=9)

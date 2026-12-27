@@ -16,6 +16,16 @@ This Claude Code workshop, presented with Tenex, is a 1.5 hour product experienc
 
 Claude Code](https://claude.com/resources/webinars/recurring-virtual-claude-code-workshop)
 
+[Article Dec 21, 2026
+
+### Getting the most out of Opus 5.6
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
+
 [Webinar On demand
 
 ### From Claude Code to an AI-native SDLC
@@ -40,12 +50,6 @@ The prerequisites and three steps for getting started: agree on targets, find yo
 
 Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
 
-[Article Dec 16, 2026
-
-### How the Claude Code team uses Artifacts
-
-Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)
-
 [Webinar Upcoming | Multiple dates
 
 ### Virtual Claude Code Workshop
@@ -58,9 +62,15 @@ Featured resource 1 of 5: Virtual Claude Code Workshop
 
 Advanced filters
 
-Showing 12 of 149 resources
+Showing 12 of 150 resources
 
-[Article Jul 17, 2026
+[Article Jul 20, 2026
+
+### Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5
+
+Yusuke Kaji, General Manager of AI for Business at Rakuten, has been testing Claude models since Sep 2024. Here’s why he thinks Claude Fable 5 is a step change for long-running enterprise agents.
+
+Claude Code 2 more: Claude Cowork and Claude PlatformClaude CoworkClaude Platform](https://claude.com/resources/articles/working-at-the-frontier-rakuten)[Article Jul 17, 2026
 
 ### Working at the frontier: How Cursor knew Claude Fable 5 was ready for the hardest 1% of problems
 
@@ -122,10 +132,6 @@ Claude Managed Agents
 
 Preview your in-progress work as a live, interactive web page—built from your full session context and shareable with your team.
 
-Claude Code](https://claude.com/resources/articles/artifacts-in-claude-code)[Article Jun 18, 2026
-
-### Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents
-
-Claude Code](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)
+Claude Code](https://claude.com/resources/articles/artifacts-in-claude-code)
 
 [View more](https://claude.com/resources/coding?page=7)[View previous](https://claude.com/resources/coding?page=5)

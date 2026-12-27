@@ -62,9 +62,19 @@ Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 368 resources
+Showing 12 of 370 resources
 
-[Article Jun 29, 2026
+[Article Jun 30, 2026
+
+### Loop engineering: Getting started with loops
+
+Learn how the Claude Code team defines agentic loops, with practical guidance on progressing from turn-based to goal-based, time-based, and proactive loops—and when to use each.
+
+Claude Code](https://claude.com/resources/articles/getting-started-with-loops)[Article Jun 29, 2026
+
+### Claude in Microsoft Foundry is now generally available
+
+Claude Platform](https://claude.com/resources/articles/claude-in-microsoft-foundry)[Article Jun 29, 2026
 
 ### Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud
 
@@ -112,18 +122,6 @@ Claude Design 1 more: Claude CodeClaude Code](https://claude.com/resources/artic
 
 From reconstructing Tang Dynasty architecture to polling a synthetic San Francisco, see what the winners of our latest hackathon built with Claude Opus 4.8 in a day.
 
-Claude Code](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon)[Article Jun 15, 2026
-
-### Meet the winners of the Built with Opus 4.7 Claude Code hackathon
-
-From medical training and electronics repair to coding education and factory maintenance, see the projects built by the winners of our latest virtual hackathon.
-
-Claude Code](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon)[Article Jun 10, 2026
-
-### The evolution of agentic surfaces: building with Claude Managed Agents
-
-As model intelligence and agentic harnesses evolve, Anthropic's Claude Managed Agents allows teams to build and deploy agents in production environments reliably at scale. Here’s why and how teams are using it.
-
-Claude Platform](https://claude.com/resources/articles/building-with-claude-managed-agents)
+Claude Code](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon)
 
 [View more](https://claude.com/resources/articles?page=18)[View previous](https://claude.com/resources/articles?page=16)

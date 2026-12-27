@@ -62,9 +62,21 @@ Featured resource 1 of 5: Turn ideas into physical objects with Claude 3D Builds
 
 Advanced filters
 
-Showing 12 of 368 resources
+Showing 12 of 370 resources
 
-[Article Sep 22, 2026
+[Article Sep 23, 2026
+
+### How to prepare for AI-driven code modernization projects
+
+How to organize AI-driven modernization projects for critical systems and regulated enterprises.
+
+Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Article Sep 23, 2026
+
+### How CodeRabbit, Power Digital, and ThoughtSpot scale with Snowflake and Vercel on Claude Marketplace
+
+CodeRabbit expanded its Vercel plan through Claude Marketplace, and Power Digital and ThoughtSpot expanded their Snowflake capacity using their existing Anthropic commitment.
+
+Claude Platform](https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace)[Article Sep 22, 2026
 
 ### Getting the most out of Opus 5.5 in Claude and Claude Code
 
@@ -127,18 +139,6 @@ Claude Code 2 more: Claude Enterprise and Claude TagClaude EnterpriseClaude Tag]
 
 Lina Ochman, Head of U.S. SMB at Anthropic, shares what she learned during our Claude SMB Tour, and what’s next for the program.
 
-Claude for Small Business](https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai)[Article Sep 10, 2026
-
-### T. Rowe Price brings more of Claude to its investment process
-
-T. Rowe Price's portfolio managers and analysts are working with Claude and Claude Cowork on fundamental research, and its developers are building investment tools with Claude Code.
-
-Claude apps 2 more: Claude Code and Claude CoworkClaude CodeClaude Cowork](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)[Article Sep 8, 2026
-
-### Reducing cost and improving performance with Claude Platform
-
-Tuning prompt caching, instructions, and effort can reduce Claude's cost without sacrificing application performance.
-
-Claude Platform](https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform)
+Claude for Small Business](https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai)
 
 [View more](https://claude.com/resources/articles?page=12)[View previous](https://claude.com/resources/articles?page=10)

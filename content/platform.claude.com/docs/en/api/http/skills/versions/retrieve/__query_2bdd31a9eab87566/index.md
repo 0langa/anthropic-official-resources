@@ -1,0 +1,149 @@
+# Get Skill Version
+
+GET/v1/skills/{skill\_id}/versions/{version}
+
+API versionAPI version: 2023-06-01
+
+StabilityStability: Stable
+
+LanguageLanguage: cURL
+
+
+
+This page documents an older API version, 2023-06-01. The page is no longer updated, but newer models and features also work with 2023-06-01. To read about them, [see this page for the latest version, 2026-10-21](https://platform.claude.com/docs/en/api/http/skills/versions/retrieve).
+
+##### Path parameters
+
+
+
+skill\_id: string
+
+Unique identifier for the skill.
+
+The format and length of IDs may change over time.
+
+
+
+version: string
+
+Identifies the skill version: a version ID, or the literal `latest` for the skill's most recent version.
+
+Requests carrying the `skills-2025-10-02` beta header address versions by their Unix epoch timestamp instead (e.g., "1759178010641129").
+
+##### Headers
+
+
+
+"anthropic-version": optional string
+
+The version of the Claude API you want to use.
+
+Read more about versioning and our version history [here](https://platform.claude.com/docs/en/api/versioning?version=2023-06-01).
+
+
+
+"anthropic-workspace-id": optional string
+
+Optional header to select the Workspace for this request. The value is a Workspace ID (for example, `wrkspc_011CZkZaBF1tNoB5wlCeusgy`).
+
+Only needed for credentials that can act on more than one Workspace. A credential that belongs to a specific Workspace may omit it; if sent, it must match that Workspace.
+
+##### Returns
+
+
+
+SkillVersion object{ type: "skill\_version", id, created\_at, 3 more }
+
+
+
+type: "skill\_version"
+
+Object type.
+
+For Skill Versions, this is always `"skill_version"`.
+
+defaultskill\_version
+
+id: string
+
+Unique identifier for this Skill Version. The id addresses the version in
+paths and pins it in references.
+
+
+
+created\_at: string
+
+ISO 8601 timestamp of when the skill was created.
+
+formatdate-time
+
+
+
+description: string
+
+Description of the skill version.
+
+This is extracted from the SKILL.md file in the skill upload.
+
+name: string
+
+The Skill's immutable kebab-case slug, set at creation from the first
+upload's SKILL.md frontmatter `name` (or its enclosing directory). Every
+later upload must resolve to the same value. Also the top-level directory
+of the Skill's mounted files and the base name of a downloaded archive.
+
+
+
+skill\_id: string
+
+Unique identifier for the skill.
+
+The format and length of IDs may change over time.
+
+Get Skill Version
+
+cURL
+
+```
+curl https://api.anthropic.com/v1/skills/$SKILL_ID/versions/$VERSION \
+    -H 'anthropic-version: 2023-06-01' \
+    -H "X-Api-Key: $ANTHROPIC_API_KEY"
+```
+
+Response 200
+
+
+
+```
+{
+  "id": "id",
+  "created_at": "2024-10-30T23:58:27.427722Z",
+  "description": "description",
+  "name": "name",
+  "skill_id": "skill_01JAbcdefghijklmnopqrstuvw",
+  "type": "skill_version"
+}
+```
+
+##### Response examples
+
+Response 200
+
+
+
+```
+{
+  "id": "id",
+  "created_at": "2024-10-30T23:58:27.427722Z",
+  "description": "description",
+  "name": "name",
+  "skill_id": "skill_01JAbcdefghijklmnopqrstuvw",
+  "type": "skill_version"
+}
+```
+
+Get Skill Version/
+
+Response examples
+
+[Discuss with Claude](https://claude.ai/new?q=Read+https%3A%2F%2Fplatform.claude.com%2Fdocs%2Fen%2Fapi%2Fhttp%2Fskills%2Fversions%2Fretrieve+so+that+I+can+ask+you+questions+about+it&surface=chat)Share pageLink copied

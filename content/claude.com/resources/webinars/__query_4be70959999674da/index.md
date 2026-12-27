@@ -62,9 +62,57 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 134 resources
+Showing 12 of 138 resources
 
 [Webinar On demand
+
+### Building Claude Commerce Agents
+
+AI is rapidly changing commerce, and consumer brands and platforms are on the move to respond. In today's webinar, Ali Shazal…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47093b0c-19ae-4e10-855d-e549d6c88763)[Webinar On demand
+
+### Maximizing Value from Claude Code
+
+The same completed task can cost two very different amounts depending on how you are using Claude Code. In this session, we'll…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/5ca27c0b-2eab-45d5-bded-b18e6a2f0d7c)[Webinar On demand
+
+### Claude in Microsoft Foundry: Tool Integrations in Practice
+
+A single well-crafted prompt only gets an agent so far. This session shows how to take agents further with tool integrations…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4e017033-014c-4089-9b6c-64ff1af7005b)[Webinar On demand
+
+### Getting Started with Claude Design
+
+You don't need to be a designer to build a polished, on-brand deck, one-pager or prototype. If you have Claude Enterprise, you…
+
+Claude Design
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/27daf206-7c74-4fb7-ada8-22920ee87d2a)[Webinar On demand
+
+### How to control costs and show ROI for Claude Code on Google Cloud
+
+Teams running Claude Code at scale eventually get the same two questions. What is this costing us, and are the results worth the…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/a4617e0d-1c9f-4009-81be-5576fe7b013d)[Webinar On demand
+
+### Claude on Google Cloud: Monitoring and Securing Agents at Scale
+
+Autonomous agents can now take actions across systems, make decisions without manual human review, and operate at scale. That…
+
+Claude Agent SDK
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/4c49d05a-b396-4b06-a6e1-2abe077ec059)[Webinar On demand
 
 ### Claude Science AMA: How to accelerate scientific discovery
 
@@ -112,55 +160,7 @@ Investing runs on documents: CIMs, data rooms, filings, models, memos, LP letter
 
 Claude Cowork
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)[Webinar On demand
-
-### Voice and Intelligence: Building the Human Interface for Customer Experience
-
-Scripted phone systems only handle what the script anticipated. Most callers want something it didn't. Voice agents that reason…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)[Webinar On demand
-
-### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
-
-The Claude lineup is wider than it has ever been: Fable 5 for frontier reasoning and long-horizon agentic work, Opus 4.8 for…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c32e19a5-c4d7-432d-b83c-ec12c4222ab6)[Webinar On demand
-
-### Claude in Microsoft Foundry: Building agents for production
-
-Claude models are now generally available in Microsoft Foundry. This session focuses on building for production. If you are a…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47751468-ae9d-4058-9262-bf18a36cfc6c)[Webinar On demand
-
-### Claude IT Setup for Nonprofits
-
-A working session for the person who administers Claude at your nonprofit, whether that's an IT lead, Security, or the staffer…
-
-Claude for Nonprofits
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/085e21f7-e307-48b7-80ae-1161b00e8960)[Webinar On demand
-
-### How to ship and scale agents with Claude Managed Agents
-
-Build and ship a working incident-investigator agent on Anthropic's Managed Agents platform: define an Agent, Environment, and…
-
-Claude Managed Agents
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/b984ba77-76c8-41b5-a527-0d6da8a7b2dd)[Webinar On demand
-
-### Evals for AI Agents: How Product Builders Get the Most Out of Every New Model
-
-Join Anthropic's Applied AI team for a session on evaluating AI agents. Most teams shipping AI agents can't tell whether a new…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2b66710b-1e1c-4f9d-abd6-f5ab4ba87662)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/3008911f-0ffd-4473-b176-7385ba425a7c)
 
 [View more](https://claude.com/resources/webinars?page=6)[View previous](https://claude.com/resources/webinars?page=4)
 

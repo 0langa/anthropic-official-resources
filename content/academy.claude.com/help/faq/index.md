@@ -31,7 +31,7 @@ If it opens a chat with Claude, type “contact support”, then select “Chat 
 If it opens a menu, select “Get help”.  
 If it opens the support chat, describe the problem there.  
   
-That button is hidden until you answer the cookie banner, and while search or an answer on the home page is open. Answers there don’t show “Chat with support”. If you still can’t reach the support chat, turn off any ad blocker and reload. Some organizations don’t have the support chat, so ask your Claude admin for help.
+That button is hidden until you answer the cookie banner, and while search or an answer on the home page is open. If you still can’t reach the support chat, turn off any ad blocker and reload. Some organizations don’t have the support chat, so ask your Claude admin for help.
 
 ## Migrating from Skilljar
 
@@ -129,7 +129,13 @@ You can change the speed in the video player: open the gear menu and choose a pl
 
 ### Are the videos available in my language?
 
-Most videos in Claude 101 and AI Fluency: Framework and foundations are dubbed in German, French, Japanese, and Korean. Almost everywhere else, including on Spanish and Chinese pages, the video plays in English. Its transcript, when there is one, is usually translated.
+Most videos in AI Fluency: Framework and foundations are dubbed in German, French, Japanese, and Korean. Almost everywhere else, including on Spanish and Chinese pages, the video plays in English. Its transcript, when there is one, is usually translated.
+
+### What does it mean when a course is “retiring soon”?
+
+We’re replacing some older courses with newer ones. There’s no retirement date yet, and you can keep taking a course until it retires. To earn its badge, pass its quizzes before it retires. Any badge you’ve earned will stay valid.  
+  
+The course page shows what replaces it. Your progress won’t carry over, because the old and new courses don’t cover exactly the same lessons.
 
 ### A code sample in a lesson doesn’t run (it uses a deprecated flag). Is this course out of date?
 
@@ -163,7 +169,26 @@ Academy currently sends only one email: a completion notification when you earn 
 
 ### Will my employer see my progress?
 
-Your employer sees your Academy progress only if you enrolled in a course (completing a lesson, taking a quiz, or signing in to save your progress can enroll you) or imported your history from a third-party course provider while signed in with your company’s Claude organization, or later moved a course into it. If you did, your organization’s owners and admins, and members whose role includes the Analytics permission, can see those courses, your email address or Claude account ID, your status, and the dates you enrolled, finished, and earned a badge. Your organization can also see the date and time each course record last changed, such as when you started or withdrew. They can also copy this information to systems outside Academy. Their reports never include quiz scores, attempts, or time spent. Courses that arrive from that provider after your import can also count toward your company if any course you imported does. Courses that count toward your personal account aren’t visible to any organization. If your company uses inference hooks, the hooks receive the conversations you have with Claude in Academy while signed in with its organization, including knowledge checks.
+Your employer sees your Academy progress only if you did at least one of these:  
+  
+• Enrolled in a course while signed in with your company’s Claude organization  
+• Imported your history from a third-party course provider while signed in with your company’s Claude organization  
+• Later moved a course into your company’s Claude organization  
+  
+Completing a lesson, taking a quiz, or signing in to save your progress can enroll you. Also, if any course you imported counts toward your company, courses that arrive from that provider after your import can count toward your company too.  
+  
+If you did at least one of the things in the list, your organization’s owners and admins, and members whose role includes the Analytics permission, can see:  
+  
+• The courses you enrolled in, imported, or moved this way  
+• Your email address or Claude account ID  
+• Your status  
+• The dates you enrolled, finished, and earned a badge  
+  
+Your organization can also see the date and time each course record last changed, such as when you started or withdrew. The people who can see your information can also copy all of it to systems outside Academy. Their reports never include quiz scores, attempts, or time spent.  
+  
+Courses that count toward your personal account aren’t visible to any organization. The exception is if you upgrade your personal account to a Team plan without keeping it separate. Your account then becomes that Team’s organization, so those courses, including ones from before the upgrade, appear in its reports.  
+  
+If your company uses inference hooks, the hooks receive the conversations you have with Claude in Academy while signed in with your company’s Claude organization, including knowledge checks.
 
 ### How do I delete my account? Does this delete my data in Skilljar also?
 

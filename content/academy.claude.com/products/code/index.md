@@ -59,21 +59,21 @@ Admin setup](https://academy.claude.com/products/code/setup)
 
 [View all webinars](https://academy.claude.com/all)
 
-[Recurring
+[Recording · Dec 15
 
 ### Claude Code: Foundations 
 
 A hands-on intro to Claude Code: install the CLI, fix a live bug, teach it your codebase with claude.md, and scale agents via MCP.
 
-·Recurring
+·Recording·Dec 15
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recurring
+ (opens in new tab)](https://claude.com/resources/webinars/claude-code-foundations-series)[Recording · Dec 8
 
 ### Claude Code: Advanced 
 
-Go deep on Claude Code power skills: context engineering, MCP, hooks and permissions, and agent orchestration in a real codebase.
+Go deep on Claude Code power moves: context engineering with CLAUDE.md, MCP, permissions, hooks, and agent orchestration in a real codebase.
 
-·Recurring
+·Recording·Dec 8
 
  (opens in new tab)](https://claude.com/resources/webinars/claude-code-workshop-advanced)[Upcoming · Jan 20, 3:00 PM GMT
 
@@ -142,4 +142,4 @@ JLAPNM
 
 ## Browse it all
 
-[Tutorials13 tutorials](https://academy.claude.com/all)[Courses8 courses](https://academy.claude.com/all)[Claude Code docs code.claude.com (opens in new tab)](https://code.claude.com/docs)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Tutorials5 tutorials](https://academy.claude.com/all)[Courses8 courses](https://academy.claude.com/all)[Claude Code docs code.claude.com (opens in new tab)](https://code.claude.com/docs)[Developer blog claude.dev (opens in new tab)](https://claude.dev/)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

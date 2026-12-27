@@ -4,9 +4,9 @@ Admin resources for rolling Claude out to your organization: identity, governanc
 
 ## Start here
 
-[### Read the enterprise admin guide
+[### Read the Enterprise Owner Guide
 
-The four phases of an Enterprise plan rollout: technical setup, launch, enablement, and scaling adoption.
+Five steps for an Enterprise plan rollout, from gathering your launch team to measuring the results.
 
 Open the guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[### Make your rollout decisions
 
@@ -18,7 +18,7 @@ Recruit champions in each department to model real workflows and drive adoption 
 
 Build your program](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[### Run structured training
 
-Sequence kickoff sessions, role-specific workshops, and office hours for each cohort you onboard.
+Open with your sponsor, have people try a real task, and run a follow-up session for each department.
 
 Plan training](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)[### Share Anthropic courses
 

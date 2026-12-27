@@ -30,7 +30,7 @@ Claude connects directly to financial data providers through integrations called
 - **Daloopa:** Provides financial data from 3,500+ public companies, including SEC filings, financial statements, and operational KPIs.
 - **Morningstar:** Offers investment research, fair value estimates, economic moat ratings, and proprietary analytical metrics.
 
-These integrations allow you to pull financial data directly into your analysis without switching between platforms. For setup instructions and detailed capabilities, see [Using Daloopa for Financial Analysis(opens in new tab)](https://support.claude.com/en/articles/12220011-using-daloopa-for-financial-analysis) and [Using Morningstar for Investment Research(opens in new tab)](https://support.claude.com/en/articles/12220057-using-morningstar-for-investment-research).
+These integrations allow you to pull financial data directly into your analysis without switching between platforms. To connect them and see what each one can do, see the marketplace listings for [Daloopa(opens in new tab)](https://claude.com/marketplace/plugins/daloopa-connector) and [Morningstar(opens in new tab)](https://claude.com/marketplace/plugins/morningstar-connector).
 
 ### Document creation and analysis[](https://academy.claude.com/tutorials/claude-for-financial-services-overview)
 
@@ -112,6 +112,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

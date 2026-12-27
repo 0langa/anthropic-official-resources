@@ -56,7 +56,7 @@ The tables below map this model to each product. Use them as a starting point fo
 
 Signature move: **iterate**. Refining through follow-up turns.
 
-<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Durability level</th><th class="border-b border-strong p-sm text-left font-medium">Features</th><th class="border-b border-strong p-sm text-left font-medium">Teaching approach</th><th class="border-b border-strong p-sm text-left font-medium">Discernment check</th></tr></thead><tbody><tr><td class="border-b p-sm">Basic</td><td class="border-b p-sm">Iteration, model selection, file uploads, web search</td><td class="border-b p-sm">Show, then let people explore with their own tasks</td><td class="border-b p-sm">Is this response actually usable, or does it need another turn?</td></tr><tr><td class="border-b p-sm">Middle</td><td class="border-b p-sm">Artifacts, thinking and effort, connectors</td><td class="border-b p-sm">Pair creation with format specification; position higher effort as "when you want Claude to think harder"</td><td class="border-b p-sm">Read the thinking. Does the reasoning hold, or did Claude just sound confident?</td></tr><tr><td class="border-b p-sm">Lasting</td><td class="border-b p-sm">Projects, custom instructions, memory</td><td class="border-b p-sm">Show how a well-set-up Project changes every conversation in it</td><td class="border-b p-sm">Is your Project feeding Claude the right context, or just more context?</td></tr></tbody></table>
+<table class="w-full text-body"><thead><tr><th class="border-b border-strong p-sm text-left font-medium">Durability level</th><th class="border-b border-strong p-sm text-left font-medium">Features</th><th class="border-b border-strong p-sm text-left font-medium">Teaching approach</th><th class="border-b border-strong p-sm text-left font-medium">Discernment check</th></tr></thead><tbody><tr><td class="border-b p-sm">Basic</td><td class="border-b p-sm">Iteration, model selection, file uploads, web search</td><td class="border-b p-sm">Show, then let people explore with their own tasks</td><td class="border-b p-sm">Is this response actually usable, or does it need another turn?</td></tr><tr><td class="border-b p-sm">Middle</td><td class="border-b p-sm">Artifacts, thinking and effort, connectors</td><td class="border-b p-sm">Pair creation with format specification; position higher effort as "when you want Claude to think harder"</td><td class="border-b p-sm">Ask Claude to explain its reasoning. Does it hold up, or did Claude just sound confident?</td></tr><tr><td class="border-b p-sm">Lasting</td><td class="border-b p-sm">Projects, custom instructions, memory</td><td class="border-b p-sm">Show how a well-set-up Project changes every conversation in it</td><td class="border-b p-sm">Is your Project feeding Claude the right context, or just more context?</td></tr></tbody></table>
 
 ### Claude Code[](https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum)
 
@@ -82,6 +82,6 @@ Was this helpful?
 
 - [Claude 101
 
-  ·Course·13 lessons·1 quiz·2.5 hr
+  ·Course·9 lessons·1 quiz·1.5 hr
 
   ·Course](https://academy.claude.com/courses/claude-101)[Start Claude 101](https://academy.claude.com/courses/claude-101)

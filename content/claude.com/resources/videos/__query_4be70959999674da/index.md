@@ -18,6 +18,24 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
+[Video 12 min watch
+
+### Running agents across Uber
+
+Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=H7RaHot-U7s)
+
 [Video 14 min watch
 
 ### Migrating the Messages API from Python to Rust
@@ -38,24 +56,6 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
-[Video 3 min watch
-
-### How to get the most out of Claude Duet
-
-Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
-
-Claude Duet
-
-(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
-
-[Video 9 min watch
-
-### How AI is being used in medical research
-
-At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.
-
-(opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -70,9 +70,23 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 12 of 63 resources
+Showing 12 of 65 resources
 
 [Video 5 min watch
+
+### Can you trust what AI tells you?
+
+How much you can trust an AI depends on what you’re asking.
+
+(opens in new tab)](https://www.youtube.com/watch?v=cIMlBw2nqfA)[Video 22 min watch
+
+### How Ramp engineers work with AI agents at every step
+
+Ramp runs AI agents across its engineering lifecycle: writing code, reviewing it, watching production, and root-causing incidents.
+
+Claude Code
+
+(opens in new tab)](https://www.youtube.com/watch?v=i4odXOmgMLw)[Video 5 min watch
 
 ### What happens when you talk to AI?
 
@@ -142,18 +156,6 @@ DoorDash runs Claude Code across their entire company and recently gave every on
 
 Claude Code 1 more: Claude CoworkClaude Cowork
 
-(opens in new tab)](https://www.youtube.com/watch?v=hyqLNX3VExQ)[Video 1 min watch
-
-### Photographing the stars with Claude
-
-The Milky Way is invisible to the naked eye but that didn't stop Shane Auckland from chasing it.
-
-(opens in new tab)](https://www.youtube.com/watch?v=8--srKGAaMQ)[Video 3 min watch
-
-### Claude Fable 5: working at the frontier
-
-We asked 5 teams what’s now possible with Claude Fable 5.
-
-(opens in new tab)](https://www.youtube.com/watch?v=fQ3BuPPfovk)
+(opens in new tab)](https://www.youtube.com/watch?v=hyqLNX3VExQ)
 
 [View more](https://claude.com/resources/videos?page=6)[View previous](https://claude.com/resources/videos?page=4)

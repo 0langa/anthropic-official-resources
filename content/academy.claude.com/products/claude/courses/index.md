@@ -72,9 +72,9 @@ Learn to collaborate with AI effectively, efficiently, ethically, and safely usi
 
 [## Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
 
-·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
+·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101)
 
 [## Deploying Claude Enterprise with confidence: The five decisions that shape your rollout
 

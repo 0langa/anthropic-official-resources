@@ -1,16 +1,14 @@
 ![Anthropic x Tenex](https://assets.claude.com/b2457b8378771910ed5e25c50ff2d8217feb75fc.png)
 
-Multiple dates
+On demand
 
 # Virtual Claude Workshop
-
-#### Multiple sessions available. Choose your preferred date and time on the form.
 
 This Claude Workshop, presented with Tenex, is a 1.5 hour product experience for business leaders who live in documents, spreadsheets, decks, and cross-tool workflows — Finance, Operations, Marketing, HR, Legal, Sales. The focus is the product, the people who build it, and the work you do every week.
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 Your registration data is processed by Tenex to facilitate your attendance and participation at the webinar, including check-in and event updates. It will also be used for post-event follow-up. See the [Tenex Privacy Policy](https://www.tenex.co/privacy-policy) for more on how Tenex processes your data.
 

@@ -18,6 +18,14 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=ghg9q7ptPtg)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
 [Video 12 min watch
 
 ### Running agents across Uber
@@ -48,16 +56,6 @@ Claude Code
 
 (opens in new tab)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
-[Video 3 min watch
-
-### How to get the most out of Claude Duet
-
-Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.
-
-Claude Duet
-
-(opens in new tab)](https://www.youtube.com/watch?v=GdhaI9s6Unc)
-
 [Video 7 min watch
 
 ### Claude Code Review, explained
@@ -72,9 +70,15 @@ Featured resource 1 of 5: Claude Code Review, explained
 
 Advanced filters
 
-Showing 5 of 64 resources
+Showing 6 of 65 resources
 
-[Video 3 min watch
+[Video 1 min watch
+
+### Photographing the stars with Claude
+
+The Milky Way is invisible to the naked eye but that didn't stop Shane Auckland from chasing it.
+
+(opens in new tab)](https://www.youtube.com/watch?v=8--srKGAaMQ)[Video 3 min watch
 
 ### Claude Fable 5: working at the frontier
 
@@ -112,6 +116,6 @@ Claude Code 1 more: Claude CoworkClaude Cowork
 
 (opens in new tab)](https://www.youtube.com/watch?v=9DHZLw5653E)
 
-Showing 5 of 64 resources
+Showing 6 of 65 resources
 
 [View previous](https://claude.com/resources/videos?page=5)

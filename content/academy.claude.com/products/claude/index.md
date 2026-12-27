@@ -6,9 +6,9 @@ Your thinking partner for big ambitions: work through a problem, pressure-test a
 
 [### Claude 101
 
-Learn to use Claude for everyday work, from your first conversation and effective prompting to projects, artifacts, skills, and connected tools.
+Collaborate with Claude on work you care about, from your first message to a result you're ready to share.
 
-·Course·13 lessons · 1 quiz·2.5 hr](https://academy.claude.com/courses/claude-101)
+·Course·9 lessons · 1 quiz·1.5 hr](https://academy.claude.com/courses/claude-101)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.light-khg817wt.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h1zlg9b3.png)
 
@@ -97,9 +97,9 @@ Turn sales losses and competitive data into ready-to-use battlecards with winnin
 - [Choosing a Claude model for workTutorial7 min
 
   ·Tutorial·7 min](https://academy.claude.com/tutorials/choosing-a-claude-model-for-work)
-- [Claude Enterprise Administrator GuideTutorial20 min
+- [Claude Enterprise Owner GuideTutorial30 min
 
-  ·Tutorial·20 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
+  ·Tutorial·30 min](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide)
 - [Claude for financial services overviewTutorial4 min
 
   ·Tutorial·4 min](https://academy.claude.com/tutorials/claude-for-financial-services-overview)
@@ -111,7 +111,7 @@ Turn sales losses and competitive data into ready-to-use battlecards with winnin
 
 [View all webinars](https://academy.claude.com/all)
 
-[Upcoming · Dec 22, 10:00 AM PT
+[Recording · Dec 22
 
 ### Scheduled tasks: hand Claude the work you repeat every week 
 
@@ -119,30 +119,28 @@ See how Claude runs your recurring work on a schedule, with live demos of weekly
 
 CHEA
 
-·Upcoming·Dec 22·10:00 AM PT
+·Recording·Dec 22
 
- (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Recording · Dec 15
+ (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Recording · Dec 21
 
-### How legal teams can get started with Claude 
+### Virtual Claude Workshop 
 
-See how Claude supports legal work from contract review to research and drafting, with ready-made artifacts and Word and Outlook.
+Hands-on workshop showing Claude, Claude for Excel and PowerPoint, and connectors tackle a real business workday and build tools for your role.
 
-RM
+·Recording·Dec 21
 
-·Recording·Dec 15
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Recording · Dec 18
 
- (opens in new tab)](https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude)[Recording · Dec 8
+### Connectors: put Claude to work in the tools you use every day 
 
-### Best Practices for Government: IT Modernization with Claude 
+See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
 
-A government tech leader shares how to securely modernize legacy systems with Claude, where to start, and how to stay in control.
+CHEA
 
-CTCCMC
+·Recording·Dec 18
 
-·Recording·Dec 8
-
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)
+ (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)
 
 ## Browse it all
 
-[Use cases69 use cases](https://academy.claude.com/all)[Tutorials90 tutorials](https://academy.claude.com/all)[Courses14 courses](https://academy.claude.com/all)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)
+[Use cases66 use cases](https://academy.claude.com/all)[Tutorials79 tutorials](https://academy.claude.com/all)[Courses14 courses](https://academy.claude.com/all)[Help Center support.claude.com (opens in new tab)](https://support.claude.com/)

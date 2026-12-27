@@ -1,4 +1,4 @@
-Multiple dates
+On demand
 
 # Building your first workflow with Cowork
 
@@ -8,7 +8,7 @@ This session will be most valuable if you come with connectors ready to connect!
 
 Register for the webinar
 
-Fill out the form below to reserve your seat.
+Fill out the form below to watch on demand.
 
 By submitting, you acknowledge the Anthropic [Privacy Policy(opens in new tab)](https://www.anthropic.com/legal/privacy).
 

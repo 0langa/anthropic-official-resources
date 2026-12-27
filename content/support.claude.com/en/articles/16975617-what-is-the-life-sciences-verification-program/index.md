@@ -98,7 +98,7 @@ To apply to the Life Sciences Verification Program:
 
 4. **Your organization's admin applies.** Only an Admin, Owner, or Primary Owner for your organization can submit. The application takes about 15 minutes, starting with a business verification step.
 
-5. **We review.** Decisions typically come within about three business days. We may email your admin for more details first.
+5. **We review.** Reviews can take a couple of weeks or longer. We may email your admin for more details first.
 
 6. **You set up access.** When your application is approved, your account team will let you know and send you a guide to get started for your plan. We provision the grant to your organization automatically.
 

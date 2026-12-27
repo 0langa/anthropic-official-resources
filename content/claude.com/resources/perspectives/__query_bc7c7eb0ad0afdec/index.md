@@ -16,6 +16,14 @@ Jess Yan, Claude Managed Agents product manager, shares how she uses the product
 
 Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
 
+[Video 24 min watch
+
+### Mike Krieger x David Rosenthal: What's next for startups
+
+Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026.
+
+(opens in new tab)](https://www.youtube.com/watch?v=YacP2xlzrlY)
+
 [Article Dec 18, 2026
 
 ### Salesforce’s Meir Amiel on why safeguards belong in architecture
@@ -40,14 +48,6 @@ At the Garvan Institute of Medical Research in Sydney, scientists are working wi
 
 (opens in new tab)](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
 
-[Article Nov 23, 2026
-
-### KPMG's Todd Lohr on AI when your data is also your clients' data
-
-Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
-Claude Enterprise](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
-
 [Article Apr 29, 2026
 
 ### Product development in the agentic era
@@ -60,9 +60,17 @@ Featured resource 1 of 5: Product development in the agentic era
 
 Advanced filters
 
-Showing 12 of 71 resources
+Showing 12 of 72 resources
 
-[Webinar Oct 13, 2026
+[Video 33 min watch
+
+### Building secure agents for knowledge work
+
+Katelyn Lesse sat down with Dan Shipper and Willie William at Every to talk about the AI coworker they built.
+
+Claude Platform
+
+(opens in new tab)](https://www.youtube.com/watch?v=z7cNbsr3b5s)[Webinar Oct 13, 2026
 
 ### DRI-ing Your Career
 
@@ -135,12 +143,6 @@ Claude Code 1 more: Claude EnterpriseClaude Enterprise](https://claude.com/resou
 
 How to organize AI-driven modernization projects for critical systems and regulated enterprises.
 
-Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)[Webinar On demand
-
-### How to Roadmap with Decisions Rather Than Dates
-
-Many of the "best practices" of engineering leadership have been built around managing dates, timelines and priorities. However,…
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9a769404-8a44-4f91-a54a-04769f055854)
+Claude Code](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)
 
 [View more](https://claude.com/resources/perspectives?page=3)[View previous](https://claude.com/resources/perspectives)

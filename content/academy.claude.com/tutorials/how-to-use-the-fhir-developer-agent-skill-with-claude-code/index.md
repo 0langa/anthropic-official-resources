@@ -26,10 +26,8 @@ Was this helpful?
 
 ## Up next
 
-- [![](https://academy.claude.com/assets/v1/thumbnail.dark-m5s78v7v.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-m5s78v7v.png)
+- [Claude Code 101
 
-  How to use the Nextflow Deployment agent skill with Claude Code
+  ·Course·12 lessons·1 quiz·1.5 hr
 
-  ·Tutorial·3 min
-
-  ·Tutorial](https://academy.claude.com/tutorials/how-to-use-the-nextflow-deployment-agent-skill-with-claude-code)[Start How to use the Nextflow Deployment agent skill with Claude Code](https://academy.claude.com/tutorials/how-to-use-the-nextflow-deployment-agent-skill-with-claude-code)
+  ·Course](https://academy.claude.com/courses/claude-code-101)[Start Claude Code 101](https://academy.claude.com/courses/claude-code-101)

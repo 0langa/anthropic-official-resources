@@ -256,7 +256,7 @@ You can change effort through any of the following:
 
 - **`/effort`:** run `/effort` with no arguments to open an interactive slider, `/effort` followed by a level name to set it directly, or `/effort auto` to reset to the model default
 - **In `/model`:** while selecting a model, use the left/right arrow keys to adjust the effort slider
-- **Settings:** set `effortLevel` to `low`, `medium`, `high`, or `xhigh` in your settings file
+- **Settings:** set `effortLevel` to `low`, `medium`, `high`, or `xhigh` in a project's settings file. New sessions in that project start there, even if you saved another level with `/effort`. In your user settings file, set it for each model under [`modelSettings`(opens in new tab)](https://code.claude.com/docs/en/settings-reference), because Opus 5.5 and later models ignore a top-level `effortLevel` there
 - **Environment variable:** set `CLAUDE_CODE_EFFORT_LEVEL` to a level name or `auto`
 
 **For one skill or subagent:**
@@ -311,7 +311,7 @@ The session header. After you confirm, the level appears next to the model name 
 
 When more than one method sets the effort, the one nearest the top of the order below wins.
 
-Simulation: toggle four ways of setting Claude Code's effort level on or off and pick a level for each to see which one wins. Teaches that the setting nearest the top of a fixed order governs, overriding the rest.
+Simulation: toggle four layers that can set Claude Code's effort level, plus an always-on model default, and see which one wins in a result panel. It teaches that the highest-priority active layer overrides the rest.
 
 Which setting wins
 
@@ -355,7 +355,7 @@ lowmediumhighxhigh
 
 `off`
 
-The level a new session starts at. Takes low through xhigh, not max.
+The level a new session starts at. Takes low through xhigh, not max. Opus 5.5 and later models ignore a top-level effortLevel in your user settings file.
 
 5
 
@@ -375,7 +375,7 @@ highresolved from layer 3, set during this session
 
 An organization cap, if you have one, trims the levels available at every layer. The order stays the same.
 
-Whatever wins above, your organization may cap it. On Enterprise plans an admin can set a [maximum effort level per model(opens in new tab)](https://code.claude.com/docs/en/model-config). Levels above the cap do not appear in the `/effort` picker, and if you ask for one with `/effort` or `--effort`, Claude Code runs at the cap and tells you so.
+Whatever wins above, your organization may cap it. On Enterprise plans an admin can set a [maximum effort level per model(opens in new tab)](https://code.claude.com/docs/en/model-config). Levels above the cap do not appear in the `/effort` picker, and if you ask for one with `/effort` or `--effort`, Claude Code runs at the cap instead.
 
 ## Worked example[](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code)
 

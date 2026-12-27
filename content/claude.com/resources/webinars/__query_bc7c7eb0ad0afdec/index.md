@@ -62,9 +62,13 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 135 resources
+Showing 12 of 138 resources
 
-[Webinar Dec 9, 2026
+[Webinar Dec 14, 2026
+
+### Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex
+
+A hands-on workshop with Tenex for security leaders: build a Claude workflow that triages findings and assigns owners.](https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex)[Webinar Dec 9, 2026
 
 ### Building Long-Running Agents for Finance with Rogo and Claude](https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude)[Webinar On demand
 
@@ -128,15 +132,7 @@ Claude for Nonprofits 1 more: Claude EnterpriseClaude Enterprise
 
 A briefing for CISOs and security leaders on what attackers can do with AI now, and how to adjust your security program.
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)[Webinar On demand
-
-### Unified Claude: What it means for admins
-
-Chat and Cowork are coming together into a single, simpler Claude experience across web, desktop, and mobile.
-
-Claude Enterprise 2 more: Claude Cowork and Claude appsClaude CoworkClaude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c402db73-e287-4a64-86fc-36a0ee99e911)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e21fa53c-2d84-445a-b1e9-1bfa3ec759dd)
 
 [View more](https://claude.com/resources/webinars?page=3)[View previous](https://claude.com/resources/webinars)
 

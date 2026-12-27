@@ -2,7 +2,7 @@
 
 
 
-8 tutorials
+10 tutorials
 
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-fekvnpra.png)
 
@@ -12,6 +12,14 @@ Put a few examples in your prompt to show Claude the format and tone you want.
 
 ·7 min](https://academy.claude.com/tutorials/add-examples-to-a-prompt)
 
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-i892kb8s.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i892kb8s.png)
+
+## Get reliable JSON output from Claude
+
+Tell Claude exactly what JSON you need, and check that Claude finished writing it.
+
+·8 min](https://academy.claude.com/tutorials/get-reliable-json-output-from-claude)
+
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-hovv68mn.png)
 
 ## One request, a workflow, or an agent
@@ -19,6 +27,14 @@ Put a few examples in your prompt to show Claude the format and tone you want.
 Test the simplest option first to choose whether your feature on Claude needs a single request, a workflow, or an agent.
 
 ·10 min](https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent)
+
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-iicqprit.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-iicqprit.png)
+
+## Send Claude the whole conversation with each new message
+
+Save every message in a list and send Claude the whole list, so Claude always knows what's been said.
+
+·5 min](https://academy.claude.com/tutorials/send-claude-the-whole-conversation)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-h18unnjf.png)
 
@@ -52,13 +68,13 @@ Stream Claude's replies from the Messages API so your users can start reading wh
 
 ·10 min](https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives)
 
-[![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-o4itmdcn.png)
+[![](https://academy.claude.com/assets/v1/thumbnail.dark-i5tm3t36.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-i5tm3t36.png)
 
-## What is Claude Managed Agents?
+## Structure a prompt with XML tags
 
-See what Claude Managed Agents lets you build, to decide if it fits your project.
+Wrap each part of your prompt in a descriptive XML tag to help Claude tell the parts apart.
 
-·4 min](https://academy.claude.com/tutorials/what-is-claude-managed-agents)
+·7 min](https://academy.claude.com/tutorials/structure-a-prompt-with-xml-tags)
 
 [![](https://academy.claude.com/assets/v1/thumbnail.dark-np36c4rh.png)![](https://academy.claude.com/assets/v1/thumbnail.dark-np36c4rh.png)
 

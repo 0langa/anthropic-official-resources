@@ -26,7 +26,7 @@ Fill out the form below to reserve your seat.
 
 **Before you come:**
 
-You should be comfortable reading code. Set up your laptop before you join: Claude Code installed and signed in with any paid Claude plan (use your company’s if you have one), plus git and Node. You'll also want a GitHub account to open the pull request. 90 minutes isn't long enough to install anything, so run your first prompt before the session starts. We'll provide the practice repo, so no company code is needed.
+You should be comfortable reading code. Set up your laptop before you join: Claude Code installed and signed in with any paid Claude plan (use your company’s if you have one), plus git and Node. Update Claude Code to the latest version. You’ll also want a GitHub account, with GitHub’s command line tool (gh) installed and signed in, to open the pull request. 90 minutes isn't long enough to install anything, so run your first prompt before the session starts. We'll provide the practice repo, so no company code is needed.
 
 The workshop is free; you’ll need any paid Claude plan to follow along. Register to save your spot, and we’ll send you the link to join.
 

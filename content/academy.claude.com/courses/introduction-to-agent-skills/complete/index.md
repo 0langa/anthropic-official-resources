@@ -22,7 +22,7 @@ Run long, hands-off Claude Code sessions you can trust: steer, configure, automa
 
 Delegate tasks to Claude Code subagents that work in their own context windows and return focused summaries.
 
-·4 lessons·45 min](https://academy.claude.com/courses/introduction-to-subagents)
+·4 lessons·30 min](https://academy.claude.com/courses/introduction-to-subagents)
 
 [### Claude Code 101
 

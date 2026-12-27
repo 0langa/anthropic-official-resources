@@ -50,7 +50,7 @@ You can trigger a manual sync from two places in your admin settings.
 
 2. Click "Check for updates" under **SCIM sync**:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312613548/44cd5970ee3c3b2c7f8dcd592d71/image+%2824%29.png?expires=1797942600&amp;signature=b7b36571f1ccfcdefe778a25c03748d39021eb528c2ded7fc49229dea603bddb&amp;req=diMmFM9%2FnoRbUfMW1HO4zW4gbTKkMc%2Byrgfl7PnOiumiUoy3c231r35d1idQ%0A%2FTE8%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2312613548/44cd5970ee3c3b2c7f8dcd592d71/image+%2824%29.png?expires=1798372800&amp;signature=ebd773b09be180f465a5f22beb7612daf1242c615219a8a5b7e236ebabf20491&amp;req=diMmFM9%2FnoRbUfMW1HO4zW4gbT2uMs%2B8rgfl7PnOiukvvHk9vQNI6gnnczzA%0AQ0vy%0A)
 
 3. In the dialog that opens, review the preview, which shows changes to members but not groups. Then click "Sync."
 
