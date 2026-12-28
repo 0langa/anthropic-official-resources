@@ -34,7 +34,7 @@ These differ from regular chats in several ways:
 
 When starting a new chat with Claude outside of a project, you'll see a ghost icon in the upper right corner of your screen:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719768744/c7a2fa56cf284e48472f3b9c4dbf/030563f8-9f97-4891-a749-9ae95968a063?expires=1798030800&amp;signature=6af76039f3ef6b86565eb55d9dd61635acd36d3b3aededc0ab62e649305d309c&amp;req=dScmH854lYZbXfMW1HO4zeUcugq9beWDDCAt3Cx%2FSO3XvpNmT64Ixf0Zc%2Bwc%0AhwTetuw3PU7tgL1Q9Mo%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1719768744/c7a2fa56cf284e48472f3b9c4dbf/030563f8-9f97-4891-a749-9ae95968a063?expires=1798468200&amp;signature=3df402f41bab6bddfcd45e6a67493f60e15ec5e7c1e065ed4595796f3677bd17&amp;req=dScmH854lYZbXfMW1HO4zeUcugq5aO2JDCAt3Cx%2FSO1n6R78Tg4EYa5parpd%0AG67OGwRoAYkczNYjMxY%3D%0A)
 
 1. Click the ghost icon to enable incognito mode.
 

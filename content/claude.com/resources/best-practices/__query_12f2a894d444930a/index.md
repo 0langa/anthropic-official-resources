@@ -40,11 +40,9 @@ Claude Code](https://claude.com/resources/webinars/best-practices-for-government
 
 [Webinar Upcoming | Multiple dates
 
-### Claude Code, Level 2: From One Change to Whole Projects
+### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 
-90-minute virtual workshop where you take one engineering project from plan to reviewed pull request, with Claude Code doing the heavy lifting.
-
-Claude Code](https://claude.com/resources/webinars/claude-code-level-2)
+A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)
 
 [Article Jul 16, 2026
 
@@ -58,9 +56,17 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 257 resources
+Showing 12 of 258 resources
 
 [Article Apr 10, 2026
+
+### Seeing like an agent: how we design tools in Claude Code
+
+Learn how the Claude Code team designs, tests, and evolves tools by thinking from the model's point of view.
+
+Claude Code 1 more: Claude PlatformClaude Platform
+
+(opens in new tab)](https://claude.dev/blog/seeing-like-an-agent/)[Article Apr 10, 2026
 
 ### Preparing your security program for AI-accelerated offense
 
@@ -141,14 +147,6 @@ You’ve completed your first tasks with Claude Code. You know how to give it co
 
 Claude Code 1 more: MCPMCP
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)[Article Mar 24, 2026
-
-### Harness design for long-running application development
-
-Harness design is key to performance at the frontier of agentic coding. Here's how we pushed Claude further in frontend design and long-running autonomous software engineering.
-
-Claude Platform
-
-(opens in new tab)](https://www.anthropic.com/engineering/harness-design-long-running-apps)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)
 
 [View more](https://claude.com/resources/best-practices?page=18)[View previous](https://claude.com/resources/best-practices?page=16)

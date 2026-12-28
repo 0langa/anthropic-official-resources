@@ -68,7 +68,17 @@ MCOALF
 
 [View all](https://academy.claude.com/all?status=on-demand)
 
-[Recording · Dec 21
+[Recording · Dec 22
+
+### Scheduled tasks: hand Claude the work you repeat every week 
+
+See how Claude runs your recurring work on a schedule, with live demos of weekly digests, inbox watches, and morning briefs.
+
+CHEA
+
+·Recording·Dec 22
+
+ (opens in new tab)](https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat)[Recording · Dec 21
 
 ### Virtual Claude Workshop 
 
@@ -76,17 +86,17 @@ Hands-on workshop showing Claude, Claude for Excel and PowerPoint, and connector
 
 ·Recording·Dec 21
 
- (opens in new tab)](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Recording · Dec 17
+ (opens in new tab)](https://claude.com/resources/webinars/recurring-virtual-claude-workshop)[Recording · Dec 18
 
-### Meet Claude Duet: Your Proactive Agent for Work 
+### Connectors: put Claude to work in the tools you use every day 
 
-Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
+See how connectors bring your email, calendar, files and chat into Claude so it can take action on your everyday work.
 
-KAGMNZ
+CHEA
 
-·Recording·Dec 17
+·Recording·Dec 18
 
- (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Recording · Dec 17
+ (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Recording · Dec 17
 
 ### Unified Claude: Security and admins Q&A session 
 
@@ -97,6 +107,16 @@ APAR
 ·Recording·Dec 17
 
  (opens in new tab)](https://claude.com/resources/webinars/unified-claude-security-and-admins-q-and-a-session)[Recording · Dec 17
+
+### Meet Claude Duet: Your Proactive Agent for Work 
+
+Meet Claude Duet, a proactive agent app for busy professionals, with new capabilities since the research preview and how to stay in control.
+
+KAGMNZ
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/meet-claude-duet)[Recording · Dec 17
 
 ### From Claude Code to an AI-native SDLC 
 
@@ -136,24 +156,4 @@ SS
 
 ·Recording·Nov 19
 
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)[Recording · Nov 18
-
-### How the Claude Code team does code review 
-
-How the Claude Code team cut reverts 40% while doubling merged PRs, with AI review, risk-based human approval, and evals.
-
-ML
-
-·Recording·Nov 18
-
- (opens in new tab)](https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review)[Recording · Nov 12
-
-### Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One 
-
-A same-day staff guide to connecting your files and using Claude for Nonprofits skills to draft a year-end appeal in your voice.
-
-MW
-
-·Recording·Nov 12
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one)
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)

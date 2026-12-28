@@ -15,7 +15,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/all/index.md",
-    "sha256": "3371619d1f56110b6040cd3c525dbe54b7b51bfe64720cca66e31f75e15808d2",
+    "sha256": "c915cc52257a181456f9d98dbf9b9705ece487ea64ca2461119047a6745d8b7c",
     "source_url": "https://academy.claude.com/all",
     "status": "archived",
     "text_validation": "complete",
@@ -175,7 +175,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/collections/nonprofits/index.md",
-    "sha256": "683e99ed6e749e7eac76a5ea41c358f1043cc83a4974c26cd0dcb3dbc4709d32",
+    "sha256": "5ad85bf5fae462c2f49f6c26f84dd54889a47306b4013ab67c83d2098117d20f",
     "source_url": "https://academy.claude.com/collections/nonprofits",
     "status": "archived",
     "text_validation": "complete",
@@ -208,7 +208,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/courses/index.md",
-    "sha256": "4de00eae48fb7651e23a36bfb6bc551a41ad9e5b47d487bf2ae17a8e980876fa",
+    "sha256": "60db69aa49ed5f7fc635712deaaa5dc80952c8db9ce342b4ac063091ec01544c",
     "source_url": "https://academy.claude.com/courses",
     "status": "archived",
     "text_validation": "complete",
@@ -11181,7 +11181,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/academy.claude.com/webinars/index.md",
-    "sha256": "8b16b03f0a07aacb25688f6b57a7b5098fa7adbf9d94b310ffdcf13440e7a627",
+    "sha256": "3f7cdccf47da24efcd91fdab309e55003b959dc110d78f05397deeccf92a6169",
     "source_url": "https://academy.claude.com/webinars",
     "status": "archived",
     "text_validation": "complete",
@@ -11527,7 +11527,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/blog/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous/index.md",
-    "sha256": "898e9295626a58ded58ea863f0fa424050fc66b8546078d505a0801e1da9b244",
+    "sha256": "5f58065441796334b304cdc49c7943ac85259a0286cb13cf49eb9fb35f4d0ff3",
     "source_url": "https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous",
     "status": "archived",
     "text_validation": "partial",
@@ -11597,7 +11597,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/blog/build-responsive-web-layouts/index.md",
-    "sha256": "a65b978ef89222bea2f1400408d6bbc224e3d11d507d94ffd385c761312dc542",
+    "sha256": "9a4ead49906d9c0cf608952fc50ffd54fcf83d9ba9a64efd8aca519fa7c2c2bf",
     "source_url": "https://claude.com/resources/articles/build-responsive-web-layouts",
     "status": "archived",
     "text_validation": "partial",
@@ -13107,7 +13107,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-jetbrains-evaluates-and-deploys-claude-fable-5/index.md",
-    "sha256": "d4a6cb836e204bd0dd469714bd39cd1a722b2eeed97a8f7963e432eef451256b",
+    "sha256": "4d512e31cbe638e0d0e2f7c59b3af986b03b136c06dea06702ae5c5310a2e916",
     "source_url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
     "status": "archived",
     "text_validation": "complete",
@@ -13118,7 +13118,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-kepler-built-verifiable-ai-for-financial-services-with-claude/index.md",
-    "sha256": "744554b8bea661402f55c1bcedbd720c9796aa8da9bc6e77123553847b70f9f1",
+    "sha256": "25e682549b507b4ef4162e24b202fd9f34b121547e00ca5b5384802d1531332c",
     "source_url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
     "status": "archived",
     "text_validation": "complete",
@@ -13129,7 +13129,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation/index.md",
-    "sha256": "f6dc73083b6281c953fe17829ffb3be04ef29faa3020d9b72dc8ecdf9d63e49d",
+    "sha256": "6df190b6465dfa91f2f0e1b14a93803447f8f12a5d7c4b599a9bcd9c6e484e47",
     "source_url": "https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation",
     "status": "archived",
     "text_validation": "complete",
@@ -13153,7 +13153,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-our-partners-are-putting-opus-to-work-for-cybersecurity/index.md",
-    "sha256": "107e062726897ac04c7981247c149fb365cfc469fbdc4898685a6643ab5cffa7",
+    "sha256": "1fee62678dfaa5f4475fa6afa9b6e60684f6414a1d1d4e7e2def4c60ad9e55d7",
     "source_url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
     "status": "archived",
     "text_validation": "complete",
@@ -13164,7 +13164,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-outtake-built-a-cyber-investigator-on-claude/index.md",
-    "sha256": "d2d16623ccf02a8411d0f9ef00b9638d990ef46507e9b9453102d1d97675abfc",
+    "sha256": "f66098c20ca61fefd45ccb730c89534e56fa7e97f3edbfc8e393455129b6c9eb",
     "source_url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
     "status": "archived",
     "text_validation": "complete",
@@ -13188,7 +13188,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them/index.md",
-    "sha256": "6c5b7f4d37d57eb0e0a6abf9d8fdf11a5d1a5ad3cc496866129aba7ae47c2f75",
+    "sha256": "ba4e6856a020f2e0eefcb0ade7f221e85d4c5771b7681f38d342a8ea28637762",
     "source_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
     "status": "archived",
     "text_validation": "complete",
@@ -13199,7 +13199,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-to-configure-hooks/index.md",
-    "sha256": "99564a0bc58c6c1564dc14e37d25437271c6ab07bd3927a3ceaa23cfe20442ee",
+    "sha256": "9521b4e2e2248642c5df4afc8cdc9943834886b3a5462a8191e5dc82c421dfcf",
     "source_url": "https://claude.com/resources/articles/how-to-configure-hooks",
     "status": "archived",
     "text_validation": "complete",
@@ -13210,7 +13210,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/how-to-create-skills-key-steps-limitations-and-examples/index.md",
-    "sha256": "4cb870f7e20fa3162de9a02a024aa3df3fae2e9da179494cfb4eec4ef942f998",
+    "sha256": "4f2ffe8f74fd4e392767887be2ccc5fc04f474fd2fc992e7440a6ddfabba5158",
     "source_url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
     "status": "archived",
     "text_validation": "complete",
@@ -13243,7 +13243,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/improved-web-search-with-dynamic-filtering/index.md",
-    "sha256": "b53d27f9eaa7400cf88b9d809549922f7edfeb21ff9dd2588c8c69e7ea75447a",
+    "sha256": "6b282b8e8785be9214c8b73e2ce0942d2297c111c7a99d161e03e21d4490669e",
     "source_url": "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
     "status": "archived",
     "text_validation": "complete",
@@ -13254,7 +13254,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/improving-frontend-design-through-skills/index.md",
-    "sha256": "eafa2cae6470efc077f8aa00c6d67a7af7aabe43918ae8d6de0bab9527de3d0b",
+    "sha256": "65063ebb7ee12de26271123c0216d4bc943f115aa1a22b071548d9b7cf2048bb",
     "source_url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "status": "archived",
     "text_validation": "complete",
@@ -13265,7 +13265,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills/index.md",
-    "sha256": "9b39236f14b24dc56f6f51a27e934d337aba7ce2f7873117b30180fae1e46036",
+    "sha256": "6178b38f6a960378491859c2f7c6a231a654c4a1a5de34ab8ba1ae505a75065b",
     "source_url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
     "status": "archived",
     "text_validation": "complete",
@@ -13278,7 +13278,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/blog/integrate-apis-seamlessly/index.md",
-    "sha256": "5c9953e46e9d642406e3bbf37954e27f2c23179f0b16c277bdeb650505c54143",
+    "sha256": "d88f11bd92f2983e4a59d509f83a925a23545f6040aa2aaa58cc9b2b83da91f9",
     "source_url": "https://claude.com/resources/articles/integrate-apis-seamlessly",
     "status": "archived",
     "text_validation": "partial",
@@ -13291,7 +13291,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/integrations/index.md",
-    "sha256": "67e4ecd5169b991dbcdd8c3cdfeb0088c8680edea2b1061df853226caea154c8",
+    "sha256": "02c31a3285d02021ff2c758bb71412c2114acae5a30813357a678b7123268fbf",
     "source_url": "https://claude.com/resources/articles/integrations",
     "status": "archived",
     "text_validation": "complete",
@@ -13304,7 +13304,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/interactive-tools-in-claude/index.md",
-    "sha256": "2f8484283b9eb4ac4628d1aab04491e0df3deb84c10ff985b3d1601eba220c49",
+    "sha256": "14318a3190c35c9f61c74efa5c904aeb590d4a7bba4635d39d852377c9ad0aa7",
     "source_url": "https://claude.com/resources/articles/interactive-tools-in-claude",
     "status": "archived",
     "text_validation": "complete",
@@ -13315,7 +13315,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/introducing-citations-api/index.md",
-    "sha256": "705bee67d0087d70b31a2704a15998e6de68051771f03bb07c47f84f1f5c021f",
+    "sha256": "229057e2489c1d2e7db2cac7e18bf37527d3fd26eb13202cf43f6b1049114b65",
     "source_url": "https://claude.com/resources/articles/introducing-citations-api",
     "status": "archived",
     "text_validation": "complete",
@@ -13326,7 +13326,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/introducing-dynamic-workflows-in-claude-code/index.md",
-    "sha256": "199515d775bbef01c41f7d855f97713870db7f4a4977b59734b85698fee41aeb",
+    "sha256": "4240a2791cbc3abf0b4e7d729ae93b4ddd005146b904aeacb8039148fa2ee3bd",
     "source_url": "https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code",
     "status": "archived",
     "text_validation": "complete",
@@ -13337,7 +13337,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/introducing-routines-in-claude-code/index.md",
-    "sha256": "5892fd3d27a281c36bcf5eca195db756dd9e80016f699e460b361d9d7c8c95a1",
+    "sha256": "b271526625ab541c1e7b941cd2753247a474bf31645714c60eda40b21c370819",
     "source_url": "https://claude.com/resources/articles/introducing-routines-in-claude-code",
     "status": "archived",
     "text_validation": "complete",
@@ -13348,7 +13348,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/introducing-the-claude-apps-gateway/index.md",
-    "sha256": "5573bb9ce62f9b038de5b692823139841d6904ec98fc4e3c98918df81fd10b6c",
+    "sha256": "e6140796fa7f16fa7472d2989d99f23d81cefc548afe3f00a7038d39f30f7295",
     "source_url": "https://claude.com/resources/articles/introducing-the-claude-apps-gateway",
     "status": "archived",
     "text_validation": "complete",
@@ -13407,7 +13407,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/making-claude-a-better-electrical-engineer/index.md",
-    "sha256": "984bd528cc580310cda2ede5f3f883fc15e9a6380d11363fbf6bc424b8003504",
+    "sha256": "8471caa4abcfe9414aa98b77ff6c4d86bcb7f9cef289eff99b74eccc0fe5060b",
     "source_url": "https://claude.com/resources/articles/making-claude-a-better-electrical-engineer",
     "status": "archived",
     "text_validation": "complete",
@@ -13418,7 +13418,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/maximizing-the-value-of-your-claude-code-sessions/index.md",
-    "sha256": "c17c1f8ff0de0fac93bcc967e64a20072f0defcec0c7e5e99f637242d9c74194",
+    "sha256": "33f5ae021af3e4c09f8d90d47de53a64c9f8ee0ace74f309bd5b3643b917e4bb",
     "source_url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
     "status": "archived",
     "text_validation": "complete",
@@ -13431,7 +13431,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon/index.md",
-    "sha256": "e306d7741cd92c6a6071644786888da8ea8c97a4989a5f624464c6625440e453",
+    "sha256": "a55893fbfa92d13855491251b8a033d3cf779bf270d6f1bbc91fd11449c6feae",
     "source_url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
     "status": "archived",
     "text_validation": "complete",
@@ -13442,7 +13442,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon/index.md",
-    "sha256": "549779ba1c2b0361d91770885a0a279aba781f390b991182ab3e599665a46594",
+    "sha256": "dc5cb42c0a0a9b8c4b9f3e9d542ec0141f4f4da498aece721f2391c7885350c2",
     "source_url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
     "status": "archived",
     "text_validation": "complete",
@@ -13455,7 +13455,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon/index.md",
-    "sha256": "178df46d103ab4f87ddd4f1dd6da737d672fb7ecad0209eb662c7b6372fcd688",
+    "sha256": "b009abbc8f544149f539a88f4a15276d96c49e6627b6021521c26688b38db654",
     "source_url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
     "status": "archived",
     "text_validation": "complete",
@@ -13468,7 +13468,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/memory/index.md",
-    "sha256": "cf63e1434eba661ca1ef30b88e86023f1b839985500f04da413e926696789419",
+    "sha256": "0b12e0a9a8079e2e1a7cd6fc6e9ea9bf5bfb613930d2462741068645bf27c46c",
     "source_url": "https://claude.com/resources/articles/memory",
     "status": "archived",
     "text_validation": "complete",
@@ -13479,7 +13479,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/message-batches-api/index.md",
-    "sha256": "57ddef73af997210d918003bf415778ee2da64aacc54cc2628ba086b576542c0",
+    "sha256": "f38ca244e9ab6fc2ec19a448f807cbd76d971ce814d3e3f7cc298382decf2240",
     "source_url": "https://claude.com/resources/articles/message-batches-api",
     "status": "archived",
     "text_validation": "complete",
@@ -13501,7 +13501,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/multi-agent-coordination-patterns/index.md",
-    "sha256": "2856081167ad0a338aad0380542b242450bac6e116d6aa23d73f28364b2ab16b",
+    "sha256": "a285279b8c13a02f3ed81c069f7369073024edcd3a183d0206dc92655f8b58ed",
     "source_url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
     "status": "archived",
     "text_validation": "complete",
@@ -13512,7 +13512,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork/index.md",
-    "sha256": "3bdd984591eca9799de51f34afee0cd156cd0809bb87caeedf6f3162b69a68d0",
+    "sha256": "89b508ef7a7476dbcd832fc990a6a41bbd510149738a80723284fe90a4fd0adc",
     "source_url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
     "status": "archived",
     "text_validation": "complete",
@@ -13523,7 +13523,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/new-in-claude-managed-agents/index.md",
-    "sha256": "5699d274d08660fd81ae7899c897d4e1c86dadc228f2f24b43ca1f0ddbf089bc",
+    "sha256": "ff6bde2cd404fed08ad0e40a1e019bd13bad85b7a48c1cca3e070c8cfa8053b2",
     "source_url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
     "status": "archived",
     "text_validation": "complete",
@@ -13534,7 +13534,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/observability-for-developers-building-connectors/index.md",
-    "sha256": "88086c6ba84712e38b6fd86ad31ffc69999b9930d2041207b142af9b0ce01a9f",
+    "sha256": "03bad59003eeff935cbaca595e38582d150a25e562f39a6f200620fd4781603a",
     "source_url": "https://claude.com/resources/articles/observability-for-developers-building-connectors",
     "status": "archived",
     "text_validation": "complete",
@@ -13545,7 +13545,7 @@
     "format": "html-derived",
     "language": "en",
     "path": "content/claude.com/blog/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development/index.md",
-    "sha256": "bac97290c2cfb87916fd1a1c0cc3a253da633e503e250d3d0a3089d69639c874",
+    "sha256": "d981f75f5547a011aeadc4dafe81f5a0bbdc83bd497d970ed169cd0974e43514",
     "source_url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
     "status": "archived",
     "text_validation": "complete",
@@ -13558,7 +13558,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/blog/optimize-code-performance-quickly/index.md",
-    "sha256": "10da896fcd2df4e8b7fbefc67c6b4530a7a24adad3c554802215f5dc06e80ffa",
+    "sha256": "d66202f19eadd34bf38682fbf6b612d8d71f864f02f923059a6ea1e98526e788",
     "source_url": "https://claude.com/resources/articles/optimize-code-performance-quickly",
     "status": "archived",
     "text_validation": "partial",
@@ -14142,7 +14142,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/blog/what-is-model-context-protocol/index.md",
-    "sha256": "41bc92267888ca5ba0fa6e38c3ba4852bec20829ca665444ba4db144be2a38a9",
+    "sha256": "9946c53a12bad44c3bfa01c6252e6bf10fce7829977dd0379a5a14c1586c9e7e",
     "source_url": "https://claude.com/resources/articles/what-is-model-context-protocol",
     "status": "archived",
     "text_validation": "partial",
@@ -14351,6 +14351,19 @@
     "path": "content/claude.com/resources/agents/__query_aa1edb8418f741f1/index.md",
     "sha256": "528d968ad505aae373883df6acb4dd80c7c8782865e7a3fab32bafdc4975d829",
     "source_url": "https://claude.com/resources/agents?page=11",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents | Claude by Anthropic"
+  },
+  "https://claude.com/resources/agents?page=12": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/agents/__query_22878d17f20e89cd/index.md",
+    "sha256": "37eaa9f4f1ce4092a80ed8fce2411607e99b8fea496f68f028c32057b3590a37",
+    "source_url": "https://claude.com/resources/agents?page=12",
     "status": "archived",
     "text_validation": "partial",
     "title": "Agents | Claude by Anthropic"
@@ -14814,7 +14827,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous/index.md",
-    "sha256": "c9cddc022883e7c709d63c9b01dff2b4bb6eed7dd697d28552303ad6c49df2ad",
+    "sha256": "c99af2695fd65e5d1bdc3d9db2f039656e4d388544f71c6083f117ae0e439943",
     "source_url": "https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous",
     "status": "archived",
     "text_validation": "partial",
@@ -14884,7 +14897,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/articles/build-responsive-web-layouts/index.md",
-    "sha256": "26943dc0601325215d90fc4077cb4e8a905b1fb8dc38f75c5d884033d2d3ac98",
+    "sha256": "c2afe98921b9e000e155ed030913105cdce4625778ad7e73e77aa73085f5b834",
     "source_url": "https://claude.com/resources/articles/build-responsive-web-layouts",
     "status": "archived",
     "text_validation": "partial",
@@ -18525,6 +18538,19 @@
     "text_validation": "partial",
     "title": "Articles | Claude by Anthropic"
   },
+  "https://claude.com/resources/articles?page=23": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/articles/__query_1383952b4066dee8/index.md",
+    "sha256": "4e314b97f981f80eaea8e00e4824ec38a85de11a83a5c816dd4964e4e18001c8",
+    "source_url": "https://claude.com/resources/articles?page=23",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Articles | Claude by Anthropic"
+  },
   "https://claude.com/resources/articles?page=3": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
@@ -18766,7 +18792,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/best-practices/__query_12f2a894d444930a/index.md",
-    "sha256": "a96895687fc7ebd768af5a68c9ffdb36eaeb5649c29c2b8ecce4d2500dabbc3c",
+    "sha256": "f826becbcf57b667d315fc8e2766933eae4e87852d250ddc50f9f0232f24355e",
     "source_url": "https://claude.com/resources/best-practices?page=17",
     "status": "archived",
     "text_validation": "partial",
@@ -18833,6 +18859,19 @@
     "path": "content/claude.com/resources/best-practices/__query_393ac46b2ce8bad0/index.md",
     "sha256": "dbea849de181b23950aeaa3515d66d50954173481caac04ddae8f9061b271c8c",
     "source_url": "https://claude.com/resources/best-practices?page=21",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Best practices | Claude by Anthropic"
+  },
+  "https://claude.com/resources/best-practices?page=22": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/best-practices/__query_18e0b27b2f47f661/index.md",
+    "sha256": "934c008ca2c9e7b5f43b9225c251cd92e4e3d9e3876d568df58f65fa273c0b41",
+    "source_url": "https://claude.com/resources/best-practices?page=22",
     "status": "archived",
     "text_validation": "partial",
     "title": "Best practices | Claude by Anthropic"
@@ -18976,6 +19015,19 @@
     "path": "content/claude.com/resources/coding/__query_aa1edb8418f741f1/index.md",
     "sha256": "5236102a775e56fd0a475fe914ed785f61f4044114250a0b7c078cc6b4a63274",
     "source_url": "https://claude.com/resources/coding?page=11",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Coding | Claude by Anthropic"
+  },
+  "https://claude.com/resources/coding?page=12": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/claude.com/resources/coding/__query_22878d17f20e89cd/index.md",
+    "sha256": "9fdb84aa6a151f6ca939e4c7fc2695082ed032e2b902d4de88e1c57379a3ea49",
+    "source_url": "https://claude.com/resources/coding?page=12",
     "status": "archived",
     "text_validation": "partial",
     "title": "Coding | Claude by Anthropic"
@@ -22090,7 +22142,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/claude.com/resources/use-cases/index.md",
-    "sha256": "3de1f8bc05feb349493b692da8b2c57b502b11f66efd9f256fa2e0b110d8006d",
+    "sha256": "7ac10972a186b4734a0b0229a280004ea4e10f2a1d8badd95bdb8238297cd23d",
     "source_url": "https://academy.claude.com/use-cases",
     "status": "archived",
     "text_validation": "complete",
@@ -24016,7 +24068,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/admin-setup/index.md",
-    "sha256": "d9107cef57f506510bf9ad7304ba4fc3b60db17d0aae8c1daba8d3809ab76c3c",
+    "sha256": "47e42e5c028767cdc2b11eeaac54f3285ea45336f9cc78adc93dda794a8cb587",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Set up Claude Code for your organization"
@@ -24070,7 +24122,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/configuration/index.md",
-    "sha256": "211f4292da7802dad38a2d6fd18f0ec28ba964c57ef86ce8ec997db0d16c417b",
+    "sha256": "546a9f661fd381ca2ae45e57078463653008dc11f026c4ae85253a0b3d8c4ad4",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Configure your agent"
@@ -24125,7 +24177,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/hooks/index.md",
-    "sha256": "001ae3827438e6d0b10f7221d78b047e9146ce33c3eb9ad358f21050a5db9954",
+    "sha256": "e3a37fe2babb9b15136e297d1f119477875fc3130eff7eff6999e02ac3d330ba",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Intercept and control agent behavior with hooks"
@@ -24202,7 +24254,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/permissions/index.md",
-    "sha256": "16074d0cf36902a03618e935b9b475e06911c95667f593f14df66fcc154f3752",
+    "sha256": "4b1149059ff166c03d372955d933893b8dc69bad0faf25722692e805cd1eb8e8",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Configure permissions"
@@ -24224,7 +24276,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/python/index.md",
-    "sha256": "62bb24546fb8e6517758101be46ac276045ded0aed078561ff6268670a4f201e",
+    "sha256": "2ae94c5bba4c3c1907fe8880e723dbb3aec65b5be352e0020ac134328a552ab9",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Agent SDK reference - Python"
@@ -24268,7 +24320,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/sessions/index.md",
-    "sha256": "135d4569931831f904942152c2d93ac1024bf208d3a56275f3ba9ff96ccf4239",
+    "sha256": "5091b77269122b08c66c4cce14f985d4b8acddd53a501bb62e3a41c1d10afa41",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Work with sessions"
@@ -24367,7 +24419,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/typescript/index.md",
-    "sha256": "bbfbb0a1b231e6b1351ed3d4d9d9e5a3b7072cc35114fa9da158a1438045fd00",
+    "sha256": "7d92d6a8cdfda1c2d5c24956aca930d7531c8d71bbfe5dc887a44efd63bf7697",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Agent SDK reference - TypeScript"
@@ -24389,7 +24441,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-sdk/user-input/index.md",
-    "sha256": "7a43d7dae8c6a192c67220a91692502d599b0d5464830ced5c38c67b3e587708",
+    "sha256": "a1c2ad151aa60e970c8dad7a3806f6a2a633aabbcd654371e2d4ba8357289887",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Handle approvals and user input"
@@ -24400,7 +24452,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/agent-teams/index.md",
-    "sha256": "04256f00321ea39b91a59adb06b3dd865efc9ed5bc54b9c1b77b7570896ad877",
+    "sha256": "d7db77004c9a61a30b18df043d6858b37f48c36c4eaa68a72c8ed941d30d3787",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Orchestrate teams of Claude Code sessions"
@@ -24671,7 +24723,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/checkpointing/index.md",
-    "sha256": "9c45035ebbea83e3664fc5a03f35bde83bb4a063d345c8f764ac524b3bc0f84e",
+    "sha256": "a1f1716ab35a1af62e20937cc820c4896ed6e196f2750a13fe178ee04c070c32",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Checkpointing"
@@ -24770,7 +24822,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/claude-directory/index.md",
-    "sha256": "08e38509ec938f5fe02153898205c019c531d255e21c0b82769f9f06eb07f452",
+    "sha256": "f5feb19b7439700800b94266fc5213ee5278f885c538f98ee5a5637e713cc248",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Explore the .claude directory"
@@ -24803,7 +24855,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/claude-projects/index.md",
-    "sha256": "0c3226b79e2d473dcdf4c860eeff51d7bcda6d46e271b894d395e073a2a1ae06",
+    "sha256": "50373ecb7b59561aafe9166bdab4202c0268a0dada2bfdbffafb99110a23b64f",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Let Claude coordinate ongoing work with Projects"
@@ -24847,7 +24899,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/claude_code_docs_map/index.md",
-    "sha256": "289f51f6fa0755b35361e94bca3a0cbbcc2f02ed6f0b169c0ef35ebbb4df886e",
+    "sha256": "c7d9ad9511aec14805ee3f415eda2b0c2c4fb5c4acd5046cf980fbd2a5ca8520",
     "source_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
     "status": "archived"
   },
@@ -24857,7 +24909,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/cli-reference/index.md",
-    "sha256": "4d2bbcc252fdd859c75ee46d30c70c2146f376334c8bd8f42e5bd7d73cc3ea59",
+    "sha256": "73898e4972f0f5203da137ca8368d42d79a6c413ac2d0b5c279bd4fdf3884d10",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "CLI reference"
@@ -24868,7 +24920,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/cli-usage/index.md",
-    "sha256": "1cd8995f16ff952780c47050d20a242683023ea50a1714f8a871d2901f31ab16",
+    "sha256": "5c5f43c1d50d08eef4ee6cda3f4e3a5979ab95124d9834aed375257033b7af6e",
     "source_url": "https://code.claude.com/docs/en/cli-reference.md",
     "status": "archived"
   },
@@ -24878,7 +24930,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/cloud-environments/index.md",
-    "sha256": "3cfe06439200bbf40faa9e6521856e04c1e00253836de692b0d8ba3aba994cf2",
+    "sha256": "932cadb38f54adb4281cd96f9bc4ce0fe396aae523fd4fa81b8a88efaab820fa",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Configure cloud environments"
@@ -24977,7 +25029,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/commands/index.md",
-    "sha256": "de1fb024345875258a6c785670f52fe07431949efbcfbb7c5d1fe5bebd0ebea8",
+    "sha256": "0f521033b624e931c8687a324fcf654caf5de466b2c512b8e16c1b043a8ed8dc",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Commands"
@@ -25098,7 +25150,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/desktop/index.md",
-    "sha256": "721ff8cb48b9ba5a1afde67a49e050ace73931d174f9dcff4fe30b895faa51ee",
+    "sha256": "cdb0e6211941ec13d19c65a2fa151fd44b5146f9ef1551863a57534b5141ab79",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Desktop application"
@@ -25251,7 +25303,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/fast-mode/index.md",
-    "sha256": "35be2e070f3ab5a8cac65f4b91b4a2b0fa7a08d4a87e24cecac8a6dd54b1e620",
+    "sha256": "c01d7af545651578b5913136064e642ca3382b8056421605c1d317dea2732107",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Speed up responses with fast mode"
@@ -25415,7 +25467,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/hooks/index.md",
-    "sha256": "970bef432311ec5d1acef2bda31b25853e75fbfa41312e68d07ed005b6c07774",
+    "sha256": "440a13a158b5fd9859ce39e3cf299e973b111e5bbb742b6e60be8b3e90b6e91a",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Hooks reference"
@@ -25426,7 +25478,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/hooks-guide/index.md",
-    "sha256": "29848f6613a1b029ed745f7057cc5791e9fe26b16fe6b64ff2742e3d65d9b61e",
+    "sha256": "48a314b6b781340114e95c13beff0227f7b556239cd7f380adb9d0007b0c3288",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Automate actions with hooks"
@@ -25468,7 +25520,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/interactive-mode/index.md",
-    "sha256": "637abc2798c3467fc256958e1c9769a6e5ca8d925657f5c14ff7227c7fd9fdb2",
+    "sha256": "66e1ac649e93569dc484e9415505e891df2067d26cf9ac2512dcb481345fd7ba",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Interactive mode"
@@ -25578,7 +25630,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/managed-settings/index.md",
-    "sha256": "a6c8c2b9ac16ee97adc9d076f005a45d9226a8e8795393a997cbf229aa81132a",
+    "sha256": "2201c6d7270dd7cac81a30749588dbd660a95bbdfada4cf897e4c4eac29b13e8",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Deploy managed settings"
@@ -25589,7 +25641,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/mcp/index.md",
-    "sha256": "62657aef552fe4f8b3cfe8473daafabffeb50e21230c1f9a86ef803bb413d205",
+    "sha256": "d0381fc852825b6d1853dda207bc65b1b6e7b16b5b5b1886084d95cae935ad14",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Connect Claude Code to tools via MCP"
@@ -25655,7 +25707,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/monitoring-usage/index.md",
-    "sha256": "2f2ae0cabd821e4ba89c7d6303de35a6e498cf50532ec86c8ba1bc80eb0986aa",
+    "sha256": "b439f71900fcc2982a30795de476187adda3ab9be4bc6777fbe05e49dcb5e0aa",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Monitoring"
@@ -25699,7 +25751,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/permission-modes/index.md",
-    "sha256": "0271bf8a2e60a9cd5910749421e00bb315b1cd6c34283f616b664433b233b60a",
+    "sha256": "5d62eb7d12b5f80d7fef9067013e2cedfb04e4b8daf98fefda185b01f6260923",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Choose a permission mode"
@@ -25825,7 +25877,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/cli-reference/index.md",
-    "sha256": "390bd782db1d4f56adc04c0bcb4a0d5b45473a42645ec8f049429da54b30cd6a",
+    "sha256": "c54f23239fcd726cc36b55a6d5338637f446f71146bd8a9afbcd0493153f405a",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Plugin commands reference"
@@ -25979,7 +26031,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/mods/create/index.md",
-    "sha256": "1a67d0da8d04b697094a0ade594ac3cb7c37005ae906ed2d212149d442a11d24",
+    "sha256": "4c914fdecfa62d2fa694303e9b15078cb7cee41511fa96c428792a1e8c7bdd89",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Create a mod"
@@ -26067,7 +26119,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/org/index.md",
-    "sha256": "7dc74289bf23ef8688ddf870f9a043e5e0cd91c6fe177514080d04d7dab842fb",
+    "sha256": "67de75716293799a7e6c28debe1f192cb021917bc6183a99ed0bc2bc3b98c8e6",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Manage Claude Code plugins for your organization"
@@ -26089,7 +26141,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/publish/index.md",
-    "sha256": "aeb1afefcae7d059695acf842efdcd8f2512f20f4c3b9bd225d42b5b4680f61a",
+    "sha256": "7f39034689d0727df00aa909bde621874d0124035e0440f83628c6450be46644",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Publish and distribute a plugin"
@@ -26111,7 +26163,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/plugins/security/index.md",
-    "sha256": "f63c9df45aa6aad8e3d04cd88073f27588563c6849c5ecaf128f11f47c566c9b",
+    "sha256": "3b53a87b36c52e34b442792ffa474b0dd96a4be61dd2c0d7879b95ee83b4d173",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Plugin security and trust"
@@ -26221,7 +26273,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/remote-control/index.md",
-    "sha256": "8b39564f6aab8a6e0988f87e6bc076ede3a0f030ea1bd805a8185504080002be",
+    "sha256": "caf1009cf05c48dd7cf242e06f48ed233f0724092af0744dbbefa65a7ff93d80",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Continue local sessions from any device with Remote Control"
@@ -26232,7 +26284,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/routines/index.md",
-    "sha256": "35fa3b3fbfe82b8971b4d2ff09da328d009fe58232fdf256c0a226e7a7c0653f",
+    "sha256": "1115c99661389bfda5d3106b419993468e3a4e1858b4302a18b620818c8030e7",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Automate work with scheduled tasks"
@@ -26518,7 +26570,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/sessions/index.md",
-    "sha256": "253553fe95cdc662b638f38cef2d31d99d0a4b44d3919d0daf471c1c2c8d0828",
+    "sha256": "66f0d707559a3eb856843251cdbcccb44fc1456da200ece5bd194ac2ce21aab1",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Manage sessions"
@@ -26648,7 +26700,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/sub-agents/index.md",
-    "sha256": "cdd8c0669608c061d46e44aeadc8a3caec31f282c61cd74dfe851f5f5c86ea91",
+    "sha256": "b481025fb3f415fe2ac6010d5d59378990d6012c659a82c43802930df139a2e8",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Create custom subagents"
@@ -26691,7 +26743,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/tools/index.md",
-    "sha256": "de1a6433e061ed1cd7fb0e5ae48c2083b087713e3082aa753c5a3d8d498f8d08",
+    "sha256": "7dc3f6a671d48075542a0b89c854964754c1a81071d26fea5e0f815f6358b762",
     "source_url": "https://code.claude.com/docs/en/tools-reference.md",
     "status": "archived"
   },
@@ -26701,7 +26753,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/tools-reference/index.md",
-    "sha256": "0a0f2e3f011cc6aac93b393e82de294701c0da721c588d39857e8d80fef47997",
+    "sha256": "9325b873703fe0c824159e4a573d0f32a97c7efb39757de6dbd7303aec08e0e9",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Tools reference"
@@ -26712,7 +26764,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/troubleshoot-install/index.md",
-    "sha256": "77b7a8bbfe61476bcdedd8cfedd4c19b47520c8cdc1994ee4e9ffd8797eea717",
+    "sha256": "13ed296c43808279d122ed3143b22a79f0efe75f429cb8544d0b3dc713c3a5a1",
     "source_url": "https://code.claude.com/docs/llms-full.txt",
     "status": "archived",
     "title": "Troubleshoot installation and login"
@@ -26821,7 +26873,7 @@
     ],
     "format": "native-markdown",
     "path": "content/code.claude.com/docs/en/web-scheduled-tasks/index.md",
-    "sha256": "b8f980c5aae7e30c6e120b9b15023c271b5e55dc7596076d7868b51ff3d6465b",
+    "sha256": "fa92ac47043765ade069fa875ca5b51476898bdb33717c580b1be843c06fdeac",
     "source_url": "https://code.claude.com/docs/en/routines.md",
     "status": "archived"
   },
@@ -38990,6 +39042,108 @@
     "source_url": "https://platform.claude.com/docs/en/api/http/files/upload.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/go/beta/agents": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/agents/index.md",
+    "sha256": "1376b0580d1c9c41bcb7c832bb2257322bc38b7a884c5c8ca14552fe113f99db",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/agents.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/agents?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/agents/__query_2bdd31a9eab87566/index.md",
+    "sha256": "9f0a0bfd7ec5de1425178178d176643f08449a19259c76d4cc19442ff3890c3a",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/agents?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/organization/analytics/__query_2bdd31a9eab87566/index.md",
+    "sha256": "f50eef7acd8d311a4ead3e96201eace20255d92249a5e26e79bcf63ef828e13e",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/organization/analytics?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Analytics - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/organization/apps/index.md",
+    "sha256": "e4a53d4214bc4b10419e971e7a7520c49830e6d1fe043a3398aab943d76271cb",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/organization/apps.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/organization/plugins?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/organization/plugins/__query_2bdd31a9eab87566/index.md",
+    "sha256": "708ce495ae9ff9e8e64275aff56bec2c625bdfa5bd3e84e9d3bb79bbedca8b75",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/organization/plugins?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Plugins - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/tunnels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/tunnels/index.md",
+    "sha256": "b0016aa5c74b9e04f3ae8af69c3411fedc91d85465f0c3cad5d611d666026fad",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/tunnels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/tunnels?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/tunnels/__query_2bdd31a9eab87566/index.md",
+    "sha256": "5dbc582a04e607e55abf94f7bdb844e49691a9157e0f990a3c089a91b7362cc1",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/tunnels?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Tunnels - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/webhooks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/webhooks/index.md",
+    "sha256": "9e18a4b8f445a44a6ae879fe7daef45a3713d9bac8a720818d2f90871e9381d4",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/webhooks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/webhooks/parse_unverified": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/webhooks/parse_unverified/index.md",
+    "sha256": "82417fcea1d240e0783faa316452d3197fb90c6f6be5d984fc086ec4b81af957",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/webhooks/parse_unverified.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/go/beta/webhooks/parse_unverified?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -39003,6 +39157,16 @@
     "text_validation": "partial",
     "title": "Parse Unverified - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/go/beta/webhooks/unwrap": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/webhooks/unwrap/index.md",
+    "sha256": "403f3bf589672bd92cd87e902ec42b8f70adc9426b6d658b1c6d657f4bc17a03",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/webhooks/unwrap.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/go/beta/webhooks/unwrap?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -39015,6 +39179,246 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Unwrap - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/beta/webhooks?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/beta/webhooks/__query_2bdd31a9eab87566/index.md",
+    "sha256": "131f4659d02f0bf43b785e97e0a2edfd2174a6c487fc32c5095dc26947290d07",
+    "source_url": "https://platform.claude.com/docs/en/api/go/beta/webhooks?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Webhooks - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "eabacb3b699aec31b5c906d03a4222ae903270de6e5c7cc97d729a886c710544",
+    "source_url": "https://platform.claude.com/docs/en/api/go/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/files": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/files/index.md",
+    "sha256": "d6f99eb1a7a9ea207d1856927a8d2cce257ddc2a0bf09ced9e4edfd7405ec4ed",
+    "source_url": "https://platform.claude.com/docs/en/api/go/files.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/files?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/files/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3cce93d25bd4ae96e587e20c70bf337327758977d0141439104471829569cb97",
+    "source_url": "https://platform.claude.com/docs/en/api/go/files?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Files - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/messages": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/messages/index.md",
+    "sha256": "b0237a5115c217960eb21581be32bdd49e3e29e4c58e5d8aabc7b93b635af127",
+    "source_url": "https://platform.claude.com/docs/en/api/go/messages.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/messages?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/messages/__query_2bdd31a9eab87566/index.md",
+    "sha256": "2f5a56b225819160b42a1977c7bb70390991c9522ba022dae4089556e6250d3e",
+    "source_url": "https://platform.claude.com/docs/en/api/go/messages?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Messages - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/models/index.md",
+    "sha256": "6d7b715e7283197680306aa4a1e71a8449a8a1de6dce1c82dbcf2bf384df1c72",
+    "source_url": "https://platform.claude.com/docs/en/api/go/models.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/models?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/models/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e70acb2ebde179313b25ab26a742e530b2567463e5a1f37d45035a02d5034e7c",
+    "source_url": "https://platform.claude.com/docs/en/api/go/models?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Models - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/index.md",
+    "sha256": "cfac1600c478a7ecbce61fcb81a59215ab891e0b6860abe7141a907bd1955f77",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/academy/index.md",
+    "sha256": "73bc50f3e51f965afcaff23feae3f89591c3416d3af7127a8cc080ece5f5bdd2",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/academy.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/analytics": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/analytics/index.md",
+    "sha256": "d34a6f69da66f7754f67d1b2942f85b272739a5bf6d5e431b84dd2e6095fa5a1",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/analytics.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/external_keys": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/external_keys/index.md",
+    "sha256": "eef3e18a167e98579fe042dfecbba368b2bfba0e0df4477fbfeefd4295071636",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/external_keys.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/external_keys?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/external_keys/__query_2bdd31a9eab87566/index.md",
+    "sha256": "eddf37633fc3130ab863a73f15b7e75f6b7fec0ce725a17bbf1a752a1adf4b13",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/external_keys?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "External Keys - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/plugins/index.md",
+    "sha256": "3464be8672c2fa9f8da272472a0aa65498e6dcf379db9e293c216757bce738f4",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/plugins.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/workspaces": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/workspaces/index.md",
+    "sha256": "891c412dec96d9236b2f4222f7c661c087d604ab4e742fc5c297922a01808db8",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/workspaces.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization/workspaces?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/workspaces/__query_2bdd31a9eab87566/index.md",
+    "sha256": "f1a322a29d5ffcb63e63995d11307be1b6360c0899b6f000909919ed751509ab",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization/workspaces?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Workspaces - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/organization?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/organization/__query_2bdd31a9eab87566/index.md",
+    "sha256": "2aa50bec0d9b625e71a74917f8d14f064c78423641858f4f2ff70d2dcc0a1acd",
+    "source_url": "https://platform.claude.com/docs/en/api/go/organization?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Organization - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/skills": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/skills/index.md",
+    "sha256": "eb279894bb61324ea141141538a27244eb3be41b22429a598d436eab187d548e",
+    "source_url": "https://platform.claude.com/docs/en/api/go/skills.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/skills?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/skills/__query_2bdd31a9eab87566/index.md",
+    "sha256": "28284168e71eff34313c22ae76e521b2f87090ff3b748d2ae4ab47b826ee63bd",
+    "source_url": "https://platform.claude.com/docs/en/api/go/skills?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Skills - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/go/user_profiles": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/go/user_profiles/index.md",
+    "sha256": "0ee67d8e43fcbb1c9afb2f42cb2b730f1c78c30bd022d7bc09be642d931a739f",
+    "source_url": "https://platform.claude.com/docs/en/api/go/user_profiles.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/go/user_profiles?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/go/user_profiles/__query_2bdd31a9eab87566/index.md",
+    "sha256": "4868a5a7965a74b2dcbd6a9f72605d4c2e06b31386563f7f1df74161506e2fa5",
+    "source_url": "https://platform.claude.com/docs/en/api/go/user_profiles?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "User Profiles - Claude API Reference"
   },
   "https://platform.claude.com/docs/en/api/handle-errors": {
     "content_notes": [
@@ -52524,6 +52928,16 @@
     "source_url": "https://platform.claude.com/docs/en/api/http/organization/telemetry_destinations/workspaces/remove.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/http/organization/users": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/organization/users/index.md",
+    "sha256": "c37c9f48f4367ff60e573d4f0428b9a8af9952a9051a8f9db9ea2196add21485",
+    "source_url": "https://platform.claude.com/docs/en/api/http/organization/users.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/http/organization/users/list": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -52708,6 +53122,16 @@
     "text_validation": "partial",
     "title": "List Workspaces - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/http/organization/workspaces/members": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/organization/workspaces/members/index.md",
+    "sha256": "b6d4d5677971b9043d2d086be9291e260a3ffe738a8b44c72d6eaf68228df1a6",
+    "source_url": "https://platform.claude.com/docs/en/api/http/organization/workspaces/members.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/http/organization/workspaces/members/add": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -52836,6 +53260,16 @@
     "text_validation": "partial",
     "title": "Members - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/http/organization/workspaces/rate_limits": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/organization/workspaces/rate_limits/index.md",
+    "sha256": "cf32fff9e3dd5fd00692340ba9786c525e934e0637789f1099d3513bfcf58402",
+    "source_url": "https://platform.claude.com/docs/en/api/http/organization/workspaces/rate_limits.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/http/organization/workspaces/rate_limits/list": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -52917,6 +53351,16 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Get Workspace - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/http/organization/workspaces/service_accounts": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/organization/workspaces/service_accounts/index.md",
+    "sha256": "07fc6accb6464a770860cb40b938bb88a8c0698a2f4d847be06f5605e97defcd",
+    "source_url": "https://platform.claude.com/docs/en/api/http/organization/workspaces/service_accounts.md",
+    "status": "archived"
   },
   "https://platform.claude.com/docs/en/api/http/organization/workspaces/service_accounts/add": {
     "content_notes": [
@@ -53335,6 +53779,16 @@
     "source_url": "https://platform.claude.com/docs/en/api/http/user_profiles.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/http/user_profiles/action_urls": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/http/user_profiles/action_urls/index.md",
+    "sha256": "054996de3a8c7c47b937e27ff583ef6ef6ede105f1cc996eed47060bec71eade",
+    "source_url": "https://platform.claude.com/docs/en/api/http/user_profiles/action_urls.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/http/user_profiles/action_urls/create": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -53519,6 +53973,108 @@
     "source_url": "https://platform.claude.com/docs/en/api/ip-addresses.md?sdk_languages=curl",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/java/beta/agents": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/agents/index.md",
+    "sha256": "038e0e23d68cba3bce70dc870dd46cc99427710f0b0d970c33cb0cf5da8f9e64",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/agents.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/agents?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/agents/__query_2bdd31a9eab87566/index.md",
+    "sha256": "b2fe425ba7415837e29514583207419e918f825dfea203e895ab9833950c96ba",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/agents?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/organization/analytics?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/organization/analytics/__query_2bdd31a9eab87566/index.md",
+    "sha256": "2fb1eebecd87080f7ea0cd50bd41bdfb8eb23ff251cf05ba357cd0c3a7c7f31d",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/organization/analytics?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Analytics - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/organization/apps/index.md",
+    "sha256": "310d5d509e255068090de8b1ebe9b57414bcf120ba58d2288cf10401ab9407e7",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/organization/apps.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/organization/plugins?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/organization/plugins/__query_2bdd31a9eab87566/index.md",
+    "sha256": "2271b315164880b5ed957513ff2d9d2033c3049a9b86f02465b8991fe1888636",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/organization/plugins?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Plugins - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/tunnels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/tunnels/index.md",
+    "sha256": "56c85dba8ec23bad6c3f2edc535fa653e9ce20f49ab9b22ab5c6701db10698ca",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/tunnels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/tunnels?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/tunnels/__query_2bdd31a9eab87566/index.md",
+    "sha256": "1a492c12542b106a7519e985417b62161398a8eb5a9a3785e121e58270fcfa5a",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/tunnels?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Tunnels - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/webhooks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/webhooks/index.md",
+    "sha256": "5ad5f4dc5ad2f290cbbfbab3693dd7e55036dcd70909ea484a7c9edf38ab395e",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/webhooks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/webhooks/parse_unverified": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/webhooks/parse_unverified/index.md",
+    "sha256": "0eb171bc2b9dfa7e3df89e133eacb1f2ee0332a3b979ed071da1b6050b898a11",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/webhooks/parse_unverified.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/java/beta/webhooks/parse_unverified?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -53532,6 +54088,16 @@
     "text_validation": "partial",
     "title": "Parse Unverified - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/java/beta/webhooks/unwrap": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/webhooks/unwrap/index.md",
+    "sha256": "9f9e42d41a15020d3d4dd7d35ce02e8cec9e9efe7cd405cabf650ca6640ac5f5",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/webhooks/unwrap.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/java/beta/webhooks/unwrap?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -53544,6 +54110,246 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Unwrap - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/beta/webhooks?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/beta/webhooks/__query_2bdd31a9eab87566/index.md",
+    "sha256": "7a6abfefc40286a990232db8e97fc6ec40f7320caa4b407048165cf07b83fb46",
+    "source_url": "https://platform.claude.com/docs/en/api/java/beta/webhooks?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Webhooks - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "253e0fd664a864a979f1f621708e03c9602cd20a860a9c5121374de58454a9a1",
+    "source_url": "https://platform.claude.com/docs/en/api/java/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/files": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/files/index.md",
+    "sha256": "ff20af8eba815317dbe4b5fb89fc700f96e71fd624eb5e76868a5e7e905aedcf",
+    "source_url": "https://platform.claude.com/docs/en/api/java/files.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/files?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/files/__query_2bdd31a9eab87566/index.md",
+    "sha256": "9fe8d86985d3886ca5a28a82ced914795499997fbcf8c8635aa375ff2edb7a9e",
+    "source_url": "https://platform.claude.com/docs/en/api/java/files?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Files - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/messages": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/messages/index.md",
+    "sha256": "0766e6bb87451ace9c8dc0af6f093a15a04167a6dc32f6caf4c637e488a8324d",
+    "source_url": "https://platform.claude.com/docs/en/api/java/messages.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/messages?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/messages/__query_2bdd31a9eab87566/index.md",
+    "sha256": "a30679d50ea2d7d6e6a06dc08cd79de6b878474e152eaba1c4d49d5a16032d15",
+    "source_url": "https://platform.claude.com/docs/en/api/java/messages?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Messages - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/models/index.md",
+    "sha256": "8594f64956eb51d2543b3f9bf66821953810395f18309273d3de9f0812060305",
+    "source_url": "https://platform.claude.com/docs/en/api/java/models.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/models?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/models/__query_2bdd31a9eab87566/index.md",
+    "sha256": "4a52482d98b8a06af988c5c16ef391206afe9b61d6a560351cedac4e7525e017",
+    "source_url": "https://platform.claude.com/docs/en/api/java/models?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Models - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/index.md",
+    "sha256": "4453543a3c3e7be032fc88db227cc2799a46533e4a34076fcdbd8454f9354f20",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/academy/index.md",
+    "sha256": "1291ff404c3d7f447067bc2043ef3561223165af0288e645d8235598cbb86e7c",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/academy.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/analytics": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/analytics/index.md",
+    "sha256": "ebb8ed55dfe7e92f0790ad07da59a00262783e5524e9a9c73ecaf86361925b88",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/analytics.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/external_keys": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/external_keys/index.md",
+    "sha256": "3f8445e62cbf6c15e59f02fe5492fed5f82042d6354e7ccf850946d0a29869ab",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/external_keys.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/external_keys?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/external_keys/__query_2bdd31a9eab87566/index.md",
+    "sha256": "b093d54c32b34a28ba73d56e419bc5fdaa251628455e596e523d622cda0b17e7",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/external_keys?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "External Keys - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/plugins/index.md",
+    "sha256": "d63293b3dcd8ef7a5712576e2a6ee0f54b39ef9c37bc66398b7de1f66a815b27",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/plugins.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/workspaces": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/workspaces/index.md",
+    "sha256": "7f5a022ee5d2144a6dc70d2424c33b74f12e7a8064a8b169e53bcc7a4ddf9d8d",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/workspaces.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization/workspaces?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/workspaces/__query_2bdd31a9eab87566/index.md",
+    "sha256": "37111fde5d08e9b186b0447788b90cc95a871a7b35d2e803050e031597704e78",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization/workspaces?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Workspaces - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/organization?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/organization/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3a0221f299ce5aaacd6456cc0674831c26e850b8acb21462652b790f16df8b7b",
+    "source_url": "https://platform.claude.com/docs/en/api/java/organization?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Organization - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/skills": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/skills/index.md",
+    "sha256": "3820594878888f585ee98bc9be56f3d4c186dd3edc929739f161f2d374f02026",
+    "source_url": "https://platform.claude.com/docs/en/api/java/skills.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/skills?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/skills/__query_2bdd31a9eab87566/index.md",
+    "sha256": "74537c91d872710bd8c252187a090301a5f157a32e04fa3d07d6588eca04c285",
+    "source_url": "https://platform.claude.com/docs/en/api/java/skills?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Skills - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/java/user_profiles": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/java/user_profiles/index.md",
+    "sha256": "249fbaaad64014f9246605e209b679c96505e59a83de38f5ba169372949283aa",
+    "source_url": "https://platform.claude.com/docs/en/api/java/user_profiles.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/java/user_profiles?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/java/user_profiles/__query_2bdd31a9eab87566/index.md",
+    "sha256": "2677b5c63b1da7ce030c1bf86cbc3734efb461c7713cb1876323873543fae229",
+    "source_url": "https://platform.claude.com/docs/en/api/java/user_profiles?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "User Profiles - Claude API Reference"
   },
   "https://platform.claude.com/docs/en/api/listing-message-batches": {
     "content_notes": [
@@ -55701,6 +56507,108 @@
     "source_url": "https://platform.claude.com/docs/en/api/overview.md?sdk_languages=curl",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/php/beta/agents": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/agents/index.md",
+    "sha256": "c4cea69e8dd45468a8f6c722bc3db603784729287a72565117c9a170102b9db5",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/agents.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/agents?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/agents/__query_2bdd31a9eab87566/index.md",
+    "sha256": "86faa0491158fd3af144fb14dbb53fc6a17cfc588cca722c4dbf88a597a24e50",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/agents?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/organization/analytics?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/organization/analytics/__query_2bdd31a9eab87566/index.md",
+    "sha256": "36c1220a4ac0ed970ef7feeda010465891379ea29741e707d8a746368b29fa45",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/organization/analytics?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Analytics - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/organization/apps/index.md",
+    "sha256": "3279f25eb1b031da4ed7e88c643d3b479be682f6e2677f0d8fb66ffd6b642b17",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/organization/apps.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/organization/plugins?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/organization/plugins/__query_2bdd31a9eab87566/index.md",
+    "sha256": "05c698509d996ca17fd9da83d59795623266f9032539a5453c593a6a69c7e6d3",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/organization/plugins?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Plugins - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/tunnels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/tunnels/index.md",
+    "sha256": "6888667ce5f44bc221e8a16aba47c948be02bc7510df7fed5e05845b691b98e5",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/tunnels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/tunnels?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/tunnels/__query_2bdd31a9eab87566/index.md",
+    "sha256": "2d42c8dd06592022c401f54e846b4a3023a1752203ed3cbfa052fed0a601bf88",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/tunnels?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Tunnels - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/webhooks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/webhooks/index.md",
+    "sha256": "fcb9e85c4ac2fcc35e9466a9ed883863a8734f391429bdc49c7e2e6f83dda5b3",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/webhooks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/webhooks/parse_unverified": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/webhooks/parse_unverified/index.md",
+    "sha256": "2f6ba597a7ce1c84fa485c667f47878bc420d5f3134de999e24f1fb8b7e016ba",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/webhooks/parse_unverified.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/php/beta/webhooks/parse_unverified?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -55713,6 +56621,16 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Parse Unverified - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/beta/webhooks/unwrap": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/webhooks/unwrap/index.md",
+    "sha256": "06d0e19a6e110f8ab37e0b2bf8cfd15568b0dfab53d2002415f7e657bcf56754",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/webhooks/unwrap.md",
+    "status": "archived"
   },
   "https://platform.claude.com/docs/en/api/php/beta/webhooks/unwrap?version=2023-06-01": {
     "content_notes": [
@@ -55727,6 +56645,348 @@
     "text_validation": "partial",
     "title": "Unwrap - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/php/beta/webhooks?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/beta/webhooks/__query_2bdd31a9eab87566/index.md",
+    "sha256": "9679ac903c720c5b47c7fbbd90db08f0c702786d763f07c59c1146ed006779e1",
+    "source_url": "https://platform.claude.com/docs/en/api/php/beta/webhooks?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Webhooks - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "fa8aa2f12b1f866c0c859f0a72ad59aaa44f2e962064d4d34d84c77bac72e2d4",
+    "source_url": "https://platform.claude.com/docs/en/api/php/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/files": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/files/index.md",
+    "sha256": "35f9fe5f29aeeab841e547578f4f3b26158d55fc471f7b7730a3f69a25c34295",
+    "source_url": "https://platform.claude.com/docs/en/api/php/files.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/files?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/files/__query_2bdd31a9eab87566/index.md",
+    "sha256": "19c38348d17a5bda7a850288665d5b200fdabc709db736aff021fd030ae81de4",
+    "source_url": "https://platform.claude.com/docs/en/api/php/files?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Files - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/messages": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/messages/index.md",
+    "sha256": "fd199dfd89c1b0359a48fa514416f317ac09f9d8a4d9d7a23029c6d443769db4",
+    "source_url": "https://platform.claude.com/docs/en/api/php/messages.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/messages?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/messages/__query_2bdd31a9eab87566/index.md",
+    "sha256": "86b2a45b3a09cb25318804ba726b67c9978e46a6f9ef21bad3dec0afadb227b5",
+    "source_url": "https://platform.claude.com/docs/en/api/php/messages?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Messages - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/models/index.md",
+    "sha256": "6fa69e6b3c46a7e5d5f80a348146dd7ba8625d3ed22fc4db1ac58a2ef3d07cd9",
+    "source_url": "https://platform.claude.com/docs/en/api/php/models.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/models?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/models/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e6861b368d4ca2b13eaf5d34b7b099bb2b82a5470b9ef9968eca03f409a78fad",
+    "source_url": "https://platform.claude.com/docs/en/api/php/models?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Models - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/index.md",
+    "sha256": "551d8642d76fe2b6eaabcd8f68ab356b0b6cb6410b8aa7ad12cdaa2071667f64",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/academy/index.md",
+    "sha256": "80519de29f46cf4bb75a980a388d8f24db046e2621b8a1d2218d7fd0bb340679",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/academy.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/analytics": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/analytics/index.md",
+    "sha256": "92abb7ef7cb944bf17a7fef8498ac11fd594ede1d6f9288e37ae39bf7b5ab7a6",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/analytics.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/external_keys": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/external_keys/index.md",
+    "sha256": "650814b15a0cc6c230d15af29d90b88dbe2e954e7ac227e80da062f2aeae3b03",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/external_keys.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/external_keys?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/external_keys/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e57441ee2fb2ed65d3e255743eae304494990b1eddeaf6bd822c5244a96cef91",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/external_keys?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "External Keys - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/plugins/index.md",
+    "sha256": "ad550378afe303101c594d6781cad0668d4269fc3b67fbd6ea099c435f9c0a8a",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/plugins.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/workspaces": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/workspaces/index.md",
+    "sha256": "f77c7419bc330065b5d2fde56f34cb35122f2e92a5d7ca29f486f422294451e9",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/workspaces.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization/workspaces?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/workspaces/__query_2bdd31a9eab87566/index.md",
+    "sha256": "79e81ebdae7dcc80de4da080d9fcd06bd71be6b726a4a9767479be627d2a197b",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization/workspaces?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Workspaces - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/organization?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/organization/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3d005d49a7c67f9f85bea1bbe2e9d892e8f85e2673c826de713f2f14a28112a8",
+    "source_url": "https://platform.claude.com/docs/en/api/php/organization?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Organization - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/skills": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/skills/index.md",
+    "sha256": "81e0ce4e38f8d805500ce4975265b84542136a736ea5df5271b39667dbdd3426",
+    "source_url": "https://platform.claude.com/docs/en/api/php/skills.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/skills?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/skills/__query_2bdd31a9eab87566/index.md",
+    "sha256": "432bf8fc28b33ce045461a32daa55dce33f8e30d5a8f05c16c8503fa3353748c",
+    "source_url": "https://platform.claude.com/docs/en/api/php/skills?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Skills - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/php/user_profiles": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/php/user_profiles/index.md",
+    "sha256": "cc9c22f90a2db112506ff722f303ebde8757fa5fc05c5ec0725d336b9d8f2361",
+    "source_url": "https://platform.claude.com/docs/en/api/php/user_profiles.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/php/user_profiles?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/php/user_profiles/__query_2bdd31a9eab87566/index.md",
+    "sha256": "f5574ef4a01e34d13221564fab1e5368fad9b2f4bd5dc8b6119146376c553a55",
+    "source_url": "https://platform.claude.com/docs/en/api/php/user_profiles?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "User Profiles - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/agents": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/agents/index.md",
+    "sha256": "de7c40c8c5e7002c3ee7a21e1ea8469f65c2ef9ba76e2cf2fddd9a66b539f089",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/agents.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/agents?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/agents/__query_2bdd31a9eab87566/index.md",
+    "sha256": "637a3955e6624bdd123a178088a5cc170b24a5fcca9eaf66eb260c2c938cbbd4",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/agents?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/organization/analytics?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/organization/analytics/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e28d2accd9ea03bfb760ddeae977708a96577c7e6654bfebd49781768dff7994",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/organization/analytics?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Analytics - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/organization/apps/index.md",
+    "sha256": "d9de85af0a64f1fc5478c617bf337d9fa7cb10404fcb76a95d20470099bf7d06",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/organization/apps.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/organization/plugins?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/organization/plugins/__query_2bdd31a9eab87566/index.md",
+    "sha256": "d2357ab1ed92e925ca995b2898314d6fa1393b9692c9a4051d4efa4d3c4afb2b",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/organization/plugins?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Plugins - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/tunnels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/tunnels/index.md",
+    "sha256": "90983cb698d68c373e60d31989b8a90dde7243cbb79a06a7327ed82f525db457",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/tunnels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/tunnels?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/tunnels/__query_2bdd31a9eab87566/index.md",
+    "sha256": "096aa667a25d4b8ebed00e01513922c7d447ecf1cd07a202da76b51379bf2af8",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/tunnels?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Tunnels - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/webhooks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/webhooks/index.md",
+    "sha256": "6a85682457f1c32cce5dac1fccf3ea63b59632eecd5cf2538fdfe6ff265759b2",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/webhooks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/webhooks/parse_unverified": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/webhooks/parse_unverified/index.md",
+    "sha256": "a22d8c9065adf86abe442ef4c4c366638aa5c3113bcae9d9aaf4c231d09e53d3",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/webhooks/parse_unverified.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/python/beta/webhooks/parse_unverified?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -55739,6 +56999,16 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Parse Unverified - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/beta/webhooks/unwrap": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/webhooks/unwrap/index.md",
+    "sha256": "c4d9728e760d39e3f36475c4c95a21fcc7f665774dfa524fbec52fb404ee2e3a",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/webhooks/unwrap.md",
+    "status": "archived"
   },
   "https://platform.claude.com/docs/en/api/python/beta/webhooks/unwrap?version=2023-06-01": {
     "content_notes": [
@@ -55753,6 +57023,88 @@
     "text_validation": "partial",
     "title": "Unwrap - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/python/beta/webhooks?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/beta/webhooks/__query_2bdd31a9eab87566/index.md",
+    "sha256": "b6ece90c1461bd8cadb81a8edad15f890f977163875de334cc63b7bd072102e9",
+    "source_url": "https://platform.claude.com/docs/en/api/python/beta/webhooks?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Webhooks - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "75441503bc4bd9373dee131a34fe5df9bb7c5c17a9adbaa3477f8613b164581d",
+    "source_url": "https://platform.claude.com/docs/en/api/python/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/files": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/files/index.md",
+    "sha256": "489fb2674af41b84cd29e519af0b848b1b8436d434940bc93850a16797cc4d17",
+    "source_url": "https://platform.claude.com/docs/en/api/python/files.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/files?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/files/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3cbd8b5f83b21284d5642cd0be4e2eda460ff34c91dcc1e96e674fa6a047c836",
+    "source_url": "https://platform.claude.com/docs/en/api/python/files?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Files - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/messages": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/messages/index.md",
+    "sha256": "baa49e771c90e190d6e1196fbcc00c634e54b13795096c8e184ed9de00f847f4",
+    "source_url": "https://platform.claude.com/docs/en/api/python/messages.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/messages?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/messages/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3856509d8cff0ee248a4d6d72a05db5fcc5ab9a32a18889d3ed28f98886eb759",
+    "source_url": "https://platform.claude.com/docs/en/api/python/messages?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Messages - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/models/index.md",
+    "sha256": "46482b3ffae1923e1931dab3bd359e0e14b4ed8c8e7a8825ddf60f3b39a4b88f",
+    "source_url": "https://platform.claude.com/docs/en/api/python/models.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/python/models/retrieve": {
     "content_notes": [
       "Native source; upstream MDX components retained."
@@ -55762,6 +57114,164 @@
     "sha256": "c6df662fa65bc9e9b31f303ea0bf03c686a1c9ddcd20c0bb0c7ea5f8d5a3eabc",
     "source_url": "https://platform.claude.com/docs/en/api/python/models/retrieve.md",
     "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/models?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/models/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e02121ea8faed5e6b64ba74292d3630b061b86847ecf5ed204818fd79adeebfd",
+    "source_url": "https://platform.claude.com/docs/en/api/python/models?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Models - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/index.md",
+    "sha256": "88574961350d6b834f274a1ba01108682cae4bc37426457155d2c0150b7ba0b0",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/academy/index.md",
+    "sha256": "e4deb02b477e1674cd0a25caa144bfee720db1f31a8bc0fb27295f676f5b715a",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/academy.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/analytics": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/analytics/index.md",
+    "sha256": "9e70aa48bc815347e6dcf3b23ca6f1fa3b8f03bea979344115be55567c2735aa",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/analytics.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/external_keys": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/external_keys/index.md",
+    "sha256": "a92f2cbc6db19cbe7f0414e6d65c0da26b73bb69ed2d414e879d7e16e8db3a78",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/external_keys.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/external_keys?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/external_keys/__query_2bdd31a9eab87566/index.md",
+    "sha256": "7e838644e3719b2ec7ea87d89ba1f488cf58a635574c13cb23cf982278280ac6",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/external_keys?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "External Keys - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/plugins/index.md",
+    "sha256": "32afdf6a38b2940467f682f5afb3bb3bf4caeb71ca8623ca62473eb1e8203481",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/plugins.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/workspaces": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/workspaces/index.md",
+    "sha256": "261a3c36f6055c1e2dc57b1dcdb8930517af96197d8f6f94d4330c9ad339ad4d",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/workspaces.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization/workspaces?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/workspaces/__query_2bdd31a9eab87566/index.md",
+    "sha256": "d37fe8ae74a3950e3527a640b24874b98d2b20e8766955e6307db2d6e8a1688e",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization/workspaces?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Workspaces - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/organization?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/organization/__query_2bdd31a9eab87566/index.md",
+    "sha256": "046b796e19b86b01a03558e4b8449bafffc6e8664f6276451b44e98603db24d7",
+    "source_url": "https://platform.claude.com/docs/en/api/python/organization?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Organization - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/skills": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/skills/index.md",
+    "sha256": "bc40b4157f2d21f1b498ac43d01b4d229840f37afc38b200f127241db6a0eb4b",
+    "source_url": "https://platform.claude.com/docs/en/api/python/skills.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/skills?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/skills/__query_2bdd31a9eab87566/index.md",
+    "sha256": "8f762ca9dda21d2c76014d8123be172995f472543ab79c895ada52c596b69ce1",
+    "source_url": "https://platform.claude.com/docs/en/api/python/skills?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Skills - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/python/user_profiles": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/python/user_profiles/index.md",
+    "sha256": "fe1931c1dfbe77dec22195f0bc20e88d8e7a6ed160bf5339d2e388d3932acd43",
+    "source_url": "https://platform.claude.com/docs/en/api/python/user_profiles.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/python/user_profiles?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/python/user_profiles/__query_2bdd31a9eab87566/index.md",
+    "sha256": "335d8a390e536fde84129cfe9dec76303ff9bb217828e028df163872b5fe7501",
+    "source_url": "https://platform.claude.com/docs/en/api/python/user_profiles?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "User Profiles - Claude API Reference"
   },
   "https://platform.claude.com/docs/en/api/rate-limits": {
     "content_notes": [
@@ -55793,6 +57303,108 @@
     "source_url": "https://platform.claude.com/docs/en/api/messages/batches/retrieve.md",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/ruby/beta/agents": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/agents/index.md",
+    "sha256": "5868d5ecd839e211952f8103bff6388d5a7a5c729df9e9e28933b6ecdb1826fa",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/agents.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/agents?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/agents/__query_2bdd31a9eab87566/index.md",
+    "sha256": "aec38b715349c631b77550ac155eff2d376702d28d26328b5e955aa81185b71d",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/agents?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/organization/analytics?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/organization/analytics/__query_2bdd31a9eab87566/index.md",
+    "sha256": "0de2100dcc742c3850ad97062f05e80e5138bb248ab4344654742c9c4d116902",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/organization/analytics?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Analytics - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/organization/apps/index.md",
+    "sha256": "4d1c9e13eb7d597f1f3931b5633f10d58c37e14b6763fadaae7d852a643a7d4c",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/organization/apps.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/organization/plugins?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/organization/plugins/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e3cb5ae27b455c833709ae4af56c2ac346251374318f91d9715c81c2f5446fa1",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/organization/plugins?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Plugins - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/tunnels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/tunnels/index.md",
+    "sha256": "edb4b2d9889a6e3fafed005c6526c48b9758bab4d7f4383cf9bb42a00f18fb81",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/tunnels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/tunnels?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/tunnels/__query_2bdd31a9eab87566/index.md",
+    "sha256": "0351bb78811d948d66985b391743827e584ff15b4e46df2e3aada271bedd0e74",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/tunnels?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Tunnels - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/webhooks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/webhooks/index.md",
+    "sha256": "a2f0b7fa4ecff78c679c12e23351c6257e7f7aafabba804082768d8d057e4764",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/webhooks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/webhooks/parse_unverified": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/webhooks/parse_unverified/index.md",
+    "sha256": "f428681bd637d4469f5d995aa30c91d596f1a040edc0a8de274e517995a957f2",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/webhooks/parse_unverified.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/ruby/beta/webhooks/parse_unverified?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -55806,6 +57418,16 @@
     "text_validation": "partial",
     "title": "Parse Unverified - Claude API Reference"
   },
+  "https://platform.claude.com/docs/en/api/ruby/beta/webhooks/unwrap": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/webhooks/unwrap/index.md",
+    "sha256": "812f48f276f59ba95a5e4e816a2c0eee37c2208f3b9f12631e4fc05569da351e",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/webhooks/unwrap.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/ruby/beta/webhooks/unwrap?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -55818,6 +57440,246 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Unwrap - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/beta/webhooks?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/beta/webhooks/__query_2bdd31a9eab87566/index.md",
+    "sha256": "dd97b01f6df439b97bba616c9f30ef364166b766eef748d7ccc7b9c224e38b28",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/beta/webhooks?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Webhooks - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "d708e271c445cf34b225fd30fa24b39ee0b9b17e1c03074a9be3d4733877fa0a",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/files": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/files/index.md",
+    "sha256": "6447350024c54269d6fa57cdce255c7153b245b600fcf6daa081e3d29b6fc7bc",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/files.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/files?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/files/__query_2bdd31a9eab87566/index.md",
+    "sha256": "ed4a1511d67afc7e864f396b115b1b2ab5066dacc8f2bea67243b6bc080fe0e8",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/files?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Files - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/messages": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/messages/index.md",
+    "sha256": "8024c421d994fc7f8e4cdbb8c0850f51597d88857c5b1768307d69ab4c8e590b",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/messages.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/messages?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/messages/__query_2bdd31a9eab87566/index.md",
+    "sha256": "50924d952168583edd865dfe029560f5c0ab1b647e22c2edbfc6f42054c2e9b5",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/messages?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Messages - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/models/index.md",
+    "sha256": "e627da09a68f293db8112801ef75ff5ad9acff7760663b805fb5f34f391df6ae",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/models.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/models?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/models/__query_2bdd31a9eab87566/index.md",
+    "sha256": "99ee3b2b4de7e8b36dbe6d74d7d27f1a30e4158aa5876077d7e22e68276ec203",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/models?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Models - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/index.md",
+    "sha256": "a5235a62b16eca48d6021a21dfbcc5395e63be93844a00e98244219cde35fafe",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/academy/index.md",
+    "sha256": "4e2b33ed44a7e124a7dc359c2f7155dd7a2654afc58997790933f1e5fa3b425b",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/academy.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/analytics": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/analytics/index.md",
+    "sha256": "cc472d03bbf68cff9f226fc881acacf8207463adff8ea575a3e0229a0d630e0b",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/analytics.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/external_keys": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/external_keys/index.md",
+    "sha256": "fa9415e1589d921454193e230b5de95e55238c2d6226c57377d5202af5ac8312",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/external_keys.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/external_keys?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/external_keys/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3a4cb5e24c8f6b9c1aab02ebfdf8fe73983598a0f140ba01f0ca2ad2ded0f1eb",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/external_keys?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "External Keys - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/plugins/index.md",
+    "sha256": "99d0bac4453b5847eb81e392a5d8ca70df62a20e0b5225f4e7e4d3ade664c4f2",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/plugins.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/workspaces": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/workspaces/index.md",
+    "sha256": "708b6427455591beba87dec84692dfcac8a743ec27d07bce837c391d2673863f",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/workspaces.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization/workspaces?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/workspaces/__query_2bdd31a9eab87566/index.md",
+    "sha256": "f97f48bceed252c3090db2fecccb043764c1f49172515bf62029f0772f8a6056",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization/workspaces?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Workspaces - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/organization?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/organization/__query_2bdd31a9eab87566/index.md",
+    "sha256": "d735685733319e9c974828da71f8db46f3fea96e62a2d7659586806377ffd183",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/organization?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Organization - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/skills": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/skills/index.md",
+    "sha256": "d3c58345881dce8ca7efc63d89f298631b30b0ea1fef794ec562c32104b7efaf",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/skills.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/skills?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/skills/__query_2bdd31a9eab87566/index.md",
+    "sha256": "e557bdcab6bc5373f366e6bbf65c5401eb94dba9b67bef8a5a1fa6089efee537",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/skills?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Skills - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/user_profiles": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/ruby/user_profiles/index.md",
+    "sha256": "4f0ee303b5ab2b86721596e46822d4dd63075f59d039485e9cd3684587d190ee",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/user_profiles.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/ruby/user_profiles?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/ruby/user_profiles/__query_2bdd31a9eab87566/index.md",
+    "sha256": "cab0a8f00292023c5181625f1e6df02a2154094795dabc57488f9962868cd3de",
+    "source_url": "https://platform.claude.com/docs/en/api/ruby/user_profiles?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "User Profiles - Claude API Reference"
   },
   "https://platform.claude.com/docs/en/api/sdks/python": {
     "content_notes": [
@@ -56029,6 +57891,108 @@
     "source_url": "https://platform.claude.com/docs/en/api/supported-regions.md?sdk_languages=curl",
     "status": "archived"
   },
+  "https://platform.claude.com/docs/en/api/typescript/beta/agents": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/agents/index.md",
+    "sha256": "7730d41b3267ea9c4fa9fbc0bd8d0562002b3a3a743e58f9374d1a2666c9175a",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/agents.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/agents?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/agents/__query_2bdd31a9eab87566/index.md",
+    "sha256": "da1c5a7e8b7e324150b0a6a55a50c5dd1093aa2decb385ccbbc3a15cff9c5b86",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/agents?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Agents - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/organization/analytics?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/organization/analytics/__query_2bdd31a9eab87566/index.md",
+    "sha256": "3b6c5f9ed475bffe8b4f35e348631200763746dfec466a9c6a16ff79a6f7f2de",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/organization/analytics?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Analytics - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/organization/apps": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/organization/apps/index.md",
+    "sha256": "e2a5dcea703505751395606914bab39d48d3f286af0680bb3550c2aba939d69c",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/organization/apps.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/organization/plugins?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/organization/plugins/__query_2bdd31a9eab87566/index.md",
+    "sha256": "f0f0191facabbfae8a1273edb009acb6b7322dfa91248faf9233cca261fd3919",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/organization/plugins?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Plugins - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/tunnels": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/tunnels/index.md",
+    "sha256": "06733a4f6198baa86e2fa49b19a904e34ff885173baa140564856dd3a871a3e7",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/tunnels.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/tunnels?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/tunnels/__query_2bdd31a9eab87566/index.md",
+    "sha256": "7559cd1a1a40ae39b18cee0a1f8c714711b615c8183647d41e41cd754267f628",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/tunnels?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Tunnels - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/webhooks": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/webhooks/index.md",
+    "sha256": "7cd7659e67c3c9ecca247626ebaf1530211d5e1bef2175ffee17e330dd89fc09",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/webhooks.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/webhooks/parse_unverified": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/webhooks/parse_unverified/index.md",
+    "sha256": "78a6e12c1cda2cb8ba6127812fe11017081520db3be7ba65fd5f29f5459c1d7b",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/webhooks/parse_unverified.md",
+    "status": "archived"
+  },
   "https://platform.claude.com/docs/en/api/typescript/beta/webhooks/parse_unverified?version=2023-06-01": {
     "content_notes": [
       "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
@@ -56041,6 +58005,16 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Parse Unverified - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/beta/webhooks/unwrap": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/beta/webhooks/unwrap/index.md",
+    "sha256": "db4218f2b65f1218f4d26ebe1cb8a65c7bb90da2c038ab051d3bd6186cf95d2c",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/beta/webhooks/unwrap.md",
+    "status": "archived"
   },
   "https://platform.claude.com/docs/en/api/typescript/beta/webhooks/unwrap?version=2023-06-01": {
     "content_notes": [
@@ -56067,6 +58041,246 @@
     "status": "archived",
     "text_validation": "partial",
     "title": "Webhooks - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/completions/create?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/completions/create/__query_2bdd31a9eab87566/index.md",
+    "sha256": "25dbd1eed40f77a633be3d7babd5c8c524deab0887871f3acca09c1309e4a104",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/completions/create?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Create a Text Completion - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/completions?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/completions/__query_2bdd31a9eab87566/index.md",
+    "sha256": "ca005bdfdba6201459a106bbb85a9fc4097b0b7f1de6690afa48f11172e1459e",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/completions?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Completions - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/files": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/files/index.md",
+    "sha256": "5c2693153bae339af5e48ab06e3e93fb8782868fcf5248fa165bc5a984da1502",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/files.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/files?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/files/__query_2bdd31a9eab87566/index.md",
+    "sha256": "06de262bd7164868be74bc4ea522575dc2489fd9c326e4fef9cf932069031b43",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/files?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Files - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/messages": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/messages/index.md",
+    "sha256": "e5be3da33d56ed7d2175c007f63612b6a9e685c8399d7cfb0eb40ee1b603ca0f",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/messages.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/messages?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/messages/__query_2bdd31a9eab87566/index.md",
+    "sha256": "ff19086dda00ed576fe9d522759f2fb979be17dda9236156f1965ca0dc8291ae",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/messages?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Messages - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/models": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/models/index.md",
+    "sha256": "7be3c281d5d3090101ba7134425c064d9c2c72a38619275c725f935032c4d72b",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/models.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/models?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/models/__query_2bdd31a9eab87566/index.md",
+    "sha256": "5b3b6a4b3de4b7b5a70be78dab9e5eddaac79c02079662f8e2fb77e504180fb7",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/models?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Models - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/index.md",
+    "sha256": "d8aedfa3d9e22befcf11e3723296742e03aabd9947c47c072ff00aa772312fd0",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/academy": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/academy/index.md",
+    "sha256": "85f41b819cd3b63d6f24e0c020447f487ce603539557dc0d41880d82159c2481",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/academy.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/analytics": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/analytics/index.md",
+    "sha256": "e2a7234e374962157ef033c5d00c9e12acde3f7ffc1c93cb952eaab8873402f1",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/analytics.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/external_keys": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/external_keys/index.md",
+    "sha256": "91f4366cecedf58791f259db36a8361bfc765c25a39ea4f44df657be361bbe69",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/external_keys.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/external_keys?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/external_keys/__query_2bdd31a9eab87566/index.md",
+    "sha256": "5f1e18f99d78dd335ea6be07510c72bb9802969e1273f267345a943cd319449a",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/external_keys?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "External Keys - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/plugins": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/plugins/index.md",
+    "sha256": "2eeba0229e189a8821d34c718c5399de0b71b5e75dc5dd3e8a6458903eed7cc7",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/plugins.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/workspaces": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/workspaces/index.md",
+    "sha256": "ecc193cd0f38a40e3d61c88fe1443ea98dccd919c4aac3d6e0cf5fcd7d635be1",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/workspaces.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization/workspaces?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/workspaces/__query_2bdd31a9eab87566/index.md",
+    "sha256": "db1e91b0d17025e4cc1ecc2823d4f0865ab3a6815051249b1e57660bdb9a3589",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization/workspaces?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Workspaces - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/organization?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/organization/__query_2bdd31a9eab87566/index.md",
+    "sha256": "fbbea94dd3419955d7d7689ed04c119bda54a3b1b2c51058eb15754a64ae6c71",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/organization?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Organization - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/skills": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/skills/index.md",
+    "sha256": "114ca54ce7edb066f8a37dcc0fac785e3d12b67477d8ba5da2d9f2dbc38357f4",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/skills.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/skills?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/skills/__query_2bdd31a9eab87566/index.md",
+    "sha256": "888b6e18f4a2bee63793826f11b7acad13a7f2a9d5a0f5316ac4a18748ab0804",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/skills?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "Skills - Claude API Reference"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/user_profiles": {
+    "content_notes": [
+      "Native source; upstream MDX components retained."
+    ],
+    "format": "native-markdown",
+    "path": "content/platform.claude.com/docs/en/api/typescript/user_profiles/index.md",
+    "sha256": "97336507803a4d77295adabb1f3944ab887875a67db432b5e6310eafb070cb59",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/user_profiles.md",
+    "status": "archived"
+  },
+  "https://platform.claude.com/docs/en/api/typescript/user_profiles?version=2023-06-01": {
+    "content_notes": [
+      "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+    ],
+    "format": "browser-html",
+    "language": "en",
+    "path": "content/platform.claude.com/docs/en/api/typescript/user_profiles/__query_2bdd31a9eab87566/index.md",
+    "sha256": "95f2ca0c61f1a67cc2ab6cc849d5267ba001a2d7072690abed915111b1f1745b",
+    "source_url": "https://platform.claude.com/docs/en/api/typescript/user_profiles?version=2023-06-01",
+    "status": "archived",
+    "text_validation": "partial",
+    "title": "User Profiles - Claude API Reference"
   },
   "https://platform.claude.com/docs/en/api/user_profiles": {
     "content_notes": [
@@ -65217,7 +67431,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10504844/index.md",
-    "sha256": "5f4022b120bbca2b0e03fac8bbc1cf287def97a8438b242467365632caec0c22",
+    "sha256": "e61d055f6adb3573093cdb9f97699a37ee839db6a06afcdb4b530daa17868107",
     "source_url": "https://support.claude.com/en/articles/10504844-manage-user-feedback-settings-on-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -65237,7 +67451,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/10504844-managing-user-feedback-settings-on-team-and-enterprise-plans/index.md",
-    "sha256": "5f4022b120bbca2b0e03fac8bbc1cf287def97a8438b242467365632caec0c22",
+    "sha256": "e61d055f6adb3573093cdb9f97699a37ee839db6a06afcdb4b530daa17868107",
     "source_url": "https://support.claude.com/en/articles/10504844-manage-user-feedback-settings-on-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -65901,7 +68115,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11817273/index.md",
-    "sha256": "0fb033232fdf3b449cbe650bfd6898eb69a8dc56a11e73af8a986430cd096f4c",
+    "sha256": "a865968bd7e5dd8e95fc9d3e3b611671a7fbf4d2526a158e184aa0f1939a394a",
     "source_url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context.md",
     "status": "archived"
   },
@@ -65921,7 +68135,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context/index.md",
-    "sha256": "0fb033232fdf3b449cbe650bfd6898eb69a8dc56a11e73af8a986430cd096f4c",
+    "sha256": "a865968bd7e5dd8e95fc9d3e3b611671a7fbf4d2526a158e184aa0f1939a394a",
     "source_url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context.md",
     "status": "archived"
   },
@@ -66021,7 +68235,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/11869629-using-claude-with-android-apps/index.md",
-    "sha256": "5d60e3f4a7ac6a8eb22d1392156b229dd5e7b58a066fa4b59628970bc3e746ba",
+    "sha256": "a621bf6cd550ae6962281e17c4165bbf5b5d7e6a265f09c3c0ccee392373241e",
     "source_url": "https://support.claude.com/en/articles/11869629-use-claude-with-android-apps.md",
     "status": "archived"
   },
@@ -66387,7 +68601,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12260368/index.md",
-    "sha256": "139b3301c0b70d726c810020065157f0cb5db87751f7306e0133940d895c3c2a",
+    "sha256": "2135a5391f2440e4ac44317cc00953ef853cd44400d21e7d0dea7655778cfe8b",
     "source_url": "https://support.claude.com/en/articles/12260368-use-incognito-chats.md",
     "status": "archived"
   },
@@ -66407,7 +68621,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12260368-using-incognito-chats/index.md",
-    "sha256": "139b3301c0b70d726c810020065157f0cb5db87751f7306e0133940d895c3c2a",
+    "sha256": "2135a5391f2440e4ac44317cc00953ef853cd44400d21e7d0dea7655778cfe8b",
     "source_url": "https://support.claude.com/en/articles/12260368-use-incognito-chats.md",
     "status": "archived"
   },
@@ -66427,7 +68641,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12293051-using-claude-in-xcode/index.md",
-    "sha256": "4657efe9f4e718e9e9ac8b44c7ae283038bde84ea1d157ff024365b234c57688",
+    "sha256": "7372bf433ed11aac8e19f4d61bbd39f651fdd32dc43c9caf21e956f828ac3d25",
     "source_url": "https://support.claude.com/en/articles/12293051-use-claude-in-xcode.md",
     "status": "archived"
   },
@@ -66627,7 +68841,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12512180/index.md",
-    "sha256": "a97b4720b99e28ddaddf0e3ab5b18957eea74811da178d6ed7d6b65479ed203d",
+    "sha256": "fd35dd884e077ab3da32fece2ce6f3436b4bb3759a6f0b26b384f2bdab5ac364",
     "source_url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude.md",
     "status": "archived"
   },
@@ -66961,7 +69175,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12883420/index.md",
-    "sha256": "08c286a919d20d78486843b6e37f41a50f2000f2bbf6f05028976bb001be4395",
+    "sha256": "5494f655f0c75bf45aefcaeeea23d186fbd199ebf74550164e7e6ca537b69421",
     "source_url": "https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -66971,7 +69185,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12883420-usage-analytics-for-team-and-enterprise-plans/index.md",
-    "sha256": "08c286a919d20d78486843b6e37f41a50f2000f2bbf6f05028976bb001be4395",
+    "sha256": "5494f655f0c75bf45aefcaeeea23d186fbd199ebf74550164e7e6ca537b69421",
     "source_url": "https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans.md",
     "status": "archived"
   },
@@ -67041,7 +69255,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12902446/index.md",
-    "sha256": "af7aeaadc6c99f767f49e952c588cc434f8cac24ffb50287e9b749fce04d115d",
+    "sha256": "3e994ae9692e50659ccc1a781b17ab7e874a64cceaeffbeb549efcf001f598ba",
     "source_url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide.md",
     "status": "archived"
   },
@@ -67051,7 +69265,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/12902446-claude-for-chrome-permissions-guide/index.md",
-    "sha256": "af7aeaadc6c99f767f49e952c588cc434f8cac24ffb50287e9b749fce04d115d",
+    "sha256": "3e994ae9692e50659ccc1a781b17ab7e874a64cceaeffbeb549efcf001f598ba",
     "source_url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide.md",
     "status": "archived"
   },
@@ -67293,7 +69507,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13132885/index.md",
-    "sha256": "bdf76598b4c5c7431c600ee5bbec47d112c349fddb7d7afb4488fc6223a3c0b1",
+    "sha256": "0ee8f4dc5e79df663b736102c9e662c5689a802435126ac6a5198abecc72754d",
     "source_url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso.md",
     "status": "archived"
   },
@@ -67323,7 +69537,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13132885-setting-up-single-sign-on-sso-for-claude-and-claude-console/index.md",
-    "sha256": "bdf76598b4c5c7431c600ee5bbec47d112c349fddb7d7afb4488fc6223a3c0b1",
+    "sha256": "0ee8f4dc5e79df663b736102c9e662c5689a802435126ac6a5198abecc72754d",
     "source_url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso.md",
     "status": "archived"
   },
@@ -67333,7 +69547,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13133195/index.md",
-    "sha256": "9f9e7d39fc729a8cc8f38eab8c2c94b92a320689a18725e71c15773c0b27d798",
+    "sha256": "aef624755b6b9d0bcbea1152d257f9a67b9dea68750d254dd01ce71d072958ad",
     "source_url": "https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning.md",
     "status": "archived"
   },
@@ -67353,7 +69567,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13133195-setting-up-jit-or-scim-provisioning/index.md",
-    "sha256": "9f9e7d39fc729a8cc8f38eab8c2c94b92a320689a18725e71c15773c0b27d798",
+    "sha256": "aef624755b6b9d0bcbea1152d257f9a67b9dea68750d254dd01ce71d072958ad",
     "source_url": "https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning.md",
     "status": "archived"
   },
@@ -67363,7 +69577,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13133195-setting-up-jit-or-scim-provisioning-to-manage-user-assignments-on-team-or-enterprise-plans/index.md",
-    "sha256": "9f9e7d39fc729a8cc8f38eab8c2c94b92a320689a18725e71c15773c0b27d798",
+    "sha256": "aef624755b6b9d0bcbea1152d257f9a67b9dea68750d254dd01ce71d072958ad",
     "source_url": "https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning.md",
     "status": "archived"
   },
@@ -67543,7 +69757,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13345190/index.md",
-    "sha256": "87a8357dff895e14de9de296e61da6c9f759c2ee0ee020a597dfca1d0b966e03",
+    "sha256": "7aa0d731660563c1629e3fd8caf1c90b732e1cbeeba5af54888aa41febea5b0d",
     "source_url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork.md",
     "status": "archived"
   },
@@ -67573,7 +69787,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/13345190-getting-started-with-cowork/index.md",
-    "sha256": "87a8357dff895e14de9de296e61da6c9f759c2ee0ee020a597dfca1d0b966e03",
+    "sha256": "7aa0d731660563c1629e3fd8caf1c90b732e1cbeeba5af54888aa41febea5b0d",
     "source_url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork.md",
     "status": "archived"
   },
@@ -70059,7 +72273,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides/index.md",
-    "sha256": "f1765ab5e690af9bec2ebb4b69d97262a08f7515f56f92ab436922af24d92248",
+    "sha256": "789940563e553a989ec14833065965a3fe8eb77525fc1c2afe73e214665715ba",
     "source_url": "https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides.md",
     "status": "archived"
   },
@@ -70340,7 +72554,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/17203415-set-up-claude-for-intune/index.md",
-    "sha256": "0f21339259c59370df36486ba2aa5e6e7e371e45a00a4521c51296ae8c26c2f7",
+    "sha256": "3f004aa8866f89ea1bdb2c426d18e004abfeff2e896120496531846efa83c791",
     "source_url": "https://support.claude.com/en/articles/17203415-set-up-claude-for-intune.md",
     "status": "archived"
   },
@@ -72722,7 +74936,7 @@
     ],
     "format": "native-markdown",
     "path": "content/support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects/index.md",
-    "sha256": "3a580041a2e095422311528df1db006c026911fadd79c5e9f8e20d9174796725",
+    "sha256": "70505fc9a656f90f6ca831597435657386b303d42f10685b38e33c07380fc419",
     "source_url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects.md",
     "status": "archived"
   },
@@ -77352,7 +79566,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/political-even-handedness/index.md",
-    "sha256": "59c8b14f6ea231c26eebe09a3891dee7f54941071b8633fd0f46c564940606c1",
+    "sha256": "ae1b6f2afc6fb83f74810b44d37014037b84bb264be888e9a3bab0deffe9c1eb",
     "source_url": "https://www.anthropic.com/research/political-even-handedness",
     "status": "archived",
     "text_validation": "partial",
@@ -77435,7 +79649,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/prompt-engineering-for-business-performance/index.md",
-    "sha256": "67e538b43e433cd3b88a27716cdb09c825e043e25891fa2706033cce02c01a14",
+    "sha256": "4cb10fbffdd89b88736c723da2424e48645ba874352f2284f22301ebd0793e8d",
     "source_url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
     "status": "archived",
     "text_validation": "partial",
@@ -77575,7 +79789,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/reflect-with-claude/index.md",
-    "sha256": "526ed0f98f12ab4c26b444362fe6f884dd5ed794dfe9f6f6995099a2b31a6f24",
+    "sha256": "5daa855f40019a2083bd9f9159d308543d581b1d888d7e36f8c835b84e3a5198",
     "source_url": "https://www.anthropic.com/news/reflect-with-claude",
     "status": "archived",
     "text_validation": "partial",
@@ -77978,7 +80192,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/the-anthropic-economic-index/index.md",
-    "sha256": "e25191cfb47b0fe5b203bfa7a05965fdb9856ebcacb6f457caefcc71749f4e69",
+    "sha256": "0dcfbbc319777d9599642903b490bb0b10ce7d96f108264050f3bf44583dfc3f",
     "source_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
     "status": "archived",
     "text_validation": "partial",
@@ -78228,7 +80442,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/news/visible-extended-thinking/index.md",
-    "sha256": "a61fcea76e2b21edde73f71be1523c01c378bad07f98dd95598906baf52a66ff",
+    "sha256": "3ee4b2476a1b3a626095f3055aed55ef917ab6b73199e756bfd39d119efca564",
     "source_url": "https://www.anthropic.com/news/visible-extended-thinking",
     "status": "archived",
     "text_validation": "partial",
@@ -78650,7 +80864,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/anthropic-economic-index-january-2026-report/index.md",
-    "sha256": "5016fe1a87e2af583737d0490d36c239cbfcb6e26d9326f1db4f5a98f95941bb",
+    "sha256": "60cf9190b87ef7c4148a1e4b2db4d2ecb1b18ad580ce4f8277ab9fe4138e1462",
     "source_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
     "status": "archived",
     "text_validation": "partial",
@@ -78663,7 +80877,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/anthropic-economic-index-september-2025-report/index.md",
-    "sha256": "685f64f68ae24eec3b0955e42ae21b3493d8f2dd9205d1cf5e53254bf72be537",
+    "sha256": "419f363fddd3ebb05423dcb6a57906b837c3bc80883a96e951881bf832f0b8f6",
     "source_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
     "status": "archived",
     "text_validation": "partial",
@@ -78840,7 +81054,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/bloom/index.md",
-    "sha256": "df39061fa0445f3c8fab8d71d1bb78651b97e84bb5eaa446b6c7ff3637cecdd1",
+    "sha256": "b90bc44d2ba383dc6684a5948c8384e96495583eff8df9cdaf90e128c4efb1e9",
     "source_url": "https://www.anthropic.com/research/bloom",
     "status": "archived",
     "text_validation": "partial",
@@ -78971,7 +81185,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/claude-3-5-sonnet/index.md",
-    "sha256": "cc11027c40c4f2b2667ea23102f1ef858caabdde3a1da71dd7787f5b4b626c08",
+    "sha256": "d56d671900fe8996b15997d66c7ecb28be5203d782d389cff60f4f21a6c525d1",
     "source_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
     "status": "archived",
     "text_validation": "partial",
@@ -78984,7 +81198,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/claude-3-7-sonnet/index.md",
-    "sha256": "ab89cc659d282ae2071bbe58bc353219500d105a5d84793c9c2b88b860533b84",
+    "sha256": "868e3135640c48b9ee5a8088bbe5e0144d2b91305f0829d9a47fbd2392c4e759",
     "source_url": "https://www.anthropic.com/news/claude-3-7-sonnet",
     "status": "archived",
     "text_validation": "partial",
@@ -79060,7 +81274,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/claude-code-expertise/index.md",
-    "sha256": "5379f18eee1e61992242ccafe064c7f5c1c019ded77669a77e116ae6ed89c706",
+    "sha256": "a1d2191970c8c328237c25789c36fbdea6c90ecc940e42ea78ebd94f973fab4c",
     "source_url": "https://www.anthropic.com/research/claude-code-expertise",
     "status": "archived",
     "text_validation": "partial",
@@ -79125,7 +81339,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/claude-opus-4-8/index.md",
-    "sha256": "e416a2de3641354c2ccab2529dabd493f755f0513e9eaf5850ac7e283646eb45",
+    "sha256": "eff53941a77f01bd8fbd3eba32aa19de5fd225a54e1d14fb379358295c9268b2",
     "source_url": "https://www.anthropic.com/news/claude-opus-4-8",
     "status": "archived",
     "text_validation": "partial",
@@ -79151,7 +81365,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/claude-personal-guidance/index.md",
-    "sha256": "7e4982508a31a1d5c6c5745b0f2480ec2c7002ebec2e96e53555bf4ad6bbcf2c",
+    "sha256": "c5d909d22fc7e65fc13e25b18338dc73af9f98e2be25ac09e0dcab7dca0334f8",
     "source_url": "https://www.anthropic.com/research/claude-personal-guidance",
     "status": "archived",
     "text_validation": "partial",
@@ -79203,7 +81417,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/claude-sonnet-4-6/index.md",
-    "sha256": "e4a85c56c723b6554c04285084ace251e10e677dc014ca437b7df84377771277",
+    "sha256": "69d51d209900e1b1274d344a68201f6e9a8fd7d68b04af6e2fa2a24e12c35312",
     "source_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
     "status": "archived",
     "text_validation": "partial",
@@ -79282,7 +81496,7 @@
     "format": "browser-html",
     "language": "en",
     "path": "content/www.anthropic.com/research/clio/index.md",
-    "sha256": "a94ad140ba4dc0e73b2083cab6308b6ef5c8fc6b30436c02aa3f6b718366a7b2",
+    "sha256": "c36b1914a70166fdc24455bc3f9b5adadff744156a97571997484e7f86e88b99",
     "source_url": "https://www.anthropic.com/research/clio",
     "status": "archived",
     "text_validation": "partial",

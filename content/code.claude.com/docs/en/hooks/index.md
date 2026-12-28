@@ -3403,6 +3403,8 @@ In addition to the [common input fields](#common-input-fields), ConfigChange hoo
 }
 ```
 
+When several skill, command, or agent files change together, such as when you switch Git branches, your hook can run once for all of them. The `file_path` field then names one of the files or the folder that contains them.
+
 #### ConfigChange decision control
 
 To block the [settings](/docs/en/settings#when-edits-take-effect) or [skill](/docs/en/skills#live-change-detection) reload that follows a change, have your `ConfigChange` hook exit with code 2 or return `"decision": "block"`. To discard a settings change, undo it on disk and restart each running session.

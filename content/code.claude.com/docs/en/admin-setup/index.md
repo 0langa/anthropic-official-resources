@@ -76,11 +76,11 @@ If a device still refuses WSL sessions, open **Help > Troubleshooting > Show Log
 After WSL sessions are enabled, extend your managed settings to them:
 
 * Deploy `wslInheritsWindowsSettings: true` through the HKLM registry or the `C:\Program Files\ClaudeCode` file so WSL sessions inherit the same policy as host sessions.
-* Verify by running `/status` inside a WSL session and reading the `Setting sources` line. To interpret what it lists, see [Read the source in /status](/docs/en/managed-settings#read-the-source-in-/status).
+* To verify that the settings apply, run `/status` in the [Claude Code CLI](/docs/en/quickstart) inside the WSL distribution and read the `Setting sources` line. To interpret the line, see [Read the source in /status](/docs/en/managed-settings#read-the-source-in-/status).
 
-If a WSL session starts on a device with Claude Desktop's [`allowedWorkspaceFolders`](https://claude.com/docs/third-party/claude-desktop/configuration#allowedworkspacefolders) list, a `~` entry means the home directory inside the distribution.
+If you set Claude Desktop's [`allowedWorkspaceFolders`](https://claude.com/docs/third-party/claude-desktop/configuration#allowedworkspacefolders) key, read its `path` field's details for how the list applies to WSL sessions.
 
-Processes inside the WSL 2 utility VM aren't visible to Windows-side endpoint detection sensors. To observe in-distro process and file activity, check your endpoint detection vendor's WSL guidance for a Linux sensor you can run inside the distribution and the exclusions it needs. Claude Code's [OpenTelemetry tool-execution telemetry](/docs/en/monitoring-usage) is emitted identically for WSL and native sessions.
+Processes inside the WSL 2 utility VM aren't visible to Windows-side endpoint detection sensors. To observe in-distro process and file activity, check your endpoint detection vendor's WSL guidance for a Linux sensor you can run inside the distribution and the exclusions it needs. To record Claude Code's tool calls in WSL sessions, set up [OpenTelemetry events](/docs/en/monitoring-usage#administrator-configuration).
 
 ## Decide what to enforce
 
@@ -183,8 +183,6 @@ To take an account off the allowed list and keep its link, select it under **All
 
 ## Set up usage visibility
 
-Choose monitoring based on what you need to report on. The dashboards, APIs, and spend controls differ between Claude for Teams or Enterprise plans and Claude Console organizations.
-
 The following table shows what each monitoring capability gives you and where it's available:
 
 | Capability | What you get | Availability | Where to start |
@@ -211,7 +209,7 @@ If you need request-level audit logging or to route traffic by data sensitivity,
 
 ## Verify and onboard
 
-After configuring managed settings, have a developer run `/status` inside Claude Code. On the **Status** tab, the `Setting sources` line shows `Enterprise managed settings` followed by the source that won in parentheses; [Verify enforcement](/docs/en/managed-settings#verify-enforcement) lists the labels.
+After configuring managed settings, have a developer run `/status` inside Claude Code in a terminal. On the **Status** tab, look for `Enterprise managed settings` in the [list of setting sources](/docs/en/managed-settings#read-the-source-in-/status).
 
 Share these resources to help developers get started:
 
