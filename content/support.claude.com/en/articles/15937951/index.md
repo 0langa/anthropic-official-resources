@@ -37,7 +37,7 @@ The portal must be opened from within a Claude or Console web session:
 
 3. Click any row to open the full conversation thread and see its status.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327970/e8e46b36c7e4ea25a7bcf621e024/e867f372-1192-4a1a-9345-d53ae985ca60?expires=1798116300&amp;signature=79d224d22d7245fb186612842010641392ca81a0ec9c1266e60922cbe04fbd1d&amp;req=diUjE8p8mohYWfMW1HO4zagalNf8q0W0UedsMn4pB%2BOyBNKhJVnoPbgnfg3T%0ARNtNwE9zsu3eGhS%2BdlE%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2545327970/e8e46b36c7e4ea25a7bcf621e024/e867f372-1192-4a1a-9345-d53ae985ca60?expires=1798551000&amp;signature=da05e8324806d0b4ad320ace274cd47e431625bf24c9081de7c259029a2cef9e&amp;req=diUjE8p8mohYWfMW1HO4zagalNf4r0K3UedsMn4pB%2BOYrQ3hKApU%2BZjKboY2%0AgSVhHhrjEkExbghLTqA%3D%0A)
 
 ## Why is there an organization dropdown?
 

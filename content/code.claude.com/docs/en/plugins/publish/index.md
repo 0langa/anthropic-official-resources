@@ -120,7 +120,7 @@ Users receive a release when they ask for it or when auto-update is on for your 
 * **On request**: `claude plugin update deploy-helper@your-marketplace` in the user's shell refreshes the marketplace and installs the new copy when your plugin's version has changed
 * **Auto-update**: off by default for your marketplace. See [Turn on auto-update](/docs/en/plugins/host-marketplace#turn-on-auto-update). Once on, it does the same as `claude plugin update` on a delay after the session starts
 
-[Install plugins](/docs/en/plugins/install) covers the user-side commands, and [when auto-update runs](/docs/en/plugins/loading#when-auto-update-runs) covers the timing.
+[Install plugins](/docs/en/plugins/install#keep-plugins-updated) covers the user-side commands, and [when auto-update runs](/docs/en/plugins/loading#when-auto-update-runs) covers the timing.
 
 ## Submit to Anthropic's directory
 
@@ -212,7 +212,7 @@ If a rename is unavoidable, use the marketplace file's `renames` map so that exi
 
 If your plugin needs another plugin from the same marketplace to be enabled, list it in the `dependencies` array of `plugin.json`. Each entry is a bare name or an object with a semver `version` range. When a user installs your plugin, Claude Code installs and enables the dependency too.
 
-[Plugin dependencies](/docs/en/plugins/dependencies) covers the range syntax, cross-marketplace dependencies, and how users prune dependencies they no longer need.
+[Plugin dependencies](/docs/en/plugins/dependencies) covers the range syntax and cross-marketplace dependencies.
 
 ## Next steps
 

@@ -282,7 +282,7 @@ If you chose a different GitHub identity in the first step, adjust the example:
 >
 > > [!TIP]
 > >
-> > Use a model ID that matches a Claude deployment in your Foundry resource. See [Claude Code on Microsoft Foundry](/docs/en/microsoft-foundry) for model configuration and version pinning.
+> > Use a model ID that matches a Claude deployment in your Foundry resource. See [Claude Code on Microsoft Foundry](/docs/en/microsoft-foundry#4-pin-model-versions) for model configuration and version pinning.
 
 With any provider, you can bound run length and cost by adding `--max-turns` to `claude_args`. See [Manage costs](/docs/en/github-actions#manage-costs).
 

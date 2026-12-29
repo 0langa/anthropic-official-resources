@@ -167,7 +167,7 @@ With only `forceLoginMethod` set to `"console"`, developers can retry a failed s
 
 ### Cloud provider authentication
 
-To set up a team on [Amazon Bedrock](/docs/en/amazon-bedrock), [Google Cloud's Agent Platform](/docs/en/google-vertex-ai), or [Microsoft Foundry](/docs/en/microsoft-foundry), follow that provider's setup page. Then give your users the [environment variables](/docs/en/settings) and instructions for generating cloud credentials, and have them [install Claude Code](/docs/en/setup#install-claude-code).
+To set up a team on [Amazon Bedrock](/docs/en/amazon-bedrock), [Google Cloud's Agent Platform](/docs/en/google-vertex-ai), or [Microsoft Foundry](/docs/en/microsoft-foundry), follow that provider's setup page. Then give your users the [environment variables](/docs/en/env-vars#variables) and instructions for generating cloud credentials, and have them [install Claude Code](/docs/en/setup#install-claude-code).
 
 ### Restrict login to your organization
 

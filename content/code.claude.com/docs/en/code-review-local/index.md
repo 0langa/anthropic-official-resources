@@ -178,7 +178,7 @@ To find out which of your repository's past bugs `/code-review` catches, or to t
 
 * **Replace the command**: write a project or personal skill named `code-review` to replace `/code-review`. See [Resolve skills that share a name](/docs/en/skills#resolve-skills-that-share-a-name).
 * **Build your own reviewer**: write a reviewer [subagent](/docs/en/sub-agents) or a review [skill](/docs/en/skills)
-* **Use a neighboring command**: [`/simplify`](/docs/en/commands) reviews for cleanup only and applies its fixes, and [`/verify`](/docs/en/commands) runs your app to confirm a change works
+* **Use a neighboring command**: [`/simplify`](/docs/en/commands#all-commands) reviews for cleanup only and applies its fixes, and [`/verify`](/docs/en/skills#run-and-verify-your-app) runs your app to confirm a change works
 
 ## Related resources
 

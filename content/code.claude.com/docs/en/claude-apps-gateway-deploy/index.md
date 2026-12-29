@@ -405,7 +405,7 @@ The gateway sits inside your network perimeter, but individual developer laptops
 
 Two threats are out of scope because they are your infrastructure to secure:
 
-* **A compromised gateway host**: the host has the upstream credential and distributes [managed settings](/docs/en/claude-apps-gateway-config#managed) to every connected developer, so control over the gateway's configuration is comparable to control over your MDM. The CLI's [approval dialog](/docs/en/server-managed-settings#approval-memory) for shell-capable settings limits silent changes but doesn't replace host security.
+* **A compromised gateway host**: the host has the upstream credential and distributes [managed settings](/docs/en/claude-apps-gateway-config#managed) to every connected developer, so control over the gateway's configuration is comparable to control over your MDM. The CLI's [approval dialog](/docs/en/server-managed-settings#security-approval-dialogs) for shell-capable settings limits silent changes but doesn't replace host security.
 * **A malicious OIDC provider**: the provider signs the id_tokens the gateway trusts, so it can assert any identity.
 
 #### SSRF guard

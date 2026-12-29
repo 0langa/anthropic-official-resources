@@ -56,7 +56,7 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 11 of 258 resources
+Showing 11 of 262 resources
 
 [Webinar Upcoming | Jan 27, 2027
 
@@ -74,17 +74,41 @@ Claude Code](https://claude.com/resources/webinars/best-practices-for-government
 
 A free 90-minute virtual workshop: get hands-on with Claude for defense, from threat model to a draft fix.](https://claude.com/resources/webinars/cyber-at-the-frontier-level-1)[Webinar Upcoming | Multiple dates
 
+### Claude Workshop, Level 2: From Tasks to Projects
+
+A free 90-minute virtual workshop: take one project of your own from brief to done with Claude doing the heavy lifting.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-2)[Webinar Upcoming | Multiple dates
+
+### Claude Workshop, Level 1 for Sales: Get Started with Claude
+
+A free 90-minute virtual workshop: set Claude up around how you sell, then make a real account plan or meeting prep.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-1-sales)[Webinar Upcoming | Multiple dates
+
 ### Claude Code, Level 2: From One Change to Whole Projects
 
 90-minute virtual workshop where you take one engineering project from plan to reviewed pull request, with Claude Code doing the heavy lifting.
 
 Claude Code](https://claude.com/resources/webinars/claude-code-level-2)[Webinar Upcoming | Multiple dates
 
+### Claude Workshop, Level 1 for Marketing: Get Started with Claude
+
+A free 90-minute virtual workshop: set Claude up around your marketing work, then make a launch plan or content calendar.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-1-marketing)[Webinar Upcoming | Multiple dates
+
 ### Claude Code, Level 1: From Ticket to Pull Request
 
 90-minute virtual workshop puts you in Claude Code on a real codebase, not a to-do app: a fintech merchant console you've never seen and a real ticket.
 
-Claude Code](https://claude.com/resources/webinars/claude-code-level-1)[Webinar On demand
+Claude Code](https://claude.com/resources/webinars/claude-code-level-1)[Webinar Upcoming | Multiple dates
+
+### Claude Workshop, Level 1 for Finance: Get Started with Claude
+
+A free 90-minute virtual workshop: set Claude up around your finance work, then make a variance summary or flash update.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-1-finance)[Webinar On demand
 
 ### Scheduled tasks: hand Claude the work you repeat every week
 
@@ -98,28 +122,6 @@ How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep l
 
 Claude Code 1 more: Claude PlatformClaude Platform
 
-(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)[Webinar On demand
-
-### Connectors: put Claude to work in the tools you use every day
-
-A live session with Andela on connecting Claude to the email, calendar, files and chat you already use.
-
-Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Article Dec 18, 2026
-
-### Seven security projects for defenders to start now
-
-Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
-
-Claude Enterprise](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)[Article Dec 17, 2026
-
-### How to evaluate new models: four best practices from six teams
-
-Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.](https://claude.com/resources/articles/how-teams-evaluate-new-models)[Article Dec 17, 2026
-
-### The path to an AI-native SDLC: where and how to start
-
-The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.
-
-Claude Code](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+(opens in new tab)](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 
 [View more](https://claude.com/resources/best-practices?page=2)

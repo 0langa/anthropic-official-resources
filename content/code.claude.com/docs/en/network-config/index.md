@@ -15,6 +15,8 @@ When you [sign in to a remote MCP server](/docs/en/mcp#authenticate-with-remote-
 
 ## Proxy configuration
 
+To check that your proxy or gateway works with Anthropic's TLS certificates, see [Test for P-384 support](https://platform.claude.com/docs/en/api/errors#test-for-p-384-support).
+
 ### Environment variables
 
 Claude Code respects standard proxy environment variables.

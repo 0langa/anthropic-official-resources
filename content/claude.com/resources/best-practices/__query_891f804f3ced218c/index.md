@@ -56,9 +56,36 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Aug 20, 2026
+[Article Aug 26, 2026
+
+### How Warp builds self-improving agents on Claude
+
+Learn how Warp devised a simple development pattern that anyone can use to create self-improving agents.
+
+Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude)[Article Aug 24, 2026
+
+### How an Anthropic field marketer uses Claude Code to send weekly personalized updates to every sales rep
+
+Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.
+
+Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)[Article Aug 21, 2026
+
+### The AI-native SDLC playbook
+
+How to transform your software development lifecycle with AI—stage by stage.
+‍
+
+Claude Enterprise 2 more: Claude Code and Claude TagClaude CodeClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Webinar On demand
+
+### Claude Science AMA: How to accelerate scientific discovery
+
+A scientist's work is scattered across dozens of disconnected tools, databases, and compute environments — every transition…
+
+Claude Science
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)[Article Aug 20, 2026
 
 ### The Claude Code guide for startups
 
@@ -106,30 +133,6 @@ Claude Cowork
 ### Securing the frontier: How JetBrains evaluates and deploys Claude Fable 5
 
 JetBrains Agent Systems CTO Vladislav Tankov on how the company evaluates frontier models against its private repositories, when his team reaches for Claude Fable 5, and why he treats safeguards and data retention as central to working with them.
-‍](https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5)[Article Aug 13, 2026
-
-### Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
-
-Claude Tag](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)[Webinar On demand
-
-### Claude Code for Data Engineering
-
-Data engineers are well acquainted with fire drills. A pipeline breaks, but no one knows why or what's impacted downstream. A…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)[Article Aug 7, 2026
-
-### Running auto mode in production
-
-How the teams at Nuro, Gusto, and Garner Health use auto mode to balance speed and safety at production scale.
-
-Claude Code](https://claude.com/resources/articles/auto-mode-in-production)[Article Aug 7, 2026
-
-### How Anthropic's business development team uses Claude to run inbound and outbound at scale
-
-John Albert, a business development rep at Anthropic, shares how his team uses Claude to research account books, draft customer replies, and address the ad-hoc requests that used to queue behind data teams.
-
-Claude Cowork](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale)
+‍](https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5)
 
 [View more](https://claude.com/resources/best-practices?page=9)[View previous](https://claude.com/resources/best-practices?page=7)

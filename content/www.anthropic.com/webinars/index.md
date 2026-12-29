@@ -62,7 +62,7 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 21 of 138 resources
+Showing 25 of 142 resources
 
 ## Upcoming webinars
 
@@ -89,6 +89,30 @@ Cyber incidents are on the rise, and defenders need to move faster than ever.](h
 These sessions run on a regular schedule — register and pick the date that works for you.
 
 [Webinar Upcoming | Multiple dates
+
+### Claude Workshop, Level 1 for Finance: Get Started with Claude
+
+A free 90-minute virtual workshop: set Claude up around your finance work, then make a variance summary or flash update.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-1-finance)[Webinar Upcoming | Multiple dates
+
+### Claude Workshop, Level 1 for Marketing: Get Started with Claude
+
+A free 90-minute virtual workshop: set Claude up around your marketing work, then make a launch plan or content calendar.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-1-marketing)[Webinar Upcoming | Multiple dates
+
+### Claude Workshop, Level 2: From Tasks to Projects
+
+A free 90-minute virtual workshop: take one project of your own from brief to done with Claude doing the heavy lifting.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-2)[Webinar Upcoming | Multiple dates
+
+### Claude Workshop, Level 1 for Sales: Get Started with Claude
+
+A free 90-minute virtual workshop: set Claude up around how you sell, then make a real account plan or meeting prep.
+
+Claude apps](https://claude.com/resources/webinars/claude-workshop-level-1-sales)[Webinar Upcoming | Multiple dates
 
 ### Cyber at the Frontier, Level 1: Defend at the Speed of AI
 

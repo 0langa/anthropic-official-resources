@@ -379,7 +379,7 @@ Project memory, project instructions, and the project's repositories, files, and
 
 > [!NOTE]
 >
-> Project memory is separate from the [auto memory](/docs/en/memory) of your local sessions. Its files appear under **Auto memory** in **Project settings > Memory**.
+> Project memory is separate from the [auto memory](/docs/en/memory#auto-memory) of your local sessions. Its files appear under **Auto memory** in **Project settings > Memory**.
 
 Each cloud thread also reads the `CLAUDE.md` files in the project's repositories when it starts. Put instructions about a repository in its `CLAUDE.md`, and notes about the project in project memory.
 
@@ -616,7 +616,7 @@ A classic project is the earlier kind of project in claude.ai chat and Cowork. I
 ## Limitations
 
 * With a Claude account, projects are available at claude.ai/code, in the desktop app, and in the Claude mobile app. They aren't available in the terminal CLI, the VS Code extension, or the JetBrains plugin.
-* Project threads are [cloud sessions](/docs/en/claude-code-on-the-web), or sessions on your own machine connected through [Remote Control](/docs/en/remote-control). [Security](/docs/en/security) and [Data usage](/docs/en/data-usage) cover how cloud sessions are isolated and what's retained, and [Connection and security](/docs/en/remote-control#connection-and-security) covers how a thread on your machine connects and what's stored.
+* Project threads are [cloud sessions](/docs/en/claude-code-on-the-web), or sessions on your own machine connected through [Remote Control](/docs/en/remote-control). [Security](/docs/en/security#cloud-execution-security) and [Data usage](/docs/en/data-usage) cover how cloud sessions are isolated and what's retained, and [Connection and security](/docs/en/remote-control#connection-and-security) covers how a thread on your machine connects and what's stored.
 * A cloud thread's sandbox pauses between turns and resumes when the thread continues. If the sandbox can't be resumed, the thread continues from a fresh clone, so uncommitted changes can be lost. On long tasks, ask Claude to commit and push work in progress.
 * A project belongs to one user. You can't share a project with another user.
 * A thread belongs to one project. You can't move or copy a thread to another project, or move it out to stand alone. To bring work in, choose [**Move to project**](#move-into-a-project) for a chat or cloud session, or [**Continue in project**](#start-from-an-existing-cloud-session) where a session's menu shows that instead. You can't merge two projects into one.

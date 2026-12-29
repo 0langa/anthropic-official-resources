@@ -3,7 +3,7 @@ Source: https://code.claude.com/docs/en/tools-reference
 
 Reference for the tools Claude Code can use, including permission rule formats and per-tool behavior.
 
-Claude Code has access to a set of built-in tools that help it understand and modify your codebase. The tool names are the exact strings you use in [permission rules](/docs/en/permissions#tool-specific-permission-rules), [subagent tool lists](/docs/en/sub-agents), and [hook matchers](/docs/en/hooks).
+Claude Code has access to a set of built-in tools that help it understand and modify your codebase. The tool names are the exact strings you use in [permission rules](/docs/en/permissions#tool-specific-permission-rules), [subagent tool lists](/docs/en/sub-agents#restrict-which-tools-a-subagent-can-use), and [hook matchers](/docs/en/hooks#matcher-patterns).
 
 To control which tools Claude can use and when it asks first, configure [permission rules](/docs/en/permissions#tool-specific-permission-rules) in your settings, [hooks](/docs/en/hooks), or a [subagent's tool list](/docs/en/sub-agents#supported-frontmatter-fields). See [Configure tools with permission rules and hooks](#configure-tools-with-permission-rules-and-hooks) for each place that accepts a tool name.
 
@@ -79,7 +79,7 @@ The following table lists the built-in tools and what each one does:
 For the most part, Claude decides when to use these tools and you don't need to name them yourself when interacting with Claude. You reference tool names directly when defining permissions and other configuration:
 
 * in [`permissions.allow`](/docs/en/settings-reference#permissions-allow) and [`permissions.deny`](/docs/en/settings-reference#permissions-deny) in settings, and the `/permissions` interface
-* in the `--allowedTools` and `--disallowedTools` [CLI flags](/docs/en/cli-reference). Use the `--allowedTools` flag to [pre-approve tools in a script](/docs/en/headless#auto-approve-tools)
+* in the `--allowedTools` and `--disallowedTools` [CLI flags](/docs/en/cli-reference#cli-flags). Use the `--allowedTools` flag to [pre-approve tools in a script](/docs/en/headless#auto-approve-tools)
 * in the Agent SDK's [`allowedTools` and `disallowedTools`](/docs/en/agent-sdk/permissions#allow-and-deny-rules) options
 * in a [skill's `allowed-tools`](/docs/en/skills#frontmatter-reference) frontmatter
 
@@ -535,7 +535,7 @@ Without one of these, what a Bash deny rule turns off depends on the rule:
 
 Three additional settings control where PowerShell is used:
 
-* `"defaultShell": "powershell"` in [`settings.json`](/docs/en/settings-reference#all-settings): routes interactive `!` commands through PowerShell. Requires the PowerShell tool to be enabled.
+* `"defaultShell": "powershell"` in [`settings.json`](/docs/en/settings-reference#defaultshell): routes interactive `!` commands through PowerShell. Requires the PowerShell tool to be enabled.
 * `"shell": "powershell"` on individual [command hooks](/docs/en/hooks#command-hook-fields): runs that hook in PowerShell. Hooks spawn PowerShell directly, so this works regardless of `CLAUDE_CODE_USE_POWERSHELL_TOOL`.
 * `shell: powershell` in [skill frontmatter](/docs/en/skills#frontmatter-reference): runs `` !`command` `` blocks in PowerShell. Requires the PowerShell tool to be enabled.
 

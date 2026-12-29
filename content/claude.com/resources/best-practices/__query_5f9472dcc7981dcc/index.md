@@ -56,9 +56,41 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Mar 24, 2026
+[Webinar On demand
+
+### Claude Cowork in an Hour: Where do I start?
+
+You've heard what Claude Cowork can do. You've maybe even opened it. And then, nothing. Not because it's hard to use, but…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36bd8160-a713-4bfe-9fb0-f9df696a3835)[Webinar On demand
+
+### Claude Code for Semiconductor Teams: Live AMA with Anthropic’s Applied AI Team
+
+Join Anthropic’s Applied AI team for a session built specifically for semiconductor engineers and leadership — whether you’re in…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/daa8fbf2-8275-4674-80dd-dd409bc30268)[Article Mar 25, 2026
+
+### How we built Claude Code auto mode: a safer way to skip permissions
+
+Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here's what it catches, and what it misses.
+
+Claude Code
+
+(opens in new tab)](https://www.anthropic.com/engineering/claude-code-auto-mode)[Webinar On demand
+
+### Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases
+
+You’ve completed your first tasks with Claude Code. You know how to give it context, review its output, and land a commit. This…
+
+Claude Code 1 more: MCPMCP
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)[Article Mar 24, 2026
 
 ### Harness design for long-running application development
 
@@ -112,30 +144,6 @@ Claude Code](https://claude.com/resources/guides/the-code-modernization-playbook
 
 New plugins built for how finance actually works, plus cross-app workflows that move with you from Excel to PowerPoint to final deliverable.
 
-Claude Enterprise](https://claude.com/resources/articles/cowork-plugins-finance)[Article Feb 23, 2026
-
-### COBOL Modernization with AI: Breaking the Cost Barrier
-
-Legacy code modernization stalled for years because understanding legacy code cost more than rewriting it. AI flips that equation.
-
-Claude Code](https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization)[Article Jan 30, 2026
-
-### Customize Cowork with plugins
-
-We built Cowork to bring the power of Claude Code to everyone. Today, we're adding support for plugins, which let you bundle any skills, connectors, slash commands, and sub-agents together to turn Claude into a specialist for your role, team, and company.
-
-Claude Enterprise](https://claude.com/resources/articles/cowork-plugins)[Webinar On demand
-
-### Building with Advanced Agent Capabilities for Claude on Vertex AI
-
-In this technical workshop, we’ll dive into capabilities that unlock advanced AI agents including multi-layered memory…
-
-Claude Platform](https://claude.com/resources/webinars/claude-on-vertex-ai)[Article Jan 29, 2026
-
-### A complete guide to building skills for Claude
-
-Skills let you teach Claude your workflows once and apply them consistently. This guide covers how to build, test, and distribute them—whether for standalone workflows or MCP-enhanced integrations.
-
-Claude Code](https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude)
+Claude Enterprise](https://claude.com/resources/articles/cowork-plugins-finance)
 
 [View more](https://claude.com/resources/best-practices?page=19)[View previous](https://claude.com/resources/best-practices?page=17)

@@ -56,9 +56,35 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article May 22, 2026
+[Article May 27, 2026
+
+### How CodeRabbit used Claude to build an agent orchestration system
+
+CodeRabbit built a layer on Claude that sits between a coding request and a coding agent, producing a structured coding plan the team can review before any code gets generated.
+
+Claude Code](https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system)[Article May 27, 2026
+
+### Using LLMs to secure source code
+
+We share best practices for how you can work with Claude Opus to build a threat model, discover vulnerabilities in your codebase, then verify, triage, and patch them.](https://claude.com/resources/articles/using-llms-to-secure-source-code)[Webinar On demand
+
+### How Anthropic’s sales team run their week with Cowork
+
+Two members of Anthropic's sales team, Travis Bryant, Head of US Mid-Market GTM, and Brittney Tong, Growth Account Executive,…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8928734f-e18b-4d7e-82af-a58cf01a288e)[Webinar On demand
+
+### Claude Code for State and Local Governments
+
+A live, demo-first session on how SLED IT and digital services teams are using Claude Code to understand and safely change…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/026eae32-e421-4721-86c6-5dc4e8615436)[Article May 22, 2026
 
 ### How Anthropic's finance team uses Claude to shape the narrative behind the numbers
 
@@ -112,34 +138,6 @@ Claude Cowork](https://claude.com/resources/articles/deploying-claude-across-the
 
 The most successful Claude Code deployments share a set of recognizable patterns across configurations, tooling, and org structure. This article is part of Claude Code at scale, a new series covering best practices for engineering organizations building with Claude Code at enterprise scale.
 
-Claude Code](https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start)[Article May 14, 2026
-
-### The founder's playbook: Building an AI-native startup
-
-We share how founders are using AI at every stage of the startup journey, with practical exercises, frameworks, and prompts for using Claude.
-
-Claude Cowork 3 more: Claude Platform, Claude Code, and Claude appsClaude PlatformClaude CodeClaude apps](https://claude.com/resources/articles/the-founders-playbook)[Webinar On demand
-
-### How Warp builds self improving agents on Claude
-
-Most teams deploy an agent, watch it work, and move on. Warp built something different: agents that study how your team corrects…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63497838-a5c5-4daa-897b-f646174d573e)[Article May 13, 2026
-
-### Best practices for computer and browser use with Claude
-
-Practical guidance for developers building computer and browser use integrations with the Claude model family.
-
-Claude Platform](https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude)[Webinar On demand
-
-### Secure the Advantage: A CISO’s Guide to Agentic AI
-
-CISOs are being asked to approve agentic AI use cases that didn't exist six months ago, often without a governance playbook, a…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/32154c89-1c24-419e-95ed-0bafc8cd5d05)
+Claude Code](https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start)
 
 [View more](https://claude.com/resources/best-practices?page=15)[View previous](https://claude.com/resources/best-practices?page=13)

@@ -144,9 +144,9 @@ Set `cwd` to choose where the session runs. The default is your process's workin
 
 Claude Code reads the working directory to determine:
 
-* **Project settings and hooks**: which project's [settings and hooks load](/docs/en/agent-sdk/claude-code-features)
+* **Project settings and hooks**: which project's [settings and hooks load](/docs/en/agent-sdk/claude-code-features#control-filesystem-settings-with-settingsources)
 * **Skills**: where [session skills are discovered](/docs/en/agent-sdk/skills)
-* **Session storage**: which project a [stored session belongs to](/docs/en/agent-sdk/session-storage)
+* **Session storage**: which project a [stored session belongs to](/docs/en/agent-sdk/session-storage#the-sessionstore-interface)
 
 To let tools reach files outside the working directory, add paths with `additionalDirectories` (TypeScript) or `add_dirs` (Python). For the scope of that grant, see [Additional directories grant file access, not configuration](/docs/en/permissions#additional-directories-grant-file-access-not-configuration).
 

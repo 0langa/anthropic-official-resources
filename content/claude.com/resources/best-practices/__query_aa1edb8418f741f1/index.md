@@ -56,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Jul 13, 2026
+[Article Jul 16, 2026
+
+### How Anthropic runs large-scale code migrations with Claude Code
+
+A step-by-step guide to running large code migrations with AI agents — including Bun's million-line Zig-to-Rust port.
+
+Claude Code](https://claude.com/resources/articles/ai-code-migration)[Article Jul 15, 2026
+
+### Working at the frontier: Why Base44 trusts Claude Fable 5 with their most challenging engineering work
+
+Yoav Orlev, Head of Product at Base44, joined the vibe coding platform as its first employee and has seen his team build on every Claude model since Sonnet 4. Here's why he thinks Claude Fable 5 is the first model that reasons about software the way a senior engineer would, and what that frees the rest of his team to build.
+
+Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work)[Webinar On demand
+
+### Evals for AI Agents: How Product Builders Get the Most Out of Every New Model
+
+Join Anthropic's Applied AI team for a session on evaluating AI agents. Most teams shipping AI agents can't tell whether a new…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2b66710b-1e1c-4f9d-abd6-f5ab4ba87662)[Webinar On demand
+
+### Production-Grade Agents on Claude Sonnet 5: Live with Zed and ClickHouse
+
+Join Neel at Zed, and Ryadh at ClickHouse, alongside Musa, a member of Anthropic's Technical Staff, for an inside look at how…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)[Article Jul 13, 2026
 
 ### Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail
 
@@ -107,30 +135,6 @@ Claude Platform 2 more: Claude Enterprise and Claude CodeClaude EnterpriseClaude
 
 ### Choosing a Claude model and effort level in Claude Code
 
-Claude Code](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code)[Article Jul 6, 2026
-
-### A field guide to Claude Fable 5: Finding your unknowns
-
-Claude Code](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns)[Guide 37 min read
-
-### Claude Science product guide
-
-A practical deployment guide: which Claude surface to use when, and how to roll out Claude Science in a research org.
-
-Claude Science](https://claude.com/resources/guides/claude-science-product-guide)[Article Jun 30, 2026
-
-### Loop engineering: Getting started with loops
-
-Learn how the Claude Code team defines agentic loops, with practical guidance on progressing from turn-based to goal-based, time-based, and proactive loops—and when to use each.
-
-Claude Code](https://claude.com/resources/articles/getting-started-with-loops)[Webinar On demand
-
-### Cooking with Claude: Building an SRE Incident Response Agent
-
-Join Gagan Bhat from Anthropic's Applied AI team for a live session on how to build an SRE incident response agent with Claude…
-
-Claude Managed Agents
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)
+Claude Code](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code)
 
 [View more](https://claude.com/resources/best-practices?page=12)[View previous](https://claude.com/resources/best-practices?page=10)

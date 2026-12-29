@@ -56,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Guide 34 min read
+[Article Feb 23, 2026
+
+### COBOL Modernization with AI: Breaking the Cost Barrier
+
+Legacy code modernization stalled for years because understanding legacy code cost more than rewriting it. AI flips that equation.
+
+Claude Code](https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization)[Article Jan 30, 2026
+
+### Customize Cowork with plugins
+
+We built Cowork to bring the power of Claude Code to everyone. Today, we're adding support for plugins, which let you bundle any skills, connectors, slash commands, and sub-agents together to turn Claude into a specialist for your role, team, and company.
+
+Claude Enterprise](https://claude.com/resources/articles/cowork-plugins)[Webinar On demand
+
+### Building with Advanced Agent Capabilities for Claude on Vertex AI
+
+In this technical workshop, we’ll dive into capabilities that unlock advanced AI agents including multi-layered memory…
+
+Claude Platform](https://claude.com/resources/webinars/claude-on-vertex-ai)[Article Jan 29, 2026
+
+### A complete guide to building skills for Claude
+
+Skills let you teach Claude your workflows once and apply them consistently. This guide covers how to build, test, and distribute them—whether for standalone workflows or MCP-enhanced integrations.
+
+Claude Code](https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude)[Guide 34 min read
 
 ### The Enterprise AI Transformation Guide for Retail
 
@@ -108,30 +132,6 @@ The capabilities that make agents useful also make them difficult to evaluate. T
 
 Claude Platform
 
-(opens in new tab)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)[Article Dec 19, 2025
-
-### Extending Claude’s capabilities with skills and MCP servers
-
-Learn how skills and MCP work together to build agents that follow your workflows and use external systems and platforms effectively.
-
-Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers)[Webinar On demand
-
-### Claude Code for Financial Services: Learn from Boris Cherny, Head of Claude Code
-
-Join Boris Cherny, the inventor of Claude Code, for a hands-on session built for FSI engineering teams. See live demonstrations…
-
-Claude Code](https://claude.com/resources/webinars/claude-code-for-financial-services-boris-cherny)[Article Dec 11, 2025
-
-### Claude Code power user customization: How to configure hooks
-
-Learn how to configure Claude Code hooks to automate repetitive tasks, enforce project rules, and inject dynamic context into your coding sessions.
-
-Claude Code](https://claude.com/resources/articles/how-to-configure-hooks)[Article Dec 8, 2025
-
-### How Anthropic's legal team cut review times from days to hours with Claude
-
-Mark Pike, Associate General Counsel, shares how our legal team uses Claude to build workflows that automate repetitive tasks like reviewing marketing content and redlining contracts—no coding required.
-
-Claude Enterprise](https://claude.com/resources/articles/how-anthropic-uses-claude-legal)
+(opens in new tab)](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
 
 [View more](https://claude.com/resources/best-practices?page=20)[View previous](https://claude.com/resources/best-practices?page=18)

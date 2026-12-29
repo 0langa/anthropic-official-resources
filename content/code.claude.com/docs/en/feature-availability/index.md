@@ -342,7 +342,7 @@ In Enterprise organizations with the [HIPAA configuration](/docs/en/hipaa-setup)
 | :- | :- | :- | :- | :- | :- |
 | [Cloud sessions](/docs/en/claude-code-on-the-web) | ✓ | ✓ | ✓ | ✓ | ✓ <sup>[6](#fn6)</sup> |
 | [Cloud scheduled tasks](/docs/en/routines) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`/big-bets`](/docs/en/claude-code-on-the-web#big-bets) | ✗ | ✓ | ✓ | [Premium seats](https://support.claude.com/en/articles/9266767-what-is-the-team-plan) | Owner-enabled <sup>[6](#fn6)</sup> |
+| [`/big-bets`](/docs/en/claude-code-on-the-web#big-bets) | ✗ | ✓ | ✓ | [Premium seats](https://support.claude.com/en/articles/9266767-what-is-the-team-plan) | ✗ |
 | [Remote Control](/docs/en/remote-control) | ✓ | ✓ | ✓ | Owner-enabled | Owner-enabled |
 | Voice calls in [Desktop, claude.ai/code](/docs/en/desktop#talk-to-claude-in-a-voice-call), and [mobile cloud sessions](/docs/en/mobile#start-and-monitor-cloud-sessions) | ✓ | ✓ | ✓ | ✓ | ✗ |
 | [Channels](/docs/en/channels) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |

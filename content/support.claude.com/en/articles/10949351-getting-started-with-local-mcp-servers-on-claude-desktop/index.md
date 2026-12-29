@@ -48,7 +48,7 @@ for specific instructions.
 
 Custom desktop extensions uploads allow Team and Enterprise plans to leverage organization-specific workflows that aren’t available in the public directory. After creating a custom desktop extension, Owners and Primary Owners can navigate to **Settings > Desktop app**, select "Manage" next to **Extensions** (or **Settings > Extensions** in the older Settings layout), and click "Advanced settings" to access the **Extension Developer** section:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1681607607/ba6e379d2769d190f0970a0adaed/AD_4nXd4aZkqjJFpiXMPF28Pih7HmSJ9pPsnoWAfVgiLdFRFiTkO92YtXteIjvDHaPl7T0tjfpRTBOlyrMbQ_aciCNDgfIuEvV3szmKvt72x5O51DMSClXOYWk1JIRIzylwkj3joXqZcLw?expires=1798203600&amp;signature=fdaa6aa7c7e40b731c4531e3aa14708aa0ce5cfe692bbdb1967d1b6a01b1e0fa&amp;req=dSYvF89%2BmodfXvMW1HO4zWbPxUh9Nz40Hn9K2IaIG2IQaNocvI%2FQ0%2FzyIYu8%0A2LrF6I8tLOm7frNAzVk%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1681607607/ba6e379d2769d190f0970a0adaed/AD_4nXd4aZkqjJFpiXMPF28Pih7HmSJ9pPsnoWAfVgiLdFRFiTkO92YtXteIjvDHaPl7T0tjfpRTBOlyrMbQ_aciCNDgfIuEvV3szmKvt72x5O51DMSClXOYWk1JIRIzylwkj3joXqZcLw?expires=1798552800&amp;signature=ad27b7640d764ad9ee951b06f43d2a43ca0a50b5e80c7fd291bc661022f39798&amp;req=dSYvF89%2BmodfXvMW1HO4zWbPxUh6Mj86Hn9K2IaIG2K%2FdXhgT6p24ikdUmDR%0AEUTYJQI3r0w%2FxM9N03s%3D%0A)
 
 Click “Install Extension…” and select the .mcpb file. Follow the prompts to install and configure your custom desktop extension. For more in-depth information, please refer to our [desktop extension developer documentation](https://github.com/anthropics/mcpb).
 

@@ -250,5 +250,5 @@ These pages cover the features referenced throughout this guide in more depth:
 * [Code Review](/docs/en/code-review): automated PR reviews
 * [Plugin marketplaces](/docs/en/plugins/host-marketplace): build and distribute plugin catalogs
 * [Analytics](/docs/en/analytics): track Claude Code usage across your organization
-* [Managed settings](/docs/en/settings): organization-wide policy configuration
+* [Managed settings](/docs/en/managed-settings): organization-wide policy configuration
 * [Network configuration](/docs/en/network-config): firewall and IP allowlist requirements

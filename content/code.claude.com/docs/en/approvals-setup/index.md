@@ -168,7 +168,7 @@ On that page, the **Claude Code Review** row under **Services** can start withou
 
 If a reseller bills your organization, ask your reseller for a limit.
 
-At Code Review's limit, a check that needs Claude's review can stop passing. Raise the limit or wait for the [next billing period](/docs/en/code-review-costs#limit-your-spend).
+When Code Review reaches its limit [for your organization](/docs/en/code-review-costs#limit-your-spend) or [for a repository](/docs/en/code-review-costs#set-a-monthly-spend-limit-for-a-repository), a check that needs Claude's review can stop passing. Raise the limit or wait for it to reset.
 
 ## Turn off Approvals
 

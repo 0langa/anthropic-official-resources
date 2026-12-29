@@ -116,7 +116,7 @@ Bring Claude to campus for students, faculty, and researchers.
 
 How we handle your data, plus terms, policies, and compliance.
 
-26 articles
+27 articles
 
 ![](https://downloads.intercomcdn.com/i/hc/icons/v3/lupk8zyo/938315/93439536bbfa052d2e231211d48c/141413.svg)
 
