@@ -62,7 +62,7 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 12 of 138 resources
+Showing 12 of 142 resources
 
 [Webinar Oct 1, 2026
 

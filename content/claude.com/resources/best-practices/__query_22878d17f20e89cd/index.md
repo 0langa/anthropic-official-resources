@@ -56,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Webinar On demand
+[Article Jul 6, 2026
+
+### A field guide to Claude Fable 5: Finding your unknowns
+
+Claude Code](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns)[Guide 37 min read
+
+### Claude Science product guide
+
+A practical deployment guide: which Claude surface to use when, and how to roll out Claude Science in a research org.
+
+Claude Science](https://claude.com/resources/guides/claude-science-product-guide)[Article Jun 30, 2026
+
+### Loop engineering: Getting started with loops
+
+Learn how the Claude Code team defines agentic loops, with practical guidance on progressing from turn-based to goal-based, time-based, and proactive loops—and when to use each.
+
+Claude Code](https://claude.com/resources/articles/getting-started-with-loops)[Webinar On demand
+
+### Cooking with Claude: Building an SRE Incident Response Agent
+
+Join Gagan Bhat from Anthropic's Applied AI team for a live session on how to build an SRE incident response agent with Claude…
+
+Claude Managed Agents
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f8679328-af86-4d55-9f76-1f32dad49918)[Webinar On demand
 
 ### Claude on Google Cloud: Monitoring and Securing Agents at Scale
 
@@ -110,34 +134,6 @@ Claude Enterprise 1 more: Claude PlatformClaude Platform
 
 Before he joined Anthropic, Jared Sires, GTM product manager, had never opened a terminal. Now Anthropic’s Sales team uses his tools.
 
-Claude Code 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering)[Article Jun 5, 2026
-
-### The Claude Cowork product guide
-
-We share how to get started with Claude Cowork, including the workflows, habits, and plugins that turn your ideas into polished deliverables.
-
-Claude Cowork](https://claude.com/resources/articles/the-claude-cowork-product-guide)[Webinar On demand
-
-### Building Agents with Claude Opus 4.8: Live Demos with Letta and Browserbase
-
-Join Charles, CEO and co-founder of Letta and Shrey, growth engineer at Browserbase alongside Omeed, a member of Anthropic's…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9bf5aa14-de60-4935-8c77-0f5dbbe853ce)[Webinar On demand
-
-### How Anthropic's marketing team uses Claude Cowork
-
-Austin Lau from Anthropic's growth team will share how he decides what belongs in Cowork versus chat, then demo three of the…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f2cff452-0e2c-4492-bae0-a735e7399269)[Article Jun 3, 2026
-
-### Running an AI-native engineering org
-
-At Code w/ Claude SF 2026, Director of Engineering for Claude Code and Claude Cowork Fiona Fung walked through how the team’s processes and structure changed once agentic coding became the default way of working.
-
-Claude Code](https://claude.com/resources/articles/running-an-ai-native-engineering-org)
+Claude Code 1 more: Claude CoworkClaude Cowork](https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering)
 
 [View more](https://claude.com/resources/best-practices?page=13)[View previous](https://claude.com/resources/best-practices?page=11)

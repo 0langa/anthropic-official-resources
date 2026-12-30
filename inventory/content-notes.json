@@ -1005,6 +1005,9 @@
   "https://claude.com/resources/articles?page=24": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
+  "https://claude.com/resources/articles?page=25": [
+    "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
+  ],
   "https://claude.com/resources/articles?page=3": [
     "Content dependencies blocked by scope or robots policy: https://a.claude.com/isolated-segment.html"
   ],
@@ -2709,6 +2712,24 @@
   "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/about-claude/models": [
     "Native source; upstream MDX components retained."
   ],
@@ -2716,6 +2737,24 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5": [
@@ -2727,10 +2766,46 @@
   "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/migration-guide?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence": [
@@ -2779,6 +2854,24 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/about-claude/pricing?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/about-claude/use-case-guides/commerce-agents": [
@@ -2836,6 +2929,24 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/add-a-server": [
@@ -2988,6 +3099,24 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tool-errors": [
     "Native source; upstream MDX components retained."
   ],
@@ -3000,10 +3129,46 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools-with-other-features": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk": [
@@ -3018,10 +3183,46 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool": [
@@ -3039,6 +3240,9 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=java": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool?sdk_languages=python": [
     "Native source; upstream MDX components retained."
   ],
@@ -3054,16 +3258,67 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely": [
@@ -3075,16 +3330,70 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/implement-tool-use": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-async-tool-calls": [
@@ -3100,6 +3409,24 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview": [
@@ -3135,6 +3462,24 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling": [
     "Native source; upstream MDX components retained."
   ],
@@ -3148,6 +3493,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=php": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling?sdk_languages=python": [
@@ -3192,10 +3540,46 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-combinations": [
@@ -3207,10 +3591,46 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool": [
@@ -3219,10 +3639,46 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use": [
@@ -3231,10 +3687,46 @@
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool": [
@@ -3265,6 +3757,24 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/$shared": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/$shared?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/$shared?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/$shared?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/$shared?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/$shared?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/$shared?sdk_languages=typescript": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/admin": [
@@ -3702,6 +4212,24 @@
   "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=java": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=php": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=python": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=ruby": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta-headers?sdk_languages=typescript": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/beta/agents": [
     "Native source; upstream MDX components retained."
   ],
@@ -4065,6 +4593,9 @@
   "https://platform.claude.com/docs/en/api/beta/memory_stores/memories/delete?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/beta/memory_stores/memories/delete?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/beta/memory_stores/memories/delete?sdk_languages=http": [
     "Native source; upstream MDX components retained."
   ],
@@ -4075,6 +4606,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/beta/memory_stores/memories/list?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta/memory_stores/memories/list?sdk_languages=go": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/beta/memory_stores/memories/list?sdk_languages=http": [
@@ -4102,6 +4636,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/beta/memory_stores/memory_versions/list?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta/memory_stores/memory_versions/list?sdk_languages=go": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/beta/memory_stores/memory_versions/list?sdk_languages=http": [
@@ -4242,6 +4779,9 @@
   "https://platform.claude.com/docs/en/api/beta/organization/analytics/cost/list?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/beta/organization/analytics/cost/list?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/beta/organization/analytics/cost/list?sdk_languages=http": [
     "Native source; upstream MDX components retained."
   ],
@@ -4291,6 +4831,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/beta/organization/analytics/usage/list?sdk_languages=curl": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/beta/organization/analytics/usage/list?sdk_languages=go": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/beta/organization/analytics/usage/list?sdk_languages=http": [
@@ -5340,6 +5883,9 @@
   "https://platform.claude.com/docs/en/api/beta/sessions/retrieve?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/beta/sessions/retrieve?sdk_languages=go": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/beta/sessions/retrieve?sdk_languages=http": [
     "Native source; upstream MDX components retained."
   ],
@@ -5610,10 +6156,16 @@
   "https://platform.claude.com/docs/en/api/claude-platform-on-aws-iam-actions?sdk_languages=curl": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/cli/beta/agents": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/cli/beta/environments": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/cli/beta/memory_stores": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/beta/organization/apps": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/cli/beta/sessions/events/list": [
@@ -5622,10 +6174,58 @@
   "https://platform.claude.com/docs/en/api/cli/beta/sessions/threads": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/cli/beta/tunnels": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/beta/tunnels/certificates/archive": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/beta/webhooks": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/completions": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/completions/create?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/cli/completions?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/cli/files": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/messages": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/cli/messages/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/models": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/organization": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/organization/academy": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/organization/analytics": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/organization/external_keys": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/organization/plugins": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/organization/workspaces": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/skills": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/cli/user_profiles": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/client-sdks": [
@@ -6036,6 +6636,9 @@
   "https://platform.claude.com/docs/en/api/go/beta/agents/update?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/agents/versions": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/agents/versions/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6051,6 +6654,69 @@
   "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents/archive": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/agents/versions/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/archive": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/delete": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memories/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memories/delete": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memories/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memories/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memories/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memory_versions/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memory_versions/redact": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/memory_versions/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/deployment_runs": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/deployment_runs/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6062,6 +6728,12 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/deployment_runs/retrieve?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/deployment_runs?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/deployments": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/deployments/archive": [
     "Native source; upstream MDX components retained."
@@ -6111,6 +6783,12 @@
   "https://platform.claude.com/docs/en/api/go/beta/deployments/update?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/deployments?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/dreams": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/dreams/archive": [
     "Native source; upstream MDX components retained."
   ],
@@ -6140,6 +6818,12 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/dreams/retrieve?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/dreams?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/environments": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/environments/archive": [
     "Native source; upstream MDX components retained."
@@ -6176,6 +6860,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/environments/update?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/environments/work": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/environments/work/ack": [
     "Native source; upstream MDX components retained."
@@ -6225,7 +6912,19 @@
   "https://platform.claude.com/docs/en/api/go/beta/environments/work/update?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/environments/work?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/environments?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/files": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/files?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/memory_stores": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/archive": [
@@ -6251,6 +6950,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/list?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memories": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memories/create": [
     "Native source; upstream MDX components retained."
@@ -6282,6 +6984,12 @@
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memories/update?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memories?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memory_versions": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memory_versions/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6300,6 +7008,9 @@
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memory_versions/retrieve?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/memory_stores/memory_versions?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/retrieve": [
     "Native source; upstream MDX components retained."
   ],
@@ -6312,14 +7023,71 @@
   "https://platform.claude.com/docs/en/api/go/beta/memory_stores/update?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/memory_stores?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/messages": [
     "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/cancel": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/cancel?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/create?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/delete": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/delete?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/list?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/results": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/results?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches/retrieve?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/batches?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/count_tokens": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/count_tokens?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/messages/create?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
   "https://platform.claude.com/docs/en/api/go/beta/messages?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
   "https://platform.claude.com/docs/en/api/go/beta/models": [
     "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/models?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization": [
     "Native source; upstream MDX components retained."
@@ -6328,6 +7096,15 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps/chat": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps/chat/projects": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps/chat/projects/list": [
@@ -6339,6 +7116,15 @@
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps/chat/projects?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps/chat?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/apps?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/artifacts": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/artifacts/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6347,6 +7133,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/artifacts?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/connectors": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/connectors/list": [
     "Native source; upstream MDX components retained."
@@ -6360,6 +7149,9 @@
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/cost/list": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/cost_report": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/cost_report/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6368,6 +7160,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/cost_report?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/plugins": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/plugins/list": [
     "Native source; upstream MDX components retained."
@@ -6381,6 +7176,9 @@
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/projects/list": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/skills": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/skills/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6389,6 +7187,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/skills?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/summaries": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/summaries/list": [
     "Native source; upstream MDX components retained."
@@ -6402,6 +7203,9 @@
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/usage/list": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/usage_report": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/usage_report/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6410,6 +7214,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/usage_report?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/user_cost_report": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/user_cost_report/list": [
     "Native source; upstream MDX components retained."
@@ -6420,6 +7227,9 @@
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/user_cost_report?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/user_usage_report": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/user_usage_report/list": [
     "Native source; upstream MDX components retained."
   ],
@@ -6428,6 +7238,9 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/user_usage_report?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/users": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics/users/list": [
     "Native source; upstream MDX components retained."
@@ -6440,6 +7253,15 @@
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/analytics?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/api_keys/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/api_keys/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/api_keys/update": [
+    "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/apps": [
     "Native source; upstream MDX components retained."
@@ -6480,14 +7302,23 @@
   "https://platform.claude.com/docs/en/api/go/beta/organization/connectors/retrieve": [
     "Native source; upstream MDX components retained."
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/cost_report": [
+    "Native source; upstream MDX components retained."
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/cost_report/retrieve": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/cost_report/retrieve?version=2023-06-01": [
     "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/cost_report?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
+  ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/external_keys": [
     "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/external_keys?version=2023-06-01": [
+    "Content dependencies blocked by scope or robots policy: https://s-cdn.anthropic.com/js/s-122.js"
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/external_storage/activate": [
     "Native source; upstream MDX components retained."
@@ -6505,6 +7336,51 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/external_storage/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/issuers/archive": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/issuers/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/issuers/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/issuers/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/issuers/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/archive": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/retrieve": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/update": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/workspaces/add": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/workspaces/list": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/federation/rules/workspaces/remove": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/invites/create": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://platform.claude.com/docs/en/api/go/beta/organization/invites/delete": [
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/en/api/go/beta/organization/ip_allowlist/retrieve": [
@@ -14605,6 +15481,9 @@
     "Native source; upstream MDX components retained."
   ],
   "https://platform.claude.com/docs/mcp/server-card": [
+    "Native source; upstream MDX components retained."
+  ],
+  "https://support.claude.com/articles/14604842": [
     "Native source; upstream MDX components retained."
   ],
   "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained": [

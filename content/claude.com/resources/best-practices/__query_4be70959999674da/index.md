@@ -56,9 +56,35 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Oct 6, 2026
+[Webinar On demand
+
+### Measuring AI Fluency at Your Organization
+
+Seat counts don't show if AI is working. Kristen Swanson shares how to measure AI Fluency beyond usage, without a huge lift.
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/d12c8ff1-867e-445a-bcf7-60f95aeca348)[Article Oct 8, 2026
+
+### Building effective agent automations
+
+A reference implementation walkthrough for a scheduled Claude Managed Agents automation, with the config files and six rules for avoiding common failure modes.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-effective-agent-automations/)[Guide 49 min read
+
+### The AI investment firm
+
+We draw from our work with investment firms to outline best practices for AI adoption, and the work Claude takes on for each team.](https://claude.com/resources/guides/the-ai-investment-firm)[Article Oct 7, 2026
+
+### Automating eval design and hillclimbing with Claude
+
+Principles for designing evals and hillclimbing against them without fooling yourself, and how the claude-api skill's build-eval and hillclimb commands put them to work.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Oct 6, 2026
 
 ### Claude Code in the cloud: a field guide to cloud sessions
 
@@ -115,38 +141,6 @@ Principles for designing evals and hillclimbing against them without fooling you
 
 Claude Platform
 
-(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)[Article Sep 28, 2026
-
-### Building with Claude Sonnet 5.5
-
-When to choose Sonnet over Opus, what it costs, and how to tune it.
-
-Claude Platform
-
-(opens in new tab)](https://claude.dev/blog/building-with-claude-sonnet-5-5/)[Webinar On demand
-
-### Opus 5.5 for Work
-
-Claude Opus 5.5 is now available, and it’s our most capable Opus model for everyday work. It communicates more naturally and it…
-
-Claude apps
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Article Sep 25, 2026
-
-### Using Claude Code: Spending your effort
-
-What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/spending-your-effort/)[Article Sep 25, 2026
-
-### What a task costs on Opus 5.5
-
-The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.
-
-Claude Code
-
-(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)
+(opens in new tab)](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)
 
 [View more](https://claude.com/resources/best-practices?page=6)[View previous](https://claude.com/resources/best-practices?page=4)

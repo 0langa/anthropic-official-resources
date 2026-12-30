@@ -12,7 +12,7 @@ Institutions face mounting pressure from aging infrastructure requiring costly m
 
 Here's the good news: teams using AI agents are already transforming these pain points into competitive advantages. Financial services leaders like Verisk and NBIM are helping millions of customers at once, catching fraud before it happens, and turning weeks-long loan processes into same-day approvals.
 
-In this guide, we'll demonstrate how to build secure, scalable AI agents using [Claude (opens in new tab)](https://claude.ai/redirect/claude_com.v1.aa2b00c9-0e81-48cf-b5cd-798514cd2ee6), Anthropic's family of state-of-the-art foundational models designed for safety and reliability, deployed through [Amazon Bedrock's (opens in new tab)](https://aws.amazon.com/bedrock/) fully managed generative AI infrastructure.
+In this guide, we'll demonstrate how to build secure, scalable AI agents using [Claude (opens in new tab)](https://claude.ai/redirect/claude_com.v1.cd5ac033-9553-43aa-a70b-90aa86b3f5f0), Anthropic's family of state-of-the-art foundational models designed for safety and reliability, deployed through [Amazon Bedrock's (opens in new tab)](https://aws.amazon.com/bedrock/) fully managed generative AI infrastructure.
 
 #### What you'll learn
 

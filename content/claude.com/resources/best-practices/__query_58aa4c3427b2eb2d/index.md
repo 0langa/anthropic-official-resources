@@ -56,9 +56,41 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Webinar On demand
+[Article Sep 28, 2026
+
+### Building with Claude Sonnet 5.5
+
+When to choose Sonnet over Opus, what it costs, and how to tune it.
+
+Claude Platform
+
+(opens in new tab)](https://claude.dev/blog/building-with-claude-sonnet-5-5/)[Webinar On demand
+
+### Opus 5.5 for Work
+
+Claude Opus 5.5 is now available, and it’s our most capable Opus model for everyday work. It communicates more naturally and it…
+
+Claude apps
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/0888972a-51b6-416e-9c1e-0020d86c8af9)[Article Sep 25, 2026
+
+### Using Claude Code: Spending your effort
+
+What effort really is and when to use which level in Claude Code, from my own tests of three builds and a deep dive into Terminal-Bench 3.0 on Opus 5.5 and Fable 5.1.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/spending-your-effort/)[Article Sep 25, 2026
+
+### What a task costs on Opus 5.5
+
+The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.
+
+Claude Code
+
+(opens in new tab)](https://claude.dev/blog/what-a-task-costs-on-opus-5-5/)[Webinar On demand
 
 ### Modernizing Legacy Code with Claude Code
 
@@ -117,32 +149,6 @@ Claude Enterprise
 Balyasny Asset Management (BAM) Chief AI Officer Charlie Flanagan on why the firm uses Claude Fable 5 and the role of safeguards in deploying frontier intelligence safely and reliably across the organization.
 ‍
 
-Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)[Webinar On demand
-
-### Scaling Claude with Cost Controls
-
-Join Anthropic for a practical session on Claude Enterprise cost controls. In 45 minutes, we'll make consumption-pricing spend…
-
-Claude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Article Sep 15, 2026
-
-### Building an AI-native revenue organization
-
-In this guide, we share how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.
-
-Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)[Article Sep 14, 2026
-
-### How healthcare organizations use Claude Tag
-
-How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.
-
-Claude Tag](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)[Article Sep 14, 2026
-
-### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
-
-Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
-
-Claude Code 2 more: Claude Enterprise and Claude TagClaude EnterpriseClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)
+Claude Platform 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5)
 
 [View more](https://claude.com/resources/best-practices?page=7)[View previous](https://claude.com/resources/best-practices?page=5)

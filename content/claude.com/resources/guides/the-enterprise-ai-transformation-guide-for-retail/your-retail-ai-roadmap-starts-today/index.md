@@ -37,7 +37,7 @@ Be among the first retailers to partner with Anthropic in building the future of
 #### Start your journey today
 
 - [Contact Anthropic's Sales team (opens in new tab)](https://claude.com/contact-sales) to discuss your specific retail use cases and implementation strategy
-- Access Claude through our [API (opens in new tab)](https://console.anthropic.com/), [web interface (opens in new tab)](https://claude.ai/redirect/claude_com.v1.bd0038c7-98af-426b-a74c-652859cf3095), or [Claude for Work (opens in new tab)](https://claude.ai/redirect/claude_com.v1.bd0038c7-98af-426b-a74c-652859cf3095) to begin piloting with your teams
+- Access Claude through our [API (opens in new tab)](https://console.anthropic.com/), [web interface (opens in new tab)](https://claude.ai/redirect/claude_com.v1.eef9f8fa-1e66-4917-ab6f-ba3d6083451d), or [Claude for Work (opens in new tab)](https://claude.ai/redirect/claude_com.v1.eef9f8fa-1e66-4917-ab6f-ba3d6083451d) to begin piloting with your teams
 - Review our enterprise documentation and safety guidelines at [platform.claude.com/doc (opens in new tab)](https://platform.claude.com/docs/en/home) and our [Trust Center (opens in new tab)](https://trust.anthropic.com/)
 - Explore [Claude Code (opens in new tab)](https://claude.com/product/claude-code) to accelerate development of e-commerce features and integrations
 

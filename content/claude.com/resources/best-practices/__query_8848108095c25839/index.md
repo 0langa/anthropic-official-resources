@@ -56,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Guide 63 min read
+[Article Dec 19, 2025
+
+### Extending Claude’s capabilities with skills and MCP servers
+
+Learn how skills and MCP work together to build agents that follow your workflows and use external systems and platforms effectively.
+
+Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers)[Webinar On demand
+
+### Claude Code for Financial Services: Learn from Boris Cherny, Head of Claude Code
+
+Join Boris Cherny, the inventor of Claude Code, for a hands-on session built for FSI engineering teams. See live demonstrations…
+
+Claude Code](https://claude.com/resources/webinars/claude-code-for-financial-services-boris-cherny)[Article Dec 11, 2025
+
+### Claude Code power user customization: How to configure hooks
+
+Learn how to configure Claude Code hooks to automate repetitive tasks, enforce project rules, and inject dynamic context into your coding sessions.
+
+Claude Code](https://claude.com/resources/articles/how-to-configure-hooks)[Article Dec 8, 2025
+
+### How Anthropic's legal team cut review times from days to hours with Claude
+
+Mark Pike, Associate General Counsel, shares how our legal team uses Claude to build workflows that automate repetitive tasks like reviewing marketing content and redlining contracts—no coding required.
+
+Claude Enterprise](https://claude.com/resources/articles/how-anthropic-uses-claude-legal)[Guide 63 min read
 
 ### Building Effective AI Agents: Architecture Patterns and Implementation Frameworks
 
@@ -106,30 +130,6 @@ Claude apps 1 more: Claude PlatformClaude Platform](https://claude.com/resources
 
 Best practices for building richer, more customized frontend design with Claude and Skills.
 
-Claude apps](https://claude.com/resources/articles/improving-frontend-design-through-skills)[Article Nov 10, 2025
-
-### Best practices for prompt engineering for 2026
-
-Get better AI results with prompt engineering techniques from the team behind Claude.
-
-Claude apps](https://claude.com/resources/articles/best-practices-for-prompt-engineering)[Webinar On demand
-
-### Transform Legacy Systems into Strategic Assets: Code Modernization with AI
-
-Join Anthropic and Deloitte for a webinar on how leading enterprises are using agentic AI to accelerate modernization…
-
-Claude Code](https://claude.com/resources/webinars/deloitte-code-modernization)[Article Nov 3, 2025
-
-### Building AI agents for startups
-
-For resource-constrained startups, AI agents autonomously handle complex processes, reclaiming founder time, providing expert-level capabilities, and maintaining quality while moving fast.
-
-Claude Platform](https://claude.com/resources/articles/building-ai-agents-for-startups)[Article Oct 31, 2025
-
-### What is Model Context Protocol? Connect AI to your world
-
-Connect AI assistants to your tools without custom integrations using Model Context Protocol.
-
-Claude apps](https://claude.com/resources/articles/what-is-model-context-protocol)
+Claude apps](https://claude.com/resources/articles/improving-frontend-design-through-skills)
 
 [View more](https://claude.com/resources/best-practices?page=21)[View previous](https://claude.com/resources/best-practices?page=19)

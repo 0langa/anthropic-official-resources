@@ -1,0 +1,333 @@
+---
+title: Create a Memory Store (Amazon Bedrock)
+url: https://platform.claude.com/docs/en/api/go/beta/bedrock/memory_stores/create
+---
+
+# Create a Memory Store (Amazon Bedrock)
+
+`client.Beta.Bedrock.MemoryStores.New(ctx, params) (*BetaManagedAgentsBedrockMemoryStore, error)`
+
+**POST** `/anthropic/v1/memory_stores`
+
+Create a Memory Store
+
+## Parameters
+
+- `params BetaBedrockMemoryStoreNewParams`
+
+  - `Name string`
+
+    The name of the memory store, 1 to 255 characters long, without control characters. Names don't have to be unique. Shown to the agent in sessions that attach the store.
+
+    minLength: 1, maxLength: 255
+
+  - `Backend BetaManagedAgentsMemoryStoreBackendUnionParam Optional`
+
+    Where the store's memories are kept. Omitted and null mean `{"type": "managed"}`. Can't be changed after create.
+
+  - `Description param.Opt[string] Optional`
+
+    Free-text description of what the store contains, up to 1,024 characters. Shown to the agent in sessions that attach the store, so word it to be useful to the agent.
+
+    maxLength: 1024
+
+  - `Metadata map[string]string Optional`
+
+    Key-value pairs for your own use. At most 16 pairs, keys up to 64 characters, values up to 512 characters.
+
+  - `Betas []AnthropicBeta Optional` (header parameter)
+
+    This endpoint is in beta: requests must send `managed-agents-2026-04-01` in this header.
+
+    - `const AnthropicBetaComputerUse2024_10_22 AnthropicBeta = "computer-use-2024-10-22"`
+
+    - `const AnthropicBetaComputerUse2025_01_24 AnthropicBeta = "computer-use-2025-01-24"`
+
+    - `const AnthropicBetaOutput128k2025_02_19 AnthropicBeta = "output-128k-2025-02-19"`
+
+    - `const AnthropicBetaMCPClient2025_04_04 AnthropicBeta = "mcp-client-2025-04-04"`
+
+    - `const AnthropicBetaMCPClient2025_11_20 AnthropicBeta = "mcp-client-2025-11-20"`
+
+    - `const AnthropicBetaDevFullThinking2025_05_14 AnthropicBeta = "dev-full-thinking-2025-05-14"`
+
+    - `const AnthropicBetaInterleavedThinking2025_05_14 AnthropicBeta = "interleaved-thinking-2025-05-14"`
+
+    - `const AnthropicBetaCodeExecution2025_05_22 AnthropicBeta = "code-execution-2025-05-22"`
+
+    - `const AnthropicBetaContext1m2025_08_07 AnthropicBeta = "context-1m-2025-08-07"`
+
+    - `const AnthropicBetaContextManagement2025_06_27 AnthropicBeta = "context-management-2025-06-27"`
+
+    - `const AnthropicBetaModelContextWindowExceeded2025_08_26 AnthropicBeta = "model-context-window-exceeded-2025-08-26"`
+
+    - `const AnthropicBetaFastMode2026_02_01 AnthropicBeta = "fast-mode-2026-02-01"`
+
+    - `const AnthropicBetaOutput300k2026_03_24 AnthropicBeta = "output-300k-2026-03-24"`
+
+    - `const AnthropicBetaUserProfiles2026_03_24 AnthropicBeta = "user-profiles-2026-03-24"`
+
+    - `const AnthropicBetaUserProfiles2026_08_18 AnthropicBeta = "user-profiles-2026-08-18"`
+
+    - `const AnthropicBetaUserProfiles2026_09_04 AnthropicBeta = "user-profiles-2026-09-04"`
+
+    - `const AnthropicBetaAdvisorTool2026_03_01 AnthropicBeta = "advisor-tool-2026-03-01"`
+
+    - `const AnthropicBetaManagedAgents2026_04_01 AnthropicBeta = "managed-agents-2026-04-01"`
+
+    - `const AnthropicBetaDreaming2026_04_21 AnthropicBeta = "dreaming-2026-04-21"`
+
+    - `const AnthropicBetaThinkingTokenCount2026_05_13 AnthropicBeta = "thinking-token-count-2026-05-13"`
+
+    - `const AnthropicBetaServerSideFallback2026_06_01 AnthropicBeta = "server-side-fallback-2026-06-01"`
+
+    - `const AnthropicBetaServerSideFallback2026_07_01 AnthropicBeta = "server-side-fallback-2026-07-01"`
+
+    - `const AnthropicBetaFallbackCredit2026_06_01 AnthropicBeta = "fallback-credit-2026-06-01"`
+
+    - `const AnthropicBetaFallbackCredit2026_07_01 AnthropicBeta = "fallback-credit-2026-07-01"`
+
+    - `const AnthropicBetaAgentMemory2026_07_22 AnthropicBeta = "agent-memory-2026-07-22"`
+
+    - `const AnthropicBetaMidConversationToolChanges2026_07_01 AnthropicBeta = "mid-conversation-tool-changes-2026-07-01"`
+
+    - `const AnthropicBetaCompact2026_01_12 AnthropicBeta = "compact-2026-01-12"`
+
+    - `const AnthropicBetaComputerUse2025_11_24 AnthropicBeta = "computer-use-2025-11-24"`
+
+    - `const AnthropicBetaMCPTunnels2026_06_22 AnthropicBeta = "mcp-tunnels-2026-06-22"`
+
+    - `const AnthropicBetaStructuredOutputs2025_11_13 AnthropicBeta = "structured-outputs-2025-11-13"`
+
+    - `const AnthropicBetaTaskBudgets2026_03_13 AnthropicBeta = "task-budgets-2026-03-13"`
+
+    - `const AnthropicBetaThinkingDisplayUpdates2026_08_18 AnthropicBeta = "thinking-display-updates-2026-08-18"`
+
+    - `const AnthropicBetaMidConversationOutputConfig2026_07_01 AnthropicBeta = "mid-conversation-output-config-2026-07-01"`
+
+    - `const AnthropicBetaThinkingBindingControls2026_08_01 AnthropicBeta = "thinking-binding-controls-2026-08-01"`
+
+    - `const AnthropicBetaMidConversationSystemClearAt2026_08_21 AnthropicBeta = "mid-conversation-system-clear-at-2026-08-21"`
+
+    - `const AnthropicBetaCompact2026_09_04 AnthropicBeta = "compact-2026-09-04"`
+
+    - `const AnthropicBetaInlineTools2026_09_15 AnthropicBeta = "inline-tools-2026-09-15"`
+
+    - `const AnthropicBetaMCPClient2026_09_15 AnthropicBeta = "mcp-client-2026-09-15"`
+
+    - `const AnthropicBetaCEPlugins2026_09_01 AnthropicBeta = "ce-plugins-2026-09-01"`
+
+    - `const AnthropicBetaSpendLimitReads2026_09_26 AnthropicBeta = "spend-limit-reads-2026-09-26"`
+
+    - `const AnthropicBetaTelemetryDestinations2026_08_11 AnthropicBeta = "telemetry-destinations-2026-08-11"`
+
+    - `const AnthropicBetaWebhooks2026_10_07 AnthropicBeta = "webhooks-2026-10-07"`
+
+    - `const AnthropicBetaAdminUserSignOut2026_10_08 AnthropicBeta = "admin-user-sign-out-2026-10-08"`
+
+    - `const AnthropicBetaMessageThreads2026_08_12 AnthropicBeta = "message-threads-2026-08-12"`
+
+    - `const AnthropicBetaAnalyticsUsageCost2026_08_24 AnthropicBeta = "analytics-usage-cost-2026-08-24"`
+
+    - `const AnthropicBetaExperimentalClaudeTag2026_10_21 AnthropicBeta = "experimental-claude-tag-2026-10-21"`
+
+    - `const AnthropicBetaAdminIPAllowlist2026_10_22 AnthropicBeta = "admin-ip-allowlist-2026-10-22"`
+
+    - `const AnthropicBetaCEClaudeCodeManagedSettings2026_10_06 AnthropicBeta = "ce-claude-code-managed-settings-2026-10-06"`
+
+    - `const AnthropicBetaCEConnectors2026_09_16 AnthropicBeta = "ce-connectors-2026-09-16"`
+
+    - `const AnthropicBetaCEProjectTags2026_10_09 AnthropicBeta = "ce-project-tags-2026-10-09"`
+
+    - `const AnthropicBetaEfs2026_10_01 AnthropicBeta = "efs-2026-10-01"`
+
+    - `const AnthropicBetaGoogleManagedDataControls2026_09_01 AnthropicBeta = "google-managed-data-controls-2026-09-01"`
+
+    - `const AnthropicBetaMCPClient2026_11_21 AnthropicBeta = "mcp-client-2026-11-21"`
+
+    - `const AnthropicBetaPlatformEFSAttestation2026_11_05 AnthropicBeta = "platform-efs-attestation-2026-11-05"`
+
+    - `const AnthropicBetaResumption2026_10_08 AnthropicBeta = "resumption-2026-10-08"`
+
+    - `const AnthropicBetaThinkingDisplayTitles2026_12_01 AnthropicBeta = "thinking-display-titles-2026-12-01"`
+
+    - `const AnthropicBetaUserProfilesBilling2026_10_01 AnthropicBeta = "user-profiles-billing-2026-10-01"`
+
+## Returns
+
+- `type BetaManagedAgentsBedrockMemoryStore`
+
+  A `memory_store` on Amazon Bedrock: a named container for agent memories. Attach a store to a session via `resources[]`.
+
+  - `Type MemoryStore`
+
+  - `ID string`
+
+    The unique ID of the memory store (`memstore_...`). Use it to attach the store to a session.
+
+    pattern: ^memstore_(local_)?[0-9A-Za-z]{24}$
+
+  - `ArchivedAt Time`
+
+    When the memory store was archived. Null if it hasn't been.
+
+    format: date-time
+
+  - `Backend BetaManagedAgentsMemoryStoreBackendUnion`
+
+    Where the store's memories are kept. It never changes.
+
+    - `type BetaManagedAgentsManagedMemoryStoreBackend`
+
+      The service manages the memories. You supply no S3 bucket, and nothing is mounted in the sandbox.
+
+      - `Type Managed`
+
+  - `CreatedAt Time`
+
+    When the memory store was created.
+
+    format: date-time
+
+  - `CreatedBy BetaManagedAgentsCallerIdentityUnion`
+
+    The caller that created the memory store. Null when no creator was recorded.
+
+    - `type BetaManagedAgentsPersonActor`
+
+      A person who signed in through an identity provider.
+
+      - `Type PersonActor`
+
+      - `Issuer string`
+
+        The person's identity provider.
+
+        maxLength: 512
+
+      - `Subject string`
+
+        The person's subject at that identity provider.
+
+        maxLength: 1024
+
+    - `type BetaManagedAgentsRoleActor`
+
+      An IAM role.
+
+      - `Type RoleActor`
+
+      - `ARN string`
+
+        The IAM role's ARN.
+
+        maxLength: 768
+
+      - `RoleID string`
+
+        The IAM role's unique ID.
+
+        maxLength: 128
+
+    - `type BetaManagedAgentsIAMUserActor`
+
+      An IAM user.
+
+      - `Type IAMUserActor`
+
+      - `ARN string`
+
+        The IAM user's ARN at the time of the request. Renaming the user changes its ARN and not its ID.
+
+        maxLength: 768
+
+      - `IAMUserID string`
+
+        The IAM user's unique ID.
+
+        maxLength: 128
+
+    - `type BetaManagedAgentsRootUserActor`
+
+      The root user of an AWS account.
+
+      - `Type RootUserActor`
+
+      - `ARN string`
+
+        The root user's ARN.
+
+        maxLength: 768
+
+  - `Description string`
+
+    Free-text description of what the store contains. Empty string when unset.
+
+  - `Metadata map[string]string`
+
+    Key-value pairs for your own use.
+
+  - `Name string`
+
+    Human-readable name for the store.
+
+  - `ResourceARN string`
+
+    ARN of the memory store itself, not of an IAM role. It never changes. Null for a store that was created without one.
+
+    maxLength: 512
+
+  - `UpdatedAt Time`
+
+    When the memory store was last changed. Archiving the store sets it too, the first time only.
+
+    format: date-time
+
+## Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+
+	"github.com/anthropics/anthropic-sdk-go/v2"
+	"github.com/anthropics/anthropic-sdk-go/v2/bedrock"
+)
+
+func main() {
+	client := anthropic.NewClient(bedrock.WithLoadDefaultConfig(context.TODO()))
+	betaManagedAgentsBedrockMemoryStore, err := client.Beta.Bedrock.MemoryStores.New(context.TODO(), anthropic.BetaBedrockMemoryStoreNewParams{
+		Name: "User Preferences",
+	})
+	if err != nil {
+		panic(err.Error())
+	}
+	fmt.Printf("%+v\n", betaManagedAgentsBedrockMemoryStore.ID)
+}
+```
+
+### Response (200)
+
+```json
+{
+  "id": "memstore_01Wf3kQ8tZxB2mVr7HcJ4aNd",
+  "archived_at": null,
+  "backend": {
+    "type": "managed"
+  },
+  "created_at": "2026-03-15T10:00:00Z",
+  "created_by": {
+    "arn": "arn:aws:iam::111122223333:role/ExampleRole",
+    "role_id": "AROAEXAMPLEID",
+    "type": "role_actor"
+  },
+  "description": "Per-user preferences and project context.",
+  "metadata": {},
+  "name": "User Preferences",
+  "resource_arn": null,
+  "type": "memory_store",
+  "updated_at": "2026-03-15T10:00:00Z"
+}
+```

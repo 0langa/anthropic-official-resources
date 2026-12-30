@@ -26,7 +26,7 @@ Go from idea to 3D model with Claude 3D Builds, now in beta.
 
 Claude apps](https://claude.com/resources/articles/claude-3d-builds)
 
-[Webinar Dec 17, 2026
+[Webinar On demand
 
 ### Claude Rearview Roadmap Review: December 2026
 

@@ -56,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Webinar On demand
+[Article Aug 13, 2026
+
+### Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
+
+Claude Tag](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)[Webinar On demand
+
+### Claude Code for Data Engineering
+
+Data engineers are well acquainted with fire drills. A pipeline breaks, but no one knows why or what's impacted downstream. A…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63e352d5-db60-4cb8-b2f7-390c8a8dd356)[Article Aug 7, 2026
+
+### Running auto mode in production
+
+How the teams at Nuro, Gusto, and Garner Health use auto mode to balance speed and safety at production scale.
+
+Claude Code](https://claude.com/resources/articles/auto-mode-in-production)[Article Aug 7, 2026
+
+### How Anthropic's business development team uses Claude to run inbound and outbound at scale
+
+John Albert, a business development rep at Anthropic, shares how his team uses Claude to research account books, draft customer replies, and address the ad-hoc requests that used to queue behind data teams.
+
+Claude Cowork](https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale)[Webinar On demand
 
 ### Claude for Marketing Ops and Analytics
 
@@ -114,34 +138,6 @@ Scripted phone systems only handle what the script anticipated. Most callers wan
 
 Claude Platform
 
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)[Webinar On demand
-
-### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
-
-The Claude lineup is wider than it has ever been: Fable 5 for frontier reasoning and long-horizon agentic work, Opus 4.8 for…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c32e19a5-c4d7-432d-b83c-ec12c4222ab6)[Article Jul 22, 2026
-
-### How Outtake built a cyber investigator on Claude
-
-How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations
-
-Claude Code 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)[Article Jul 22, 2026
-
-### Building verification loops in Claude Code with skills
-
-How to turn your manual checks into skills, so Claude closes its own feedback loop.
-
-Claude Code](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills)[Webinar On demand
-
-### Claude in Microsoft Foundry: Building agents for production
-
-Claude models are now generally available in Microsoft Foundry. This session focuses on building for production. If you are a…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47751468-ae9d-4058-9262-bf18a36cfc6c)
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8e39b703-835e-45a4-9fff-f0a790f8d2ea)
 
 [View more](https://claude.com/resources/best-practices?page=10)[View previous](https://claude.com/resources/best-practices?page=8)

@@ -92,7 +92,7 @@ You: Make a random number generator and use it.
 
 Wrote and ran code
 
-Claude: 3
+Claude: 2
 
 Reply to Claude…
 

@@ -30,7 +30,7 @@ In "Manually approve," Claude checks with you before it acts. What that looks li
 
 Claude creates a plan from your prompt, which you can approve before Claude starts. The plan specifies which websites you're allowing Claude to access, as well as the approach it will follow:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1798287300&amp;signature=e62cea485268e5942a50c2c1dfcddf4095e2f335438ff9f7a983f411fc785bda&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMpP9IW0gN0ADj5oqFAkSLDrGs4Aj6%2FfW6Do%0AGRJwT2D4f5ekycaCdF0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1798635600&amp;signature=5ce0c8882d725c9cb168baf449d64d908c902f9f26e28c80de91079ba45f988c&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMpL%2F4exgN0ADj5oqFByM%2B2HES9J%2F734qw0w%0ApoRcmgnWhMcX5Ar9obk%3D%0A)
 
 Note that Claude will only use the websites listed in the plan, so you’ll need to manually approve any additional access requests.
 
@@ -66,7 +66,7 @@ Only use Skip when you completely trust every action, connector, file, app, etc.
 
 There are some websites on which Claude requires approval for every action. If you navigate to one of these sites, a **New permissions required** prompt will appear in the extension side panel, Claude Cowork, or Claude Code where Claude will ask for permission before accessing the page or taking any action.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1798287300&amp;signature=f4365ea8637e21e50e57081787ed06d0375ef4c410b2b11d5a284282f0175fd0&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq25ygCvv7A4lHPBihAWJM%2Byk5FQXC4TqdiYY%0ARZuk55CDTMfU4M4bIzc%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1798635600&amp;signature=8193fb9fd3cb4fa5037db7a1e026db9f5aff5c40fe3fabad1f9e8d0fa9db4e31&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq252iynq7A4lHPBihAXK45AEEPjkOjz%2BPNRN%0AKIub5rTBIG0pccJx9qM%3D%0A)
 
 ### Permission options
 

@@ -56,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article May 12, 2026
+[Article May 14, 2026
+
+### The founder's playbook: Building an AI-native startup
+
+We share how founders are using AI at every stage of the startup journey, with practical exercises, frameworks, and prompts for using Claude.
+
+Claude Cowork 3 more: Claude Platform, Claude Code, and Claude appsClaude PlatformClaude CodeClaude apps](https://claude.com/resources/articles/the-founders-playbook)[Webinar On demand
+
+### How Warp builds self improving agents on Claude
+
+Most teams deploy an agent, watch it work, and move on. Warp built something different: agents that study how your team corrects…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/63497838-a5c5-4daa-897b-f646174d573e)[Article May 13, 2026
+
+### Best practices for computer and browser use with Claude
+
+Practical guidance for developers building computer and browser use integrations with the Claude model family.
+
+Claude Platform](https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude)[Webinar On demand
+
+### Secure the Advantage: A CISO’s Guide to Agentic AI
+
+CISOs are being asked to approve agentic AI use cases that didn't exist six months ago, often without a governance playbook, a…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/32154c89-1c24-419e-95ed-0bafc8cd5d05)[Article May 12, 2026
 
 ### How Anthropic's cybersecurity team built a threat detection platform with Claude Code
 
@@ -110,34 +138,6 @@ We share best practices for optimizing prompt caching in Claude Code, including 
 
 Claude Code 1 more: Claude PlatformClaude Platform
 
-(opens in new tab)](https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/)[Article Apr 30, 2026
-
-### Building AI agents for the enterprise
-
-In this guide, we share how leading organizations are using agents to transform their work today, and how Claude Cowork brings these capabilities to every team.
-
-Claude Cowork](https://claude.com/resources/articles/building-ai-agents-for-the-enterprise)[Webinar On demand
-
-### Building Products on Claude Opus 4.7 — A Customer Success Story with Solve Intelligence and Blitzy
-
-Join founders and product leaders from Solve Intelligence and Blitzy — alongside a member of Anthropic's team — for an inside…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e7a2eb89-fd47-4108-a3b8-978e02db9ddc)[Webinar On demand
-
-### Ship Code Faster with Claude Code on Vertex AI
-
-Explore how to build and access Claude Code on Vertex AI to accelerate your development workflows. In this technical webinar,…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8ece3570-86d5-4165-bfbe-f9a221c7502d)[Article Apr 29, 2026
-
-### Product development in the agentic era
-
-Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.
-
-Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)
+(opens in new tab)](https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/)
 
 [View more](https://claude.com/resources/best-practices?page=16)[View previous](https://claude.com/resources/best-practices?page=14)

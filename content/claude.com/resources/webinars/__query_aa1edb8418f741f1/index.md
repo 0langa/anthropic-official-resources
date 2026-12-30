@@ -62,7 +62,7 @@ Featured resource 1 of 5: Meet Claude Duet: Your Proactive Agent for Work
 
 Advanced filters
 
-Showing 9 of 138 resources
+Showing 9 of 142 resources
 
 [Webinar On demand
 
@@ -120,7 +120,7 @@ Join us for an exclusive look at Claude’s newest capabilities: Research and Go
 
 Claude apps](https://claude.com/resources/webinars/claude-for-work-research-google-integration)
 
-Showing 9 of 138 resources
+Showing 9 of 142 resources
 
 [View previous](https://claude.com/resources/webinars?page=10)
 
