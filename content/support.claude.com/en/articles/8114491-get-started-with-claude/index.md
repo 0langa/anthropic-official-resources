@@ -36,7 +36,7 @@ You use **prompts** to communicate with Claude. The best approach is to speak to
 
 Type your prompt into the chat interface and click the submit button to start a conversation with Claude. You can click the "+" button in the lower left or type "/" to view additional options and commands:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1798374600&amp;signature=1d7c7208e5ca1c7d5a9382415e0100958e589bee339a6795307087eb9fd916ed&amp;req=dSkmEMt%2BlYRYUfMW1HO4zV2J7CfJs4OH9crMELaMZPxihQUC3eksCyzgLwoy%0Aax8%2B%2BQkGShely0pJTmA%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1916208578/2cf2ea52f1f884084b57983a8805/image.png?expires=1798722900&amp;signature=5a211cd8aa2dc477eeeb033aaba8765ee9330b3f1c4295a1a85a63e7f8c28fc5&amp;req=dSkmEMt%2BlYRYUfMW1HO4zV2J7CfNtoWI9crMELaMZPwokCxLRh5JwqmeW6JX%0At%2B%2FOT%2F4y3f4D9cLqeWk%3D%0A)
 
 ---
 

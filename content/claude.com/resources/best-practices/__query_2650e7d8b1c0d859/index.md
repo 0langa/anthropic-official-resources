@@ -56,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Jun 3, 2026
+[Article Jun 5, 2026
+
+### The Claude Cowork product guide
+
+We share how to get started with Claude Cowork, including the workflows, habits, and plugins that turn your ideas into polished deliverables.
+
+Claude Cowork](https://claude.com/resources/articles/the-claude-cowork-product-guide)[Webinar On demand
+
+### Building Agents with Claude Opus 4.8: Live Demos with Letta and Browserbase
+
+Join Charles, CEO and co-founder of Letta and Shrey, growth engineer at Browserbase alongside Omeed, a member of Anthropic's…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/9bf5aa14-de60-4935-8c77-0f5dbbe853ce)[Webinar On demand
+
+### How Anthropic's marketing team uses Claude Cowork
+
+Austin Lau from Anthropic's growth team will share how he decides what belongs in Cowork versus chat, then demo three of the…
+
+Claude Cowork
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f2cff452-0e2c-4492-bae0-a735e7399269)[Article Jun 3, 2026
+
+### Running an AI-native engineering org
+
+At Code w/ Claude SF 2026, Director of Engineering for Claude Code and Claude Cowork Fiona Fung walked through how the team’s processes and structure changed once agentic coding became the default way of working.
+
+Claude Code](https://claude.com/resources/articles/running-an-ai-native-engineering-org)[Article Jun 3, 2026
 
 ### Best practices for getting started with Claude Cowork
 
@@ -113,32 +141,6 @@ Claude Security 1 more: Claude CodeClaude Code
 
 We share a security framework for deploying autonomous AI agents in the enterprise, covering the new threat landscape, a tiered Zero Trust architecture, and defensive operations built for AI-accelerated attacks.
 
-Claude Security](https://claude.com/resources/articles/zero-trust-for-ai-agents)[Article May 27, 2026
-
-### How CodeRabbit used Claude to build an agent orchestration system
-
-CodeRabbit built a layer on Claude that sits between a coding request and a coding agent, producing a structured coding plan the team can review before any code gets generated.
-
-Claude Code](https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system)[Article May 27, 2026
-
-### Using LLMs to secure source code
-
-We share best practices for how you can work with Claude Opus to build a threat model, discover vulnerabilities in your codebase, then verify, triage, and patch them.](https://claude.com/resources/articles/using-llms-to-secure-source-code)[Webinar On demand
-
-### How Anthropic’s sales team run their week with Cowork
-
-Two members of Anthropic's sales team, Travis Bryant, Head of US Mid-Market GTM, and Brittney Tong, Growth Account Executive,…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8928734f-e18b-4d7e-82af-a58cf01a288e)[Webinar On demand
-
-### Claude Code for State and Local Governments
-
-A live, demo-first session on how SLED IT and digital services teams are using Claude Code to understand and safely change…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/026eae32-e421-4721-86c6-5dc4e8615436)
+Claude Security](https://claude.com/resources/articles/zero-trust-for-ai-agents)
 
 [View more](https://claude.com/resources/best-practices?page=14)[View previous](https://claude.com/resources/best-practices?page=12)

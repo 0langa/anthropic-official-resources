@@ -1,19 +1,19 @@
 # Coverage report
 
-Archived pages: **8318**
-Discovered resource pages: **12776**
-Unarchived pages: **4458**
-Actionable missing pages: **4370**
+Archived pages: **8576**
+Discovered resource pages: **13480**
+Unarchived pages: **4904**
+Actionable missing pages: **4816**
 Terminal unarchived pages: **88** (blocked 27, gone 38, out of scope 23)
-Archived pages retained with partial quality notes: **1476**
+Archived pages retained with partial quality notes: **1547**
 
 **Actionable population complete** means every currently discovered, allowed, reachable English page has an archived record. It does not certify a 1:1 website replica or undiscoverable pages. See `actionable-missing-urls.txt`, `terminal-urls.json`, `errors.json`, and `content-notes.json`.
 
 | Host | Archived | Discovered |
 | --- | ---: | ---: |
 | academy.claude.com | 984 | 988 |
-| claude.com | 1084 | 1094 |
+| claude.com | 1085 | 1095 |
 | code.claude.com | 292 | 294 |
-| platform.claude.com | 4372 | 8772 |
+| platform.claude.com | 4629 | 9473 |
 | support.claude.com | 884 | 915 |
-| www.anthropic.com | 702 | 713 |
+| www.anthropic.com | 702 | 715 |

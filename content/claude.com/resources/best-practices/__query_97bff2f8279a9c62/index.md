@@ -56,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Apr 29, 2026
+[Article Apr 30, 2026
+
+### Building AI agents for the enterprise
+
+In this guide, we share how leading organizations are using agents to transform their work today, and how Claude Cowork brings these capabilities to every team.
+
+Claude Cowork](https://claude.com/resources/articles/building-ai-agents-for-the-enterprise)[Webinar On demand
+
+### Building Products on Claude Opus 4.7 — A Customer Success Story with Solve Intelligence and Blitzy
+
+Join founders and product leaders from Solve Intelligence and Blitzy — alongside a member of Anthropic's team — for an inside…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/e7a2eb89-fd47-4108-a3b8-978e02db9ddc)[Webinar On demand
+
+### Ship Code Faster with Claude Code on Vertex AI
+
+Explore how to build and access Claude Code on Vertex AI to accelerate your development workflows. In this technical webinar,…
+
+Claude Code
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8ece3570-86d5-4165-bfbe-f9a221c7502d)[Article Apr 29, 2026
+
+### Product development in the agentic era
+
+Jess Yan, Claude Managed Agents product manager, shares how she uses the product to unblock herself and free up time to hone her craft.
+
+Claude Platform](https://claude.com/resources/articles/product-development-in-the-agentic-era)[Article Apr 29, 2026
 
 ### Deploying agentic AI across the enterprise with Claude Cowork
 
@@ -110,32 +138,6 @@ Claude Cowork
 
 A practical guide to deploying Claude Cowork - use cases, pilot structure, and lessons from Anthropic and its customers.
 
-Claude Cowork](https://claude.com/resources/guides/deploying-claude-across-your-organization)[Webinar On demand
-
-### Deploying Claude Cowork across the Enterprise — with PayPal
-
-Rolling Claude Cowork out to a handful of early adopters is one thing. Rolling it out to an entire organization is another. This…
-
-Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8c9b1a0b-1455-4b63-8a72-ec7ca117423b)[Article Apr 16, 2026
-
-### Best practices for using Claude Opus 4.7 with Claude Code
-
-Learn how to use recalibrated effort levels, adaptive thinking, and new defaults to optimize your Claude Code setup with Opus 4.7.
-
-Claude Code](https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code)[Article Apr 15, 2026
-
-### Using Claude Code: session management and 1M context
-
-How you manage sessions, context, and compaction in Claude Code shapes your results more than you might expect. Here's a practical guide to making the right call at every turn.
-
-Claude Code](https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context)[Article Apr 10, 2026
-
-### Multi-agent coordination patterns: Five approaches and when to use them
-
-Five multi-agent coordination patterns, their trade-offs, and when to evolve from one to another.
-
-Claude Platform](https://claude.com/resources/articles/multi-agent-coordination-patterns)
+Claude Cowork](https://claude.com/resources/guides/deploying-claude-across-your-organization)
 
 [View more](https://claude.com/resources/best-practices?page=17)[View previous](https://claude.com/resources/best-practices?page=15)

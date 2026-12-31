@@ -2,7 +2,7 @@
 
 Explore what’s new, learn the workflows, and evaluate what Claude can do for your team, all in one place.
 
-Search AI age`⌘K`
+Search AI agent`⌘K`
 
 - [Article Aug 21, 2026
 
@@ -98,7 +98,7 @@ Claude apps](https://claude.com/resources/articles/make-widgets)[Article Dec 9, 
 
 A new Explore page helps your team find what coworkers share, plus a public page for ideas
 
-Claude apps](https://claude.com/resources/articles/explore-artifacts)[Webinar Dec 17, 2026
+Claude apps](https://claude.com/resources/articles/explore-artifacts)[Webinar On demand
 
 ### Claude Rearview Roadmap Review: December 2026
 

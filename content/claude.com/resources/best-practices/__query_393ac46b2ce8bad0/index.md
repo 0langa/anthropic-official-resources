@@ -56,9 +56,33 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Oct 30, 2025
+[Article Nov 10, 2025
+
+### Best practices for prompt engineering for 2026
+
+Get better AI results with prompt engineering techniques from the team behind Claude.
+
+Claude apps](https://claude.com/resources/articles/best-practices-for-prompt-engineering)[Webinar On demand
+
+### Transform Legacy Systems into Strategic Assets: Code Modernization with AI
+
+Join Anthropic and Deloitte for a webinar on how leading enterprises are using agentic AI to accelerate modernization…
+
+Claude Code](https://claude.com/resources/webinars/deloitte-code-modernization)[Article Nov 3, 2025
+
+### Building AI agents for startups
+
+For resource-constrained startups, AI agents autonomously handle complex processes, reclaiming founder time, providing expert-level capabilities, and maintaining quality while moving fast.
+
+Claude Platform](https://claude.com/resources/articles/building-ai-agents-for-startups)[Article Oct 31, 2025
+
+### What is Model Context Protocol? Connect AI to your world
+
+Connect AI assistants to your tools without custom integrations using Model Context Protocol.
+
+Claude apps](https://claude.com/resources/articles/what-is-model-context-protocol)[Article Oct 30, 2025
 
 ### How Brex improves code quality and productivity with Claude Code
 
@@ -107,31 +131,6 @@ Claude Code](https://claude.com/resources/webinars/claude-code-best-practices-li
 
 As Agentic coding tools mature, technical leaders are wrestling with a practical challenge: moving beyond isolated experiments to organization-wide adoption.
 
-Claude Code](https://claude.com/resources/articles/scaling-agentic-coding)[Guide 33 min read
-
-### The Enterprise AI Transformation Guide
-
-Accelerate your enterprise AI transformation with proven strategies from Anthropic's customers and internal teams.
-
-Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide)[Article Oct 10, 2025
-
-### Build responsive web layouts
-
-Generate responsive designs that work across all devices, without the trial and error.
-
-Claude apps 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/build-responsive-web-layouts)[Article Oct 6, 2025
-
-### Optimize code performance quickly
-
-Go from reactive profiling to proactive optimization. Find and fix bottlenecks in your codebase before they slow down production.
-
-Claude Code](https://claude.com/resources/articles/optimize-code-performance-quickly)[Article Sep 29, 2025
-
-### Building agents with the Claude Agent SDK
-
-The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code. In this article, we walk through how to get started and share our best practices.
-‍
-
-Claude Code 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)
+Claude Code](https://claude.com/resources/articles/scaling-agentic-coding)
 
 [View more](https://claude.com/resources/best-practices?page=22)[View previous](https://claude.com/resources/best-practices?page=20)
