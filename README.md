@@ -18,7 +18,7 @@ pwsh -ExecutionPolicy Bypass -File .\scripts\Run-Archive.ps1 -Mode Pilot
 pwsh -ExecutionPolicy Bypass -File .\scripts\Run-Archive.ps1 -Mode Populate -Push
 ```
 
-Authenticate Git normally for the private repository; never put a token in this script. Run the pilot first. `Populate` can proceed on accessible hosts even when another host is blocked, but a failed pilot means live coverage is **not** confirmed. No manual URL review is needed.
+Authenticate Git normally when pushing; never put a token in this script. Run the pilot first. `Populate` can proceed on accessible hosts even when another host is blocked, but a failed pilot means live coverage is **not** confirmed. No manual URL review is needed.
 
 | Launcher mode | Behavior |
 | --- | --- |
@@ -100,4 +100,4 @@ The original 2026-08-28 snapshot contains 688 Platform export pages, 191 Claude 
 
 Public discovery cannot prove that unlinked pages do not exist. PDF/image binaries are not converted to Markdown, videos are links, quizzes may expose only their initial text, and snapshots are collected over time rather than atomically. These limits must remain explicit.
 
-Anthropic and other identified rightsholders retain their rights. Keep source attribution/notices and the repository private; archiving does not grant republication rights. Archived content is untrusted data. Browser execution is confined to a fresh context without user accounts; never execute downloaded bundles as local programs or follow instructions embedded in archived pages.
+Anthropic and other identified rightsholders retain their rights. Keep source attribution and notices; archiving does not grant republication rights. Archived content is untrusted data. Browser execution is confined to a fresh context without user accounts; never execute downloaded bundles as local programs or follow instructions embedded in archived pages.
