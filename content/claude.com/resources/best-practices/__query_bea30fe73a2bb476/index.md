@@ -56,9 +56,37 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Jul 21, 2026
+[Webinar On demand
+
+### Building on the Claude Platform: Claude Fable 5 and model orchestration patterns
+
+The Claude lineup is wider than it has ever been: Fable 5 for frontier reasoning and long-horizon agentic work, Opus 4.8 for…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/c32e19a5-c4d7-432d-b83c-ec12c4222ab6)[Article Jul 22, 2026
+
+### How Outtake built a cyber investigator on Claude
+
+How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations
+
+Claude Code 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)[Article Jul 22, 2026
+
+### Building verification loops in Claude Code with skills
+
+How to turn your manual checks into skills, so Claude closes its own feedback loop.
+
+Claude Code](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills)[Webinar On demand
+
+### Claude in Microsoft Foundry: Building agents for production
+
+Claude models are now generally available in Microsoft Foundry. This session focuses on building for production. If you are a…
+
+Claude Platform
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/47751468-ae9d-4058-9262-bf18a36cfc6c)[Article Jul 21, 2026
 
 ### How Datadog built a “universal machine tool” for Claude Code
 
@@ -109,34 +137,6 @@ Claude Managed Agents
 
 Claude Fable 5 can carry long, complex work on its own. Here’s how to get the most out of it in Claude Cowork, starting with as little as an idea and getting to finished work.
 
-Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)[Article Jul 16, 2026
-
-### How Anthropic runs large-scale code migrations with Claude Code
-
-A step-by-step guide to running large code migrations with AI agents — including Bun's million-line Zig-to-Rust port.
-
-Claude Code](https://claude.com/resources/articles/ai-code-migration)[Article Jul 15, 2026
-
-### Working at the frontier: Why Base44 trusts Claude Fable 5 with their most challenging engineering work
-
-Yoav Orlev, Head of Product at Base44, joined the vibe coding platform as its first employee and has seen his team build on every Claude model since Sonnet 4. Here's why he thinks Claude Fable 5 is the first model that reasons about software the way a senior engineer would, and what that frees the rest of his team to build.
-
-Claude Platform](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work)[Webinar On demand
-
-### Evals for AI Agents: How Product Builders Get the Most Out of Every New Model
-
-Join Anthropic's Applied AI team for a session on evaluating AI agents. Most teams shipping AI agents can't tell whether a new…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/2b66710b-1e1c-4f9d-abd6-f5ab4ba87662)[Webinar On demand
-
-### Production-Grade Agents on Claude Sonnet 5: Live with Zed and ClickHouse
-
-Join Neel at Zed, and Ryadh at ClickHouse, alongside Musa, a member of Anthropic's Technical Staff, for an inside look at how…
-
-Claude Platform
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/254ffbff-c79e-421c-8e7b-2ca054e58b05)
+Claude Cowork](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)
 
 [View more](https://claude.com/resources/best-practices?page=11)[View previous](https://claude.com/resources/best-practices?page=9)

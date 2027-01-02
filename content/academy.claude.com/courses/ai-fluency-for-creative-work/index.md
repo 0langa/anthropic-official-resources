@@ -8,7 +8,7 @@ Free course8 lessons · 5 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-creative-work)
 
-[![](https://academy.claude.com/assets/v1/hero-bbbh52mx.png)Lesson 1 · Welcome to AI Fluency for creative work15 min](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)
+[![](https://academy.claude.com/assets/v1/hero-bbbh52mx.png)Lesson 1 · Welcome to AI Fluency for creative work](https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work)
 
 ## What you’ll be able to do
 

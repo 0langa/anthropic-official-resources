@@ -98,6 +98,16 @@ CHEA
 
  (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Recording · Dec 17
 
+### Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording · Dec 17
+
 ### Unified Claude: Security and admins Q&A session 
 
 Guidance for admins and security teams on migrating your org to unified Claude, including governance, security review, and rollout timeline.
@@ -146,14 +156,4 @@ CTCCMC
 
 ·Recording·Dec 8
 
- (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)[Recording · Nov 19
-
-### Claude Rearview Roadmap Review: November 2026 
-
-A live look back at what shipped across Claude chat, Cowork, Claude Code and the Platform, what it means for your admins and users, plus a demo and Q&A.
-
-SS
-
-·Recording·Nov 19
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-november-2026)
+ (opens in new tab)](https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude)

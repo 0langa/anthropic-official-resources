@@ -10,7 +10,7 @@ ProductAll
 
 RoleAll
 
-437 resources
+438 resources
 
 [## AI capabilities and limitations
 
@@ -754,7 +754,7 @@ ProductAll
 
 StatusAll
 
-123 webinars
+124 webinars
 
 [Upcoming
 
@@ -825,6 +825,18 @@ CHEA
 ·Recording·Dec 18
 
  (opens in new tab)](https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use)[Recording
+
+## Claude Rearview Roadmap Review: December 2026 
+
+A live look back at what shipped across chat, Cowork, Claude Code and the Platform, what it means for admins and users, plus a demo and Q&A.
+
+SS
+
+·Dec 17
+
+·Recording·Dec 17
+
+ (opens in new tab)](https://claude.com/resources/webinars/claude-rearview-roadmap-review-december-2026)[Recording
 
 ## Unified Claude: Security and admins Q&A session 
 
@@ -1024,16 +1036,4 @@ SMAR
 
 ·Recording·Oct 21
 
- (opens in new tab)](https://claude.com/resources/webinars/tokenomics-on-aws-control-and-optimize-your-claude-spend)[Recording
-
-## Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered 
-
-The security and compliance answers wealth firms need before connecting Cowork to your CRM, custodian and portfolio systems.
-
-DF
-
-·Oct 20
-
-·Recording·Oct 20
-
- (opens in new tab)](https://claude.com/resources/webinars/claude-financial-advisors-cowork-security-qa)Load more
+ (opens in new tab)](https://claude.com/resources/webinars/tokenomics-on-aws-control-and-optimize-your-claude-spend)Load more

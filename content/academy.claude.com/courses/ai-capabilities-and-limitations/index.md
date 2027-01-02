@@ -8,7 +8,7 @@ Free course13 lessons · 3.5 hr
 
 [Start course](https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-capabilities-and-limitations)
 
-[![](https://academy.claude.com/assets/v1/hero-n27mmj2y.png)Lesson 1 · Intro to AI Capabilities and Limitations15 min](https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations)
+[![](https://academy.claude.com/assets/v1/hero-n27mmj2y.png)Lesson 1 · Intro to AI Capabilities and Limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations)
 
 ## What you’ll be able to do
 

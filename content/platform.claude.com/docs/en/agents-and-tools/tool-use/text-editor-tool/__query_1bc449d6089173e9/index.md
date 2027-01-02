@@ -1,0 +1,1378 @@
+---
+title: Text editor tool
+url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool
+description: Give Claude the Anthropic-defined text editor tool to view, create, and edit files, and handle its view, str_replace, create, and insert commands.
+featureMetadata:
+  status: stable
+  zdr:
+    eligibility: eligible
+    note: Restrictions apply to [Covered Models](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention?sdk_languages=cli#model-specific-data-retention-requirements). Client-side tool run in your environment.
+  supportedModels:
+    - claude-fable-5-2
+    - claude-mythos-5-2
+    - claude-fable-5-1
+    - claude-mythos-5-1
+    - claude-fable-5
+    - claude-mythos-5
+    - claude-mythos-preview
+    - claude-opus-5-6
+    - claude-opus-5-5
+    - claude-opus-5
+    - claude-sonnet-5-6
+    - claude-sonnet-5-5
+    - claude-sonnet-5
+    - claude-haiku-5-5
+    - claude-haiku-4-5-20251001
+    - claude-opus-4-8
+    - claude-opus-4-7
+    - claude-opus-4-6
+    - claude-sonnet-4-6
+    - claude-opus-4-5-20251101
+  supportedPlatforms:
+    Claude API: stable
+    Amazon Bedrock: stable
+    Amazon Bedrock (bedrock-runtime): stable
+    Claude Platform on AWS: stable
+    Claude Models on Google Cloud (Anthropic managed): stable
+    Claude Models on Google Cloud (Google managed): stable
+    Microsoft Foundry: stable
+---
+
+Claude can use an Anthropic-schema text editor tool to view and modify text files, helping you debug, fix, and improve your code or other text documents. This allows Claude to directly interact with your files, providing hands-on assistance rather than just suggesting changes.
+
+For model support, see the [Tool reference](https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference?sdk_languages=cli).
+
+## When to use the text editor tool
+
+Some examples of when to use the text editor tool are:
+
+* **Code debugging:** Have Claude identify and fix bugs in your code, from syntax errors to logic issues.
+* **Code refactoring:** Let Claude improve your code structure, readability, and performance through targeted edits.
+* **Documentation generation:** Ask Claude to add docstrings, comments, or README files to your code base.
+* **Test creation:** Have Claude create unit tests for your code based on its analysis of the implementation.
+
+## Use the text editor tool
+
+Provide the text editor tool (named `str_replace_based_edit_tool`) to Claude using the Messages API.
+
+You can optionally specify a `max_characters` parameter to control truncation when viewing large files.
+
+<Note>
+  `max_characters` is only compatible with `text_editor_20250728` and later versions of the text editor tool.
+</Note>
+
+<CodeGroup>
+  ```bash CLI
+  ant messages create \
+    --model claude-opus-5-6 \
+    --max-tokens 1024 \
+    --tool '{type: text_editor_20250728, name: str_replace_based_edit_tool, max_characters: 10000}' \
+    --message '{role: user, content: There is a syntax error in my primes.py file. Can you help me fix it?}'
+  ```
+</CodeGroup>
+
+Use the text editor tool in the following way:
+
+<Steps>
+  <Step title="Provide Claude with the text editor tool and a user prompt">
+    * Include the text editor tool in your API request.
+    * Provide a user prompt that might require examining or modifying files, such as “Can you fix the syntax error in my code?”
+  </Step>
+
+  <Step title="Claude uses the tool to examine files or directories">
+    * Claude assesses what it needs to look at and uses the `view` command to examine file contents or list directory contents.
+    * The API response contains a `tool_use` content block with the `view` command.
+  </Step>
+
+  <Step title="Run the view command and return results">
+    * Extract the file or directory path from Claude’s tool use request.
+    * Read the file’s contents or list the directory contents.
+    * If you specified a `max_characters` parameter in the tool configuration, truncate the file contents to that length.
+    * Return the results to Claude by continuing the conversation with a new `user` message containing a `tool_result` content block.
+  </Step>
+
+  <Step title="Claude uses the tool to modify files">
+    * After examining the file or directory, Claude might use a command such as `str_replace` to make changes or `insert` to add text at a specific line number.
+    * If Claude uses the `str_replace` command, Claude constructs a properly formatted tool use request with the old text and new text to replace it with.
+  </Step>
+
+  <Step title="Make the edit and return results">
+    * Extract the file path, old text, and new text from Claude’s tool use request.
+    * Perform the text replacement in the file.
+    * Return the results to Claude.
+  </Step>
+
+  <Step title="Claude provides its analysis and explanation">
+    * After examining and possibly editing the files, Claude provides a complete explanation of what it found and what changes it made.
+  </Step>
+</Steps>
+
+### Text editor tool commands
+
+The text editor tool supports several commands for viewing and modifying files:
+
+#### view
+
+The `view` command allows Claude to examine the contents of a file or list the contents of a directory. It can read the entire file or a specific range of lines.
+
+Parameters:
+
+* `command`: Must be `view`
+* `path`: The path to the file or directory to view
+* `view_range` (optional): An array of two integers specifying the start and end line numbers to view. Line numbers are 1-indexed, and -1 for the end line means read to the end of the file. This parameter only applies when viewing files, not directories.
+
+<Accordion title="Example view commands">
+  Example for viewing a file:
+
+  ```json
+  {
+    "type": "tool_use",
+    "id": "toolu_01A09q90qw90lq917835lq9",
+    "name": "str_replace_based_edit_tool",
+    "input": {
+      "command": "view",
+      "path": "primes.py"
+    }
+  }
+  ```
+
+  Example for viewing a directory:
+
+  ```json
+  {
+    "type": "tool_use",
+    "id": "toolu_02B19r91rw91mr917835mr9",
+    "name": "str_replace_based_edit_tool",
+    "input": {
+      "command": "view",
+      "path": "src/"
+    }
+  }
+  ```
+</Accordion>
+
+#### str\_replace
+
+The `str_replace` command allows Claude to replace a specific string in a file with a new string. This is used for making precise edits.
+
+Parameters:
+
+* `command`: Must be `str_replace`
+* `path`: The path to the file to modify
+* `old_str`: The text to replace (must match exactly, including whitespace and indentation)
+* `new_str`: The new text to insert in place of the old text
+
+<Accordion title="Example str_replace command">
+  ```json
+  {
+    "type": "tool_use",
+    "id": "toolu_01A09q90qw90lq917835lq9",
+    "name": "str_replace_based_edit_tool",
+    "input": {
+      "command": "str_replace",
+      "path": "primes.py",
+      "old_str": "for num in range(2, limit + 1)",
+      "new_str": "for num in range(2, limit + 1):"
+    }
+  }
+  ```
+</Accordion>
+
+#### create
+
+The `create` command allows Claude to create a new file with specified content.
+
+Parameters:
+
+* `command`: Must be `create`
+* `path`: The path where the new file should be created
+* `file_text`: The content to write to the new file
+
+<Accordion title="Example create command">
+  ```json
+  {
+    "type": "tool_use",
+    "id": "toolu_01A09q90qw90lq917835lq9",
+    "name": "str_replace_based_edit_tool",
+    "input": {
+      "command": "create",
+      "path": "test_primes.py",
+      "file_text": "import unittest\nimport primes\n\nclass TestPrimes(unittest.TestCase):\n    def test_is_prime(self):\n        self.assertTrue(primes.is_prime(2))\n        self.assertTrue(primes.is_prime(3))\n        self.assertFalse(primes.is_prime(4))\n\nif __name__ == '__main__':\n    unittest.main()"
+    }
+  }
+  ```
+</Accordion>
+
+#### insert
+
+The `insert` command allows Claude to insert text at a specific location in a file.
+
+Parameters:
+
+* `command`: Must be `insert`
+* `path`: The path to the file to modify
+* `insert_line`: The line number after which to insert the text (0 for beginning of file)
+* `insert_text`: The text to insert
+
+<Accordion title="Example insert command">
+  ```json
+  {
+    "type": "tool_use",
+    "id": "toolu_01A09q90qw90lq917835lq9",
+    "name": "str_replace_based_edit_tool",
+    "input": {
+      "command": "insert",
+      "path": "primes.py",
+      "insert_line": 0,
+      "insert_text": "\"\"\"Module for working with prime numbers.\n\nThis module provides functions to check if a number is prime\nand to generate a list of prime numbers up to a given limit.\n\"\"\"\n"
+    }
+  }
+  ```
+</Accordion>
+
+### Example: Fixing a syntax error with the text editor tool
+
+This example demonstrates how Claude uses the text editor tool to fix a syntax error in a Python file.
+
+First, your application provides Claude with the text editor tool and a prompt to fix a syntax error:
+
+<CodeGroup>
+  ```bash CLI
+  ant messages create \
+    --model claude-opus-5-6 \
+    --max-tokens 1024 \
+    --tool '{type: text_editor_20250728, name: str_replace_based_edit_tool}' \
+    --message '{role: user, content: There is a syntax error in my primes.py file. Can you help me fix it?}'
+  ```
+</CodeGroup>
+
+Claude uses the text editor tool first to view the file:
+
+```json Output
+{
+  "id": "msg_01XAbCDeFgHiJkLmNoPQrStU",
+  "model": "claude-opus-5-6",
+  "stop_reason": "tool_use",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "I'll help you fix the syntax error in your primes.py file. First, let me take a look at the file to identify the issue."
+    },
+    {
+      "type": "tool_use",
+      "id": "toolu_01AbCdEfGhIjKlMnOpQrStU",
+      "name": "str_replace_based_edit_tool",
+      "input": {
+        "command": "view",
+        "path": "primes.py"
+      }
+    }
+  ]
+}
+```
+
+Your application should then read the file and return its contents to Claude:
+
+<CodeGroup>
+  ```bash CLI
+  ant messages create <<'YAML'
+  model: claude-opus-5-6
+  max_tokens: 1024
+  tools:
+    - type: text_editor_20250728
+      name: str_replace_based_edit_tool
+  messages:
+    - role: user
+      content: There's a syntax error in my primes.py file. Can you help me fix it?
+    - role: assistant
+      content:
+        - type: text
+          text: >-
+            I'll help you fix the syntax error in your primes.py file. First,
+            let me take a look at the file to identify the issue.
+        - type: tool_use
+          id: toolu_01AbCdEfGhIjKlMnOpQrStU
+          name: str_replace_based_edit_tool
+          input:
+            command: view
+            path: primes.py
+    - role: user
+      content:
+        - type: tool_result
+          tool_use_id: toolu_01AbCdEfGhIjKlMnOpQrStU
+          content: |-
+            1: def is_prime(n):
+            2:     """Check if a number is prime."""
+            3:     if n <= 1:
+            4:         return False
+            5:     if n <= 3:
+            6:         return True
+            7:     if n % 2 == 0 or n % 3 == 0:
+            8:         return False
+            9:     i = 5
+            10:     while i * i <= n:
+            11:         if n % i == 0 or n % (i + 2) == 0:
+            12:             return False
+            13:         i += 6
+            14:     return True
+            15:
+            16: def get_primes(limit):
+            17:     """Generate a list of prime numbers up to the given limit."""
+            18:     primes = []
+            19:     for num in range(2, limit + 1)
+            20:         if is_prime(num):
+            21:             primes.append(num)
+            22:     return primes
+            23:
+            24: def main():
+            25:     """Main function to demonstrate prime number generation."""
+            26:     limit = 100
+            27:     prime_list = get_primes(limit)
+            28:     print(f"Prime numbers up to {limit}:")
+            29:     print(prime_list)
+            30:     print(f"Found {len(prime_list)} prime numbers.")
+            31:
+            32: if __name__ == "__main__":
+            33:     main()
+  YAML
+  ```
+</CodeGroup>
+
+<Tip>
+  **Line numbers**
+
+  In the preceding example, the `view` tool result includes file contents with line numbers prepended to each line (for example, “1: def is\_prime(n):”). Line numbers are not required, but they are essential for successfully using the `view_range` parameter to examine specific sections of files and the `insert_line` parameter to add content at precise locations.
+</Tip>
+
+Claude identifies the syntax error and uses the `str_replace` command to fix it:
+
+```json Output
+{
+  "id": "msg_01VwXyZAbCdEfGhIjKlMnO",
+  "model": "claude-opus-5-6",
+  "stop_reason": "tool_use",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "I found the syntax error in your primes.py file. In the `get_primes` function, there is a missing colon (:) at the end of the for loop line. Let me fix that for you."
+    },
+    {
+      "type": "tool_use",
+      "id": "toolu_01PqRsTuVwXyZAbCdEfGh",
+      "name": "str_replace_based_edit_tool",
+      "input": {
+        "command": "str_replace",
+        "path": "primes.py",
+        "old_str": "    for num in range(2, limit + 1)",
+        "new_str": "    for num in range(2, limit + 1):"
+      }
+    }
+  ]
+}
+```
+
+Your application should then make the edit and return the result:
+
+<CodeGroup>
+  ```bash CLI
+  ant messages create <<'YAML'
+  model: claude-opus-5-6
+  max_tokens: 1024
+  tools:
+    - type: text_editor_20250728
+      name: str_replace_based_edit_tool
+  messages:
+    # Previous messages...
+    - role: assistant
+      content:
+        - type: text
+          text: >-
+            I found the syntax error in your primes.py file. In the `get_primes`
+            function, there is a missing colon (:) at the end of the for loop
+            line. Let me fix that for you.
+        - type: tool_use
+          id: toolu_01PqRsTuVwXyZAbCdEfGh
+          name: str_replace_based_edit_tool
+          input:
+            command: str_replace
+            path: primes.py
+            old_str: "    for num in range(2, limit + 1)"
+            new_str: "    for num in range(2, limit + 1):"
+    - role: user
+      content:
+        - type: tool_result
+          tool_use_id: toolu_01PqRsTuVwXyZAbCdEfGh
+          content: Successfully replaced text at exactly one location.
+  YAML
+  ```
+</CodeGroup>
+
+Finally, Claude provides a complete explanation of the fix:
+
+````json Output
+{
+  "id": "msg_01IjKlMnOpQrStUvWxYzAb",
+  "model": "claude-opus-5-6",
+  "stop_reason": "end_turn",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "I've fixed the syntax error in your primes.py file. The issue was in the `get_primes` function at line 19. There was a missing colon (:) at the end of the for loop line.\n\nHere's what I changed:\n\nFrom:\n```python\nfor num in range(2, limit + 1)\n```\n\nTo:\n```python\nfor num in range(2, limit + 1):\n```\n\nIn Python, a colon is required at the end of statements that start a new code block, such as for loops, if statements, function definitions, etc. Without the colon, Python raises a syntax error because it doesn't know where the code block begins.\n\nYour code should now run correctly. The function will properly generate a list of prime numbers up to the specified limit."
+    }
+  ]
+}
+````
+
+## Implement the text editor tool
+
+The text editor tool is implemented as a schema-less tool. When using this tool, you don’t need to provide an input schema as with other tools; the schema is built into Claude’s model and can’t be modified.
+
+The tool type is `type: "text_editor_20250728"` for Claude 4 and later models.
+
+<Steps>
+  <Step title="Initialize your editor implementation">
+    Create helper functions to handle file operations such as reading, writing, and modifying files. Consider implementing backup functionality to recover from mistakes.
+  </Step>
+
+  <Step title="Handle editor tool calls">
+    Create a function that processes tool calls from Claude based on the command type:
+
+    <CodeGroup exclude="shell">
+      ```python Python
+      def handle_editor_tool(tool_call):
+          input_params = tool_call.input
+          command = input_params.get("command", "")
+          file_path = input_params.get("path", "")
+
+          match command:
+              case "view":
+                  # Read and return file contents
+                  pass
+              case "str_replace":
+                  # Replace text in file
+                  pass
+              case "create":
+                  # Create new file
+                  pass
+              case "insert":
+                  # Insert text at location
+                  pass
+      ```
+
+      ```typescript TypeScript
+      function handleEditorTool(toolCall: { input: { command?: string; path?: string } }): void {
+        const inputParams = toolCall.input;
+        const command = inputParams.command ?? "";
+        const filePath = inputParams.path ?? "";
+
+        switch (command) {
+          case "view":
+            // Read and return file contents
+            break;
+          case "str_replace":
+            // Replace text in file
+            break;
+          case "create":
+            // Create new file
+            break;
+          case "insert":
+            // Insert text at location
+            break;
+        }
+      }
+      ```
+
+      ```csharp C#
+      static string HandleEditorTool(IReadOnlyDictionary<string, JsonElement> input)
+      {
+          input.TryGetValue("command", out var commandEl);
+          input.TryGetValue("path", out var pathEl);
+          var command = commandEl.ValueKind == JsonValueKind.String ? commandEl.GetString() : null;
+          var filePath = pathEl.ValueKind == JsonValueKind.String ? pathEl.GetString() : null;
+
+          if (command == "view")
+          {
+              // Read and return file contents
+          }
+          else if (command == "str_replace")
+          {
+              // Replace text in file
+          }
+          else if (command == "create")
+          {
+              // Create new file
+          }
+          else if (command == "insert")
+          {
+              // Insert text at location
+          }
+          return "";
+      }
+      ```
+
+      ```go Go
+      func handleEditorTool(input map[string]any) string {
+      	command, _ := input["command"].(string)
+      	filePath, _ := input["path"].(string)
+      	// ...
+
+      	switch command {
+      	case "view":
+      		// Read and return file contents
+      	case "str_replace":
+      		// Replace text in file
+      	case "create":
+      		// Create new file
+      	case "insert":
+      		// Insert text at location
+      	}
+      	return ""
+      }
+      ```
+
+      ```java Java
+      static void handleEditorTool(Map<String, Object> input) {
+          var command = (String) input.getOrDefault("command", "");
+          var filePath = (String) input.getOrDefault("path", "");
+
+          if (command.equals("view")) {
+              // Read and return file contents
+          } else if (command.equals("str_replace")) {
+              // Replace text in file
+          } else if (command.equals("create")) {
+              // Create new file
+          } else if (command.equals("insert")) {
+              // Insert text at location
+          }
+      }
+      ```
+
+      ```php PHP
+      function handle_editor_tool(array $input): string
+      {
+          $command = $input['command'] ?? '';
+          $filePath = $input['path'] ?? '';
+
+          if ($command === 'view') {
+              // Read and return file contents
+          } elseif ($command === 'str_replace') {
+              // Replace text in file
+          } elseif ($command === 'create') {
+              // Create new file
+          } elseif ($command === 'insert') {
+              // Insert text at location
+          }
+          return '';
+      }
+      ```
+
+      ```ruby Ruby
+      def handle_editor_tool(input)
+        command = input[:command] || ""
+        file_path = input[:path] || ""
+
+        case command
+        when "view"
+          # Read and return file contents
+        when "str_replace"
+          # Replace text in file
+        when "create"
+          # Create new file
+        when "insert"
+          # Insert text at location
+        end
+      end
+      ```
+
+      ```rust Rust
+      // cargo add serde --features derive
+      #[derive(Deserialize)]
+      struct EditorInput {
+          command: String,
+          path: String,
+      }
+
+      fn handle_editor_tool(call: &ToolUseBlock) -> Result<String, String> {
+          let EditorInput {
+              command,
+              path: file_path,
+          } = call.parse_input().map_err(|error| error.to_string())?;
+
+          match command.as_str() {
+              "view" => todo!("Read and return file contents"),
+              "str_replace" => todo!("Replace text in file"),
+              "create" => todo!("Create new file"),
+              "insert" => todo!("Insert text at location"),
+              _ => Err(format!("Error: Unknown command {command}")),
+          }
+      }
+      ```
+    </CodeGroup>
+  </Step>
+
+  <Step title="Implement security measures">
+    Add validation and security checks:
+
+    * Validate file paths to prevent directory traversal
+    * Create backups before making changes
+    * Handle errors gracefully
+    * Implement permissions checks
+  </Step>
+
+  <Step title="Process Claude’s responses">
+    Extract and handle tool calls from Claude’s responses:
+
+    <CodeGroup exclude="shell">
+      ```python Python
+      # Process tool use in Claude's response
+      for content in response.content:
+          if content.type == "tool_use":
+              # Run the tool based on command
+              result = handle_editor_tool(content)
+
+              # Return result to Claude
+              tool_result = {
+                  "type": "tool_result",
+                  "tool_use_id": content.id,
+                  "content": result,
+              }
+      ```
+
+      ```typescript TypeScript
+      // Process tool use in Claude's response
+      for (const block of response.content) {
+        if (block.type === "tool_use") {
+          // Run the tool based on command
+          const result = handleEditorTool(block);
+
+          // Return result to Claude
+          const toolResult = {
+            type: "tool_result",
+            tool_use_id: block.id,
+            content: result
+          };
+        }
+      }
+      ```
+
+      ```csharp C#
+      // Process tool use in Claude's response
+      foreach (var block in response.Content)
+      {
+          if (block.TryPickToolUse(out var toolUse))
+          {
+              var result = HandleEditorTool(toolUse.Input);
+              var toolResult = new ToolResultBlockParam
+              {
+                  ToolUseID = toolUse.ID,
+                  Content = result,
+              };
+          }
+      }
+      ```
+
+      ```go Go
+      // Process tool use in Claude's response
+      for _, block := range response.Content {
+      	if block.Type == "tool_use" {
+      		var input map[string]any
+      		if err := json.Unmarshal(block.Input, &input); err != nil {
+      			log.Fatal(err)
+      		}
+      		result := handleEditorTool(input)
+
+      		toolResult := anthropic.NewToolResultBlock(block.ID, result, false)
+      		// ...
+      	}
+      }
+      ```
+
+      ```java Java
+      // Process tool use in Claude's response
+      for (var block : response.content()) {
+          if (block.type().equals("tool_use")) {
+              // Run the tool based on command
+              var result = handleEditorTool(block);
+
+              // Return result to Claude
+              var toolResult = Map.of(
+                  "type", "tool_result",
+                  "tool_use_id", block.id(),
+                  "content", result
+              );
+          }
+      }
+      ```
+
+      ```php PHP
+      // Process tool use in Claude's response
+      foreach ($response->content as $block) {
+          if ($block->type === 'tool_use') {
+              // Run the tool based on command
+              $result = handle_editor_tool($block->input);
+
+              // Return result to Claude
+              $toolResult = [
+                  'type' => 'tool_result',
+                  'tool_use_id' => $block->id,
+                  'content' => $result,
+              ];
+          }
+      }
+      ```
+
+      ```ruby Ruby
+      # Process tool use in Claude's response
+      tool_results = response.content.filter_map do |block|
+        next unless block.type == :tool_use
+
+        {type: "tool_result", tool_use_id: block.id, content: handle_editor_tool(block.input)}
+      end
+      ```
+
+      ```rust Rust
+      // Process tool use in Claude's response
+      let tool_results: Vec<_> = response
+          .tool_uses()
+          .map(|call| {
+              // Run the tool based on command
+              let result = handle_editor_tool(call);
+
+              // One tool_result for each tool_use block, all returned in the next user message
+              match result {
+                  Ok(output) => call.result(output),
+                  Err(error) => call.error_result(error),
+              }
+          })
+          .collect();
+      ```
+    </CodeGroup>
+  </Step>
+</Steps>
+
+<Warning>
+  When implementing the text editor tool, keep in mind:
+
+  1. **Security:** The tool has access to your local filesystem, so implement proper security measures.
+  2. **Backup:** Always create backups before allowing edits to important files.
+  3. **Validation:** Validate all inputs to prevent unintended changes.
+  4. **Unique matching:** Make sure replacements match exactly one location to avoid unintended edits.
+</Warning>
+
+### Handle errors
+
+When using the text editor tool, various errors might occur. Here is guidance on how to handle them:
+
+<AccordionGroup>
+  <Accordion title="File not found">
+    If Claude attempts to view or modify a file that doesn’t exist, return an appropriate error message in the `tool_result`:
+
+    ```json
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01A09q90qw90lq917835lq9",
+          "content": "Error: File not found",
+          "is_error": true
+        }
+      ]
+    }
+    ```
+  </Accordion>
+
+  <Accordion title="Multiple matches for replacement">
+    If Claude’s `str_replace` command matches multiple locations in the file, return an appropriate error message:
+
+    ```json
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01A09q90qw90lq917835lq9",
+          "content": "Error: Found 3 matches for replacement text. Please provide more context to make a unique match.",
+          "is_error": true
+        }
+      ]
+    }
+    ```
+  </Accordion>
+
+  <Accordion title="No matches for replacement">
+    If Claude’s `str_replace` command doesn’t match any text in the file, return an appropriate error message:
+
+    ```json
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01A09q90qw90lq917835lq9",
+          "content": "Error: No match found for replacement. Please check your text and try again.",
+          "is_error": true
+        }
+      ]
+    }
+    ```
+  </Accordion>
+
+  <Accordion title="Permission errors">
+    If there are permission issues with creating, reading, or modifying files, return an appropriate error message:
+
+    ```json
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01A09q90qw90lq917835lq9",
+          "content": "Error: Permission denied. Cannot write to file.",
+          "is_error": true
+        }
+      ]
+    }
+    ```
+  </Accordion>
+</AccordionGroup>
+
+### Follow implementation best practices
+
+<AccordionGroup>
+  <Accordion title="Provide clear context">
+    When asking Claude to fix or modify code, be specific about what files to examine or what issues to address. Clear context helps Claude identify the right files and make appropriate changes.
+
+    **Less helpful prompt:** “Can you fix my code?”
+
+    **Better prompt:** “There’s a syntax error in my primes.py file that prevents it from running. Can you fix it?”
+  </Accordion>
+
+  <Accordion title="Be explicit about file paths">
+    Specify file paths clearly when needed, especially if you’re working with multiple files or files in different directories.
+
+    **Less helpful prompt:** “Review my helper file”
+
+    **Better prompt:** “Can you check my utils/helpers.py file for any performance issues?”
+  </Accordion>
+
+  <Accordion title="Create backups before editing">
+    Implement a backup system in your application that creates copies of files before allowing Claude to edit them, especially for important or production code.
+
+    <CodeGroup exclude="shell">
+      ```python Python
+      def backup_file(file_path, backup_dir):
+          """Create a backup of a file before editing."""
+          # Keep backup_dir outside the directories that Claude can edit
+          backup_name = f"{uuid.uuid4()}-{os.path.basename(file_path)}"
+          if os.path.exists(file_path):
+              return shutil.copy(file_path, os.path.join(backup_dir, backup_name))
+          return None
+      ```
+
+      ```typescript TypeScript
+      async function backupFile(filePath: string, backupDir: string): Promise<string | null> {
+        // Keep backupDir outside the directories that Claude can edit
+        const backupPath = join(backupDir, `${crypto.randomUUID()}-${basename(filePath)}`);
+        try {
+          await access(filePath);
+        } catch {
+          return null; // File does not exist; nothing to back up
+        }
+        await copyFile(filePath, backupPath);
+        return backupPath;
+      }
+      ```
+
+      ```csharp C#
+      static string? BackupFile(string filePath, string backupDir)
+      {
+          // Keep backupDir outside the directories that Claude can edit
+          var backupPath = Path.Combine(backupDir, $"{Guid.NewGuid()}-{Path.GetFileName(filePath)}");
+          if (File.Exists(filePath))
+          {
+              File.Copy(filePath, backupPath);
+              return backupPath;
+          }
+          return null;
+      }
+      ```
+
+      ```go Go
+      func backupFile(filePath, backupDir string) (string, error) {
+      	// Keep backupDir outside the directories that Claude can edit
+      	backupPath := filepath.Join(backupDir, rand.Text()+"-"+filepath.Base(filePath))
+      	data, err := os.ReadFile(filePath)
+      	if err != nil {
+      		if os.IsNotExist(err) {
+      			return "", nil
+      		}
+      		return "", err
+      	}
+      	return backupPath, os.WriteFile(backupPath, data, 0o600)
+      }
+      ```
+
+      ```java Java
+      static Optional<Path> backupFile(String filePath, String backupDir) throws IOException {
+          Path source = Path.of(filePath);
+          // Keep backupDir outside the directories that Claude can edit
+          Path backupPath = Path.of(backupDir, UUID.randomUUID() + "-" + source.getFileName());
+          if (Files.exists(source)) {
+              return Optional.of(Files.copy(source, backupPath));
+          }
+          return Optional.empty();
+      }
+      ```
+
+      ```php PHP
+      function backup_file(string $filePath, string $backupDir): ?string
+      {
+          // Keep $backupDir outside the directories that Claude can edit
+          $backupPath = $backupDir . '/' . bin2hex(random_bytes(16)) . '-' . basename($filePath);
+          if (!file_exists($filePath)) {
+              return null;
+          }
+          if (!copy($filePath, $backupPath) || !chmod($backupPath, 0600)) {
+              throw new \RuntimeException('Could not back up ' . $filePath);
+          }
+          return $backupPath;
+      }
+      ```
+
+      ```ruby Ruby
+      def backup_file(file_path, backup_dir)
+        # Keep backup_dir outside the directories that Claude can edit
+        backup_path = File.join(backup_dir, "#{SecureRandom.uuid}-#{File.basename(file_path)}")
+        return unless File.exist?(file_path)
+
+        FileUtils.cp(file_path, backup_path)
+        backup_path
+      end
+      ```
+
+      ```rust Rust
+      // cargo add uuid --features v4
+
+      /// Creates a backup of a file before editing.
+      fn backup_file(file_path: &Path, backup_dir: &Path) -> io::Result<Option<PathBuf>> {
+          if !file_path.exists() {
+              return Ok(None);
+          }
+
+          // Keep backup_dir outside the directories that Claude can edit
+          let file_name = file_path.file_name().unwrap_or_default().display();
+          let backup_path = backup_dir.join(format!("{}-{file_name}", Uuid::new_v4()));
+          fs::copy(file_path, &backup_path)?;
+          Ok(Some(backup_path))
+      }
+      ```
+    </CodeGroup>
+  </Accordion>
+
+  <Accordion title="Handle unique text replacement carefully">
+    The `str_replace` command requires an exact match for the text to be replaced. Your application should ensure that there is exactly one match for the old text or provide appropriate error messages.
+
+    <CodeGroup exclude="shell">
+      ```python Python
+      def safe_replace(file_path, old_text, new_text):
+          """Replace text only if there's exactly one match."""
+          with open(file_path, "r", encoding="utf-8") as f:
+              content = f.read()
+
+          count = content.count(old_text)
+          if count == 0:
+              return "Error: No match found"
+          elif count > 1:
+              return f"Error: Found {count} matches"
+          else:
+              new_content = content.replace(old_text, new_text)
+              # Write ? for invalid Unicode, since an error here would leave the file empty
+              with open(file_path, "w", encoding="utf-8", errors="replace") as f:
+                  f.write(new_content)
+              return "Successfully replaced text"
+      ```
+
+      ```typescript TypeScript
+      async function safeReplace(
+        filePath: string,
+        oldText: string,
+        newText: string
+      ): Promise<string> {
+        const content = await readFile(filePath, "utf8");
+
+        const count = content.split(oldText).length - 1;
+        if (count === 0) {
+          return "Error: No match found";
+        } else if (count > 1) {
+          return `Error: Found ${count} matches`;
+        } else {
+          // Passing a function keeps $ patterns, such as $&, in newText as written
+          const newContent = content.replace(oldText, () => newText);
+          await writeFile(filePath, newContent, "utf8");
+          return "Successfully replaced text";
+        }
+      }
+      ```
+
+      ```csharp C#
+      static string SafeReplace(string filePath, string oldText, string newText)
+      {
+          var content = File.ReadAllText(filePath);
+
+          var count = content.Split(oldText).Length - 1;
+          if (count == 0)
+          {
+              return "Error: No match found";
+          }
+          else if (count > 1)
+          {
+              return $"Error: Found {count} matches";
+          }
+          else
+          {
+              var newContent = content.Replace(oldText, newText);
+              File.WriteAllText(filePath, newContent);
+              return "Successfully replaced text";
+          }
+      }
+      ```
+
+      ```go Go
+      func safeReplace(filePath, oldText, newText string) string {
+      	data, err := os.ReadFile(filePath)
+      	if err != nil {
+      		return fmt.Sprintf("Error: %v", err)
+      	}
+      	content := string(data)
+
+      	count := strings.Count(content, oldText)
+      	if count == 0 {
+      		return "Error: No match found"
+      	} else if count > 1 {
+      		return fmt.Sprintf("Error: Found %d matches", count)
+      	}
+
+      	newContent := strings.Replace(content, oldText, newText, 1)
+      	if err := os.WriteFile(filePath, []byte(newContent), 0o644); err != nil {
+      		return fmt.Sprintf("Error: %v", err)
+      	}
+      	return "Successfully replaced text"
+      }
+      ```
+
+      ```java Java
+      static String safeReplace(String filePath, String oldText, String newText) throws IOException {
+          String content = Files.readString(Path.of(filePath));
+
+          int count = content.split(Pattern.quote(oldText), -1).length - 1;
+          if (count == 0) {
+              return "Error: No match found";
+          } else if (count > 1) {
+              return "Error: Found " + count + " matches";
+          } else {
+              String newContent = content.replace(oldText, newText);
+              Files.writeString(Path.of(filePath), newContent);
+              return "Successfully replaced text";
+          }
+      }
+      ```
+
+      ```php PHP
+      function safe_replace(string $filePath, string $oldText, string $newText): string
+      {
+          $content = file_get_contents($filePath);
+
+          $count = substr_count($content, $oldText);
+          if ($count === 0) {
+              return 'Error: No match found';
+          } elseif ($count > 1) {
+              return "Error: Found {$count} matches";
+          } else {
+              $newContent = str_replace($oldText, $newText, $content);
+              if (file_put_contents($filePath, $newContent) === false) {
+                  return "Error: Can't write {$filePath}";
+              }
+              return 'Successfully replaced text';
+          }
+      }
+      ```
+
+      ```ruby Ruby
+      def safe_replace(file_path, old_text, new_text)
+        content = File.read(file_path)
+
+        count = content.scan(old_text).length
+        if count == 0
+          "Error: No match found"
+        elsif count > 1
+          "Error: Found #{count} matches"
+        else
+          new_content = content.sub(old_text) { new_text }
+          File.write(file_path, new_content)
+          "Successfully replaced text"
+        end
+      end
+      ```
+
+      ```rust Rust
+      /// Replaces text only if there's exactly one match.
+      fn safe_replace(file_path: &Path, old_text: &str, new_text: &str) -> io::Result<String> {
+          let content = fs::read_to_string(file_path)?;
+
+          match content.matches(old_text).count() {
+              0 => Ok("Error: No match found".to_string()),
+              1 => {
+                  fs::write(file_path, content.replace(old_text, new_text))?;
+                  Ok("Successfully replaced text".to_string())
+              }
+              count => Ok(format!("Error: Found {count} matches")),
+          }
+      }
+      ```
+    </CodeGroup>
+  </Accordion>
+
+  <Accordion title="Verify changes">
+    After Claude makes changes to a file, verify the changes by running tests or checking that the code still works as expected.
+
+    <CodeGroup exclude="shell">
+      ```python Python
+      def verify_changes(file_path):
+          """Run tests or checks after making changes."""
+          try:
+              # For Python files, check for syntax errors
+              if file_path.endswith(".py"):
+                  with open(file_path, "rb") as f:
+                      ast.parse(f.read(), file_path)
+                  return "Syntax check passed"
+              return "No checks defined for this file type"
+          except (OSError, SyntaxError, ValueError) as e:
+              return f"Verification failed: {e}"
+      ```
+
+      ```typescript TypeScript
+      async function verifyChanges(filePath: string): Promise<string> {
+        try {
+          // For Python files, check for syntax errors
+          if (filePath.endsWith(".py")) {
+            // -I stops Python from importing files in the working directory
+            await promisify(execFile)("python3", ["-I", "-m", "py_compile", filePath]);
+            return "Syntax check passed";
+          }
+          return "No checks defined for this file type";
+        } catch (err) {
+          return `Verification failed: ${err}`;
+        }
+      }
+      ```
+
+      ```csharp C#
+      static string VerifyChanges(string filePath)
+      {
+          try
+          {
+              // For Python files, check for syntax errors
+              if (filePath.EndsWith(".py"))
+              {
+                  // -I stops Python from importing files in the working directory
+                  var psi = new ProcessStartInfo("python3", ["-I", "-m", "py_compile", filePath])
+                  {
+                      RedirectStandardError = true,
+                  };
+                  using var proc = Process.Start(psi)!;
+                  var output = proc.StandardError.ReadToEnd();
+                  proc.WaitForExit();
+                  if (proc.ExitCode != 0)
+                  {
+                      return $"Verification failed: {output}";
+                  }
+                  return "Syntax check passed";
+              }
+              return "No checks defined for this file type";
+          }
+          catch (Exception e)
+          {
+              return $"Verification failed: {e.Message}";
+          }
+      }
+      ```
+
+      ```go Go
+      func verifyChanges(filePath string) string {
+      	// For Python files, check for syntax errors
+      	if strings.HasSuffix(filePath, ".py") {
+      		// -I stops Python from importing files in the working directory
+      		cmd := exec.Command("python3", "-I", "-m", "py_compile", filePath)
+      		if out, err := cmd.CombinedOutput(); err != nil {
+      			return fmt.Sprintf("Verification failed: %v: %s", err, out)
+      		}
+      		return "Syntax check passed"
+      	}
+      	return "No checks defined for this file type"
+      }
+      ```
+
+      ```java Java
+      static String verifyChanges(String filePath) {
+          try {
+              // For Python files, check for syntax errors
+              if (filePath.endsWith(".py")) {
+                  // -I stops Python from importing files in the working directory
+                  Process proc = new ProcessBuilder("python3", "-I", "-m", "py_compile", filePath)
+                      .redirectErrorStream(true)
+                      .start();
+                  String output = new String(proc.getInputStream().readAllBytes());
+                  if (proc.waitFor() != 0) {
+                      return "Verification failed: " + output;
+                  }
+                  return "Syntax check passed";
+              }
+              return "No checks defined for this file type";
+          } catch (IOException | InterruptedException e) {
+              return "Verification failed: " + e.getMessage();
+          }
+      }
+      ```
+
+      ```php PHP
+      function verify_changes(string $filePath): string
+      {
+          // For Python files, check for syntax errors
+          if (str_ends_with($filePath, '.py')) {
+              // -I stops Python from importing files in the working directory
+              exec('python3 -I -m py_compile ' . escapeshellarg($filePath) . ' 2>&1', $output, $exitCode);
+              if ($exitCode !== 0) {
+                  return 'Verification failed: ' . implode("\n", $output);
+              }
+              return 'Syntax check passed';
+          }
+          return 'No checks defined for this file type';
+      }
+      ```
+
+      ```ruby Ruby
+      def verify_changes(file_path)
+        # For Python files, check for syntax errors
+        if file_path.end_with?(".py")
+          # -I stops Python from importing files in the working directory
+          output, status = Open3.capture2e("python3", "-I", "-m", "py_compile", file_path)
+          if status.success?
+            "Syntax check passed"
+          else
+            "Verification failed: #{output}"
+          end
+        else
+          "No checks defined for this file type"
+        end
+      rescue SystemCallError => e
+        "Verification failed: #{e.message}"
+      end
+      ```
+
+      ```rust Rust
+      /// Runs tests or checks after making changes.
+      fn verify_changes(file_path: &str) -> String {
+          if !file_path.ends_with(".py") {
+              return "No checks defined for this file type".to_string();
+          }
+
+          // For Python files, check for syntax errors
+          // -I stops Python from importing files in the working directory
+          let check = Command::new("python3")
+              .args(["-I", "-m", "py_compile", file_path])
+              .output();
+          match check {
+              Ok(output) if output.status.success() => "Syntax check passed".to_string(),
+              Ok(output) => format!(
+                  "Verification failed: {}",
+                  String::from_utf8_lossy(&output.stderr)
+              ),
+              Err(error) => format!("Verification failed: {error}"),
+          }
+      }
+      ```
+    </CodeGroup>
+  </Accordion>
+</AccordionGroup>
+
+***
+
+## Pricing and token usage
+
+The text editor tool uses the same pricing structure as other tools used with Claude. It follows the standard input and output token pricing based on the Claude model you’re using.
+
+In addition to the base tokens, the following additional input tokens are needed for the text editor tool:
+
+| Tool | Additional input tokens |
+| ----- | ----- |
+| `text_editor_20250728` (Claude 4.7 and later models and Claude Mythos Preview) | 974 tokens |
+| `text_editor_20250728` (Claude 4.6 and earlier models) | 745 tokens |
+
+For more detailed information about tool pricing, see [Tool use pricing](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview?sdk_languages=cli#pricing).
+
+## Integrate the text editor tool with other tools
+
+You can use the text editor tool alongside other Claude tools. When combining tools, ensure you:
+
+* Match the tool version with the model you’re using
+* Account for the additional token usage for all tools included in your request
+
+## Change log
+
+| Date | Version | Changes |
+| ----- | ----- | ----- |
+| July 28, 2025 | `text_editor_20250728` | Release of an updated text editor tool that fixes some issues and adds an optional `max_characters` parameter. It is otherwise identical to `text_editor_20250429`. |
+| April 29, 2025 | `text_editor_20250429` | Release of the text editor tool for Claude 4. This version removes the `undo_edit` command but maintains all other capabilities. The tool name has been updated to reflect its `str_replace`-based architecture. |
+| March 13, 2025 | `text_editor_20250124` | Introduction of standalone text editor tool documentation. This version is optimized for Claude Sonnet 3.7 but has identical capabilities to the previous version. |
+| October 22, 2024 | `text_editor_20241022` | Initial release of the text editor tool with Claude Sonnet 3.5 (retired; see [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations?sdk_languages=cli)). Provides capabilities for viewing, creating, and editing files through the `view`, `create`, `str_replace`, `insert`, and `undo_edit` commands. |
+
+## Next steps
+
+Here are some ideas for how to use the text editor tool in more convenient and powerful ways:
+
+* **Integrate with your development workflow:** Build the text editor tool into your development tools or IDE.
+* **Create a code review system:** Have Claude review your code and make improvements.
+* **Build a debugging assistant:** Create a system where Claude can help you diagnose and fix issues in your code.
+* **Implement file format conversion:** Let Claude help you convert files from one format to another.
+* **Automate documentation:** Set up workflows for Claude to automatically document your code.
+
+The text editor tool allows Claude to work directly with your code base, supporting workflows from debugging to automated documentation.
+
+<CardGroup cols={3}>
+  <Card title="Tool use overview" icon="wrench" href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview?sdk_languages=cli">
+    Learn how to implement tool workflows for use with Claude.
+  </Card>
+
+  <Card title="Bash tool" icon="terminal" href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool?sdk_languages=cli">
+    Run shell commands with Claude.
+  </Card>
+</CardGroup>
+
+## Availability
+
+Text editor tool is available on every model and eligible for zero data retention and HIPAA readiness.
+
+### API support
+
+#### Claude API, [Amazon Bedrock](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock?sdk_languages=cli), [Amazon Bedrock (bedrock-runtime)](https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy?sdk_languages=cli), [Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws?sdk_languages=cli), [Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed?sdk_languages=cli), [Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed?sdk_languages=cli), [Microsoft Foundry](https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry?sdk_languages=cli)
+
+| API | Status | Models |
+| ----- | ----- | ----- |
+| [Messages API](https://platform.claude.com/docs/en/build-with-claude/working-with-messages?sdk_languages=cli) | Available | [All models](https://platform.claude.com/docs/en/models/overview?sdk_languages=cli) |
+
+### Data handling
+
+[Data handling overview](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention?sdk_languages=cli#feature-eligibility)
+
+| Item | Zero data retention | HIPAA |
+| ----- | ----- | ----- |
+| Status | Eligible (restrictions apply to [Covered Models](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention?sdk_languages=cli#model-specific-data-retention-requirements)) | Eligible |
+| Details | Client-side tool run in your environment. | — |
+
+Applicable endpoints:
+
+* `/v1/messages` with `text_editor` tool

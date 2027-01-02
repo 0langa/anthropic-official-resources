@@ -56,9 +56,34 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 7 of 258 resources
+Showing 11 of 262 resources
 
 [Guide 33 min read
+
+### The Enterprise AI Transformation Guide
+
+Accelerate your enterprise AI transformation with proven strategies from Anthropic's customers and internal teams.
+
+Claude Enterprise](https://claude.com/resources/guides/the-enterprise-ai-transformation-guide)[Article Oct 10, 2025
+
+### Build responsive web layouts
+
+Generate responsive designs that work across all devices, without the trial and error.
+
+Claude apps 1 more: Claude CodeClaude Code](https://claude.com/resources/articles/build-responsive-web-layouts)[Article Oct 6, 2025
+
+### Optimize code performance quickly
+
+Go from reactive profiling to proactive optimization. Find and fix bottlenecks in your codebase before they slow down production.
+
+Claude Code](https://claude.com/resources/articles/optimize-code-performance-quickly)[Article Sep 29, 2025
+
+### Building agents with the Claude Agent SDK
+
+The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code. In this article, we walk through how to get started and share our best practices.
+‍
+
+Claude Code 1 more: Claude PlatformClaude Platform](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)[Guide 33 min read
 
 ### The Financial Services Guide to Building Autonomous AI Agents
 
@@ -102,6 +127,6 @@ Join the creators of Claude Code for a behind-the-scenes look at Anthropic's fir
 
 Claude Code](https://claude.com/resources/webinars/claude-code-live)
 
-Showing 7 of 258 resources
+Showing 11 of 262 resources
 
 [View previous](https://claude.com/resources/best-practices?page=21)

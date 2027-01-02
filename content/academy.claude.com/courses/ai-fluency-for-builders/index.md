@@ -8,7 +8,7 @@ Free course9 lessons · 3 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-builders)
 
-[![](https://academy.claude.com/assets/v1/hero-nyv6s25d.png)Lesson 1 · Welcome to AI Fluency for builders16 min](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders)
+[![](https://academy.claude.com/assets/v1/hero-nyv6s25d.png)Lesson 1 · Welcome to AI Fluency for builders](https://academy.claude.com/courses/ai-fluency-for-builders/ai-fluency-for-builders)
 
 ## What you’ll be able to do
 

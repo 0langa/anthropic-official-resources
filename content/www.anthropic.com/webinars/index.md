@@ -178,7 +178,7 @@ Claude apps](https://claude.com/resources/webinars/connectors-put-claude-to-work
 
 ### Back to Individual Contributor (IC)
 
-Ryan Law went from Head of Engineering at Grab back to an IC role. Hear why, and what leading as a senior IC looks like in the AI era.](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Webinar Dec 17, 2026
+Ryan Law went from Head of Engineering at Grab back to an IC role. Hear why, and what leading as a senior IC looks like in the AI era.](https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic)[Webinar On demand
 
 ### Claude Rearview Roadmap Review: December 2026
 

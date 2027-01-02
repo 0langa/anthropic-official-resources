@@ -8,7 +8,7 @@ Free course4 lessons · 45 minNo completion badge
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-pk-12-train-the-trainer)
 
-[![](https://academy.claude.com/assets/v1/hero-cndb6xpy.png)Lesson 1 · Introduction: From learner to trainer2 min](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
+[![](https://academy.claude.com/assets/v1/hero-cndb6xpy.png)Lesson 1 · Introduction: From learner to trainer](https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer/introduction-from-learner-to-trainer)
 
 ## What you’ll be able to do
 

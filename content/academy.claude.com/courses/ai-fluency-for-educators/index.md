@@ -8,7 +8,7 @@ Free course4 lessons · 1.5 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-educators)
 
-[![](https://academy.claude.com/assets/v1/hero-guvqlugg.png)Lesson 1 · Introduction to AI Fluency for Educators17 min](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
+[![](https://academy.claude.com/assets/v1/hero-guvqlugg.png)Lesson 1 · Introduction to AI Fluency for Educators](https://academy.claude.com/courses/ai-fluency-for-educators/introduction-to-ai-fluency-for-educators)
 
 ## What you’ll be able to do
 

@@ -18,7 +18,7 @@ Claude can show current weather conditions and forecasts when you ask about the 
 
 On web and desktop, Claude automatically displays temperatures in Fahrenheit for US locations and Celsius for everywhere else. On mobile, weather cards use your phone's temperature setting. Mobile weather cards don't appear in voice mode.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544927/3a9c695b24df387ecdd766ad308c/8be9f393-dcb0-4ff8-89e8-5fa47bedaa38?expires=1798550100&amp;signature=afd07b183912cbe1143f55c27689409f91cfef6ec3eb3fe5bb9c64ee7646d8f4&amp;req=diAjFsx6mYhdXvMW1HO4zXlB7Da%2F0BiJdgndksVD5R13mfplRRXzNlTzc6HN%0AEpd%2BPjIDkVBEGPT6wRg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544927/3a9c695b24df387ecdd766ad308c/8be9f393-dcb0-4ff8-89e8-5fa47bedaa38?expires=1798893900&amp;signature=a73d095ba781fb7c97c3f126887df00284ff1e4d526e94c047a63616e77e9dd7&amp;req=diAjFsx6mYhdXvMW1HO4zXlB7Day3BuBdgndksVD5R1smXHMg5v%2BXZAtNG8Q%0A5Ax4PctZjXNxiwrobBI%3D%0A)
 
 Weather is powered by Google Maps (<https://policies.google.com/privacy>).
 
@@ -28,7 +28,7 @@ When you ask about recipes, Claude can display formatted recipe cards that are e
 
 **Note:** Visual recipe cards are available on web, desktop, and mobile. On mobile, they don't appear in voice mode.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544929/12f4c51eda7779d65d3ea2c7ab16/d0f4a314-cff8-421a-b401-10c2bf50374e?expires=1798550100&amp;signature=3c01e7d832a4686dec80e910b8ac6451d314b4cd7507f6d3fa7f96383ee8aca3&amp;req=diAjFsx6mYhdUPMW1HO4zUQpergQ11SWrIPm%2FImZVg2VyKL2p67Id7Ys%2FLSp%0ALTEk16h8Hjj%2FmBA%2FkZg%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544929/12f4c51eda7779d65d3ea2c7ab16/d0f4a314-cff8-421a-b401-10c2bf50374e?expires=1798893900&amp;signature=6099a5d35fbf5a06b9f4a0b401cc90abb44a503acda8dced22685f3322bc0e31&amp;req=diAjFsx6mYhdUPMW1HO4zUQpergd21eerIPm%2FImZVg0litwTl1T1KFDiroiQ%0AkKDeoJ5LHcFy7p3CLuU%3D%0A)
 
 ### Custom visuals
 
@@ -76,7 +76,7 @@ For example, if you ask Claude to help you plan a trip, it might ask you to:
 
 This content appears at the bottom of the chat. You can still type a response if you prefer.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544930/9ad066e137d11e4b559b0217e12d/9bf30d2d-1715-42b3-9da5-2a9298f41f08?expires=1798550100&amp;signature=7b16890abeeb44ba2ee94e96869a992d96d6deed1d1830e6db7e1777337c2c03&amp;req=diAjFsx6mYhcWfMW1HO4zWmF5v27bB6jx4wz0C7CTALemUJSmC9zYEF28I4e%0AoRXr1cQx07Y8JDX8AnY%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2040544930/9ad066e137d11e4b559b0217e12d/9bf30d2d-1715-42b3-9da5-2a9298f41f08?expires=1798893900&amp;signature=28f85b2b2db6fe91f9d0619d1043b4c95f94ad4f9b50a119d264194bf9a57d93&amp;req=diAjFsx6mYhcWfMW1HO4zWmF5v22YB2rx4wz0C7CTAJbf5fyOh9o8%2FH1ojkL%0AjVD8g9gDA3bKYFNWCvY%3D%0A)
 
 ---
 

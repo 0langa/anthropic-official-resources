@@ -56,9 +56,35 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
 [Webinar On demand
+
+### Scaling Claude with Cost Controls
+
+Join Anthropic for a practical session on Claude Enterprise cost controls. In 45 minutes, we'll make consumption-pricing spend…
+
+Claude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/ecf9eb98-f117-459f-8e46-2c2d71346145)[Article Sep 15, 2026
+
+### Building an AI-native revenue organization
+
+In this guide, we share how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.
+
+Claude Cowork](https://claude.com/resources/articles/building-an-ai-native-revenue-organization)[Article Sep 14, 2026
+
+### How healthcare organizations use Claude Tag
+
+How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.
+
+Claude Tag](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)[Article Sep 14, 2026
+
+### Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic
+
+Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution.
+
+Claude Code 2 more: Claude Enterprise and Claude TagClaude EnterpriseClaude Tag](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)[Webinar On demand
 
 ### Building Claude Commerce Agents
 
@@ -114,33 +140,6 @@ Claude Platform](https://claude.com/resources/articles/the-anatomy-of-effective-
 
 Producing customer-ready collateral, compiling weekly issue reports, and running legal review, all where the work already happens.
 
-Claude Tag](https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag)[Article Aug 26, 2026
-
-### How Warp builds self-improving agents on Claude
-
-Learn how Warp devised a simple development pattern that anyone can use to create self-improving agents.
-
-Claude Platform](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude)[Article Aug 24, 2026
-
-### How an Anthropic field marketer uses Claude Code to send weekly personalized updates to every sales rep
-
-Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.
-
-Claude Code](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)[Article Aug 21, 2026
-
-### The AI-native SDLC playbook
-
-How to transform your software development lifecycle with AI—stage by stage.
-‍
-
-Claude Enterprise 2 more: Claude Code and Claude TagClaude CodeClaude Tag](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)[Webinar On demand
-
-### Claude Science AMA: How to accelerate scientific discovery
-
-A scientist's work is scattered across dozens of disconnected tools, databases, and compute environments — every transition…
-
-Claude Science
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/87a3f28e-cc48-4ef6-89f5-b1d295eeae95)
+Claude Tag](https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag)
 
 [View more](https://claude.com/resources/best-practices?page=8)[View previous](https://claude.com/resources/best-practices?page=6)

@@ -77,7 +77,7 @@ Our new sandboxed bash tool and Claude Code on the web offer substantial improve
 To get started with these tools:
 
 1. Run `claude --sandbox` and check out [our docs](https://docs.claude.com/en/docs/claude-code/sandboxing) on how to configure this sandbox.
-2. Go to [claude.com/code](http://claude.ai/redirect/claude_com.v1.11825be9-8c75-44ff-ba9e-d8edc8f7947e/code) to try out Claude Code on the web.
+2. Go to [claude.com/code](http://claude.ai/redirect/claude_com.v1.da467f26-f041-4b92-9222-6d051b865215/code) to try out Claude Code on the web.
 
 ‍
 

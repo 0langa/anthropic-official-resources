@@ -8,7 +8,7 @@ Free course9 lessons · 4 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-nonprofits)
 
-[![](https://academy.claude.com/assets/v1/hero-d0rpy5lb.png)Lesson 1 · Welcome to AI Fluency for nonprofits16 min](https://academy.claude.com/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits)
+[![](https://academy.claude.com/assets/v1/hero-d0rpy5lb.png)Lesson 1 · Welcome to AI Fluency for nonprofits](https://academy.claude.com/courses/ai-fluency-for-nonprofits/welcome-to-ai-fluency-for-nonprofits)
 
 ## What you’ll be able to do
 

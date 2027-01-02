@@ -39,8 +39,6 @@ Embedded media: https://www.youtube-nocookie.com/embed/KCSBAAQJp5Y?enablejsapi=1
 
 > ““Deloitte is making this significant investment in Anthropic’s AI platform because our approach to responsible AI is very aligned, and together we can reshape how enterprises operate over the next decade. Claude continues to be a leading choice for many clients and our own AI transformation.” - Ranjit Bawa, Global Technology and Ecosystems and Alliances Leader at Deloitte”
 
-> ““Claude consistently performed best on analysis and reasoning tasks, and in maintaining context over long analytical sessions involving multiple documents.” - Stian Kirkeberg, Head of ML and AI at NBIM”
-
 ## Pricing
 
 Claude Enterprise uses a simple seat-plus-usage model. Usage is billed at API rates, so your organization only pays for what it uses. Administrators can set spend caps at the organization and individual user levels to reliably manage costs.

@@ -8,7 +8,7 @@ Free course8 lessons · 3.5 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-small-businesses)
 
-[![](https://academy.claude.com/assets/v1/hero-gtv9odhr.png)Lesson 1 · AI Fluency for small businesses28 min](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)
+[![](https://academy.claude.com/assets/v1/hero-gtv9odhr.png)Lesson 1 · AI Fluency for small businesses](https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-fluency-for-small-businesses)
 
 ## What you’ll be able to do
 

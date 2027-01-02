@@ -8,7 +8,7 @@ Free course5 lessons · 3 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-students)
 
-[![](https://academy.claude.com/assets/v1/hero-e8vwynhz.png)Lesson 1 · Welcome to AI Fluency for students3 min](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)
+[![](https://academy.claude.com/assets/v1/hero-e8vwynhz.png)Lesson 1 · Welcome to AI Fluency for students](https://academy.claude.com/courses/ai-fluency-for-students/welcome-to-ai-fluency-for-students)
 
 ## What you’ll be able to do
 

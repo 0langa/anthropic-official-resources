@@ -8,7 +8,7 @@ Free course10 lessons · 3 hr
 
 [Start course](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/how-this-course-was-made)[Sign in to save progress](https://academy.claude.com/login?returnTo=%2Fcourses%2Fai-fluency-for-k-12-educators)
 
-[![](https://academy.claude.com/assets/v1/hero-bp76u6yg.png)Lesson 1 · How this course was made1 min](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/how-this-course-was-made)
+[![](https://academy.claude.com/assets/v1/hero-bp76u6yg.png)Lesson 1 · How this course was made](https://academy.claude.com/courses/ai-fluency-for-k-12-educators/how-this-course-was-made)
 
 ## What you’ll be able to do
 

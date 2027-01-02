@@ -30,7 +30,7 @@ In "Manually approve," Claude checks with you before it acts. What that looks li
 
 Claude creates a plan from your prompt, which you can approve before Claude starts. The plan specifies which websites you're allowing Claude to access, as well as the approach it will follow:
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1798468200&amp;signature=258376a702f36c36a48f4cb632960b98ba312bca2af47ab4b8163b6a05e3d037&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMpJ%2Boq1gN0ADj5oqFABebxFoAdcB8UFos%2FC%0AuVs5zUhlO4FPmFU4JB0%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/1843320727/8d1c859ae9b8e0cdb536d024bf40/9bc3d239-8eb6-4bae-a032-a236f88ee606?expires=1798893900&amp;signature=9430e2348d1eb08dc0a7a9a52728e27cf7d54bf62792e648b1247e21370f7685&amp;req=dSgjFcp8nYZdXvMW1HO4zYqyZMpF9YG%2BgN0ADj5oqFBt%2Fr2aipZz2tABMbhL%0AgPzDv7vTbYRtviJXYug%3D%0A)
 
 Note that Claude will only use the websites listed in the plan, so you’ll need to manually approve any additional access requests.
 
@@ -66,7 +66,7 @@ Only use Skip when you completely trust every action, connector, file, app, etc.
 
 There are some websites on which Claude requires approval for every action. If you navigate to one of these sites, a **New permissions required** prompt will appear in the extension side panel, Claude Cowork, or Claude Code where Claude will ask for permission before accessing the page or taking any action.
 
-![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1798468200&amp;signature=691335a78b23a7e2b5dc2bb8318a906f168070758c520b0ade3f1c6ab1e037e7&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq250jiTu7A4lHPBihAVhmuy76JlUJh8jykRS%0AKQSRfH28bZWjPONidUY%3D%0A)
+![](https://downloads.intercomcdn.com/i/o/lupk8zyo/2604970825/d7b961271be69e7541b406df1efd/d845324e-6b4a-4f54-83b9-0bea86ec09c6?expires=1798893900&amp;signature=c52eac6451b96ec1326f7171ac28e1e7963b47255d1b6ef20766c6336648ecde&amp;req=diYnEsB5nYldXPMW1HO4zZ3Nq254gS%2Fl7A4lHPBihAWAV8lv1%2FQJMB5wWi%2B0%0AnmM1rtQ1GUxOnTDchZA%3D%0A)
 
 ### Permission options
 

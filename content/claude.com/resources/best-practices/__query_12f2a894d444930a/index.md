@@ -56,9 +56,35 @@ Featured resource 1 of 5: Working with Claude Fable 5 in Claude Cowork
 
 Advanced filters
 
-Showing 12 of 258 resources
+Showing 12 of 262 resources
 
-[Article Apr 10, 2026
+[Webinar On demand
+
+### Deploying Claude Cowork across the Enterprise — with PayPal
+
+Rolling Claude Cowork out to a handful of early adopters is one thing. Rolling it out to an entire organization is another. This…
+
+Claude Cowork 1 more: Claude EnterpriseClaude Enterprise
+
+(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/8c9b1a0b-1455-4b63-8a72-ec7ca117423b)[Article Apr 16, 2026
+
+### Best practices for using Claude Opus 4.7 with Claude Code
+
+Learn how to use recalibrated effort levels, adaptive thinking, and new defaults to optimize your Claude Code setup with Opus 4.7.
+
+Claude Code](https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code)[Article Apr 15, 2026
+
+### Using Claude Code: session management and 1M context
+
+How you manage sessions, context, and compaction in Claude Code shapes your results more than you might expect. Here's a practical guide to making the right call at every turn.
+
+Claude Code](https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context)[Article Apr 10, 2026
+
+### Multi-agent coordination patterns: Five approaches and when to use them
+
+Five multi-agent coordination patterns, their trade-offs, and when to evolve from one to another.
+
+Claude Platform](https://claude.com/resources/articles/multi-agent-coordination-patterns)[Article Apr 10, 2026
 
 ### Seeing like an agent: how we design tools in Claude Code
 
@@ -115,38 +141,6 @@ Claude Code](https://claude.com/resources/articles/subagents-in-claude-code)[Art
 
 Building applications that balance intelligence, latency, and cost.
 
-Claude Platform](https://claude.com/resources/articles/harnessing-claudes-intelligence)[Webinar On demand
-
-### Claude Cowork in an Hour: Where do I start?
-
-You've heard what Claude Cowork can do. You've maybe even opened it. And then, nothing. Not because it's hard to use, but…
-
-Claude Cowork
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/36bd8160-a713-4bfe-9fb0-f9df696a3835)[Webinar On demand
-
-### Claude Code for Semiconductor Teams: Live AMA with Anthropic’s Applied AI Team
-
-Join Anthropic’s Applied AI team for a session built specifically for semiconductor engineers and leadership — whether you’re in…
-
-Claude Code
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/daa8fbf2-8275-4674-80dd-dd409bc30268)[Article Mar 25, 2026
-
-### How we built Claude Code auto mode: a safer way to skip permissions
-
-Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here's what it catches, and what it misses.
-
-Claude Code
-
-(opens in new tab)](https://www.anthropic.com/engineering/claude-code-auto-mode)[Webinar On demand
-
-### Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases
-
-You’ve completed your first tasks with Claude Code. You know how to give it context, review its output, and land a commit. This…
-
-Claude Code 1 more: MCPMCP
-
-(opens in new tab)](https://anthropic.ondemand.goldcast.io/on-demand/f52c4cc3-7b23-4ab8-93f3-d202706dd62b)
+Claude Platform](https://claude.com/resources/articles/harnessing-claudes-intelligence)
 
 [View more](https://claude.com/resources/best-practices?page=18)[View previous](https://claude.com/resources/best-practices?page=16)
